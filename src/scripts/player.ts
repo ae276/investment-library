@@ -187,16 +187,15 @@ function renderResume() {
   if (!box) return;
   const p = progress.latest();
   box.hidden = !p;
+  const fallback = document.querySelector<HTMLElement>('[data-hero-static]');
+  if (fallback) fallback.hidden = Boolean(p);
   if (!p) return;
   const t = p.track;
-  const set = (sel: string, fn: (el: HTMLElement) => void) => {
-    const el = box.querySelector<HTMLElement>(sel);
-    if (el) fn(el);
-  };
+  const set = (sel: string, fn: (el: HTMLElement) => void) => box.querySelectorAll<HTMLElement>(sel).forEach(fn);
   set('[data-r-title]', (el) => (el.textContent = t.title));
   set('[data-r-author]', (el) => (el.textContent = t.author));
+  set('[data-r-pct]', (el) => (el.textContent = `${Math.round((p.t / p.d) * 100)}%`));
   set('[data-r-left]', (el) => (el.textContent = `נותרו ${minutesLeft(p)} דק׳`));
-  set('[data-r-fill]', (el) => (el.style.width = `${Math.round((p.t / p.d) * 100)}%`));
   set('[data-r-link]', (el) => el.setAttribute('href', t.url));
   set('[data-r-cover]', (el) => {
     el.style.setProperty('--c', t.color);
@@ -207,7 +206,6 @@ function renderResume() {
   set('[data-r-play]', (el) => {
     el.dataset.play = JSON.stringify(t);
     el.dataset.slug = t.slug;
-    el.setAttribute('aria-label', `המשך האזנה: ${t.title}`);
   });
 }
 

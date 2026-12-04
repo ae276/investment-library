@@ -1,8 +1,8 @@
 ---
 import { bookAudio, bookCover, bookUrl, coverColor, coverLabel, type Book, type Category } from '../lib/books';
 import Icon from './Icon.astro';
-interface Props { book: Book; cats: Category[]; variant?: 'sm' | 'lg' | 'primary' }
-const { book, cats, variant = 'sm' } = Astro.props;
+interface Props { book: Book; cats: Category[]; variant?: 'float' | 'primary'; label?: string }
+const { book, cats, variant = 'float', label } = Astro.props;
 // Everything the persistent player needs to show and resume this book.
 const track = JSON.stringify({
   slug: book.id,
@@ -15,15 +15,14 @@ const track = JSON.stringify({
   label: coverLabel(book),
   url: bookUrl(book),
 });
-const label = `השמעה: ${book.data.title_he}`;
 ---
 {variant === 'primary' ? (
   <button type="button" class="btn primary" data-play={track} data-slug={book.id}>
     <Icon name="play" class="i-play" /><Icon name="pause" class="i-pause" />
-    <span class="lbl-start">האזינו</span><span class="lbl-resume">המשך האזנה</span>
+    <span class="lbl-start">האזינו{label && ` · ${label}`}</span><span class="lbl-resume">המשך האזנה</span>
   </button>
 ) : (
-  <button type="button" class={variant === 'lg' ? 'play-lg' : 'play-sm'} data-play={track} data-slug={book.id} aria-label={label}>
-    <Icon name="play" size={variant === 'lg' ? 18 : 12} class="i-play" /><Icon name="pause" size={variant === 'lg' ? 18 : 12} class="i-pause" />
+  <button type="button" class="play-float" data-play={track} data-slug={book.id} aria-label={`השמעה: ${book.data.title_he}`}>
+    <Icon name="play" size={13} class="i-play" /><Icon name="pause" size={13} class="i-pause" />
   </button>
 )}

@@ -11,7 +11,6 @@
   },
   "devDependencies": {
     "@astrojs/sitemap": "^3.7.7",
-    "@fontsource/frank-ruhl-libre": "^5.3.0",
     "@fontsource/heebo": "^5.3.0",
     "astro": "^7.4.14",
     "cheerio": "^1.2.0",

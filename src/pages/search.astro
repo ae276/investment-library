@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { url } from '../lib/books';
+---
+<Base title="חיפוש" description="חיפוש ספר, מחבר או נושא בספריית ההשקעות." nav="search">
+  <div class="wrap page-head">
+    <h1 class="page-title">חיפוש</h1>
+    <div class="search-box" data-search-root data-index={url('search-index.json')}>
+      <Icon name="search" size={20} />
+      <label class="sr-only" for="q">חיפוש ספר, מחבר או נושא</label>
+      <input id="q" type="search" placeholder="ספר, מחבר או נושא" autocomplete="off" enterkeyhint="search" />
+    </div>
+    <p class="page-lead" data-search-hint>אפשר לחפש בעברית או באנגלית: גרהם, אשראי, בועות, Kahneman.</p>
+    <div class="toolbar"><span class="count" data-results-count aria-live="polite"></span></div>
+    <div class="grid" data-results-grid></div>
+  </div>
+</Base>

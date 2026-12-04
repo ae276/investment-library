@@ -79,7 +79,7 @@ export function nextInCategory(book: Book, books: Book[]) {
 /** Deterministic placeholder cover colour, by category. */
 const PALETTE = ['#3B4A3F', '#5A3A2A', '#2D3B52', '#6B5B3E', '#4A3550', '#2F4B4B', '#5B3B3F', '#3E4656'];
 export const coverColor = (b: Book, cats: Category[]) =>
-  PALETTE[Math.max(0, cats.findIndex((c) => c.id === b.data.category.id)) % PALETTE.length];
+  PALETTE[(Math.max(0, cats.findIndex((c) => c.id === b.data.category.id)) * 3 + b.data.id) % PALETTE.length];
 
 /** Short Latin label for placeholder covers: the first author's surname. */
 export const coverLabel = (b: Book) => {

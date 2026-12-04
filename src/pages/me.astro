@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/books';
+---
+<Base title="הספרייה שלי" description="הספרים שאתם מאזינים להם ושכבר שמעתם." nav="me" noindex>
+  <div class="wrap page-head" data-me data-index={url('search-index.json')}>
+    <h1 class="page-title">שלי</h1>
+    <p class="page-lead">נשמר בדפדפן הזה בלבד, בלי הרשמה.</p>
+    <section class="shelf" data-me-progress>
+      <div class="shelf-head"><h2>בהאזנה</h2><span class="count" data-count></span></div>
+      <div class="grid" data-list></div>
+      <p class="empty" data-empty hidden>עוד לא התחלתם להאזין. <a class="link" href={url()}>לספרייה</a></p>
+    </section>
+    <section class="shelf" data-me-done>
+      <div class="shelf-head"><h2>שמעתי</h2><span class="count" data-count></span></div>
+      <div class="grid" data-list></div>
+      <p class="empty" data-empty hidden>ספרים שתסיימו לשמוע יופיעו כאן.</p>
+    </section>
+  </div>
+  <script>import '../scripts/me';</script>
+</Base>

@@ -4,16 +4,16 @@ import Icon from './Icon.astro';
 <!-- One audio element for the whole site. transition:persist keeps it (and playback) alive across page navigations. -->
 <div class="player" id="player" transition:persist="player" hidden>
   <audio preload="none"></audio>
-  <label class="seek">
-    <span class="sr-only">מיקום בהקלטה</span>
-    <input type="range" min="0" max="1000" value="0" step="1" data-seek />
-    <span class="bar-bg"></span><span class="bar-fg" data-fill></span>
-  </label>
   <div class="in">
-    <a data-cover-link tabindex="-1" aria-hidden="true"><div class="cover xs" data-cover></div></a>
+    <a class="thumb" data-cover-link tabindex="-1" aria-hidden="true"><div class="cover xs" data-cover></div></a>
     <div class="t">
       <a data-title-link></a>
-      <span data-time>0:00</span>
+      <label class="seek">
+        <span class="sr-only">מיקום בהקלטה</span>
+        <input type="range" min="0" max="1000" value="0" step="1" data-seek />
+        <span class="bar-bg"></span><span class="bar-fg" data-fill></span>
+      </label>
+      <span class="time" data-time>0:00</span>
     </div>
     <button type="button" class="speed" data-speed aria-label="מהירות ניגון">1×</button>
     <div class="ctrl">

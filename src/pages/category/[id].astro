@@ -1,6 +1,5 @@
 ---
 import Base from '../../layouts/Base.astro';
-import TopBar from '../../components/TopBar.astro';
 import BookCard from '../../components/BookCard.astro';
 import Icon from '../../components/Icon.astro';
 import { allBooks, allCategories, bookUrl, url, type Category } from '../../lib/books';
@@ -15,9 +14,9 @@ const inCat = books.filter((b) => b.data.category.id === cat.id);
 const recorded = inCat.filter((b) => b.data.status === 'recorded');
 const planned = inCat.filter((b) => b.data.status === 'planned');
 ---
-<Base title={cat.data.name} description={`${recorded.length} סיכומים מוקלטים בעברית בנושא ${cat.data.name}.`}>
-  <div class="wrap">
-    <TopBar back={{ href: url(), label: 'לספרייה' }} />
+<Base title={cat.data.name} description={`${recorded.length} סיכומים מוקלטים בעברית בנושא ${cat.data.name}.`} nav="topics">
+  <div class="wrap page-head">
+    <a class="back" href={url('topics/')}><Icon name="chev-right" size={12} /> כל הנושאים</a>
     <h1 class="page-title">{cat.data.name}</h1>
     {cat.data.description && <p class="page-lead">{cat.data.description}</p>}
     {recorded.length > 0 && (
@@ -32,7 +31,7 @@ const planned = inCat.filter((b) => b.data.status === 'planned');
     {planned.length > 0 && (
       <section class="shelf">
         <div class="shelf-head"><h2>בהפקה</h2><span class="count">{planned.length}</span></div>
-        <div class="rows">
+        <div class="panel glass rows">
           {planned.map((b) => (
             <a href={bookUrl(b)}>
               <span class="title"><b>{b.data.title_he}</b><span>{b.data.author_he}</span></span>
