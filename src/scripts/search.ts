@@ -5,7 +5,7 @@ import { normalize } from './normalize';
 export interface Entry {
   slug: string; id: number; url: string; src: string | null;
   title: string; author: string;
-  cover: string | null; color: string; label: string; minutes: string; recorded: boolean;
+  cover: string | null; color: string; label: string; minutes: string; recorded: boolean; blurb: string | null;
   nTitle: string; nAuthor: string; nMeta: string; nText: string;
 }
 
@@ -53,7 +53,7 @@ function card(e: Entry): string {
     ? `<span class="dur">${esc(e.minutes)}</span><button type="button" class="play-sm" data-play="${esc(JSON.stringify(track))}" data-slug="${esc(e.slug)}" aria-label="השמעה: ${esc(e.title)}">${ICON_PLAY}${ICON_PAUSE}</button>`
     : '<span class="tag">בהפקה</span>';
   return `<article class="card" data-book-id="${e.id}" data-slug="${esc(e.slug)}">
-<a class="card-link" href="${esc(e.url)}"><div class="cover" style="--c:${esc(e.color)}"><div class="ph" aria-hidden="true"><b>${esc(e.title)}</b><span>${esc(e.label)}</span></div>${e.cover ? `<img src="${esc(e.cover)}" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}<div class="badge-done" title="האזנתי">${ICON_CHECK}</div></div>
+<a class="card-link" href="${esc(e.url)}"><div class="cover" style="--c:${esc(e.color)}"><div class="ph" aria-hidden="true"><b>${esc(e.title)}</b><span>${esc(e.label)}</span></div>${e.cover ? `<img src="${esc(e.cover)}" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}<div class="badge-done" title="האזנתי">${ICON_CHECK}</div>${e.blurb ? `<div class="hover-sum" aria-hidden="true"><span class="lbl">בקצרה</span><p>${esc(e.blurb)}</p><span class="min">${esc(e.recorded ? e.minutes + ' האזנה' : 'בהפקה')}</span></div>` : ''}</div>
 <h3>${esc(e.title)}</h3><div class="by">${esc(e.author)}</div></a>
 <div class="progress" aria-hidden="true"><i></i></div><div class="foot">${foot}</div></article>`;
 }

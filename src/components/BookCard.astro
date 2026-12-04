@@ -9,7 +9,7 @@ const s = stats(book);
 ---
 <article class="card" data-book-id={book.data.id} data-slug={book.id}>
   <a class="card-link" href={bookUrl(book)}>
-    <Cover book={book} cats={cats} />
+    <Cover book={book} cats={cats} summary minutes={recorded ? `${minutesLabel(s.listenMin, s.listenExact)} האזנה` : 'בהפקה'} />
     <h3>{book.data.title_he}</h3>
     <div class="by">{book.data.author_he}</div>
   </a>

@@ -1,12 +1,21 @@
 ---
 import { bookCover, coverColor, coverLabel, type Book, type Category } from '../lib/books';
 import Icon from './Icon.astro';
-interface Props { book: Book; cats: Category[]; size?: 'md' | 'sm' | 'xs'; eager?: boolean }
-const { book, cats, size = 'md', eager = false } = Astro.props;
+interface Props { book: Book; cats: Category[]; size?: 'md' | 'sm' | 'xs'; eager?: boolean; summary?: boolean; minutes?: string }
+const { book, cats, size = 'md', eager = false, summary = false, minutes } = Astro.props;
 const src = bookCover(book);
+// Short summary revealed on hover / keyboard focus (cards only)
+const blurb = summary ? book.data.blurb : undefined;
 ---
 <div class:list={['cover', size !== 'md' && size]} style={`--c:${coverColor(book, cats)}`}>
   <div class="ph" aria-hidden="true"><b>{book.data.title_he}</b><span>{coverLabel(book)}</span></div>
   {src && <img src={src} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" width="300" height="450" onerror="this.remove()" />}
   {size === 'md' && <div class="badge-done" title="האזנתי"><Icon name="check" size={12} /></div>}
+  {blurb && (
+    <div class="hover-sum" aria-hidden="true">
+      <span class="lbl">בקצרה</span>
+      <p>{blurb}</p>
+      {minutes && <span class="min">{minutes}</span>}
+    </div>
+  )}
 </div>
