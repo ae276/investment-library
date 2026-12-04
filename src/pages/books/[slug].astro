@@ -1,0 +1,161 @@
+---
+import { render } from 'astro:content';
+import { SITE } from '../../../site.config.mjs';
+import Base from '../../layouts/Base.astro';
+import TopBar from '../../components/TopBar.astro';
+import BookCard from '../../components/BookCard.astro';
+import Cover from '../../components/Cover.astro';
+import PlayButton from '../../components/PlayButton.astro';
+import Icon from '../../components/Icon.astro';
+import {
+  allBooks, allCategories, bookAudio, bookCover, bookUrl, categoryUrl, minutesLabel,
+  nextInCategory, related, stats, url, type Book,
+} from '../../lib/books';
+import { fmt } from '../../scripts/store';
+
+export async function getStaticPaths() {
+  const books = await allBooks();
+  return books.map((b) => ({ params: { slug: b.id }, props: { book: b } }));
+}
+const { book } = Astro.props as { book: Book };
+const [books, cats] = await Promise.all([allBooks(), allCategories()]);
+const d = book.data;
+const cat = cats.find((c) => c.id === d.category.id)!;
+const recorded = d.status === 'recorded';
+const s = stats(book);
+const { Content } = await render(book);
+const more = related(book, books, 4);
+const next = recorded ? nextInCategory(book, books) : undefined;
+
+const description = (d.blurb || d.note || `${d.title_he} מאת ${d.author_he}`).slice(0, 300);
+const pageUrl = new URL(bookUrl(book), SITE.url).href;
+const jsonld = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: `${d.title_he} (${d.title}) - סיכום בעברית`,
+  url: pageUrl,
+  inLanguage: 'he',
+  description,
+  about: {
+    '@type': 'Book',
+    name: d.title,
+    alternateName: d.title_he,
+    author: d.author,
+    ...(d.year && { datePublished: String(d.year) }),
+    ...(bookCover(book) && { image: bookCover(book) }),
+  },
+  ...(recorded && {
+    audio: {
+      '@type': 'AudioObject',
+      name: `${d.title_he} - סיכום מוקלט`,
+      contentUrl: bookAudio(book),
+      encodingFormat: 'audio/mpeg',
+      inLanguage: 'he',
+      ...(d.audio?.duration && { duration: `PT${Math.round(d.audio.duration)}S` }),
+    },
+  }),
+  ...(d.updated || d.added ? { dateModified: (d.updated ?? d.added)!.toISOString().slice(0, 10) } : {}),
+};
+---
+<Base
+  title={`${d.title_he} (${d.title}) - ${recorded ? 'סיכום מוקלט בעברית' : 'בהפקה'}`}
+  description={description}
+  image={bookCover(book)}
+  type="book"
+  jsonld={jsonld}
+>
+  {recorded && <div class="readbar" aria-hidden="true"><i data-readbar></i></div>}
+  <div class="wrap">
+    <TopBar back={{ href: url(), label: 'לספרייה' }} />
+  </div>
+  <article class="book" data-book={book.id}>
+    <header class="book-head">
+      <a class="kicker" href={categoryUrl(cat.id)}>{cat.data.name}</a>
+      <h1>{d.title_he}</h1>
+      {d.title !== d.title_he && <div class="orig" lang="en">{d.title}</div>}
+      <div class="author">{d.author_he}{d.year && ` · ${d.year}`}</div>
+      {d.subtitle && <div class="edition">{d.subtitle}</div>}
+
+      {recorded ? (
+        <>
+          <div class="metarow">
+            <div><b>{minutesLabel(s.listenMin, s.listenExact)}</b><span>האזנה</span></div>
+            <div><b>{minutesLabel(s.readMin, false)}</b><span>קריאה</span></div>
+            <div><b>{d.level ?? d.year ?? '-'}</b><span>{d.level ? 'רמה' : 'שנה'}</span></div>
+          </div>
+          <div class="actions">
+            <PlayButton book={book} cats={cats} variant="primary" />
+            <button type="button" class="btn ghost" data-listened-toggle data-id={d.id} aria-pressed="false">
+              <Icon name="check" size={14} /> האזנתי
+            </button>
+          </div>
+        </>
+      ) : (
+        <p class="planned-note">הסיכום של הספר הזה עדיין בהפקה. בינתיים אפשר להכיר אותו בקצרה, או להאזין לספרים אחרים באותו נושא.</p>
+      )}
+    </header>
+
+    {(d.takeaways?.length || d.blurb || d.note) && (
+      <section class="take">
+        {d.takeaways?.length ? (
+          <>
+            <h2>תובנות מרכזיות</h2>
+            <ul>{d.takeaways.map((t) => <li>{t}</li>)}</ul>
+          </>
+        ) : (
+          <>
+            <h2>בקצרה</h2>
+            {d.blurb && <p>{d.blurb}</p>}
+          </>
+        )}
+        {d.note && <p class="note">הערה: {d.note}</p>}
+      </section>
+    )}
+
+    {d.chapters?.length && (
+      <nav class="toc" aria-label="פרקים">
+        <h2>פרקים</h2>
+        {d.chapters.map((c) => (
+          <button type="button" data-chapter={c.start}><span>{c.title}</span><time>{fmt(c.start)}</time></button>
+        ))}
+      </nav>
+    )}
+
+    {recorded && (
+      <div class="prose" data-prose>
+        <Content />
+      </div>
+    )}
+
+    {next && (
+      <a class="next" href={bookUrl(next)}>
+        <Cover book={next} cats={cats} size="xs" />
+        <div><small>הבא בקטגוריה</small><b>{next.data.title_he}</b><span>{next.data.author_he}</span></div>
+      </a>
+    )}
+
+    {more.length > 0 && (
+      <section class="shelf">
+        <div class="shelf-head"><h2>עוד באותו נושא</h2><a href={categoryUrl(cat.id)}>הכל</a></div>
+        <div class="row">{more.map((b) => <BookCard book={b} cats={cats} />)}</div>
+      </section>
+    )}
+  </article>
+
+  <script>
+    // Reading progress bar
+    let raf = 0;
+    function update() {
+      raf = 0;
+      const bar = document.querySelector<HTMLElement>('[data-readbar]');
+      const prose = document.querySelector<HTMLElement>('[data-prose]');
+      if (!bar || !prose) return;
+      const r = prose.getBoundingClientRect();
+      const total = r.height - innerHeight * 0.6;
+      const done = Math.min(1, Math.max(0, -r.top / Math.max(1, total)));
+      bar.style.width = `${done * 100}%`;
+    }
+    addEventListener('scroll', () => (raf ||= requestAnimationFrame(update)), { passive: true });
+    document.addEventListener('astro:page-load', update);
+  </script>
+</Base>

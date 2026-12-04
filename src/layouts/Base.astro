@@ -1,0 +1,88 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import '@fontsource/heebo/400.css';
+import '@fontsource/heebo/500.css';
+import '@fontsource/heebo/700.css';
+import '@fontsource/frank-ruhl-libre/400.css';
+import '@fontsource/frank-ruhl-libre/700.css';
+import '../styles/global.css';
+import { SITE } from '../../site.config.mjs';
+import { url } from '../lib/books';
+import Player from '../components/Player.astro';
+
+interface Props {
+  title?: string; // page title; the site name is appended
+  description?: string;
+  image?: string; // absolute URL for social previews
+  type?: 'website' | 'book';
+  jsonld?: object;
+  noindex?: boolean;
+}
+const { title, description = SITE.tagline, image, type = 'website', jsonld, noindex } = Astro.props;
+const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name} | ${SITE.tagline}`;
+const canonical = new URL(Astro.url.pathname, SITE.url).href;
+const ogImage = image ?? new URL(url('og-default.png'), SITE.url).href;
+---
+<!doctype html>
+<html lang="he" dir="rtl" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta name="theme-color" content="#FAF8F4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
+    <link rel="sitemap" href={url('sitemap-index.xml')} />
+
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:locale" content="he_IL" />
+    <meta property="og:type" content={type === 'book' ? 'book' : 'website'} />
+    <meta property="og:title" content={title ?? SITE.name} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content={image ? 'summary' : 'summary_large_image'} />
+    {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+
+    <!-- Apply the theme before first paint, and again after each client-side navigation -->
+    <script is:inline>
+      (function () {
+        function apply() {
+          var t = null;
+          try { t = localStorage.getItem('il_theme'); } catch (e) {}
+          if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+          document.documentElement.dataset.theme = t;
+        }
+        apply();
+        if (!window.__themeBound) {
+          window.__themeBound = true;
+          document.addEventListener('astro:after-swap', apply);
+          matchMedia('(prefers-color-scheme: dark)').addEventListener('change', apply);
+        }
+      })();
+    </script>
+    <ClientRouter />
+    <script>
+      import '../scripts/theme';
+      import '../scripts/search';
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">דלגו לתוכן</a>
+    <slot name="top" />
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>{SITE.name}: {SITE.tagline}.</p>
+        <p>הסיכומים נועדו ללימוד ולהיכרות עם הספרים, ואינם ייעוץ השקעות. העטיפות באדיבות Open Library ו-Google Books.</p>
+      </div>
+    </footer>
+    <Player />
+    <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: SITE.analyticsToken, spa: true })}></script>
+  </body>
+</html>

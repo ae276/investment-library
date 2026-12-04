@@ -1,0 +1,83 @@
+---
+import { getCollection } from 'astro:content';
+import { SITE } from '../../site.config.mjs';
+import Base from '../layouts/Base.astro';
+import TopBar from '../components/TopBar.astro';
+import Tabs from '../components/Tabs.astro';
+import BookCard from '../components/BookCard.astro';
+import Icon from '../components/Icon.astro';
+import { allBooks, allCategories, categoryUrl, recent, url } from '../lib/books';
+
+const [books, cats, paths] = await Promise.all([allBooks(), allCategories(), getCollection('paths')]);
+const recorded = books.filter((b) => b.data.status === 'recorded');
+const planned = books.length - recorded.length;
+const latest = recent(books, 12);
+const catRows = cats
+  .map((c) => ({ c, n: recorded.filter((b) => b.data.category.id === c.id).length }))
+  .filter((r) => r.n > 0);
+---
+<Base>
+  <div class="wrap">
+    <TopBar />
+    <h1 class="sr-only">{SITE.name}: {SITE.tagline}</h1>
+    <div class="search" data-search-root data-index={url('search-index.json')}>
+      <Icon name="search" size={17} />
+      <label class="sr-only" for="q">חיפוש</label>
+      <input id="q" type="search" placeholder="חיפוש ספר, מחבר או נושא" autocomplete="off" enterkeyhint="search" />
+    </div>
+    <Tabs current="available" recorded={recorded.length} planned={planned} />
+
+    <section class="shelf" data-results hidden aria-live="polite">
+      <div class="toolbar"><span class="count" data-results-count></span></div>
+      <div class="grid" data-results-grid></div>
+    </section>
+
+    <div data-shelves>
+      <section class="shelf" data-resume hidden>
+        <div class="shelf-head"><h2>המשך האזנה</h2></div>
+        <div class="resume">
+          <a data-r-link tabindex="-1" aria-hidden="true"><div class="cover sm" data-r-cover></div></a>
+          <a class="meta" data-r-link>
+            <h3 data-r-title></h3>
+            <div class="by" data-r-author></div>
+            <div class="track"><i data-r-fill></i></div>
+            <div class="left" data-r-left></div>
+          </a>
+          <button type="button" class="play-lg" data-r-play>
+            <Icon name="play" size={18} class="i-play" /><Icon name="pause" size={18} class="i-pause" />
+          </button>
+        </div>
+      </section>
+
+      <section class="shelf">
+        <div class="shelf-head"><h2>נוספו לאחרונה</h2><a href={url('recent/')}>הכל</a></div>
+        <div class="row">{latest.map((b) => <BookCard book={b} cats={cats} />)}</div>
+      </section>
+
+      <section class="shelf">
+        <div class="shelf-head"><h2>התחילו כאן</h2></div>
+        <div class="paths">
+          {paths.map((p) => (
+            <a class="path" href={url(`paths/${p.id}/`)}>
+              <div class="n">מסלול · {p.data.books.length} ספרים</div>
+              <h3>{p.data.name}</h3>
+              {p.data.description && <p>{p.data.description}</p>}
+            </a>
+          ))}
+        </div>
+      </section>
+
+      <section class="shelf">
+        <div class="shelf-head"><h2>קטגוריות</h2></div>
+        <div class="rows two">
+          {catRows.map(({ c, n }) => (
+            <a href={categoryUrl(c.id)}>
+              <span>{c.data.name}</span>
+              <small>{n} ספרים <Icon name="chev-left" size={12} /></small>
+            </a>
+          ))}
+        </div>
+      </section>
+    </div>
+  </div>
+</Base>

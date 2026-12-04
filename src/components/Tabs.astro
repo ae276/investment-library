@@ -1,0 +1,9 @@
+---
+import { url } from '../lib/books';
+interface Props { current: 'available' | 'upcoming'; recorded: number; planned: number }
+const { current, recorded, planned } = Astro.props;
+---
+<nav class="tabs" aria-label="תצוגת הספרייה">
+  <a href={url()} aria-current={current === 'available' ? 'page' : undefined}>זמינים להאזנה · {recorded}</a>
+  <a href={url('upcoming/')} aria-current={current === 'upcoming' ? 'page' : undefined}>בהפקה · {planned}</a>
+</nav>

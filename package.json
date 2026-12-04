@@ -1,0 +1,23 @@
+{
+  "name": "investment-library",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/write-redirects.mjs",
+    "preview": "astro preview",
+    "check": "astro check",
+    "migrate": "node scripts/migrate-legacy.mjs"
+  },
+  "devDependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource/frank-ruhl-libre": "^5.3.0",
+    "@fontsource/heebo": "^5.3.0",
+    "astro": "^7.4.14",
+    "cheerio": "^1.2.0",
+    "yaml": "^2.9.1"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  }
+}

@@ -1,0 +1,42 @@
+# Category order here is the order on the site.
+# id is used in book files (category: <id>) and in the URL /category/<id>/
+- id: psychology
+  name: פסיכולוגיה, כלכלה התנהגותית וקבלת החלטות
+- id: value-investing
+  name: השקעות ערך וניתוח פונדמנטלי
+- id: valuation-accounting
+  name: הערכת שווי, חשבונאות ואיכות דיווח
+- id: passive-allocation
+  name: השקעות פסיביות, הקצאת נכסים ותשואות היסטוריות
+- id: bonds-credit
+  name: אג"ח, ריביות וניתוח אשראי
+- id: distressed-leveraged-structured
+  name: חוב במצוקה, מימון ממונף ומימון מובנה
+- id: banking
+  name: בנקאות וסיכון אשראי בנקאי
+- id: macro-central-banks
+  name: מאקרו, כסף ובנקים מרכזיים
+- id: financial-history
+  name: היסטוריה פיננסית, משברים ובועות
+- id: real-estate
+  name: נדל"ן
+- id: risk
+  name: ניהול סיכונים, אקראיות והסתברות
+- id: trading-hedge-funds
+  name: מסחר, ספקולציה וקרנות גידור
+- id: derivatives-quant
+  name: נגזרים, השקעות כמותיות ופקטורים
+- id: strategy
+  name: אסטרטגיה עסקית, יתרון תחרותי והקצאת הון
+- id: venture-private-equity
+  name: הון סיכון, פרייבט אקוויטי וטכנולוגיה
+- id: fraud-governance
+  name: הונאות, קריסות וממשל תאגידי
+- id: commodities-alternatives
+  name: סחורות, אנרגיה ונכסים אלטרנטיביים
+- id: biographies
+  name: ביוגרפיות וסיפורי משקיעים
+- id: personal-wealth
+  name: עושר אישי ופילוסופיה של כסף
+- id: non-book-israel
+  name: מקורות שאינם ספרים וההקשר הישראלי

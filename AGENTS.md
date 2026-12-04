@@ -1,0 +1,75 @@
+# AGENTS.md: how to work on this repository
+
+Hebrew (RTL) static site: recorded Hebrew summaries of investment books.
+Built with Astro, deployed to GitHub Pages by GitHub Actions. Audio and covers live on Cloudflare R2, not in git.
+
+## Layout
+
+| Path | What it is |
+|---|---|
+| `content/books/<slug>.md` | **One file per book.** YAML front matter + the summary text in Markdown. The file name is the slug and the URL (`/books/<slug>/`). |
+| `content/categories.yml` | The 20 categories, in site order. Books refer to a category by `id`. |
+| `content/paths.yml` | Learning paths shown under "התחילו כאן". `books:` is an ordered list of slugs. |
+| `site.config.mjs` | **All addresses**: site URL, base path, R2 media URL, analytics token. Change a domain here only. |
+| `src/content.config.ts` | The schema. The build fails if a book file doesn't match it. |
+| `src/` | Layouts, components, pages, player and search scripts, styles. |
+| `scripts/migrate-legacy.mjs` | One-time migration from the old site. Do not run it again (it refuses to overwrite without `--force`). |
+| `SYSTEM_REVIEW.md`, `docs/design/` | Audit, work plan and the approved design mockup. Section 3.5 is the visual reference. |
+
+## Add a book (no code changes)
+
+1. Upload the audio to R2 as `audio/<slug>.mp3` and the cover as `covers/<slug>.jpg` (or `.png`/`.webp`).
+2. Create `content/books/<slug>.md`:
+
+```yaml
+---
+id: 550                       # unique, never reused
+title: The Intelligent Investor
+title_he: המשקיע הנבון         # shown on cards and as the page title
+author: Benjamin Graham
+author_he: בנג'מין גרהם
+year: 1949
+category: value-investing     # an id from content/categories.yml
+status: recorded              # recorded = has audio; planned = not yet
+blurb: "שניים-שלושה משפטים בעברית על הספר."
+note: הערה קצרה (אופציונלי)
+audio:
+  file: the-intelligent-investor.mp3
+  duration: 2110              # seconds, optional; otherwise estimated from word count
+cover: the-intelligent-investor.jpg
+added: 2026-12-04
+---
+
+Summary paragraphs, separated by a blank line.
+
+## מקורות והיקף הסקירה
+
+<div class="sources" dir="ltr">
+
+- [Source title](https://example.com)
+
+</div>
+```
+
+3. Open a PR. The build validates the file; merge when CI is green.
+
+Optional fields: `subtitle` (edition note), `tags`, `level` (`מבוא` / `בינוני` / `מתקדם`), `takeaways` (list, replaces the "בקצרה" box with "תובנות מרכזיות"), `chapters` (`[{title, start}]`, seconds, shown as a clickable table of contents), `updated`, `provenance: unverified`.
+
+To mark a planned book as recorded: add `audio.file`, change `status` to `recorded`, add the summary body.
+
+## Rules
+
+- Work on a branch and open a PR. Never push to `main` directly. One task = one PR.
+- Don't mix content changes and code changes in one PR.
+- Never hard-code `r2.dev`, the site URL or `/investment-library` anywhere: use `site.config.mjs` / `url()` from `src/lib/books.ts`.
+- Colours, fonts and spacing come from the tokens at the top of `src/styles/global.css`. No new colours in components.
+- Every UI change is checked on mobile and desktop, light and dark (screenshots in the PR).
+- Keep `listened_v1` (localStorage key) as is: users' "listened" marks depend on it.
+
+## Run locally
+
+```bash
+npm ci
+npm run dev       # http://localhost:4321/investment-library/
+npm run build     # validates all content and builds dist/
+```
