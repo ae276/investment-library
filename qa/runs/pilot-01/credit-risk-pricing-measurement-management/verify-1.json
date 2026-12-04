@@ -1,0 +1,30 @@
+{
+  "book": "credit-risk-pricing-measurement-management",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 3, "language": 4, "audio": 3 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_match_decisions": "כל 14 ההבדלים בין before.md לקובץ הנוכחי (פסקאות 1, 2, 3, 7, 8, 11, 13, 18, 19, 20, 21, 25, 26 ו-27 בגוף הטקסט) תואמים הכרעה. כל 20 ההכרעות מסוג accept/modify הוחלו מילה במילה. אין שינוי בלי הכרעה.",
+    "front_matter": "לא השתנה. ה-blurb ו-author_he נשארו כמו שהם, והם הועברו לאסף ב-q2.",
+    "lint": "node scripts/qa-lint.mjs --json מחזיר []. lint-01 תוקן, ואין ממצא חדש.",
+    "evidence": [
+      "fidelity-03/coverage-02: אומת מול ה-PDF של אמברכטס ב-Cambridge. שני הציטוטים קיימים בו: 'The prime example of the former class is the celebrated Merton firm-value model' ו-'Their joint work on intensity based models is widely referred to as the Duffie-Singleton model.' המילים 'מן המשפחה המצומצמת' הן פירוש של העורך ולא ציטוט, אבל הן תואמות את החלוקה שאמברכטס עצמו עושה בין מודלים structural ל-reduced.",
+      "fidelity-04: אומת. הביקורת ב-Cambridge היא של Paul Embrechts מ-ETH Zürich, ב-ASTIN Bulletin 34(1), בעמודים 264–265.",
+      "fidelity-01/fidelity-02: אומת מול ProQuest 226936423 ומול התקציר ב-IDEAS. לפי שניהם, הביקורת פותחת בשאלה מה קובע את מרווחי התשואה, עוברת ל-CreditMetrics ולהון לפי כל המרווח, אחר כך לעיוות השוק ולהחלפת נכסים, ורק בפסקה השלישית מתארת את 13 פרקי הספר. לכן הנוסח 'עוד לפני שהוא מתאר את הספר' נכון.",
+      "fidelity-05, fidelity-06, language-16: השינויים האלה מבהירים רק את הייחוס ('לפי דיון, הספר מבחין', ובשני המקרים האחרים 'דיון' במקום 'הוא'). הם לא מוסיפים טענה, והם תואמים את הייחוס לדיון בפסקאות הסמוכות. עם זאת, התוכן עצמו נשען על ה-PDF המלא של ביקורת דיון, והקובץ חסום בסשן. לכן לא אימתתי שדיון מציג את ההבחנה בין תזמון לחומרה כתוכן של הספר, ולא אימתתי את הערכת החסר."
+    ],
+    "meaning": "תיקוני השפה וההקראה לא משנים טענה. 'פערי מידע' שווה בתוכן ל'מידע שאינו מתחלק באופן שווה'. 'סיכון' במקום 'סכנה' מיישר את המונח. גם הנקודתיים, ה' הידיעה ו'במתן שם... או בתיאור' לא משנים משמעות. fidelity-07 משנה ייחוס בכוונה, מהביקורות אל הסוקר, לפי ההכרעה."
+  },
+  "open_items": {
+    "fidelity": "fidelity-08 (blurb) ו-fidelity-09 (provenance): שניהם minor ועברו לאסף.",
+    "coverage": "coverage-01: פיצול הפסקה על תיק ותלות. minor, עבר לאסף ב-q4. את coverage-02 סגרה הדוגמה של מרטון.",
+    "structure": "structure-01 (major): אורך הטקסט מתחת לרף של 3,000 מילים. עבר לאסף ב-q4 יחד עם structure-02 עד structure-04.",
+    "language": "תעתיק לא אחיד בין ה-blurb ('דרל', 'ז׳ורז׳') ו-author_he ('קנת'') לבין גוף הטקסט. minor, עבר לאסף ב-q2. language-07 ו-language-09 נדחו, והן style.",
+    "audio": "audio-02 (major, כלל 11): השם 'דיון' דו-משמעי. עבר לאסף ב-q1. audio-03 נדחה, minor.",
+    "critical": "אין ממצא critical פתוח באף ממד."
+  },
+  "weighted_average": 4.1,
+  "summary": "כל 20 התיקונים תואמים את ההכרעות. השינויים העובדתיים, כלומר הדוגמה של מרטון, מודל דאפי סינגלטון, שם אמברכטס וסדר הפתיחה אצל דיון, אומתו מול המקורות. ה-lint נקי וה-front matter לא השתנה. שלושה תיקוני ייחוס לדיון נשענים על ה-PDF החסום של ביקורתו, אבל הם לא מוסיפים טענה. אחרי התיקונים, structure ו-audio נשארים 3 בגלל שני ממצאי major שהועברו לאסף (אורך הטקסט והשם 'דיון'). כל השערים עוברים."
+}

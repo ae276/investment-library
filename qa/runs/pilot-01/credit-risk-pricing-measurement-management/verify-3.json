@@ -1,0 +1,25 @@
+{
+  "book": "credit-risk-pricing-measurement-management",
+  "round": 3,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 5, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "only_change_since_round_2": "לא שמור עותק של מצב סבב 2, ולכן שחזרתי אותו. לקחתי את הקובץ הנוכחי והחזרתי בו את 'לספר אחר' ל'לספרים אחרים'. לקובץ המשוחזר יש git hash-object cd35737, וזה בדיוק ה-blob שמופיע בשורת index של ה-git diff שהבודק של סבב 2 הריץ (abcf4e9..cd35737, תוצאת כלי שמורה מ-00:29). המשמעות: ההבדל בין מצב סבב 2 לקובץ הנוכחי הוא שינוי אחד בלבד, בשורה 36 (פסקה 8). המשפט המשוחזר זהה מילה במילה לציטוט ב-verify2-01. הקובץ נשמר כ-15 שניות אחרי verify-2.json.",
+    "changes_match_decisions": "השינוי תואם בדיוק את ההכרעה של סבב 3 ב-decisions.json (findings: verify2-01, accept). הנוסח הישן הוא 'מיון מלא יותר של סוגי הסיכונים לספרים אחרים.' והחדש הוא 'מיון מלא יותר של סוגי הסיכונים לספר אחר.'. אין בקובץ שינויים שאין להם הכרעה, ואין הכרעה שלא הוחלה.",
+    "evidence": "ה-PDF של אמברכטס ב-Cambridge: 'a more encompassing overview (taking the full zoology of risks into account) is Crouhy, Galai and Mark'. זה ספר אחד. את Blum, Overbeck and Wagner ואת Schönbucher הוא מזכיר רק במשפט הבא, כרשימה אישית של ספרים על סיכון אשראי. 'לספר אחר' תואם את המקור. בחירת העורך שלא לנקוב בשמות שאינם במילון סבירה, ולא נוספה טענה חדשה.",
+    "meaning": "רק מספר דקדוקי השתנה, והטענה נעשתה מדויקת יותר. הצירוף 'לספר אחר' תקין להקראה.",
+    "front_matter": "לא השתנה מאז סבב 2.",
+    "lint": "node scripts/qa-lint.mjs credit-risk-pricing-measurement-management --json מחזיר []. אין ממצא חדש."
+  },
+  "open_items": {
+    "accuracy": "אין. verify2-01 נסגר, והציון חוזר ל-5, כמו בסבב 1.",
+    "structure": "structure-02 עד structure-04 (minor) לא בוצעו לפי תשובת אסף. יש חפיפה קלה בין פסקאות 9 ו-10.",
+    "language": "language-07 ו-language-09 נדחו, והן style. עדיין פתוחה המשימה להוסיף למילון את דְּיוֹן, אמברכטס, דארל דאפי וקנת סינגלטון. זה מחוץ לתחום העורך.",
+    "audio": "audio-03 (minor) נדחה.",
+    "critical": "אין ממצא critical פתוח באף ממד."
+  },
+  "weighted_average": 4.8,
+  "summary": "השינוי היחיד מאז סבב 2 הוא 'לספרים אחרים' שהפך ל'לספר אחר' בפסקה 8. זה אומת בהשוואת hash למצב סבב 2. השינוי תואם את ההכרעה של סבב 3 ואת ה-PDF של אמברכטס, שמפנה לספר אחד בלבד (Crouhy, Galai and Mark). qa-lint נקי, ה-front matter לא השתנה, accuracy עולה מ-4 ל-5, וכל השערים עוברים."
+}
