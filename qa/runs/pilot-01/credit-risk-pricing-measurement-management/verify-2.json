@@ -1,0 +1,46 @@
+{
+  "book": "credit-risk-pricing-measurement-management",
+  "round": 2,
+  "result": "fail",
+  "scores": { "accuracy": 4, "fidelity": 5, "coverage": 5, "structure": 4, "language": 5, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [
+    {
+      "id": "verify2-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "אמברכטס מפנה את מי שמחפש מיון מלא יותר של סוגי הסיכונים לספרים אחרים." },
+      "problem": "לפי ה-PDF של אמברכטס ב-Cambridge, הוא מפנה לספר אחד בלבד, של Crouhy, Galai and Mark, כסקירה רחבה יותר שמביאה בחשבון את כל ה'זואולוגיה' של הסיכונים: 'a more encompassing overview (taking the full zoology of risks into account) is Crouhy, Galai and Mark'. את Blum, Overbeck and Wagner ואת Schönbucher הוא מזכיר במשפט הבא רק כחלק מרשימה אישית של ספרים על סיכון אשראי, לא כמקור למיון הסיכונים. הטעות באה מהפרפרזה שבסעיף 7 של expansion-sources.md, שסומנה שם כפרפרזה.",
+      "action": "להחליף 'לספרים אחרים' ב'לספר אחר'. אפשר גם לנקוב בשם: 'לספר של קרוי, גלאי ומארק'. במקרה כזה צריך לבדוק את התעתיק מול המילון. זה כל השינוי הנדרש.",
+      "evidence": { "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7094582AEF68A16E6CCC3613F237E997/S0515036100013994a.pdf/credit-risk-pricing-measurement-and-management-princeton-university-press-2003-darrell-duffie-and-kenneth-j-singleton.pdf" }
+    }
+  ],
+  "checks": {
+    "changes_match_decisions": "הבסיס להשוואה הוא git diff HEAD, כלומר מצב סבב 1. לכל שינוי יש הכרעה עם source asaf. q1: 28 מופעים של 'דְּיוֹן' בטקסט המוקרא, 23 בטקסט הקיים ו-5 בפסקאות החדשות. בכל הקובץ אין ניקוד אחר. ארבע המילים הרגילות ('סוף הדיון', 'משלב דיון', 'יש גם דיון', 'לדיון ההיסטורי') ו'לפדיון' לא נוקדו, וגם ה-blurb לא נוקד. אחרי נרמול הניקוד, אף פסקה קיימת לא השתנתה. q2: ה-blurb זהה מילה במילה לנוסח שבהכרעה, ו-author_he עודכן. q3: נוסף provenance: unverified. q4: 15 פסקאות נוספו, והמיקומים שלהן (3, 8, 10, 11, 16, 20, 26, 27, 29, 30, 31, 33, 35, 36, 40) תואמים את added_paragraphs. גם הערת הכיסוי, פסקת היקף הסקירה ועשר הרשומות החדשות ברשימת המקורות תואמים את ההכרעה. structure-02 עד structure-04 לא בוצעו, וזה מנומק בהכרעת ה-modify לפי תשובת אסף.",
+    "decision_record_notes": "שתי אי-התאמות ב-decisions.json, בלי השפעה על הקובץ: הרשומה ל-q1 מדברת על 'שש ההופעות בפסקאות שנוספו', אבל בפועל יש חמש. הרשומה ל-q4 מדברת על 'כ-3,430 מילים', אבל qa-lint סופר 3,393.",
+    "front_matter": "השתנו רק blurb, author_he ו-provenance (נוסף), כפי שאושר. כל שאר השדות זהים ל-HEAD, כולל qa_status ו-qa_date.",
+    "lint": "node scripts/qa-lint.mjs --json מחזיר []. אין ממצא חדש.",
+    "evidence": [
+      "CR_TOC.pdf: כל כותרת שהפסקאות החדשות מזכירות אומתה מול תוכן העניינים. בדקתי את הכותרות של פרקים 1 עד 6 ו-8 עד 13 ואת נספחים A עד C, ובמקומות הרלוונטיים גם את הסדר ('פותח', 'מסתיים'): 2.5 הוא הסעיף האחרון בפרק 2, 6.1 פותח את פרק 6, 8.5 סוגר את פרק 8, 9.3 סוגר את פרק 9, 10.1 פותח את פרק 10 ו-10.7 סוגר אותו, ו-13.4.1 ו-13.4.2 סוגרים את פרק 13. שתי הכותרות בפרק 2 אכן מנוסחות כשאלה. יש 13 פרקים ו-3 נספחים.",
+      "NewTables.pdf: תיקון לטבלאות 10.2 עד 10.4. הטבלאות משוות התפלגות משותפת של זמני כשל במודל first-passage מתואם מול קופולה גאוסית. 'מודל מבני' הוא תיאור סביר של first-passage, שמופיע בתוכן העניינים תחת Structural Models. משפט ההערכה מסומן כ'לדעת הסקירה'.",
+      "Princeton ebook: הטקסט נאמן למקור בכל הנקודות שנבדקו. התיאור מדבר על 'critical assessments of alternative approaches' ועל שיפורים ש-'will better position financial institutions for future changes in the financial markets'. הוא כולל 'comprehensive treatment of the pricing of credit derivatives, including credit swaps'. גם הציטוטים של Gordy, Eisenberg ו-Brennan מוצגים נאמנה. ההמלצות מוצגות כבחירת המו\"ל ('אלה המלצות שנבחרו לקידום הספר, לא ביקורות עצמאיות').",
+      "RePEc: כל ארבע הטענות שמיוחסות לתקציר של דיון אומתו: האתגר המרכזי, חוסר ההסכמה על מדידה, 13 פרקים ו-3 נספחים (שניים על תהליכים אפיניים) עם רשימת מקורות ומפתח, והמלצה להוראה בתואר שני ושלישי.",
+      "Embrechts PDF: אומתו המסגרת הרגולטורית, הכיול לנתוני שוק, ה-VaR לתיקי אשראי, 'at the corner of his/her desk' ו-'will become a classic'. ההפניה ל'זואולוגיה' מנוסחת לא מדויק, ראו verify2-01.",
+      "Risk.net: 'A clear approach to credit', 1 ביוני 2003. הטקסט כולל את 'comprehensive overview of the empirical and analytic approaches' ואת 'from modelling default risk to assessing portfolio risk'.",
+      "סילבוסים: בקולומביה, IEOR E4731, הספר מופיע ברשימת ספרי הלימוד שהקורס נשען עליהם, ואין בקורס ספר חובה. ברטגרס הוא מופיע תחת Additional Textbooks. ב-SFU, Business 864, מופיעים פרק 3.1 עד 3.5 כ-handout. התיאור 'ספר עזר' ו'רשימת הקריאה' נאמן."
+    ],
+    "unverified_items": "בפסקאות החדשות אין שימוש בפריטים מסעיף 'לא אומת'. אין אזכור של KMV, Moody's, Li, Cox או CVA, ואין קישור לבאזל השנייה. האזכור היחיד של באזל נמצא בפסקה 39, והוא קיים מסבב 1. יש בפסקאות החדשות גם התאמות לפי הבנק להסדרים בינלאומיים, אבל זו כותרת מתוכן העניינים ולא קישור לבאזל.",
+    "page_numbers": "בטקסט המוקרא אין מספרי עמודים. בפרק המקורות מופיעים רק עמודי הביקורות, שהיו שם כבר בסבב 1, ומספרי הטבלאות 10.2 עד 10.4, שאינם עמודים.",
+    "headings_only_marking": "כל פסקה שנשענת על כותרות מסומנת ('לפי תוכן העניינים', 'לפי הכותרות', 'אלה כותרות בלבד', 'גם כאן מדובר בכותרות, לא בתוצאות'). הן לא מייחסות לספר מסקנות.",
+    "meaning": "תיקוני q1 ו-q2 לא שינו אף טענה בגוף הטקסט."
+  },
+  "open_items": {
+    "accuracy": "verify2-01 (minor, חדש).",
+    "structure": "structure-02 עד structure-04 (minor) לא בוצעו לפי תשובת אסף. בהרחבה נוספה גם חפיפה קלה בין פסקאות 9 ו-10, שתיהן על פרק 2. structure-01 (major) נסגר: 3,393 מילים.",
+    "language": "language-07 ו-language-09 נדחו, והן style. עדיין פתוחה המשימה להוסיף למילון את דְּיוֹן, אמברכטס, דארל דאפי וקנת סינגלטון. זה מחוץ לתחום העורך.",
+    "audio": "audio-03 (minor) נדחה. audio-02 (major) נסגר בניקוד.",
+    "critical": "אין ממצא critical פתוח באף ממד."
+  },
+  "weighted_average": 4.5,
+  "summary": "בדקתי מול המקורות את כל 15 הפסקאות החדשות, את ניקוד 'דְּיוֹן' ואת שינויי ה-front matter המאושרים. הם תקינים, עם חריגה אחת: בפסקה 8 כתוב שאמברכטס מפנה 'לספרים אחרים', אבל הוא מפנה לספר אחד. זו טעות minor שתוקנת בשינוי של מילה אחת. qa-lint נקי, אין ממצא critical וכל השערים עוברים."
+}

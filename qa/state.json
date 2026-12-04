@@ -242,18 +242,18 @@
       "state": "pending"
     },
     "credit-risk-pricing-measurement-management": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-04",
       "run": "pilot-01",
       "scores": {
         "accuracy": 5,
-        "fidelity": 4,
-        "coverage": 4,
-        "structure": 3,
-        "language": 4,
-        "audio": 3
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 5,
+        "audio": 4
       },
-      "weighted": 4.1
+      "weighted": 4.8
     },
     "crossing-the-chasm": {
       "state": "pending"
