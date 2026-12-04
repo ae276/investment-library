@@ -1,0 +1,55 @@
+---
+import Base from '../../layouts/Base.astro';
+import TopBar from '../../components/TopBar.astro';
+import BookCard from '../../components/BookCard.astro';
+import Icon from '../../components/Icon.astro';
+import { allBooks, allCategories, bookUrl, url, type Category } from '../../lib/books';
+
+export async function getStaticPaths() {
+  const cats = await allCategories();
+  return cats.map((c) => ({ params: { id: c.id }, props: { cat: c } }));
+}
+const { cat } = Astro.props as { cat: Category };
+const [books, cats] = await Promise.all([allBooks(), allCategories()]);
+const inCat = books.filter((b) => b.data.category.id === cat.id);
+const recorded = inCat.filter((b) => b.data.status === 'recorded');
+const planned = inCat.filter((b) => b.data.status === 'planned');
+---
+<Base title={cat.data.name} description={`${recorded.length} סיכומים מוקלטים בעברית בנושא ${cat.data.name}.`}>
+  <div class="wrap">
+    <TopBar back={{ href: url(), label: 'לספרייה' }} />
+    <h1 class="page-title">{cat.data.name}</h1>
+    {cat.data.description && <p class="page-lead">{cat.data.description}</p>}
+    {recorded.length > 0 && (
+      <section data-filterable>
+        <div class="toolbar">
+          <span class="count">{recorded.length} ספרים מוקלטים</span>
+          <button type="button" class="chip-btn" data-hide-done aria-pressed="false">הסתירו מה ששמעתי</button>
+        </div>
+        <div class="grid">{recorded.map((b) => <BookCard book={b} cats={cats} />)}</div>
+      </section>
+    )}
+    {planned.length > 0 && (
+      <section class="shelf">
+        <div class="shelf-head"><h2>בהפקה</h2><span class="count">{planned.length}</span></div>
+        <div class="rows">
+          {planned.map((b) => (
+            <a href={bookUrl(b)}>
+              <span class="title"><b>{b.data.title_he}</b><span>{b.data.author_he}</span></span>
+              <small><Icon name="chev-left" size={12} /></small>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+  <script>
+    document.addEventListener('click', (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLButtonElement>('[data-hide-done]');
+      if (!b) return;
+      const on = b.getAttribute('aria-pressed') !== 'true';
+      b.setAttribute('aria-pressed', String(on));
+      b.closest('[data-filterable]')?.classList.toggle('hide-done', on);
+    });
+  </script>
+</Base>

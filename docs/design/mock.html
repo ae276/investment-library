@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=390, initial-scale=1">
+<link rel="stylesheet" href="node_modules/@fontsource/heebo/400.css">
+<link rel="stylesheet" href="node_modules/@fontsource/heebo/500.css">
+<link rel="stylesheet" href="node_modules/@fontsource/heebo/700.css">
+<link rel="stylesheet" href="node_modules/@fontsource/frank-ruhl-libre/400.css">
+<link rel="stylesheet" href="node_modules/@fontsource/frank-ruhl-libre/500.css">
+<link rel="stylesheet" href="node_modules/@fontsource/frank-ruhl-libre/700.css">
+<style>
+:root {
+  --bg: #FAF8F4; --surface: #FFFFFF; --ink: #16181D; --ink-2: #4A4F5A;
+  --line: #E4DFD6; --accent: #8A5A2B; --accent-soft: #F1E8DB; --on-accent: #FFFFFF;
+  --done: #2E6B3A;
+}
+html[data-theme="dark"] {
+  --bg: #0E1116; --surface: #161B22; --ink: #E8E4DC; --ink-2: #A0A6B0;
+  --line: #262C36; --accent: #D2A160; --accent-soft: #2A2218; --on-accent: #16181D;
+  --done: #7FBF8A;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 390px; background: var(--bg); color: var(--ink); }
+body { font-family: 'Heebo', sans-serif; font-size: 15px; line-height: 1.5; padding-bottom: 96px; }
+.serif { font-family: 'Frank Ruhl Libre', serif; }
+svg { display: block; }
+.screen { display: none; }
+html[data-screen="home"] #home, html[data-screen="book"] #book { display: block; }
+
+/* top bar */
+.bar { display: flex; align-items: center; justify-content: space-between; padding: 18px 20px 10px; }
+.brand { font-family: 'Frank Ruhl Libre', serif; font-weight: 700; font-size: 21px; letter-spacing: -.2px; }
+.icon-btn { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); display: flex; align-items: center; justify-content: center; color: var(--ink-2); }
+.back { display: flex; align-items: center; gap: 6px; color: var(--ink-2); font-size: 14px; font-weight: 500; }
+.search { margin: 6px 20px 4px; height: 44px; border: 1px solid var(--line); background: var(--surface); border-radius: 12px; display: flex; align-items: center; gap: 10px; padding: 0 14px; color: var(--ink-2); font-size: 14.5px; }
+
+/* shelves */
+.shelf { margin-top: 26px; }
+.shelf-head { display: flex; align-items: baseline; justify-content: space-between; padding: 0 20px; margin-bottom: 12px; }
+.shelf-head h2 { font-family: 'Frank Ruhl Libre', serif; font-size: 19px; font-weight: 700; }
+.shelf-head a { font-size: 13px; color: var(--accent); font-weight: 500; }
+
+/* continue listening */
+.resume { margin: 0 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px; display: flex; gap: 14px; align-items: center; }
+.resume .meta { flex: 1; min-width: 0; }
+.resume h3 { font-family: 'Frank Ruhl Libre', serif; font-size: 18px; font-weight: 700; line-height: 1.25; }
+.resume .by { color: var(--ink-2); font-size: 13px; margin-top: 2px; }
+.track { height: 4px; background: var(--line); border-radius: 2px; margin-top: 12px; overflow: hidden; }
+.track i { display: block; height: 100%; background: var(--accent); border-radius: 2px; }
+.resume .left { font-size: 12px; color: var(--ink-2); margin-top: 6px; }
+.play-lg { width: 46px; height: 46px; border-radius: 50%; background: var(--accent); color: var(--on-accent); display: flex; align-items: center; justify-content: center; flex: 0 0 auto; }
+
+/* covers: typographic placeholders */
+.cover { border-radius: 6px; color: #F4EEE4; display: flex; flex-direction: column; justify-content: space-between; padding: 9px 8px; position: relative; overflow: hidden; box-shadow: 0 1px 2px rgba(0,0,0,.18); }
+.cover::before { content: ""; position: absolute; inset-block: 0; inset-inline-start: 5px; width: 1px; background: rgba(255,255,255,.22); }
+.cover b { font-family: 'Frank Ruhl Libre', serif; font-weight: 700; font-size: 13px; line-height: 1.2; padding-inline-start: 6px; }
+.cover span { font-size: 8.5px; letter-spacing: .4px; opacity: .8; padding-inline-start: 6px; direction: ltr; text-align: right; }
+.c1 { background: #3B4A3F; } .c2 { background: #5A3A2A; } .c3 { background: #2D3B52; } .c4 { background: #6B5B3E; } .c5 { background: #4A3550; }
+.cover.sm { width: 62px; height: 92px; flex: 0 0 auto; }
+.cover.sm b { font-size: 10.5px; }
+
+/* slim cards row */
+.row { display: flex; gap: 14px; padding: 0 20px; overflow: hidden; }
+.card { width: 118px; flex: 0 0 auto; }
+.card .cover { width: 118px; height: 174px; }
+.card h3 { font-family: 'Frank Ruhl Libre', serif; font-size: 15px; font-weight: 700; line-height: 1.25; margin-top: 9px; }
+.card .by { font-size: 12px; color: var(--ink-2); margin-top: 1px; }
+.card .foot { display: flex; align-items: center; justify-content: space-between; margin-top: 7px; }
+.card .dur { font-size: 12px; color: var(--ink-2); }
+.play-sm { width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid var(--accent); color: var(--accent); display: flex; align-items: center; justify-content: center; }
+.badge-done { position: absolute; top: 7px; inset-inline-end: 7px; width: 20px; height: 20px; border-radius: 50%; background: var(--surface); color: var(--done); display: flex; align-items: center; justify-content: center; }
+
+/* paths */
+.paths { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 0 20px; }
+.path { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+.path .n { font-size: 11.5px; color: var(--accent); font-weight: 700; letter-spacing: .3px; }
+.path h3 { font-family: 'Frank Ruhl Libre', serif; font-size: 16.5px; font-weight: 700; line-height: 1.25; margin-top: 4px; }
+.path p { font-size: 12.5px; color: var(--ink-2); margin-top: 6px; }
+
+/* categories */
+.cats { margin: 0 20px; border-top: 1px solid var(--line); }
+.cat { display: flex; align-items: center; justify-content: space-between; padding: 13px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.cat small { color: var(--ink-2); font-size: 12.5px; display: flex; align-items: center; gap: 8px; }
+
+/* tabs */
+.tabs { display: flex; gap: 22px; padding: 0 20px; margin-top: 18px; border-bottom: 1px solid var(--line); font-size: 14.5px; color: var(--ink-2); }
+.tabs div { padding-bottom: 10px; }
+.tabs .on { color: var(--ink); font-weight: 700; border-bottom: 2px solid var(--accent); margin-bottom: -1px; }
+
+/* sticky player */
+.player { position: fixed; bottom: 0; left: 0; right: 0; background: var(--surface); border-top: 1px solid var(--line); padding: 0 16px 14px; box-shadow: 0 -6px 20px rgba(0,0,0,.06); }
+.player .track { margin: 0 -16px 12px; border-radius: 0; height: 3px; }
+.player .in { display: flex; align-items: center; gap: 12px; }
+.player .cover { width: 40px; height: 54px; padding: 0; flex: 0 0 auto; }
+.player .t { flex: 1; min-width: 0; }
+.player .t b { display: block; font-family: 'Frank Ruhl Libre', serif; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.player .t span { font-size: 12px; color: var(--ink-2); }
+.ctrl { display: flex; align-items: center; gap: 8px; direction: ltr; }
+.skip { width: 34px; height: 34px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11.5px; font-weight: 700; color: var(--ink-2); border: 1px solid var(--line); }
+.pp { width: 42px; height: 42px; border-radius: 50%; background: var(--ink); color: var(--bg); display: flex; align-items: center; justify-content: center; }
+.speed { font-size: 12px; font-weight: 700; color: var(--accent); border: 1px solid var(--line); border-radius: 999px; padding: 4px 9px; direction: ltr; }
+
+/* book page */
+.readbar { position: fixed; top: 0; left: 0; right: 0; height: 3px; background: var(--line); z-index: 5; }
+.readbar i { display: block; height: 100%; width: 18%; background: var(--accent); margin-inline-start: 0; }
+.book-head { padding: 14px 24px 0; }
+.kicker { font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: .4px; }
+.book-head h1 { font-family: 'Frank Ruhl Libre', serif; font-size: 36px; font-weight: 700; line-height: 1.12; margin-top: 8px; letter-spacing: -.4px; }
+.orig { font-family: 'Frank Ruhl Libre', serif; font-size: 16px; color: var(--ink-2); margin-top: 6px; direction: ltr; text-align: right; font-style: normal; }
+.author { font-size: 15px; margin-top: 10px; font-weight: 500; }
+.metarow { display: flex; gap: 0; margin-top: 16px; border-block: 1px solid var(--line); padding: 11px 0; }
+.metarow div { flex: 1; text-align: center; border-inline-start: 1px solid var(--line); }
+.metarow div:first-child { border: 0; }
+.metarow b { display: block; font-size: 15px; font-weight: 700; }
+.metarow span { font-size: 11.5px; color: var(--ink-2); }
+.actions { display: flex; gap: 10px; margin-top: 16px; }
+.btn { height: 46px; border-radius: 12px; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 15px; font-weight: 700; }
+.btn.primary { flex: 1; background: var(--accent); color: var(--on-accent); }
+.btn.ghost { padding: 0 16px; border: 1px solid var(--line); background: var(--surface); color: var(--ink-2); font-weight: 500; }
+.take { margin: 22px 24px 0; background: var(--accent-soft); border-radius: 14px; padding: 16px 18px; }
+.take h2 { font-size: 12.5px; font-weight: 700; color: var(--accent); letter-spacing: .4px; margin-bottom: 8px; }
+.take li { font-family: 'Frank Ruhl Libre', serif; font-size: 16.5px; line-height: 1.5; list-style: none; padding-inline-start: 16px; position: relative; margin-top: 6px; }
+.take li::before { content: ""; position: absolute; inset-inline-start: 0; top: 11px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.toc { margin: 22px 24px 0; }
+.toc h2 { font-size: 12.5px; font-weight: 700; color: var(--ink-2); letter-spacing: .4px; margin-bottom: 4px; }
+.toc .ch { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+.toc .ch.now { color: var(--accent); font-weight: 700; }
+.toc .ch time { font-size: 12.5px; color: var(--ink-2); direction: ltr; font-variant-numeric: tabular-nums; font-weight: 400; }
+.prose { padding: 26px 24px 0; }
+.prose h2 { font-family: 'Frank Ruhl Libre', serif; font-size: 23px; font-weight: 700; line-height: 1.25; margin-bottom: 10px; }
+.prose p { font-family: 'Frank Ruhl Libre', serif; font-size: 19px; line-height: 1.7; margin-bottom: 16px; text-align: start; }
+.note { font-family: 'Heebo', sans-serif; font-size: 11px; color: var(--ink-2); text-align: center; padding: 14px 20px 0; }
+</style>
+</head>
+<body>
+
+<!-- ===================== HOME ===================== -->
+<div class="screen" id="home">
+  <div class="bar">
+    <div class="brand">ספריית ההשקעות</div>
+    <div class="icon-btn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></div>
+  </div>
+  <div class="search">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    חיפוש ספר, מחבר או נושא
+  </div>
+  <div class="tabs"><div class="on">זמינים להאזנה · 122</div><div>בהפקה · 419</div></div>
+
+  <div class="shelf">
+    <div class="shelf-head"><h2>המשך האזנה</h2></div>
+    <div class="resume">
+      <div class="cover sm c1"><b>המשקיע הנבון</b><span>GRAHAM</span></div>
+      <div class="meta">
+        <h3>המשקיע הנבון</h3>
+        <div class="by">בנג'מין גרהם · פרק 8: מר מרקט</div>
+        <div class="track"><i style="width:40%"></i></div>
+        <div class="left">נותרו 21 דק׳</div>
+      </div>
+      <div class="play-lg"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>
+    </div>
+  </div>
+
+  <div class="shelf">
+    <div class="shelf-head"><h2>נוספו השבוע</h2><a>הכל</a></div>
+    <div class="row">
+      <div class="card">
+        <div class="cover c3"><b>אדוני הכסף הקל</b><span>LEONARD</span></div>
+        <h3>אדוני הכסף הקל</h3><div class="by">כריסטופר לאונרד</div>
+        <div class="foot"><span class="dur">33 דק׳</span><div class="play-sm"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div></div>
+      </div>
+      <div class="card">
+        <div class="cover c2"><b>האלכימאים</b><span>IRWIN</span><div class="badge-done"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div></div>
+        <h3>האלכימאים</h3><div class="by">ניל ארווין</div>
+        <div class="foot"><span class="dur">36 דק׳</span><div class="play-sm"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div></div>
+      </div>
+      <div class="card">
+        <div class="cover c4"><b>האומץ לפעול</b><span>BERNANKE</span></div>
+        <h3>האומץ לפעול</h3><div class="by">בן ברננקי</div>
+        <div class="foot"><span class="dur">38 דק׳</span><div class="play-sm"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div></div>
+      </div>
+      <div class="card">
+        <div class="cover c5"><b>קץ האלכימיה</b><span>KING</span></div>
+        <h3>קץ האלכימיה</h3><div class="by">מרווין קינג</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="shelf">
+    <div class="shelf-head"><h2>התחילו כאן</h2><a>כל המסלולים</a></div>
+    <div class="paths">
+      <div class="path"><div class="n">מסלול · 6 ספרים</div><h3>יסודות השקעות ערך</h3><p>מגרהם ועד מרקס, לפי הסדר</p></div>
+      <div class="path"><div class="n">מסלול · 7 ספרים</div><h3>ניתוח אשראי מאפס</h3><p>אג"ח, דירוג וחוב במצוקה</p></div>
+    </div>
+  </div>
+
+  <div class="shelf">
+    <div class="shelf-head"><h2>קטגוריות</h2></div>
+    <div class="cats">
+      <div class="cat">השקעות ערך וניתוח פונדמנטלי <small>33 ספרים <svg width="8" height="12" viewBox="0 0 8 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 1L1.5 6l5 5"/></svg></small></div>
+      <div class="cat">השקעות פסיביות והקצאת נכסים <small>29 ספרים <svg width="8" height="12" viewBox="0 0 8 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 1L1.5 6l5 5"/></svg></small></div>
+      <div class="cat">הערכת שווי וחשבונאות <small>23 ספרים <svg width="8" height="12" viewBox="0 0 8 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 1L1.5 6l5 5"/></svg></small></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== BOOK ===================== -->
+<div class="screen" id="book">
+  <div class="readbar"><i></i></div>
+  <div class="bar">
+    <div class="back"><svg width="8" height="12" viewBox="0 0 8 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1l5 5-5 5"/></svg> לספרייה</div>
+    <div class="icon-btn"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></div>
+  </div>
+  <div class="book-head">
+    <div class="kicker">השקעות ערך וניתוח פונדמנטלי</div>
+    <h1>המשקיע הנבון</h1>
+    <div class="orig" lang="en">The Intelligent Investor</div>
+    <div class="author">בנג'מין גרהם · 1949</div>
+    <div class="metarow">
+      <div><b>35 דק׳</b><span>האזנה</span></div>
+      <div><b>22 דק׳</b><span>קריאה</span></div>
+      <div><b>מבוא</b><span>רמה</span></div>
+    </div>
+    <div class="actions">
+      <div class="btn primary"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>המשך האזנה</div>
+      <div class="btn ghost"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>האזנתי</div>
+    </div>
+  </div>
+
+  <div class="take">
+    <h2>תובנות מרכזיות</h2>
+    <ul>
+      <li>השקעה נשענת על ניתוח, על ביטחון לקרן ועל תשואה סבירה. כל השאר הוא ספקולציה.</li>
+      <li>השוק הוא שותף הפכפך שמציע מחיר כל יום. אפשר להתעלם ממנו.</li>
+      <li>מרווח ביטחון: קונים רק כשהמחיר נמוך בבירור מהשווי.</li>
+    </ul>
+  </div>
+
+  <div class="toc">
+    <h2>פרקים</h2>
+    <div class="ch">השקעה מול ספקולציה <time>02:10</time></div>
+    <div class="ch now">מר מרקט ותנודות השוק <time>14:35</time></div>
+    <div class="ch">מרווח הביטחון <time>27:50</time></div>
+  </div>
+
+  <div class="prose">
+    <h2>מר מרקט ותנודות השוק</h2>
+    <p>גרהם מציע לדמיין שותף עסקי בשם מר מרקט. כל בוקר הוא מגיע עם הצעת מחיר לחלק שלכם בעסק. יש ימים שהוא נלהב ומציע סכום מופרז, ויש ימים שהוא מיואש ומוכן למכור כמעט בחינם.</p>
+    <p>הנקודה היא שאין חובה לענות לו. המחיר שהוא מציע הוא מידע, ולא הוראה.</p>
+  </div>
+</div>
+
+<!-- ===================== PLAYER ===================== -->
+<div class="player">
+  <div class="track"><i style="width:40%"></i></div>
+  <div class="in">
+    <div class="cover c1"></div>
+    <div class="t"><b>המשקיע הנבון</b><span>14:35 · נותרו 21 דק׳</span></div>
+    <div class="speed">1.25×</div>
+    <div class="ctrl">
+      <div class="skip">15</div>
+      <div class="pp"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg></div>
+      <div class="skip">30</div>
+    </div>
+  </div>
+</div>
+
+<script>
+const p = new URLSearchParams(location.search);
+document.documentElement.dataset.screen = p.get('s') || 'home';
+document.documentElement.dataset.theme = p.get('t') || 'light';
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+# Learning paths shown under "התחילו כאן" on the home page.
+# Draft paths — edit freely. books: ordered list of book slugs (file names in content/books).
+- id: value-investing-foundations
+  name: יסודות השקעות הערך
+  description: מגרהם ועד מרקס, לפי הסדר
+  books:
+    - the-intelligent-investor
+    - common-stocks-and-uncommon-profits
+    - one-up-on-wall-street
+    - the-little-book-that-builds-wealth
+    - margin-of-safety
+    - the-most-important-thing
+- id: credit-from-scratch
+  name: אשראי וחוב, מהבסיס
+  description: ריבית, אג"ח, מימון ממונף וסיכון אשראי
+  books:
+    - inside-the-yield-book
+    - a-history-of-interest-rates
+    - a-pragmatists-guide-to-leveraged-finance
+    - high-yield-debt
+    - leveraged-finance
+    - credit-risk-modeling
+    - credit-risk-pricing-measurement-management
+- id: crisis-2008
+  name: להבין את 2008
+  description: מהבועה, דרך הקריסה ועד החילוץ
+  books:
+    - fools-gold
+    - the-big-short-michael-lewis
+    - all-the-devils-are-here-bethany-mclean-joe-nocera
+    - too-big-to-fail-andrew-ross-sorkin
+    - firefighting-bernanke-geithner-paulson
+    - crashed-adam-tooze
+- id: investor-psychology
+  name: הראש של המשקיע
+  description: הטיות, החלטות ואי־ודאות
+  books:
+    - thinking-fast-and-slow
+    - misbehaving
+    - the-psychology-of-money
+    - thinking-in-bets
+    - fooled-by-randomness-nassim-taleb
+    - against-the-gods-peter-bernstein

@@ -1,0 +1,14 @@
+---
+import { SITE } from '../../site.config.mjs';
+import { url } from '../lib/books';
+import Icon from './Icon.astro';
+import ThemeToggle from './ThemeToggle.astro';
+interface Props { back?: { href: string; label: string } }
+const { back } = Astro.props;
+---
+<div class="bar">
+  {back
+    ? <a class="back" href={back.href}><Icon name="chev-right" size={12} /> {back.label}</a>
+    : <a class="brand" href={url()}>{SITE.name}</a>}
+  <ThemeToggle />
+</div>
