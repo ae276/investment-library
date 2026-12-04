@@ -3,7 +3,7 @@ id: 395
 title: The Outsiders
 title_he: המנהלים החריגים
 author: William N. Thorndike Jr.
-author_he: ויליאם ת'ורנדייק
+author_he: ויליאם תורנדייק
 year: 2012
 category: strategy
 status: recorded

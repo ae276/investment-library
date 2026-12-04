@@ -3,7 +3,7 @@ id: 504
 title: The Partnership
 title_he: השותפות
 author: Charles D. Ellis
-author_he: צ'ארלס אליס
+author_he: צ'רלס אליס
 year: 2008
 category: biographies
 status: recorded

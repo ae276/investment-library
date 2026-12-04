@@ -3,7 +3,7 @@ id: 389
 title: Co-opetition
 title_he: תחרות שיתופית
 author: Brandenburger & Nalebuff
-author_he: אדם ברנדנבורגר ובארי נייילבוף
+author_he: אדם ברנדנבורגר ובארי ניילבאף
 year: 1996
 category: strategy
 status: recorded

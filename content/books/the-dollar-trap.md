@@ -3,7 +3,7 @@ id: 217
 title: The Dollar Trap
 title_he: מלכודת הדולר
 author: Eswar Prasad
-author_he: אסוואר פראסאד
+author_he: אסוואר פרסאד
 subtitle: 2014, original edition
 year: 2014
 category: macro-central-banks

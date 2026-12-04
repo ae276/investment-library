@@ -3,7 +3,7 @@ id: 487
 title: A Man for All Markets
 title_he: אדם לכל השווקים
 author: Edward O. Thorp
-author_he: אדוארד ת'ורפ
+author_he: אדוארד תורפ
 year: 2017
 category: biographies
 status: recorded

@@ -3,7 +3,7 @@ id: 36
 title: The Most Important Thing
 title_he: הדבר החשוב ביותר
 author: Howard Marks
-author_he: הווארד מרקס
+author_he: הווארד מארקס
 year: 2011
 category: value-investing
 status: recorded

@@ -3,7 +3,7 @@ id: 411
 title: The Power Law
 title_he: חוק החזקה
 author: Sebastian Mallaby
-author_he: סבסטיאן מלבי
+author_he: סבסטיאן מלאבי
 year: 2022
 category: venture-private-equity
 status: recorded

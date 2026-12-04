@@ -3,7 +3,7 @@ id: 105
 title: The Elements of Investing
 title_he: יסודות ההשקעה
 author: Malkiel & Ellis
-author_he: ברטון מלקיאל וצ'ארלס אליס
+author_he: ברטון מלקיאל וצ'רלס אליס
 year: 2009
 category: passive-allocation
 status: recorded

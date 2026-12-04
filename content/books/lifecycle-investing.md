@@ -3,7 +3,7 @@ id: 523
 title: Lifecycle Investing
 title_he: השקעה לאורך מחזור החיים
 author: Ian Ayres & Barry Nalebuff
-author_he: איאן איירס ובארי נייילבוף
+author_he: איאן איירס ובארי ניילבאף
 year: 2010
 category: personal-wealth
 status: recorded

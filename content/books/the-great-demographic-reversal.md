@@ -3,7 +3,7 @@ id: 221
 title: The Great Demographic Reversal
 title_he: ההיפוך הדמוגרפי הגדול
 author: Goodhart & Pradhan
-author_he: צ'ארלס גודהארט ומנוג' פראדהאן
+author_he: צ'רלס גודהארט ומנוג' פראדהאן
 subtitle: 2020, first edition
 year: 2020
 category: macro-central-banks

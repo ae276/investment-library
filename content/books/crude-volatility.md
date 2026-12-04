@@ -3,7 +3,7 @@ id: 469
 title: Crude Volatility
 title_he: תנודתיות גולמית
 author: Robert McNally
-author_he: רוברט מקנלי
+author_he: רוברט מקנאלי
 year: 2017
 category: commodities-alternatives
 status: recorded

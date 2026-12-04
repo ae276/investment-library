@@ -3,7 +3,7 @@ id: 282
 title: Other People's Money
 title_he: הכסף של אנשים אחרים
 author: Charles Bagli
-author_he: צ'ארלס באגלי
+author_he: צ'רלס באגלי
 year: 2013
 category: real-estate
 status: planned

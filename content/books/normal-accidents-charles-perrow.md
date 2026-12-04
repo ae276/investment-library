@@ -3,7 +3,7 @@ id: 314
 title: Normal Accidents
 title_he: תאונות נורמליות
 author: Charles Perrow
-author_he: צ'ארלס פרו
+author_he: צ'רלס פרו
 year: 1984
 category: risk
 status: recorded

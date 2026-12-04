@@ -3,7 +3,7 @@ id: 233
 title: Money Changes Everything
 title_he: הכסף משנה הכול
 author: William Goetzmann
-author_he: ויליאם גץ־מן
+author_he: ויליאם גצמן
 year: 2016
 category: financial-history
 status: recorded

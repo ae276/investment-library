@@ -3,7 +3,7 @@ id: 227
 title: The World in Depression 1929–1939
 title_he: העולם בשפל 1929–1939
 author: Charles Kindleberger
-author_he: צ'ארלס קינדלברגר
+author_he: צ'רלס קינדלברגר
 year: 1973
 category: financial-history
 status: recorded

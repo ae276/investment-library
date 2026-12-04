@@ -3,7 +3,7 @@ id: 35
 title: Margin of Safety
 title_he: מרווח ביטחון
 author: Seth Klarman
-author_he: סת' קלרמן
+author_he: סת' קלארמן
 year: 1991
 category: value-investing
 status: recorded
