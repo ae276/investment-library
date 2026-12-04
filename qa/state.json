@@ -1,0 +1,1271 @@
+{
+  "version": 1,
+  "batchSize": 5,
+  "pilot": [
+    "credit-risk-pricing-measurement-management",
+    "tower-of-basel",
+    "the-bankers-new-clothes",
+    "the-intelligent-investor",
+    "lombard-street",
+    "the-great-crash-1929",
+    "margin-of-safety",
+    "the-education-of-a-value-investor",
+    "bad-blood",
+    "money-men",
+    "capital-allocators",
+    "a-random-walk-down-wall-street"
+  ],
+  "books": {
+    "100-baggers": {
+      "state": "pending"
+    },
+    "100-to-1-in-the-stock-market": {
+      "state": "pending"
+    },
+    "1929-andrew-ross-sorkin": {
+      "state": "pending"
+    },
+    "21st-century-monetary-policy": {
+      "state": "pending"
+    },
+    "7-powers": {
+      "state": "pending"
+    },
+    "a-colossal-failure-of-common-sense-lawrence-mcdonald": {
+      "state": "pending"
+    },
+    "a-demon-of-our-own-design-richard-bookstaber": {
+      "state": "pending"
+    },
+    "a-first-class-catastrophe": {
+      "state": "pending"
+    },
+    "a-history-of-interest-rates": {
+      "state": "pending"
+    },
+    "a-man-for-all-markets": {
+      "state": "pending"
+    },
+    "a-monetary-history-of-the-united-states": {
+      "state": "pending"
+    },
+    "a-pragmatists-guide-to-leveraged-finance": {
+      "state": "pending"
+    },
+    "a-random-walk-down-wall-street": {
+      "state": "pending"
+    },
+    "a-short-history-of-financial-euphoria": {
+      "state": "pending"
+    },
+    "accounting-for-value": {
+      "state": "pending"
+    },
+    "adaptive-markets": {
+      "state": "pending"
+    },
+    "advances-in-financial-machine-learning": {
+      "state": "pending"
+    },
+    "against-the-gods-peter-bernstein": {
+      "state": "pending"
+    },
+    "algorithmic-trading": {
+      "state": "pending"
+    },
+    "all-about-asset-allocation": {
+      "state": "pending"
+    },
+    "all-the-devils-are-here-bethany-mclean-joe-nocera": {
+      "state": "pending"
+    },
+    "am-i-being-too-subtle-sam-zell": {
+      "state": "pending"
+    },
+    "angel": {
+      "state": "pending"
+    },
+    "animal-spirits": {
+      "state": "pending"
+    },
+    "antifragile-nassim-taleb": {
+      "state": "pending"
+    },
+    "applied-corporate-finance": {
+      "state": "pending"
+    },
+    "asset-allocation-balancing-financial-risk": {
+      "state": "pending"
+    },
+    "asset-management": {
+      "state": "pending"
+    },
+    "bad-blood": {
+      "state": "pending"
+    },
+    "barbarians-at-the-gate": {
+      "state": "pending"
+    },
+    "bean-counters": {
+      "state": "pending"
+    },
+    "beating-the-street": {
+      "state": "pending"
+    },
+    "behavioural-investing": {
+      "state": "pending"
+    },
+    "bernard-baruch": {
+      "state": "pending"
+    },
+    "best-practices-for-equity-research-analysts": {
+      "state": "pending"
+    },
+    "between-debt-and-the-devil": {
+      "state": "pending"
+    },
+    "beyond-diversification": {
+      "state": "pending"
+    },
+    "beyond-greed-and-fear": {
+      "state": "pending"
+    },
+    "big-debt-crises": {
+      "state": "pending"
+    },
+    "big-mistakes": {
+      "state": "pending"
+    },
+    "billion-dollar-lessons": {
+      "state": "pending"
+    },
+    "billion-dollar-whale": {
+      "state": "pending"
+    },
+    "black-edge": {
+      "state": "pending"
+    },
+    "bogleheads-guide-to-investing": {
+      "state": "pending"
+    },
+    "boom-and-bust": {
+      "state": "pending"
+    },
+    "boomerang-michael-lewis": {
+      "state": "pending"
+    },
+    "buffett-the-making-of-an-american-capitalist": {
+      "state": "pending"
+    },
+    "bull-maggie-mahar": {
+      "state": "pending"
+    },
+    "business-adventures": {
+      "state": "pending"
+    },
+    "capital-account": {
+      "state": "pending"
+    },
+    "capital-allocators": {
+      "state": "pending"
+    },
+    "capital-ideas": {
+      "state": "pending"
+    },
+    "capital-ideas-evolving": {
+      "state": "pending"
+    },
+    "capital-in-the-twenty-first-century": {
+      "state": "pending"
+    },
+    "capital-returns": {
+      "state": "pending"
+    },
+    "central-banking-101": {
+      "state": "pending"
+    },
+    "changing-world-order": {
+      "state": "pending"
+    },
+    "charlie-munger-the-complete-investor": {
+      "state": "pending"
+    },
+    "chip-war": {
+      "state": "pending"
+    },
+    "co-opetition": {
+      "state": "pending"
+    },
+    "common-sense-on-mutual-funds": {
+      "state": "pending"
+    },
+    "common-stocks-and-common-sense": {
+      "state": "pending"
+    },
+    "common-stocks-and-uncommon-profits": {
+      "state": "pending"
+    },
+    "competition-demystified": {
+      "state": "pending"
+    },
+    "competitive-advantage": {
+      "state": "pending"
+    },
+    "competitive-strategy": {
+      "state": "pending"
+    },
+    "concentrated-investing": {
+      "state": "pending"
+    },
+    "confidence-game-christine-richard": {
+      "state": "pending"
+    },
+    "conspiracy-of-fools": {
+      "state": "pending"
+    },
+    "contrarian-investment-strategies": {
+      "state": "pending"
+    },
+    "crashed-adam-tooze": {
+      "state": "pending"
+    },
+    "creating-shareholder-value": {
+      "state": "pending"
+    },
+    "creative-capital": {
+      "state": "pending"
+    },
+    "creative-cash-flow-reporting": {
+      "state": "pending"
+    },
+    "credit-risk-modeling": {
+      "state": "pending"
+    },
+    "credit-risk-pricing-measurement-management": {
+      "state": "pending"
+    },
+    "crossing-the-chasm": {
+      "state": "pending"
+    },
+    "crude-volatility": {
+      "state": "pending"
+    },
+    "damn-right": {
+      "state": "pending"
+    },
+    "dark-pools-scott-patterson": {
+      "state": "pending"
+    },
+    "dark-side-of-valuation": {
+      "state": "pending"
+    },
+    "davis-dynasty": {
+      "state": "pending"
+    },
+    "dead-companies-walking-scott-fearon": {
+      "state": "pending"
+    },
+    "dear-chairman": {
+      "state": "pending"
+    },
+    "decisive": {
+      "state": "pending"
+    },
+    "deep-value": {
+      "state": "pending"
+    },
+    "den-of-thieves": {
+      "state": "pending"
+    },
+    "devil-take-the-hindmost": {
+      "state": "pending"
+    },
+    "die-with-zero": {
+      "state": "pending"
+    },
+    "digital-gold": {
+      "state": "pending"
+    },
+    "dot-con-john-cassidy": {
+      "state": "pending"
+    },
+    "dual-momentum-investing": {
+      "state": "pending"
+    },
+    "early-retirement-extreme": {
+      "state": "pending"
+    },
+    "eboys": {
+      "state": "pending"
+    },
+    "efficiently-inefficient-lasse-pedersen": {
+      "state": "pending"
+    },
+    "elements-investing": {
+      "state": "pending"
+    },
+    "end-of-accounting": {
+      "state": "pending"
+    },
+    "enough-bogle": {
+      "state": "pending"
+    },
+    "equity-asset-valuation": {
+      "state": "pending"
+    },
+    "evidence-based-technical-analysis-david-aronson": {
+      "state": "pending"
+    },
+    "exorbitant-privilege": {
+      "state": "pending"
+    },
+    "expectations-investing": {
+      "state": "pending"
+    },
+    "expected-returns": {
+      "state": "pending"
+    },
+    "expert-political-judgment": {
+      "state": "pending"
+    },
+    "extraordinary-circumstances": {
+      "state": "pending"
+    },
+    "extraordinary-popular-delusions": {
+      "state": "pending"
+    },
+    "family-wealth": {
+      "state": "pending"
+    },
+    "fiasco-frank-partnoy": {
+      "state": "pending"
+    },
+    "financial-intelligence": {
+      "state": "pending"
+    },
+    "financial-modeling": {
+      "state": "pending"
+    },
+    "financial-numbers-game": {
+      "state": "pending"
+    },
+    "financial-shenanigans": {
+      "state": "pending"
+    },
+    "financial-statement-analysis": {
+      "state": "pending"
+    },
+    "financial-statement-analysis-security-valuation": {
+      "state": "pending"
+    },
+    "firefighting-bernanke-geithner-paulson": {
+      "state": "pending"
+    },
+    "flash-boys-michael-lewis": {
+      "state": "pending"
+    },
+    "flash-crash-liam-vaughan": {
+      "state": "pending"
+    },
+    "fooled-by-randomness-nassim-taleb": {
+      "state": "pending"
+    },
+    "fooling-some-of-the-people": {
+      "state": "pending"
+    },
+    "fools-gold": {
+      "state": "pending"
+    },
+    "fortunes-formula-william-poundstone": {
+      "state": "pending"
+    },
+    "four-pillars-of-investing": {
+      "state": "pending"
+    },
+    "fragile-by-design": {
+      "state": "pending"
+    },
+    "free-capital": {
+      "state": "pending"
+    },
+    "global-asset-allocation": {
+      "state": "pending"
+    },
+    "globalizing-capital": {
+      "state": "pending"
+    },
+    "going-infinite": {
+      "state": "pending"
+    },
+    "good-strategy-bad-strategy": {
+      "state": "pending"
+    },
+    "hall-of-mirrors": {
+      "state": "pending"
+    },
+    "happy-money": {
+      "state": "pending"
+    },
+    "hard-thing-about-hard-things": {
+      "state": "pending"
+    },
+    "hedge-fund-market-wizards-jack-schwager": {
+      "state": "pending"
+    },
+    "high-output-management": {
+      "state": "pending"
+    },
+    "high-yield-debt": {
+      "state": "pending"
+    },
+    "hot-commodities": {
+      "state": "pending"
+    },
+    "house-of-cards-william-cohan": {
+      "state": "pending"
+    },
+    "house-of-debt": {
+      "state": "pending"
+    },
+    "how-countries-go-broke": {
+      "state": "pending"
+    },
+    "how-i-invest-my-money": {
+      "state": "pending"
+    },
+    "how-much-is-enough": {
+      "state": "pending"
+    },
+    "how-not-to-be-wrong-jordan-ellenberg": {
+      "state": "pending"
+    },
+    "how-the-world-really-works": {
+      "state": "pending"
+    },
+    "how-to-make-money-in-stocks-william-oneil": {
+      "state": "pending"
+    },
+    "how-to-measure-anything-douglas-hubbard": {
+      "state": "pending"
+    },
+    "i-will-teach-you-to-be-rich": {
+      "state": "pending"
+    },
+    "inefficient-markets": {
+      "state": "pending"
+    },
+    "infectious-greed": {
+      "state": "pending"
+    },
+    "influence-new-and-expanded": {
+      "state": "pending"
+    },
+    "information-rules": {
+      "state": "pending"
+    },
+    "infrastructure-as-an-asset-class": {
+      "state": "pending"
+    },
+    "inside-the-black-box": {
+      "state": "pending"
+    },
+    "inside-the-house-of-money-steven-drobny": {
+      "state": "pending"
+    },
+    "inside-the-yield-book": {
+      "state": "pending"
+    },
+    "intelligent-asset-allocator": {
+      "state": "pending"
+    },
+    "interpretation-financial-statements": {
+      "state": "pending"
+    },
+    "investing-amid-low-expected-returns": {
+      "state": "pending"
+    },
+    "investing-for-growth": {
+      "state": "pending"
+    },
+    "investing-the-last-liberal-art": {
+      "state": "pending"
+    },
+    "investment-banking": {
+      "state": "pending"
+    },
+    "investment-valuation": {
+      "state": "pending"
+    },
+    "investors-manifesto": {
+      "state": "pending"
+    },
+    "irrational-exuberance": {
+      "state": "pending"
+    },
+    "israel-and-the-world-economy": {
+      "state": "pending"
+    },
+    "john-neff-on-investing": {
+      "state": "pending"
+    },
+    "just-keep-buying": {
+      "state": "pending"
+    },
+    "keeping-at-it": {
+      "state": "pending"
+    },
+    "king-of-capital": {
+      "state": "pending"
+    },
+    "last-man-standing": {
+      "state": "pending"
+    },
+    "lessons-from-the-titans": {
+      "state": "pending"
+    },
+    "leveraged-finance": {
+      "state": "pending"
+    },
+    "liars-poker-michael-lewis": {
+      "state": "pending"
+    },
+    "lifecycle-investing": {
+      "state": "pending"
+    },
+    "lombard-street": {
+      "state": "pending"
+    },
+    "lords-of-finance": {
+      "state": "pending"
+    },
+    "lying-for-money": {
+      "state": "pending"
+    },
+    "machine-learning-for-asset-managers": {
+      "state": "pending"
+    },
+    "margin-of-safety": {
+      "state": "pending"
+    },
+    "market-wizards-jack-schwager": {
+      "state": "pending"
+    },
+    "mastering-the-market-cycle": {
+      "state": "pending"
+    },
+    "material-world": {
+      "state": "pending"
+    },
+    "merchants-of-grain": {
+      "state": "pending"
+    },
+    "merger-masters-kate-welling-mario-gabelli": {
+      "state": "pending"
+    },
+    "misbehaving": {
+      "state": "pending"
+    },
+    "mistakes-were-made": {
+      "state": "pending"
+    },
+    "models-behaving-badly": {
+      "state": "pending"
+    },
+    "money-and-power": {
+      "state": "pending"
+    },
+    "money-changes-everything": {
+      "state": "pending"
+    },
+    "money-men": {
+      "state": "pending"
+    },
+    "money-of-the-mind": {
+      "state": "pending"
+    },
+    "money-the-true-story-of-a-made-up-thing": {
+      "state": "pending"
+    },
+    "more-money-than-god-sebastian-mallaby": {
+      "state": "pending"
+    },
+    "more-than-you-know": {
+      "state": "pending"
+    },
+    "my-life-as-a-quant": {
+      "state": "pending"
+    },
+    "narrative-and-numbers": {
+      "state": "pending"
+    },
+    "narrative-economics": {
+      "state": "pending"
+    },
+    "no-one-would-listen": {
+      "state": "pending"
+    },
+    "noise": {
+      "state": "pending"
+    },
+    "normal-accidents-charles-perrow": {
+      "state": "pending"
+    },
+    "nudge": {
+      "state": "pending"
+    },
+    "number-go-up": {
+      "state": "pending"
+    },
+    "octopus": {
+      "state": "pending"
+    },
+    "oil-101": {
+      "state": "pending"
+    },
+    "on-the-brink-henry-paulson": {
+      "state": "pending"
+    },
+    "once-in-golconda": {
+      "state": "pending"
+    },
+    "one-up-on-wall-street": {
+      "state": "pending"
+    },
+    "only-the-paranoid-survive": {
+      "state": "pending"
+    },
+    "order-without-design-alain-bertaud": {
+      "state": "pending"
+    },
+    "other-peoples-money": {
+      "state": "pending"
+    },
+    "our-dollar-your-problem": {
+      "state": "pending"
+    },
+    "paul-wilmott-introduces-quantitative-finance": {
+      "state": "pending"
+    },
+    "physics-of-wall-street": {
+      "state": "pending"
+    },
+    "pioneering-portfolio-management": {
+      "state": "pending"
+    },
+    "pit-bull-martin-schwartz": {
+      "state": "pending"
+    },
+    "pitch-the-perfect-investment": {
+      "state": "pending"
+    },
+    "platform-revolution": {
+      "state": "pending"
+    },
+    "playing-to-win": {
+      "state": "pending"
+    },
+    "plight-of-the-fortune-tellers-riccardo-rebonato": {
+      "state": "pending"
+    },
+    "ponzis-scheme": {
+      "state": "pending"
+    },
+    "poor-charlies-almanack": {
+      "state": "pending"
+    },
+    "positional-option-trading-euan-sinclair": {
+      "state": "pending"
+    },
+    "principles-life-and-work": {
+      "state": "pending"
+    },
+    "principles-of-corporate-finance": {
+      "state": "pending"
+    },
+    "private-equity-at-work": {
+      "state": "pending"
+    },
+    "quality-investing": {
+      "state": "pending"
+    },
+    "quality-of-earnings": {
+      "state": "pending"
+    },
+    "quantitative-momentum": {
+      "state": "pending"
+    },
+    "quantitative-value": {
+      "state": "pending"
+    },
+    "quit-annie-duke": {
+      "state": "pending"
+    },
+    "quit-like-a-millionaire": {
+      "state": "pending"
+    },
+    "radical-uncertainty": {
+      "state": "pending"
+    },
+    "red-blooded-risk-aaron-brown": {
+      "state": "pending"
+    },
+    "red-notice": {
+      "state": "pending"
+    },
+    "reminiscences-of-a-stock-operator-edwin-lefevre": {
+      "state": "pending"
+    },
+    "richer-wiser-happier": {
+      "state": "pending"
+    },
+    "risk-less-and-prosper": {
+      "state": "pending"
+    },
+    "risk-savvy-gerd-gigerenzer": {
+      "state": "pending"
+    },
+    "risk-uncertainty-and-profit-frank-knight": {
+      "state": "pending"
+    },
+    "rogue-trader": {
+      "state": "pending"
+    },
+    "safe-haven-mark-spitznagel": {
+      "state": "pending"
+    },
+    "sam-walton-made-in-america": {
+      "state": "pending"
+    },
+    "same-as-ever": {
+      "state": "pending"
+    },
+    "secrets-of-sand-hill-road": {
+      "state": "pending"
+    },
+    "secrets-of-the-temple": {
+      "state": "pending"
+    },
+    "seeking-wisdom": {
+      "state": "pending"
+    },
+    "simple-path-to-wealth": {
+      "state": "pending"
+    },
+    "skin-in-the-game": {
+      "state": "pending"
+    },
+    "soros-kaufman": {
+      "state": "pending"
+    },
+    "stabilizing-an-unstable-economy": {
+      "state": "pending"
+    },
+    "start-up-nation": {
+      "state": "pending"
+    },
+    "stay-the-course": {
+      "state": "pending"
+    },
+    "stock-market-wizards-jack-schwager": {
+      "state": "pending"
+    },
+    "stocks-for-the-long-run": {
+      "state": "pending"
+    },
+    "stress-test-timothy-geithner": {
+      "state": "pending"
+    },
+    "super-founders": {
+      "state": "pending"
+    },
+    "super-pumped": {
+      "state": "pending"
+    },
+    "superforecasting": {
+      "state": "pending"
+    },
+    "supermoney": {
+      "state": "pending"
+    },
+    "systematic-trading": {
+      "state": "pending"
+    },
+    "tap-dancing-to-work": {
+      "state": "pending"
+    },
+    "technical-analysis-of-the-financial-markets-john-murphy": {
+      "state": "pending"
+    },
+    "technological-revolutions-financial-capital": {
+      "state": "pending"
+    },
+    "the-alchemists": {
+      "state": "pending"
+    },
+    "the-alchemy-of-finance": {
+      "state": "pending"
+    },
+    "the-algebra-of-wealth": {
+      "state": "pending"
+    },
+    "the-allocators-edge": {
+      "state": "pending"
+    },
+    "the-almanack-of-naval-ravikant": {
+      "state": "pending"
+    },
+    "the-art-and-science-of-technical-analysis-adam-grimes": {
+      "state": "pending"
+    },
+    "the-art-of-short-selling-kathryn-staley": {
+      "state": "pending"
+    },
+    "the-art-of-spending-money": {
+      "state": "pending"
+    },
+    "the-art-of-strategy": {
+      "state": "pending"
+    },
+    "the-art-of-value-investing": {
+      "state": "pending"
+    },
+    "the-ascent-of-money": {
+      "state": "pending"
+    },
+    "the-bank-that-lived-a-little": {
+      "state": "pending"
+    },
+    "the-bankers-new-clothes": {
+      "state": "pending"
+    },
+    "the-behavioral-investor": {
+      "state": "pending"
+    },
+    "the-big-short-michael-lewis": {
+      "state": "pending"
+    },
+    "the-bitcoin-standard": {
+      "state": "pending"
+    },
+    "the-black-swan": {
+      "state": "pending"
+    },
+    "the-bond-king": {
+      "state": "pending"
+    },
+    "the-bubble-economy": {
+      "state": "pending"
+    },
+    "the-caesars-palace-coup": {
+      "state": "pending"
+    },
+    "the-cold-start-problem": {
+      "state": "pending"
+    },
+    "the-complete-turtletrader-michael-covel": {
+      "state": "pending"
+    },
+    "the-courage-to-act": {
+      "state": "pending"
+    },
+    "the-cult-of-we": {
+      "state": "pending"
+    },
+    "the-dao-of-capital-mark-spitznagel": {
+      "state": "pending"
+    },
+    "the-deficit-myth": {
+      "state": "pending"
+    },
+    "the-dhandho-investor": {
+      "state": "pending"
+    },
+    "the-dollar-trap": {
+      "state": "pending"
+    },
+    "the-drunkards-walk-leonard-mlodinow": {
+      "state": "pending"
+    },
+    "the-education-of-a-speculator-victor-niederhoffer": {
+      "state": "pending"
+    },
+    "the-education-of-a-value-investor": {
+      "state": "pending"
+    },
+    "the-end-of-alchemy": {
+      "state": "pending"
+    },
+    "the-end-of-theory-richard-bookstaber": {
+      "state": "pending"
+    },
+    "the-essays-of-warren-buffett": {
+      "state": "pending"
+    },
+    "the-everything-store": {
+      "state": "pending"
+    },
+    "the-failure-of-risk-management-douglas-hubbard": {
+      "state": "pending"
+    },
+    "the-five-rules-for-successful-stock-investing": {
+      "state": "pending"
+    },
+    "the-flaw-of-averages-sam-savage": {
+      "state": "pending"
+    },
+    "the-frackers": {
+      "state": "pending"
+    },
+    "the-fund": {
+      "state": "pending"
+    },
+    "the-geometry-of-wealth": {
+      "state": "pending"
+    },
+    "the-go-go-years": {
+      "state": "pending"
+    },
+    "the-great-crash-1929": {
+      "state": "pending"
+    },
+    "the-great-demographic-reversal": {
+      "state": "pending"
+    },
+    "the-great-depression-a-diary": {
+      "state": "pending"
+    },
+    "the-great-rebalancing": {
+      "state": "pending"
+    },
+    "the-greatest-trade-ever-gregory-zuckerman": {
+      "state": "pending"
+    },
+    "the-halo-effect": {
+      "state": "pending"
+    },
+    "the-hedge-fund-mirage-simon-lack": {
+      "state": "pending"
+    },
+    "the-holy-grail-of-macroeconomics": {
+      "state": "pending"
+    },
+    "the-house-of-morgan": {
+      "state": "pending"
+    },
+    "the-house-of-rothschild": {
+      "state": "pending"
+    },
+    "the-innovators-dilemma": {
+      "state": "pending"
+    },
+    "the-innovators-solution": {
+      "state": "pending"
+    },
+    "the-intelligent-investor": {
+      "state": "pending"
+    },
+    "the-invisible-hands-steven-drobny": {
+      "state": "pending"
+    },
+    "the-ivy-portfolio": {
+      "state": "pending"
+    },
+    "the-joys-of-compounding": {
+      "state": "pending"
+    },
+    "the-king-of-oil": {
+      "state": "pending"
+    },
+    "the-last-tycoons": {
+      "state": "pending"
+    },
+    "the-laws-of-trading-agustin-lebron": {
+      "state": "pending"
+    },
+    "the-lean-startup": {
+      "state": "pending"
+    },
+    "the-liars-ball-vicky-ward": {
+      "state": "pending"
+    },
+    "the-little-book-of-behavioral-investing": {
+      "state": "pending"
+    },
+    "the-little-book-of-common-sense-investing": {
+      "state": "pending"
+    },
+    "the-little-book-of-valuation": {
+      "state": "pending"
+    },
+    "the-little-book-that-builds-wealth": {
+      "state": "pending"
+    },
+    "the-little-book-that-still-beats-the-market": {
+      "state": "pending"
+    },
+    "the-lords-of-easy-money": {
+      "state": "pending"
+    },
+    "the-man-who-knew": {
+      "state": "pending"
+    },
+    "the-man-who-solved-the-market-gregory-zuckerman": {
+      "state": "pending"
+    },
+    "the-manual-of-ideas": {
+      "state": "pending"
+    },
+    "the-match-king": {
+      "state": "pending"
+    },
+    "the-millionaire-next-door": {
+      "state": "pending"
+    },
+    "the-misbehavior-of-markets-mandelbrot-hudson": {
+      "state": "pending"
+    },
+    "the-missing-billionaires-victor-haghani-james-white": {
+      "state": "pending"
+    },
+    "the-money-game": {
+      "state": "pending"
+    },
+    "the-most-important-thing": {
+      "state": "pending"
+    },
+    "the-myth-of-capitalism": {
+      "state": "pending"
+    },
+    "the-myth-of-the-rational-market": {
+      "state": "pending"
+    },
+    "the-new-map": {
+      "state": "pending"
+    },
+    "the-new-market-wizards-jack-schwager": {
+      "state": "pending"
+    },
+    "the-new-tycoons": {
+      "state": "pending"
+    },
+    "the-only-game-in-town": {
+      "state": "pending"
+    },
+    "the-origins-of-value": {
+      "state": "pending"
+    },
+    "the-outsiders": {
+      "state": "pending"
+    },
+    "the-panic-of-1907": {
+      "state": "pending"
+    },
+    "the-partnership": {
+      "state": "pending"
+    },
+    "the-power-law": {
+      "state": "pending"
+    },
+    "the-power-of-gold": {
+      "state": "pending"
+    },
+    "the-predators-ball": {
+      "state": "pending"
+    },
+    "the-price-of-time": {
+      "state": "pending"
+    },
+    "the-prize": {
+      "state": "pending"
+    },
+    "the-psychology-of-money": {
+      "state": "pending"
+    },
+    "the-quants": {
+      "state": "pending"
+    },
+    "the-quest": {
+      "state": "pending"
+    },
+    "the-real-estate-game-william-poorvu": {
+      "state": "pending"
+    },
+    "the-richest-man-in-babylon": {
+      "state": "pending"
+    },
+    "the-scout-mindset": {
+      "state": "pending"
+    },
+    "the-secret-club-that-runs-the-world": {
+      "state": "pending"
+    },
+    "the-shifts-and-the-shocks": {
+      "state": "pending"
+    },
+    "the-signal-and-the-noise-nate-silver": {
+      "state": "pending"
+    },
+    "the-smartest-guys-in-the-room": {
+      "state": "pending"
+    },
+    "the-snowball": {
+      "state": "pending"
+    },
+    "the-success-equation-michael-mauboussin": {
+      "state": "pending"
+    },
+    "the-theory-that-would-not-die-sharon-mcgrayne": {
+      "state": "pending"
+    },
+    "the-undoing-project": {
+      "state": "pending"
+    },
+    "the-venture-mindset": {
+      "state": "pending"
+    },
+    "the-warburgs": {
+      "state": "pending"
+    },
+    "the-warren-buffett-way": {
+      "state": "pending"
+    },
+    "the-wizard-of-lies": {
+      "state": "pending"
+    },
+    "the-world-for-sale": {
+      "state": "pending"
+    },
+    "the-world-in-depression-1929-1939": {
+      "state": "pending"
+    },
+    "the-zulu-principle": {
+      "state": "pending"
+    },
+    "think-twice": {
+      "state": "pending"
+    },
+    "thinking-fast-and-slow": {
+      "state": "pending"
+    },
+    "thinking-in-bets": {
+      "state": "pending"
+    },
+    "this-time-is-different": {
+      "state": "pending"
+    },
+    "titan": {
+      "state": "pending"
+    },
+    "too-big-to-fail-andrew-ross-sorkin": {
+      "state": "pending"
+    },
+    "tower-of-basel": {
+      "state": "pending"
+    },
+    "trade-wars-are-class-wars": {
+      "state": "pending"
+    },
+    "trading-and-exchanges-larry-harris": {
+      "state": "pending"
+    },
+    "trading-in-the-zone-mark-douglas": {
+      "state": "pending"
+    },
+    "trend-following-michael-covel": {
+      "state": "pending"
+    },
+    "trillions": {
+      "state": "pending"
+    },
+    "triumph-of-the-city-edward-glaeser": {
+      "state": "pending"
+    },
+    "triumph-of-the-optimists": {
+      "state": "pending"
+    },
+    "tulipmania": {
+      "state": "pending"
+    },
+    "two-and-twenty": {
+      "state": "pending"
+    },
+    "unconventional-success": {
+      "state": "pending"
+    },
+    "understanding-michael-porter": {
+      "state": "pending"
+    },
+    "unknown-market-wizards-jack-schwager": {
+      "state": "pending"
+    },
+    "valuation-mckinsey": {
+      "state": "pending"
+    },
+    "value-investing-tools-and-techniques": {
+      "state": "pending"
+    },
+    "vc-an-american-history": {
+      "state": "pending"
+    },
+    "venture-deals": {
+      "state": "pending"
+    },
+    "volatility-trading": {
+      "state": "pending"
+    },
+    "volt-rush": {
+      "state": "pending"
+    },
+    "warren-buffett-interpretation-financial-statements": {
+      "state": "pending"
+    },
+    "way-of-the-turtle-curtis-faith": {
+      "state": "pending"
+    },
+    "what-i-learned-losing-a-million-dollars": {
+      "state": "pending"
+    },
+    "what-it-takes": {
+      "state": "pending"
+    },
+    "when-genius-failed-roger-lowenstein": {
+      "state": "pending"
+    },
+    "where-are-the-customers-yachts": {
+      "state": "pending"
+    },
+    "where-the-money-is": {
+      "state": "pending"
+    },
+    "why-smart-executives-fail": {
+      "state": "pending"
+    },
+    "why-they-do-it": {
+      "state": "pending"
+    },
+    "winning-losers-game": {
+      "state": "pending"
+    },
+    "working-backwards": {
+      "state": "pending"
+    },
+    "you-can-be-a-stock-market-genius": {
+      "state": "pending"
+    },
+    "your-complete-guide-to-factor-based-investing": {
+      "state": "pending"
+    },
+    "your-money-and-your-brain": {
+      "state": "pending"
+    },
+    "your-money-or-your-life": {
+      "state": "pending"
+    },
+    "zeckendorf": {
+      "state": "pending"
+    },
+    "zero-to-one": {
+      "state": "pending"
+    }
+  }
+}
