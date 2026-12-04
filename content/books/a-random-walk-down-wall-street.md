@@ -12,6 +12,7 @@ note: הטיעון הקלאסי להשקעה פסיבית
 provenance: unverified
 audio:
   file: a-random-walk-down-wall-street.mp3
+cover: https://covers.openlibrary.org/b/id/246978-L.jpg
 added: 2026-11-14
 ---
 

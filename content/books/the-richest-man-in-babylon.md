@@ -12,6 +12,7 @@ note: משלים קצרים; בסיסי
 provenance: unverified
 audio:
   file: the-richest-man-in-babylon.mp3
+cover: https://covers.openlibrary.org/b/id/10491331-L.jpg
 added: 2026-11-14
 ---
 

@@ -12,6 +12,7 @@ note: סינתזה רחבה
 provenance: unverified
 audio:
   file: the-joys-of-compounding.mp3
+cover: https://covers.openlibrary.org/b/id/10170192-L.jpg
 added: 2026-11-15
 ---
 

@@ -12,6 +12,7 @@ note: הימורים אסימטריים
 provenance: unverified
 audio:
   file: the-dhandho-investor.mp3
+cover: https://covers.openlibrary.org/b/id/1238610-L.jpg
 added: 2026-11-15
 ---
 

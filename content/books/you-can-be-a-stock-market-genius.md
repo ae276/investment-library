@@ -12,6 +12,7 @@ note: "מצבים מיוחדים: מיזוגים, פיצולים"
 provenance: unverified
 audio:
   file: you-can-be-a-stock-market-genius.mp3
+cover: https://covers.openlibrary.org/b/id/426290-L.jpg
 added: 2026-11-14
 ---
 

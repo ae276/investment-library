@@ -12,6 +12,7 @@ note: נוסחת הקסם
 provenance: unverified
 audio:
   file: the-little-book-that-still-beats-the-market.mp3
+cover: https://covers.openlibrary.org/b/id/9574416-L.jpg
 added: 2026-11-14
 ---
 

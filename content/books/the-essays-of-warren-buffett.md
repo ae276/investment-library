@@ -12,6 +12,7 @@ note: מכתבי באפט לפי נושאים
 provenance: unverified
 audio:
   file: the-essays-of-warren-buffett.mp3
+cover: https://covers.openlibrary.org/b/id/6497216-L.jpg
 added: 2026-11-14
 ---
 

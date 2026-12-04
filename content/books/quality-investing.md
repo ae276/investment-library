@@ -12,6 +12,7 @@ note: מה הופך חברה לאיכותית
 provenance: unverified
 audio:
   file: quality-investing.mp3
+cover: https://covers.openlibrary.org/b/id/10418154-L.jpg
 added: 2026-11-15
 ---
 

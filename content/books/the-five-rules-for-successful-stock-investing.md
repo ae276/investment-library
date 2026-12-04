@@ -12,6 +12,7 @@ note: ניתוח לפי ענפים
 provenance: unverified
 audio:
   file: the-five-rules-for-successful-stock-investing.mp3
+cover: https://covers.openlibrary.org/b/id/8649582-L.jpg
 added: 2026-11-15
 ---
 

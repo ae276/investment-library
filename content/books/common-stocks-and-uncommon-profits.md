@@ -12,6 +12,7 @@ note: השקעה באיכות ובצמיחה
 provenance: unverified
 audio:
   file: common-stocks-and-uncommon-profits.mp3
+cover: https://covers.openlibrary.org/b/id/304860-L.jpg
 added: 2026-11-14
 ---
 

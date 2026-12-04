@@ -12,6 +12,7 @@ note: המקור של Baggers 100
 provenance: unverified
 audio:
   file: 100-to-1-in-the-stock-market.mp3
+cover: https://covers.openlibrary.org/b/id/8947804-L.jpg
 added: 2026-11-15
 ---
 

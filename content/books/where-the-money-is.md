@@ -12,6 +12,7 @@ note: ערך בעידן הדיגיטלי
 provenance: unverified
 audio:
   file: where-the-money-is.mp3
+cover: https://covers.openlibrary.org/b/id/12748109-L.jpg
 added: 2026-11-15
 ---
 

@@ -12,6 +12,7 @@ note: שיטת באפט במסודר
 provenance: unverified
 audio:
   file: the-warren-buffett-way.mp3
+cover: https://covers.openlibrary.org/b/id/9700984-L.jpg
 added: 2026-11-15
 ---
 

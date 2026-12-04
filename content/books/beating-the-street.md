@@ -12,6 +12,7 @@ note: המשך מעשי לפי ענפים
 provenance: unverified
 audio:
   file: beating-the-street.mp3
+cover: https://covers.openlibrary.org/b/id/4007078-L.jpg
 added: 2026-11-14
 ---
 

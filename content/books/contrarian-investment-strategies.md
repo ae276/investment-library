@@ -12,6 +12,7 @@ note: השקעה נגד העדר
 provenance: unverified
 audio:
   file: contrarian-investment-strategies.mp3
+cover: https://covers.openlibrary.org/b/id/6948148-L.jpg
 added: 2026-11-15
 ---
 

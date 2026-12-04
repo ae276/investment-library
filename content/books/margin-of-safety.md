@@ -12,6 +12,7 @@ note: קלאסיקה; אזל מהדפוס ויקר מאוד
 provenance: unverified
 audio:
   file: margin-of-safety.mp3
+cover: https://covers.openlibrary.org/b/id/8042651-L.jpg
 added: 2026-11-14
 ---
 

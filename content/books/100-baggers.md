@@ -12,6 +12,7 @@ note: מניות שעלו פי 100
 provenance: unverified
 audio:
   file: 100-baggers.mp3
+cover: https://covers.openlibrary.org/b/id/11847887-L.jpg
 added: 2026-11-15
 ---
 
