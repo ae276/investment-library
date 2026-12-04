@@ -5,6 +5,9 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+  # Daily rebuild: picks up external covers that could not be downloaded earlier
+  schedule:
+    - cron: '17 3 * * *'
 
 permissions:
   contents: read
@@ -25,6 +28,12 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # Covers downloaded in earlier builds (scripts/fetch-covers.mjs) are kept between runs
+      - uses: actions/cache@v4
+        with:
+          path: public/covers
+          key: covers-${{ github.run_id }}
+          restore-keys: covers-
       # The build validates every book file against the schema (src/content.config.ts)
       # and fails on a missing field, an unknown category or a broken path reference.
       - run: npm run build
