@@ -1,0 +1,99 @@
+{
+  "book": "tower-of-basel",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "תזת הספר: הבנק להסדרי סליקה בינלאומיים בבאזל הוא מוסד סודי, חסין משפטית ובלתי נתון לדין וחשבון. הוא שירת את הרייכסבנק במלחמה, שרד את סיבת הקמתו, השפיע על המלחמה הקרה ועל בניית האירו, ולכן נדרשות שקיפות, הסרת החסינות ורפורמה עמוקה, ואולי אף פירוק. הסיכום מציג את התזה בנאמנות, בלי היפוך עמדה ובלי תוכן מומצא שמיוחס לספר, וההרחבות של הסוקר מסומנות היטב. שתי בעיות major: תווית הבגידה של מקיטריק מיוחסת לספר, אבל בלאונט מייחס אותה למו״ל, וה-blurb מציג את עמדת המבקרים ולא את טיעון המחבר. בממד הסיכון לא נמצאו ממצאים: אין ייעוץ השקעות, אין ציטוט מילולי מהספר, ואין טענה פוגענית בלי מקור על אדם חי.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 11, "quote": "אצל מחבר הספר, כפי שבלאונט מתאר, פעילותו משמשת בסיס לביקורת מוסרית חריפה." },
+      "problem": "ייחוס לא מדויק. לפי בלאונט, את ההאשמה ש'treason by any other name' מעלה המו״ל, על סמך מסמכי מודיעין אמריקאיים שהמחבר מצא. בלאונט לא מתאר כאן את לשון הספר. הסיכום מייחס את הביקורת החריפה לספר דרך בלאונט, ואי אפשר לדעת מי אמר מה.",
+      "evidence": { "url": "https://www.bankingexchange.com/sections/books-for-bankers/item/3969-taking-on-the-tower-of-basel", "excerpt": "The publisher says that, during World War II, BIS President Thomas McKittrick was guilty of \"treason by any other name,\" based on U.S. intelligence documents that were \"newly discovered by the author.\"" },
+      "proposal": { "old": "אצל מחבר הספר, כפי שבלאונט מתאר, פעילותו משמשת בסיס לביקורת מוסרית חריפה.", "new": "לפי בלאונט, המו״ל מציג את פעילותו כבגידה לכל דבר, על סמך מסמכי מודיעין אמריקאיים שמצא המחבר, והספר בונה עליה ביקורת מוסרית חריפה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "ובאותה מידה, כינוי חריף בספר אינו פסק דין." },
+      "problem": "המשך של fidelity-01: לפי המקור, את הכינוי החריף טבע המו״ל, לא הספר. אותו ניסוח מופיע גם בפרק המקורות ('וכינוי חריף בספר אינו הרשעה'), וצריך להתאים גם אותו.",
+      "evidence": { "url": "https://www.bankingexchange.com/sections/books-for-bankers/item/3969-taking-on-the-tower-of-basel", "excerpt": "The publisher says that, during World War II, BIS President Thomas McKittrick was guilty of \"treason by any other name,\"" },
+      "proposal": { "old": "ובאותה מידה, כינוי חריף בספר אינו פסק דין.", "new": "ובאותה מידה, כינוי חריף בחומרי המו״ל אינו פסק דין." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "field": "blurb", "quote": "מבוססת על ביקורות מקצועיות מלאות, ושומרת על הביקורת החריפה על טענת השליטה בעולם ועל מיעוט הדיון בבנק המאוחר." },
+      "problem": "ה-blurb לא אומר מה המחבר טוען. הטענה הממשית היחידה בו היא עמדת המבקרים (הביקורת על טענת השליטה ועל מיעוט הדיון בבנק המאוחר). מי שרואה רק את הכרטיס מקבל את פסק הדין של המבקרים בלי התזה של לבור: סודיות, חסינות, שיתוף פעולה בזמן המלחמה, השפעה על האירו ודרישה לרפורמה. ה-blurb גם מתאר בעיקר את הסקירה עצמה, וארוך מכלל 2–3 המשפטים ב-AGENTS.md (ארבעה משפטים). הוא תואם את גוף הסיכום אבל לא את טיעון הספר. השינוי עובר לאסף.",
+      "evidence": { "url": "https://www.kirkusreviews.com/book-reviews/adam-lebor/tower-of-basel/", "excerpt": "Kirkus: LeBor traces the BIS from a post-WWI tool into an institution that became amoral and was closely tied to the creation of the euro zone; closes with recommendations including greater transparency and an end to its legal inviolability." },
+      "proposal": { "old": "סקירה מקורית על Tower of Basel מאת אדם לבור, המהדורה המקורית מ-2013. תולדות הבנק בבאזל, מלחמת העולם השנייה, אירופה והוויכוח על סודיות ואחריות. מבוססת על ביקורות מקצועיות מלאות, ושומרת על הביקורת החריפה על טענת השליטה בעולם ועל מיעוט הדיון בבנק המאוחר. לא מהדורת 2026 עם פרקי המטבעות הדיגיטליים; אינה תיאור עדכני של הבנק או מדריך מסחר.", "new": "אדם לבור טוען שהבנק בבאזל, הבנק של הבנקים המרכזיים, פעל בסודיות ובחסינות משפטית, שירת את הרייכסבנק בזמן המלחמה והמשיך להשפיע על המערכת הפיננסית ועל בניית האירו, ודורש שקיפות ורפורמה עמוקה. הסקירה, על המהדורה המקורית מ-2013 ועל בסיס ביקורות מקצועיות, שומרת על המחלוקת: המבקרים מקבלים את ההיסטוריה המטרידה אבל מפקפקים בטענה שהבנק מנהל את העולם." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "שתי הביקורות מתארות את קריאת המחבר לשינויים עמוקים בסיום הספר. הוא מעלה גם אפשרות של העברת תפקידים למוסדות אחרים." },
+      "problem": "לא ברור על אילו 'שתי ביקורות' מדובר. ביקורת הותורן לא מתארת הצעות רפורמה. את ההמלצות מתארים בלאונט (פירוק והעברת התפקידים לקרן המטבע) וקירקוס (שקיפות והסרת החסינות). הניסוח 'מעלה גם אפשרות' מחליש את מה שבלאונט מתאר כקריאה לפרק את הבנק.",
+      "evidence": { "url": "https://www.bankingexchange.com/sections/books-for-bankers/item/3969-taking-on-the-tower-of-basel", "excerpt": "has called for the dismantling of BIS, with its functions to be absorbed by the International Monetary Fund" },
+      "proposal": { "old": "שתי הביקורות מתארות את קריאת המחבר לשינויים עמוקים בסיום הספר. הוא מעלה גם אפשרות של העברת תפקידים למוסדות אחרים.", "new": "קירקוס ובלאונט מתארים את קריאת המחבר לשינויים עמוקים בסיום הספר: שקיפות והסרת החסינות המשפטית. לפי בלאונט הוא אף קורא לפרק את הבנק ולהעביר את תפקידיו לקרן המטבע הבינלאומית או לגוף אחר." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "המבקרים מתארים את ההיכרות האישית של בעלי תפקידים כאחד הגורמים שסייעו לעסקה." },
+      "problem": "הטענה על הקשר האישי היא של המחבר, והמבקרים רק מביאים אותה. בלאונט: LeBor admits the personal connection proved crucial. הותורן: לבור זוקף את ההחלטה לקשריו של יאנוש פקטה בבנק. הסיכום מייחס אותה למבקרים.",
+      "evidence": { "url": "https://www.bankingexchange.com/sections/books-for-bankers/item/3969-taking-on-the-tower-of-basel", "excerpt": "He admits \"the personal connection proved crucial.\"" },
+      "proposal": { "old": "המבקרים מתארים את ההיכרות האישית של בעלי תפקידים כאחד הגורמים שסייעו לעסקה.", "new": "לפי המחבר, כפי שמביאות הביקורות, ההיכרות האישית של בעלי תפקידים הייתה גורם מכריע בעסקה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "בלאונט מבקר את האופן שבו הספר מתייחס לרווחי הבנק." },
+      "problem": "טענת המחבר עצמה לא מוצגת: לבור טוען שהבנק רווחי מדי לגוף הפטור ממס. בלאונט שואל מדוע רווחיות היא נימוק לרפורמה, ולא דווקא לפירוק כמו שנכתב בהמשך הפסקה ('לדרישת פירוק'). מוצעת הוספה של טענת המחבר. כדאי לשקול גם להחליף את 'לדרישת פירוק' ב'לדרישת רפורמה'.",
+      "evidence": { "url": "https://www.bankingexchange.com/sections/books-for-bankers/item/3969-taking-on-the-tower-of-basel", "excerpt": "And, ultimately, LeBor contends that the bank is just too profitable for a tax-exempt entity. ... is running a profitable organization for the owners considered a justification for reform" },
+      "proposal": { "old": "בלאונט מבקר את האופן שבו הספר מתייחס לרווחי הבנק.", "new": "המחבר טוען שהבנק רווחי מדי לגוף הפטור ממס. בלאונט מבקר את הטענה הזאת." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "וגם המבקרים החריפים מוצאים ערך בחלקים ההיסטוריים ובחלק מן הראיונות." },
+      "problem": "שני המבקרים החריפים מפקפקים דווקא בערך של החלק ההיסטורי. בלאונט כותב על חומר המלחמה 'It's been done', והותורן כותבת שהוא כבר סוקר, גם בספר קודם של לבור. בלאונט משבח את הראיונות בפרקים על אירופה ועל מזרח אירופה. הותורן מציינת את חשיבות הנושא.",
+      "evidence": { "url": "https://www.thenationalnews.com/arts-culture/books/book-review-too-big-to-be-seen-1.294148", "excerpt": "Clearly, this is an institution that anyone who is engaged in multinational business needs to understand." },
+      "proposal": { "old": "וגם המבקרים החריפים מוצאים ערך בחלקים ההיסטוריים ובחלק מן הראיונות.", "new": "וגם המבקרים החריפים מכירים בחשיבות הנושא ובערכם של חלק מן הראיונות, אף שהם מפקפקים בחידוש של החלק ההיסטורי." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "אם זהו מקרה חיובי בסיפור, קשה לטעון שכל שיחה חסויה היא בהכרח פסולה." },
+      "problem": "הפסקה עוברת מהעובדה שבלאונט מביא (הבטחות חסויות מראש קרן המטבע) למסקנה על חסיון, בלי לומר אם המסקנה של בלאונט או של הסוקר.",
+      "evidence": { "url": "https://www.bankingexchange.com/sections/books-for-bankers/item/3969-taking-on-the-tower-of-basel", "excerpt": "Communist Hungary's application for IMF membership would be approved." },
+      "proposal": { "old": "אם זהו מקרה חיובי בסיפור, קשה לטעון שכל שיחה חסויה היא בהכרח פסולה.", "new": "מכאן מסיקה הסקירה: אם זהו מקרה חיובי בסיפור, קשה לטעון שכל שיחה חסויה היא בהכרח פסולה." },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "מחבר הספר משתמש בהקמה כדי לערער על ההפרדה הנוחה בין טכניקה לפוליטיקה." },
+      "problem": "טענה פרשנית שמיוחסת למחבר בלי עקבות ישירים במקורות. הותורן מביאה רק את טענת המייסדים שהעבודה הרחק מפוליטיקאים תביא 'order and coordination'. כדאי לסמן את המשפט כקריאה של הסקירה.",
+      "evidence": { "url": "https://www.thenationalnews.com/arts-culture/books/book-review-too-big-to-be-seen-1.294148", "excerpt": "away from \"the demands of politicians and the prying eyes of nosy journalists\" would bring \"order and coordination\"" },
+      "proposal": { "old": "מחבר הספר משתמש בהקמה כדי לערער על ההפרדה הנוחה בין טכניקה לפוליטיקה.", "new": "בקריאת הסקירה, סיפור ההקמה מערער על ההפרדה הנוחה בין טכניקה לפוליטיקה." },
+      "confidence": 0.5
+    }
+  ]
+}

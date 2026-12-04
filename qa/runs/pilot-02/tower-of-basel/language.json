@@ -1,0 +1,185 @@
+{
+  "book": "tower-of-basel",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית כתובה, בהירה ועקבית ברובה, עם משלב אחיד ותעתיק עקבי של השמות החוזרים (בלאונט, קירקוס, מקיטריק). אין שם מאושר מהמילון שנכתב בצורה שגויה. הממצאים הם תיקונים נקודתיים: שם הבנק בתרגום לא מקובל, כמה אי-התאמות דקדוקיות, כמה ניסוחים מגושמים ומילה זרה אחת.",
+  "glossary_candidates": [
+    { "en": "Ed Blount", "he": "בלאונט", "variants": ["בלונט"] },
+    { "en": "Kirkus Reviews", "he": "קירקוס", "variants": ["קרקוס", "קירקאס"] },
+    { "en": "Fran Hawthorne", "he": "הותורן", "variants": ["הות'ורן", "האת'ורן"] },
+    { "en": "Thomas McKittrick", "he": "מקיטריק", "variants": ["מקטריק"] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "הבנק להסדרי סליקה בינלאומיים" },
+      "problem": "תרגום לא מקובל של שם הבנק (Bank for International Settlements). בעברית המקובלת: הבנק להסדרים בינלאומיים",
+      "proposal": { "old": "הבנק להסדרי סליקה בינלאומיים", "new": "הבנק להסדרים בינלאומיים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "אינם מושלמים כאן באמצעות שיחות עם המחבר או חומרי פרסום" },
+      "problem": "הצירוף אינם מושלמים נקרא כ'אינם מושלמים' במובן של פגומים. הכוונה: לא הושלמו, לא הוספו",
+      "proposal": { "old": "אינם מושלמים כאן באמצעות שיחות עם המחבר או חומרי פרסום", "new": "לא הושלמו כאן באמצעות שיחות עם המחבר או חומרי פרסום" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 3, "quote": "הפתיחה שמעסיקה את המבקרת" },
+      "problem": "הפועל מעסיקה לא טבעי כאן. עדיף ניסוח שמבהיר שהמבקרת מתעכבת על הפתיחה",
+      "proposal": { "old": "הפתיחה שמעסיקה את המבקרת", "new": "הפתיחה של הספר, שעליה מתעכבת המבקרת," },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 5, "quote": "בעלי תפקידים בעלי היכרות ואמון הדדיים" },
+      "problem": "חזרה על בעלי תפקידים בעלי, כבדה להקראה",
+      "proposal": { "old": "בעלי תפקידים בעלי היכרות ואמון הדדיים", "new": "בעלי תפקידים המכירים זה את זה ובוטחים זה בזה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "מה המשרד אפשר בפועל" },
+      "problem": "אפשר בעבר נקרא כמילה 'אפשר' (possible). צורת העבר: איפשר",
+      "proposal": { "old": "מה המשרד אפשר בפועל", "new": "מה המשרד איפשר בפועל" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "הסקירה נמנעת מכמות הזהב המופיעה בביקורת" },
+      "problem": "נמנעת מכמות אינו תקין: חסר פועל. נמנעת מלציין",
+      "proposal": { "old": "הסקירה נמנעת מכמות הזהב המופיעה בביקורת", "new": "הסקירה נמנעת מלציין את כמות הזהב המופיעה בביקורת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "והקוראת מחפשת מנגנונים בני הזמן" },
+      "problem": "הקוראת בלשון נקבה לא ברורה (הכוונה לקורא באופן כללי, או למבקרת?). בני הזמן לא טבעי. אם הכוונה לקורא הכללי: והקורא מחפש מנגנונים עכשוויים. אם למבקרת, הדבר נוגע לייחוס וראוי לבדיקה של סוקר הנאמנות",
+      "proposal": { "old": "והקוראת מחפשת מנגנונים בני הזמן", "new": "והקורא מחפש מנגנונים עכשוויים" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 13, "quote": "הוא אינו לבדו מודל מלא של סמכות עכשווית" },
+      "problem": "ניסוח מגושם",
+      "proposal": { "old": "הוא אינו לבדו מודל מלא של סמכות עכשווית", "new": "הוא אינו מספיק כשלעצמו כמודל מלא של סמכות עכשווית" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "סיפור טוטלי מייחס" },
+      "problem": "מילה לועזית שיש לה מקבילה עברית מקובלת: כוללני",
+      "proposal": { "old": "סיפור טוטלי מייחס", "new": "סיפור כוללני מייחס" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "מידע שנמסרו באופן חסוי" },
+      "problem": "אי-התאמה במספר: מידע הוא יחיד, שנמסרו ברבים",
+      "proposal": { "old": "מידע שנמסרו באופן חסוי", "new": "מידע שנמסר באופן חסוי" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "המבקרת מתלוננת שהספר" },
+      "problem": "מתלוננת במשלב שיחתי. בסקירה כתובה: טוענת",
+      "proposal": { "old": "המבקרת מתלוננת שהספר", "new": "המבקרת טוענת שהספר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 25, "quote": "היסטוריה מחפשת ומעוררת מחשבה" },
+      "problem": "מחפשת אינו טבעי כתואר להיסטוריה. כנראה הכוונה ל'חקרנית' או 'מעמיקה'. אם יש חשש שהשינוי משנה את דברי קירקוס, להשאיר ולהעביר לסוקר הנאמנות",
+      "proposal": { "old": "היסטוריה מחפשת ומעוררת מחשבה", "new": "היסטוריה חקרנית ומעוררת מחשבה" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 28, "quote": "בעלי תפקידים בעלי שפה מקצועית משותפת" },
+      "problem": "חזרה על בעלי תפקידים בעלי",
+      "proposal": { "old": "בעלי תפקידים בעלי שפה מקצועית משותפת", "new": "בעלי תפקידים שיש להם שפה מקצועית משותפת" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 29, "quote": "אבל העומס המוסרי של האירוע הראשון אינו מספק מעצמו את הראיות לקשר עם השני" },
+      "problem": "משפט כבד וקשה להבנה בקריאה ראשונה",
+      "proposal": { "old": "אבל העומס המוסרי של האירוע הראשון אינו מספק מעצמו את הראיות לקשר עם השני", "new": "אבל החומרה המוסרית של האירוע הראשון אינה ראיה לקשר בינו לבין השני" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "של חברות הבנק" },
+      "problem": "חברות עלול להיקרא כ'חברות מסחריות' (companies). נראה שהכוונה להרכב החברים בבנק. אם הכוונה אחרת, לפנות לסוקר העובדות",
+      "proposal": { "old": "של חברות הבנק", "new": "של הרכב החברים בבנק" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "ההיסטוריה המלחמתית שמתוארות בביקורות" },
+      "problem": "אי-התאמה במין ובמספר: ההיסטוריה בלשון יחיד נקבה, שמתוארות ברבים",
+      "proposal": { "old": "ההיסטוריה המלחמתית שמתוארות בביקורות", "new": "ההיסטוריה המלחמתית שמתוארת בביקורות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "דרישה לאחריות ציבורית חזקה יותר כשהיא מציעה" },
+      "problem": "המשפט חסר נשוא: אין פועל לדרישה. הניסוח המוצע משלים אותו בלי לשנות את הכיוון. העורך מתבקש לוודא שזו הכוונה",
+      "proposal": { "old": "דרישה לאחריות ציבורית חזקה יותר כשהיא מציעה", "new": "דרישה לאחריות ציבורית חזקה יותר היא משכנעת כשהיא מציעה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "החוסר בדיון מספק בבנק המודרני" },
+      "problem": "החוסר בדיון מספק ניתן לקריאה כ'חוסר בדיון, מספק'. עדיף היעדר דיון מספק",
+      "proposal": { "old": "החוסר בדיון מספק בבנק המודרני", "new": "היעדר דיון מספק בבנק המודרני" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "חלק מן אותו עיקרון" },
+      "problem": "חלק מן אותו אינו תקין: חלק מאותו",
+      "proposal": { "old": "חלק מן אותו עיקרון", "new": "חלק מאותו עיקרון" },
+      "confidence": 0.9
+    }
+  ]
+}
