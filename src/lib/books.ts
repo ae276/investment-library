@@ -1,3 +1,4 @@
+import { existsSync } from 'node:fs';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { SITE, audioUrl, coverUrl } from '../../site.config.mjs';
 
@@ -33,9 +34,15 @@ export function stats(b: Book) {
 export const minutesLabel = (m: number, exact = true) => `${exact ? '' : 'כ-'}${m} דק׳`;
 
 export const bookAudio = (b: Book) => (b.data.audio ? audioUrl(b.data.audio.file) : undefined);
-// `cover` is a file name on R2, or a full https:// URL for covers found elsewhere (e.g. Open Library)
-export const bookCover = (b: Book) =>
-  b.data.cover ? (/^https:\/\//.test(b.data.cover) ? b.data.cover : coverUrl(b.data.cover)) : undefined;
+// `cover` is a file name on R2, or a full https:// URL for covers found elsewhere (e.g. Open Library).
+// External covers are downloaded at build time (scripts/fetch-covers.mjs) and served from the site;
+// if that download failed, the remote URL is used as a fallback.
+export const bookCover = (b: Book) => {
+  const c = b.data.cover;
+  if (!c) return undefined;
+  if (!/^https:\/\//.test(c)) return coverUrl(c);
+  return existsSync(`public/covers/${b.id}.jpg`) ? url(`covers/${b.id}.jpg`) : c;
+};
 
 /** All books in catalog order (category order, then id). */
 export async function allBooks() {
