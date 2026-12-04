@@ -3,7 +3,7 @@ id: 388
 title: The Art of Strategy
 title_he: אמנות האסטרטגיה
 author: Dixit & Nalebuff
-author_he: אבינש דיקסיט ובארי נייילבוף
+author_he: אבינש דיקסיט ובארי ניילבאף
 year: 2008
 category: strategy
 status: recorded

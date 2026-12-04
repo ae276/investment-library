@@ -3,7 +3,7 @@ id: 230
 title: Extraordinary Popular Delusions and the Madness of Crowds
 title_he: אשליות עממיות יוצאות דופן ושיגעון ההמונים
 author: Charles Mackay
-author_he: צ'ארלס מקאי
+author_he: צ'רלס מקאי
 subtitle: 1852; first edition 1841
 year: 1852
 category: financial-history

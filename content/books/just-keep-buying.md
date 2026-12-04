@@ -3,7 +3,7 @@ id: 123
 title: Just Keep Buying
 title_he: פשוט להמשיך לקנות
 author: Nick Maggiulli
-author_he: ניק מאג'ולי
+author_he: ניק מג'ולי
 year: 2022
 category: passive-allocation
 status: recorded

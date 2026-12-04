@@ -3,7 +3,7 @@ id: 58
 title: The Manual of Ideas
 title_he: מדריך הרעיונות
 author: John Mihaljevic
-author_he: ג'ון מיהליביץ'
+author_he: ג'ון מיהלייביץ'
 year: 2013
 category: value-investing
 status: recorded

@@ -3,7 +3,7 @@ id: 481
 title: The Snowball
 title_he: כדור השלג
 author: Alice Schroeder
-author_he: אליס שרדר
+author_he: אליס שרודר
 year: 2008
 category: biographies
 status: recorded

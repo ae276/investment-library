@@ -3,7 +3,7 @@ id: 234
 title: The Origins of Value
 title_he: מקורות הערך
 author: Goetzmann & Rouwenhorst
-author_he: ויליאם גץ־מן וגירט רוונהורסט
+author_he: ויליאם גצמן וגירט רוונהורסט
 year: 2005
 category: financial-history
 status: recorded

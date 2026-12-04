@@ -3,7 +3,7 @@ id: 205
 title: The Man Who Knew
 title_he: האיש שידע
 author: Sebastian Mallaby
-author_he: סבסטיאן מלבי
+author_he: סבסטיאן מלאבי
 year: 2016
 category: macro-central-banks
 status: recorded

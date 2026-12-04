@@ -3,7 +3,7 @@ id: 185
 title: Fragile by Design
 title_he: שבירים מעצם תכנונם
 author: Calomiris & Haber
-author_he: צ'ארלס קלומיריס וסטיבן הייבר
+author_he: צ'רלס קלומיריס וסטיבן הייבר
 year: 2014
 category: banking
 status: recorded

@@ -3,7 +3,7 @@ id: 104
 title: Winning the Loser's Game
 title_he: לנצח במשחק המפסידים
 author: Charles Ellis
-author_he: צ'ארלס אליס
+author_he: צ'רלס אליס
 year: 2017
 category: passive-allocation
 status: recorded
