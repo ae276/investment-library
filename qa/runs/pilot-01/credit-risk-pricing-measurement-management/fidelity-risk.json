@@ -1,0 +1,105 @@
+{
+  "book": "credit-risk-pricing-measurement-management",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: מסגרת אחת, טכנית ומבוססת נתונים, לתמחור התחייבויות שעלולות לא להיפרע ולמדידת סיכון האשראי בתיק, עם דגש של המחברים על מודלים מבוססי עוצמת כשל (reduced-form). הסיכום מציג את התזה בפסקה הראשונה ומציג נאמנה את המחלוקת בין המבקרים (אמברכטס: איזון בין תמחור, מדידה וניהול; דיון: הדגש על מידול ותמחור ולא על ניהול). שתי בעיות major: פסקאות שלוש עד חמש פותחות במסגרת שדיון עצמו מציב בפתיח הביקורת (רכיבי המרווח, הון לפי כל המרווח, החלפת נכסים), ונשמעות כתוכנית הספר. בנוסף חסר הדגש של המחברים על מודלי עוצמת כשל. לא נמצא תוכן מומצא שמיוחס לספר. בממד הסיכון אין ייעוץ השקעות, אין ציטוט מילולי מהספר ואין טענה פוגענית על אדם חי. הערה: לא הצלחתי לפתוח את קובץ ה-PDF המלא של ביקורת דיון (הכתובת חסומה בסשן). הבדיקה מול דיון נשענת על התקציר ב-IDEAS/EconPapers ועל תחילת הגרסה ב-ProQuest, ופרטים מפסקאות תשע עד עשרים ושלוש שמיוחסים לדיון אומתו רק חלקית.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 3, "quote": "דיון פותח בשאלה שנראית פשוטה: מה באמת נמצא בתוך מרווח התשואה של איגרת חוב?" },
+      "problem": "פסקאות שלוש עד חמש הן התוכן הראשון אחרי המבוא. הן מציגות את המסגרת שדיון מציב בפתיח הביקורת שלו, לפני שהוא מתאר את הספר: מהם רכיבי מרווח האשראי, מודלים כמו CreditMetrics שמחשבים הון לפי כל המרווח, ותמריץ להחלפת נכסים כשדרישת ההון עודפת. לפי התקציר זו הצגת האתגרים של מנהלי סיכון ורגולטורים בתחום, לא טיעון שמתואר כטיעון הספר. יש אמנם ייחוס לדיון ('דיון פותח', 'המבקר מתאר', 'דיון מציע'), אבל ניסוחים כמו 'הדיון הזה מסביר מדוע תמחור ומדידת סיכון אינם אותה פעולה' ו'כאן מתחיל המאמץ לפרק את הבעיה' (פסקה שלוש), יחד עם המיקום בפתח הסיכום, מובילים את המאזין להבין שטיעון החלפת הנכסים ועודף ההון הוא תוכנית הספר. המאזין לא יכול לדעת אם דאפי וסינגלטון טוענים זאת. כדאי לסמן גם את פתיחת פסקה חמש באותו אופן, למשל 'בפתיח הביקורת, דיון מציע מסלול של החלפת נכסים'.",
+      "evidence": {
+        "url": "https://ideas.repec.org/p/ris/crcrmw/2004_006.html",
+        "excerpt": "תקציר (בפרפרזה של כלי השליפה): Credit risk is a major challenge for risk managers and regulators, who disagree on how to measure it and how much capital banks should hold... ובגרסת ProQuest ‏(https://www.proquest.com/docview/226936423): models like CreditMetrics use the entire spread to compute capital... excess capital requirements 'can be a source of market distortion in risk management behavior'. רק אחרי זה: 'The reviewer describes the book as having 13 chapters...'"
+      },
+      "proposal": { "old": "דיון פותח בשאלה שנראית פשוטה:", "new": "עוד לפני שהוא מתאר את הספר, דיון פותח את הביקורת שלו בשאלה שנראית פשוטה:" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "כאן מתחיל המאמץ לפרק את הבעיה, במקום להכניס את כל מה שלא מובן למספר יחיד." },
+      "problem": "לא ברור של מי המאמץ: של הספר, של דיון או של הסוקר. המשפט נשמע כתיאור של תוכנית הספר. הוא קשור ל-fidelity-01.",
+      "evidence": { "url": "https://www.proquest.com/docview/226936423", "excerpt": "The review asks whether macroeconomic cycles, default risk premia, market liquidity, and market risk significantly determine yield spreads (פרפרזה: זו שאלה שהמבקר מציב)" },
+      "proposal": { "old": "כאן מתחיל המאמץ לפרק את הבעיה,", "new": "מכאן, לדברי דיון, הצורך לפרק את הבעיה," },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 8, "quote": "בביקורת השנייה, שתי הגישות האלה הן הציר המרכזי לתיאור התחום." },
+      "problem": "הסיכום מציג את הגישה המבנית ואת הגישה המצומצמת בלי לומר איזו מהן במרכז הספר. אמברכטס מציין שהמחקר של המחברים עצמם הוא במודלים מבוססי עוצמת כשל (intensity-based), מן המשפחה המצומצמת. גם דיון מציין שבספר שלושה נספחים, ושניים מהם על תהליכים אפיניים. בלי זה חסרה עמדת המחברים, ומה שמבדיל את הספר מסקירה ניטרלית של התחום.",
+      "evidence": {
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7094582AEF68A16E6CCC3613F237E997/S0515036100013994a.pdf/credit-risk-pricing-measurement-and-management-princeton-university-press-2003-darrell-duffie-and-kenneth-j-singleton.pdf",
+        "excerpt": "פרפרזה של כלי השליפה לביקורת אמברכטס: He notes the authors' own work is on intensity-based models. ובתקציר דיון ב-EconPapers: three appendices (two on affine processes)"
+      },
+      "proposal": { "old": "בביקורת השנייה, שתי הגישות האלה הן הציר המרכזי לתיאור התחום.", "new": "בביקורת השנייה, שתי הגישות האלה הן הציר המרכזי לתיאור התחום, ואמברכטס מציין שהמחקר של המחברים עצמם מתמקד במודלים המבוססים על עוצמת הכשל, מן המשפחה המצומצמת." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "פרטי המבקר מופיעים לצד המקורות הכתובים." },
+      "problem": "שם המבקר השני, פול אמברכטס, לא נאמר בשום מקום בטקסט המוקרא. בכל הסיכום הוא 'הביקורת השנייה', ואת שמו אפשר למצוא רק ב-blurb ובפרק המקורות. המאזין לא יודע מי אמר את הדברים שמיוחסים לביקורת השנייה.",
+      "evidence": { "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7094582AEF68A16E6CCC3613F237E997/S0515036100013994a.pdf/credit-risk-pricing-measurement-and-management-princeton-university-press-2003-darrell-duffie-and-kenneth-j-singleton.pdf", "excerpt": "Paul Embrechts, ASTIN Bulletin 34(1)" },
+      "proposal": { "old": "והביקורת השנייה פורסמה בכתב העת אסטין בולטין משנת אלפיים וארבע. פרטי המבקר מופיעים לצד המקורות הכתובים.", "new": "והביקורת השנייה, של פול אמברכטס, פורסמה בכתב העת אסטין בולטין בשנת אלפיים וארבע." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "דיון מבחין בין פיצוי על מועד אירוע הכשל לבין פיצוי על חומרת ההפסד אם האירוע מתרחש." },
+      "problem": "ההבחנה בין פרמיה על תזמון הכשל לפרמיה על חומרת ההפסד היא חלק מתוכן הספר, ודיון מדווח עליה. בניסוח 'דיון מבחין' היא נשמעת כתרומה של המבקר. אותה בעיה בפסקה אחת-עשרה: 'דיון מדגיש תנופה במעברי דירוג'.",
+      "evidence": { "url": "https://ideas.repec.org/p/ris/crcrmw/2004_006.html", "excerpt": "Book review... It focuses on modeling credit risk, including portfolio measurement and pricing (זו ביקורת שמתארת את תוכן הספר)" },
+      "proposal": { "old": "דיון מבחין בין פיצוי על מועד אירוע הכשל", "new": "לפי דיון, הספר מבחין בין פיצוי על מועד אירוע הכשל" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "הוא מציין גם אפשרות להערכת חסר של הסתברויות כשל ושל רכיב האשראי במרווח." },
+      "problem": "לא ברור למי מתייחס 'הוא': לדיון, לספר או לאומדן. המשפט הקודם עוסק באומדן, ולכן המאזין לא יודע מי טוען לאפשרות של הערכת חסר.",
+      "evidence": { "url": "https://ideas.repec.org/p/ris/crcrmw/2004_006.html", "excerpt": "ביקורת של Georges Dionne (פריט המקור לפסקה)" },
+      "proposal": { "old": "הוא מציין גם אפשרות להערכת חסר", "new": "דיון מציין גם אפשרות להערכת חסר" },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "המסר המרכזי שעולה מן הביקורות הוא שאין די במספר שמתקבל מחישוב." },
+      "problem": "המשפט מנוסח כמסר של הביקורות, אבל זו מסקנה של הסוקר. אף אחת מהביקורות, ככל שאפשר היה לבדוק אותן, לא מנסחת מסר כזה. אמברכטס מדבר על 'a clarifying discussion on the underlying economics', ודיון ממליץ על הספר כמקור. כדאי לייחס את המשפט לסוקר.",
+      "evidence": { "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7094582AEF68A16E6CCC3613F237E997/S0515036100013994a.pdf/credit-risk-pricing-measurement-and-management-princeton-university-press-2003-darrell-duffie-and-kenneth-j-singleton.pdf", "excerpt": "the mathematics is accompanied by 'a clarifying discussion on the underlying economics' (פרפרזה של כלי השליפה)" },
+      "proposal": { "old": "המסר המרכזי שעולה מן הביקורות הוא", "new": "המסקנה שהסקירה הזאת מסיקה מן הביקורות היא" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 0, "quote": "סקירה מקורית בעברית על ספרם של דרל דאפי וקנת סינגלטון משנת 2003." },
+      "problem": "ב-blurb ארבעה משפטים, והכלל ב-AGENTS.md הוא שניים או שלושה. רובו מתאר את הסקירה ואת מקורותיה ולא את הספר: אין בו משפט על מה שהספר עושה. התוכן תואם לגוף הסיכום. שינוי ב-blurb עובר לאסף.",
+      "evidence": { "url": "https://press.princeton.edu/node/19215", "excerpt": "covers credit risk pricing and measurement... models portfolio risk and prices defaultable bonds, credit derivatives... credit swaps, collateralized debt obligations, and spread options (פרפרזה)" },
+      "proposal": { "old": "סקירה מקורית בעברית על ספרם של דרל דאפי וקנת סינגלטון משנת 2003. דרך הביקורות המקצועיות המלאות של ז׳ורז׳ דיון ופול אמברכטס: מרווחי אשראי, מודלים של כשל, דירוגים, שיעורי החזר ותיקים. נשמרת המחלוקת על המשקל שניתן לניהול לעומת תמחור ומדידה, לצד שאלות המחקר הפתוחות. ההקשר הרגולטורי היסטורי, לא הוראות שימוש כיום.", "new": "ספרם הטכני של דארל דאפי וקנת' סינגלטון משנת 2003 מחבר בין תמחור חוב שעלול לא להיפרע לבין מדידת סיכון האשראי בתיק: מודלים של כשל, דירוגים, מרווחים, שיעורי החזר ונגזרי אשראי. הסקירה נשענת על הביקורות של ז׳ורז׳ דיון ופול אמברכטס, ומציגה את המחלוקת ביניהם על המשקל שהספר נותן לניהול הסיכון." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "זו סקירה של הספר דרך הביקורות, לא טענה לקריאה עצמאית של הספר המלא." },
+      "problem": "הסיכום מצהיר בגוף הטקסט שהוא מבוסס על שתי ביקורות בלבד, אבל ב-front matter אין `provenance: unverified`. לפי כלל 6 בדקתי שאין בסיכום פרטים שאפשר לדעת רק מקריאת הספר. אין מספרי עמודים מהספר ואין ציטוטים, וסדר הפרקים מיוחס לדיון ('לפי דיון'). לכן אין כאן בעיה בגוף הטקסט, רק בשדה המטא-דאטה. ההחלטה של אסף.",
+      "evidence": { "url": "https://ideas.repec.org/p/ris/crcrmw/2004_006.html", "excerpt": "Working Paper No. 04-6... 6 pages (מקור משני)" },
+      "proposal": { "old": "src: true", "new": "src: true\nprovenance: unverified" },
+      "confidence": 0.6
+    }
+  ]
+}
