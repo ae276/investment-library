@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/write-redirects.mjs",
+    "build": "node scripts/fetch-covers.mjs && astro build && node scripts/write-redirects.mjs",
     "preview": "astro preview",
     "check": "astro check",
     "migrate": "node scripts/migrate-legacy.mjs"
