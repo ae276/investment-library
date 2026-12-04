@@ -1171,18 +1171,18 @@
       "state": "pending"
     },
     "tower-of-basel": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-04",
       "run": "pilot-02",
       "scores": {
         "accuracy": 4,
-        "fidelity": 3,
-        "coverage": 3,
+        "fidelity": 4,
+        "coverage": 4,
         "structure": 4,
         "language": 4,
         "audio": 5
       },
-      "weighted": 3.7
+      "weighted": 4.1
     },
     "trade-wars-are-class-wars": {
       "state": "pending"
