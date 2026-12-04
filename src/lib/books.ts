@@ -33,7 +33,9 @@ export function stats(b: Book) {
 export const minutesLabel = (m: number, exact = true) => `${exact ? '' : 'כ-'}${m} דק׳`;
 
 export const bookAudio = (b: Book) => (b.data.audio ? audioUrl(b.data.audio.file) : undefined);
-export const bookCover = (b: Book) => (b.data.cover ? coverUrl(b.data.cover) : undefined);
+// `cover` is a file name on R2, or a full https:// URL for covers found elsewhere (e.g. Open Library)
+export const bookCover = (b: Book) =>
+  b.data.cover ? (/^https:\/\//.test(b.data.cover) ? b.data.cover : coverUrl(b.data.cover)) : undefined;
 
 /** All books in catalog order (category order, then id). */
 export async function allBooks() {
