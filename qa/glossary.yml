@@ -1,0 +1,292 @@
+# מילון מונחים ותעתיק שמות
+#
+# כל הסיכומים כותבים שם או מונח באותה צורה בדיוק: גם באתר וגם בהקלטה.
+# הטיוטה חולצה אוטומטית מ-417 הסיכומים המוקלטים ב-4.12.2026:
+# כל שורה כאן היא שם שמופיע ביותר מצורה אחת.
+#
+# שדות:
+#   he         הצורה הקנונית (כפי שתיכתב בטקסט)
+#   variants   צורות שיתוקנו לצורה הקנונית; scripts/qa-lint.mjs מוצא אותן גם עם תחיליות ו/ה/ב/ל/מ/ש/כ
+#   scope      (לא חובה) slugs של ספרים שבהם הבדיקה חלה. בלי scope: בכל הספרייה
+#   seen       כמה פעמים כל צורה מופיעה היום בגוף הסיכומים, לפי סדר: [he, ...variants].
+#              0 ליד צורה = היא מופיעה רק בשם המחבר באתר (author_he). מתעדכן עם: node scripts/qa-lint.mjs --glossary
+#   status     draft = הצעה שממתינה לאישור; approved = מאושר. הסוכנים אוכפים רק approved
+#   why        הנימוק לבחירה
+#
+# כלל הבחירה: הצורה הנפוצה בטקסט, אלא אם צורה אחרת נקראת נכון יותר בקול.
+
+people:
+  # --- שמות שמופיעים בכל הספרייה ---
+  - en: Charlie Munger
+    he: מאנגר
+    variants: [מנגר, מונגר]
+    seen: [142, 2, 1]
+    status: draft
+    why: הנפוצה
+  - en: John Maynard Keynes
+    he: קיינס
+    variants: [קינס]
+    seen: [26, 1]
+    status: draft
+    why: הכתיב המקובל בעברית. "קינס" עלול להיקרא "קינֵס"
+  - en: Lehman Brothers
+    he: ליהמן
+    variants: [להמן, לימן]
+    seen: [37, 4, 3]
+    status: draft
+    why: הנפוצה
+  - en: Berkshire Hathaway
+    he: ברקשייר
+    variants: [ברקשיר]
+    seen: [39, 4]
+    status: draft
+    why: הנפוצה
+  - en: Timothy Geithner
+    he: גייתנר
+    variants: [גייטנר]
+    seen: [40, 2]
+    status: draft
+    why: הנפוצה
+  - en: Jim Simons
+    he: סיימונס
+    variants: [סימונס]
+    seen: [12, 6]
+    status: draft
+    why: נהגה "סַיימונס"
+  - en: Daniel Kahneman
+    he: כהנמן
+    variants: [קהנמן]
+    seen: [99, 1]
+    status: draft
+    why: הנפוצה
+  - en: Richard Thaler
+    he: תיילר
+    variants: ["ת'יילר", טיילר]
+    seen: [32, 3, 4]
+    status: draft
+    why: הנפוצה. "טיילר" הוא שם אחר
+  - en: Cass Sunstein
+    he: סאנסטיין
+    variants: [סנסטיין, סאנסטין]
+    seen: [0, 4, 13]
+    status: draft
+    why: כמו בשם המחבר באתר
+  - en: John Kenneth Galbraith
+    he: גלבריית
+    variants: [גלברייט]
+    seen: [25, 0]
+    status: draft
+    why: הנפוצה. th בסוף מילה נכתב ת בלי גרש, כמו בתורפ
+  - en: Benjamin Graham
+    he: גרהם
+    variants: [גראהם]
+    seen: [197, 2]
+    status: draft
+    why: הנפוצה
+  - en: Friedrich Hayek
+    he: האייק
+    variants: [הייק, האיק]
+    seen: [0, 1, 0]
+    status: draft
+    why: הכתיב המקובל בעברית
+  - en: Peter Lynch
+    he: "לינץ'"
+    variants: [לינץ]
+    seen: [136, 1]
+    status: draft
+    why: הנפוצה
+  - en: Howard Marks
+    he: מארקס
+    variants: [מרקס]
+    scope: [the-most-important-thing, mastering-the-market-cycle, oaktree]
+    seen: [101, 12]
+    status: draft
+    why: '"מרקס" שמור לקרל מרקס. לכן הבדיקה רק בספרים של הווארד מארקס'
+  - en: JPMorgan
+    he: "ג'יי פי מורגן"
+    variants: ["ג׳יי פי מורגן"]
+    seen: [5, 4]
+    status: draft
+    why: כלל הגרש האחיד
+
+  # --- שם המחבר באתר שונה משמו בגוף הסיכום ---
+  - en: Seth Klarman
+    he: קלארמן
+    variants: [קלרמן]
+    seen: [85, 3]
+    status: draft
+    why: הנפוצה בגוף הסיכום. גם author_he יעודכן ל"סת' קלארמן"
+  - en: Edward Thorp
+    he: תורפ
+    variants: ["ת'ורפ"]
+    seen: [27, 4]
+    status: draft
+    why: 'הצעה לכלל: th נכתב ת בלי גרש, כי "ת׳" לא נקרא באופן צפוי. גם author_he יעודכן'
+  - en: William Thorndike
+    he: תורנדייק
+    variants: ["ת'ורנדייק"]
+    seen: [3, 0]
+    status: draft
+    why: אותו כלל כמו תורפ
+  - en: Jack Schwager
+    he: שוואגר
+    variants: [שווגר]
+    seen: [18, 11]
+    status: draft
+    why: הנפוצה, ונקראת נכון
+  - en: Thornton O'glove
+    he: אוגלאב
+    variants: [אוגלוב]
+    seen: [0, 13]
+    status: draft
+    why: '"אוגלוב" נקרא "אוֹגְלוֹב". הנהגה הנכונה קרובה ל"אוֹגְלָאב"'
+  - en: Walter Bagehot
+    he: "בג'הוט"
+    variants: ["בג'ט"]
+    seen: [0, 36]
+    status: draft
+    why: 'להחלטתך. "בג׳הוט" הוא הכתיב המקובל, אבל השם נהגה "בֶּג׳ֶט", כמו שכתוב היום בגוף הסיכום'
+  - en: Robert McNally
+    he: מקנאלי
+    variants: [מקנלי]
+    seen: [12, 0]
+    status: draft
+    why: הנפוצה
+  - en: Sebastian Mallaby
+    he: מלאבי
+    variants: [מלבי]
+    seen: [46, 9]
+    status: draft
+    why: הנפוצה
+  - en: Nick Maggiulli
+    he: "מג'ולי"
+    variants: ["מאג'ולי"]
+    seen: [26, 0]
+    status: draft
+    why: הנפוצה
+  - en: William Goetzmann
+    he: גצמן
+    variants: [גץמן]
+    seen: [14, 0]
+    status: draft
+    why: ץ סופית באמצע מילה היא שגיאת כתיב
+  - en: Mark Spitznagel
+    he: שפיצנאגל
+    variants: [שפיצנגל]
+    seen: [0, 13]
+    status: draft
+    why: 'בלי א "שפיצנגל" עלול להיקרא "שְׁפִּיצְנֶגֶל"'
+  - en: Sam Walton
+    he: וולטון
+    variants: [ולטון]
+    seen: [23, 0]
+    status: draft
+    why: הנפוצה
+  - en: Mohnish Pabrai
+    he: פאבראי
+    variants: [פבראי]
+    seen: [45, 8]
+    status: draft
+    why: הנפוצה
+  - en: Eswar Prasad
+    he: פרסאד
+    variants: [פראסאד]
+    seen: [12, 0]
+    status: draft
+    why: הנפוצה
+  - en: Guy Spier
+    he: ספייר
+    variants: [ספיר]
+    scope: [the-education-of-a-value-investor]
+    seen: [0, 40]
+    status: draft
+    why: '"ספיר" ייקרא "סַפִּיר". השם נהגה "ספַּייר"'
+  - en: Phil Rosenzweig
+    he: רוזנצוויג
+    variants: [רוזנצווייג]
+    seen: [7, 6]
+    status: draft
+    why: כמו בשם המחבר באתר
+  - en: James Montier
+    he: מונטייה
+    variants: [מונטיה]
+    seen: [27, 29]
+    status: draft
+    why: '"מונטיה" עלול להיקרא "מוֹנְטְיָה"'
+  - en: Julia Galef
+    he: גאלף
+    variants: [גיילף]
+    seen: [2, 7]
+    status: draft
+    why: 'להחלטתך: לבדוק איך היא הוגה את שמה'
+  - en: Barry Nalebuff
+    he: ניילבאף
+    variants: [נייילבוף]
+    seen: [5, 0]
+    status: draft
+    why: '"נייילבוף" באתר הוא שגיאת הקלדה (שלוש י)'
+  - en: Charles (שם פרטי)
+    he: "צ'רלס"
+    variants: ["צ'ארלס"]
+    seen: [28, 1]
+    status: draft
+    why: הנפוצה בגוף הסיכומים. author_he של שבעה ספרים יעודכן
+  - en: Charles Mulford
+    he: מאלפורד
+    variants: [מולפורד]
+    seen: [0, 4]
+    status: draft
+    why: 'נהגה "מַאלפורד"'
+  - en: Alice Schroeder
+    he: שרודר
+    variants: [שרדר]
+    seen: [3, 0]
+    status: draft
+    why: '"שרדר" נקרא "שַׁרְדֶר"'
+  - en: Jacob Goldstein
+    he: גולדסטיין
+    variants: [גולדסטין]
+    seen: [0, 6]
+    status: draft
+    why: כמו בשם המחבר באתר
+  - en: John Mihaljevic
+    he: "מיהלייביץ'"
+    variants: [מיהליביץ]
+    seen: [3, 0]
+    status: draft
+    why: 'הנפוצה. ץ׳ נקרא "צ׳" כמו בשם המקורי. author_he יעודכן'
+  - en: Guy Thomas
+    he: תומאס
+    variants: [תומס]
+    scope: [free-capital]
+    seen: [0, 4]
+    status: draft
+    why: כמו בשם המחבר באתר
+  - en: Rishi Narang
+    he: נאראנג
+    variants: [נראנג]
+    seen: [0, 2]
+    status: draft
+    why: כמו בשם המחבר באתר
+
+terms:
+  - en: hedge fund
+    he: קרן גידור
+    variants: ["הדג' פאנד"]
+    seen: [21, 1]
+    status: draft
+    why: המונח המקובל
+  - en: ETF
+    he: קרן סל
+    variants: [ETF]
+    seen: [18, 0]
+    status: draft
+    why: '"תעודת סל" היא מכשיר ישראלי מסוים. בסיכומים מדובר בקרנות סל'
+  - en: Federal Reserve
+    he: הפדרל ריזרב
+    variants: []
+    seen: [27]
+    status: draft
+    why: '"הפד" מותר אחרי שהשם המלא הוזכר פעם אחת באותו סיכום'
+
+# הכלל לגרש: הגרש בשמות לועזיים הוא ' (אפוסטרוף רגיל), לא ׳. ראו qa/tts-rules.md כלל 6.

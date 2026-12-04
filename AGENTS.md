@@ -14,6 +14,7 @@ Built with Astro, deployed to GitHub Pages by GitHub Actions. Audio and covers l
 | `site.config.mjs` | **All addresses**: site URL, base path, R2 media URL, analytics token. Change a domain here only. |
 | `src/content.config.ts` | The schema. The build fails if a book file doesn't match it. |
 | `src/` | Layouts, components, pages, player and search scripts, styles. |
+| `qa/`, `.claude/agents/qa-*.md`, `.claude/commands/qa-run.md` | Quality control of the summaries before high-quality recording. Start with `qa/README.md`. |
 | `scripts/migrate-legacy.mjs` | One-time migration from the old site. Do not run it again (it refuses to overwrite without `--force`). |
 | `SYSTEM_REVIEW.md`, `docs/design/` | Audit and work plan. The current visual direction is "C · glass" (approved 04.12.2026): Heebo, warm neutral background with soft colour fields, glass surfaces, black pill buttons. |
 
@@ -56,7 +57,7 @@ Summary paragraphs, separated by a blank line.
 
 `cover` may also be a full `https://` URL (used for 28 classics whose covers come from Open Library).
 
-Optional fields: `subtitle` (edition note), `tags`, `level` (`מבוא` / `בינוני` / `מתקדם`), `takeaways` (list, shown instead of the blurb at the top of the book page), `chapters` (`[{title, start}]`, seconds, shown as a clickable table of contents), `updated`, `provenance: unverified`.
+Optional fields: `subtitle` (edition note), `tags`, `level` (`מבוא` / `בינוני` / `מתקדם`), `takeaways` (list, shown instead of the blurb at the top of the book page), `chapters` (`[{title, start}]`, seconds, shown as a clickable table of contents), `updated`, `provenance: unverified`, `qa_status` and `qa_date` (written only by the quality-control run).
 
 To mark a planned book as recorded: add `audio.file`, change `status` to `recorded`, add the summary body.
 
@@ -69,6 +70,10 @@ To mark a planned book as recorded: add `audio.file`, change `status` to `record
 - The blurb is also the hover summary on every cover: keep it to 2-3 sentences.
 - Every UI change is checked on mobile and desktop, light and dark (screenshots in the PR).
 - Keep `listened_v1` (localStorage key) as is: users' "listened" marks depend on it.
+
+## Quality control
+
+Every recorded summary goes through `/qa-run` (five reviewer agents, a chief editor, a verifier) before it is re-recorded. Only books with `qa_status: approved` or `approved-after-fixes` go to recording. Pilot: one book per run; afterwards batches of 5. Spelling of names follows `qa/glossary.yml`; read-aloud rules are in `qa/tts-rules.md`. Check a summary mechanically with `node scripts/qa-lint.mjs <slug>`.
 
 ## Run locally
 

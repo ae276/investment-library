@@ -48,6 +48,9 @@ const books = defineCollection({
       cover: z.string().regex(/\.(jpg|jpeg|png|webp)$/).optional(),
       added: z.coerce.date().optional(),
       updated: z.coerce.date().optional(),
+      // Quality control (qa/README.md). Only "approved" books go to high-quality recording.
+      qa_status: z.enum(['approved', 'approved-after-fixes', 'needs-decision', 'needs-rewrite']).optional(),
+      qa_date: z.coerce.date().optional(),
     })
     .superRefine((b, ctx) => {
       if (b.status === 'recorded' && !b.audio)
