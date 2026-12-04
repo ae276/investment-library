@@ -12,6 +12,7 @@ note: חשיבה, מחזורים, סיכון מדרגה שנייה
 provenance: unverified
 audio:
   file: the-most-important-thing.mp3
+cover: https://covers.openlibrary.org/b/id/10001222-L.jpg
 added: 2026-11-14
 ---
 

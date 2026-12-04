@@ -12,6 +12,7 @@ note: היסוד; מהדורה עם הערות Zweig
 provenance: unverified
 audio:
   file: the-intelligent-investor.mp3
+cover: https://covers.openlibrary.org/b/id/36434-L.jpg
 added: 2026-11-14
 ---
 

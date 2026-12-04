@@ -12,6 +12,7 @@ note: מסע אישי של מנהל קרן
 provenance: unverified
 audio:
   file: the-education-of-a-value-investor.mp3
+cover: https://covers.openlibrary.org/b/id/10210622-L.jpg
 added: 2026-11-15
 ---
 

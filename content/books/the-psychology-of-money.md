@@ -12,6 +12,7 @@ note: התנהגות מול כסף; קריא מאוד
 provenance: unverified
 audio:
   file: the-psychology-of-money.mp3
+cover: https://covers.openlibrary.org/b/id/10389354-L.jpg
 added: 2026-11-14
 ---
 

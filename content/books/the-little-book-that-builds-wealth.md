@@ -12,6 +12,7 @@ note: חפירים כלכליים
 provenance: unverified
 audio:
   file: the-little-book-that-builds-wealth.mp3
+cover: https://covers.openlibrary.org/b/id/7915755-L.jpg
 added: 2026-11-15
 ---
 

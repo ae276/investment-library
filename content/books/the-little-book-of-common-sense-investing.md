@@ -12,6 +12,7 @@ note: מדדים ועלויות
 provenance: unverified
 audio:
   file: the-little-book-of-common-sense-investing.mp3
+cover: https://covers.openlibrary.org/b/id/10464385-L.jpg
 added: 2026-11-14
 ---
 

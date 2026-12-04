@@ -12,6 +12,7 @@ note: ציטוטי משקיעים לפי נושא
 provenance: unverified
 audio:
   file: the-art-of-value-investing.mp3
+cover: https://covers.openlibrary.org/b/id/7461144-L.jpg
 added: 2026-11-15
 ---
 

@@ -12,6 +12,7 @@ note: איכות במחיר הוגן
 provenance: unverified
 audio:
   file: investing-for-growth.mp3
+cover: https://covers.openlibrary.org/b/id/10508404-L.jpg
 added: 2026-11-15
 ---
 

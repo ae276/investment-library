@@ -12,6 +12,7 @@ note: עבודת האנליסט
 provenance: unverified
 audio:
   file: best-practices-for-equity-research-analysts.mp3
+cover: https://covers.openlibrary.org/b/id/6852335-L.jpg
 added: 2026-11-15
 ---
 

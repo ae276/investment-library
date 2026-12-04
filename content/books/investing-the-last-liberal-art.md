@@ -12,6 +12,7 @@ note: חשיבה רב-תחומית
 provenance: unverified
 audio:
   file: investing-the-last-liberal-art.mp3
+cover: https://covers.openlibrary.org/b/id/7756059-L.jpg
 added: 2026-11-15
 ---
 

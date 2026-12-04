@@ -12,6 +12,7 @@ note: הבסיס; חלק מהמחקרים לא שוחזרו
 provenance: unverified
 audio:
   file: thinking-fast-and-slow.mp3
+cover: https://covers.openlibrary.org/b/id/13290711-L.jpg
 added: 2026-11-14
 ---
 
