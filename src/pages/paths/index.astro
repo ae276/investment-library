@@ -1,0 +1,21 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { url } from '../../lib/books';
+const paths = await getCollection('paths');
+---
+<Base title="מסלולי למידה" description="מסלולי האזנה מסודרים: יסודות השקעות הערך, אשראי, 2008 ופסיכולוגיה של המשקיע." nav="paths">
+  <div class="wrap page-head">
+    <h1 class="page-title">מסלולי למידה</h1>
+    <p class="page-lead">כמה ספרים בסדר מומלץ, כדי להבין נושא מההתחלה.</p>
+    <div class="tiles" style="margin-top: 24px">
+      {paths.map((p) => (
+        <a class="tile glass" href={url(`paths/${p.id}/`)}>
+          <div class="n">מסלול · {p.data.books.length} ספרים</div>
+          <h3>{p.data.name}</h3>
+          {p.data.description && <p>{p.data.description}</p>}
+        </a>
+      ))}
+    </div>
+  </div>
+</Base>

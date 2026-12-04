@@ -1,8 +1,8 @@
 ---
 import { getCollection, getEntries, type CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import TopBar from '../../components/TopBar.astro';
 import BookCard from '../../components/BookCard.astro';
+import Icon from '../../components/Icon.astro';
 import { allCategories, url } from '../../lib/books';
 
 export async function getStaticPaths() {
@@ -12,13 +12,13 @@ export async function getStaticPaths() {
 const { path } = Astro.props as { path: CollectionEntry<'paths'> };
 const [books, cats] = await Promise.all([getEntries(path.data.books), allCategories()]);
 ---
-<Base title={path.data.name} description={`מסלול האזנה: ${path.data.name}. ${path.data.description ?? ''}`}>
-  <div class="wrap">
-    <TopBar back={{ href: url(), label: 'לספרייה' }} />
-    <div class="kicker" style="margin-top:8px">מסלול · {books.length} ספרים</div>
+<Base title={path.data.name} description={`מסלול האזנה: ${path.data.name}. ${path.data.description ?? ''}`} nav="paths">
+  <div class="wrap page-head">
+    <a class="back" href={url('paths/')}><Icon name="chev-right" size={12} /> כל המסלולים</a>
+    <div class="kicker" style="margin-top: 12px">מסלול · {books.length} ספרים</div>
     <h1 class="page-title">{path.data.name}</h1>
     {path.data.description && <p class="page-lead">{path.data.description}. מומלץ להאזין לפי הסדר.</p>}
-    <ol class="grid" style="margin-top:20px">
+    <ol class="grid" style="margin-top: 26px">
       {books.map((b) => <li><BookCard book={b} cats={cats} /></li>)}
     </ol>
   </div>

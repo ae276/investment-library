@@ -1,12 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
-import TopBar from '../components/TopBar.astro';
 import { url } from '../lib/books';
 ---
 <Base title="הדף לא נמצא" noindex>
-  <div class="wrap">
-    <TopBar />
-    <h1 class="page-title" style="margin-top:40px">הדף לא נמצא</h1>
-    <p class="page-lead">ייתכן שהכתובת השתנתה. אפשר לחזור <a class="link" href={url()}>לספרייה</a> ולחפש את הספר לפי שם או מחבר.</p>
+  <div class="wrap page-head">
+    <h1 class="page-title">הדף לא נמצא</h1>
+    <p class="page-lead">ייתכן שהכתובת השתנתה. אפשר לחזור <a class="link" href={url()}>לספרייה</a> או <a class="link" href={url('search/')}>לחפש</a> את הספר.</p>
   </div>
 </Base>

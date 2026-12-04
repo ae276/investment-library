@@ -2,82 +2,71 @@
 import { getCollection } from 'astro:content';
 import { SITE } from '../../site.config.mjs';
 import Base from '../layouts/Base.astro';
-import TopBar from '../components/TopBar.astro';
-import Tabs from '../components/Tabs.astro';
-import BookCard from '../components/BookCard.astro';
+import Shelf from '../components/Shelf.astro';
 import Icon from '../components/Icon.astro';
-import { allBooks, allCategories, categoryUrl, recent, url } from '../lib/books';
+import { allBooks, allCategories, categoryUrl, url } from '../lib/books';
+import { homeShelves } from '../lib/home';
 
 const [books, cats, paths] = await Promise.all([allBooks(), allCategories(), getCollection('paths')]);
 const recorded = books.filter((b) => b.data.status === 'recorded');
-const planned = books.length - recorded.length;
-const latest = recent(books, 12);
-const catRows = cats
-  .map((c) => ({ c, n: recorded.filter((b) => b.data.category.id === c.id).length }))
-  .filter((r) => r.n > 0);
+const byCat = (id: string) => recorded.filter((b) => b.data.category.id === id);
+const shelves = homeShelves(cats).map((c) => ({ c, list: byCat(c.id) })).filter((s) => s.list.length > 0);
+const shelfIds = new Set(shelves.map((s) => s.c.id));
+const otherTopics = cats.map((c) => ({ c, n: byCat(c.id).length })).filter((t) => t.n > 0 && !shelfIds.has(t.c.id));
 ---
-<Base>
-  <div class="wrap">
-    <TopBar />
+<Base nav="home">
+  <div class="wrap" data-home data-search-url={url('search/')}>
     <h1 class="sr-only">{SITE.name}: {SITE.tagline}</h1>
-    <div class="search" data-search-root data-index={url('search-index.json')}>
-      <Icon name="search" size={17} />
-      <label class="sr-only" for="q">חיפוש</label>
-      <input id="q" type="search" placeholder="חיפוש ספר, מחבר או נושא" autocomplete="off" enterkeyhint="search" />
-    </div>
-    <Tabs current="available" recorded={recorded.length} planned={planned} />
 
-    <section class="shelf" data-results hidden aria-live="polite">
-      <div class="toolbar"><span class="count" data-results-count></span></div>
-      <div class="grid" data-results-grid></div>
+    <section class="hero">
+      <!-- Shown when nothing is in progress in this browser -->
+      <div data-hero-static>
+        <div class="hero-title" aria-hidden="true">{SITE.name}</div>
+        <p>{SITE.tagline}. אפשר להאזין, לקרוא, או גם וגם.</p>
+        <div class="actions">
+          <a class="btn primary" href={url('paths/')}>מאיפה להתחיל</a>
+          <a class="btn ghost" href={url('search/')}><Icon name="search" size={16} /> חיפוש ספר</a>
+        </div>
+        <div class="stats">{recorded.length} סיכומים מוקלטים · {cats.length} נושאים</div>
+      </div>
+      <!-- Filled from this browser's listening history -->
+      <div class="hero-resume" data-resume hidden>
+        <a class="big-cover" data-r-link tabindex="-1" aria-hidden="true"><div class="cover" data-r-cover></div></a>
+        <div>
+          <div class="kicker">המשך האזנה · <span data-r-pct></span></div>
+          <h2 style="font-size: clamp(34px, 6vw, 60px); font-weight: 800; line-height: 1; letter-spacing: -1.6px; margin-top: 8px" data-r-title></h2>
+          <p data-r-author style="margin-top: 10px"></p>
+          <div class="actions">
+            <button type="button" class="btn primary" data-r-play><Icon name="play" class="i-play" /><Icon name="pause" class="i-pause" /> המשך · <span data-r-left></span></button>
+            <a class="btn ghost" data-r-link>לעמוד הספר</a>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <div data-shelves>
-      <section class="shelf" data-resume hidden>
-        <div class="shelf-head"><h2>המשך האזנה</h2></div>
-        <div class="resume">
-          <a data-r-link tabindex="-1" aria-hidden="true"><div class="cover sm" data-r-cover></div></a>
-          <a class="meta" data-r-link>
-            <h3 data-r-title></h3>
-            <div class="by" data-r-author></div>
-            <div class="track"><i data-r-fill></i></div>
-            <div class="left" data-r-left></div>
+    {shelves.map(({ c, list }) => (
+      <Shelf id={`shelf-${c.id}`} title={c.data.name} books={list} cats={cats} href={categoryUrl(c.id)} count={list.length} />
+    ))}
+
+    <section class="shelf">
+      <div class="shelf-head"><h2>מסלולי למידה</h2><span class="spacer"></span><a class="all" href={url('paths/')}>הכל</a></div>
+      <div class="tiles">
+        {paths.map((p) => (
+          <a class="tile glass" href={url(`paths/${p.id}/`)}>
+            <div class="n">מסלול · {p.data.books.length} ספרים</div>
+            <h3>{p.data.name}</h3>
+            {p.data.description && <p>{p.data.description}</p>}
           </a>
-          <button type="button" class="play-lg" data-r-play>
-            <Icon name="play" size={18} class="i-play" /><Icon name="pause" size={18} class="i-pause" />
-          </button>
-        </div>
-      </section>
+        ))}
+      </div>
+    </section>
 
-      <section class="shelf">
-        <div class="shelf-head"><h2>נוספו לאחרונה</h2><a href={url('recent/')}>הכל</a></div>
-        <div class="row">{latest.map((b) => <BookCard book={b} cats={cats} />)}</div>
-      </section>
-
-      <section class="shelf">
-        <div class="shelf-head"><h2>התחילו כאן</h2></div>
-        <div class="paths">
-          {paths.map((p) => (
-            <a class="path" href={url(`paths/${p.id}/`)}>
-              <div class="n">מסלול · {p.data.books.length} ספרים</div>
-              <h3>{p.data.name}</h3>
-              {p.data.description && <p>{p.data.description}</p>}
-            </a>
-          ))}
-        </div>
-      </section>
-
-      <section class="shelf">
-        <div class="shelf-head"><h2>קטגוריות</h2></div>
-        <div class="rows two">
-          {catRows.map(({ c, n }) => (
-            <a href={categoryUrl(c.id)}>
-              <span>{c.data.name}</span>
-              <small>{n} ספרים <Icon name="chev-left" size={12} /></small>
-            </a>
-          ))}
-        </div>
-      </section>
-    </div>
+    <section class="shelf panel glass">
+      <div class="shelf-head"><h2>כל הנושאים</h2></div>
+      <div class="chips">
+        {otherTopics.map(({ c, n }) => <a class="chip" href={categoryUrl(c.id)}>{c.data.name}<small>{n}</small></a>)}
+        <a class="chip" href={url('upcoming/')}>בהפקה<small>{books.length - recorded.length}</small></a>
+      </div>
+    </section>
   </div>
 </Base>

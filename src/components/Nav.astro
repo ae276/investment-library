@@ -1,0 +1,19 @@
+---
+import { url } from '../lib/books';
+import Icon from './Icon.astro';
+import ThemeToggle from './ThemeToggle.astro';
+export type NavKey = 'home' | 'topics' | 'paths' | 'me' | 'search' | 'none';
+interface Props { active?: NavKey }
+const { active = 'none' } = Astro.props;
+const cur = (k: NavKey) => (active === k ? 'page' : undefined);
+---
+<div class="nav-row">
+  <nav class="nav glass" aria-label="ניווט ראשי">
+    <a href={url()} aria-current={cur('home')}>ספרייה</a>
+    <a href={url('topics/')} aria-current={cur('topics')}>נושאים</a>
+    <a href={url('paths/')} aria-current={cur('paths')}>מסלולים</a>
+    <a href={url('me/')} aria-current={cur('me')}>שלי</a>
+    <a class="ico" href={url('search/')} aria-current={cur('search')} aria-label="חיפוש"><Icon name="search" size={17} /></a>
+    <ThemeToggle />
+  </nav>
+</div>

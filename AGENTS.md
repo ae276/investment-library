@@ -9,12 +9,13 @@ Built with Astro, deployed to GitHub Pages by GitHub Actions. Audio and covers l
 |---|---|
 | `content/books/<slug>.md` | **One file per book.** YAML front matter + the summary text in Markdown. The file name is the slug and the URL (`/books/<slug>/`). |
 | `content/categories.yml` | The 20 categories, in site order. Books refer to a category by `id`. |
-| `content/paths.yml` | Learning paths shown under "התחילו כאן". `books:` is an ordered list of slugs. |
+| `content/paths.yml` | Learning paths (home page and /paths/). `books:` is an ordered list of slugs. |
+| `content/home.yml` | Which topic shelves the home page shows, in order (category ids). |
 | `site.config.mjs` | **All addresses**: site URL, base path, R2 media URL, analytics token. Change a domain here only. |
 | `src/content.config.ts` | The schema. The build fails if a book file doesn't match it. |
 | `src/` | Layouts, components, pages, player and search scripts, styles. |
 | `scripts/migrate-legacy.mjs` | One-time migration from the old site. Do not run it again (it refuses to overwrite without `--force`). |
-| `SYSTEM_REVIEW.md`, `docs/design/` | Audit, work plan and the approved design mockup. Section 3.5 is the visual reference. |
+| `SYSTEM_REVIEW.md`, `docs/design/` | Audit and work plan. The current visual direction is "C · glass" (approved 04.12.2026): Heebo, warm neutral background with soft colour fields, glass surfaces, black pill buttons. |
 
 ## Add a book (no code changes)
 
@@ -53,7 +54,7 @@ Summary paragraphs, separated by a blank line.
 
 3. Open a PR. The build validates the file; merge when CI is green.
 
-Optional fields: `subtitle` (edition note), `tags`, `level` (`מבוא` / `בינוני` / `מתקדם`), `takeaways` (list, replaces the "בקצרה" box with "תובנות מרכזיות"), `chapters` (`[{title, start}]`, seconds, shown as a clickable table of contents), `updated`, `provenance: unverified`.
+Optional fields: `subtitle` (edition note), `tags`, `level` (`מבוא` / `בינוני` / `מתקדם`), `takeaways` (list, shown instead of the blurb at the top of the book page), `chapters` (`[{title, start}]`, seconds, shown as a clickable table of contents), `updated`, `provenance: unverified`.
 
 To mark a planned book as recorded: add `audio.file`, change `status` to `recorded`, add the summary body.
 
@@ -62,7 +63,8 @@ To mark a planned book as recorded: add `audio.file`, change `status` to `record
 - Work on a branch and open a PR. Never push to `main` directly. One task = one PR.
 - Don't mix content changes and code changes in one PR.
 - Never hard-code `r2.dev`, the site URL or `/investment-library` anywhere: use `site.config.mjs` / `url()` from `src/lib/books.ts`.
-- Colours, fonts and spacing come from the tokens at the top of `src/styles/global.css`. No new colours in components.
+- Colours, fonts and spacing come from the tokens at the top of `src/styles/global.css` (light and dark). No new colours in components.
+- The blurb is also the hover summary on every cover: keep it to 2-3 sentences.
 - Every UI change is checked on mobile and desktop, light and dark (screenshots in the PR).
 - Keep `listened_v1` (localStorage key) as is: users' "listened" marks depend on it.
 

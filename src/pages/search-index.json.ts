@@ -13,6 +13,7 @@ export const GET: APIRoute = async () => {
       title: d.title_he, author: d.author_he,
       cover: bookCover(b) ?? null, color: coverColor(b, cats), label: coverLabel(b),
       minutes: minutesLabel(s.listenMin, s.listenExact), recorded: d.status === 'recorded',
+      blurb: d.blurb ?? null,
       nTitle: normalize(`${d.title_he} ${d.title}`),
       nAuthor: normalize(`${d.author_he} ${d.author}`),
       nMeta: normalize(`${catName.get(d.category.id)} ${d.tags.join(' ')} ${d.note ?? ''}`),

@@ -2,14 +2,13 @@
 import { render } from 'astro:content';
 import { SITE } from '../../../site.config.mjs';
 import Base from '../../layouts/Base.astro';
-import TopBar from '../../components/TopBar.astro';
-import BookCard from '../../components/BookCard.astro';
+import Shelf from '../../components/Shelf.astro';
 import Cover from '../../components/Cover.astro';
 import PlayButton from '../../components/PlayButton.astro';
 import Icon from '../../components/Icon.astro';
 import {
-  allBooks, allCategories, bookAudio, bookCover, bookUrl, categoryUrl, minutesLabel,
-  nextInCategory, related, stats, url, type Book,
+  allBooks, allCategories, bookAudio, bookCover, bookUrl, categoryUrl, coverColor, minutesLabel,
+  nextInCategory, related, stats, type Book,
 } from '../../lib/books';
 import { fmt } from '../../scripts/store';
 
@@ -24,7 +23,7 @@ const cat = cats.find((c) => c.id === d.category.id)!;
 const recorded = d.status === 'recorded';
 const s = stats(book);
 const { Content } = await render(book);
-const more = related(book, books, 4);
+const more = related(book, books, 10);
 const next = recorded ? nextInCategory(book, books) : undefined;
 
 const description = (d.blurb || d.note || `${d.title_he} מאת ${d.author_he}`).slice(0, 300);
@@ -63,58 +62,43 @@ const jsonld = {
   image={bookCover(book)}
   type="book"
   jsonld={jsonld}
+  tint={coverColor(book, cats)}
 >
   {recorded && <div class="readbar" aria-hidden="true"><i data-readbar></i></div>}
-  <div class="wrap">
-    <TopBar back={{ href: url(), label: 'לספרייה' }} />
-  </div>
-  <article class="book" data-book={book.id}>
-    <header class="book-head">
-      <a class="kicker" href={categoryUrl(cat.id)}>{cat.data.name}</a>
-      <h1>{d.title_he}</h1>
-      {d.title !== d.title_he && <div class="orig" lang="en">{d.title}</div>}
-      <div class="author">{d.author_he}{d.year && ` · ${d.year}`}</div>
-      {d.subtitle && <div class="edition">{d.subtitle}</div>}
-
-      {recorded ? (
-        <>
-          <div class="metarow">
-            <div><b>{minutesLabel(s.listenMin, s.listenExact)}</b><span>האזנה</span></div>
-            <div><b>{minutesLabel(s.readMin, false)}</b><span>קריאה</span></div>
-            <div><b>{d.level ?? d.year ?? '-'}</b><span>{d.level ? 'רמה' : 'שנה'}</span></div>
-          </div>
-          <div class="actions">
-            <PlayButton book={book} cats={cats} variant="primary" />
-            <button type="button" class="btn ghost" data-listened-toggle data-id={d.id} aria-pressed="false">
-              <Icon name="check" size={14} /> האזנתי
-            </button>
-          </div>
-        </>
-      ) : (
-        <p class="planned-note">הסיכום של הספר הזה עדיין בהפקה. בינתיים אפשר להכיר אותו בקצרה, או להאזין לספרים אחרים באותו נושא.</p>
-      )}
-    </header>
-
-    {(d.takeaways?.length || d.blurb || d.note) && (
-      <section class="take">
-        {d.takeaways?.length ? (
+  <article class="wrap" data-book={book.id}>
+    <header class="book-hero">
+      <div class="book-cover"><Cover book={book} cats={cats} eager /></div>
+      <div class="book-info">
+        <div class="meta">{d.author_he} · <a href={categoryUrl(cat.id)}>{cat.data.name}</a>{d.year && ` · ${d.year}`}</div>
+        <h1>{d.title_he}</h1>
+        {d.title !== d.title_he && <div class="orig" lang="en">{d.title}</div>}
+        {d.subtitle && <div class="edition">{d.subtitle}</div>}
+        {d.takeaways?.length
+          ? <ul class="blurb">{d.takeaways.map((t) => <li>{t}</li>)}</ul>
+          : d.blurb && <p class="blurb">{d.blurb}</p>}
+        {d.note && <p class="note">הערה: {d.note}</p>}
+        {recorded ? (
           <>
-            <h2>תובנות מרכזיות</h2>
-            <ul>{d.takeaways.map((t) => <li>{t}</li>)}</ul>
+            <div class="facts">
+              <span><b>{minutesLabel(s.listenMin, s.listenExact)}</b> האזנה</span>
+              <span><b>{minutesLabel(s.readMin, false)}</b> קריאה</span>
+            </div>
+            <div class="actions">
+              <PlayButton book={book} cats={cats} variant="primary" label={minutesLabel(s.listenMin, s.listenExact)} />
+              <a class="btn ghost" href="#text">קראו</a>
+              <button type="button" class="btn ghost" data-listened-toggle data-id={d.id} aria-pressed="false">
+                <Icon name="check" size={15} /> האזנתי
+              </button>
+            </div>
           </>
         ) : (
-          <>
-            <h2>בקצרה</h2>
-            {d.blurb && <p>{d.blurb}</p>}
-          </>
+          <p class="planned-note">הסיכום של הספר הזה עדיין בהפקה. בינתיים אפשר להאזין לספרים אחרים באותו נושא.</p>
         )}
-        {d.note && <p class="note">הערה: {d.note}</p>}
-      </section>
-    )}
+      </div>
+    </header>
 
     {d.chapters?.length && (
-      <nav class="toc" aria-label="פרקים">
-        <h2>פרקים</h2>
+      <nav class="toc panel glass" aria-label="פרקים">
         {d.chapters.map((c) => (
           <button type="button" data-chapter={c.start}><span>{c.title}</span><time>{fmt(c.start)}</time></button>
         ))}
@@ -122,24 +106,20 @@ const jsonld = {
     )}
 
     {recorded && (
-      <div class="prose" data-prose>
-        <Content />
-      </div>
+      <section class="prose-panel" id="text" aria-label="התקציר המלא">
+        <div class="prose" data-prose><Content /></div>
+      </section>
     )}
 
     {next && (
-      <a class="next" href={bookUrl(next)}>
+      <a class="next glass" href={bookUrl(next)}>
         <Cover book={next} cats={cats} size="xs" />
-        <div><small>הבא בקטגוריה</small><b>{next.data.title_he}</b><span>{next.data.author_he}</span></div>
+        <div><small>הבא בנושא</small><b>{next.data.title_he}</b></div>
+        <span style="flex: 1"></span><Icon name="chev-left" size={14} />
       </a>
     )}
 
-    {more.length > 0 && (
-      <section class="shelf">
-        <div class="shelf-head"><h2>עוד באותו נושא</h2><a href={categoryUrl(cat.id)}>הכל</a></div>
-        <div class="row">{more.map((b) => <BookCard book={b} cats={cats} />)}</div>
-      </section>
-    )}
+    {more.length > 0 && <Shelf id="related" title="עוד באותו נושא" books={more} cats={cats} href={categoryUrl(cat.id)} />}
   </article>
 
   <script>

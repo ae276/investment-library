@@ -6,22 +6,16 @@ interface Props { book: Book; cats: Category[] }
 const { book, cats } = Astro.props;
 const recorded = book.data.status === 'recorded';
 const s = stats(book);
+const dur = recorded ? minutesLabel(s.listenMin, s.listenExact) : 'בהפקה';
 ---
 <article class="card" data-book-id={book.data.id} data-slug={book.id}>
+  <div class="cover-box">
+    <a href={bookUrl(book)} tabindex="-1" aria-hidden="true"><Cover book={book} cats={cats} summary={dur} /></a>
+    {recorded && <PlayButton book={book} cats={cats} />}
+  </div>
   <a class="card-link" href={bookUrl(book)}>
-    <Cover book={book} cats={cats} />
     <h3>{book.data.title_he}</h3>
-    <div class="by">{book.data.author_he}</div>
+    <div class="by">{book.data.author_he} · {dur}</div>
   </a>
   <div class="progress" aria-hidden="true"><i></i></div>
-  <div class="foot">
-    {recorded ? (
-      <>
-        <span class="dur">{minutesLabel(s.listenMin, s.listenExact)}</span>
-        <PlayButton book={book} cats={cats} />
-      </>
-    ) : (
-      <span class="tag">בהפקה</span>
-    )}
-  </div>
 </article>
