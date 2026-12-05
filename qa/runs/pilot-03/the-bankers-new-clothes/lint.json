@@ -1,0 +1,28 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 1,
+      "quote": "The Bankers New Clothes"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 5,
+    "severity": "minor",
+    "location": {
+      "paragraph": 19,
+      "quote": "ב\"מחיר"
+    },
+    "problem": "ראשי תיבות שאינם ברשימת המוכרים; לכתוב במלואם",
+    "confidence": 1
+  }
+]
