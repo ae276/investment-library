@@ -1,0 +1,9 @@
+{
+  "book": "tower-of-basel",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 3, "coverage": 3, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל שינוי בקובץ תואם הכרעה, וכל הכרעות accept/modify הוחלו. ה-front matter לא השתנה ו-qa-lint נקי. התוספות והשינויים העובדתיים אומתו מול בלאונט, הותורן וקירקוס, וקירקוס אומת ישירות ולא רק דרך סיכום. הציונים נשארים מופחתים בגלל הממצאים שהועברו לאסף (fidelity-03 ב-q1, יתרת coverage-01, coverage-02 ו-structure-01/03 ב-q2) ובגלל ממצאים שנדחו (facts-02, language-10)."
+}
