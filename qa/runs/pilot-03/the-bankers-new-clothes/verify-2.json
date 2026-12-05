@@ -1,0 +1,44 @@
+{
+  "book": "the-bankers-new-clothes",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 4, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_match_decisions": "ב-git diff HEAD יש עשרה מקטעי שינוי, וכולם מכוסים בחמש הכרעות ה-answers. q1: author_he. q2: title_he ו'בתרגום חופשי' בפתיחה. q3: המשפט האחרון ב-blurb. q4: ייחוס בנק אוף אינגלנד בפסקה החמישית ופרק המקורות. q5: פסקת המשבר וההדבקה, איחוד פסקאות עשרים וארבע ועשרים וחמש, ושתי פסקאות הפוליטיקה. כל משפט שנוסף מופיע ב-added_sentences, ואין שינוי בלי הכרעה. שינוי המילון (Anat Admati) תואם את q1 ואושר. ב-qa/calibration.md נוספה שורת המתזמר, ושום דבר אחר בו לא השתנה.",
+    "front_matter": "בהשוואה ל-HEAD השתנו רק השורות title_he, author_he ו-blurb. ה-blurb נשאר בשלושה משפטים, וכל השדות האחרים זהים, כולל qa_status ו-qa_date.",
+    "sources_checked": [
+      "BillMoyers, 13.6.2014: הדף מציין שהטקסט 'Excerpted from The Bankers New Clothes'. בדף מופיעים 'two-way dependence', 'cooperation to make the investments the politicians favor', 'Bankers know more about banking', 'recruits from the industry', 'hope to receive job offers in the future', 'harder to detect' ו-'significant pressure from the public'. בקטע מוזכרים בשמם גרינספן, לויט, רובין ודיימון, אבל הסיכום לא הזכיר אף אחד מהם, ולכן אין בו האשמה אישית.",
+      "Stanford GSB, 28.1.2013: 'People like convenient narratives… particularly if those narratives disguise their own responsibility for failed policies' הוא ציטוט מהספר. 'exposing the invalid arguments that were being given against reform' הוא נוסח המחברים, בפרפרזה של הכותב.",
+      "עדות אדמתי, 31.7.2014: העדות ניתנה בפני ועדת משנה של ועדת הבנקאות בסנאט. ה\"ש 5 אומרת שהדינמיקה של ההדבקה מוסברת בפרק 5. ה\"ש 6 אומרת שהקטע מעובד מעמוד 11 בספר ושהמשבר מתואר בפרקים 5 ו-9. בטקסט עצמו מופיעים מחירי המניות, הקרנות הכספיות, הפסקת ההלוואות בין הבנקים והמכירות בבהלה, וכן המשפטים על איי איי ג'י ועל 'implosion of a system… too fragile, reckless, and distorted'. ה\"ש 40 מכנה את החששות מבנקאות צל ומפגיעה בתחרותיות 'invalid' ומפנה לפרקים 12 ו-13, שהם שני הפרקים האחרונים מתוך 13 לפי Project MUSE.",
+      "Project MUSE: 13 פרקים. פרק 5 הוא 'Banking Dominos' (עמודים 60 עד 78). החלק השלישי נקרא 'Moving Forward', ובו פרק 12 'The Politics of Banking' ופרק 13 'Other People's Money'.",
+      "Parade (גרסה 8.4.2024): בדף מופיע 'reflects the politics of banking'. בטענה 4 כתוב שהבנקים 'not taking into account the effects of their decisions on others', עם הפניה לפרק 5. זה תומך בפרפרזה 'נזק שאינו מופיע בחשבונות הבנק', ובפרשנות שמסומנת בטקסט כפרשנות של הסקירה.",
+      "Despain, LSE: 'magnified losses of a few banks can be contagious (60-65)'. העמודים האלה נמצאים בפרק 5 של המהדורה המקורית, והמשפט כתוב בקול הסוקר.",
+      "Stanford GSB, 24.4.2014: אדמתי אומרת בראיון 'there is still insufficient political will to diagnose the key distortions'.",
+      "אדמתי, דצמבר 2015: 'propose that equity requirements be set at 30 percent of total assets' עם ירידה מותרת עד 20 אחוזים, וגם 'The intense lobbying by banks against any increase in required equity only reinforces the view…'.",
+      "Moreira, Journal of Financial Innovation 1(3), 2015: 'bank capital (equity) should be between 20% and 30% of total assets'. זה המקור השני, שאינו בלוג, ליעד שבפתיחה וב-blurb. גם איגלסיאס בסלייט כותב '20 to 30 percent'. הבלוג cityeconomist הוסר מהרשימה.",
+      "Honohan, Irish Times, 18.5.2013: 'the US financial industry spent $477 million on lobbying in 2011 alone'. הונוהן מציג את הנתון כמשהו שהקוראים ימצאו בספר, ולכן 'הונוהן מביא בביקורתו' הוא ייחוס נכון, ואף זהיר.",
+      "Bank of England QB 2013 Q3 (Farag, Harland, Nixon, 17.9.2013): המאמר מתאר הון כ-'a form of funding — one that can absorb losses', ובעיות נזילות כ-'interactions between funding and the asset side of the balance sheet', כשאין די מזומן לפרוע למפקידים ולנושים. הנוסח 'מאמר בעלון הרבעוני… משנת אלפיים ושלוש עשרה… מקור מימון שיכול לספוג הפסד' תואם את המקור.",
+      "Princeton node/416: המהדורה המעודכנת של הספר, 2014. את Myerson JEL, המצגת של מאירסון וסלייט אימת כבר verify-1."
+    ],
+    "expansion_rules": "לא נעשה שימוש בסעיף 'לא אומת'. פרק 13 מוזכר רק בשמו ובהפניה של אדמתי בעדות. הטקסט לא טוען שהקטע ב-BillMoyers לקוח מפרק 12. פרטי פרק 5 שמקורם בזיכרון (Reserve Primary, נגזרים) לא נכללו. הטענה על 'מאזן כוחות' מסומנת כפרשנות של הסקירה. הייחוסים מבחינים כנדרש בין המחברים, אדמתי לבדה, הונוהן והסוקר.",
+    "merge_24_25": "כל טענות מאירסון שבמצגת נשמרו: קיזוז נגזרים ('Netting… should not conceal risks', GAAP מול IFRS), הון ביחס להתחייבויות כהצעה שלו ('Defining required equity in terms of assets seems fundamentally misleading'), הבטחות לנושים ('equity for their liabilities, to make them credible'), התחייבויות מחוץ למאזן, וסיכון ש'כלל טוב' יהפוך לארגון מחדש של מספרים. הוסרו רק הרחבות בקול הסוקר: סכום נקוב מול שווי שוק מול חשיפה לצד נגדי, ו'פשטות בהצגת יעד אינה פוטרת מחשבונאות טובה'.",
+    "lint": "הפלט של qa-lint זהה ל-lint.json: lint-01, שם הספר באנגלית בפתיחה, ו-lint-02, ב\"מחיר. שניהם חיוביים שגויים שנדחו בסבב 1, ואין ממצא חדש. בטקסט המוקרא 4,168 מילים, ואף פסקה חדשה אינה חוצה את רף 180 המילים (הארוכה שבהן 131). מספרים ושנים כתובים במילים, 'ליהמן' תואם את המילון, והציטוט מסומן במילים ('בלשונה של אדמתי')."
+  },
+  "score_notes": {
+    "accuracy": "4: facts-01 (minor) נדחה ונשאר פתוח. כל העובדות החדשות אומתו מול המקורות.",
+    "fidelity": "4: נסגרו fidelity-02 (q4) ו-fidelity-06 (q3). fidelity-03 הייתה בקשת אימות (confidence 0.45), ואימות מול המצגת של מאירסון, שנמצאת עכשיו ברשימת המקורות, הראה שהייחוס נכון. לכן היא לא מורידה את הציון, ובכך אני סוטה מ-verify-1. הערת סגנון: 'המחברים מתארים את מטרתם כחשיפה של הטיעונים הלא תקפים' מרחיב מעט את המקור, שאומר 'for months… exposing'. הנוסח נתמך גם בתיאור המו\"ל ('debunk the false and misleading claims').",
+    "coverage": "4: נסגרו coverage-01, 02 ו-03. פרק 13 מכוסה רק בשמו ובהפניה בעדות, כי תוכנו לא אומת.",
+    "structure": "4: structure-01 עד 03 (minor) נדחו. האורך 4,168 מילים, בתוך טווח המחוון. מעל ארבעת אלפים מילים נדרשת חלוקה לפרקים אחרי ההקלטה.",
+    "language": "4: נסגרו language-01, 02 ו-03. language-04, 05 ו-07 (minor) נדחו.",
+    "audio": "4: audio-06 (minor) נדחה. lint-01, lint-02, audio-01 ו-audio-02 הם חיוביים שגויים."
+  },
+  "weighted_average": 4.0,
+  "follow_ups": [
+    "השדה chapters יתווסף אחרי ההקלטה, כי בטקסט 4,168 מילים.",
+    "בפריט של העדות ברשימת המקורות כתוב 'Senate Banking Committee', אבל העדות ניתנה בפני ועדת המשנה Financial Institutions and Consumer Protection. הטקסט המוקרא ('ועדה של הסנאט') נכון. זו הערת סגנון ולא תנאי לאישור.",
+    "qa_status עדיין needs-decision, והמתזמר צריך לעדכן אותו. ההכרעות נשענות על הפירוש של 'המשך' כאישור ההמלצות, כפי שתועד ב-calibration.md."
+  ],
+  "summary": "כל השינויים בסבב התשובות תואמים את חמש ההכרעות. כל משפט חדש אומת מול הדף עצמו, עם ייחוס נכון ובלי שימוש בחומר שלא אומת. איחוד הפסקאות לא איבד אף טענה של מאירסון, ואין ממצא lint חדש. הממוצע המשוקלל הוא 4.0 וכל השערים עוברים."
+}
