@@ -1,0 +1,292 @@
+{
+  "book": "the-intelligent-investor",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית זורמת ובהירה להקראה בדרך כלל, והתעתיק עקבי ותואם למילון (גרהם, מאנגר, ברקשייר). אבל יש כמה מילים משובשות שכנראה נוצרו בייצור הטקסט (מסכני, אצבעות, נער, שוקף, הרעלם), וכמה שגיאות התאמה במין ובמספר (טענים, שלושה תחפושות, שלושה מתנות). נמצאו 40 ממצאים, ויש כנראה עוד קטנים.",
+  "glossary_candidates": [
+    { "en": "Jason Zweig", "he": "צוויג", "variants": ["צווייג"] },
+    { "en": "Warren Buffett", "he": "באפט", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 9, "quote": "אחרי כל עלייה ארוכה נשמעים טענים" },
+      "problem": "המילה \"טענים\" אינה תקנית. צריך \"טענות\" בנקבה, והפועל מתאים בהתאם",
+      "proposal": { "old": "אחרי כל עלייה ארוכה נשמעים טענים", "new": "אחרי כל עלייה ארוכה נשמעות טענות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ואחרי כל נפילה נשמעים טענים" },
+      "problem": "אותה שגיאה כמו language-01",
+      "proposal": { "old": "ואחרי כל נפילה נשמעים טענים", "new": "ואחרי כל נפילה נשמעות טענות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 6, "quote": "הנה שלושה תחפושות נפוצות" },
+      "problem": "\"תחפושת\" בנקבה, ולכן \"שלוש\"",
+      "proposal": { "old": "הנה שלושה תחפושות נפוצות", "new": "הנה שלוש תחפושות נפוצות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-04", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 10, "quote": "שיעול של אופטימיות" },
+      "problem": "\"שיעול של אופטימיות\" לא מובן בקריאה ראשונה, וכנראה תוצר של שיבוש. ההקשר הוא שלבי המחזור: אופטימיות, ניתוק מהערך, שבירה",
+      "proposal": { "old": "שיעול של אופטימיות", "new": "גל של אופטימיות" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-05", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 10, "quote": "מחירים שנותקים מהערך" },
+      "problem": "צורת הפועל לא טבעית. הכוונה לניתוק עצמי",
+      "proposal": { "old": "מחירים שנותקים מהערך", "new": "מחירים שמתנתקים מהערך" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 12, "quote": "יש לו תור היום לקנות" },
+      "problem": "\"תור היום\" לא ברור. ייתכן שהכוונה ל\"יש לו היום מה לקנות\" או \"יש לו תוכנית לקנות\"",
+      "proposal": { "old": "יש לו תור היום לקנות", "new": "יש לו תוכנית ברורה לקנות" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-07", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 33, "quote": "מסכני המניות התפשטו" },
+      "problem": "\"מסכני\" אינה מילה מתאימה כאן. מתוך ההקשר (השוק התייעל, מציאות נעלמו) הכוונה כנראה ל\"מסנני המניות\" (screeners), והמילה תישמע בהקראה כשיבוש",
+      "proposal": { "old": "מסכני המניות התפשטו", "new": "מסנני המניות התפשטו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-08", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 32, "quote": "הן מופיעות אצבעות אחרי משברים" },
+      "problem": "\"אצבעות\" אינה מילה שמתאימה למשפט. אי אפשר להבין את הכוונה. כנראה \"בעיקר\" או \"דווקא\"",
+      "proposal": { "old": "הן מופיעות אצבעות אחרי משברים", "new": "הן מופיעות בעיקר אחרי משברים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-09", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 30, "quote": "פחות פגיעה לשוקף" },
+      "problem": "\"שוקף\" אינה מילה בעברית ואין להבין ממנה מה נאמר. כנראה הכוונה לפגיעות בשוק או בזעזועים. העורך יבדוק מול מקור הכתיבה",
+      "proposal": { "old": "פחות פגיעה לשוקף", "new": "פחות פגיעה לזעזועי שוק" },
+      "confidence": 0.4
+    },
+    {
+      "id": "language-10", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 29, "quote": "הוא נער על הערכת היכולת שלו" },
+      "problem": "\"נער\" אינו משתלב במשפט. כנראה \"נשען\". בלי תיקון המשפט הפוך למעורפל",
+      "proposal": { "old": "הוא נער על הערכת היכולת שלו", "new": "הוא נשען על הערכת היכולת שלו" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-11", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 24, "quote": "חוזקה הפיננסי" },
+      "problem": "אי התאמה במין: \"חוזקה\" נקבה והתואר זכר. גם \"חוסן\" הוא המונח המקובל לחברה",
+      "proposal": { "old": "חוזקה הפיננסי", "new": "חוסנה הפיננסי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 24, "quote": "עדיף טווח שמרני גסות ונכון" },
+      "problem": "\"גסות\" היא שם עצם (חוסר נימוס). הכוונה לתואר \"גס\"",
+      "proposal": { "old": "טווח שמרני גסות ונכון", "new": "טווח שמרני, גס ונכון" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-13", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 31, "quote": "בעיתונות יומנים" },
+      "problem": "\"יומנים\" לא מתאים. הכוונה כנראה ל\"בעיתונות היומית\"",
+      "proposal": { "old": "בעיתונות יומנים", "new": "בעיתונות היומית" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 37, "quote": "צמיחה מקנה" },
+      "problem": "\"צמיחה מקנה\" אינו מובן. מהקשר (שרשרת רכישות שהסתירה צמיחה אורגנית חלשה) הכוונה ל\"צמיחה מרכישות\"",
+      "proposal": { "old": "צמיחה מקנה", "new": "צמיחה מרכישות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 39, "quote": "לא כל זול היא מציאה" },
+      "problem": "אי התאמה במין: \"זול\" זכר, ולכן \"הוא\"",
+      "proposal": { "old": "לא כל זול היא מציאה", "new": "לא כל זול הוא מציאה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-16", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 43, "quote": "הרעלם הכלכלי" },
+      "problem": "שיבוש כתיב: \"העולם הכלכלי\"",
+      "proposal": { "old": "הרעלם הכלכלי", "new": "העולם הכלכלי" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-17", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 46, "quote": "לבלבל ספקולציה בהשקעה" },
+      "problem": "מילת יחס חסרה: \"לבלבל בין ... ל...\"",
+      "proposal": { "old": "לבלבל ספקולציה בהשקעה", "new": "לבלבל בין ספקולציה להשקעה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-18", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 48, "quote": "ולא שולם על תשואה מובטחת" },
+      "problem": "צורת פועל שגויה. הרצף הוא \"לא עוקב, לא קונה, ולא משלם\"",
+      "proposal": { "old": "ולא שולם על תשואה מובטחת", "new": "ולא משלם על תשואה מובטחת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-19", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 51, "quote": "גרהם נתן לעולם שלושה מתנות" },
+      "problem": "\"מתנה\" נקבה, ולכן \"שלוש\"",
+      "proposal": { "old": "גרהם נתן לעולם שלושה מתנות", "new": "גרהם נתן לעולם שלוש מתנות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-20", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 52, "quote": "פרק שמונה ופרק עשרים קוראים אחרת" },
+      "problem": "הפועל צריך להיות סביל: הפרקים נקראים",
+      "proposal": { "old": "פרק שמונה ופרק עשרים קוראים אחרת", "new": "פרק שמונה ופרק עשרים נקראים אחרת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-21", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 20, "quote": "הם מנבא גרוע" },
+      "problem": "אי התאמה במספר: \"ביצועי העבר ... הם מנבא\"",
+      "proposal": { "old": "הם מנבא גרוע", "new": "הם מנבאים גרועים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-22", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 11, "quote": "ממה שהגיון מחייב" },
+      "problem": "חסר יידוע",
+      "proposal": { "old": "ממה שהגיון מחייב", "new": "ממה שההיגיון מחייב" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-23", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 15, "quote": "שמונה אחוז ואיבדו" },
+      "problem": "ספירה: \"שמונה אחוזים\"",
+      "proposal": { "old": "שמונה אחוז ואיבדו", "new": "שמונה אחוזים ואיבדו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-24", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 47, "quote": "בחסות שותפו" },
+      "problem": "\"בחסות\" פירושו חסות או נשיאה במימון. כאן הכוונה להשפעה",
+      "proposal": { "old": "בחסות שותפו", "new": "בהשפעת שותפו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-25", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 34, "quote": "מיזוגים פיצולים ופירוקים" },
+      "problem": "חסרים פסיקים ברשימה. בהקראה המילים יתחברו",
+      "proposal": { "old": "מיזוגים פיצולים ופירוקים", "new": "מיזוגים, פיצולים ופירוקים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-26", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 18, "quote": "מתקשר כל שניה" },
+      "problem": "כתיב: \"שנייה\"",
+      "proposal": { "old": "מתקשר כל שניה", "new": "מתקשר כל שנייה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-27", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 26, "quote": "הגירסאות היצירתיות" },
+      "problem": "כתיב מלא: \"הגרסאות\"",
+      "proposal": { "old": "הגירסאות היצירתיות", "new": "הגרסאות היצירתיות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-28", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 34, "quote": "מנוטרלת היטב" },
+      "problem": "\"מנוטרלת\" לא מובן להקראה. ייתכן שהכוונה ל\"מנותחת היטב\". כדאי לבדוק מול הכוונה. אין שינוי בלי אישור",
+      "proposal": { "old": "אג\"ח מצוקה מנוטרלת היטב", "new": "אג\"ח מצוקה שנותחה היטב" },
+      "confidence": 0.4
+    },
+    {
+      "id": "language-29", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 21, "quote": "ראויה לשאלה למה היא עובדת כל כך טוב" },
+      "problem": "ניסוח מגושם. אפשר קצר וטבעי יותר",
+      "proposal": { "old": "ראויה לשאלה למה היא עובדת כל כך טוב", "new": "ראוי לשאול למה היא עובדת כל כך טוב" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-30", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 19, "quote": "ממפקד עצבים לספק שירות" },
+      "problem": "\"מפקד עצבים\" לא ברור בקריאה ראשונה",
+      "proposal": { "old": "ממפקד עצבים לספק שירות", "new": "ממקור לחץ לספק שירות" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-31", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 14, "quote": "רכישות מהבהבות" },
+      "problem": "\"מהבהבות\" אינו שימוש מקובל, והמשמעות אינה ברורה. אולי \"רכישות מרשימות\" או \"רכישות יקרות\"",
+      "proposal": { "old": "רכישות מהבהבות", "new": "רכישות מרשימות" },
+      "confidence": 0.4
+    },
+    {
+      "id": "language-32", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 32, "quote": "גרהם מודה שהמציאות האלה נדירות" },
+      "problem": "\"מציאות\" (מציאה) עלול להישמע כ\"מציאוּת\" (reality). המילה חוזרת בפסקאות 32 ו-33 ו-34",
+      "proposal": { "old": "גרהם מודה שהמציאות האלה נדירות", "new": "גרהם מודה שההזדמנויות האלה נדירות" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-33", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 43, "quote": "והזמן עובד לטובת הכלכלה של העסק" },
+      "problem": "המשפט הסופי של הפסקה ארוך, ו\"בשורה התחתונה\" ו\"הכלכלה של העסק\" כבדים. אפשר \"והזמן עובד לטובת העסק\"",
+      "proposal": { "old": "והזמן עובד לטובת הכלכלה של העסק", "new": "והזמן עובד לטובת העסק" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-34", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 2, "quote": "מוסברים בגוף הדיבור" },
+      "problem": "\"בגוף הדיבור\" לא טבעי",
+      "proposal": { "old": "מוסברים בגוף הדיבור", "new": "מוסברים תוך כדי הדברים" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-35", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 35, "quote": "משקיעי הקמעונאות" },
+      "problem": "\"משקיעים קמעונאיים\" טבעי יותר",
+      "proposal": { "old": "משקיעי הקמעונאות", "new": "המשקיעים הקמעונאיים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-36", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 48, "quote": "יעשו בה צדק רב יותר" },
+      "problem": "\"יעשו בה צדק\" מעורפל. אולי \"יצליחו בה יותר\". אם הכוונה אחרת, אין לשנות",
+      "proposal": { "old": "יעשו בה צדק רב יותר", "new": "יצליחו בה יותר" },
+      "confidence": 0.4
+    },
+    {
+      "id": "language-37", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 18, "quote": "העצה הבבלית-גרהמית הישנה" },
+      "problem": "\"בבלית-גרהמית\" לא מובן ולא מוסבר בטקסט. הדבר ייקרא כהקשר זר",
+      "proposal": { "old": "העצה הבבלית-גרהמית הישנה", "new": "העצה הישנה של גרהם" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-38", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 40, "quote": "פרדוקס תעסוקתי" },
+      "problem": "\"תעסוקתי\" לא מתאים לתוכן שהוא פסיכולוגי-התנהגותי. אם זו הכוונה, \"פרדוקס פסיכולוגי\"",
+      "proposal": { "old": "פרדוקס תעסוקתי", "new": "פרדוקס פסיכולוגי" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-39", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 42, "quote": "המשקיע ההתחלתי" },
+      "problem": "\"המשקיע המתחיל\" הוא הצורה המקובלת",
+      "proposal": { "old": "המשקיע ההתחלתי", "new": "המשקיע המתחיל" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-40", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 38, "quote": "אחד הערכים הגדולים באמריקה" },
+      "problem": "\"ערכים\" לא ברור כאן. ייתכן שהכוונה לשווי. אפשר להבהיר, בתנאי שאין שינוי עובדתי",
+      "proposal": { "old": "אחד הערכים הגדולים באמריקה", "new": "שווי עצום" },
+      "confidence": 0.3
+    }
+  ]
+}

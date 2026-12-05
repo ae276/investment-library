@@ -1,0 +1,99 @@
+{
+  "book": "the-intelligent-investor",
+  "reviewer": "facts",
+  "scores": { "accuracy": 2 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-46 טענות: 38 אומתו, 3 סותרות מקור (כולן major), 5 לא ניתנות לאימות (אחת major וארבע minor). בנוסף יש ממצא minor נגזר בפסקה 38. לסיכום אין פרק מקורות, ולכן כל הבדיקה נעשתה מול מקורות חיצוניים. העובדות המרכזיות נכונות: שנת הפרסום אלף תשע מאות ארבעים ותשע, הביוגרפיה של גרהם, הציון אי פלוס של באפט, הקריטריונים של פרק ארבע עשרה, נוסחת השווי, גייקו ומספר הפרקים. הבעיות הן ייחוסים מוגזמים לבאפט ולצוויג ושלוש טענות משניות שגויות. כל התיקונים נקודתיים. השתמשתי בשמונה עשרה שאילתות חיפוש, ולא נשארו טענות לא בדוקות. ממצאים 04 ו-05 נשענים על אתר סיכומים מסחרי בלבד, ולכן סווגו כלא ניתנים לאימות ולא כסותרים.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 4, "quote": "לדבריו, מי שקורא את שני הפרקים האלה ומפנים אותם לא צריך שום דבר נוסף כדי להצליח בהשקעות." },
+      "problem": "הסיכום מעוות את מה שבאפט כתב. בהקדמה למהדורה הרביעית הוא כתב שמי שהולך לפי העקרונות של גרהם ומקדיש תשומת לב מיוחדת לפרקים שמונה ועשרים לא יקבל תוצאות גרועות מההשקעות שלו. הוא לא כתב שלא צריך שום דבר נוסף כדי להצליח. הציטוט החלקי באתר אוריילי מאשר את המשפט: if you pay special attention to the invaluable advice in Chapters 8 and 20.",
+      "evidence": { "url": "https://www.investsmart.com.au/investment-news/the-secrets-of-chapters-8-and-20/54219", "excerpt": "you will not get a poor result from your investments" },
+      "proposal": { "old": "לדבריו, מי שקורא את שני הפרקים האלה ומפנים אותם לא צריך שום דבר נוסף כדי להצליח בהשקעות.", "new": "לדבריו, מי שהולך לפי העקרונות של גרהם ונותן תשומת לב מיוחדת לעצות שבשני הפרקים האלה לא יקבל תוצאות גרועות מההשקעות שלו." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 8, "quote": "גרהם כתב את זה כשהאינפלציה הייתה אנקדוטה היסטורית." },
+      "problem": "הספר עצמו סותר את הטענה. פרק שתיים נפתח במשפט שלפיו האינפלציה והמאבק בה העסיקו מאוד את הציבור בשנים האחרונות. גם המהדורה הראשונה יצאה מיד אחרי גל האינפלציה של סוף שנות הארבעים. הטענה גם לא מתיישבת עם פסקה שבע, שבה נכתב שגרהם ראה תקופות שבהן האינפלציה שחקה חצי מכוח הקנייה.",
+      "evidence": { "url": "https://oreilly.com/library/view/the-intelligent-investor/9780061745171/text/9780061745171_Chapter_2.xhtml", "excerpt": "Inflation, and the fight against it, has been very much in the public’s mind in recent years." },
+      "proposal": { "old": "גרהם כתב את זה כשהאינפלציה הייתה אנקדוטה היסטורית. הדורות שבאו אחריו למדו שהוא צדק בזמן.", "new": "גרהם כתב את הפרק בתקופה שבה האינפלציה והמאבק בה העסיקו את הציבור, והדורות שבאו אחריו למדו שהלקח שלו נשאר נכון." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 16, "quote": "ובאפט עצמו הרוויח בשנותיו הראשונות רוב התשואה ממצבים מיוחדים" },
+      "problem": "במכתב לשותפים משנת אלף תשע מאות שישים ואחת באפט כתב שהקטגוריה הגדולה ביותר שלו לאורך השנים הייתה ניירות זולים כלליים, שאותם כינה ג'נרלס. מצבים מיוחדים, שכינה וורק אאוטס, היו רק הקטגוריה השנייה בגודלה. לכן אין בסיס לטענה שרוב התשואה שלו באה ממצבים מיוחדים.",
+      "evidence": { "url": "https://www.gurufocus.com/news.php?id=7670", "excerpt": "Over the years, this has been our largest category of investment" },
+      "proposal": { "old": "ובאפט עצמו הרוויח בשנותיו הראשונות רוב התשואה ממצבים מיוחדים", "new": "ובאפט עצמו הקדיש בשנותיו הראשונות חלק ניכר מהתיק למצבים מיוחדים, שהיו אצלו הקטגוריה השנייה בגודלה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 37, "quote": "צוויג מוסיף בפרשנות את הגרסאות המודרניות: אנרון, וורלדקום ובועות הדוט קום" },
+      "problem": "לא ניתן לאמת. לא מצאתי במקור רשמי שצוויג משייך בפרשנות לפרק שבע עשרה את אנרון ואת וורלדקום לארבעת המקרים של גרהם. אתר סיכומים מסחרי, שאינו מקור מאושר ומובא רק כאינדיקציה, מציין שהדוגמאות בפרשנות לפרק הן לוסנט, טייקו, המיזוג של איי או אל וטיים וורנר ואי טויז. פסקה 38 בנויה כולה על הייחוס הזה, ראו facts-05. מומלץ להשמיט את שמות החברות או לבדוק מול הספר.",
+      "evidence": { "url": "https://www.supersummary.com/the-intelligent-investor/chapters-15-17-summary", "excerpt": "the serial acquirer Tyco International Ltd." },
+      "proposal": { "old": "צוויג מוסיף בפרשנות את הגרסאות המודרניות: אנרון, וורלדקום ובועות הדוט קום, ומראה", "new": "צוויג מוסיף בפרשנות גרסאות מודרניות של אותם מקרים, ומראה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "צוויג מראה שכל ארבעת סימני האזהרה של גרהם היו שם" },
+      "problem": "נגזר מ-facts-04. לא ניתן לאמת שצוויג ניתח את אנרון לפי ארבעת סימני האזהרה של גרהם. העובדות על אנרון עצמן לא שנויות במחלוקת, אבל הייחוס לצוויג לא מבוסס. מומלץ להציג את הניתוח כניתוח של הסיכום ולא של צוויג.",
+      "evidence": { "url": "https://www.supersummary.com/the-intelligent-investor/chapters-15-17-summary", "excerpt": "the serial acquirer Tyco International Ltd." },
+      "proposal": { "old": "צוויג מראה שכל ארבעת סימני האזהרה של גרהם היו שם", "new": "בדיעבד אפשר לראות שכל ארבעת סימני האזהרה של גרהם היו שם" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "צוויג סיים את הפרשנות במשפט: גרהם ניצח שוב." },
+      "problem": "לא ניתן לאמת. לא נמצא מקור לכך שהפרשנות של צוויג לפרק תשע מסתיימת במשפט הזה. צוויג אכן כתב במקום אחר שגרהם תמך בקרנות מדד למשקיע ההגנתי, אבל הציטוט המילולי לא מאומת. מומלץ להשמיט.",
+      "evidence": { "url": "https://jasonzweig.com/would-benjamin-graham-have-hated-index-funds/", "excerpt": "for those who are defensive, index funds make perfect sense" },
+      "proposal": { "old": "שמאחוריהן. צוויג סיים את הפרשנות במשפט: גרהם ניצח שוב.", "new": "שמאחוריהן." },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "ותורגם לעשרות שפות" },
+      "problem": "לא ניתן לאמת. נתון מיליון העותקים מאומת מול תיאור המו\"ל. לא נמצא מקור רשמי למספר השפות שהספר תורגם אליהן.",
+      "evidence": { "url": "https://www.bookshare.org/browse/book/1020557", "excerpt": "More than one million hardcovers sold" },
+      "proposal": { "old": "ומאז נמכר ביותר ממיליון עותקים ותורגם לעשרות שפות.", "new": "ומאז נמכר ביותר ממיליון עותקים." },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "באפט אמר במפורש שאילו ניהל סכום קטן, הוא עדיין היה מחפש בדיוק שם." },
+      "problem": "המילים במפורש ובדיוק שם מגזימות. באפט אמר שעם סכום קטן היה מחפש בין החברות הקטנות ובטוח שהיה מוצא משהו. לא נמצא מקור שבו הוא מתייחס במפורש למציאות נט נט אחרי משברים או בשוק היפני.",
+      "evidence": { "url": "https://www.aol.com/finance/warren-buffett-certain-could-earn-121300309.html", "excerpt": "I would try and know everything about everything small, and I would find something" },
+      "proposal": { "old": "באפט אמר במפורש שאילו ניהל סכום קטן, הוא עדיין היה מחפש בדיוק שם.", "new": "באפט אמר שאילו ניהל סכום קטן, הוא היה מחפש בין החברות הקטנות והמוזנחות, ובטוח שהיה מוצא מציאות." },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "ואמר שהפרקים שמונה ועשרים שווים יותר מכל שאר ספרי ההשקעות יחד" },
+      "problem": "לא ניתן לאמת. לא נמצא מקור שבו באפט אומר שהפרקים שווים יותר מכל שאר ספרי ההשקעות יחד. מה שהוא כן אמר הוא שהפרקים שמונה ועשרים הם הבסיס של פעילות ההשקעות שלו כבר יותר משישים שנה. מומלץ להחליף בניסוח המאומת.",
+      "evidence": { "url": "https://fs.blog/warren-buffett-the-best-book-on-investing-and-what-it-can-teach-you", "excerpt": "Chapters 8 and 20 have been the bedrock of my investing activities for more than 60 years" },
+      "proposal": { "old": "ואמר שהפרקים שמונה ועשרים שווים יותר מכל שאר ספרי ההשקעות יחד", "new": "ואמר שהפרקים שמונה ועשרים הם הבסיס של פעילות ההשקעות שלו כבר יותר משישים שנה" },
+      "confidence": 0.7
+    }
+  ]
+}
