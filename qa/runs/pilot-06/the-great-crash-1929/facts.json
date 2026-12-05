@@ -1,0 +1,79 @@
+{
+  "book": "the-great-crash-1929",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו 34 טענות: 24 אומתו, 1 סותרת מקור (minor), 9 לא ניתנות לאימות (כולן minor, מאוגדות ב-6 ממצאים). העובדות המרכזיות אומתו: המחבר, שנת 1955, מקורות הביקורת, פרק גולדמן זקס, טענות אוסמונד על פלורידה, הימים המכריעים, ציידי המציאות, הבזל ועניין המשפטנים, טענות אוטלי על הישיבות ועל הקושי לבלום גאות, ושלוש החולשות הראשונות אצל פולי. לא ניתן היה לגשת ל-PDF של ביקורת הרווד, לביקורות קירקוס ופוראין אפרז ולנוסח המלא של מאמר פולי (העותק הנגיש קטוע). מספר הפרקים במהדורה המקורית לא אומת. נעשו 17 שאילתות חיפוש, ולא נותרו טענות שלא נבדקו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "יש בה אחד עשר פרקים, מן השנה הזכורה לשמצה" },
+      "problem": "לא ניתן לאמת שבמהדורת 1955 יש אחד עשר פרקים ופרק סיום נפרד על הישנות התופעה. בתוכן העניינים של מהדורה מאוחרת יש עשרה פרקים, והאחרון הוא Cause and Consequence. אוסמונד, שסקר ב-1956 את המהדורה המקורית, מזכיר את פרק שתיים (פלורידה) ואת פרק שמונה (הבזל), וזה תואם את המספור הזה. קטלוג הספרייה שהסיכום מסתמך עליו לא היה נגיש. ייתכן שהטענה נכונה, אבל לא אומתה.",
+      "evidence": { "url": "https://static2.my-shop.ru/products502/5011811/demo.pdf", "excerpt": "IX Aftermath II 128 X Cause and Consequence 149" },
+      "proposal": { "old": "יש בה אחד עשר פרקים", "new": "לפי קטלוג הספרייה, יש בה אחד עשר פרקים" },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "מן השנה הזכורה לשמצה ומן התקווה חסרת הגבולות" },
+      "problem": "שם הפרק הראשון הוא A Year to Remember, כלומר שנה שיש לזכור. בשם הפרק אין מילה כמו לשמצה. התרגום מוסיף קונוטציה שאין במקור.",
+      "evidence": { "url": "https://static2.my-shop.ru/products502/5011811/demo.pdf", "excerpt": "I A Year to Remember 1" },
+      "proposal": { "old": "מן השנה הזכורה לשמצה", "new": "מן השנה שיש לזכור" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "ביקורת קירקוס מדגישה את בועת הקרקעות בפלורידה כמבוא לשיכרון הבורסאי" },
+      "problem": "לא ניתן היה לגשת לביקורת קירקוס כדי לאמת את הייחוס. גם לא ניתן היה לגשת לביקורת פוראין אפרז, כך שלא אומת גם המשפט על ביקורות קצרות מתקופת הפרסום בפסקה שתיים. התוכן עצמו מבוסס: אוסמונד מציין שבפרק שתיים נדונים הסדרי העסקה בבועת הנדל\"ן בפלורידה. ההצעה מייחסת את הטענה לספר במקום לקירקוס.",
+      "evidence": { "url": "https://scholarlycommons.law.case.edu/cgi/viewcontent.cgi?article=3598&context=caselrev", "excerpt": "the discussion in Chapter II of the \"binder\" used during the Florida real estate boom," },
+      "proposal": { "old": "ביקורת קירקוס מדגישה", "new": "הספר מציג" },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "פולי מסביר שגלבריית בחן מדינה שהלוותה כספים וסיפקה הון מעבר לים" },
+      "problem": "לא ניתן לאמת שפולי מסביר את החולשה הרביעית כך. בעותק הנגיש של מאמרו מוצגות רק שלוש החולשות הראשונות, והעותק קטוע. אוטלי מזכיר את מאזן החוץ רק במילים ספורות. התוכן עצמו, ארצות הברית כנושה, מכסים וחדלות פירעון של לווים זרים, תואם את תיאור הספר בויקיפדיה. רק הייחוס לפולי לא אומת.",
+      "evidence": { "url": "https://www.businesstraveller.com/features/business-book-review-the-great-crash-1929/", "excerpt": "the dubious state of the foreign balance (oh dear, that's four out of the five)" },
+      "proposal": { "old": "פולי מסביר שגלבריית בחן", "new": "גלבריית בחן" },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "שני המבקרים מדגישים את ביקורת גלבריית על דבקות בכללים שנראו מכובדים" },
+      "problem": "לא ברור מי הם שני המבקרים, ולא ניתן לאמת שגם פולי וגם אוטלי מדגישים את הדבקות בכללים ובאיזון התקציבי. אוטלי מתאר את היועצים הכלכליים של התקופה כמוטעים כמעט באופן ייחודי, אבל אינו מזכיר איזון תקציבי. בעותק הנגיש של מאמר פולי אין התייחסות לחולשה החמישית.",
+      "evidence": { "url": "https://www.businesstraveller.com/features/business-book-review-the-great-crash-1929/", "excerpt": "the economists and those who offered economic counsel in the late twenties and early thirties were almost uniquely perverse" },
+      "proposal": { "old": "שני המבקרים מדגישים את ביקורת גלבריית על דבקות", "new": "אוטלי מדגיש את ביקורת גלבריית על יועצי הכלכלה של התקופה, ובכלל זה על דבקות" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "כאן בולטת הביקורת של המכון האמריקני למחקר כלכלי" },
+      "problem": "לא ניתן היה לגשת ל-PDF של דוח הרווד מתשעה באפריל אלף תשע מאות חמישים ושש, ולכן תוכן הביקורת המיוחס למכון לא אומת. מדובר בבחירה מגמתית של ציטוטים בפסקה חמש עשרה, במדיניות האשראי ובחשיבה הקיינסיאנית בפסקה שלושים ושתיים, ובידיעה מראש בפסקה שלושים וארבע. אומת שהרווד ייסד את המכון ושהזהיר ב-1928 וב-1929 מפני התפוצצות, וזה תואם את קו הביקורת. הניסוח כבר זהיר: הסיכום כותב 'הוא סבור' ו'המבקר סבור'. לכן אין צורך בשינוי טקסט. מומלץ שהבודק יפתח את ה-PDF שבפרק המקורות.",
+      "evidence": { "url": "https://www.aier.org/?p=53137", "excerpt": "the failure to stop the inflating process would lead to a major 'bust.'" },
+      "proposal": { "old": "כאן בולטת הביקורת של המכון האמריקני למחקר כלכלי", "new": "כאן בולטת הביקורת של המכון האמריקני למחקר כלכלי" },
+      "confidence": 0.4
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "ביקורת של טוֹם אוֹטְלִי בכתב עת לענייני עסקים ונסיעות" },
+      "problem": "בעמוד הביקורת בביזנס טראוולר לא מופיע שם הכותב ולא תאריך. לכן לא אומת שאוטלי כתב אותה. סביר שהייחוס נכון, כי אוטלי הוא עורך כתב העת, אבל זה לא אומת במקור. התוכן המיוחס לו בפסקאות תשע עשרה ושלושים ושבע אומת בעמוד.",
+      "evidence": { "url": "https://www.businesstraveller.com/features/business-book-review-the-great-crash-1929/", "excerpt": "Action to break up a boom must always be weighed against the chance that it will cause unemployment" },
+      "proposal": { "old": "ביקורת של טוֹם אוֹטְלִי בכתב עת", "new": "ביקורת של טוֹם אוֹטְלִי בכתב עת" },
+      "confidence": 0.3
+    }
+  ]
+}
