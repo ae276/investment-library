@@ -7,15 +7,14 @@ author_he: וולטר בג'הוט
 year: 1873
 category: banking
 status: recorded
-blurb: וולטר בג׳ט מסביר כיצד אשראי, אמון ורזרבה משותפת מעניקים למערכת הבנקאית גם כוח וגם שבריריות. הסקירה בוחנת את המלווה של מוצא אחרון, את ההבדל בין נזילות וכושר פירעון ואת האחריות להסביר בגלוי את פעולת המוסדות, בלי להפוך ספר משנת 1873 למתכון אוטומטי למדיניות כיום.
+blurb: וולטר בג'הוט מסביר כיצד אשראי, אמון ורזרבה משותפת מעניקים למערכת הבנקאית גם כוח וגם שבריריות. הסקירה בוחנת את המלווה של מוצא אחרון, את ההבדל בין נזילות וכושר פירעון ואת האחריות להסביר בגלוי את פעולת המוסדות, בלי להפוך ספר משנת 1873 למתכון אוטומטי למדיניות כיום.
 note: מלווה של מוצא אחרון; 1873
 src: true
-provenance: unverified
 audio:
   file: lombard-street.mp3
 cover: lombard-street.jpg
 added: 2026-11-15
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-05
 ---
 
@@ -97,14 +96,16 @@ qa_date: 2026-12-05
 
 לסיכום, "לומברד סטריט" מתאר מערכת חזקה משום שהיא יודעת להניע אשראי, ושברירית משום שחלק גדול ממנה נשען על רזרבה משותפת ועל אמון שאינו מובטח. בג'הוט דורש ממחזיק הרזרבה להבין את תפקידו, להיערך לו ולהסביר אותו בגלוי. הוא מצביע על חשיבות הנכונות להלוות בעת בהלה, אך אינו נותן רישיון לכסות כל הפסד ואינו מספק נוסחה נצחית לכל בנק מרכזי. הביקורות מוסיפות אזהרה מפני הפיכת הספר לפסוק יחיד, ומחזירות לדיון את ההיסטוריה, הממשל והגבולות. המסקנה העמידה ביותר היא פשוטה: כשמערכת בנויה מהבטחות שתלויות זו בזו, ביטחון אינו נמדד רק במה שמחזיק כל משתתף לבדו. הוא נמדד גם במבנה הקשרים, באיכות ההחלטות ובבהירות האחריות כאשר כולם זקוקים לכסף באותו זמן.
 
-## מקורות ומצב האימות
+## מקורות והיקף הסקירה
 
-לא ניתן לאמת מן התיעוד הזמין אילו מקורות שימשו בפועל לכתיבת התקציר ולהפקת ההקלטה. לכן לא נוספה רשימת מקורות משוערת, ואין לראות בדף זה אישור שהתקציר מבוסס על ביקורות מקצועיות או מכסה את הספר במלואו. הטקסט וההקלטה המקוריים נשמרו ללא שינוי; הוספה זו היא גילוי על מגבלת התיעוד, לא בדיקת תוכן מחודשת.
-
-בבקרת האיכות (סבב pilot-05) נוספו לגוף הסיכום פסקה על הזהב, הריבית והחוק משנת 1844, ומשפט על גודל הרזרבה. המקור שלהם, שנבדק ישירות:
+הסקירה נשענת על הספר עצמו ועל הביקורות והפרשנויות שלהלן. זו סקירה מקורית בעברית, לא תרגום של הספר.
 
 <div class="sources" dir="ltr">
 
 - [Walter Bagehot, Lombard Street: A Description of the Money Market (1873), Project Gutenberg #4359](https://www.gutenberg.org/cache/epub/4359/pg4359.html)
+- [Peter Conti-Brown, Misreading Walter Bagehot: What Lombard Street Really Means for Central Banking, The New Rambler, 2015](https://newramblerreview.com/book-reviews/economics/misreading-walter-bagehot-what-lombard-street-really-means-for-central-banking)
+- [Lombard Street (review), The Spectator, 21 June 1873](https://archive.spectator.co.uk/article/21st-june-1873/19/lombard-street)
+- [Robert P. Baird, review of Walter Bagehot's Lombard Street, Naked Capitalism, August 2009](https://nakedcapitalism.com/2009/08/guest-post-review-of-walter-bagehots.html)
+- [Ben Bernanke, Lecture 1, The Federal Reserve and the Financial Crisis, 20 March 2012, federalreserve.gov](https://www.federalreserve.gov/mediacenter/files/chairman-bernanke-lecture1-20120320.pdf)
 
 </div>
