@@ -1,0 +1,78 @@
+{
+  "book": "lombard-street",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 2 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של בג'ט: מערכת האשראי הבריטית חזקה ושברירית משום שהרזרבה של כולה מרוכזת בבנק אוף אינגלנד, ולכן על הבנק להכיר בגלוי בחובתו להחזיק רזרבה גדולה ולהלוות בנדיבות בעת בהלה (כנגד ביטחונות טובים ובריבית גבוהה מאוד), ועל הממשל שלו להשתפר (סגן מושל קבוע). הסיכום מציג את התזה נאמנה ומקפיד ברוב המקרים על הפרדה בין המחבר, המבקרים (קונטי בראון, הספקטייטור, ביירד, ברננקי) והסוקר. ההמחשות המספריות מסומנות כהמחשות. נבדק מול הטקסט המלא (Econlib/Gutenberg) ומול שלוש הביקורות. שלושה ממצאי major נקודתיים: ציטוט 'הבנק הרע' הוצא מהקשרו, ההצעה לסגן מושל קבוע רוככה עד שנעלם מה שבג'ט עצמו כתב, ופרק המקורות סותר את פסקה 1. אין ממצאי סיכון.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 19, "quote": "בג'ט כותב גם נגד תמיכה בבנק רע, ומזהיר שתמיכה כזאת עלולה למנוע הקמה של בנק טוב יותר." },
+      "problem": "המשפט מוצג כתשובה של בג'ט לשאלה אם המלווה של מוצא אחרון צריך להציל כל בנק בבהלה. בספר הכלל 'any aid to a present bad Bank is the surest mode of preventing the establishment of a future good Bank' מופיע בפרק הרביעי (IV.4), על מקומו של שר האוצר בשוק הכסף. ההקשר הוא שאלה אחרת: אם ממשלה, במערכת בנקאית צעירה, צריכה להפקיד את כספיה בבנק אחד ולהעדיף אותו. המסקנה של הפסקה ('אין כאן קריאה להציל כל בנק') נכונה, אבל העוגן שלה בספר הוא בפרק השביעי (VII.59): ההלוואות בבהלה ניתנות כנגד ביטחונות טובים, ו'No advances indeed need be made by which the Bank will ultimately lose'.",
+      "evidence": {
+        "url": "https://www.econlib.org/library/Bagehot/bagLom.html?chapter_num=7",
+        "excerpt": "Chapter IV, 'The Position of the Chancellor of the Exchequer in the Money Market', IV.4: 'The cardinal maxim is, that any aid to a present bad Bank is the surest mode of preventing the establishment of a future good Bank' — in a passage on whether government should keep its money in, or favor, any one bank. Cf. https://www.econlib.org/library/Bagehot/bagLom.html?chapter_num=10 VII.59: 'No advances indeed need be made by which the Bank will ultimately lose.'"
+      },
+      "proposal": {
+        "old": "בג'ט כותב גם נגד תמיכה בבנק רע, ומזהיר שתמיכה כזאת עלולה למנוע הקמה של בנק טוב יותר.",
+        "new": "בג'ט קובע שההלוואות בעת בהלה ניתנות כנגד ביטחונות טובים, ושאין צורך לתת הלוואות שבהן הבנק יפסיד בסופו של דבר. במקום אחר בספר, כשהוא דן בכספי הממשלה במערכת בנקאית צעירה, הוא גם מזהיר שסיוע לבנק רע הוא הדרך הבטוחה ביותר למנוע הקמה של בנק טוב בעתיד."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 24, "quote": "הרעיון אינו שמנהל יחיד יודע תמיד טוב יותר מוועדה" },
+      "problem": "המשפט מנוסח כהסבר של הרעיון של בג'ט, אבל הוא מרכך אותו עד שכמעט הופך אותו. בפרק השמיני (VIII.31) בג'ט כותב במפורש שסגן מושל קבוע, מיומן וחרוץ 'would soon rule the affairs of the Bank' ושבפועל 'the one skilled counsellor would in fact rule the Bank'. מושל מתחלף שיתעלם מעצתו יואשם באסון. בג'ט מציג זאת כיתרון של ההצעה, לא כסכנה. בגלל הריכוך, פסקה 25 נקראת כאילו המבקר בספקטייטור גילה סכנה שבג'ט לא ראה. בפועל המבקר לקח תוצאה שבג'ט צפה ואימץ, וקרא לה סכנה (זה מאומת בביקורת). לא ברור אם 'הרעיון אינו…' הוא קריאה של הסוקר או טענה של המחבר.",
+      "evidence": {
+        "url": "https://www.econlib.org/library/Bagehot/bagLom.html?chapter_num=11",
+        "excerpt": "VIII.31: 'Such an officer, if sound, able, and industrious, would soon rule the affairs of the Bank.' ... 'In consequence, the one skilled counsellor would in fact rule the Bank.' Spectator, 21 June 1873 (https://archive.spectator.co.uk/article/21st-june-1873/19/lombard-street): 'The danger would be that if an able man got the office he [would master] the Board'"
+      },
+      "proposal": {
+        "old": "הרעיון אינו שמנהל יחיד יודע תמיד טוב יותר מוועדה, אלא שמבנה שבו כולם חשובים אך אין מוקד מקצועי רציף עלול להשאיר חלל בדיוק ברגע שבו נחוצה הכרעה.",
+        "new": "בג'ט עצמו צופה שיועץ מיומן וקבוע כזה ישלוט למעשה בענייני הבנק, ורואה בכך יתרון: מושל מתחלף שיתעלם מעצתו יישא באחריות לכישלון. לדעתו, מבנה שבו אין מוקד מקצועי רציף משאיר חלל בדיוק ברגע שבו נחוצה הכרעה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 1, "quote": "הסקירה שלפנינו נשענת על ביקורות מפורטות על הספר, ובהן ביקורתו של חוקר הבנקאות פיטר קונטי בראון וביקורת שפורסמה בספקטייטור בשנת הופעתו, ובהצלבה עם הספר עצמו." },
+      "problem": "פסקה 1, שמוקראת, אומרת שהסקירה נשענת על ביקורות של קונטי בראון ושל הספקטייטור ומצליבה אותן עם הספר. פרק המקורות אומר את ההפך: 'לא ניתן לאמת… אילו מקורות שימשו', 'לא נוספה רשימת מקורות', 'אין לראות בדף זה אישור שהתקציר מבוסס על ביקורות מקצועיות'. בגוף הסיכום יש ייחוסים שמיים לארבעה גורמים: קונטי בראון, הספקטייטור, רוברט ביירד ובן ברננקי. לאף אחד מהם אין מקור בדף. הסבב בדק את שלוש הביקורות ואת הספר, והייחוסים לקונטי בראון, לספקטייטור ולביירד תואמים את המקורות (את הרצאת ברננקי לא בדקתי, היא בתחום של qa-facts). כלומר, הטענה שבפסקה 1 מתבררת כמבוססת, אבל הדף עדיין סותר את עצמו. לא כתבתי החלפת מחרוזת, כי זה נוגע לפרק המקורות ולשדה provenance, ואת זה מכריע אסף.",
+      "evidence": {
+        "url": "https://newramblerreview.com/book-reviews/economics/misreading-walter-bagehot-what-lombard-street-really-means-for-central-banking",
+        "excerpt": "Conti-Brown: Lombard Street is 'a book everyone cites but no one reads'; Bagehot 'is also not the author of this dictum'; the conception 'comes not from his pen, but from Henry Thornton's'; the book is 'an argument about what the Bank of England should openly acknowledge that it had already done'. Also verified: Spectator 21.6.1873 (https://archive.spectator.co.uk/article/21st-june-1873/19/lombard-street); Robert P. Baird, 2009 (https://nakedcapitalism.com/2009/08/guest-post-review-of-walter-bagehots.html): 'economical power and economical delicacy'."
+      },
+      "proposal": {
+        "old": "",
+        "new": "החלטה לאסף. אפשרות א (מומלצת): להחליף את פסקת 'מקורות ומצב האימות' ברשימת מקורות שנבדקו בסבב הזה, בתבנית 'מקורות והיקף הסקירה' שב-AGENTS.md: Lombard Street, Project Gutenberg #4359 / Econlib; Peter Conti-Brown, 'Misreading Walter Bagehot', The New Rambler; 'Lombard Street', The Spectator, 21.6.1873; Robert P. Baird, review of Lombard Street, Naked Capitalism, 8.2009; הרצאת ברננקי משנת 2012 (כתובת תיקבע אחרי אימות של qa-facts). אחר כך אפשר לשקול להסיר את provenance: unverified. אפשרות ב: להשאיר את פרק המקורות כמו שהוא, ולמחוק מפסקה 1 את המילים 'ובהצלבה עם הספר עצמו' ואת הטענה שהסקירה נשענת על הביקורות."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "הקריאה הביקורתית מוסיפה שהיתרון אינו מתנה" },
+      "problem": "לא ברור של מי 'הקריאה הביקורתית': של מבקר מסוים (בפסקאות אחרות יש מבקרים שמיים) או של הסוקר. ברור שזה לא בג'ט, ולכן החומרה minor. בספר עצמו בג'ט מדגיש בעיקר את היתרון התחרותי של מי שעובד בהון שאול (פרק 1). את הסיכון שבמינוף מוסיפה הסקירה.",
+      "evidence": {
+        "url": "https://www.econlib.org/library/Bagehot/bagLom.html?chapter_num=4",
+        "excerpt": "Chapter I: discussion of English trade carried on upon borrowed capital and the advantage of new men trading with it; no named critic is cited for the counterpoint."
+      },
+      "proposal": {
+        "old": "הקריאה הביקורתית מוסיפה שהיתרון אינו מתנה",
+        "new": "הסקירה מוסיפה שהיתרון אינו מתנה"
+      },
+      "confidence": 0.7
+    }
+  ],
+  "notes": [
+    "risk: לא נמצאו ממצאים. פסקה 35 מסייגת במפורש ('אלה שאלות לימודיות, לא המלצה לקנות או למכור נייר מסוים'). אין בסיכום ציטוט מילולי ארוך מהספר. אין טענה פוגענית על אדם חי: קונטי בראון, ברננקי וביירד מוזכרים רק בהקשר של עמדותיהם המקצועיות.",
+    "provenance unverified (סעיף 6): הסיכום לא מביא מספרי עמודים, ציטוטים ארוכים או סדר פרקים מדויק. הפרטים התלויים בטקסט נבדקו מול הספר ונמצאו נכונים: 'concrete realities' בפתיחה (פרק 1); 'very high rate of interest' ו-'what in ordinary times is reckoned a good security' (VII); הבנק 'has never… acknowledged the duty' (VII.2); מתווכי השטרות כ-'most formidable rivals' (XI); החשש מעסק בנקאי תורשתי (X); מערכת טבעית של בנקים רבים שכל אחד מחזיק רזרבה משלו (IV.10).",
+    "blurb: תואם לגוף הסיכום ולספר. הכתיב 'בג׳ט' ב-blurb שונה מ-author_he 'בג'הוט'. זה עניין של תעתיק ל-qa-language, לא של נאמנות."
+  ]
+}
