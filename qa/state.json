@@ -984,7 +984,18 @@
       "state": "pending"
     },
     "the-intelligent-investor": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-05",
+      "run": "pilot-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 4,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.7
     },
     "the-invisible-hands-steven-drobny": {
       "state": "pending"

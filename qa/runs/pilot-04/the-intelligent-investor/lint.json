@@ -1,0 +1,28 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "major",
+    "location": {
+      "paragraph": 31,
+      "quote": "כל אתר פיננסי חינמי כולל מסנן מניות, ואפשר להזין את הקריטריו…"
+    },
+    "problem": "משפט של 53 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 38,
+      "quote": "צוויג מראה שכל ארבעת סימני האזהרה של גרהם היו שם, גלויים לכל…"
+    },
+    "problem": "משפט של 36 מילים",
+    "confidence": 1
+  }
+]
