@@ -1,0 +1,19 @@
+{
+  "book": "lombard-street",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 3, "coverage": 4, "structure": 4, "language": 5, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "notes": [
+    "התאמה להכרעות: כל 16 ההכרעות מסוג accept/modify הוחלו. בכל אחת המחרוזת הישנה כבר לא בקובץ והחדשה נמצאת בו. לא נמצא שינוי בלי הכרעה. ההבדלים מעבר להחלפת השם: גֶּרְנִי, fidelity-01, fidelity-02, fidelity-04, coverage-01 (פסקה ושורת מקור), coverage-03, language-02, 04, 05, 06, 07, 09, 10, 11, 13.",
+    "תעתיק: לפני התיקון היו בקובץ 34 הופעות של בג'ט, ועכשיו אין אף אחת. יש 39 הופעות של בג'הוט: 34 מההחלפה וחמש בטקסט החדש (שתיים ב-coverage-01, אחת ב-coverage-03, אחת ב-fidelity-01, אחת ב-fidelity-02).",
+    "front matter: זהה לחלוטין ל-before.md. ה-blurb עדיין כתוב בג׳ט (בגרש עברי), וזה ממתין לתשובת אסף בשאלה q2.",
+    "lint: הפלט של node scripts/qa-lint.mjs lombard-street --json ריק ([]). אין ממצא חדש לעומת lint.json, וכל 34 הממצאים הקודמים נסגרו. הכותרת 'מקורות ומצב האימות' מזוהה בסקריפט ככותרת מקורות, ולכן המספר 1844 והמחרוזת pilot-05 שבשורת ההערה לא נכנסים לטקסט המוקרא.",
+    "אימות מול המקור: לא הצלחתי לפתוח בעצמי את Gutenberg ואת Econlib. הפרוקסי חסם את הגישה (403), וגם WebFetch לא היה זמין (הגעתי למגבלת שימוש). הבדיקה נשענת על הציטוטים באנגלית שהעורך העתיק ל-decisions.json ועל הציטוטים של qa-fidelity-risk, והשוויתי אותם לטקסט של Lombard Street כפי שאני מכיר אותו. הם תואמים: foreign drain ו-domestic drain, We must look first to the foreign drain, Very large loans at very high rates, money does come to Lombard Street, I wish to say as little as is fairly possible of the Act of 1844, השעיות החוק בשנים 1847, 1857 ו-1866, הקביעה שהשליש אינו רזרבה מספקת, הכלל על הבנק הרע (פרק 4, כספי הממשלה כשהבנקאות בחיתוליה), No advances indeed need be made by which the Bank will ultimately lose, ו-the one skilled counsellor would in fact rule the Bank. מומלץ לבדוק שוב את הפסקה מ-coverage-01 מול גוטנברג כשתהיה גישה.",
+    "משמעות: תיקוני הלשון לא שינו טענה. 'בכל ריבית שהיא' שומר על המשמעות של סירוב להלוות. אחרי fidelity-02 הרצף עם פסקת הספקטייטור שאחריה הגיוני: בג'הוט רואה יתרון, והמבקר רואה סכנה.",
+    "הערה קטנה שלא מוקראת ולא מכשילה: שורת ההערה בפרק המקורות אומרת שנוסף 'משפט על גודל הרזרבה', אבל בפועל נוספו שני משפטים. בנוסף, פסקת ההסתייגות בפרק המקורות ('לא נוספה רשימת מקורות') יושבת עכשיו לצד רשימה עם מקור אחד. שני העניינים ייפתרו יחד עם q1.",
+    "ציונים אחרי התיקונים: fidelity קיבל 3, כי fidelity-03 (major) הועבר לאסף ועדיין פתוח. כל ממצאי ה-minor ב-coverage תוקנו חוץ מ-coverage-02, שנדחה. ב-structure שלושה ממצאי minor נדחו או הועברו לאסף. ב-language נשארו רק הערות style. ב-audio נשאר audio-02 (minor), שנדחה לשלב ההקלטה. אין ממצא critical פתוח בשום שער."
+  ],
+  "summary": "כל תיקוני העורך תואמים את ההכרעות ולא נמצאה טעות חדשה. ה-front matter לא השתנה וה-lint נקי. הממצאים שנשארו פתוחים הם fidelity-03 ו-structure-02 (שאלה q1) וה-blurb (שאלה q2), וכולם ממתינים לאסף. האימות מול גוטנברג נעשה על בסיס הציטוטים שהעורך העתיק, כי הגישה הישירה לאתר נחסמה."
+}
