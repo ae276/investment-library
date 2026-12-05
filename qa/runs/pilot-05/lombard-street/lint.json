@@ -1,0 +1,580 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 1,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 1,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-03",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 2,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-04",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 3,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-05",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 3,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-06",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 4,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-07",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 5,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-08",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 7,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-09",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 9,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-10",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 9,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-11",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 10,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-12",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 11,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-13",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 13,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-14",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 13,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-15",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 14,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-16",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 14,
+      "quote": "שבג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "שבג'ט",
+      "new": "שבג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-17",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 16,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-18",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 17,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-19",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 18,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-20",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 19,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-21",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 23,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-22",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 24,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-23",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 26,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-24",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 27,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-25",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 28,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-26",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 29,
+      "quote": "מבג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "מבג'ט",
+      "new": "מבג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-27",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 30,
+      "quote": "לבג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "לבג'ט",
+      "new": "לבג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-28",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 30,
+      "quote": "בבג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בבג'ט",
+      "new": "בבג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-29",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 31,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-30",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 32,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-31",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 34,
+      "quote": "לבג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "לבג'ט",
+      "new": "לבג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-32",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 37,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-33",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 37,
+      "quote": "בבג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בבג'ט",
+      "new": "בבג'הוט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-34",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 38,
+      "quote": "בג'ט"
+    },
+    "problem": "\"בג'ט\" במקום \"בג'הוט\" (Walter Bagehot)",
+    "proposal": {
+      "old": "בג'ט",
+      "new": "בג'הוט"
+    },
+    "confidence": 1
+  }
+]
