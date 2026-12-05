@@ -1,0 +1,30 @@
+{
+  "book": "the-bankers-new-clothes",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 3, "coverage": 3, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_match_decisions": "הפעלתי את 14 ההחלפות שב-decisions.json (כולל הרשימה ב-audio-03) על before.md, והתוצאה זהה לקובץ הנוכחי תו בתו. כל old הופיע פעם אחת בדיוק. אין שינוי שאין לו הכרעה, וכל הכרעות accept/modify הוחלו. ההכרעות שהועברו לאסף לא הוחלו.",
+    "sources_checked": [
+      "facts-02: המצגת של מאירסון (home.uchicago.edu/~rmyerson/research/newclothppt.pdf) מונה את 'Narrow banking with 100% reserves on checking accounts (Fisher 1935)' תחת 'More radical suggestions', ושואלת 'Do bank failures matter for their effect on money supply or credit channels?'. המשפט המותנה שאחר כך כתוב בקול הסוקר, כמו בהכרעה.",
+      "fidelity-01: לפי Publishers Weekly בעמוד הוצאת פרינסטון, המחברים 'argue that it is possible to have a well-balanced banking system without any cost to society'. 'כמעט אין מחיר חברתי' מתון מעט מהמקור, ולא חזק ממנו.",
+      "fidelity-04: באתר סלייט (Yglesias, 7.3.2013): 'Less convincing is the authors' claim that imposing stricter capital regulation would have no costs.'",
+      "coverage-04: בבלוג cityeconomist: 'Equity-capital adequacy should be set at 20-30 percent of total assets.' הנתון כבר הופיע בפסקה עשרים, ולכן הוא לא תוכן חדש."
+    ],
+    "meaning_preserved": "בתיקוני הלשון וההקראה (language-06, 08, 09, 10, 11, audio-03, 04, 05) הטענות לא השתנו. הניקוד 'הֶעָרֵב' תקין, כי העי\"ן בקמץ ואינה מוטעמת. ב-fidelity-05 נמחקה רק הטענה על דגשים בתוך הספר.",
+    "front_matter": "שורות 1 עד 19 זהות לחלוטין (md5), כולל ה-blurb, title_he ו-author_he.",
+    "lint": "הממצאים lint-01 ו-lint-02 זהים ל-lint.json ואין ממצא חדש. המשפט שנוסף ב-facts-02 לא חוצה את רף הלינט לאורך משפט או פסקה."
+  },
+  "open_findings_affecting_scores": {
+    "accuracy": "facts-01 (minor, נדחה)",
+    "fidelity": "fidelity-02 (major, הועבר לאסף, q4), fidelity-03 (major, נדחה אחרי אימות מול המצגת), fidelity-06 (minor, q3)",
+    "coverage": "coverage-01 ו-coverage-02 (major), coverage-03 (minor): כולם ב-q5",
+    "structure": "structure-01 עד 03 (minor, נדחו), structure-04 (style, q2)",
+    "language": "language-01 עד 03 (minor, q1/q2), language-04, 05, 07 (minor, נדחו)",
+    "audio": "audio-06 (minor, נדחה). lint-01/02 ו-audio-01/02 הם חיוביים שגויים"
+  },
+  "notes_for_editor": "אם אסף יבחר ב-q4 ברשימת מקורות, צריך להוסיף לה גם מקור ליעד של עשרים עד שלושים אחוזים. היעד הזה מופיע עכשיו גם בפתיחה, והמקור היחיד שאומת עבורו הוא cityeconomist.blogspot.com, שלא מופיע ברשימה המוצעת ב-q4. בגוף הטקסט שם הספר באנגלית כתוב בלי גרש ('The Bankers New Clothes'), ושמו הנכון הוא 'The Bankers' New Clothes'. זה לא נובע מהתיקון ולא דורש תיקון בסבב הזה.",
+  "summary": "כל 14 ההחלפות תואמות את ההכרעות, השינויים העובדתיים אומתו מול המקורות, ה-front matter לא השתנה ואין ממצא lint חדש. התיקונים סגרו את מכשול ההקראה ב'ערב' ואת בעיית הייחוס בסיום. הממוצע המשוקלל אחרי התיקונים הוא 3.6, כי ממצאי major בנאמנות ובכיסוי ממתינים להחלטת אסף (q1 עד q5)."
+}

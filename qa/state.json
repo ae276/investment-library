@@ -847,7 +847,18 @@
       "state": "pending"
     },
     "the-bankers-new-clothes": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-05",
+      "run": "pilot-03",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4
     },
     "the-behavioral-investor": {
       "state": "pending"

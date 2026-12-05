@@ -110,6 +110,12 @@ people:
     why: כלל הגרש האחיד
 
   # --- שם המחבר באתר שונה משמו בגוף הסיכום ---
+  - en: Anat Admati
+    he: ענת אדמתי
+    variants: [אנט אדמטי, ענת אדמטי]
+    seen: [1, 0, 0]
+    status: approved
+    why: 'ישראלית במקור; זה שמה בעברית. נוסף בסבב pilot-03 (q1)'
   - en: Seth Klarman
     he: קלארמן
     variants: [קלרמן]
