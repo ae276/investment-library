@@ -959,18 +959,18 @@
       "state": "pending"
     },
     "the-great-crash-1929": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-05",
       "run": "pilot-06",
       "scores": {
         "accuracy": 4,
         "fidelity": 5,
-        "coverage": 3,
-        "structure": 4,
-        "language": 4,
+        "coverage": 4,
+        "structure": 5,
+        "language": 5,
         "audio": 5
       },
-      "weighted": 4.1
+      "weighted": 4.5
     },
     "the-great-demographic-reversal": {
       "state": "pending"
