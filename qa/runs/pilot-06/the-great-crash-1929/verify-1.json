@@ -1,0 +1,48 @@
+{
+  "book": "the-great-crash-1929",
+  "round": 1,
+  "result": "fail",
+  "scores": { "accuracy": 4, "fidelity": 5, "coverage": 3, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [
+    {
+      "id": "verify-1-01",
+      "source_decision": "structure-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "הספר מסתיים בדיון על חשיבות הזיכרון." },
+      "problem": "התיקון הפך ניסוח עמום ('הדיון מסתיים') לטענה עובדתית על מבנה הספר, ואף מקור לא תומך בה. אוטלי מציג את קטע הזיכרון ('keep bright that immunizing memory', 'our best safeguard') כמטרה המוצהרת של גלבריית, בלי לציין שהוא מסוף הספר. לעומת זאת, את המשפט 'fundamentally sound', שבא אחרי הדיון בקושי הפוליטי לבלום גאות, אוטלי מציג כסיום ('As he concludes'). אוסמונד מתאר את הזיכרון כמטרת הספר ('burn the memory a little deeper'). גם בסיכום עצמו, הפסקה שבאה מיד אחרי המשפט הזה (הקושי הפוליטי לבלום גאות) שייכת לסוף הספר יותר ממנו. לכן הטענה שהספר מסתיים בזיכרון לא מאומתת, וכנראה גם לא מדויקת.",
+      "evidence": { "url": "https://www.businesstraveller.com/features/business-book-review-the-great-crash-1929/", "excerpt": "Galbraith's stated purpose ... 'It is worth hoping that a history such as this will keep bright that immunizing memory for a little longer.' ... As he concludes: 'It is what causes men who know that things are going quite wrong to say that things are fundamentally sound.'" },
+      "fix": { "old": "הספר מסתיים בדיון על חשיבות הזיכרון.", "new": "גלבריית מציג את שימור הזיכרון כמטרה המוצהרת של הספר." },
+      "note": "הנוסח המוצע פותר גם את הבעיה המקורית של structure-02: הוא לא נשמע כסוף הסיכום, ולא קובע מיקום בספר. הוא מתיישב עם המשפט הבא ('המחבר מקווה שידיעת ההיסטוריה תספק הגנה מסוימת'), ומבוסס אצל אוטלי ואוסמונד."
+    },
+    {
+      "id": "verify-1-02",
+      "source_decision": "structure-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "יש בה אחד עשר פרקים." },
+      "problem": "המחיקה לפי structure-01 הסירה גם את המשפט 'כמה מהדורות מאוחרות מסודרות אחרת', אבל העורך דחה את facts-01 ואת coverage-03 בנימוק שהמשפט הזה כבר מופיע בסיכום. עכשיו הטענה 'אחד עשר פרקים' עומדת בלי הסתייגות. המקורות הנגישים מראים מהדורות מאוחרות בנות עשרה פרקים (I A Year to Remember ... X Cause and Consequence) ותשעה פרקים, ואילו אחד עשר פרקים מבוססים רק על קטלוג Waubonsee ועל סריקת Internet Archive. גם בסבב הזה לא הצלחתי לפתוח אף אחד מהם, כי הגישה נחסמה. מאזין שמכיר מהדורה מאוחרת ישמע סתירה. הנימוק של העורך לדחייה כבר לא תקף.",
+      "evidence": { "url": "https://static2.my-shop.ru/products502/5011811/demo.pdf", "excerpt": "I A Year to Remember 1 ... IX Aftermath II 128 X Cause and Consequence 149" },
+      "fix": { "old": "יש בה אחד עשר פרקים. הם נפתחים", "new": "יש בה אחד עשר פרקים, ובמהדורות מאוחרות החלוקה שונה. הפרקים נפתחים" },
+      "note": "אפשרות אחרת: להסיר את מספר הפרקים לגמרי ('הפרקים נפתחים...'), כפי שהציע coverage-03. מספר הפרקים לא הופך לממצא critical, כי הוא לא הופרך."
+    }
+  ],
+  "checks": {
+    "changes_match_decisions": "21 השינויים בהכרעות הוחלו על before.md באופן אוטומטי, והתוצאה זהה בתו לקובץ הנוכחי. כל old הופיע פעם אחת בדיוק. אין שינוי בלי הכרעה, ואין הכרעת accept/modify שלא הוחלה.",
+    "front_matter": "לא השתנה (זהות מלאה לקובץ שנוצר מהחלת ההכרעות).",
+    "lint": "lint.json ריק, וגם qa-lint --json הנוכחי מחזיר []. אין ממצא חדש.",
+    "facts_verified": [
+      "facts-02: 'A Year to Remember' כשם הפרק הראשון אומת בתוכן העניינים (my-shop demo.pdf). 'השנה שיש לזכור' מדויק.",
+      "facts-03: אוסמונד מאשר שבועת פלורידה וה-binder נדונים בפרק שתיים, כלומר לפני פרקי הבורסה. 'הספר מציג' מבוסס.",
+      "facts-04: הייחוס לפולי הוסר. אוטלי מאשר שהחולשה הרביעית היא 'the dubious state of the foreign balance'. התוכן עצמו לא השתנה.",
+      "facts-05/fidelity-02: הייחוס הועבר לגלבריית. אוטלי מאשר 'the poor state of economic intelligence' כחולשה החמישית. האיזון התקציבי עצמו לא מופיע בביקורות הנגישות, ואת סריקת 1955 לא הצלחתי לפתוח, אבל הוא לא חדש: הוא היה בטקסט לפני כן, ופרק המקורות מצהיר שנבדק מול נוסח 1955.",
+      "fidelity-01: אוטלי מצטט את 'What it lacks in content it gains in power from the assets behind it'. הייחוס מאומת.",
+      "language-07: אוטלי מצטט את תיאור הישיבות ('to create the impression that business was being done'). מאומת.",
+      "audio-01, language-09: הניסוחים החדשים ('נכס שמשמש ביטחון להלוואה', 'ריצה על הבנק, כלומר משיכה המונית של פיקדונות') נכונים ושומרים על המשמעות."
+    ],
+    "meaning_preserved": "תיקוני הלשון וההקראה (language-04, 05, 06, 08, 10, 11, 12, 13, 14, 15, 18) לא שינו אף טענה.",
+    "not_accessible": "הגישה לסריקת Internet Archive, ל-Independent, ל-PDF של AIER ולקטלוג Waubonsee נחסמה (403 או מחוץ לרשימת ההיתרים). לכן מספר הפרקים במהדורת 1955 וביקורת הרווד עדיין לא אומתו."
+  },
+  "summary": "כל 21 השינויים תואמים בדיוק את ההכרעות. ה-front matter לא השתנה, ה-lint נקי, והתיקונים העובדתיים (קירקוס, פולי, 'שני המבקרים', אוטלי) אומתו או רק החלישו ייחוס. שתי בעיות חדשות קטנות: 'הספר מסתיים בדיון על חשיבות הזיכרון' (structure-02) היא טענה על מבנה הספר שהמקורות לא תומכים בה. ומחיקת ההסתייגות על מהדורות מאוחרות (structure-01) השאירה את 'אחד עשר פרקים' בלי הנימוק שעליו נשענה דחיית facts-01. אין ממצא critical פתוח, וכל השערים עוברים."
+}

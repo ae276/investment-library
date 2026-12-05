@@ -1,0 +1,22 @@
+{
+  "book": "the-great-crash-1929",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 5, "coverage": 3, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_match_decisions": "החלתי את כל 23 השינויים ב-decisions.json (21 מסבב 1 ושניים מסבב 2, לפי הסדר) על before.md. כל old הופיע פעם אחת בדיוק, והתוצאה זהה בתו לקובץ הנוכחי. ב-diff מול before.md יש 19 גושי שינוי, כולם מוסברים בהכרעות. מעבר לשני התיקונים של סבב 2, הקובץ זהה למצב שנבדק ב-verify-1. אין שינוי בלי הכרעה, ואין הכרעת accept/modify שלא הוחלה.",
+    "verify-1-01": "תוקן. בפסקה 36 כתוב עכשיו 'גלבריית מציג את שימור הזיכרון כמטרה המוצהרת של הספר.' ביזנס טראוולר (אוטלי) מאשר: 'our best safeguard against the recurrence...' ו-'It is worth hoping that a history such as this will keep bright that immunizing memory for a little longer.' לפי אוטלי, הספר מסתיים במשפט אחר. לכן הנוסח החדש לא קובע שום טענה על מבנה הספר, הוא לא נשמע כסוף הסיכום, והוא מתיישב עם המשפט שאחריו.",
+    "verify-1-02": "תוקן. בפסקה 3 כתוב עכשיו 'יש בה אחד עשר פרקים, ובמהדורות מאוחרות החלוקה שונה.' ההסתייגות נתמכת בתוכן העניינים של מהדורת 1975 (my-shop demo.pdf), שיש בו עשרה פרקים, מ-I A Year to Remember עד X Cause and Consequence. ההסתייגות הזאת הופיעה כבר ב-before.md, ולכן הנימוק שעליו נשענת דחיית facts-01 ו-coverage-03 תקף שוב. המשפט שבא אחריה ('הפרקים נפתחים...') תקין דקדוקית.",
+    "front_matter": "זהה ל-before.md.",
+    "lint": "lint.json הוא [], וגם qa-lint --json הנוכחי מחזיר []. אין ממצא חדש.",
+    "not_accessible": "גם בסבב הזה לא הצלחתי לפתוח את סריקת Internet Archive ואת קטלוג Waubonsee, כי הם מחוץ לרשימת ההיתרים. לכן עדיין לא אומת מספר הפרקים במהדורת 1955 (אחד עשר). שימו לב: לפי ההקדמה למהדורת 1975, הטקסט העיקרי שלה זהה למהדורה הקודמת, ובה עשרה פרקים. כדאי שאסף יבדוק את מספר הפרקים מול הסריקה לפני ההקלטה. זה ממצא minor שנדחה (facts-01), ולא בעיה חדשה."
+  },
+  "open_items": {
+    "escalated_to_asaf": ["q1 language-01 (author_he)", "q2 language-02 (title_he)", "q3 fidelity-04/language-03 (blurb)", "q4 coverage-01 major (אוקטובר 1929 וניסיון ההצלה של הבנקאים)", "q5 coverage-02/structure-03 (הידוק מבני)"],
+    "rejected_still_counted": ["facts-01", "coverage-03", "facts-06", "facts-07", "structure-04", "language-16", "language-17", "language-19"],
+    "open_critical": []
+  },
+  "summary": "שני התיקונים של סבב 2 הוחלו בדיוק לפי ההכרעות, ומעבר להם לא השתנה דבר. הנוסח החדש על הזיכרון מאומת אצל אוטלי, וההסתייגות על מהדורות מאוחרות מאומתת בתוכן העניינים של מהדורת 1975. ה-front matter לא השתנה וה-lint נקי. אין ממצא critical פתוח, וכל השערים עוברים. הציון של coverage נשאר 3 בגלל q4 (major), שהועבר לאסף."
+}
