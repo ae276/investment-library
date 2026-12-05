@@ -21,7 +21,7 @@ const NIQQUD = /[֑-ׇ]/g;
 const HEB = 'א-ת';
 const PREFIX = `(?<![${HEB}֑-ׇ'׳])(?:[והבלמשכ]{0,2})`;
 const END = `(?![${HEB}֑-ׇ'׳])`;
-const KNOWN_ACRONYMS = ['ארה"ב', 'דו"ח', 'דו"חות', 'נדל"ן', 'מנכ"ל', 'מנכ"לים', 'מו"ל', 'צה"ל', 'ת"א', 'סמנכ"ל', 'יו"ר', 'חו"ל', 'בע"מ', 'עו"ד', 'רו"ח', 'מו"מ', 'אח"כ', 'בי"ס', 'ש"ח'];
+const KNOWN_ACRONYMS = ['אג"ח', 'אג"חי', 'מו"לים', 'ארה"ב', 'דו"ח', 'דו"חות', 'נדל"ן', 'מנכ"ל', 'מנכ"לים', 'מו"ל', 'צה"ל', 'ת"א', 'סמנכ"ל', 'יו"ר', 'חו"ל', 'בע"מ', 'עו"ד', 'רו"ח', 'מו"מ', 'אח"כ', 'בי"ס', 'ש"ח'];
 const SOURCES_HEADING = /^## (?:מקורות|היקף הסקירה)/m;
 
 export function readBook(slug) {
@@ -49,6 +49,18 @@ const isForm = (token, form) => new RegExp(`^(?:[והבלמשכ]{0,2})${esc(form
 export const variantMatches = (text, entry, variant) =>
   [...text.matchAll(formRegex(variant))].filter((m) => !isForm(m[0], entry.he));
 
+// Letters and digits only, so "The Bankers' New Clothes" in the text matches the title with or without the apostrophe.
+const normLatin = (s) => s.toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim();
+// Strip up to three one-letter Hebrew prefixes (ו, ה, ב, ל, מ, ש, כ) and look the rest up in the known list.
+const knownAcronym = (w) => {
+  let t = w.replace('״', '"');
+  for (let i = 0; i <= 3; i++) {
+    if (KNOWN_ACRONYMS.includes(t)) return true;
+    if (!/^[והבלמשכ]/.test(t) || t.indexOf('"') <= 1) return false;
+    t = t.slice(1);
+  }
+  return false;
+};
 const words = (s) => s.split(/\s+/).filter(Boolean).length;
 const clip = (s, n = 60) => (s.length > n ? s.slice(0, n) + '…' : s);
 
@@ -66,7 +78,7 @@ export function lint(book, glossary) {
       ...(proposal ? { proposal } : {}),
       confidence: 1,
     });
-  const title = String(book.data.title || '').toLowerCase();
+  const title = String(book.data.title || '');
 
   book.paragraphs.forEach((p, i) => {
     const n = i + 1;
@@ -77,13 +89,17 @@ export function lint(book, glossary) {
       add(2, 'major', n, clip(plain.slice(Math.max(0, m.index - 20), m.index + 20)), `סימן "${m[0]}" בטקסט המוקרא`);
     if (/[()]/.test(plain)) add(3, 'minor', n, clip(plain.match(/[^.]*\([^)]*\)?/)?.[0] ?? '('), 'סוגריים; להפוך למשפט או לפסוקית');
     for (const m of plain.matchAll(/[A-Za-z][A-Za-z'’.\- ]*[A-Za-z]|[A-Za-z]/g)) {
-      const allowed = n === 1 && title && title.includes(m[0].toLowerCase().trim());
+      const allowed = n === 1 && normLatin(m[0]) && normLatin(title).includes(normLatin(m[0]));
       if (!allowed) add(4, 'major', n, m[0], 'אותיות לטיניות; לכתוב בעברית כפי שזה נשמע');
     }
     for (const m of plain.matchAll(new RegExp(`[${HEB}]+["״][${HEB}]+`, 'g'))) {
-      const bare = m[0].replace('״', '"').replace(/^[והבלמשכ](?=[^"]{2,}")/, '');
-      if (!KNOWN_ACRONYMS.includes(m[0].replace('״', '"')) && !KNOWN_ACRONYMS.includes(bare))
-        add(5, 'minor', n, m[0], 'ראשי תיבות שאינם ברשימת המוכרים; לכתוב במלואם');
+      if (knownAcronym(m[0])) continue;
+      // An opening quotation mark after a prefix letter (ב"מחיר ההון") is a quote, not an acronym:
+      // it is closed again before the sentence ends.
+      const before = m[0].split(/["״]/)[0];
+      const rest = plain.slice(m.index + m[0].length).split(/[.!?]/)[0];
+      if (/^[והבלמשכ]{1,3}$/.test(before) && /["״]/.test(rest)) continue;
+      add(5, 'minor', n, m[0], 'ראשי תיבות שאינם ברשימת המוכרים; לכתוב במלואם');
     }
     if (/׳/.test(plain)) add(6, 'minor', n, plain.match(new RegExp(`[${HEB}]*׳[${HEB}]*`))[0], 'גרש עברי ׳ במקום אפוסטרוף \'', { old: '׳', new: "'" });
     for (const s of plain.split(/(?<=[.!?])\s+/)) {
