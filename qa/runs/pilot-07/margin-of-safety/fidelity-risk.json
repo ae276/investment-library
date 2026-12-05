@@ -1,0 +1,299 @@
+{
+  "book": "margin-of-safety",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 1 },
+  "gates": { "fidelity": "fail", "risk": "pass" },
+  "summary": "התזה: השקעת ערך שונאת סיכון, שבה המטרה הראשונה היא הימנעות מהפסד קבוע, ההגנה היא קנייה במרווח ביטחון ניכר מתחת לערך שמוערך בשמרנות, ומבנה וול סטריט והמוסדיים פועל נגד המשקיע. הגרעין מוצג נכון (השקעה מול ספקולציה, סיכון כהפסד קבוע ולא תנודתיות, מרווח ביטחון, שיטות הערכה, נישות, מזומן, מכירה). אבל הסיכום מייחס לקלארמן עמדה הפוכה לשלו על השקעה במדדים (בספר: רעיון מטופש במקרה הטוב ומסוכן במקרה הרע, ובינוניות מובטחת), מציג כתוכן הספר אירוע מ-2013, שהספר מ-1991 לא יכול לכלול, ומשלב לאורכו הרחבות רבות של הכותב (יומן מחקר, בדיקה רבעונית, רשימות מנגנונים ודחיות, מבחן הסגירה של באפט, אמרת קיינס) בקול של קלארמן. בפסקה השנייה נכתב שכל הדוגמאות מובאות כפי שהן בספר, וזה מחריף את הבעיה. גם פרטי המבנה שגויים: בספר אין חלק רביעי, וגם לא פרק על מחירי שוק כמידע. ספר unverified ובלי שום מקור בפרק המקורות. סיכון: פסקאות ההנחיה למאזין (31, 38, 27, 29, 32) נבדקו. אין בהן נייר ערך, קרן או נכס מסוים, ואין הבטחת תשואה, ולכן הן מדווחות כבעיות ייחוס ולא כייעוץ. לא נמצא ציטוט ארוך ולא טענה פוגענית על אדם חי.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "critical",
+      "location": { "paragraph": 31, "quote": "עמדתו מאוזנת: למי שאין זמן, יכולת או נטייה לנתח ניירות, קרן מדד זולה היא בחירה הגיונית" },
+      "problem": "הסיכום מייחס לקלארמן עמדה הפוכה לשלו. בספר הוא תוקף את ההשקעה במדדים: לדבריו היא מבטיחה בינוניות, ועבור משקיעי ערך היא במקרה הטוב מטופשת ובמקרה הרע מסוכנת. הוא גם צפה שתתברר כעוד אופנה של וול סטריט. ההמשך בפסקה, על מחיר המדד והלולאה, תואם את הספר. הפתיחה שלה היא שהופכת את העמדה.",
+      "evidence": [
+        { "url": "https://www.fool.com/investing/general/2010/05/18/10-quotes-from-one-of-the-greatest-investment-book.aspx", "excerpt": "To value investors the concept of indexing is at best silly and at worst quite hazardous." },
+        { "url": "https://www.etf.com/sections/index-investor-corner/swedroe-klarmans-indexing-jabs-miss", "excerpt": "I believe that indexing will turn out to be just another Wall Street fad. (Swedroe quoting Margin of Safety; Klarman's claim that indexing assures mediocre returns)" }
+      ],
+      "proposal": { "old": "עמדתו מאוזנת: למי שאין זמן, יכולת או נטייה לנתח ניירות, קרן מדד זולה היא בחירה הגיונית, והיא תנצח את רוב המנהלים הפעילים אחרי עמלות.", "new": "עמדתו בספר ביקורתית מאוד: בעיניו השקעה במדד מבטיחה בינוניות, ומבחינת משקיע ערך הרעיון הוא במקרה הטוב מטופש ובמקרה הרע מסוכן." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 31, "quote": "לרוב האנשים מדד; למי שמוכן לעבודה הקשה, ערך." },
+      "problem": "המסקנה בסוף הפסקה נאמרת בקול של הכותב ופונה למאזין. היא סותרת את עמדת המחבר, ומוצגת כאילו היא ההסתייגות שלו. היא לא ייעוץ (לא מוזכרת קרן מסוימת), אבל אי אפשר לדעת מי אומר אותה. מומלץ להחליף אותה בעמדת קלארמן, ואת הביקורת עליו לייחס למבקר בשמו.",
+      "evidence": { "url": "https://www.etf.com/sections/index-investor-corner/swedroe-klarmans-indexing-jabs-miss", "excerpt": "Swedroe (Sep 30, 2015) disputes Klarman's claim in Margin of Safety that indexing assures mediocre returns" },
+      "proposal": { "old": "ההסתייגות שלו היא תשואת הערך שלו במיטבה: גם כלי טוב מפסיק לשרת כשהופכים אותו לדת. לרוב האנשים מדד; למי שמוכן לעבודה הקשה, ערך. ואף אחד לא חייב לבחור צד בגלל נאמנות שבטית.", "new": "קלארמן אף העריך שההשקעה במדדים תתברר כעוד אופנה חולפת של וול סטריט. מבקרים שלו, כמו לארי סוודרו, טוענים שהזמן הוכיח את ההפך, ושהמדדים רק התחזקו מאז." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 38, "quote": "עדיף שיהיה במדד" },
+      "problem": "אותה עמדה פרו-מדדית מיוחסת שוב לקלארמן ('והוא אומר זאת ביושר'). בפרק האחרון של הספר (Investment alternatives for the individual investor) החלופות לעשות זאת לבד הן קרנות ומנהל מקצועי שנבחר בקפידה, ולא מדד.",
+      "evidence": [
+        { "url": "https://openlibrary.org/books/OL24645155M/Margin_of_Safety", "excerpt": "Investment alternatives for the individual investor" },
+        { "url": "https://www.fool.com/investing/general/2010/05/18/10-quotes-from-one-of-the-greatest-investment-book.aspx", "excerpt": "To value investors the concept of indexing is at best silly and at worst quite hazardous." }
+      ],
+      "proposal": { "old": "מי שאין לו זמן לקרוא דוחות, לחשב ערכים ולעקוב אחרי פוזיציות, עדיף שיהיה במדד.", "new": "מי שאין לו זמן לקרוא דוחות, לחשב ערכים ולעקוב אחרי פוזיציות, עדיף שיפקיד את כספו בידי מנהל מקצועי שנבחר בקפידה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 6, "quote": "ההיגיון הזה הוא אחד השורשים של מהפכת קרנות המדד" },
+      "problem": "המסקנה בעד מדדים בסוף פסקת הדרבי המוסדי לא מיוחסת לאף אחד, והיא נקראת כהמשך הטיעון של קלארמן. בספר הוא הסיק מאותה ביקורת מסקנה הפוכה.",
+      "evidence": { "url": "https://www.etf.com/sections/index-investor-corner/swedroe-klarmans-indexing-jabs-miss", "excerpt": "It becomes a self-defeating strategy when more and more investors adopt it." },
+      "proposal": { "old": "ההיגיון הזה הוא אחד השורשים של מהפכת קרנות המדד: אם רוב המנהלים מפסידים למדד אחרי עמלות, למה לשלם להם?", "new": "אחרים הסיקו מכאן שעדיף לעבור למדדים. קלארמן עצמו דוחה את המסקנה הזו בספר, ורואה בהשקעה במדד דרך שמבטיחה בינוניות." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "critical",
+      "location": { "paragraph": 45, "quote": "כי קלארמן כותב גם על האופן שבו הוא מיישם את כל זה בקרן שלו" },
+      "problem": "הפסקה מוצגת כתוכן הספר, אבל מתארת את באופוסט של שנים מאוחרות יותר. החזרת הכסף למשקיעים בגלל מחסור בהזדמנויות דווחה בדצמבר 2013, ולפי הדיווח הייתה רק הפעם השנייה בתולדות הקרן. ספר מ-1991 לא יכול לתאר אותה. גם הניסוח 'לא פעם' לא מבוסס.",
+      "evidence": { "url": "https://www.institutionalinvestor.com/article/b18bkc3wp3v1xl/seth-klarmans-baupost-to-return-%244-billion-to-investors", "excerpt": "plans to return about $4 billion at the end of the year ... returning capital for only the second time in its history (Dec 3, 2013)" },
+      "proposal": { "old": "נקודה אחרונה מהמפעל של באופוסט עצמה, כי קלארמן כותב גם על האופן שבו הוא מיישם את כל זה בקרן שלו.", "new": "נקודה אחרונה, שאינה מהספר אלא מההיסטוריה המאוחרת של באופוסט, ממחישה איך העקרונות האלה נראים בפועל." },
+      "confidence": 0.8,
+      "note": "לצד התיקון יש להחליף גם את 'קלארמן החזיר כסף למשקיעים לא פעם כשהעריך שהגודל פוגע ביכולת למצוא מציאות.' ב'בשנת אלפיים שלוש עשרה, למשל, הודיעה באופוסט שתחזיר כארבעה מיליארד דולר למשקיעים בגלל מחסור בהזדמנויות.'"
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 2, "quote": "כל הדוגמאות בסיכום הזה מובאות כפי שהן בספר" },
+      "problem": "ההצהרה הזו לא נכונה: חלק מהדוגמאות וההמחשות אינן מהספר (באופוסט ב-2013, מבחן הסגירה של באפט, יומן המחקר ועוד, ראו הממצאים הבאים). לכן כל הרחבה של הכותב נשמעת כחלק מהספר. בספר unverified בלי מקורות אסור לטעון את זה.",
+      "evidence": { "url": "https://www.institutionalinvestor.com/article/b18bkc3wp3v1xl/seth-klarmans-baupost-to-return-%244-billion-to-investors", "excerpt": "Dec 3, 2013: Baupost plans to return about $4 billion (event post-dating the 1991 book, presented in paragraph 45 as book content)" },
+      "proposal": { "old": "כל הדוגמאות בסיכום הזה מובאות כפי שהן בספר, וחלקן היסטוריות, אבל העקרונות פועלים בכל עשור מאז.", "new": "הדוגמאות שבספר היסטוריות ברובן, אבל העקרונות פועלים בכל עשור מאז. לאורך הסיכום נוספו גם המחשות שאינן מהספר, והן מסומנות ככאלה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 39, "quote": "החברה הודיעה על פיצול של היחידות שלה לחברות נפרדות" },
+      "problem": "דוגמת אסקו מעוותת. בספר אסקו אלקטרוניקס היא חברת ביטחון שפוצלה מאמרסון אלקטריק באוקטובר 1990, ומחירה צנח מכחמישה דולר לשלושה. היא לא הודיעה על פיצול של יחידותיה. קלארמן קבע שניתוח פירוק אינו ישים במיוחד, והעריך אותה בהיוון תזרים, בעסקאות השוואה ובשווי שוק של חברות דומות. מסקנתו הייתה שהיא שווה בערך פי שניים מהמחיר. המנגנון שבסיכום ('השוק נאלץ לתמחר כל יחידה בנפרד, והערך הנסתר יצא לאור') לא מופיע במקורות.",
+      "evidence": { "url": "https://www.gurufocus.com/news/1107800/seth-klarman-case-study-how-to-value-a-business", "excerpt": "Esco Electronics, a defense business, was spun off from Emerson Electric in October 1990 at around $5 per share... liquidation analysis not particularly applicable... worth about twice the market price (Rupert Hargreaves, 2020)" },
+      "proposal": { "old": "מקרה אסקו, חברת תעשייה שקלארמן מנתח. החברה הודיעה על פיצול של היחידות שלה לחברות נפרדות, וקלארמן בדק את העסקה. ערך פירוק מיידי לא היה רלוונטי, כי חברות ביטחוניות לא ניתנות לפירוק פשוט, אבל פירוק הדרגתי, שבו חוזים קיימים מסתיימים לטובה, היה אפשרי. הוא בדק נכסים, חוזים ומצב תחרותי, והגיע למסקנה שהמחיר בשוק נמוך משמעותית מערך החלקים. הפיצול עצמו היה הקטליזטור: אחרי ההפרדה, השוק נאלץ לתמחר כל יחידה בנפרד, והערך הנסתר יצא לאור.", "new": "מקרה אסקו אלקטרוניקס, חברת ביטחון שקלארמן מנתח. אסקו פוצלה מתאגיד אמרסון אלקטריק בסוף אלף תשע מאות תשעים, ומניותיה, שחולקו לבעלי המניות של החברה האם, צנחו זמן קצר אחר כך. ניתוח פירוק לא התאים במיוחד, כי חברות ביטחוניות לא ניתנות לפירוק פשוט, ולכן קלארמן העריך את החברה בכמה שיטות: היוון תזרים, עסקאות השוואה ושווי השוק של חברות דומות. מסקנתו: אי אפשר לקבוע בדיוק כמה החברה שווה, אבל ברור שהיא שווה הרבה יותר מהמחיר בשוק, ככל הנראה פי שניים. הפיצול עצמו יצר את ההזדמנות: לחץ מכירה של בעלי מניות שלא ביקשו את המניה דחף את מחירה הרחק מתחת לערך." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 20, "quote": "החלק הרביעי של הספר עובר לניהול התיק." },
+      "problem": "לספר שלושה חלקים בלבד: Where most investors stumble, A value-investment philosophy, The value-investment process. ניהול התיק הוא פרק בחלק השלישי (Portfolio management and trading). זה פרט מבנה מפורש בספר unverified, והוא שגוי.",
+      "evidence": { "url": "https://openlibrary.org/books/OL24645155M/Margin_of_Safety", "excerpt": "Where most investors stumble. / A value-investment philosophy. / The value-investment process. ... Portfolio management and trading / Investment alternatives for the individual investor" },
+      "proposal": { "old": "החלק הרביעי של הספר עובר לניהול התיק.", "new": "לקראת סוף החלק השלישי, האחרון, הספר עובר לניהול התיק." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 23, "quote": "הפרק הלפני אחרון עוסק בבחירת מנהל השקעות" },
+      "problem": "לפי תוכן העניינים, החלופות למשקיע הפרטי, ובהן בחירת מנהל, נדונות בפרק האחרון. הפרק שלפניו הוא Portfolio management and trading.",
+      "evidence": { "url": "https://openlibrary.org/books/OL24645155M/Margin_of_Safety", "excerpt": "Portfolio management and trading / Investment alternatives for the individual investor / Glossary" },
+      "proposal": { "old": "הפרק הלפני אחרון עוסק בבחירת מנהל השקעות", "new": "הפרק האחרון עוסק בחלופות של המשקיע הפרטי, ובהן בחירת מנהל השקעות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 32, "quote": "פרק נוסף עוסק במה שקלארמן מכנה האשליה של מחירי השוק כמידע." },
+      "problem": "אין בספר פרק כזה, והמונח המיוחס לקלארמן ('מה שקלארמן מכנה') לא מופיע במקורות. הרעיון עצמו (מחיר מול ערך, מר מרקט) כן בספר, וכבר הוצג בפסקה 7. ההמשך, 'הפחד שלו הוא ההזדמנות שלך', פונה ישירות למאזין בקול הכותב.",
+      "evidence": { "url": "https://openlibrary.org/books/OL24645155M/Margin_of_Safety", "excerpt": "Full table of contents: 14 chapters; none on market prices as information" },
+      "proposal": { "old": "פרק נוסף עוסק במה שקלארמן מכנה האשליה של מחירי השוק כמידע.", "new": "קלארמן חוזר גם לטעות של מי שמתייחס למחירי השוק כאל מידע." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "קלארמן מקדיש פרק שלם לגישה מלמטה למעלה" },
+      "problem": "לפי תוכן העניינים אין פרק נפרד על מלמטה למעלה מול מלמעלה למטה. הדיון הוא חלק מפרק הפילוסופיה (At the root of a value-investment philosophy).",
+      "evidence": { "url": "https://openlibrary.org/books/OL24645155M/Margin_of_Safety", "excerpt": "At the root of a value-investment philosophy" },
+      "proposal": { "old": "קלארמן מקדיש פרק שלם לגישה מלמטה למעלה", "new": "קלארמן מקדיש דיון לגישה מלמטה למעלה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 3, "quote": "המבחן פשוט: אם הבורסה תיסגר לחמש שנים" },
+      "problem": "מבחן הסגירה לחמש שנים מזוהה עם וורן באפט. כאן הוא מוצג בתוך הטיעון של קלארמן, בלי ייחוס.",
+      "evidence": { "url": "https://www.aol.com/2013/08/22/nasdaqs-flub-shows-warren-buffett-is-right-again/", "excerpt": "Buffett: I buy on the assumption that they could close the market the next day and not reopen it for five years" },
+      "proposal": { "old": "המבחן פשוט: אם הבורסה תיסגר לחמש שנים, האם הקנייה עדיין הגיונית?", "new": "מבחן שמזוהה עם וורן באפט מבטא את אותו רעיון: אם הבורסה תיסגר לחמש שנים, האם הקנייה עדיין הגיונית?" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 5, "quote": "נתון שקלארמן מביא: לאורך שנים, יותר מתשעים אחוז מההמלצות" },
+      "problem": "הנתון מיוחס לספר, אבל לא נמצא במקורות. המקורות מתארים רק את הטענה האיכותית: וול סטריט מוטה לצד השורי כי שוריות מייצרת עמלות. בספר unverified אין להציג נתון מספרי בשם המחבר בלי מקור.",
+      "evidence": { "url": "https://hedgefundalpha.com/?p=797178", "excerpt": "Ronald Redfield's 2006 notes on the book: Wall Street leans bullish because bullishness generates fees; no buy/sell ratio cited" },
+      "proposal": { "old": "נתון שקלארמן מביא: לאורך שנים, יותר מתשעים אחוז מההמלצות היו קנייה או החזקה, כמעט בלי קשר למצב השוק.", "new": "" },
+      "confidence": 0.5
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 14, "quote": "קלארמן ממליץ גם על יומן מחקר" },
+      "problem": "ההמלצה על יומן מחקר מיוחסת לקלארמן, אבל אין לה עקבות במקורות. היא נראית כהרחבה של הכותב, וחוזרת בפסקאות 30, 35 ו-41 כחלק מהשיטה. אם יימצא מקור בספר, יש לצרף אותו. אחרת יש לסמן אותה כהמחשה שאינה מהספר (ואז מדובר בייחוס מומצא, critical).",
+      "evidence": { "url": "https://hedgefundalpha.com/?p=797178", "excerpt": "Redfield notes on the research process: no research journal or diary discussed" },
+      "proposal": { "old": "קלארמן ממליץ גם על יומן מחקר: לכתוב את התזה בזמן אמת, כדי שאי אפשר יהיה לשכתב אותה בדיעבד.", "new": "בהמחשה שאינה מהספר: יומן מחקר, שבו כותבים את התזה בזמן אמת, מקשה לשכתב אותה בדיעבד." },
+      "confidence": 0.55
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 41, "quote": "קלארמן מציע בדיקה תקופתית: לכתוב בכל רבעון" },
+      "problem": "זו תוכנית פעולה למאזין עם תדירות מוגדרת, והיא מיוחסת לקלארמן בלי מקור. היא בנויה על יומן המחקר מהממצא הקודם. העיקרון, למכור כשהסיבה לקנייה כבר לא תקפה, נמצא במקורות. הנוהל הרבעוני לא.",
+      "evidence": { "url": "https://hedgefundalpha.com/?p=797178", "excerpt": "Selling: remember why you bought, and sell if that reason no longer holds" },
+      "proposal": { "old": "קלארמן מציע בדיקה תקופתית: לכתוב בכל רבעון, בלי להסתכל במחיר, מה קרה לערך הפנימי מאז הקנייה ולמה.", "new": "בהרחבה שאינה מהספר, אפשר לתרגם זאת לבדיקה תקופתית: לכתוב בכל רבעון, בלי להסתכל במחיר, מה קרה לערך הפנימי מאז הקנייה ולמה." },
+      "confidence": 0.55
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 16, "quote": "קלארמן מספר שבדק פיצולים רבים ורכש חלקם" },
+      "problem": "אנקדוטה אישית מיוחסת לספר בלי עקבות במקורות. גם החלק על 'מנהלים מתחילים' לא ברור ולא מבוסס. לגבי פיצולים, המקורות מביאים רק את הטיעון הכללי (פיצול יחידות שלא בליבת האסטרטגיה, מורכבות ופער מידע).",
+      "evidence": { "url": "https://hedgefundalpha.com/?p=797178", "excerpt": "Spinoffs: parent companies may create value by spinning off businesses outside their strategic plans; complexity and a 2-3 month data lag create opportunity" },
+      "proposal": { "old": "קלארמן מספר שבדק פיצולים רבים ורכש חלקם, ומציין שמנהלים מתחילים נוטים לספק הפתעות לטובה כשמישהו סוף סוף מודד אותם בנפרד. ", "new": "" },
+      "confidence": 0.55
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 24, "quote": "ומה עם הביקורת על הספר? נקודות כנות." },
+      "problem": "פסקת הביקורת לא אומרת של מי הביקורת: מבקר מקצועי או כותב הסיכום. אין בה שום מקור.",
+      "evidence": { "url": "https://openlibrary.org/books/OL24645155M/Margin_of_Safety", "excerpt": "No sources listed in the summary's sources section; no critic named" },
+      "proposal": { "old": "ומה עם הביקורת על הספר? נקודות כנות.", "new": "ומה עם הביקורת על הספר? כמה הסתייגויות, שהן של כותב הסיכום ולא של מבקר מסוים." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 24, "quote": "שהוא בעצמו אימץ מאוחר יותר בבאופוסט" },
+      "problem": "הטענה העובדתית שקלארמן אימץ מאוחר יותר השקעה בעסקי צמיחה איכותיים בבאופוסט לא מבוססת באף מקור. ההסתייגות עצמה, שהספר חזק בהגנה, יכולה להישאר כהערה של הכותב.",
+      "evidence": { "url": "https://www.morningstar.in/posts/29738/seth-klarman-the-edge-of-a-value-investor.aspx", "excerpt": "Klarman has no qualms about holding huge amounts of his portfolio in cash and is leery of leverage (no mention of a shift to quality-growth)" },
+      "proposal": { "old": "וחמישית, הספר חזק בהגנה וחלש יחסית בצד ההתקפי של עסקי צמיחה איכותיים, שהוא בעצמו אימץ מאוחר יותר בבאופוסט.", "new": "וחמישית, הספר חזק בהגנה וחלש יחסית בצד ההתקפי של עסקי צמיחה איכותיים." },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 26, "quote": "אומר קלארמן בחיוך" },
+      "problem": "הבדיחה שמשקיעי ערך צריכים להודות לתיאוריית השוק היעיל מזוהה עם באפט, במכתב 1988. היא מוצגת כאמירה של קלארמן בלי מקור. לפי המקורות, קלארמן כותב בספר שהשקעת ערך נשענת על כך שההשערה טועה לעתים קרובות.",
+      "evidence": [
+        { "url": "https://acquirersmultiple.com/2018/02/warren-buffett-emt-has-been-an-extraordinary-service-to-us-and-other-followers-of-graham", "excerpt": "EMT has been an extraordinary service to us and other followers of Graham (Buffett, 1988 letter)" },
+        { "url": "https://hedgefundalpha.com/?p=797178", "excerpt": "Value investing is, in effect, predicated on the proposition the efficient market (EMT) hypothesis is frequently wrong." }
+      ],
+      "proposal": { "old": "לכן משקיע ערך חייב לאהוב את התאוריה הזו, אומר קלארמן בחיוך:", "new": "וכפי שכתב וורן באפט בחיוך במכתב לבעלי המניות של ברקשייר, משקיע ערך חייב לאהוב את התאוריה הזו:" },
+      "confidence": 0.55
+    },
+    {
+      "id": "fidelity-20",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "ממה שהמשוהר יכול להישאר סולבנטי" },
+      "problem": "האמרה המוכרת המיוחסת לקיינס משולבת בלי ייחוס, ונשמעת כדברי קלארמן. ההמשך ('להפריד בין סיכון שלקחתם... שעליו אתם מתוגמלים') פונה ישירות למאזין בקול הכותב. העיקרון הכללי של גידור כשזה כדאי כן מופיע במקורות.",
+      "evidence": { "url": "https://hedgefundalpha.com/?p=797178", "excerpt": "Diversify your holdings and hedge when it is financially attractive to do so." },
+      "proposal": { "old": "והשוק יכול להישאר לא רציונלי יותר זמן ממה שהמשוהר יכול להישאר סולבנטי", "new": "ובלשון האמרה המיוחסת לקיינס, השוק יכול להישאר לא רציונלי יותר זמן ממה שהמשקיע יכול להישאר סולבנטי" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-21",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 30, "quote": "הוא מציע מנגנוני הגנה פרקטיים." },
+      "problem": "חמשת המנגנונים (כללים כתובים, יומן, מרחק מהמסך ו'עשרים פעם ביום', סביבה, מודעות לשיא ולשפל) מוצגים כהצעה של קלארמן. במקורות אין להם עקבות, והם נראים כהרחבה של הכותב בסגנון תוכנית פעולה למאזין.",
+      "evidence": { "url": "https://hedgefundalpha.com/?p=797178", "excerpt": "Redfield notes: no research journal or diary discussed; no such list of defense mechanisms" },
+      "proposal": { "old": "הוא מציע מנגנוני הגנה פרקטיים.", "new": "מכאן אפשר לגזור, בהרחבה של כותב הסיכום, כמה מנגנוני הגנה פרקטיים." },
+      "confidence": 0.55
+    },
+    {
+      "id": "fidelity-22",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "עוד עקרון שקלארמן מדגיש הוא מה שהוא לא עושה" },
+      "problem": "רשימת הדחיות (לא קונה טכנולוגיה מורכבת, לא קונה מוצרים מובנים וכו') מוצגת כרשימה של קלארמן, בלי עקבות במקורות. היא נראית כסינתזה של הכותב.",
+      "evidence": { "url": "https://openlibrary.org/books/OL24645155M/Margin_of_Safety", "excerpt": "Table of contents shows no such section; no source in summary" },
+      "proposal": { "old": "עוד עקרון שקלארמן מדגיש הוא מה שהוא לא עושה, כי רשימת הדחיות היא חלק מהשיטה.", "new": "מהעקרונות של קלארמן אפשר לגזור, בניסוח של כותב הסיכום, גם רשימה של מה שמשקיע ערך לא עושה." },
+      "confidence": 0.5
+    },
+    {
+      "id": "fidelity-23",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "קלארמן מסכם את החלק הפילוסופי בשלושה עקרונות" },
+      "problem": "שלושת העקרונות (בעלות על עסק, מרווח ביטחון, מר מרקט כמשרת) הם המסגרת של גרהם כפי שבאפט מסכם אותה. אין מקור לכך שקלארמן מסכם כך את החלק הפילוסופי.",
+      "evidence": { "url": "https://openlibrary.org/books/OL24645155M/Margin_of_Safety", "excerpt": "Part II chapters: Defining your investment goals / Value investing: the importance of a margin of safety / At the root of a value-investment philosophy / The art of business valuation" },
+      "proposal": { "old": "קלארמן מסכם את החלק הפילוסופי בשלושה עקרונות שאפשר לתלות על הקיר.", "new": "אפשר לסכם את החלק הפילוסופי בשלושה עקרונות שקלארמן ירש מגרהם, ושאפשר לתלות על הקיר." },
+      "confidence": 0.5
+    },
+    {
+      "id": "fidelity-24",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "תשואה אבסולטית חיובית בשקלים" },
+      "problem": "המילה 'בשקלים' מכניסה התאמה מקומית לתוך עמדה שמיוחסת לקלארמן, שכתב על תשואה אבסולוטית בלי קשר למטבע. נוסף על כך יש שגיאת כתיב (אבסולטית).",
+      "evidence": { "url": "https://www.fool.com/investing/general/2010/05/18/10-quotes-from-one-of-the-greatest-investment-book.aspx", "excerpt": "I too believe that avoiding loss should be the primary goal of every investor." },
+      "proposal": { "old": "תשואה אבסולטית חיובית בשקלים", "new": "תשואה אבסולוטית חיובית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-25",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "תיק של השקעות עם מרווח, לעומת זאת, ינצח לאורך זמן." },
+      "problem": "ניסוח של ודאות ('ינצח') מיוחס לקלארמן, ששם דגש על אי ודאות ('The future is unpredictable'). הוא גם קרוב להבטחת תשואה. מומלץ ניסוח הסתברותי.",
+      "evidence": { "url": "https://www.fool.com/investing/general/2010/05/18/10-quotes-from-one-of-the-greatest-investment-book.aspx", "excerpt": "The future is unpredictable." },
+      "proposal": { "old": "תיק של השקעות עם מרווח, לעומת זאת, ינצח לאורך זמן.", "new": "תיק של השקעות עם מרווח, לעומת זאת, מטה את הסיכויים לטובת המשקיע לאורך זמן." },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-26",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "הגישה שלו: אינפלציה שוחקת ערך" },
+      "problem": "ההעדפה לעסקים עם כוח תמחור מוצגת כגישה של קלארמן, אבל היא מזוהה עם באפט ואין לה מקור בספר. לפי המקורות, קלארמן כותב שהשקעת ערך יכולה לעבוד היטב בסביבה אינפלציונית, ושדפלציה היא האיום החמור.",
+      "evidence": { "url": "https://hedgefundalpha.com/?p=797178", "excerpt": "Value investing can work very well in an inflationary environment ... deflation a dagger to the heart of value investing" },
+      "proposal": { "old": "הגישה שלו: אינפלציה שוחקת ערך", "new": "הגישה, בהרחבה של כותב הסיכום: אינפלציה שוחקת ערך" },
+      "confidence": 0.5
+    },
+    {
+      "id": "fidelity-27",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "field": "blurb", "quote": "הגישה הקיצונית להשקעות ערך - מרווח ביטחון בכל מחיר" },
+      "problem": "'קיצונית' ו'בכל מחיר' לא תואמים את הספר, שתת-הכותרת שלו היא Risk-Averse Value Investing Strategies, וגם לא את גוף הסיכום, שמדגיש שמרנות ושיקול דעת. שינוי ב-blurb עובר לאסף.",
+      "evidence": { "url": "https://en.wikipedia.org/wiki/Margin_of_Safety_(book)", "excerpt": "Margin of Safety: Risk-Averse Value Investing Strategies for the Thoughtful Investor (HarperCollins, 1991)" },
+      "proposal": { "old": "הגישה הקיצונית להשקעות ערך - מרווח ביטחון בכל מחיר", "new": "השקעות ערך שונאות סיכון, עם מרווח ביטחון כעיקרון מנחה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-28",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "section": "מקורות ומצב האימות" },
+      "problem": "אין בפרק המקורות שום מקור, ולכן אין לאף טענה בסיכום שרשרת ראיות. הגילוי כן והוגן. אבל בספר unverified שמכיל הרחבות רבות, זה מה שאפשר לייחוס השגוי להיכנס.",
+      "evidence": { "url": "https://openlibrary.org/books/OL24645155M/Margin_of_Safety", "excerpt": "HarperBusiness, 1991; full table of contents" },
+      "proposal": { "description": "להוסיף לפרק המקורות לפחות את תוכן העניינים (Open Library), את המאמר של מורגן האוזל ב-Motley Fool עם ציטוטים מהספר, ואת הביקורת של לארי סוודרו ב-ETF.com, ולהשאיר את הגילוי על מגבלות האימות." },
+      "confidence": 0.9
+    }
+  ]
+}

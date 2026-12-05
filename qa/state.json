@@ -567,7 +567,18 @@
       "state": "pending"
     },
     "margin-of-safety": {
-      "state": "pending"
+      "state": "needs-decision",
+      "date": "2026-12-05",
+      "run": "pilot-07",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 3,
+        "coverage": 4,
+        "structure": 3,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 3.8
     },
     "market-wizards-jack-schwager": {
       "state": "pending"
