@@ -1,0 +1,204 @@
+{
+  "book": "margin-of-safety",
+  "reviewer": "facts",
+  "scores": { "accuracy": 2 },
+  "gates": { "accuracy": "fail" },
+  "summary": "לסיכום אין רשימת מקורות (פרק 'מקורות ומצב האימות' מצהיר שהמקורות לא ידועים), ולכן כל הבדיקה נעשתה מול מקורות חיצוניים. נבדקו 39 טענות: 24 אומתו, 9 סותרות מקור, 6 לא ניתנות לאימות. הבעיה המרכזית היא בשיטות הערכת השווי: לפי הסיכום, השיטה השלישית של קלארמן היא 'ערך שוק פרטי', אבל בספר היא 'ערך בבורסה', ואת ערך השוק הפרטי קלארמן מכנה קיצור דרך פגום (critical). גם מקרה אסקו מתואר הפוך: החברה לא פיצלה את היחידות שלה, היא עצמה פוצלה מאמרסון אלקטריק. בנוסף יש ייחוס לא מאומת למייקל פרייס, משך שגוי של השלב השלישי בפשיטת רגל, נתון של יותר מתשעים אחוז שלא נמצא, וכמה אי-דיוקים במבנה הספר (אין חלק רביעי, בחירת מנהל היא בפרק האחרון). כל הטענות נבדקו, נוצלו 28 שאילתות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "critical",
+      "location": { "paragraph": 12, "quote": "השיטה השלישית היא ערך שוק פרטי, private market value: כמה איש עסקים מודע היה משלם על העסק כולו בעסקה פרטית." },
+      "problem": "לפי הספר, שלוש השיטות שקלארמן מוצא שימושיות הן ערך נוכחי נקי, ערך פירוק וערך בבורסה (stock market value). את ערך השוק הפרטי הוא מכנה במפורש קיצור דרך נפוץ אבל פגום. הסיכום מייחס לקלארמן שיטה שהוא פוסל, ובונה עליה את טיעון המשולש ואת הסיכום שבסוף.",
+      "evidence": { "url": "https://www.gurufocus.com/news/221448", "excerpt": "A frequently used but flawed shortcut method of valuing a going concern is known as private-market value." },
+      "proposal": {
+        "old": "השיטה השלישית היא ערך שוק פרטי, private market value: כמה איש עסקים מודע היה משלם על העסק כולו בעסקה פרטית. השיטה מניחה ששוק העסקאות הפרטיות רציונלי יותר מהבורסה, ומאפשרת לבדוק את עצמו מול עסקאות השוואה.",
+        "new": "השיטה השלישית היא ערך בבורסה: הערכה של המחיר שבו החברה, או כל אחת מהחברות הבנות שלה בנפרד, הייתה נסחרת בשוק המניות. קלארמן רואה בה את הפחות אמינה מבין השלוש. שיטה נפוצה אחרת, ערך שוק פרטי, כלומר כמה קונה מיודע היה משלם על העסק כולו, נראית לו קיצור דרך פגום."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 39, "quote": "מקרה אסקו, חברת תעשייה שקלארמן מנתח. החברה הודיעה על פיצול של היחידות שלה לחברות נפרדות" },
+      "problem": "אסקו אלקטרוניקס לא פיצלה את היחידות שלה. היא עצמה הייתה עסק ביטחוני שפוצל מחברת האם אמרסון אלקטריק באוקטובר אלף תשע מאות תשעים. גם 'חברת תעשייה' לא מדויק: זה היה קבלן ביטחוני.",
+      "evidence": { "url": "https://www.gurufocus.com/news/1107800/seth-klarman-case-study-how-to-value-a-business", "excerpt": "a defense business that separated from its parent Emerson Electric Company in Oct. 1990." },
+      "proposal": {
+        "old": "מקרה אסקו, חברת תעשייה שקלארמן מנתח. החברה הודיעה על פיצול של היחידות שלה לחברות נפרדות, וקלארמן בדק את העסקה.",
+        "new": "מקרה אסקו אלקטרוניקס, עסק ביטחוני שפוצל מחברת האם אמרסון אלקטריק בשנת אלף תשע מאות תשעים. קלארמן בדק את החברה החדשה."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 39, "quote": "הפיצול עצמו היה הקטליזטור: אחרי ההפרדה, השוק נאלץ לתמחר כל יחידה בנפרד, והערך הנסתר יצא לאור." },
+      "problem": "לא נמצא מקור לכך שהקטליזטור היה תמחור של כל יחידה בנפרד, או למסקנה ש'המחיר נמוך מערך החלקים'. לפי המקורות, קלארמן העריך את אסקו בערך נוכחי נקי ובפירוק הדרגתי. המחיר היה נמוך כי בעלי המניות של אמרסון מכרו את המניות שקיבלו. התיאור בסיכום נשען על התיאור השגוי של העסקה (facts-02).",
+      "evidence": { "url": "https://www.gurufocus.com/news/1107800/seth-klarman-case-study-how-to-value-a-business", "excerpt": "Probably, either on the basis of NPV using mildly optimistic assumptions or on a gradual liquidation basis." },
+      "proposal": {
+        "old": "הפיצול עצמו היה הקטליזטור: אחרי ההפרדה, השוק נאלץ לתמחר כל יחידה בנפרד, והערך הנסתר יצא לאור.",
+        "new": "הפיצול עצמו יצר את ההזדמנות: בעלי המניות של חברת האם קיבלו מניות שלא ביקשו ומכרו אותן, והמחיר ירד הרבה מתחת לערך."
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 17, "quote": "הוא מצטט את מייקל פרייס ושלושת שלבי הפשיטה" },
+      "problem": "לא נמצא מקור לכך שקלארמן מייחס את שלושת השלבים של השקעה בפשיטת רגל למייקל פרייס. בסיכומי הספר שנבדקו השלבים מוצגים כמסגרת של קלארמן עצמו, בלי אזכור של פרייס. זה ייחוס לאדם בשמו, ולכן major.",
+      "evidence": { "url": "https://novelinvestor.com/notes/margin-of-safety-by-seth-klarman/", "excerpt": "After Chapter 11 filing: highest uncertainty, lowest information, greatest opportunity (if it exists)" },
+      "proposal": {
+        "old": "הוא מצטט את מייקל פרייס ושלושת שלבי הפשיטה",
+        "new": "הוא מתאר שלושה שלבים בהשקעה בחברה בפשיטת רגל"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 17, "quote": "שלב שלישי, יציאה מפשיטת רגל, שלוקח לדבריו כשלוש שנים ומתגמל את הסבלנים" },
+      "problem": "לפי סיכום הערות הספר, השלב השלישי (סיום התוכנית ויציאה מפשיטת רגל) נמשך בין שלושה חודשים לשנה, לא כשלוש שנים. המקור הוא אתר הערות ולא הספר עצמו, ולכן רמת הביטחון בינונית.",
+      "evidence": { "url": "https://novelinvestor.com/notes/margin-of-safety-by-seth-klarman/", "excerpt": "Finalization of a plan and emerging from bankruptcy: takes three months to a year" },
+      "proposal": {
+        "old": "שלב שלישי, יציאה מפשיטת רגל, שלוקח לדבריו כשלוש שנים ומתגמל את הסבלנים",
+        "new": "שלב שלישי, אישור התוכנית ויציאה מפשיטת רגל, שלוקח לדבריו בין שלושה חודשים לשנה ומתגמל את הסבלנים"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 5, "quote": "נתון שקלארמן מביא: לאורך שנים, יותר מתשעים אחוז מההמלצות היו קנייה או החזקה" },
+      "problem": "לא נמצא מקור לכך שקלארמן מביא בספר נתון של יותר מתשעים אחוז המלצות קנייה או החזקה. אומתה רק הטענה הכללית שלוול סטריט יש הטיה שורית. הסיכום מציג נתון מספרי ומייחס אותו למחבר.",
+      "evidence": { "url": "https://novelinvestor.com/notes/margin-of-safety-by-seth-klarman/", "excerpt": "Wall Street has a bullish bias." },
+      "proposal": {
+        "old": "נתון שקלארמן מביא: לאורך שנים, יותר מתשעים אחוז מההמלצות היו קנייה או החזקה, כמעט בלי קשר למצב השוק.",
+        "new": "קלארמן מתאר הטיה שורית מובנית: המלצות קנייה שכיחות בהרבה מהמלצות מכירה, כמעט בלי קשר למצב השוק."
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "החלק הרביעי של הספר עובר לניהול התיק" },
+      "problem": "לספר שלושה חלקים, לא ארבעה. ניהול התיק הוא פרק שלוש עשרה, בחלק השלישי (The Value-Investment Process).",
+      "evidence": { "url": "https://www.slideshare.net/slideshow/margin-of-safety-report-steven-hume/33576059", "excerpt": "Chapter 13: Portfolio Management and Trading" },
+      "proposal": {
+        "old": "החלק הרביעי של הספר עובר לניהול התיק",
+        "new": "בהמשך החלק השלישי, הספר עובר לניהול התיק"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "הפרק הלפני אחרון עוסק בבחירת מנהל השקעות" },
+      "problem": "הפרק שלפני האחרון (שלוש עשרה) עוסק בניהול תיק ומסחר. בחירת מנהל השקעות נמצאת בפרק האחרון (ארבע עשרה), על חלופות ההשקעה של המשקיע הפרטי.",
+      "evidence": { "url": "https://kailashconcepts.com/margin-of-safety-by-seth-a-klarman", "excerpt": "Chapter 14: Investment Alternatives for the Individual Investor" },
+      "proposal": {
+        "old": "הפרק הלפני אחרון עוסק בבחירת מנהל השקעות",
+        "new": "הפרק האחרון, על חלופות ההשקעה של המשקיע הפרטי, עוסק גם בבחירת מנהל השקעות"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "קלארמן מקדיש פרק שלם לגישה מלמטה למעלה" },
+      "problem": "בתוכן העניינים אין פרק שלם על הגישה מלמטה למעלה. הנושא נדון בתוך פרק שבע, על שורשי פילוסופיית ההשקעה בערך.",
+      "evidence": { "url": "https://www.slideshare.net/slideshow/margin-of-safety-report-steven-hume/33576059", "excerpt": "Chapter 7: At the Root of a Value-Investment Philosophy" },
+      "proposal": {
+        "old": "קלארמן מקדיש פרק שלם לגישה מלמטה למעלה",
+        "new": "קלארמן מקדיש דיון מפורט לגישה מלמטה למעלה"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-10",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "פרק נוסף עוסק במה שקלארמן מכנה האשליה של מחירי השוק כמידע" },
+      "problem": "אין בספר פרק בשם הזה. בארבעה עשר הפרקים אין פרק שעוסק באשליה של מחירי השוק כמידע, וגם הביטוי לא נמצא כמונח של קלארמן.",
+      "evidence": { "url": "https://kailashconcepts.com/margin-of-safety-by-seth-a-klarman", "excerpt": "Chapter 14: Investment Alternatives for the Individual Investor" },
+      "proposal": {
+        "old": "פרק נוסף עוסק במה שקלארמן מכנה האשליה של מחירי השוק כמידע",
+        "new": "נושא נוסף בספר הוא הנטייה להתייחס למחירי השוק כאל מידע"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-11",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "ועותקים משומשים שלו נמכרים באלפי דולרים" },
+      "problem": "המחירים המדווחים לעותק משומש נעים בין חמש מאות לאלפיים וחמש מאות דולר. 'באלפי דולרים' מגזים בחלק התחתון של הטווח.",
+      "evidence": { "url": "https://en.wikipedia.org/wiki/Margin_of_Safety_(book)", "excerpt": "from $500-$2,500 a piece" },
+      "proposal": {
+        "old": "ועותקים משומשים שלו נמכרים באלפי דולרים",
+        "new": "ועותקים משומשים שלו נמכרים במאות ועד אלפי דולרים"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-12",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "קלארמן החזיר כסף למשקיעים לא פעם כשהעריך שהגודל פוגע ביכולת למצוא מציאות" },
+      "problem": "העובדה נכונה, אבל הפסקה מציגה אותה כחלק ממה שקלארמן כותב בספר משנת אלף תשע מאות תשעים ואחת. החזרות ההון המתועדות של באופוסט מאוחרות יותר: בשנת אלפיים ושלוש עשרה דווח שזו רק הפעם השנייה.",
+      "evidence": { "url": "https://www.foxbusiness.com/markets/baupost-hedge-fund-plans-to-return-some-money-sources", "excerpt": "only the second time in Klarman's 31 years of running Baupost" },
+      "proposal": {
+        "old": "קלארמן החזיר כסף למשקיעים לא פעם כשהעריך שהגודל פוגע ביכולת למצוא מציאות",
+        "new": "בשנים שאחרי הספר, קלארמן אף החזיר כסף למשקיעים כשהעריך שהגודל פוגע ביכולת למצוא מציאות"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-13",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "קלארמן ממחיש את מחזורי הספקולציה בשלוש דוגמאות היסטוריות." },
+      "problem": "לא נמצא מקור לכך שקלארמן מביא בספר את שיגעון הצבעונים ואת בועת ים הדרום. אומתו רק שוק אגרות החוב הזבל של שנות השמונים, שלו מוקדש פרק ארבע, והנפילה של שנת אלף תשע מאות שמונים ושבע. הטענה לא מרכזית לטיעון.",
+      "evidence": { "url": "https://novelinvestor.com/notes/margin-of-safety-by-seth-klarman/", "excerpt": "Junk bonds were sold as a new innovation in the 1980s that took on manic proportions." },
+      "proposal": {
+        "old": "קלארמן ממחיש את מחזורי הספקולציה בשלוש דוגמאות היסטוריות.",
+        "new": "מחזורי הספקולציה מוכרים היטב מההיסטוריה, ושלוש דוגמאות ממחישות אותם."
+      },
+      "confidence": 0.4
+    },
+    {
+      "id": "facts-14",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": ", שהוא בעצמו אימץ מאוחר יותר בבאופוסט" },
+      "problem": "לא נמצא מקור לכך שקלארמן אימץ בבאופוסט השקעה בעסקי צמיחה איכותיים. הטענה לא מרכזית ואפשר להשמיט אותה.",
+      "evidence": { "url": "https://en.wikipedia.org/wiki/The_Baupost_Group", "excerpt": "" },
+      "proposal": {
+        "old": ", שהוא בעצמו אימץ מאוחר יותר בבאופוסט",
+        "new": ""
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-15",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "קלארמן מספר שבדק פיצולים רבים ורכש חלקם" },
+      "problem": "לא נמצא מקור לאנקדוטה האישית ולטענה שמנהלים 'מתחילים' נוטים להפתיע לטובה. אומת רק התיאור הכללי: מניות של חברה מפוצלת נמכרות מהר על ידי בעלי המניות הקיימים.",
+      "evidence": { "url": "https://novelinvestor.com/notes/margin-of-safety-by-seth-klarman/", "excerpt": "Spinoffs can be underfollowed, often small-caps, that are quickly sold by existing shareholders for a number of reasons." },
+      "proposal": {
+        "old": "קלארמן מספר שבדק פיצולים רבים ורכש חלקם, ומציין שמנהלים מתחילים נוטים לספק הפתעות לטובה כשמישהו סוף סוף מודד אותם בנפרד.",
+        "new": "לפי ההערכות, הנהלה של חברה מפוצלת עשויה להפתיע לטובה כשמודדים אותה סוף סוף בנפרד."
+      },
+      "confidence": 0.5
+    }
+  ]
+}

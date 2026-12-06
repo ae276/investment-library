@@ -1,0 +1,81 @@
+{
+  "book": "margin-of-safety",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של קלארמן: רוב המשקיעים מפסידים כי הם מתנהגים כספקולנטים, וול סטריט והמוסדות פועלים נגדם, והדרך הבטוחה היא השקעת ערך מלמטה למעלה ששמה במקום הראשון הימנעות מהפסד ולכן קונה רק בהנחה ניכרת מערך שהוערך בשמרנות (מרווח ביטחון). הסיכום החדש מציג אותה נאמנה, פרק אחר פרק, מול עותק הספר: אין היפוך עמדות (ההתנגדות למדדים מוצגת כעמדת קלארמן, והביקורת של סוודרו והאמירה מ-2010 מסומנות כרקע שאינו מהספר), כל עשרת הציטוטים קצרים (עד כ-17 מילים) ומופיעים בספר, לא מצאתי דוגמה או סיפור שאינם בספר, והרקע המאוחר (תפוצה, מחירים, הספר האלקטרוני, ראיון 2011) מסומן ומגובה במקורות שברשימה. נשארו ארבעה תיקוני ניסוח קטנים שבהם הסיכום מחזק או מזיז מעט את מה שכתוב בספר, והערת סגנון על ה-blurb. בממד הסיכון אין ממצאים: אין ניסוח שנשמע כהמלצה למאזין (כל ההמלצות מיוחסות לקלארמן, ושמות הקרנות שהוא מעדיף לא מוזכרים), אין ציטוט ארוך, ואין טענה פוגענית על אדם חי (שמות האנליסט ובעל הקזינו מ-1990 הושמטו, ומילקן מוצג בלי הייחוס הפוגעני שבספר).",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "אף שנכסיה כיסו את כל חובותיה גם בתרחיש הגרוע" },
+      "problem": "הסיכום מציג כעובדה מה שקלארמן מסייג: בספר הנכסים 'נראו' מכסים את החובות גם בתרחיש הגרוע. ההסתייגות חשובה, כי זה בדיוק הניתוח של מרווח ביטחון ולא ודאות בדיעבד.",
+      "evidence": { "url": "file:///home/claude/book-copies/margin-of-safety.txt#L2841", "excerpt": "Although the value of Texaco's assets appeared to more than fully cover all of its liabilities even under a worst-case scenario" },
+      "proposal": { "old": "אף שנכסיה כיסו את כל חובותיה גם בתרחיש הגרוע", "new": "אף שנכסיה נראו מכסים את כל חובותיה גם בתרחיש הגרוע" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "ומודה שאין לו תשובות חד משמעיות" },
+      "problem": "בספר קלארמן לא מודה שאין לו תשובות. הוא קובע שאין לשאלות האלה תשובות חד משמעיות, ותולה זאת בכך שהחוק אינו מוגדר בבירור. הניסוח הנוכחי הופך טענה על החוק להודאה אישית.",
+      "evidence": { "url": "file:///home/claude/book-copies/margin-of-safety.txt#L4479", "excerpt": "There are no firm answers to these questions. Investors must bend over backward to stay within the law, of course, but it would be far easier if the law were more clearly enunciated." },
+      "proposal": { "old": "ומודה שאין לו תשובות חד משמעיות", "new": "וקובע שלשאלות האלה אין תשובות חד משמעיות, כי החוק אינו מוגדר בבירור" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "בלי כל עניין בעסקים עצמם" },
+      "problem": "קלארמן כותב שהכסף מושקע מתוך בורות כמעט מוחלטת ביסודות העסקיים, לא שאין למשקיעים עניין בעסקים. 'עניין' משנה את הטענה מחוסר ידיעה לחוסר עניין.",
+      "evidence": { "url": "file:///home/claude/book-copies/margin-of-safety.txt#L186", "excerpt": "hundreds of billions of dollars are invested in virtual or complete ignorance of underlying business fundamentals, often using indexing strategies" },
+      "proposal": { "old": "בלי כל עניין בעסקים עצמם", "new": "כמעט בלי שום ידיעה על העסקים עצמם" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "מבקרים, ובהם לארי סוודרו, טענו בהמשך" },
+      "problem": "הייחוס לרקע תקין ומסומן, אבל 'מבקרים, ובהם' מרמז על כמה מבקרים, והמקור היחיד ברשימה הוא סוודרו (ETF.com, ספטמבר 2015). בלי מקור נוסף עדיף לייחס לו בלבד ולציין מתי.",
+      "evidence": { "url": "https://www.etf.com/sections/index-investor-corner/swedroe-klarmans-indexing-jabs-miss", "excerpt": "the market has in fact become even more efficient, defying Klarman's contention (Larry Swedroe, September 30, 2015)" },
+      "proposal": { "old": "מבקרים, ובהם לארי סוודרו, טענו בהמשך", "new": "המבקר לארי סוודרו טען בשנת אלפיים וחמש עשרה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 39, "quote": "בשיא משבר הנדל\"ן" },
+      "problem": "הספר מתאר את יוני 1990 כתקופה של שפל נדל\"ן ארצי ומשבר מוסדות החיסכון, אבל לא קובע שזה היה 'השיא'. ניסוח מתון יותר נאמן יותר.",
+      "evidence": { "url": "file:///home/claude/book-copies/margin-of-safety.txt#L5168", "excerpt": "At the time of the JSB conversion, the United States had experienced a nationwide real estate downturn." },
+      "proposal": { "old": "בשיא משבר הנדל\"ן", "new": "בעיצומו של משבר נדל\"ן ארצי" },
+      "confidence": 0.55
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 0, "quote": "וזהירות מקצועית כדרך חיים" },
+      "problem": "ה-blurb תואם את הגוף ואת הספר, אבל 'זהירות מקצועית כדרך חיים' עמום: אפשר לשמוע בו זהירות של איש מקצוע או זהירות מפני אנשי מקצוע, והוא לא נוגע בחלק הראשון של הספר (וול סטריט והמוסדות פועלים נגד המשקיע), שהוא כשליש מהספר. לא חובה. ה-blurb עובר בכל מקרה לאסף.",
+      "evidence": { "url": "file:///home/claude/book-copies/margin-of-safety.txt#L209", "excerpt": "The first section of this book, chapters 1 through 4, examines some of the places where investors stumble." },
+      "proposal": { "old": "וזהירות מקצועית כדרך חיים", "new": "וחשדנות כלפי וול סטריט והמוסדות" },
+      "confidence": 0.5
+    }
+  ],
+  "checks": {
+    "quotes_verified_against_book": 10,
+    "longest_quote_words_he": 17,
+    "fabricated_content_found": 0,
+    "background_items_verified": [
+      "paragraph 2: Klarman 2011 interview, 'accessible to the layperson, or to a professional entering the field' (Money, July 2018)",
+      "paragraph 4: 5,000 copies and $650-$3,300 in 2018 (Quartz); out of print, Klarman holds copyright, never reprinted (BusinessWeek 2006); unauthorized Kindle edition removed as copyright violation per Baupost (Fortune, July 2018)",
+      "paragraph 15: Klarman 2010, 'indexing is a horrendous idea' (Zweig); Swedroe 2015, market became more efficient (ETF.com)"
+    ],
+    "risk_review": "no investment advice to the listener (recommendations are attributed to Klarman; the funds he names in ch14 are not named); no quote over 25 words and no cluster that reproduces a passage; no offensive claim about a living person (Roffman/Trump omitted; Milken described without the book's 'swindle' characterization)"
+  }
+}
