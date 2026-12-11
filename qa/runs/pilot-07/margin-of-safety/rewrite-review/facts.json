@@ -1,0 +1,53 @@
+{
+  "book": "margin-of-safety",
+  "reviewer": "facts",
+  "run": "pilot-07",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו 168 טענות (47 פסקאות): 158 טענות על תוכן הספר מול עותק הספר (book-copy, כל הפרקים, המבוא, דברי התודה והמילון), ו-10 טענות רקע מול המקורות שברשימה (Wikipedia, Quartz, Fortune, BusinessWeek, Money, Zweig, ETF.com). 166 אומתו, 2 אי-דיוקים קלים (minor), 0 לא ניתנות לאימות, 0 טענות שלא נבדקו. כל עשרת הציטוטים המיוחסים לקלארמן ב-rewrite-map אומתו מול שורות הספר. כל המספרים (אסקו: 4.70 ו-14.76 דולר, 15 ו-12 אחוזים; סיטי אינבסטינג: 5.02, 3 ו-9 דולר; ג'מייקה: 47 ו-30 אחוזים; 559 חברות; 16/20/15 אחוזים; 5.4 עד 1.5 מיליארד; 4.2 מיליארד ו-90 אחוזים; 45 אחוזים ושלושה רבעים) תואמים לספר. 0 חיפושים, 6 שליפות דף.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "בשנת אלפיים ושמונה עשרה נמכרו עותקים משומשים במחירים של כשש מאות וחמישים ועד כשלושת אלפים ושלוש מאות דולר" },
+      "problem": "המקור (Quartz, יולי 2018) מדבר על עותקים מקוריים שהוצעו למכירה באמזון ובאיביי, לא על עותקים משומשים שנמכרו. הקצה העליון של הטווח הוא עותק חדש (לפי Money, עותק חדש באיביי ב-3,325 דולר), כך ש'משומשים' ו'נמכרו' אינם מדויקים. הטווח עצמו נכון.",
+      "evidence": {
+        "url": "https://qz.com/1326774/how-margin-of-safety-by-seth-klarman-gained-a-cult-following",
+        "excerpt": "Today, an original copy of Margin of Safety is selling on Amazon and eBay for as low as $650, and as high as $3,300."
+      },
+      "proposal": {
+        "old": "בשנת אלפיים ושמונה עשרה נמכרו עותקים משומשים במחירים של",
+        "new": "בשנת אלפיים ושמונה עשרה הוצעו עותקים מקוריים למכירה במחירים של"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "אף שנכסיה כיסו את כל חובותיה גם בתרחיש הגרוע" },
+      "problem": "קלארמן כותב שנכסי טקסקו נראו מכסים את כל ההתחייבויות גם בתרחיש הגרוע (appeared), כהערכה בזמן אמת. הסיכום מציג זאת כעובדה ודאית.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "ch6, lines 2841-2842: Although the value of Texaco's assets appeared to more than fully cover all of its liabilities even under a worst-case scenario"
+      },
+      "proposal": {
+        "old": "אף שנכסיה כיסו את כל חובותיה גם בתרחיש הגרוע",
+        "new": "אף שנכסיה נראו מכסים את כל חובותיה גם בתרחיש הגרוע"
+      },
+      "confidence": 0.75
+    }
+  ],
+  "verified_background": [
+    { "claim": "1991, HarperBusiness (חטיבה של HarperCollins)", "source": "book-copy lines 1-8; https://en.wikipedia.org/wiki/Margin_of_Safety_(book)" },
+    { "claim": "תשע שנים בבאופוסט; עבודה ראשונה עם פרייס והיינה; הקדשה להיינה; שנתיים בהרווארד", "source": "book-copy acknowledgments, lines 55-70, 83" },
+    { "claim": "נמכרו בתחילה כ-5,000 עותקים", "source": "Wikipedia: 'initially sold just 5,000 copies'; Quartz: 'sold just 5,000 copies'" },
+    { "claim": "אזל מהדפוס; זכויות היוצרים בידי קלארמן; לא הודפס מחדש", "source": "BusinessWeek 2006: 'Klarman holds the copyright but has never revised or even reprinted it'; Fortune 2018: 'long since gone out of print'" },
+    { "claim": "2018: ספר אלקטרוני בלי אישור; באופוסט: הפרת זכויות יוצרים", "source": "Wikipedia: 'unauthorized version being sold in violation of its registered copyright'; Fortune, 10.7.2018" },
+    { "claim": "ראיון מאוחר: נגיש להדיוט ולאיש מקצוע בתחילת דרכו", "source": "Money, 2018, quoting Charlie Rose 2011: 'accessible to the layperson, or to a professional entering the field'" },
+    { "claim": "2010: קלארמן חזר על התנגדותו למדדים", "source": "jasonzweig.com, CFA Institute, 18.5.2010: 'indexing is a horrendous idea'" },
+    { "claim": "סוודרו: הביקורת החטיאה; השוק נעשה יעיל יותר", "source": "ETF.com, 30.9.2015: 'the market has in fact become even more efficient'" }
+  ]
+}

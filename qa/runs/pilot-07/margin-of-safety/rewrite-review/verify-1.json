@@ -1,0 +1,41 @@
+{
+  "book": "margin-of-safety",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_in_diff": 22,
+    "changes_matching_decisions": 22,
+    "changes_without_decision": 0,
+    "accepted_or_modified_not_applied": 0,
+    "replay": "החלת 22 צמדי old/new מ-decisions.json על before.md נותנת קובץ זהה בדיוק לקובץ הנוכחי; כל old הופיע פעם אחת בדיוק",
+    "front_matter_unchanged": true,
+    "sources_section_unchanged": true,
+    "lint": "node scripts/qa-lint.mjs margin-of-safety --json: [] (כמו lint.json)",
+    "book_copy_verified": [
+      "fidelity-03, שורות 186-188: virtual or complete ignorance of underlying business fundamentals",
+      "audio-01, שורה 209: where investors stumble ('נכשלים' מקובל, בלי שינוי טענה)",
+      "audio-02, שורה 60: Harvard Business School",
+      "audio-03, שורות 213, 1011: upward bias",
+      "language-09, שורה 2722: $1 of assets not for 50 cents, but for 70 or 80 cents",
+      "language-10, שורות 2810-2815: רשימת הכללים זהה",
+      "facts-02/fidelity-01, שורות 2840-2842 ו-2854: appeared to more than fully cover; would simply have become a better buy",
+      "language-12, שורות 2987-2988: low-priced small-capitalization spinoff",
+      "fidelity-02, שורות 4479-4481: no firm answers... far easier if the law were more clearly enunciated",
+      "language-16, שורות 4489-4498: research like the factory produces no profits; profits materialize later; superior sales force cannot succeed without quality goods",
+      "fidelity-05, שורה 5168: nationwide real estate downturn",
+      "language-19, שורה 5616: as a rule ... at virtually any price",
+      "language-17, שורות 5750-5753: portfolio management goes on forever; no near-annuity of profitable business, no backlog of upcoming investment returns",
+      "structure-02: 'מחזיק מזומן כשאין מציאות' נשאר בפסקה הקודמת (שורה 70), לא אבד תוכן"
+    ],
+    "evidence_urls_verified": [
+      "facts-01, Quartz (qz.com/1326774), ברשימת המקורות: an original copy ... is selling on Amazon and eBay for as low as $650, and as high as $3,300",
+      "fidelity-04, ETF.com (Swedroe, 30.9.2015), ברשימת המקורות: the market has in fact become even more efficient, defying Klarman's contention"
+    ],
+    "open_findings_after_fixes": "נדחו: structure-01 (minor), language-04, language-05, language-18 (minor); fidelity-06, coverage-01, structure-03, language-02/03/05b/08/13, audio-05 (style). אין ממצא critical או major פתוח. אין ממצאים שהועברו לאסף.",
+    "weighted_average": 4.8
+  },
+  "summary": "כל 22 השינויים תואמים בדיוק את ההכרעות, אומתו מול עותק הספר ומול המקורות שברשימה, ולא שינו את המשמעות. ה-front matter ופרק המקורות לא השתנו, וה-lint נקי. נשארו רק ממצאי minor שנדחו, במבנה (structure-01) ובעברית (language-04, 05, 18), והם מורידים את שני הממדים האלה ל-4."
+}
