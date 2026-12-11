@@ -934,18 +934,18 @@
       "state": "pending"
     },
     "the-education-of-a-value-investor": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-11",
       "run": "pilot-08",
       "scores": {
         "accuracy": 5,
-        "fidelity": 4,
+        "fidelity": 5,
         "coverage": 4,
-        "structure": 3,
+        "structure": 4,
         "language": 4,
-        "audio": 4
+        "audio": 5
       },
-      "weighted": 4.2
+      "weighted": 4.6
     },
     "the-end-of-alchemy": {
       "state": "pending"
