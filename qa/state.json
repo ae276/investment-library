@@ -611,7 +611,18 @@
       "state": "pending"
     },
     "money-men": {
-      "state": "pending"
+      "state": "needs-decision",
+      "date": "2026-12-11",
+      "run": "pilot-10",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 3,
+        "coverage": 3,
+        "structure": 4,
+        "language": 4,
+        "audio": 3
+      },
+      "weighted": 3.8
     },
     "money-of-the-mind": {
       "state": "pending"
