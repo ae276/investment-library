@@ -1,0 +1,9 @@
+{
+  "book": "capital-allocators",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 4, "structure": 5, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל השינויים בגוף הטקסט תואמים להכרעות, וכל הכרעות accept ו-modify הוחלו. השינויים העובדתיים, השלמות הכיסוי (בניית התיק, שורות 2736-2744, וניהול זמן, שורות 1993-2001) ותיקוני הנאמנות נבדקו מול עותק הספר ותואמים לו. ה-front matter (כולל ה-blurb הממתין ב-q4, הקטגוריה, ובלי chapters) ופרק המקורות לא השתנו. qa-lint נקי (0 ממצאים), והפסקה הארוכה ביותר באורך 175 מילים (פסקאות 6 ו-29). מה שעוד מוריד ציונים הם ממצאים שנדחו: coverage-03, language-08/15/21/22 ו-audio-09, כולם ברמת minor. שאלות q4, q5 ו-q6 עדיין פתוחות אצל אסף."
+}
