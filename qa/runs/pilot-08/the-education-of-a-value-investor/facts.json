@@ -1,0 +1,41 @@
+{
+  "book": "the-education-of-a-value-investor",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו 31 טענות: 29 אומתו, אחת סותרת מקור (ניסוח כלל השנתיים שמשנה את משמעותו, major), ואחת לא ניתנת לאימות במלואה (אפיון ההחלטה להצטרף לדי אייץ' בלייר, minor). לא נשארו טענות לא בדוקות. בפרק המקורות של הסיכום אין רשימת מקורות, ולכן כל הבדיקה נעשתה מול מקורות חיצוניים: מאמר המחבר ב-AAII שמבוסס על פרקים 10 ו-11, Publishers Weekly, ויקיפדיה, קטע מהספר שפורסם ב-Outlook Business, מאמר של המחבר ב-Porchlight, ראיון בפודקאסט The Investor's Podcast מדצמבר 2014 וביקורות מקצועיות. שנת הפרסום 2014 אומתה (ויקיפדיה: 9 בספטמבר 2014, Palgrave Macmillan; ביקורת ב-PW מיוני 2014). Goodreads מציין ספטמבר 2015, אבל זה מקור בדרגה נמוכה ולא דווח כסתירה.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 21, "quote": "כלל של הימנעות ממכירת מניה שירדה במשך שנתיים, שספיר מתאר בהשפעת פבראי" },
+      "problem": "הכלל אצל ספיר הוא שאם מניה ירדה אחרי הקנייה, אין למכור אותה במשך שנתיים. הניסוח הנוכחי נשמע כמו הימנעות ממכירת מניה שירדה לאורך שנתיים, וזה כלל אחר. כותרת הכלל במאמר: If a Stock Tumbles After You Buy It, Don't Sell It for Two Years.",
+      "evidence": {
+        "url": "https://www.aaii.com/journal/article/nine-rules-for-smarter-investing",
+        "excerpt": "If he buys a stock and it goes down, he won't allow himself to sell it for two years."
+      },
+      "proposal": {
+        "old": "כלל של הימנעות ממכירת מניה שירדה במשך שנתיים",
+        "new": "כלל שלפיו מניה שירדה אחרי הקנייה לא תימכר במשך שנתיים"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "הוא מתאר את בחירתו כהחלטה קשה ומוטעית, שנבעה גם משאפתנות וממשיכה למעמד" },
+      "problem": "לא ניתן לאמת את התיאור של ההחלטה כקשה. הביקורות מתארות את די אייץ' בלייר כבנק השקעות מפוקפק, ואומרות שספיר היה תמים ולקח לו זמן רב מדי להבין את התמריצים ולעזוב. הן לא מצטטות אותו כשהוא מתאר את ההחלטה עצמה כקשה. העובדה שהוא רואה בה טעות נתמכת. מוצע לנסח בזהירות יותר.",
+      "evidence": {
+        "url": "https://www.investing.com/analysis/book-review:-the-education-of-a-value-investor-227343",
+        "excerpt": "a sleazy investment bank"
+      },
+      "proposal": {
+        "old": "כהחלטה קשה ומוטעית",
+        "new": "בדיעבד כטעות"
+      },
+      "confidence": 0.55
+    }
+  ]
+}

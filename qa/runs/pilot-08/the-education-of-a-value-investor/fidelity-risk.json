@@ -1,0 +1,59 @@
+{
+  "book": "the-education-of-a-value-investor",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: זיכרונות של מנהל קרן שעבר משאפתנות בסגנון וול סטריט לדרך השקעה עצמאית בהשראת באפט ופאבראי. לפי הספר, שיקול הדעת של המשקיע תלוי בסביבה, במורים, בהרגלים ובכללים אישיים (תשעה כלים, ובהם רשימת בדיקה של טעויות צפויות) לא פחות מאשר בניתוח. הסיכום מציג את התזה נכון ובאופן מאוזן. נבדקו מול מאמר ה-AAII של ספייר (אפריל 2015, מבוסס על פרקים 10 ו-11), ראיון TIP015 (דצמבר 2014), קטע מהספר ב-Outlook Business, מסה של ספייר ב-ChangeThis, Farnam Street, Publishers Weekly ו-Kirkus. הם תומכים בשמונה מתשעת הכללים כפי שהם מתוארים, במוטיבציה המחושבת שמאחורי מכתבי התודה, במעבר לציריך, בעיצוב המשרד, במקור הרפואי של רשימת הבדיקה ובשני הראיונות. ההמחשות של הכותב מסומנות בעקביות ('בהמחשה עצמאית', 'הרחבה לימודית', 'לא סעיף מצוטט מן הספר'). לא נמצאו היפוך עמדה, אירוע מאוחר ל-2014 שמוצג כתוכן הספר או פרטים שאפשר לדעת רק מקריאת הספר. הבעיות: הכלל השביעי מנוסח כך שמשמעותו משתנה, ודעות מיוחסות ל'ביקורות' בלי לנקוב בשם, בפסקה 37 (ובפסקה 38 שאחריה) ובפסקה 7. פרק המקורות ריק, אף שהטקסט נשען על מקורות מסוימים. סיכון: אין נייר ערך, קרן או נכס מסוים ואין הבטחת תשואה. אין ציטוט ארוך. ד\"י אייץ' בלייר מתוארת בזהירות, בלי טענות על אנשים.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 21, "quote": "כלל של הימנעות ממכירת מניה שירדה במשך שנתיים, שספיר מתאר בהשפעת פבראי" },
+      "problem": "הניסוח מעורפל ומשנה את הכלל. הקריאה הטבעית היא 'מניה שירדה לאורך שנתיים'. הכלל של ספייר (בעקבות פאבראי) הוא שאם מניה יורדת אחרי הקנייה, לא מוכרים אותה במשך שנתיים. ההמשך בפסקה (מפסק זרם, זהירות לפני הקנייה) תואם את המקור.",
+      "evidence": { "url": "https://www.aaii.com/journal/article/nine-rules-for-smarter-investing", "excerpt": "Rule 7: If a stock tumbles after you buy it, don't sell it for two years. (Spier, AAII Journal, April 2015, condensed from chapters 10 and 11 of the book; acts as a 'circuit breaker')" },
+      "proposal": { "old": "כלל של הימנעות ממכירת מניה שירדה במשך שנתיים, שספיר מתאר בהשפעת פבראי", "new": "כלל שלפיו מניה שירדה אחרי הקנייה אינה נמכרת במשך שנתיים, וספייר מתאר אותו בהשפעת פאבראי" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 37, "quote": "הביקורות המקצועיות על הספר מצביעות על ייחודו כזיכרונות של שינוי" },
+      "problem": "הטענות מיוחסות ל'ביקורות המקצועיות' בלי לנקוב בשם אף מבקר, ופרק המקורות ריק. מהמשפט השלישי ('גם ההערצה לבאפט ולפבראי יכולה להיות... מגבלה') כבר אי אפשר לדעת אם זו דעת מבקר או דעת כותב הסיכום. כך גם בפסקה 38 ('מגבלה נוספת היא הטיית השורדים'), שנקראת כהמשך של הביקורות. ביקורות קיימות: Publishers Weekly העריך שהספר יפנה בעיקר למעריצי באפט וכינה אותו מעין 'פרויקט יוקרה'. Kirkus קרא אותו כמסע פנימי שבו הכסף אינו הכול.",
+      "evidence": [
+        { "url": "https://www.publishersweekly.com/9781137278814", "excerpt": "suggests it will appeal mainly to Buffett fans; something of a \"vanity project\" (PW review, paraphrase)" },
+        { "url": "https://www.kirkusreviews.com/book-reviews/guy-spier/education-value-investor/print", "excerpt": "A wide-ranging journey in which money isn't everything, but it sure does seem to help." }
+      ],
+      "proposal": { "old": "הביקורות המקצועיות על הספר מצביעות על ייחודו כזיכרונות של שינוי, ולא כמדריך חישובי.", "new": "ביקורות מקצועיות, למשל בפבלישרס וויקלי ובקירקוס, קראו את הספר בעיקר כזיכרונות של שינוי אישי, ולא כמדריך חישובי. בפבלישרס וויקלי אף העריכו שהוא יפנה בעיקר למעריצי באפט." },
+      "confidence": 0.7,
+      "note": "בנוסף, באותה פסקה: להחליף 'גם ההערצה לבאפט ולפבראי יכולה להיות מקור כוח וגם מגבלה ספרותית ורעיונית.' ב'לדעת כותב הסיכום, ההערצה לבאפט ולפאבראי יכולה להיות מקור כוח וגם מגבלה ספרותית ורעיונית.' בפסקה 38: להחליף 'מגבלה נוספת היא הטיית השורדים.' ב'מגבלה נוספת, שמעלה כותב הסיכום, היא הטיית השורדים.'"
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "אבל הביקורות על הספר מדגישות שהמשמעות המרכזית הייתה אחרת" },
+      "problem": "המשמעות של ארוחת הצהריים מיוחסת ל'ביקורות' בלי שם. בפועל ספייר עצמו מתאר אותה בספר: באפט חי לפי אמת מידה פנימית ובנה לעצמו שיטה שמאפשרת לו לחשוב בשקט. ייחוס למחבר מדויק יותר ולא דורש מקור משני.",
+      "evidence": [
+        { "url": "https://www.outlookbusiness.com/hardbound/lunch-with-warren-748", "excerpt": "One of Buffett's defining characteristics is that he so clearly lives by his own inner scorecard. (extract from the book)" },
+        { "url": "https://fs.blog/2014/09/the-education-of-a-value-investor-a-transformative-quest-for-wealth-wisdom-and-enlightenment/", "excerpt": "Farnam Street review: the lunch chapter held no secret formula" }
+      ],
+      "proposal": { "old": "אבל הביקורות על הספר מדגישות שהמשמעות המרכזית הייתה אחרת:", "new": "אבל לפי תיאורו של ספייר עצמו, המשמעות המרכזית הייתה אחרת:" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "section": "מקורות ומצב האימות" },
+      "problem": "הטקסט נשען במפורש על מקורות מסוימים: מאמר ה-AAII (פסקה 12), ראיון סביב פרסום הספר (פסקאות 6 ו-29) וביקורות מקצועיות (פסקאות 7 ו-37). אבל פרק המקורות אומר שאין מקורות ידועים. כל המקורות נמצאו, והם תומכים בטענות. כדאי לרשום אותם, כדי שלטענות יהיה בסיס שאפשר לבדוק בספר שמסומן unverified.",
+      "evidence": [
+        { "url": "https://www.aaii.com/journal/article/nine-rules-for-smarter-investing", "excerpt": "Nine Rules for Smarter Investing, AAII Journal, April 2015, condensed from chapters 10 and 11" },
+        { "url": "https://www.theinvestorspodcast.com/episodes/guy-spier-part-ii-the-education-of-a-value-investor/", "excerpt": "TIP015, 14 Dec 2014: checklist 'was developed by Mohnish'; on management: 'I don't have simple, obvious answers' ... 'God is in the details'" }
+      ],
+      "proposal": { "description": "להוסיף לפרק המקורות את: מאמר ה-AAII של ספייר (2015); פרק TIP015 בפודקאסט The Investor's Podcast (2014); הקטע מהספר ב-Outlook Business; המסה של ספייר ב-ChangeThis (cdn.porchlightbooks.com); Farnam Street (2014); הביקורות ב-Publishers Weekly וב-Kirkus. להשאיר את הגילוי על מגבלות האימות." },
+      "confidence": 0.85
+    }
+  ]
+}
