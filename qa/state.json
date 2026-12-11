@@ -101,7 +101,18 @@
       "state": "pending"
     },
     "bad-blood": {
-      "state": "pending"
+      "state": "needs-decision",
+      "date": "2026-12-11",
+      "run": "pilot-09",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.5
     },
     "barbarians-at-the-gate": {
       "state": "pending"
