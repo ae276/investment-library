@@ -106,13 +106,13 @@
       "run": "pilot-09",
       "scores": {
         "accuracy": 5,
-        "fidelity": 5,
-        "coverage": 4,
+        "fidelity": 3,
+        "coverage": 3,
         "structure": 4,
-        "language": 4,
-        "audio": 4
+        "language": 5,
+        "audio": 5
       },
-      "weighted": 4.5
+      "weighted": 4.1
     },
     "barbarians-at-the-gate": {
       "state": "pending"
