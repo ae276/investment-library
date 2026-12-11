@@ -1,0 +1,784 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 1,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 1,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-03",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 2,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-04",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 3,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-05",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 3,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-06",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 4,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-07",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 4,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-08",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 5,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-09",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 6,
+      "quote": "פבראי"
+    },
+    "problem": "\"פבראי\" במקום \"פאבראי\" (Mohnish Pabrai)",
+    "proposal": {
+      "old": "פבראי",
+      "new": "פאבראי"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-10",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 6,
+      "quote": "פבראי"
+    },
+    "problem": "\"פבראי\" במקום \"פאבראי\" (Mohnish Pabrai)",
+    "proposal": {
+      "old": "פבראי",
+      "new": "פאבראי"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-11",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 6,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-12",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 6,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-13",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 7,
+      "quote": "פבראי"
+    },
+    "problem": "\"פבראי\" במקום \"פאבראי\" (Mohnish Pabrai)",
+    "proposal": {
+      "old": "פבראי",
+      "new": "פאבראי"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-14",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 7,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-15",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 7,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-16",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 9,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-17",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 10,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-18",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 11,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-19",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 12,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-20",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 13,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-21",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 14,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-22",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 15,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-23",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 15,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-24",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 16,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-25",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 17,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-26",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 18,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-27",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 19,
+      "quote": "פבראי"
+    },
+    "problem": "\"פבראי\" במקום \"פאבראי\" (Mohnish Pabrai)",
+    "proposal": {
+      "old": "פבראי",
+      "new": "פאבראי"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-28",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 19,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-29",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 20,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-30",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 21,
+      "quote": "פבראי"
+    },
+    "problem": "\"פבראי\" במקום \"פאבראי\" (Mohnish Pabrai)",
+    "proposal": {
+      "old": "פבראי",
+      "new": "פאבראי"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-31",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 21,
+      "quote": "שספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "שספיר",
+      "new": "שספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-32",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 22,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-33",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 23,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-34",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 24,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-35",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 25,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-36",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 26,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-37",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 29,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-38",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 30,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-39",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 32,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-40",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 33,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-41",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 35,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-42",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 37,
+      "quote": "ולפבראי"
+    },
+    "problem": "\"פבראי\" במקום \"פאבראי\" (Mohnish Pabrai)",
+    "proposal": {
+      "old": "ולפבראי",
+      "new": "ולפאבראי"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-43",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 37,
+      "quote": "לספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "לספיר",
+      "new": "לספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-44",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 42,
+      "quote": "לספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "לספיר",
+      "new": "לספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-45",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 43,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-46",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 44,
+      "quote": "ספיר"
+    },
+    "problem": "\"ספיר\" במקום \"ספייר\" (Guy Spier)",
+    "proposal": {
+      "old": "ספיר",
+      "new": "ספייר"
+    },
+    "confidence": 1
+  }
+]

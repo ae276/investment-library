@@ -1,0 +1,9 @@
+{
+  "book": "the-education-of-a-value-investor",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 3, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל 11 השינויים בגוף תואמים הכרעות accept/modify, וכולן הוחלו. 'ספיר' ו'פבראי' לא נשארו בקובץ ('ספייר' 44 פעמים, מהן שתיים ב-front matter, ו'פאבראי' 6 פעמים). ה-front matter ופרק המקורות לא השתנו, ו-qa-lint מחזיר אפס ממצאים. נבדק מול המקורות: הכלל השביעי תואם את AAII ('If he buys a stock and it goes down, he won't allow himself to sell it for two years', בייחוס לפאבראי). Kirkus ('inner journey' for 'true value' and meaning beyond making money) ו-PW ('likely appeal most to Buffett fans') נאמרו כפי שהם מיוחסים. הקטע ב-Outlook Business ('inner scorecard', לא ממלא את יומו בפגישות) תומך בייחוס של ארוחת הצהריים לספייר עצמו. נשארו פתוחים, ללא critical: q1, q2 ו-q3. בפרק המקורות המשפט 'הטקסט וההקלטה המקוריים נשמרו ללא שינוי' כבר אינו נכון אחרי הסבב, וקירקוס ופבלישרס וויקלי נזכרים בגוף בלי להופיע ברשימת מקורות. שתי הבעיות כלולות ב-q2. הערת סגנון: 'לפי הסקירה הזאת' בא מיד אחרי שתי ביקורות. בסיכום 'סקירה' מציינת תמיד את הסיכום עצמו, אבל אם q3 ינוסח מחדש כדאי לשקול 'לפי הסיכום הזה'."
+}

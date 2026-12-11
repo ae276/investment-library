@@ -1,0 +1,123 @@
+{
+  "book": "the-education-of-a-value-investor",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית תקינה, זורמת ובמשלב אחיד, בלי שגיאות דקדוק שמשנות משמעות. הבעיות: שם הספר בגוף הטקסט שונה מ-title_he, כמה מילים לועזיות עם מקבילה עברית וכמה משפטים מסורבלים. ממצאי ספיר/פבראי מכוסים ב-lint ולא חוזרים כאן.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "חינוכו של משקיע ערך, מאת" },
+      "problem": "שם הספר בגוף הסיכום (\"חינוכו של משקיע ערך\", וכך גם בפסקאות 2 ו-44) שונה מ-title_he בכותרת העמוד (\"החינוך של משקיע ערך\"). שם ספר צריך להופיע בתרגום עקבי. חלופה: לעדכן את title_he ל\"חינוכו של משקיע ערך\". ההכרעה לאסף או לעורך. לא נמצא תרגום עברי שיצא לאור.",
+      "proposal": { "old": "חינוכו של משקיע ערך, מאת", "new": "החינוך של משקיע ערך, מאת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "הכותרת חינוכו של משקיע מרמזת" },
+      "problem": "אותה אי-עקביות בשם הספר (ראו language-01)",
+      "proposal": { "old": "הכותרת חינוכו של משקיע מרמזת", "new": "הכותרת החינוך של משקיע מרמזת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "חינוכו של משקיע ערך משאיר" },
+      "problem": "אותה אי-עקביות בשם הספר (ראו language-01)",
+      "proposal": { "old": "חינוכו של משקיע ערך משאיר", "new": "החינוך של משקיע ערך משאיר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "כאשר כולם סביב מסכימים" },
+      "problem": "\"כולם סביב\" ללא כינוי חסר ומגושם בהקראה",
+      "proposal": { "old": "כאשר כולם סביב מסכימים להתפשר קצת", "new": "כאשר כל הסובבים מסכימים להתפשר קצת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "מי נעשה האדם שבוחר אותה שוב ושוב" },
+      "problem": "\"מי נעשה האדם\" קשה להבנה בקריאה ראשונה",
+      "proposal": { "old": "מי נעשה האדם שבוחר אותה שוב ושוב", "new": "איזה אדם הוא נעשה כשהוא בוחר בה שוב ושוב" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "אין בסוף פרק תעודה שקובעת שמכאן האדם חסין בפני שיפוט לקוי" },
+      "problem": "\"בסוף פרק\" מעורפל (פרק בספר או פרק בחיים?). \"חסין בפני\" במקום \"חסין מפני\"",
+      "proposal": { "old": "אין בסוף פרק תעודה שקובעת שמכאן האדם חסין בפני שיפוט לקוי", "new": "אין בסיום הדרך תעודה שקובעת שמכאן ואילך האדם חסין מפני שיפוט לקוי" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "לתת קרדיט לרעיונות שאימץ" },
+      "problem": "\"קרדיט\" מילה לועזית שיש לה מקבילה עברית מקובלת",
+      "proposal": { "old": "מתעקש לתת קרדיט לרעיונות שאימץ", "new": "מקפיד לייחס לאחרים את הרעיונות שאימץ" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "הוא מציג מנגנונים שמסייעים לו" },
+      "problem": "\"הוא\" בלי נושא קרוב. המשפט הקודם עוסק ב\"כלים\", כך שלא ברור למי הכוונה",
+      "proposal": { "old": "הוא מציג מנגנונים שמסייעים לו", "new": "ספיר מציג מנגנונים שמסייעים לו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "כאשר מטרת ההחזקה נמשכת שנים" },
+      "problem": "\"מטרה נמשכת\" ניסוח לא טבעי. הכוונה לאופק ההחזקה",
+      "proposal": { "old": "כאשר מטרת ההחזקה נמשכת שנים", "new": "כאשר ההחזקה מתוכננת לשנים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "מכירה אקטיבית" },
+      "problem": "\"אקטיבית\" מילה לועזית. יש מקבילה עברית מקובלת",
+      "proposal": { "old": "מכירה אקטיבית", "new": "מכירה יזומה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "במקום מי בטוח שהמניה תעלה" },
+      "problem": "המשפט חסר פועל, והשאלה המצוטטת נבלעת בזרימת המשפט בהקראה",
+      "proposal": { "old": "במקום מי בטוח שהמניה תעלה, אפשר לשאול", "new": "במקום לשאול מי בטוח שהמניה תעלה, אפשר לשאול" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "ניתנת לסטנדרטיזציה מלאה כמו פעולה חוזרת" },
+      "problem": "\"סטנדרטיזציה\" מילה לועזית כבדה, שקשה להקריא",
+      "proposal": { "old": "ניתנת לסטנדרטיזציה מלאה כמו פעולה חוזרת", "new": "ניתנת להפיכה לנוהל אחיד לחלוטין כמו פעולה חוזרת" },
+      "confidence": 0.75
+    }
+  ],
+  "glossary_candidates": [
+    {
+      "en": "Warren Buffett",
+      "he": "באפט",
+      "variants": ["בפט", "בופט"]
+    }
+  ]
+}
