@@ -395,9 +395,18 @@ def main() -> None:
 
     needs_api = not (args.dry_run or args.mock)
     client = make_client() if needs_api else None
+    # The ratio decides the chunk borders, and the chunk cache is keyed on chunk text, so a
+    # ratio measured once for a source file is kept and reused (otherwise a countTokens
+    # failure on a later run would re-chunk the book and record it all again).
+    ratio_file = OUT / args.slug / f"chars-per-token.{source.stem}.json"
     cpt = args.chars_per_token
+    if not cpt and ratio_file.exists():
+        cpt = json.loads(ratio_file.read_text())["chars_per_token"]
     if not cpt and client:
         cpt = calibrate(client, args.model, text_all[:3000])
+        if cpt:
+            ratio_file.parent.mkdir(parents=True, exist_ok=True)
+            ratio_file.write_text(json.dumps({"chars_per_token": cpt}))
     measured = bool(cpt)
     cpt = cpt or 2.5  # cautious default for pointed Hebrew: more tokens assumed, shorter chunks
 
