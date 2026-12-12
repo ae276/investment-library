@@ -1,0 +1,122 @@
+{
+  "book": "100-to-1-in-the-stock-market",
+  "reviewer": "fidelity-risk",
+  "round": "expand",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "fail" },
+  "summary": "תזת הספר: הון גדול בשוק נבנה מקנייה נכונה של עסקים שיכולים להשקיע מחדש בתשואה גבוהה ולהגדיל את כוח הרווח, ומהחזקה בהם שנים רבות במקום מסחר ותזמון, אבל לא מהחזקה עיוורת. הסיכום מציג את התזה נכון, וההשלמות שומרות על הייחוס: כל טענה חדשה על תוכן הספר נפתחת ב'לפי מאייר', 'לפי הסקירה באתר קאבוט', 'לפי הכתבה' או 'לפי סיכום הפודקאסט', ופרשנות מסומנת 'בהערכת הסיכום'. שבע הנקודות שבבקשת המתזמר נבדקו: קריטריוני גארט מיוחסים לגארט; תנאי המכירה של אייקר לא מופיעים; שמונת התחומים מיוחסים לקאבוט, עם ציון שרק הראשון מאושש במקור נוסף; לא נכתב שמאייר למד אצל פלפס, ובדיילי וולת' הוא כותב 'I didn't actually meet him'; אין פנייה בגוף שני (המופע היחיד של 'לך' הוא 'הולך וגדל'); אין המלצה על נייר ערך (היילויד, זירוקס ופולארויד מופיעים רק כהיסטוריה). כל פריט חדש אומת מול המקור ב-WebFetch: מאייר ב-DailyWealth, Capital & Crisis, Cabot, Upstox, תמליל TIP556 ו-Safal Niveshak. לא נמצא תוכן מומצא. השער risk נכשל בגלל שני ממצאים שקל לתקן. (1) בפסקה שלושים וארבע, הציטוט על תיקון טעויות בשוק עולה וה'לדבריו' שאחריו הם יחד תרגום כמעט מילולי של קטע רציף בן ארבעים ושלוש מילים מפלפס. (2) עותק Capital & Crisis ב-valueplays.net נושא הודעה מפורשת שאוסרת הפצה ברשת בלי אישור המו\"ל. שאר הממצאים: שלושה minor (סייג שהושמט מ'כל מכירה היא הודאה בטעות', מיקום של סיפור גארט בספר בלי מקור, וטענה שלילית על האופן שבו פלפס מציג את הקריטריונים) ושני style. ציטוטים מסומנים בגוף: שבעה, וכל אחד לבדו עד עשרים וחמש מילים. מעבר להם יש שני תרגומים כמעט מילוליים בלי סימון ציטוט: 'שיטות חדשות, חומרים חדשים ומוצרים חדשים' (מאייר) וסעיף ההמצאות. רשימת שמונת התחומים של קאבוט מובאת בפרפרזה מקוצרת ולא בתרגום מילולי, ולכן לדעתי היא מתחת לסף 'כמה ציטוטים שמשחזרים קטע'. ה-blurb עדיין מתאים לגוף.",
+  "findings": [
+    {
+      "id": "risk-01",
+      "dimension": "risk",
+      "severity": "critical",
+      "location": { "paragraph": 34, "quote": "לדבריו, מה שקורה באמת הוא הודאה בהחמצה של הזדמנויות גדולות בהרבה, ועוד חבות במס רווחי הון." },
+      "problem": "ציטוט ארוך: שני ציטוטים צמודים משחזרים קטע. ב-Capital & Crisis שני המשפטים מופיעים במירכאות ומיוחסים לפלפס, ויחד הם ארבעים ושלוש מילים רצופות: 'In a bull market... let us not kid ourselves we are making money. The truth is we are acknowledging missing vastly bigger opportunities, and incurring a capital gains tax liability to boot.' בסיכום החלק הראשון מסומן 'בלשונו' (כעשרים וארבע מילים במקור), והשני מסומן 'לדבריו' אבל מתורגם כמעט מילה במילה. יחד הם עוברים את סף עשרים וחמש המילים. החשיפה בפועל נמוכה, והתיקון הוא קיצור של המשפט השני לפרפרזה. גם 'ובכל זאת, טעויות צריך לתקן' שבפתיחת הפסקה קרוב לניסוח שבמקור ('Still, we have to correct our mistakes'), אבל לפי המקור זה ניסוח של מאייר, ולכן הוא לא נספר.",
+      "evidence": {
+        "url": "https://www.valueplays.net/wp-content/uploads/Capital-in-Crisis-January-2015.pdf",
+        "excerpt": "\"In a bull market, correcting mistakes often means taking profits,\" Phelps writes. \"But when we do so, let us not kid ourselves we are making money. The truth is we are acknowledging missing vastly bigger opportunities...\" (Phelps-attributed text: 43 words in total)"
+      },
+      "proposal": {
+        "old": "לדבריו, מה שקורה באמת הוא הודאה בהחמצה של הזדמנויות גדולות בהרבה, ועוד חבות במס רווחי הון.",
+        "new": "לדבריו, במימוש כזה מוותרים בעיקר על הזדמנות גדולה יותר, ומשלמים גם מס."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "risk-02",
+      "dimension": "risk",
+      "severity": "critical",
+      "location": { "section": "sources", "quote": "(copy hosted on valueplays.net)" },
+      "problem": "קישור לעותק שנראה לא מורשה. זו שאלה q-x2 של העורך, ויש לה עכשיו ראיה חדשה. בגיליון Capital & Crisis עצמו מופיעה הודעת זכויות של Agora Financial, ולפיה מותר להשתמש בגיליון רק לפי הסכם המנוי, ושכפול או הפצה, גם ברשת, אסורים בלי אישור בכתב של המו\"ל. valueplays.net הוא אתר צד שלישי ולא המו\"ל. לכן קשה לקבל את הנימוק להמלצה א ('גיליון ניוזלטר ולא עותק של ספר מוגן'). מחקר המקורות של הסבב פסל מאותה סיבה את העותק של 100 Baggers באתר Porter & Company, כי ההרשאה לא ודאית. לא מצאתי עותק רשמי של הגיליון אצל המו\"ל. מוצע לבחור באפשרות ב של q-x2: הרשומה נשארת כציטוט ביבליוגרפי בלי קישור. הציטוט עצמו קצר, והייחוס נשמר. אם risk-01 יתוקן, הפסקה תציג מהגיליון רק ציטוט של כעשרים וארבע מילים ופרפרזה.",
+      "evidence": {
+        "url": "https://www.valueplays.net/wp-content/uploads/Capital-in-Crisis-January-2015.pdf",
+        "excerpt": "Copyright 2015 by Agora Financial LLC. All rights reserved. (The notice also states that reproduction or redistribution, including on the web, is prohibited without the publisher's written permission. This is a paraphrase from WebFetch.)"
+      },
+      "proposal": {
+        "old": "- [Chris Mayer, In Search of 100-Baggers, Capital & Crisis, Agora Financial, January 2015 (copy hosted on valueplays.net) (correcting mistakes in a bull market)](https://www.valueplays.net/wp-content/uploads/Capital-in-Crisis-January-2015.pdf)",
+        "new": "- Chris Mayer, In Search of 100-Baggers, Capital & Crisis No. 131, Agora Financial, January 2015 (subscriber newsletter, not linked) (correcting mistakes in a bull market; \"Selling, then, is a confession of error\")"
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "בלשונו, כל מכירה היא הודאה בטעות." },
+      "problem": "הציטוט מוצג כקביעה גורפת, אבל לפי התמליל של TIP556 פלפס מסייג אותו פעמיים. הוא מגביל אותו למי ש'really out to make a fortune', ומנסח אותו כטענה אפשרית: 'it can be argued that'. הפסקה מציגה אותו כ'אחת האמירות החריפות בספר', ולכן השמטת הסייג מחריפה את עמדת המחבר. זה בדיוק המתח שהסיכום דן בו, בין החזקה לתיקון טעויות. ההסתייגות 'willy-nilly' שמובאת אחריו מצמצמת את הנזק, ולכן החומרה minor. בתמליל, שנוצר אוטומטית, הסייג מופיע כחלק מהציטוט שהמגיש מקריא.",
+      "evidence": {
+        "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps",
+        "excerpt": "For the individual or institution really out to make a fortune in the stock market, it can be argued that every sale is a confession of error."
+      },
+      "proposal": {
+        "old": "בלשונו, כל מכירה היא הודאה בטעות.",
+        "new": "בלשונו, למי שבאמת מבקש לעשות הון בשוק, אפשר לטעון שכל מכירה היא הודאה בטעות."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "סיפור בולט בחלק הזה של הספר, כפי שהוא מתואר" },
+      "problem": "המשפט ממקם את סיפור גארט בפרקים על בחירת המניה ועל המקומות לחפש בהם, אבל אף מקור לא אומר באיזה פרק הסיפור מופיע. Upstox לא מציין פרק, וב-TIP556 גארט לא נקרא בשמו. גם מחקר המקורות כותב שהשיוך לפרקים שמונה עשרה ותשע עשרה נעשה 'לפי ההקשר'. כשאין עותק של הספר, זה פרט על מבנה הספר שאין לו מקור. מספיק להסיר את המיקום.",
+      "evidence": {
+        "url": "https://upstox.com/news/personal-finance/investing/how-a-64-year-old-man-built-a-14-million-fortune-from-stocks-after-retirement/article-174138/",
+        "excerpt": "Thomas W. Phelps shared this inspiring story in his book 100 to 1 in the Stock Market (no chapter given; the TIP556 transcript does not name the investor)"
+      },
+      "proposal": {
+        "old": "סיפור בולט בחלק הזה של הספר, כפי שהוא מתואר",
+        "new": "סיפור בולט בספר, כפי שהוא מתואר"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "פלפס מביא אותם כסיפור של משקיע אחד, ולא מציג אותם ככללים משלו." },
+      "problem": "המקורות אכן מייחסים את הקריטריונים לגארט, ולכן הבקשה של אסף מתקיימת. אבל החלק השני של המשפט הוא קביעה שלילית על הספר, ואף מקור לא תומך בה. TIP556 אומר רק שאלה הדברים שהמשקיע חיפש. בנוסף, היא מתנגשת במשפט שפותח את אותה פסקה: לפי קאבוט, פלפס עצמו ממליץ לקנות כשהחברה 'small and undiscovered'. אלה שניים מארבעת הקריטריונים. המאזין שומע ש'אין אלה כללים של פלפס' מיד אחרי שנאמר לו שפלפס ממליץ על שניים מהם. מוצע ניסוח שמשאיר את הקריטריונים אצל גארט ומציין את החפיפה.",
+      "evidence": {
+        "url": "https://cabotwealth.com/daily/stock-market/100-to-1-in-the-stock-market",
+        "excerpt": "Mr. Phelps goes on to point out that a stock should be bought when the company is still small and undiscovered by the masses."
+      },
+      "proposal": {
+        "old": "פלפס מביא אותם כסיפור של משקיע אחד, ולא מציג אותם ככללים משלו.",
+        "new": "פלפס מביא אותם כסיפור של משקיע אחד. שניים מהם, חברה קטנה ולא מוכרת, תואמים את מה שהוא עצמו ממליץ לפי הסקירה באתר קאבוט."
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 33, "quote": "הדגש הוא על הקנייה. לפי סקירה אחרת של הספר," },
+      "problem": "שתי הערות קטנות על ייחוס. (1) לא ברור למי שייך המשפט 'הדגש הוא על הקנייה': לפלפס, לפודקאסט או לסיכום. במחקר המקורות זו פרשנות (item-27, 'כלומר'). (2) הדף ב-Safal Niveshak הוא פרק פודקאסט של ויש'ל חנדלוואל שבנוי סביב הספר, ולא סקירה של הספר. הייחוס לפלפס עצמו נכון: הכותב מציג את המשפט כציטוט מהספר.",
+      "evidence": {
+        "url": "https://www.safalniveshak.com/how-fortunes-are-made-in-stock-market/",
+        "excerpt": "Phelps advises against selling high-quality businesses when he writes… \"If you don't buy what has to be sold, you never really need to sell anything.\""
+      },
+      "proposal": {
+        "old": "הדגש הוא על הקנייה. לפי סקירה אחרת של הספר,",
+        "new": "בהערכת הסיכום, הדגש הוא על הקנייה. לפי פודקאסט השקעות אחר שעוסק בספר,"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 32, "quote": "גם התיאור שלו כאן נשען על מקורות שמצטטים מהספר." },
+      "problem": "שם הפרק, '\"Buy Right and Hold On\" in Practice', מאומת בתוכן העניינים. אבל המאמר של מאייר, שממנו לקוח כל תוכן הפסקה, לא אומר שהציטוטים (הדג, המדידה מרבעון לרבעון, 'לא בעיוורון') לקוחים מהפרק הזה. 'התיאור שלו' מרמז שכן. ההחמרה כאן קלה, ונכון יותר לכתוב שהתוכן נשען על ציטוטים מהספר בלי לשייך אותם לפרק.",
+      "evidence": {
+        "url": "https://archive.dailywealth.com/SearchRedirecter/3070/?flag=essay",
+        "excerpt": "Every quote above comes not from a conversation, but from his book (no chapter numbers given)"
+      },
+      "proposal": {
+        "old": "גם התיאור שלו כאן נשען על מקורות שמצטטים מהספר.",
+        "new": "גם כאן התיאור נשען על מקורות שמצטטים מהספר, בלי לציין מאיזה פרק."
+      },
+      "confidence": 0.6
+    }
+  ]
+}

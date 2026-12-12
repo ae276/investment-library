@@ -1,0 +1,33 @@
+{
+  "book": "7-powers",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 3, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "17 פסקאות שהשתנו בגוף ועוד 2 שינויים בפרק המקורות. כל אחד מהם תואם הכרעה מתועדת: facts-01/fidelity-01, fidelity-02/language-11, fidelity-03, fidelity-05, structure-04, structure-05, language-01/02, 04, 05, 06, 07, 09, 10, 13, 14, 15/audio-04, audio-01, 02 ו-03. כל הכרעות accept ו-modify הוחלו. בהכרעות ה-reject (language-03, 08, 12, 16, 17, 18, 19/audio-05) ובארבע ההכרעות שהועברו לאסף (q1 עד q4) לא שונה דבר. בסיכום של העורך כתוב 22 החלפות בטקסט המוקרא. לפי הספירה שלי יש 21, וזה הבדל ברישום בלבד.",
+    "sources_verified": [
+      { "claim": "שלבי ההתהוות, ההמראה והיציבות, וההמצאה קודמת", "url": "https://bookshop.org/p/books/7-powers-the-foundations-of-business-strategy-hamilton-helmer/342a60a767bd1b85", "excerpt": "He explains why invention always comes first ... Origination, Take-Off or Stability phases of your business", "result": "אומת" },
+      { "claim": "רקע המחבר: יועץ לאסטרטגיה, משקיע פעיל במניות ומרצה בסטנפורד", "url": "https://bookshop.org/p/books/7-powers-the-foundations-of-business-strategy-hamilton-helmer/342a60a767bd1b85", "excerpt": "business strategy advisor, active equity investor ... Stanford University teacher", "result": "אומת. ההסרה של המילה 'באסטרטגיה' בהכרעת העורך נכונה" },
+      { "claim": "יתרונות רשת, יתרונות גודל ועלויות מעבר הם כוחות שלב הביניים, שלב ההמראה", "url": "https://acquired.fm/episodes/7-powers-with-hamilton-helmer", "excerpt": "one of the middle phase types of power, which is most common in tech ... those are the three most common ones; the switching cost is in the take-off phase", "result": "אומת. שלב הביניים מבין שלושה שלבים הוא שלב ההמראה, והלמר ממקם במפורש את עלויות המעבר בשלב ההמראה. הראיון הוקלט במרץ 2020 ופורסם שוב בדצמבר 2021, ולכן 'בראיון מאוחר יותר' נכון. הערת סגנון: במקור כתוב 'most common in tech', והטקסט משמיט את ההגבלה לטכנולוגיה. זו אינה טעות, כי זה גם השיוך לשלב ההמראה במסגרת של הספר" },
+      { "claim": "שני תנאים, הכרחיים ויחד מספיקים: תועלת ומחסום", "url": "https://acquired.fm/episodes/7-powers-with-hamilton-helmer", "excerpt": "There are two necessary and sufficient conditions for power ... a benefit ... a barrier", "result": "אומת" },
+      { "claim": "מיצוב נגדי כמקור כוח חלקי, ורצוי לצרף אליו מקור כוח נוסף", "url": "https://acquired.fm/episodes/7-powers-with-hamilton-helmer", "excerpt": "the only one that's a partial source of power ... want to have another source of power", "result": "אומת" },
+      { "claim": "טויוטה היא הדוגמה של הלמר לכוח תהליכי", "url": "https://www.nfx.com/post/seven-powers", "excerpt": "The example I used in my book is Toyota and lean production.", "result": "אומת. זה ראיון של ג'ף לוסון עם הלמר, כפי שמתואר בקישור" }
+    ],
+    "sources_section": "Techa Australis הוצא. הטענה היחידה בגוף שנשענה עליו הייתה 'הדיון המשלים' על השלבים, והיא נשענת עכשיו על Bookshop ועל Acquired. 'קריאה זהירה של החלוקה' מסומנת כפרשנות של הסוקר. לא נשארה בגוף טענה בלי מקור. כל אחת מארבע הטענות שהועברו להלמר בפסקת ההסבר מכוסה בקישור שנוסף, והנושאים מפורטים גם בתוויות הקישורים.",
+    "seven_powers_order": "הסדר והשמות נכונים, גם ברשימה וגם בסדר הפסקאות: יתרונות לגודל, יתרונות רשת, מִיצוּב נֶגְדִּי, עלויות מעבר, מותג, גישה מועדפת למשאב נדיר, כוח תהליכי. המספרים הסודרים בנקבה (הראשונה עד השביעית) תואמים את 'קטגוריות' ואת 'הקטגוריה השביעית'.",
+    "meaning": "תיקוני הלשון וההקראה לא שינו אף טענה. language-06 ('מסתייג מהישענות') מדויק יותר ממה שהיה, לפי 'mixed blessing/two-edged sword' אצל מרטין.",
+    "front_matter": "לא השתנה (שורות 1 עד 17 זהות).",
+    "lint": "0 ממצאים, כמו ב-lint.json.",
+    "word_count": "3,220 מילים בטקסט המוקרא, ולפני התיקון 3,139. האורך בטווח."
+  },
+  "open_items": [
+    "structure-01 (major): חזרה על הרעיון 'תווית אינה תחליף לראיות' בפסקאות 5, 24, 25, 35, 38 ו-40. הועבר לאסף ב-q3, ולכן ציון המבנה נשאר 3",
+    "structure-02 ו-structure-03 (minor): פסקה 28 חוזרת על פסקה 12, ופסקת המתודולוגיה נמצאת בסיום. שניהם ב-q3",
+    "coverage-01 (minor): אין דוגמאות חברה, ראו q4. coverage-02 (minor): הפרופורציה בין הביקורת לשלבים. תוקן חלקית, והשאר ב-q3",
+    "fidelity-04 (minor, ה-blurb): q1. fidelity-06 (minor, provenance): q2. נשאר גם השארית של fidelity-05: עלות התוכן והתוכנה הארגונית עדיין מוצגות כהמחשות של קריבלו",
+    "language-03, 08 ו-12 (minor): נדחו"
+  ],
+  "summary": "כל השינויים תואמים הכרעות מתועדות. כל הייחוסים שהועברו להלמר אומתו במקורות החדשים (Bookshop, Acquired, NFX), ואחרי הוצאת Techa Australis לא נשארה טענה בלי מקור. ה-front matter לא השתנה, וה-lint נקי. הציון הנמוך הוא מבנה 3, בגלל החזרות שממתינות להחלטה של אסף ב-q3."
+}

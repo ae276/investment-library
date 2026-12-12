@@ -1,0 +1,29 @@
+{
+  "book": "7-powers",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "בניתי מחדש את הקובץ הצפוי: הגרסה ב-HEAD, ועליה ה-ready_text של q1 עד q4, השינויים של q5 ושתי ההכרעות של סבב 2. כל מחרוזת old הופיעה בדיוק פעם אחת. התוצאה זהה לקובץ הנוכחי, בייט אחר בייט. מאז verify-answers השתנו רק שתי שורות: פסקה 6 (אובר וליפט) ופסקה 7 (קריבלו), כל אחת לפי הכרעת round 2. אין שינוי בלי הכרעה, ואין הכרעת modify שלא הוחלה.",
+    "verify_answers_01": "תוקן. 'מאותה רשת' הוסר, ואובר וליפט מוצגות עכשיו כדוגמת נגד: יש אפקט רשת, ואינו מקור כוח.",
+    "sources_verified": [
+      { "claim": "לאובר וליפט יש אפקט רשת, אבל שתיהן נהנות ממנו, ולכן הוא אינו מקור כוח", "url": "https://www.nfx.com/post/seven-powers", "excerpt": "there are network effects here, but the problem is that more than one company can benefit ... it actually isn't a source of power", "result": "אומת" },
+      { "claim": "לדברי הלמר, היתרון של אובר הוא בעצם יתרון לגודל", "url": "https://www.nfx.com/post/seven-powers", "excerpt": "It's actually an economies of scale play.", "result": "אומת. הלמר מסביר את זה בצפיפות הפעילות באזור מסוים ('scale densities in specific geographies'), ואומר שהיתרון קטן ככל שהאזור גדל. 'בעצם' מתרגם בדיוק את 'actually'. הטקסט לא אומר שזה מקור כוח, ולכן אין סתירה למסקנה של הלמר" },
+      { "claim": "גם בסקירה של קריבלו מופיעה אותה המחשה, עלות תוכן שמתחלקת בין מנויים", "url": "https://www.nfx.com/post/seven-powers", "excerpt": "The example I use in my book of scale economies is Netflix.", "result": "השינוי ניסוחי בלבד. הייחוס לקריבלו נשאר כמו בנוסח הקודם, שעבר את verify-1. 'אותה המחשה' מחבר נכון לדוגמת נטפליקס של הלמר בפסקה הקודמת, ובצדק לא מוזכר בה השם נטפליקס" }
+    ],
+    "meaning": "פסקת קריבלו: נוספו רק 'גם' ו'אותה', והטענה לא השתנתה. פסקת הדוגמאות: הטענה הוחלפה בטענה הנכונה לפי המקור. 'אפקט רשת' מובחן מהקטגוריה 'יתרונות רשת', וזו אותה הבחנה שכבר קיימת בפסקה 38 ('צמיחה מהירה אינה הוכחה לאפקט רשת'). המונח עקבי.",
+    "front_matter": "לא השתנה מאז verify-answers. ב-git diff HEAD מופיעות רק שתי השורות של q1 ו-q2, שאושרו קודם.",
+    "sources_section": "לא שונה. התווית של NFX ('Helmer's company examples for the Powers') נכונה גם עכשיו.",
+    "lint": "node scripts/qa-lint.mjs 7-powers --json החזיר [], כמו lint.json.",
+    "audio": "המשפטים החדשים בני 21 ו-8 מילים, והמשפט המתוקן על קריבלו קצר. בפסקה 113 מילים. אין ספרות, סימנים, סוגריים או אותיות לטיניות, ואין מילה דו-משמעית. 'הוא אינו מקור כוח' מתייחס בבירור ל'אפקט רשת'. הטקסט מוכן להקראה.",
+    "word_count": "3,161 מילים בטקסט המוקרא, בטווח."
+  },
+  "open_items": [
+    "coverage-02 (minor): שיוך שאר הכוחות לשלבים. לא נמצא מקור מותר",
+    "שארית של fidelity-05 (minor): המחשת התוכנה הארגונית עדיין מיוחסת לקריבלו",
+    "language-03, 08 ו-12 (minor): נדחו"
+  ],
+  "summary": "verify-answers-01 תוקן: אובר וליפט מוצגות עכשיו כדוגמת נגד, אפקט רשת שאינו מקור כוח. ההוספה 'יתרון לגודל' מאומתת בראיון ב-NFX ('It's actually an economies of scale play'). מאז הבדיקה הקודמת השתנו רק שתי ההחלפות המתועדות, ה-lint נקי והטקסט מוכן להקראה. נשארו רק ממצאי minor."
+}

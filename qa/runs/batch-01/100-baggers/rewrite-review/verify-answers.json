@@ -1,0 +1,31 @@
+{
+  "book": "100-baggers",
+  "round": "answers",
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "git diff HEAD -- content/books/100-baggers.md: ארבע שורות השתנו ושורה אחת נמחקה. השורה שנמחקה היא provenance: unverified, והיא מגובה ב-q1 ובהכרעות fidelity-05 ו-rewrite-provenance. בפסקה 17 נמחק משפט המטא על הערכת השווי של קלארק לאמזון, לפי structure-02 ו-q3. ההחלפה של 'אקרי' ב'אייקר' מופיעה בפסקאות 2, 13 ו-38, ומגובה בהכרעה 100-to-1-in-the-stock-market:q3. ברשימת change יש שש החלפות, והראשונה מכסה שני מופעים, כך שבסך הכול הוחלפו שבעה מופעים. ב-diff ברמת המילה אין שינוי נוסף. q2, שהכרעתה reject, ו-q4, שהכרעתה accept בלי החלה מיידית, לא נגעו בטקסט, כפי שתועד.",
+    "paragraph_17": "הפסקה מסתיימת עכשיו ב'ושנדרש אמון בבזוס.', משפט שלם בקולו של מאייר, תואם לספר (שורות 2154, 2162: 'trust in Bezos would be the keys to your thesis'). הפסקה הבאה פותחת ב'מקרי בוחן קצרים יותר', כך שהמעבר תקין. המחיקה לא הסירה טענה עובדתית, רק הערה על מה שהושמט. ההסתייגות על ההמלצות נשארת בפסקה 25 (רשימת תורנדייק), בפסקה 45 ('בספר יש גם המלצות על מניות וקרנות מסוימות מאותה תקופה, והסיכום אינו חוזר עליהן') ובפרק המקורות. מספר הפסקאות לא השתנה, ולכן החלוקה של q4 עדיין תקפה.",
+    "akre": {
+      "result": "ok",
+      "evidence": { "url": "book-copy", "excerpt": "lines 92, 1536, 6007-6032: \"Chuck Akre made at a conference\"; \"courtesy of Chuck Akre\"; \"invested with Akre turned into nearly $20\"" },
+      "note": "grep מחזיר 0 מופעים של 'אקרי' בקובץ, ו-7 מופעים של 'אייקר'. ארבעה מופעים בלי תחילית, שלושה מהם עם פסיק או נקודה אחריהם. שני מופעים עם תחילית: 'לצ'אק אייקר' ו'לאייקר היו'. 'של אייקר' ו'אצל אייקר' כוללים מילת יחס נפרדת. הדקדוק תקין בכל המופעים, והתחילית ל' לא פוגעת בקריאה. הצורה החדשה תואמת להגייה 'acre', ולצורה שאושרה ב-q3 של 100-to-1-in-the-stock-market. המופע ב-100-to-1 כבר כתוב 'אייקר'. ב-the-dhandho-investor וב-the-snowball עדיין כתוב 'אקרי'. זה מחוץ לתחום הספר הזה, ולפי ההכרעה שם יטופל ב-PR המילון. אין עדיין רשומה ב-qa/glossary.yml."
+    },
+    "provenance": "ההסרה עקבית עם פרק המקורות. הפרק אומר שהסיכום נכתב מתוך הספר המלא, ומציג את הספר (עם ISBN) כמקור היחיד, בלי מקורות משניים. המשפט על ההקלטה הנוכחית, 'שנכתב בלי תיעוד של מקורותיו', מתאר את הנוסח הקודם ואת ההקלטה שלו, ולא את הטקסט הנוכחי. לכן אין סתירה. ב-src/content.config.ts השדה אופציונלי, והקובץ עדיין תואם לסכמה.",
+    "front_matter": "חוץ מהסרת provenance שביצע המתזמר, ה-front matter זהה ל-HEAD. qa_status עדיין needs-decision. את הסטטוס הסופי המתזמר צריך לעדכן אחרי הסבב הזה.",
+    "documentation": "decisions.json, rewrite-review/decisions.json ו-rewrite-map.json תואמים לשינויים. ב-rewrite-map.json נוספו גם עדכונים שנשארו מסבב rewrite-review: הערת סיז קנדיז, ורשומות מילון ל'סטנלי מא' ול'מתיו בֶּרִי'. אלה עדכוני תיעוד בלבד. הטקסט ב-HEAD כבר כולל את הצורות האלה, והן נבדקו ב-verify-1.",
+    "lint": "הפקודה node scripts/qa-lint.mjs 100-baggers --json החזירה []. גם rewrite-review/lint.json הוא []. אין ממצא חדש."
+  },
+  "open_items": {
+    "structure": "structure-01, 03 ו-04 נדחו (minor). structure-05 אושר, ו-chapters ימולא אחרי ההקלטה.",
+    "language": "language-09, 11, 12, 13, 17 ו-18 נדחו.",
+    "audio": "audio-06 (דרימן) ו-audio-07 (מנה), שניהם minor, נדחו.",
+    "fidelity": "רק fidelity-06 (style) נדחה. fidelity-05 נסגר עם הסרת provenance.",
+    "risk": "q3 נענתה ('א'). אין ממצא critical פתוח."
+  },
+  "weighted_average": 4.6,
+  "summary": "כל שלושת השינויים בסבב התשובות מגובים בתשובות של אסף ומתועדים: הסרת provenance, מחיקת משפט המטא בפסקה 17, ושבע ההחלפות של 'אקרי' ב'אייקר'. אין שינוי אחר. המעבר בפסקה 17 תקין, ההחלפה תקינה דקדוקית גם עם תחיליות, וה-lint נקי. נשארו פתוחים רק ממצאים minor ו-style שנדחו, ואין שאלות פתוחות."
+}

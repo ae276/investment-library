@@ -1,0 +1,51 @@
+{
+  "book": "100-to-1-in-the-stock-market",
+  "reviewer": "facts",
+  "run": "batch-01",
+  "stage": "expand",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו שבעים ושבע טענות, ועדיפות ניתנה לתוספות של סבב ההשלמה. כל מקור נפתח ישירות. שבעים ושלוש טענות אומתו. אחת סותרת את המקור (minor), ושלוש מנוסחות בוודאות גבוהה ממה שהמקור מאפשר או לא אומתו כפי שהן מיוחסות (minor). אין ממצא critical או major. סיפור גארט (תפקיד, גיל שישים וארבע, שנה לפני פרישת החובה, היילויד שהפכה לזירוקס, קנייה בשנים 1955 עד 1959, הסוסים, 'buy right and hold on') תואם את Upstox. TIP556 מביא את ארבעת הקריטריונים כקריטריונים של המשקיע, אבל בלי שמו, בלי גילו ובלי היילויד (facts-04). שמונת התחומים מופיעים ב-Cabot כמו בסיכום, כולל 'אולי' בציטוט על היתרון הגדול. כל הציטוטים של מאייר מ-DailyWealth 2015 אומתו, פרט ל'שנה או שנתיים' (facts-03). ציטוטי TIP556 אומתו, וגם תאריך הפרק (יוני 2023, המגיש Clay Finck). 'כל מכירה היא הודאה בטעות' מצוטט כלשון פלפס רק ב-TIP556. אצל מאייר זה משפט שלו, ולכן 'מצוטטת בכמה מקורות' מוגזם (facts-01). 'הדגש הוא על הקנייה' לא נמצא בפודקאסט בנקודה הזאת (facts-02). מאייר כותב 'I didn't actually meet him', והסיכום אינו טוען שנפגשו. שמות הפרקים (18, 19, 24, 27, 28, 10, 15, 16) אומתו ב-Perlego. 365 המניות והשנים 1932 עד 1971 אומתו ב-microcapclub (novelinvestor כותב 'over 360'). גם החישובים העצמאיים נבדקו ונמצאו נכונים. הערה לעורך: ב-decisions.json נכתב שהחלק 'or with the men who practice it' לא נמצא בתמליל, אבל הוא מופיע שם. ההשמטה שלו בסיכום אינה טעות. כחמש עשרה טענות כלליות בפסקאות שלא שונו (אינפלציה, מס, תמריצי מתווכים, היוון) לא נבדקו בנפרד. נעשו עשרים ושש שאילתות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "מכאן נובעת אחת האמירות החריפות בספר, שמצוטטת בכמה מקורות." },
+      "problem": "רק תמליל TIP556 מצטט את המשפט כלשונו של פלפס. ב-Capital & Crisis מאייר כותב 'Selling, then, is a confession of error' בקול שלו, ולא כציטוט מהספר. Safal Niveshak ו-novelinvestor לא מביאים את המשפט. לכן 'מצוטטת בכמה מקורות' מנוסח בוודאות גבוהה ממה שהמקורות מאפשרים.",
+      "evidence": { "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps", "excerpt": "every sale is a confession of error" },
+      "proposal": { "old": "שמצוטטת בכמה מקורות", "new": "כפי שהיא מצוטטת בפודקאסט ההשקעות, ומאייר מנסח אותה גם במילים שלו" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "הדגש הוא על הקנייה." },
+      "problem": "המשפט נמצא בתוך קטע שמיוחס לפודקאסט ('לפי פודקאסט ההשקעות, מיד אחר כך...'). אבל בתמליל, אחרי הסייג willy-nilly, ממשיך טקסט של פלפס על תיקון טעויות, ולא נאמר שהדגש הוא על הקנייה. זו הסקה של הסיכום. אפשר לסמן אותה כהערכת הסיכום. חלופה: להחליף אותה במשפט שאכן מופיע בתמליל, 'The only thing worse than making an investment mistake is refusing to admit it and correct it'. זה יהיה ציטוט נוסף, וההחלטה בידי העורך.",
+      "evidence": { "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps", "excerpt": "Let this not be construed as advocating hanging on to everything willy-nilly. The only thing worse than making an investment mistake is refusing to admit it and correct it." },
+      "proposal": { "old": "הדגש הוא על הקנייה.", "new": "בהערכת הסיכום, הדגש הוא על הקנייה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "רבים יתנגדו למנהל שממשיך להחזיק מניה שאכזבה במשך שנה או שנתיים" },
+      "problem": "בציטוט שמאייר מביא מהספר כתוב 'more than a year or two', כלומר יותר משנה או שנתיים. הסיכום כותב 'במשך שנה או שנתיים'. זה אי-דיוק קטן, והמשמעות הכללית לא משתנה.",
+      "evidence": { "url": "https://archive.dailywealth.com/SearchRedirecter/3070/?flag=essay", "excerpt": "failed to get rid of a stock that acted badly for more than a year or two" },
+      "proposal": { "old": "שאכזבה במשך שנה או שנתיים", "new": "שאכזבה יותר משנה או שנתיים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "גארט היה סגן הנשיא ליחסי ציבור בג'נרל מוטורס." },
+      "problem": "התפקיד והגיל תואמים את Upstox, אבל זה המקור היחיד שלהם. תמליל TIP556 לא מזכיר את גארט בשמו, לא את תפקידו, לא את גילו ולא את היילויד. הוא מתאר 'אדם רגיל' עם ארבעה קריטריונים. ניסיון לאמת את התפקיד במקור עצמאי (אתר Automotive Hall of Fame) לא הצליח. המשפט הקודם, 'כפי שהוא מתואר בכתבה עיתונאית ובפודקאסט ההשקעות, הוא סיפורו של פול גארט', יוצר רושם שגם הפודקאסט מזהה אותו. ההצעה מייחסת את פרטי הזהות לכתבה. אם החזרה על 'לפי הכתבה' בפסקה הבאה מפריעה, העורך יכול לנסח אחרת את פתיחת הפסקה הבאה.",
+      "evidence": { "url": "https://upstox.com/news/personal-finance/investing/how-a-64-year-old-man-built-a-14-million-fortune-from-stocks-after-retirement/article-174138/", "excerpt": "who worked as the vice-president in charge of public relations at General Motors" },
+      "proposal": { "old": "גארט היה סגן הנשיא ליחסי ציבור בג'נרל מוטורס.", "new": "לפי הכתבה, גארט היה סגן הנשיא ליחסי ציבור בג'נרל מוטורס." },
+      "confidence": 0.6
+    }
+  ]
+}

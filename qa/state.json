@@ -17,19 +17,74 @@
   ],
   "books": {
     "100-baggers": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-12",
+      "run": "batch-01",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.7
     },
     "100-to-1-in-the-stock-market": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-12",
+      "run": "batch-01",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.5
     },
     "1929-andrew-ross-sorkin": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-12",
+      "run": "batch-01",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.6
     },
     "21st-century-monetary-policy": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-12",
+      "run": "batch-01",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.3
     },
     "7-powers": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-12",
+      "run": "batch-01",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.4
     },
     "a-colossal-failure-of-common-sense-lawrence-mcdonald": {
       "state": "pending"

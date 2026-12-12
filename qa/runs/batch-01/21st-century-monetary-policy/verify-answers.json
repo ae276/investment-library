@@ -1,0 +1,9 @@
+{
+  "book": "21st-century-monetary-policy",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "git diff HEAD כולל רק שני שינויים, ושניהם תואמים להכרעות של סבב התשובות. כשמחילים את q1 (שורת provenance: unverified, שהסכמה מתירה) ואת q2 (שינוי modify) על HEAD, מתקבל קובץ זהה לקובץ הנוכחי. הפסוקית שהוחזרה אומתה במאמר של רייכלין: 'The ECB lacks an area-wide fiscal counterpart akin to the Treasury in the US' (עמ' 10). גם הטענות שלה שנשארו בפסקה תואמות את המאמר. הטענות שנמחקו מופיעות במקומות אחרים בסיכום: ההשלכות החלוקתיות בפסקה 39 והמעבר לתיווך נזילות בסוף פסקה 30. מה שנמחק מלבדן הוא ניסוח של העורך ולא טענה שיש לה מקור. המעברים לפסקאות 42 ו-45 תקינים. lint ריק. בפסקה 152 מילים, המשפט הארוך ביותר 19 מילים, והגוף כולו 4,912 מילים. structure עלה ל-4 כי structure-01 נפתר. coverage-03 (חיזוק עמדת ברננקי) לא הושלם מפני שאין עותק של הספר, וכמוהו הממצאים שנדחו ממשיכים להוריד ציון. אין ממצא critical פתוח."
+}

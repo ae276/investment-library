@@ -1,0 +1,226 @@
+{
+  "book": "21st-century-monetary-policy",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "gates": {},
+  "summary": "עברית כתובה, בהירה ועקבית ברובה, עם משלב אחיד וללא סלנג. אין שגיאה שמשנה משמעות. יש כעשרים תיקונים קטנים: כמה כשלי התאמה וניסוח (\"עצם האמינות עשויה\", \"בהתנסחות\"), ביטויים מגושמים, ושתי הפניות שאינן ברורות בהקראה (\"המבקרת\", רן בלי הקדמה). התעתיק עקבי: \"ליהמן\" ו\"ברננקי\" כנדרש, ואין חריגה ממילון approved. כמה שמות חוזרים חסרים במילון.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "עצם האמינות עשויה" },
+      "problem": "אי התאמה במין: \"עצם\" לשון זכר, והנשוא בנקבה",
+      "proposal": { "old": "עצם האמינות עשויה", "new": "האמינות עצמה עשויה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "לבטל בהתנסחות" },
+      "problem": "\"בהתנסחות\" אינה מילה טבעית בעברית כתובה, ואינה ברורה בהקראה",
+      "proposal": { "old": "לבטל בהתנסחות", "new": "לבטל בהצהרה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "הניסיון הקודם אפשר להפעיל" },
+      "problem": "\"אפשר\" ללא ניקוד נקרא כ\"ניתן\" ולא כפועל. בהקראה המשפט מתפרק",
+      "proposal": { "old": "הניסיון הקודם אפשר להפעיל", "new": "הניסיון הקודם איפשר להפעיל" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "לא נעשה התיאור המלא" },
+      "problem": "ניסוח מגושם: \"נעשה התיאור\". הכוונה שהניסיון לא הפך לתיאור המלא",
+      "proposal": { "old": "לא נעשה התיאור המלא", "new": "לא הפך לתיאור המלא" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "נעשים בסיפור אמצעים להחזרת אמון" },
+      "problem": "ניסוח לא תקין ואינו ברור בשמיעה ראשונה",
+      "proposal": { "old": "נעשים בסיפור אמצעים להחזרת אמון", "new": "מופיעים בסיפור כאמצעים להחזרת אמון" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "במידה שקיוו להשיג" },
+      "problem": "\"להשיג\" נשאר בלי מושא, והמשפט מגושם",
+      "proposal": { "old": "במידה שקיוו להשיג", "new": "במידה שקיוו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "קושרים את המשך הפעולה" },
+      "problem": "המשפט עובר מעבר (\"שינתה\") להווה סתמי (\"קושרים\") ואין נושא. התוכנית עצמה קושרת",
+      "proposal": { "old": "קושרים את המשך הפעולה", "new": "קושרת התוכנית את המשך הפעולה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "בתקופת ברנס בראשות הבנק" },
+      "problem": "ניסוח מגושם, וברנס מוזכר כאן לראשונה בלי שם פרטי, בניגוד לוולקר, לגרינספן ולאחרים",
+      "proposal": { "old": "בתקופת ברנס בראשות הבנק", "new": "בתקופת כהונתו של ארתור ברנס בראשות הבנק" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "ואילו המבקרת טוענת" },
+      "problem": "בספר מוזכרים כמה מבקרים. \"המבקרת\" ללא שם אינה ברורה בהקראה, שאין בה אפשרות לחזור אחורה",
+      "proposal": { "old": "ואילו המבקרת טוענת", "new": "ואילו רייכלין טוענת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "ברננקי מודה בקושי התקשורתי, ורֶן מדגיש" },
+      "problem": "רן מוזכר בפעם הראשונה בלי הקדמה (תפקיד). המאזין לא יודע מי הוא. הפעם הראשונה בפסקה 38 היא מאוחרת מדי. לא להוסיף \"אולי\" לפני השם: \"ואולי רן\" נקרא כ\"אולי\" במובן אפשרות",
+      "proposal": { "old": "ברננקי מודה בקושי התקשורתי, ורֶן מדגיש", "new": "ברננקי מודה בקושי התקשורתי, ורֶן, נגיד בנק פינלנד, מדגיש" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "מכאן נובע מדוע מאזן גדול" },
+      "problem": "\"נובע מדוע\" אינו תקין. נובע ש-, או \"מכאן הסיבה\"",
+      "proposal": { "old": "מכאן נובע מדוע מאזן גדול", "new": "מכאן הסיבה לכך שמאזן גדול" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "ההשפעה המאקרו כלכלית" },
+      "problem": "\"מאקרו כלכלית\" כתוב כשתי מילים, ומילה לועזית שיש לה מקבילה מתאימה בהקשר",
+      "proposal": { "old": "ההשפעה המאקרו כלכלית", "new": "ההשפעה על המשק כולו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "הריצה אינה חייבת להיות גלויה" },
+      "problem": "\"הריצה\" בלי השלמה נשמעת כריצה פיזית, והמונח בפסקה הוא \"משיכה\"",
+      "proposal": { "old": "הריצה אינה חייבת להיות גלויה", "new": "הריצה על הבנק אינה חייבת להיות גלויה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "הספר מכין כאן שאלה" },
+      "problem": "\"מכין שאלה\" אינו שימוש טבעי. הכוונה שהספר מעלה שאלה שתחזור",
+      "proposal": { "old": "הספר מכין כאן שאלה", "new": "הספר מעלה כאן שאלה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "נותר פחות מרחק להוריד ריבית" },
+      "problem": "ניסוח מגושם: \"מרחק להוריד\"",
+      "proposal": { "old": "נותר פחות מרחק להוריד ריבית", "new": "נותר פחות מקום להוריד ריבית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "בין כסף ומחירים" },
+      "problem": "מילת יחס: \"בין ... ל\", לא \"בין ... ו\"",
+      "proposal": { "old": "בין כסף ומחירים", "new": "בין כסף למחירים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "מנהיגות חשובה, אבל גם התנאים" },
+      "problem": "משפט חסר פועל: \"גם התנאים\" נשאר בלי נשוא",
+      "proposal": { "old": "מנהיגות חשובה, אבל גם התנאים", "new": "מנהיגות חשובה, אבל חשובים גם התנאים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "במסגרת הספר, החשיבות היא עצם בחינת האפשרויות" },
+      "problem": "ניסוח מגושם: \"החשיבות היא עצם בחינת\"",
+      "proposal": { "old": "במסגרת הספר, החשיבות היא עצם בחינת האפשרויות", "new": "בספר, החשיבות היא בעצם בחינת האפשרויות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "לאחר תקופה של החטאה מלמטה" },
+      "problem": "\"החטאה מלמטה\" הוא ז'רגון שאינו ברור למאזין. הצעה לנסח במילים פשוטות",
+      "proposal": { "old": "לאחר תקופה של החטאה מלמטה", "new": "לאחר תקופה שבה האינפלציה הייתה נמוכה מהיעד" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "פרסם ברננקי את האומץ לפעול" },
+      "problem": "שם הספר ללא \"הספר\" ובלי מירכאות נשמע כחלק מהמשפט",
+      "proposal": { "old": "פרסם ברננקי את האומץ לפעול", "new": "פרסם ברננקי את הספר האומץ לפעול" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "ההבחנה חשובה גם לקריאה ביקורתית" },
+      "problem": "\"ההבחנה\" ללא הפניה ברורה: המשפט הקודם מתאר עירוב של זיכרון והיסטוריה, לא הבחנה",
+      "proposal": { "old": "ההבחנה חשובה גם לקריאה ביקורתית", "new": "ההבדל הזה חשוב גם לקריאה ביקורתית" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "שואלים לכן גם היכן ההסבר משכנע, וגם היכן" },
+      "problem": "חזרה על \"גם ... וגם\" והפניה \"היכן ... היכן\". אפשר לקצר",
+      "proposal": { "old": "שואלים לכן גם היכן ההסבר משכנע, וגם היכן", "new": "שואלים לכן היכן ההסבר משכנע והיכן" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 43, "quote": "רייכלין מסכימה לחשיבות העצמאות" },
+      "problem": "מילת יחס: \"מסכימה ל\" אינו המבנה הרגיל",
+      "proposal": { "old": "רייכלין מסכימה לחשיבות העצמאות", "new": "רייכלין מסכימה שהעצמאות חשובה" },
+      "confidence": 0.5
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Ben Bernanke", "he": "ברננקי", "variants": ["ברננקה", "ברנאנקי", "ברנקי"] },
+    { "en": "Lucrezia Reichlin", "he": "רייכלין", "variants": ["ריכלין", "רייקלין"] },
+    { "en": "Paul Volcker", "he": "וולקר", "variants": ["וולקר", "ולקר"] },
+    { "en": "Alan Greenspan", "he": "גרינספן", "variants": ["גרינספאן", "גרינספאן"] },
+    { "en": "Janet Yellen", "he": "ילן", "variants": ["ילין"] },
+    { "en": "Jerome Powell", "he": "פאוול", "variants": ["פאואל", "פוואל"] },
+    { "en": "Olli Rehn", "he": "רֶן", "variants": ["רהן", "רין"] },
+    { "en": "C.J. Maloney", "he": "מלוני", "variants": ["מאלוני", "מלואני"] }
+  ]
+}

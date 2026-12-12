@@ -1,0 +1,46 @@
+{
+  "book": "100-baggers",
+  "round": 1,
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "ה-diff בין rewrite-review/before.md לקובץ הנוכחי נוגע ב-21 פסקאות. ב-diff ברמת המילה, כל שינוי תואם החלפה ב-decisions.json, וכל 27 ההחלפות של הכרעות accept/modify הוחלו. אין שינוי שאינו מגובה בהכרעה, ואין הכרעה שלא הוחלה. ממצאי reject ו-escalate לא נגעו בטקסט.",
+    "book_check": "כל שינוי עובדתי נבדק מול העותק המלא בשורות שצוינו בהכרעות: 524-525, 647-649, 720-723, 2168-2170, 2682-2683, 2715-2717, 4409-4420, 5234-5235, 5932-5935, 6135-6144, 6265-6287, 6703-6704, 6908. הניסוח החדש תואם לספר בכל המקרים.",
+    "addition_holding_companies": {
+      "result": "ok",
+      "evidence": { "url": "book-copy", "excerpt": "ch9, lines 3842-3844: \"They have permanent capital, unlike, say, a mutual fund manager who must deal with constant inflows and outflows.\"; lines 3929-3930: \"a holding company structure can reach 100x—and then some.\"" },
+      "note": "החלק נמצא בסוף פרק 9 (פרק 10 מתחיל בשורה 3931), ולכן 'בסוף הפרק' מדויק. המשפט על ההון ועל בניית עסקים נכתב בקולו של מאייר כשהוא מתאר את ההשקפה של טוד פיטרס, ולכן הייחוס למאייר סביר. 'משיכות' מכסה רק את ה-outflows, וזה עדיין נאמן לטענה. הפסקה הגיעה ל-156 מילים."
+    },
+    "addition_donville_sell_rule": {
+      "result": "ok",
+      "evidence": { "url": "book-copy", "excerpt": "ch6, lines 2956-2957: \"If in an off year ROE is 10 percent, and in a good year it's 30 percent, then that counts as a 20 percent average.\"; line 3002: \"If the ROE doesn't fall below 20%, generally, I don't sell... unless the valuation gets stupid.\"" },
+      "note": "התוספת נמצאת בפרק 6 ומיוחסת לדונוויל. 'הוא' מתייחס בבירור לדונוויל, שנזכר בשמו במשפט הקודם. הפסקה הגיעה ל-175 מילים, מתחת ל-180."
+    },
+    "sees_candies": {
+      "result": "ok",
+      "evidence": { "url": "book-copy", "excerpt": "ch13, lines 5403-5409: \"For See's, this means $8 million in additional investment. For Gold-Oil Co., this means $18 million... more than three to one... That's 1 to 1.\"" },
+      "note": "הנתונים שנשארו עקביים זה עם זה ועם הספר: רווח של שני מיליון לכל עסק, שמונה עשר מיליון בנכסים לעסק השני, תוספת של שמונה מיליון לסיז ועלייה של עשרים וחמישה מיליון (יותר משלושה לאחד), ותוספת של שמונה עשר מיליון ועלייה של שמונה עשר מיליון לעסק השני (אחד לאחד). הסכום ההתחלתי של סיז, שבספר סותר את תוספת שמונת המיליונים (שורה 5380 מול 5403), הושמט. 'מעט נכסים מוחשיים' הוא תרגום של 'little in the way of tangible assets' ואינו סותר את התוספת."
+    },
+    "akre_berkshire": {
+      "result": "ok",
+      "evidence": { "url": "book-copy", "excerpt": "ch15, lines 6048-6052: \"He went on to accumulate about 40 shares... So he sold all his shares save one... Those 39 shares\"" },
+      "note": "'מכר את כל מניות ברקשייר שלו חוץ מאחת, שלושים ותשע מניות' תואם לספר: הוא צבר כארבעים מניות, מכר את כולן חוץ מאחת, ומדובר ב-39 מניות. גם השנה 1981 ומטרת המכירה, פרויקט נדל\"ן, תואמות לספר. הדוגמה של אקרי על המס בפרק 5, שבה כל משקיע קונה במיליון דולר בשנת 1977, נבדקה מול שורות 1538-1545 וגם היא תואמת."
+    },
+    "quotes": "יש שמונה ציטוטים ישירים, כל אחד מסומן ב'בלשונו'. הארוך שבהם הוא בערך חמש עשרה מילים. בסיום נשארה הנוסחה 'לקנות נכון ולהחזיק', שהיא חזרה על ציטוט מספר אחד ולא ציטוט חדש.",
+    "meaning_preserved": "תיקוני הלשון וההקראה (language-02, 03, 04, 06, 07, 10, 14; audio-01, 02, 03, 05) לא שינו אף טענה. 'השקיע' ו'קונים מניות ברקשייר במיליון דולר' נאמנים לספר. 'ושהידיעה של מה שהמספרים אינם מראים' קרוב יותר למקור (שורה 5235) מהנוסח הקודם.",
+    "front_matter": "זהה ל-before.md ול-HEAD (שורות 1-18). גם פרק המקורות לא השתנה. שתי ההשלמות לקוחות מהספר, וזה המקור היחיד שרשום שם.",
+    "lint": "הפקודה node scripts/qa-lint.mjs 100-baggers --json החזירה [], בדיוק כמו lint.json. בגוף המוקרא יש 5,461 מילים. הפסקה הארוכה ביותר היא 175 מילים. הניקוד מופיע בשתי מילים בלבד ('בֶּרִי' פעמיים), בתוך המגבלה של כלל 10. 'סטנלי מא' כתוב בלי ניקוד, ואין מילה עברית שנקראת באותו אופן."
+  },
+  "open_items": {
+    "fidelity": "fidelity-05 (minor) הועבר ל-q1: provenance: unverified ב-front matter.",
+    "structure": "structure-01 ו-structure-03 (minor) נדחו. structure-02 (minor) הועבר ל-q3. structure-05 (style) הועבר ל-q4.",
+    "language": "language-09, 11 ו-12 (minor) נדחו.",
+    "audio": "audio-06 (דרימן) ו-audio-07 (מנה), שניהם minor, נדחו. כדאי להכריע את ההגייה של דרימן כשמוסיפים אותו למילון.",
+    "risk": "q3, הטיפול בהמלצות מ-2015, עדיין פתוח. אין בו ממצא critical."
+  },
+  "weighted_average": 4.5,
+  "summary": "כל 27 ההחלפות תואמות להכרעות ומבוססות על העותק המלא. שתי ההשלמות (חברות אחזקה בפרק 9 וכלל המכירה של דונוויל בפרק 6), דוגמת סיז קנדיז ו-39 מניות ברקשייר של אקרי תואמות לספר ועקביות זו עם זו. ה-lint נקי וה-front matter לא השתנה. נשארו פתוחים רק ממצאי minor וארבע שאלות לאסף (q1-q4), אף אחת מהן לא critical."
+}

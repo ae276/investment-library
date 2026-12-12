@@ -1,0 +1,509 @@
+{
+  "book": "100-to-1-in-the-stock-market",
+  "purpose": "מחקר מקורות משניים לפריטים החסרים לפי q1 (פרקים 18-19, 24, 27-28, ובקצרה 11, 12, 14). אין עותק של הספר. כל פריט נפתח ואומת במקור עצמו ב-WebFetch ב-12.12.2026.",
+  "method_notes": [
+    "בשדה topic מופיע 'לפי ההקשר' כשהמקור אינו מציין את מספר הפרק. השיוך לפרק נעשה לפי כותרות הפרקים ב-Perlego ולפי תוכן הפריט.",
+    "תמליל TIP556 ב-podscripts.co נוצר אוטומטית מהשמע (יש בו שגיאות כמו 'slate of hand' במקום 'sleight of hand'). לכן כל הפריטים ממנו בביטחון medium, והציטוטים כפי שהם מופיעים בתמליל.",
+    "מאמר Cabot ללא שם כותב, והדף מתוארך לאוקטובר 2026. הרשימה שבו מאוששת חלקית מ-TIP556 (הפריט הראשון). ביטחון medium.",
+    "Capital & Crisis הוא גיליון של המגזין של מאייר (Agora), שמתארח באתר צד שלישי (valueplays.net). התוכן הוא של מאייר, אבל ההרשאה לאירוח אינה ידועה. ביטחון medium.",
+    "evidence_quote מועתק מהמקור כפי שהוצג ב-WebFetch. פריטים שמסומנים 'paraphrase' הם תיאור של המקור ולא ציטוט מילולי."
+  ],
+  "items": [
+    {
+      "topic": "מבנה: כותרות הפרקים הרלוונטיים",
+      "claim_he": "לפי תוכן העניינים, פרק 18 נקרא 'Picking the Right One', פרק 19 'Where to Look for the Big Winners', פרק 24 '\"Buy Right and Hold On\" in Practice', פרק 27 'What Makes a Stock Grow' ופרק 28 'Real Growth—How to Spot It and Evaluate It'. הכותרות בלבד, בלי תוכן.",
+      "source_title": "100 to 1 in the Stock Market, table of contents and description (Perlego listing, Echo Point Books & Media)",
+      "url": "https://www.perlego.com/book/4996113/100-to-1-in-the-stock-market-a-distinguished-security-analyst-tells-how-to-make-more-of-your-investment-opportunities-pdf",
+      "evidence_quote": "CHAPTER XXVIII: Real Growth—How to Spot It and Evaluate It",
+      "kind": "book-content",
+      "confidence": "high"
+    },
+    {
+      "topic": "מבנה: כותרות פרקים 11, 12 ו-14",
+      "claim_he": "פרק 11 נקרא 'Manipulation Despite the SEC', פרק 12 'Keep Your Eyes Open on Those Random Walks' ופרק 14 'Why Computers Won't Run the World'. לא נמצא מקור מותר שמתאר את תוכנם.",
+      "source_title": "100 to 1 in the Stock Market, table of contents and description (Perlego listing, Echo Point Books & Media)",
+      "url": "https://www.perlego.com/book/4996113/100-to-1-in-the-stock-market-a-distinguished-security-analyst-tells-how-to-make-more-of-your-investment-opportunities-pdf",
+      "evidence_quote": "CHAPTER XII: Keep Your Eyes Open on Those Random Walks",
+      "kind": "book-content",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים",
+      "claim_he": "פלפס ממליץ לחפש שיטות חדשות, חומרים חדשים ומוצרים חדשים שפותרים בעיות ומאפשרים לעשות דברים טוב יותר, מהר יותר ובזול יותר.",
+      "source_title": "Chris Mayer, This Is How You Make Hundredfold Gains in the Market, DailyWealth (Stansberry Research), August 12, 2015",
+      "url": "https://archive.dailywealth.com/3070/this-is-how-you-make-hundredfold-gains-in-the-market",
+      "evidence_quote": "Phelps \"advises looking for new methods, new materials, and new products\"",
+      "kind": "book-content",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים",
+      "claim_he": "פלפס מדגיש השקעה בחברות שעושות משהו טוב לאנושות, כלומר להסתכל מעבר לנתוני העבר אל התועלת שהעסק מספק.",
+      "source_title": "Chris Mayer, This Is How You Make Hundredfold Gains in the Market, DailyWealth (Stansberry Research), August 12, 2015",
+      "url": "https://archive.dailywealth.com/3070/this-is-how-you-make-hundredfold-gains-in-the-market",
+      "evidence_quote": "Phelps \"emphasized investing in companies that do something good for mankind.\"",
+      "kind": "book-content",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים (רשימת התחומים, פרק 19 לפי ההקשר)",
+      "claim_he": "פלפס מונה סוגי חברות שבהן כדאי לחפש. הראשון: המצאות שמאפשרות לעשות דברים שתמיד רצינו לעשות ולא יכולנו. השני: שיטות או ציוד חדשים שמאפשרים לעשות דברים יומיומיים בקלות, מהר או בזול יותר.",
+      "source_title": "Cabot Wealth Network, 100 to 1 in the Stock Market (Cabot Wealth Daily, no individual byline, page dated October 13, 2026)",
+      "url": "https://cabotwealth.com/daily/stock-market/100-to-1-in-the-stock-market",
+      "evidence_quote": "Inventions that enable us to do things we have always wanted to do but could never do before.",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים (רשימת התחומים, פרק 19 לפי ההקשר)",
+      "claim_he": "ברשימה של פלפס גם: תהליכים או ציוד ששומרים על איכות שירות או משפרים אותה תוך צמצום העבודה הנדרשת; מקורות אנרגיה חדשים וזולים; שיטות לביצוע עבודות חיוניות עם פחות נזק סביבתי; ומיחזור במקום הרים של פסולת.",
+      "source_title": "Cabot Wealth Network, 100 to 1 in the Stock Market (Cabot Wealth Daily, no individual byline, page dated October 13, 2026)",
+      "url": "https://cabotwealth.com/daily/stock-market/100-to-1-in-the-stock-market",
+      "evidence_quote": "Processes or equipment to improve or maintain the quality of a service while reducing or eliminating the labor required.",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים (רשימת התחומים, פרק 19 לפי ההקשר)",
+      "claim_he": "שני הפריטים האחרונים ברשימה הם דוגמאות מזמנו: שיטות חדשות לחלוקת עיתון הבוקר בלי מחלקים ובלי בזבוז, ושיטות להובלת אנשים וסחורות ביבשה בלי גלגלים. המקור מציג רשימה של שמונה פריטים.",
+      "source_title": "Cabot Wealth Network, 100 to 1 in the Stock Market (Cabot Wealth Daily, no individual byline, page dated October 13, 2026)",
+      "url": "https://cabotwealth.com/daily/stock-market/100-to-1-in-the-stock-market",
+      "evidence_quote": "New methods for delivering the morning newspaper without carriers or waste.",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים (רשימת התחומים)",
+      "claim_he": "גם לפי תמליל TIP556, הראשון ברשימה של פלפס הוא המצאות שמאפשרות לעשות דברים שלא היו אפשריים קודם. כך הרשימה של Cabot מקבלת אישור ממקור נוסף.",
+      "source_title": "TIP556: 100 to 1 in the Stock Market by Thomas Phelps, The Investor's Podcast, June 2023 (transcript on podscripts.co, auto-generated)",
+      "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps",
+      "evidence_quote": "inventions, which enable us to do things we always wanted to do, but never could do before",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים (רשימת התחומים)",
+      "claim_he": "המגיש ב-TIP556 חולק על פלפס: לדבריו, ענפים שנולדו מהמצאות כאלה, כמו רכב, תעופה וטלוויזיה, סבלו מתחרות כבדה ומתשואה נמוכה. זו פרשנות של המגיש, לא של הספר.",
+      "source_title": "TIP556: 100 to 1 in the Stock Market by Thomas Phelps, The Investor's Podcast, June 2023 (transcript on podscripts.co, auto-generated)",
+      "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps",
+      "evidence_quote": "The host disagrees with the automobile, airplane, and television examples, citing heavy competition and low returns (paraphrase of transcript)",
+      "kind": "commentary",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים",
+      "claim_he": "לפי פלפס, צריך לקנות מניה כשהחברה עדיין קטנה ועוד לא התגלתה בידי ההמונים.",
+      "source_title": "Cabot Wealth Network, 100 to 1 in the Stock Market (Cabot Wealth Daily, no individual byline, page dated October 13, 2026)",
+      "url": "https://cabotwealth.com/daily/stock-market/100-to-1-in-the-stock-market",
+      "evidence_quote": "a stock should be bought when the company is still small and undiscovered by the masses.",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים (סיפור פול גארט)",
+      "claim_he": "פלפס מביא את סיפורו של פול גארט, סגן נשיא ליחסי ציבור בג'נרל מוטורס. בגיל שישים וארבע, שנה לפני פרישה, הוא בנה הון גדול ממניות.",
+      "source_title": "Rajeev Kumar, How a 64-year-old man built a $14 million fortune from stocks after retirement, Upstox News, updated June 17, 2025",
+      "url": "https://upstox.com/news/personal-finance/investing/how-a-64-year-old-man-built-a-14-million-fortune-from-stocks-after-retirement/article-174138/",
+      "evidence_quote": "Thomas W. Phelps shared this inspiring story in his book 100 to 1 in the Stock Market",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים (ארבעת הקריטריונים של גארט)",
+      "claim_he": "ארבעת הקריטריונים של גארט, כפי שפלפס מביא אותם: החברה קטנה, יחסית לא מוכרת, יש לה מוצר או שירות ייחודי, ויש לה הנהלה חזקה, מתקדמת ומכוונת מחקר. פלפס מציג אותם כקריטריונים של גארט, לא ככללים שלו.",
+      "source_title": "Rajeev Kumar, How a 64-year-old man built a $14 million fortune from stocks after retirement, Upstox News, updated June 17, 2025",
+      "url": "https://upstox.com/news/personal-finance/investing/how-a-64-year-old-man-built-a-14-million-fortune-from-stocks-after-retirement/article-174138/",
+      "evidence_quote": "It must have a 'strong, progressive, research-minded management.'",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים (ארבעת הקריטריונים של גארט)",
+      "claim_he": "גם ב-TIP556 מתוארים ארבעת הקריטריונים: קטנה, לא מוכרת, מוצר ייחודי והנהלה מכוונת מחקר. גם שם הם מוצגים כדברים שחיפש משקיע פרטי שבנה תיק גדול.",
+      "source_title": "TIP556: 100 to 1 in the Stock Market by Thomas Phelps, The Investor's Podcast, June 2023 (transcript on podscripts.co, auto-generated)",
+      "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps",
+      "evidence_quote": "shared four of the things the individual looked for",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים (סיפור פול גארט)",
+      "claim_he": "לפי הכתבה, גארט השקיע כ-133 אלף דולר במניות Haloid (לימים Xerox) בין 1955 ל-1959. הוא לא פיזר את כספו על מניות רבות, כי פיזור כזה מבטיח מנצחת אבל לא רווח של ממש. הנוסחה שלו הייתה 'buy right and hold on'.",
+      "source_title": "Rajeev Kumar, How a 64-year-old man built a $14 million fortune from stocks after retirement, Upstox News, updated June 17, 2025",
+      "url": "https://upstox.com/news/personal-finance/investing/how-a-64-year-old-man-built-a-14-million-fortune-from-stocks-after-retirement/article-174138/",
+      "evidence_quote": "buy right and hold on",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים",
+      "claim_he": "פלפס מזהיר מפני מניות צמיחה פופולריות: הן עשויות להמשיך לצמוח, אבל לעיתים קרובות משלמים על הצמיחה הצפויה שנים רבות מדי מראש.",
+      "source_title": "TIP556: 100 to 1 in the Stock Market by Thomas Phelps, The Investor's Podcast, June 2023 (transcript on podscripts.co, auto-generated)",
+      "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps",
+      "evidence_quote": "Popular growth stocks may keep on growing, but too often, one has to pay for expected growth too many years in advance.",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים",
+      "claim_he": "ציטוט מהספר: כדי לנצח בשוק צריך לחשוב לפחות מהלך אחד קדימה יותר מהאחר.",
+      "source_title": "TIP556: 100 to 1 in the Stock Market by Thomas Phelps, The Investor's Podcast, June 2023 (transcript on podscripts.co, auto-generated)",
+      "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps",
+      "evidence_quote": "To win in the stock market... one must think at least one move further ahead than the other fellow.",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים",
+      "claim_he": "מרקל: לזהות מראש את המניה הנכונה קשה מאוד, כי פחות מאחוז אחד מהמניות עושות זאת. לכן, לדעתו, הגישה אינה מעשית לרוב המשקיעים. זו פרשנות של מרקל.",
+      "source_title": "David Merkel, Book Review: 100 to 1 in the Stock Market, The Aleph Blog, October 15, 2015",
+      "url": "https://alephblog.com/?p=8474",
+      "evidence_quote": "not realistic for the average person",
+      "kind": "commentary",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרקים 18-19: איך בוחרים מניות ואיפה מחפשים / פרקים 27-28: מה גורם למניה לצמוח ואיך מזהים צמיחה אמיתית",
+      "claim_he": "מרקל מונה מה נדרש כדי שמניה תצמח פי מאה: יתרון תחרותי בר קיימא, הנהלה ישרה שפועלת לטובת בעלי המניות, מאזן שמממן צמיחה, תשואה גבוהה על ההון, השקעה מחדש בתשואה גבוהה, הזדמנות גדולה והשקעות תחזוקה נמוכות. זה סיכום של מרקל עצמו, ואין לייחס את הרשימה לספר.",
+      "source_title": "David Merkel, Book Review: 100 to 1 in the Stock Market, The Aleph Blog, October 15, 2015",
+      "url": "https://alephblog.com/?p=8474",
+      "evidence_quote": "It has to be able to reinvest earnings such that they earn a high return in the business over a long period of time.",
+      "kind": "commentary",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "המסקנה הבסיסית של פלפס מתמצית בביטוי 'קנה נכון והחזק'.",
+      "source_title": "Chris Mayer, This Is How You Make Hundredfold Gains in the Market, DailyWealth (Stansberry Research), August 12, 2015",
+      "url": "https://archive.dailywealth.com/3070/this-is-how-you-make-hundredfold-gains-in-the-market",
+      "evidence_quote": "basic conclusion can be summed up in the phrase 'buy right and hold on.'",
+      "kind": "book-content",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "ציטוט מהספר: הונות נעשים בזכות קנייה נכונה והחזקה.",
+      "source_title": "Vishal Khandelwal, How Fortunes are Made in the Stock Market, Safal Niveshak, June 15, 2020 (podcast transcript)",
+      "url": "https://www.safalniveshak.com/how-fortunes-are-made-in-stock-market/",
+      "evidence_quote": "Fortunes are made by buying right and holding on.",
+      "kind": "book-content",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "פלפס מדגיש שהוא אינו ממליץ להחזיק מניות בעיוורון. העצה 'קנה נכון והחזק' נועדה לבלום פעילות לא פרודוקטיבית, ולא להצדיק לשים מניות בצד ולשכוח מהן.",
+      "source_title": "Chris Mayer, This Is How You Make Hundredfold Gains in the Market, DailyWealth (Stansberry Research), August 12, 2015",
+      "url": "https://archive.dailywealth.com/3070/this-is-how-you-make-hundredfold-gains-in-the-market",
+      "evidence_quote": "Phelps is quick to add he is not advocating blindly holding onto stocks.",
+      "kind": "book-content",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "ציטוט ישיר של פלפס: העצה לקנות נכון ולהחזיק נועדה לנטרל פעילות לא פרודוקטיבית.",
+      "source_title": "Chris Mayer, This Is How You Make Hundredfold Gains in the Market, DailyWealth (Stansberry Research), August 12, 2015",
+      "url": "https://archive.dailywealth.com/3070/this-is-how-you-make-hundredfold-gains-in-the-market",
+      "evidence_quote": "My advice to buy right and hold on is intended to counter unproductive activity.",
+      "kind": "book-content",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "פלפס אינו אוהד מכירה של עסקים טובים. כדוגמה הוא מספר שמכר את מניות פולארויד שלו ב-1954 כדי לשלם חשבון רופא של 7,415 דולר, ופחות מעשרים שנה אחר כך הן היו שוות 843 אלף דולר. הוא מספר גם על קרל פטיט, שמכר את מניות IBM שלו.",
+      "source_title": "Chris Mayer, This Is How You Make Hundredfold Gains in the Market, DailyWealth (Stansberry Research), August 12, 2015",
+      "url": "https://archive.dailywealth.com/3070/this-is-how-you-make-hundredfold-gains-in-the-market",
+      "evidence_quote": "Phelps is not a fan of selling good businesses.",
+      "kind": "book-content",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "פלפס משווה חלק גדול מפעילות ההשקעה לדג שנושך פיתיון מסתובב, וקובע שמדידת ביצועים מרבעון לרבעון, ואפילו משנה לשנה, היא חסרת היגיון.",
+      "source_title": "Chris Mayer, This Is How You Make Hundredfold Gains in the Market, DailyWealth (Stansberry Research), August 12, 2015",
+      "url": "https://archive.dailywealth.com/3070/this-is-how-you-make-hundredfold-gains-in-the-market",
+      "evidence_quote": "a great deal of investing is on par with the instinct that makes a fish bite on an edible spinner",
+      "kind": "book-content",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "פלפס כותב שבשוק עולה, תיקון טעויות פירושו לעיתים קרובות מימוש רווחים, ושכשעושים זאת אסור לרמות את עצמנו שאנחנו מרוויחים כסף.",
+      "source_title": "Chris Mayer, In Search of 100-Baggers, Capital & Crisis No. 131, Agora Financial, January 2015 (copy hosted on valueplays.net)",
+      "url": "https://www.valueplays.net/wp-content/uploads/Capital-in-Crisis-January-2015.pdf",
+      "evidence_quote": "\"In a bull market, correcting mistakes often means taking profits,\" Phelps writes.",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "ציטוט מהספר: למי שבאמת רוצה לעשות הון, כל מכירה היא הודאה בטעות. לפי התמליל, פלפס אינו מתכוון להחזקה של הכול בכל מצב, ותיקון טעות מהר עולה פחות.",
+      "source_title": "TIP556: 100 to 1 in the Stock Market by Thomas Phelps, The Investor's Podcast, June 2023 (transcript on podscripts.co, auto-generated)",
+      "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps",
+      "evidence_quote": "every sale is a confession of error",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "ציטוט מהספר: אם לא קונים את מה שיהיה צריך למכור, אף פעם לא באמת צריך למכור משהו. כלומר, הדגש הוא על הקנייה.",
+      "source_title": "Vishal Khandelwal, How Fortunes are Made in the Stock Market, Safal Niveshak, June 15, 2020 (podcast transcript)",
+      "url": "https://www.safalniveshak.com/how-fortunes-are-made-in-stock-market/",
+      "evidence_quote": "If you don't buy what has to be sold, you never really need to sell anything.",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "לפי המגיש ב-TIP556, פלפס אומר שאין למכור השקעה מסיבה שאינה קשורה להשקעה, למשל כי המחיר נראה גבוה, כי יש רווח, כי המניה הפסיקה לזוז או בגלל כותרות.",
+      "source_title": "TIP556: 100 to 1 in the Stock Market by Thomas Phelps, The Investor's Podcast, June 2023 (transcript on podscripts.co, auto-generated)",
+      "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps",
+      "evidence_quote": "says that you shouldn't sell an investment for a non-investment reason",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "לפי המגיש ב-TIP556, השיעור של פלפס הוא להישאר עם ההשקעות הטובות כל עוד החברות ממשיכות להגדיל את הרווחים. זה ניסוח של המגיש ולא ציטוט מהספר.",
+      "source_title": "TIP556: 100 to 1 in the Stock Market by Thomas Phelps, The Investor's Podcast, June 2023 (transcript on podscripts.co, auto-generated)",
+      "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps",
+      "evidence_quote": "as long as the companies are continuing to increase their earnings",
+      "kind": "commentary",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "פלפס מזהיר מפני מי שמשדל אותך לפעול או לממש רווחים: מי שמדבר חשוב לעיתים יותר ממה שנאמר, ואנשים שהאינטרס שלהם מנוגד לשלך מנסים לשכנע אותך לפעול בכל יום.",
+      "source_title": "TIP556: 100 to 1 in the Stock Market by Thomas Phelps, The Investor's Podcast, June 2023 (transcript on podscripts.co, auto-generated)",
+      "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps",
+      "evidence_quote": "people whose self-interest is diametrically opposed to your own are trying to persuade you to act every day",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "פלפס כותב שהיה יוצא נשכר הרבה יותר אילו, במקום לחזות נכון שוק דובי, היה מתמקד במציאת מניות שיהפכו 10,000 דולר למיליון.",
+      "source_title": "Chris Mayer, This Is How You Make Hundredfold Gains in the Market, DailyWealth (Stansberry Research), August 12, 2015",
+      "url": "https://archive.dailywealth.com/3070/this-is-how-you-make-hundredfold-gains-in-the-market",
+      "evidence_quote": "finding stocks that would turn $10,000 into a million dollars",
+      "kind": "book-content",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "מאייר: 'קנייה נכונה היא רק חצי מהארוחה, ההחזקה היא החצי השני'. זה ניסוח של מאייר.",
+      "source_title": "Chris Mayer, In Search of 100-Baggers, Capital & Crisis No. 131, Agora Financial, January 2015 (copy hosted on valueplays.net)",
+      "url": "https://www.valueplays.net/wp-content/uploads/Capital-in-Crisis-January-2015.pdf",
+      "evidence_quote": "Buying right is only half the meal. Holding on is the other half.",
+      "kind": "commentary",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרק 24: לקנות נכון ולהחזיק בפועל",
+      "claim_he": "מרקל: לדעתו, הכותרת והרטוריקה של הספר סותרות את ההסתייגות 'לא להחזיק בעיוורון', והמסר הכולל הוא לא למכור לעולם. זו פרשנות של מרקל, שמתווכחת עם מגיב שמצטט את הספר.",
+      "source_title": "David Merkel, Book Review: 100 to 1 in the Stock Market, The Aleph Blog, October 15, 2015",
+      "url": "https://alephblog.com/?p=8474",
+      "evidence_quote": "Hold onto it, and don't sell any ever, ever, ever!",
+      "kind": "commentary",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרקים 27-28: מה גורם למניה לצמוח ואיך מזהים צמיחה אמיתית",
+      "claim_he": "פלפס מחלק את מניות פי מאה לארבע קבוצות. האחרונה, והחשובה ביותר, היא חברות שהשקיעו מחדש את רווחיהן בשיעורי תשואה על ההון שגבוהים משמעותית מהממוצע.",
+      "source_title": "TIP556: 100 to 1 in the Stock Market by Thomas Phelps, The Investor's Podcast, June 2023 (transcript on podscripts.co, auto-generated)",
+      "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps",
+      "evidence_quote": "the growth of companies who reinvested their earnings at substantially higher than average rates of return on their capital",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 27-28: מה גורם למניה לצמוח ואיך מזהים צמיחה אמיתית",
+      "claim_he": "פלפס כותב שאם מכפיל הרווח נשאר קבוע, מחיר מניית צמיחה יעלה משנה לשנה בקצב שבו גדלים הרווחים.",
+      "source_title": "TIP556: 100 to 1 in the Stock Market by Thomas Phelps, The Investor's Podcast, June 2023 (transcript on podscripts.co, auto-generated)",
+      "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps",
+      "evidence_quote": "the price of a growth stock will increase year by year at whatever rate the earnings grow",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 27-28: מה גורם למניה לצמוח ואיך מזהים צמיחה אמיתית",
+      "claim_he": "פלפס הראה למאייר היסטוריות פיננסיות של חברות, כמו רווח למניה ותשואה על ההון, בלי מחירי המניה. לדעתו, איש עסקים שרואה רק את המספרים האלה לא היה סוחר במניה פנימה והחוצה.",
+      "source_title": "Chris Mayer, This Is How You Make Hundredfold Gains in the Market, DailyWealth (Stansberry Research), August 12, 2015",
+      "url": "https://archive.dailywealth.com/3070/this-is-how-you-make-hundredfold-gains-in-the-market",
+      "evidence_quote": "showed me financial histories of a long list of companies – earnings per share, returns on equity and the like",
+      "kind": "book-content",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרקים 27-28: מה גורם למניה לצמוח ואיך מזהים צמיחה אמיתית",
+      "claim_he": "פלפס מצטט את האמרה ש'סיטואציה עדיפה על סטטיסטיקה'. לפי מאייר, הכוונה היא שמגמות צמיחה, שולי רווח ומכפילים שפורסמו חשובים פחות מהבנה של איך החברה תיצור ערך בשנים הבאות. הפירוש הוא של מאייר.",
+      "source_title": "Chris Mayer, This Is How You Make Hundredfold Gains in the Market, DailyWealth (Stansberry Research), August 12, 2015",
+      "url": "https://archive.dailywealth.com/3070/this-is-how-you-make-hundredfold-gains-in-the-market",
+      "evidence_quote": "There is a Wall Street saying that a situation is better than a statistic.",
+      "kind": "book-content",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרקים 27-28: מה גורם למניה לצמוח ואיך מזהים צמיחה אמיתית (איכות רווחים)",
+      "claim_he": "ציטוט מהספר: ההגנה הטובה ביותר מפני הנהלת חשבונות של להטוטים היא לא להתעסק איתה, ולא עם מי שמשתמש בה. מספר הפרק לא אומת.",
+      "source_title": "TIP556: 100 to 1 in the Stock Market by Thomas Phelps, The Investor's Podcast, June 2023 (transcript on podscripts.co, auto-generated)",
+      "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps",
+      "evidence_quote": "the best safeguard against slate of hand bookkeeping is to have nothing",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 27-28: מה גורם למניה לצמוח ואיך מזהים צמיחה אמיתית",
+      "claim_he": "פלפס מדבר על 'שערים', כלומר חסמי כניסה (מה שקוראים היום חפיר). פטנטים והובלה בשוק הם בעלי ערך במיוחד.",
+      "source_title": "Cabot Wealth Network, 100 to 1 in the Stock Market (Cabot Wealth Daily, no individual byline, page dated October 13, 2026)",
+      "url": "https://cabotwealth.com/daily/stock-market/100-to-1-in-the-stock-market",
+      "evidence_quote": "He also dwells on \"gates,\" which we typically call barriers to entry or moats.",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 27-28: מה גורם למניה לצמוח ואיך מזהים צמיחה אמיתית",
+      "claim_he": "לפי Cabot, פלפס מדגיש חיפוש של העסקים הרווחיים ביותר, שבהם הרווחים גדלים מהר. מצוטט ממנו גם היתרון הגדול שבקניית מניות איכותיות שאין תקרה נראית לצמיחתן: ההזדמנות להרוויח מהבלתי צפוי.",
+      "source_title": "Cabot Wealth Network, 100 to 1 in the Stock Market (Cabot Wealth Daily, no individual byline, page dated October 13, 2026)",
+      "url": "https://cabotwealth.com/daily/how-to-invest/100-to-1-in-the-stock-market/",
+      "evidence_quote": "Perhaps the greatest advantage of all in buying top-quality stocks without visible ceilings on their growth",
+      "kind": "book-content",
+      "confidence": "medium"
+    },
+    {
+      "topic": "פרקים 27-28: מה גורם למניה לצמוח ואיך מזהים צמיחה אמיתית",
+      "claim_he": "לפי דף ההוצאה, הספר מלמד לזהות מודלים עסקיים רווחיים שאין להם תקרת צמיחה נראית לעין, ולהחזיק לפחות עשר שנים.",
+      "source_title": "Thomas W. Phelps, 100 to 1 in the Stock Market, Echo Point Books & Media (publisher page)",
+      "url": "https://echopointbooks.com/business-finance/100-to-1-in-the-stock-market-a-distinguished-security-analyst-tells-how-to-make-more-of-your-investment-opportunities",
+      "evidence_quote": "profitable business models without visible growth ceilings",
+      "kind": "book-content",
+      "confidence": "high"
+    },
+    {
+      "topic": "פרקים 27-28: מה גורם למניה לצמוח ואיך מזהים צמיחה אמיתית",
+      "claim_he": "לפי תיאור הספר, הגישה של פלפס מתמקדת בזיהוי 'מכונות ריבית דריבית' בשוק הציבורי.",
+      "source_title": "100 to 1 in the Stock Market, table of contents and description (Perlego listing, Echo Point Books & Media)",
+      "url": "https://www.perlego.com/book/4996113/100-to-1-in-the-stock-market-a-distinguished-security-analyst-tells-how-to-make-more-of-your-investment-opportunities-pdf",
+      "evidence_quote": "Phelps's highly logical, yet radical approach focuses on identifying compounding machines in public markets.",
+      "kind": "book-content",
+      "confidence": "high"
+    }
+  ],
+  "uncovered_topics": [
+    {
+      "topic": "פרק 11: Manipulation Despite the SEC",
+      "status": "לא נמצא מקור מותר שמתאר את התוכן. יש רק כותרת (Perlego)."
+    },
+    {
+      "topic": "פרק 12: Keep Your Eyes Open on Those Random Walks",
+      "status": "לא נמצא מקור מותר שמתאר את התוכן. יש רק כותרת (Perlego). מאייר כותב ש'הספר הוא אזהרה להתרחק מתזמון שוק', אבל זה לא בהכרח על הפרק הזה."
+    },
+    {
+      "topic": "פרק 14: Why Computers Won't Run the World",
+      "status": "לא נמצא מקור מותר שמתאר את התוכן. יש רק כותרת (Perlego). אצל מאייר (Capital & Crisis) מופיעה רק הערה שלו על כוח המחשוב היום, לא תוכן הפרק."
+    },
+    {
+      "topic": "פרק 18: Picking the Right One, כפרק נפרד",
+      "status": "לא נמצא מקור שמייחס תוכן במפורש לפרק 18. נמצאו טענות על בחירה (גארט, מוצרים חדשים, חברות קטנות), והשיוך לפרק 18 או 19 נעשה לפי ההקשר."
+    },
+    {
+      "topic": "פרק 28: כלים כמותיים להערכת צמיחה אמיתית (רווח למניה מול צמיחה ברכישות, pooling, שווי פנקסני, שיעור הרווח שנשאר בחברה)",
+      "status": "לא נמצא מקור מותר שמתאר את השיטה המפורטת. נמצאו רק עקרונות כלליים: השקעה מחדש בתשואה גבוהה, צמיחת רווחים במכפיל קבוע, איכות רווחים ושערים."
+    },
+    {
+      "topic": "פרק 24: כללי מכירה מפורשים",
+      "status": "לא נמצא כלל מכירה מפורש מהספר. TIP556 מציין שאין בפרק כלל ברור. שלושת טריגרי המכירה שמופיעים בתמליל שייכים לאקרי (Akre Capital), לא לפלפס."
+    }
+  ],
+  "rejected_sources": [
+    {
+      "source": "Bookey (bookey.app, cdn.bookey.app PDF)",
+      "url": "https://www.bookey.app/book/100-to-1-in-the-stock-market",
+      "reason": "סיכום מסחרי אסור."
+    },
+    {
+      "source": "Scribd: עותקים של הספר של פלפס ושל 100 Baggers",
+      "url": "https://www.scribd.com/document/683915194/Thomas-William-Phelps-100-to-1-in-the-stock-market-A-distinguished-security-analyst-tells-how-to-make-more-of-your-investment-opportunities-McGraw",
+      "reason": "עותק לא מורשה של ספר מוגן. לא נפתח."
+    },
+    {
+      "source": "dokumen.pub (עותק של הספר)",
+      "url": "https://dokumen.pub/100-to-1-in-the-stock-market-1nbsped-9781626540293.html",
+      "reason": "עותק פיראטי. לא נפתח."
+    },
+    {
+      "source": "PDF-ים של 100 Baggers של מאייר (cdn-ceo-ca.s3, slideshare, docplayer, dokumen.site)",
+      "url": "https://cdn-ceo-ca.s3.amazonaws.com/1hgq31a-100Baggers.pdf",
+      "reason": "עותקים לא מורשים של ספר מוגן. לא נפתחו."
+    },
+    {
+      "source": "Porter & Company, 100-Baggers-2023.pdf",
+      "url": "https://members.porterandcompanyresearch.com/wp-content/uploads/2023/12/100-Baggers-2023.pdf",
+      "reason": "עותק מלא של ספרו של מאייר באתר שאינו המו\"ל המקורי (Laissez Faire Books/Agora). ההרשאה לא ודאית, ולכן לא נפתח."
+    },
+    {
+      "source": "Novel Investor (novelinvestor.com)",
+      "url": "https://novelinvestor.com/notes/100-to-1-in-the-stock-market-by-thomas-phelps/",
+      "reason": "סיכום קריאה בבלוג כללי, לא של מומחה מוכר."
+    },
+    {
+      "source": "Torre Financial Substack",
+      "url": "https://torrefinancial.substack.com/p/notes-on-100-to-1-in-the-stock-market",
+      "reason": "סיכום קריאה בבלוג כללי, לא של מומחה מוכר."
+    },
+    {
+      "source": "blas.com, mokapucapital.com, yuqiu.substack.com, janav.wordpress.com, multibaggerideas.substack.com, compoundingtitans.substack.com, biztekmantra.com, playingfordoubles.substack.com",
+      "url": "https://blas.com/100-to-1/",
+      "reason": "רשימות קריאה, ציטוטים או סיכומים בבלוגים כלליים או אנונימיים, לא של מומחה מוכר."
+    },
+    {
+      "source": "Goodreads (עמוד הציטוטים)",
+      "url": "https://www.goodreads.com/work/quotes/44941847",
+      "reason": "תוכן שהעלו משתמשים, בלי מקור או עריכה."
+    },
+    {
+      "source": "NooreshTech Blog",
+      "url": "https://www.nooreshtech.co.in/2015/11/100-to-1-in-stock-market-by-thomas-phelps-review-highly-biased-and-glorified-not-worth-it.html",
+      "reason": "נבדק. הכותב מעיד שקרא רק 50-70% מהספר ומתאר את עצמו כמי שאינו מומחה. טענתו שאין בספר שורה אחת על מכירה סותרת מקורות אחרים."
+    },
+    {
+      "source": "Beyond Market (Magzter), Unearthing Centurions",
+      "url": "https://www.magzter.com/es/stories/investment/Beyond-Market/UNEARTHING-CENTURIONS",
+      "reason": "נבדק. אין שם כותב, ומה שמוצג כציטוטים של פלפס נראה כפרפרזה שאי אפשר לאמת. יש חשש לתוכן שנוצר ב-AI."
+    },
+    {
+      "source": "ValueWalk, 100 to 1 in the stock market book review",
+      "url": "https://www.valuewalk.com/100-to-1-in-the-stock-market-book-review/",
+      "reason": "נבדק. העמוד מציין שחלק מהטקסט נלקח מ-'Book Reviews for AIM Investing', מקור לא מזוהה. הוא לא מוסיף תוכן על הפרקים הנדרשים."
+    },
+    {
+      "source": "glenbradford.com / glenbradfordcom.vercel.app (Thomas Phelps pages)",
+      "url": "https://glenbradfordcom.vercel.app/billionaires/thomas-phelps",
+      "reason": "אתר שנראה כמו תוכן שנוצר ב-AI (כולל 'movie script'). לא מקור מקצועי."
+    },
+    {
+      "source": "Chuck Akre, An Investor's Odyssey (Hedge Fund Alpha)",
+      "url": "https://hedgefundalpha.com/conferences/chuck-akre-an-investors-odyssey-the-search-for-outstanding-investments/",
+      "reason": "מקור מותר שנבדק. נאמר בו רק שפלפס 'laid out some of the characteristics', בלי לפרט אותם, ולכן אין בו תוכן לנושאים הנדרשים."
+    },
+    {
+      "source": "TIP556, דף הפרק הרשמי",
+      "url": "https://www.theinvestorspodcast.com/episodes/100-to-1-in-the-stock-market-by-thomas-phelps/",
+      "reason": "מקור מותר, אבל התמליל המלא זמין רק למשתמשים רשומים. במקומו שימש התמליל ב-podscripts.co."
+    },
+    {
+      "source": "Stansberry Digest, Masters Series Part II; MicroCapClub; Latticework (MOI); Fat Tail Daily; Meb Faber Show #165; Inkwell Capital memo",
+      "url": "https://stansberryresearch.com/stansberry-digest/masters-series-how-to-find-the-next-100-bagger-in-the-market-part-ii",
+      "reason": "מקורות מותרים שנבדקו. הם מזכירים את הספר רק ברמה כללית (365 מניות, 1932-1971), בלי תוכן על הפרקים הנדרשים."
+    },
+    {
+      "source": "Daily Reckoning archive (100x; The Value of a Thief)",
+      "url": "https://dailyreckoning.com/100x/",
+      "reason": "הכתובת מפנה ל-archive.dailyreckoning.com, ולא ניתן היה לפתוח אותו בסשן. לא נבדק."
+    },
+    {
+      "source": "Victori Capital",
+      "url": "https://www.victoricapital.com/2021/05/14/100-to-1-in-the-stock-market-a-distinguished-security-analyst-tells-how-to-make-more-of-your-investment-opportunities/",
+      "reason": "הדומיין פג ומפנה לאתר מכירת דומיינים."
+    }
+  ]
+}
