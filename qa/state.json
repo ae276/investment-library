@@ -167,8 +167,8 @@
       "state": "pending"
     },
     "capital-allocators": {
-      "state": "needs-decision",
-      "date": "2026-12-11",
+      "state": "approved-after-fixes",
+      "date": "2026-12-12",
       "run": "pilot-11",
       "scores": {
         "accuracy": 5,
