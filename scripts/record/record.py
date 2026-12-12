@@ -188,6 +188,20 @@ def audio_from(interaction) -> bytes | str:
     raise ValueError("the response has no audio")
 
 
+def synthesize_gc(client, model: str, voice: str, style: str, text: str, timeout: float) -> tuple[np.ndarray, int]:
+    """The same request through generateContent, the second TTS endpoint. Used for every other
+    try after an unanswered request, in case the stall is in one serving path."""
+    part = {"text": text}
+    if style:
+        part["speech_metadata"] = {"style": style}
+    response = with_deadline(lambda: client.models.generate_content(
+        model=model,
+        contents=[{"role": "user", "parts": [part]}],
+        config={"response_modalities": ["AUDIO"], "speech_config": {"voice_config": {"voice": voice}}},
+    ), timeout + 15)
+    return decode_audio(response.candidates[0].content.parts[0].inline_data.data)
+
+
 def synthesize(client, model: str, voice: str, style: str, text: str, timeout: float) -> tuple[np.ndarray, int]:
     content = {"type": "text", "text": text}
     if style:
@@ -215,8 +229,9 @@ def synthesize_with_retry(client, args, text: str) -> tuple[np.ndarray, int]:
     attempt = 0
     while True:
         started = time.time()
+        call = synthesize_gc if timeouts % 2 else synthesize  # alternate endpoints after a stall
         try:
-            return synthesize(client, args.model, args.voice, args.style, text, args.timeout)
+            return call(client, args.model, args.voice, args.style, text, args.timeout)
         except TimeoutError as e:
             timeouts += 1
             if timeouts >= max_timeouts:
