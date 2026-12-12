@@ -1,0 +1,65 @@
+name: Record a book (Gemini TTS)
+
+# Started by hand from the Actions tab. Records with scripts/record/record.py and
+# attaches the MP3 files to the run. Needs the repository secret GEMINI_API_KEY.
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: Book slug (the file name in content/books, without .md)
+        required: true
+        default: credit-risk-pricing-measurement-management
+      take:
+        description: 'What to record. trial = regular + ear version of the opening, then five voices'
+        type: choice
+        options: [trial, source, ear, audition, full]
+        default: trial
+      voice:
+        description: Voice name
+        default: Charon
+      style:
+        description: Style (optional; one short direction in English)
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: record-${{ inputs.slug }}
+  cancel-in-progress: false
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/record/requirements.txt
+      - run: pip install -r scripts/record/requirements.txt
+      # Chunks recorded in earlier runs, so a take that stopped on the daily quota continues
+      - uses: actions/cache@v4
+        with:
+          path: recordings
+          key: recordings-${{ inputs.slug }}-${{ github.run_id }}
+          restore-keys: recordings-${{ inputs.slug }}-
+      - name: Record
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SLUG: ${{ inputs.slug }}
+          TAKE: ${{ inputs.take }}
+          VOICE: ${{ inputs.voice }}
+          STYLE: ${{ inputs.style }}
+        run: bash scripts/record/run-take.sh
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: recording-${{ inputs.slug }}-${{ inputs.take }}-${{ github.run_number }}
+          path: |
+            recordings/**/*.mp3
+            recordings/**/report.json
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,4 @@
+google-genai>=2.25.0
+numpy
+pyloudnorm
+lameenc

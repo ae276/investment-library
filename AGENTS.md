@@ -15,6 +15,8 @@ Built with Astro, deployed to GitHub Pages by GitHub Actions. Audio and covers l
 | `src/content.config.ts` | The schema. The build fails if a book file doesn't match it. |
 | `src/` | Layouts, components, pages, player and search scripts, styles. |
 | `qa/`, `.claude/agents/qa-*.md`, `.claude/commands/qa-run.md` | Quality control of the summaries before high-quality recording. Start with `qa/README.md`. |
+| `scripts/record/` | Recording a summary with Gemini TTS (trial, one book). Start with `scripts/record/README.md`. Output goes to `recordings/`, which is not in git. |
+| `narration/` | Derived read-aloud scripts. Not published, never a replacement for `content/books/`. |
 | `scripts/migrate-legacy.mjs` | One-time migration from the old site. Do not run it again (it refuses to overwrite without `--force`). |
 | `SYSTEM_REVIEW.md`, `docs/design/` | Audit and work plan. The current visual direction is "C · glass" (approved 04.12.2026): Heebo, warm neutral background with soft colour fields, glass surfaces, black pill buttons. |
 
