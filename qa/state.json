@@ -31,18 +31,18 @@
       "weighted": 4.7
     },
     "100-to-1-in-the-stock-market": {
-      "state": "approved-after-fixes",
+      "state": "needs-decision",
       "date": "2026-12-12",
       "run": "batch-01",
       "scores": {
         "accuracy": 5,
         "fidelity": 4,
-        "coverage": 3,
-        "structure": 4,
+        "coverage": 4,
+        "structure": 5,
         "language": 4,
         "audio": 5
       },
-      "weighted": 4.2
+      "weighted": 4.5
     },
     "1929-andrew-ross-sorkin": {
       "state": "approved-after-fixes",

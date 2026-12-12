@@ -1,0 +1,43 @@
+{
+  "book": "100-to-1-in-the-stock-market",
+  "round": 1,
+  "stage": "expand",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 5, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_match_decisions": "ההשוואה בין expand/before.md לקובץ הנוכחי מראה שבע עשרה קבוצות שינוי. כל אחת מהן מגובה בהכרעה: x-01 עד x-16 ועליהן r1-01 עד r1-12, r1-17, r1-19, r1-21, r1-23 עד r1-27 ו-r1-29 עד r1-34. אין שינוי שאין לו הכרעה. כל הכרעות ה-accept וה-modify הוחלו בנוסח שבשדה new. שלוש דוגמאות: 'במשך יותר משנה או שנתיים' (r1-04), 'הֵיילוֹיד' (r1-30), ו'אנשים מקבלים קידום' (r1-33). מה שנדחה (r1-13, r1-15, r1-16, r1-18, r1-20, r1-22, r1-28) או הועבר לאסף (r1-14) לא שונה בטקסט.",
+    "risk_gate": "risk-01 נסגר. בפסקה על תיקון טעויות נשאר ציטוט מסומן אחד, 'בלשון פלפס, בשוק עולה...'. במקור באנגלית הוא עשרים וארבע מילים. ההמשך, 'לפי ההסבר שלו, מימוש כזה הוא בעיקר ויתור על עלייה גדולה בהרבה, ובנוסף הוא יוצר חיוב במס', בנוי במבנה אחר מהמקור ('acknowledging missing vastly bigger opportunities... incurring a capital gains tax liability'), ולכן זו פרפרזה אמיתית ולא תרגום צמוד. risk-02 נסגר: אין יותר קישור ל-valueplays.net, והרשומה של Capital & Crisis נשארה ציטוט ביבליוגרפי בלי קישור. גם q-x2 נסגרה בזה.",
+    "quotes": "בגוף יש שבעה ציטוטים מסומנים ('בלשונו' או 'בלשון פלפס'), ועוד האמרה 'סיטואציה עדיפה על סטטיסטיקה'. יחד שמונה, כל אחד עד עשרים וחמש מילים. הארוך שבהם הוא ציטוט תיקון הטעויות, עשרים וארבע מילים במקור.",
+    "second_person": "אין פנייה בגוף שני. 'אנחנו' ו'אל לנו' מופיעים רק בתוך ציטוטים של פלפס.",
+    "sources_list": "נוספו התמליל של TIP556 ב-podscripts, סקירת Cabot, הכתבה ב-Upstox, הפודקאסט ב-Safal Niveshak, ו-Capital & Crisis בלי קישור. אף אחד מהם אינו סיכום מסחרי או עותק של הספר. הקישור ל-Perlego היה קיים קודם, והוא רשומה בפלטפורמה מורשית ('pdf' מופיע רק בכתובת). ליד כל מקור כתוב מה הוא מבסס.",
+    "source_verification": "פתחתי בעצמי ב-WebFetch את חמשת המקורות. DailyWealth 2015 (מאייר): מאומתים 'new methods, new materials, and new products', המסקנה 'buy right and hold on' עם ההסתייגות, הציטוט 'to counter unproductive activity', הדג והפיתיון, 'quarter by quarter – or even year by year', 'acted badly for more than a year or two', ההיסטוריות הפיננסיות בלי מחירים ו-'I doubt it', 'a situation is better than a statistic' עם הפרשנות 'published growth trends...', פולארויד בשנת 1954 ו'doctor's bill', השוק היורד ועשרת אלפים דולר למיליון, ו-'I didn't actually meet him'. ב-DailyWealth אין את הציטוט על תיקון טעויות בשוק עולה. לכן 'וגם אצל כריסטופר מאייר' נשען על Capital & Crisis, שמופיע ברשימה בלי קישור. TIP556 (podscripts): מאומתים 'where the fun stuff is, in my opinion', המכפיל הקבוע, 'the best safeguard against sleight-of-hand bookkeeping is to have nothing to do with it', 'too many years in advance', ההמצאות כסעיף ראשון, ארבעת הקריטריונים כ'a regular everyday person' בלי השם גארט, 'really out to make a fortune... it can be argued that every sale is a confession of error' והסייג 'willy-nilly' מיד אחריו, 'non-investment reason' שהמגיש מייחס לפלפס עם ארבע דוגמאות (מחיר שנראה גבוה, רווח, 'no longer moving like other stocks', כותרות), וציטוט השוק העולה. תאריך הפרק הוא יוני 2023. Upstox: מאומתים התפקיד, גיל שישים וארבע, שנה לפני פרישת החובה, ארבעת הקריטריונים, שלוש חברות ואחר כך היילויד שהפכה לזירוקס, הקנייה בין 1955 ל-1959, אמרת הסוסים של פלפס, 'buy right and hold on', וגם שהסיפור לקוח מהספר. Cabot: מאומתים היעדר שם כותב, שמונת התחומים בסדר ובתוכן שבסיכום, 'small and undiscovered by the masses', ו-'without visible ceilings on their growth... profit by the unforeseeable and the incalculable'. Safal Niveshak: זה פרק פודקאסט עם תמליל, של Vishal Khandelwal מ-15 ביוני 2020. המשפט 'If you don't buy what has to be sold...' מיוחס שם לפלפס.",
+    "meaning_preserved": "בתיקוני הלשון וההקראה אין שינוי בטענה. 'שולי רווח' מחליף את 'שיעור רווח'. 'דיוק של כמה מקומות אחרי הנקודה העשרונית' מחליף את 'מספר ספרות'. 'מקבלים קידום' מחליף את 'מקודמים'. 'הספר שנקרא מניות פי מאה' ו'אלף תשע מאות שבעים ושתיים' משלימים ניסוח. בשתי המחיקות של r1-09 לא אבדה טענה, כי התוכן שלהן נשאר באותה פסקה.",
+    "front_matter": "זהה תו בתו ל-before.md.",
+    "lint": "node scripts/qa-lint.mjs 100-to-1-in-the-stock-market --json מחזיר []. גם expand/lint.json ריק, ולכן אין ממצא חדש.",
+    "flow": "משפט המעבר 'אחרי השאלה כמה לשלם עולה השאלה מה לקנות מלכתחילה' מחבר בין פסקת העמדה המנוגדת לבלוק הבחירה. אחרי הבלוק באה הפסקה 'למה אנשים מוכרים מוקדם?', ואחריה שלוש פסקאות ההחזקה והמכירה ('מכאן נובעת', 'ובכל זאת'). 'עם זאת' מפריד בין הציטוט לדברי הסיכום. 'פודקאסט ההשקעות הראשון' מפנה בבירור ל-TIP556, שמוזכר ראשון באותה פסקה."
+  },
+  "observations_non_blocking": [
+    "פסקת הבחירה הראשונה: המשפט 'העיקרי שבהם הוא כריסטופר מאייר' לא מדויק לגבי הבלוק עצמו. בחמש הפסקאות של הבחירה מאייר משמש למשפט אחד ולצירוף 'לקנות נכון ולהחזיק', ורוב התוכן בא מ-Cabot ומ-Upstox. המשפט נכנס ב-x-01 והסוקרים לא סימנו אותו, ולכן הוא לא בעיה חדשה. אם יש סבב נוסף מכל סיבה אחרת, אפשר לכתוב 'ביניהם כריסטופר מאייר, סקירות וכתבות על הספר'.",
+    "בתמליל כתוב 'is no longer moving like other stocks', ובסיכום 'אינה זזה כמו מניות אחרות'. המשמעות נשמרת. הנוסח 'כבר אינה זזה' היה מדויק מעט יותר. זו הערת סגנון.",
+    "הציטוט על הנהלת חשבונות של אחיזת עיניים נקטע לפני 'or with the men who practice it'. הקיצור לא משנה את המשמעות. בהכרעה x-13 נכתב שהחלק הזה לא נמצא בתמליל, אבל הוא מופיע שם, כפי שגם הסוקר של העובדות ציין.",
+    "שני ממצאי הסיכון נסגרו על ידי העורך לפי הוראת המתזמר, ולא עברו לאסף. התיקונים מקטינים את החשיפה ואפשר לבטל אותם, ואסף יכול להחזיר את הנוסח הקודם ב-PR."
+  ],
+  "open_after_round": {
+    "still_counted": [
+      "coverage-01 (minor, נדחה ב-r1-15: הרשימה המלאה של קאבוט)",
+      "coverage-02 (minor, נדחה ב-r1-16)",
+      "language-02 (minor, נדחה ב-r1-18, וההכרעה נאמנה למקור)",
+      "language-07 (minor, נדחה ב-r1-22)",
+      "structure-07, structure-08, language-04, language-16, language-24, language-25 (style, לא מורידים ציון)"
+    ],
+    "escalated_to_asaf": [
+      "q-x1: שערים (item-39). לא critical, ולא משפיע על אף שער.",
+      "q-x3: חלוקה לשמונה פרקים (structure-08, style). לא משפיע על הציונים."
+    ],
+    "closed_this_round": ["risk-01", "risk-02", "facts-01", "facts-02", "facts-03", "facts-04", "fidelity-01", "fidelity-02", "fidelity-03", "fidelity-04", "fidelity-05", "structure-01", "structure-02", "structure-03", "structure-04", "structure-05", "structure-06", "language-01", "language-03", "language-05", "language-06", "language-08 עד language-15", "language-17 עד language-23", "audio-01 עד audio-07"]
+  },
+  "weighted_average": 4.5,
+  "summary": "כל שינוי בקובץ מגובה בהכרעה, וכל הכרעות ה-accept וה-modify הוחלו. כל טענה חדשה או מתוקנת נבדקה מול DailyWealth, TIP556, Upstox, Cabot ו-Safal Niveshak, והיא נאמנה למקור ומיוחסת אליו. שני ממצאי הסיכון סגורים: נשאר ציטוט אחד של עשרים וארבע מילים, וההמשך שלו פרפרזה. הקישור ל-valueplays הוסר. ה-front matter לא השתנה, וה-lint נקי. הממוצע המשוקלל 4.5, וכל השערים עוברים. q-x1 ו-q-x3 עדיין פתוחות אצל אסף, ואינן חוסמות."
+}
