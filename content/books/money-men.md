@@ -14,7 +14,7 @@ audio:
   file: money-men.mp3
 cover: money-men.jpg
 added: 2026-11-19
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-12
 ---
 

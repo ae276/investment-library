@@ -611,7 +611,7 @@
       "state": "pending"
     },
     "money-men": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-12",
       "run": "pilot-10",
       "scores": {
