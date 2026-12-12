@@ -377,7 +377,7 @@ def main() -> None:
     ap.add_argument("--max-wpm", type=float, default=240)
     ap.add_argument("--gap", type=float, default=0.7, help="seconds of silence between chunks")
     ap.add_argument("--lufs", type=float, default=-19.0)
-    ap.add_argument("--kbps", type=int, default=96)
+    ap.add_argument("--kbps", type=int, default=64, help="MP3 bit rate; 64 since 12.12.2026 (book 1 was published at 96)")
     ap.add_argument("--price", type=float, default=9.0, help="USD per 1M audio output tokens, for the cost line")
     ap.add_argument("--dry-run", action="store_true", help="show the chunks and stop; no API call")
     ap.add_argument("--mock", action="store_true", help="test the pipeline with tones instead of the API")
