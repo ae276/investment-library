@@ -7,6 +7,7 @@
 #   ear       narration/<slug>.ear-opening.md
 #   audition  the first chunk in several voices
 #   full      the whole approved text
+#   full-ear  the whole ear script, narration/<slug>.ear.md
 set -Eeuo pipefail
 
 : "${SLUG:?set SLUG to the book slug}"
@@ -48,6 +49,12 @@ case "$TAKE" in
   ear)      need_ear; rec --text-file "$EAR" --name ear ;;
   audition) rec --audition "$VOICES" ;;
   full)     rec --name full ;;
+  full-ear)
+    if [ ! -f "narration/$SLUG.ear.md" ]; then
+      echo "::error title=No ear script::narration/$SLUG.ear.md does not exist for this book."
+      exit 1
+    fi
+    rec --text-file "narration/$SLUG.ear.md" --name full-ear ;;
   *)        echo "::error::Unknown take: $TAKE"; exit 1 ;;
 esac
 

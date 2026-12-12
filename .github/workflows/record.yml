@@ -10,10 +10,10 @@ on:
         required: true
         default: credit-risk-pricing-measurement-management
       take:
-        description: 'What to record. trial = regular + ear version of the opening, then five voices'
+        description: 'What to record. full-ear = the whole book from narration/<slug>.ear.md; trial = regular + ear version of the opening'
         type: choice
-        options: [trial, source, ear, audition, full]
-        default: trial
+        options: [full-ear, trial, source, ear, audition, full]
+        default: full-ear
       voice:
         description: Voice name (Iapetus was chosen on 12.12.2026)
         default: Iapetus
