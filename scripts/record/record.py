@@ -189,8 +189,8 @@ def audio_from(interaction) -> bytes | str:
 
 
 def synthesize_gc(client, model: str, voice: str, style: str, text: str, timeout: float) -> tuple[np.ndarray, int]:
-    """The same request through generateContent, the second TTS endpoint. Used for every other
-    try after an unanswered request, in case the stall is in one serving path."""
+    """The request through generateContent. The primary endpoint: it reports an exhausted quota
+    with 429 straight away, so a run stops cleanly instead of waiting on requests that never answer."""
     part = {"text": text}
     if style:
         part["speech_metadata"] = {"style": style}
@@ -221,15 +221,18 @@ class QuotaStop(Exception):
 
 
 def synthesize_with_retry(client, args, text: str) -> tuple[np.ndarray, int]:
-    # A request that gets no answer is common (one in four on the afternoon of 12.12.2026, three in four that evening) and says nothing
-    # about the next one: an answered request takes ~10-20 s. So a timeout is retried at once,
-    # several times; other errors (rate limit, server error) wait longer between tries.
+    # An unanswered request (one in four on the afternoon of 12.12.2026, nearly all that evening)
+    # turned out to be the Interactions endpoint going silent once the quota was used up. An answered
+    # request takes ~10-17 s, so a timeout is retried at once on the other endpoint; a 429 waits
+    # 20/45/90 s (per-minute limit) and then stops the run, keeping what was recorded (daily limit).
     timeouts, max_timeouts = 0, 16
     waits = [20, 45, 90]
     attempt = 0
     while True:
         started = time.time()
-        call = synthesize_gc if timeouts % 2 else synthesize  # alternate endpoints after a stall
+        # generateContent first: when the quota is used up it answers 429 at once, while the
+        # Interactions endpoint just never answers (seen on 12.12.2026). Interactions is the fallback.
+        call = synthesize if timeouts % 2 else synthesize_gc
         try:
             return call(client, args.model, args.voice, args.style, text, args.timeout)
         except TimeoutError as e:
