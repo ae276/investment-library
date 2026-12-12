@@ -113,15 +113,15 @@ people:
     he: נְוֶן
     variants: [נווין]
     seen: [0, 0]
-    status: draft
-    why: 'לפי ההגייה שלו עצמו (nuh-WEN). נוסף בסבב pilot-09 (q7). ממתין לאישור אסף'
+    status: approved
+    why: 'לפי ההגייה שלו עצמו (nuh-WEN). נוסף בסבב pilot-09 (q7). אסף אישר ב-12.12.2026'
   # --- שם המחבר באתר שונה משמו בגוף הסיכום ---
   - en: John Carreyrou
     he: קארירו
     variants: [קרירו]
     seen: [0, 0]
-    status: draft
-    why: 'כמו ב-author_he. נוסף בסבב pilot-09 (q7). ממתין לאישור אסף'
+    status: approved
+    why: 'כמו ב-author_he. נוסף בסבב pilot-09 (q7). אסף אישר ב-12.12.2026'
   - en: Anat Admati
     he: ענת אדמתי
     variants: [אנט אדמטי, ענת אדמטי]
@@ -286,6 +286,1385 @@ people:
     seen: [0, 2]
     status: approved
     why: כמו בשם המחבר באתר
+  # --- נוסף מהכתיבה מחדש של פיילוט 9–12 (12.12.2026). draft = לא נאכף עד אישור ---
+  - en: "Elizabeth Holmes"
+    he: "אליזבת הולמס"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Ramesh \"Sunny\" Balwani"
+    he: "רמש בלוואני"
+    variants: []
+    scope: [bad-blood]
+    seen: [0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). first mention 'רמש בלוואני, שכונה סאני'; then 'בלוואני'"
+  - en: "Theranos"
+    he: "תראנוס"
+    variants: []
+    scope: [bad-blood]
+    seen: [39]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Walgreens"
+    he: "וולגרינס"
+    variants: []
+    scope: [bad-blood]
+    seen: [18]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). avoid ו before it (ווולגרינס); the text rephrases"
+  - en: "Safeway"
+    he: "סייפוויי"
+    variants: []
+    scope: [bad-blood]
+    seen: [10]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Edison"
+    he: "אדיסון"
+    variants: []
+    scope: [bad-blood]
+    seen: [12]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "George Shultz"
+    he: "ג'ורג' שולץ"
+    variants: []
+    scope: [bad-blood]
+    seen: [3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Tyler Shultz"
+    he: "טיילר שולץ"
+    variants: []
+    scope: [bad-blood]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). glossary already notes טיילר ≠ תיילר"
+  - en: "Erika Cheung"
+    he: "אריקה צ'ונג"
+    variants: []
+    scope: [bad-blood]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Alan Beam"
+    he: "אלן בים"
+    variants: []
+    scope: [bad-blood]
+    seen: [0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Ian Gibbons"
+    he: "איאן גיבונס"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Channing Robertson"
+    he: "צ'אנינג רוברטסון"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "David Boies"
+    he: "דייוויד בויז"
+    variants: []
+    scope: [bad-blood]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). pronounced 'Boyz'; the book itself notes the common mispronunciation (line 7668)"
+  - en: "Richard Fuisz"
+    he: "פויז"
+    variants: []
+    scope: [bad-blood]
+    seen: [10]
+    status: approved
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). אסף אישר (q7, pilot-09)"
+  - en: "Rupert Murdoch"
+    he: "רופרט מרדוק"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "James Mattis"
+    he: "ג'יימס מאטיס"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Henry Kissinger"
+    he: "הנרי קיסינג'ר"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "David Shoemaker"
+    he: "דייוויד שומייקר"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Alberto Gutierrez"
+    he: "אלברטו גוטיירס"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Gary Yamamoto"
+    he: "גארי יאמאמוטו"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Kevin Hunter"
+    he: "קווין האנטר"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Renaat Van den Hooff"
+    he: "רנאט ואן דן הוף"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). Belgian name, pronunciation unverified"
+  - en: "Steve Burd"
+    he: "סטיב ברד"
+    variants: []
+    scope: [bad-blood]
+    seen: [0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Kent Bradley"
+    he: "קנט בראדלי"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Henry Mosley"
+    he: "הנרי מוזלי"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Shaunak Roy"
+    he: "שונאק רוי"
+    variants: []
+    scope: [bad-blood]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Ed Ku"
+    he: "אד קו"
+    variants: []
+    scope: [bad-blood]
+    seen: [0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Tony Nugent"
+    he: "טוני נוג'נט"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Avie Tevanian"
+    he: "אבי טבניאן"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Don Lucas"
+    he: "דון לוקאס"
+    variants: []
+    scope: [bad-blood]
+    seen: [3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Tim Draper"
+    he: "טים דרייפר"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Matt Bissel"
+    he: "מאט ביסל"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Todd Surdey"
+    he: "טוד סרדי"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). pronunciation unverified"
+  - en: "Michael Esquivel"
+    he: "מייקל אסקיבל"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Tom Brodeen"
+    he: "טום ברודין"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Justin Maxwell"
+    he: "ג'סטין מקסוול"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Chelsea Burkett"
+    he: "צ'לסי ברקט"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Greg Baney"
+    he: "גרג בייני"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). pronunciation unverified"
+  - en: "Diana Dupuy"
+    he: "דיאנה דופוי"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). pronunciation unverified"
+  - en: "Paul Patel"
+    he: "פול פאטל"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Anjali Laghari"
+    he: "אנג'לי לגרי"
+    variants: []
+    scope: [bad-blood]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). pronunciation unverified"
+  - en: "Daniel Young"
+    he: "דניאל יאנג"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Heather King"
+    he: "הת'ר קינג"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Partner Fund"
+    he: "פרטנר פאנד"
+    variants: []
+    scope: [bad-blood]
+    seen: [3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Roger Parloff"
+    he: "רוג'ר פרלוף"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Phyllis Gardner"
+    he: "פיליס גרדנר"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Adam Clapper"
+    he: "אדם קלאפר"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Maureen Glunz"
+    he: "מורין גלאנץ"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). pronunciation unverified"
+  - en: "Adrienne Stewart"
+    he: "אדריאן סטיוארט"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Nicole Sundene"
+    he: "ניקול סנדין"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). pronunciation unverified"
+  - en: "Rochelle Gibbons"
+    he: "רושל גיבונס"
+    variants: []
+    scope: [bad-blood]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Novartis / Pfizer / Siemens / Bio-Rad / DiaSorin / Abbott"
+    he: "נוברטיס / פייזר / סימנס / ביו ראד / דיאסורין / אבוט"
+    variants: []
+    scope: [bad-blood]
+    seen: [0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "CVS"
+    he: "סי וי אס"
+    variants: []
+    scope: [bad-blood]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "FDA"
+    he: "אף די איי"
+    variants: []
+    scope: [bad-blood]
+    seen: [9]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). first mention: 'מנהל המזון והתרופות האמריקאי, אף די איי'"
+  - en: "CMS"
+    he: "סי אם אס"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). first mention: 'הגוף הפדרלי שמפקח על מעבדות, סי אם אס'"
+  - en: "FBI"
+    he: "אף בי איי"
+    variants: []
+    scope: [bad-blood]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Johns Hopkins"
+    he: "ג'ונס הופקינס"
+    variants: []
+    scope: [bad-blood]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026)."
+  - en: "Dan McCrum"
+    he: "מקראם"
+    variants: ["מקרום"]
+    scope: [money-men]
+    seen: [1, 0]
+    status: approved
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026). אסף אישר (q1, pilot-10)"
+  - en: "Wirecard"
+    he: "ויירקארד"
+    variants: ["וירקארד", "וויירקארד"]
+    scope: [money-men]
+    seen: [39, 0, 14]
+    status: approved
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026). אסף אישר (q1, pilot-10)"
+  - en: "Markus Braun"
+    he: "בראון"
+    variants: []
+    scope: [money-men]
+    seen: [90]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026). scope money-men (common surname elsewhere)"
+  - en: "Jan Marsalek"
+    he: "מרסלק"
+    variants: []
+    scope: [money-men]
+    seen: [37]
+    status: approved
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026). אסף אישר (q1, pilot-10)"
+  - en: "Paul Murphy"
+    he: "פול מרפי"
+    variants: ["מורפי"]
+    scope: [money-men]
+    seen: [1, 2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026). scope money-men"
+  - en: "Ernst & Young (EY)"
+    he: "ארנסט אנד יאנג"
+    variants: ["ארנסט ויאנג", "ארנסט אנד יונג"]
+    scope: [money-men]
+    seen: [11, 0, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026)."
+  - en: "KPMG"
+    he: "קיי פי אם ג'י"
+    variants: ["קי.פי.אם.ג'י"]
+    scope: [money-men]
+    seen: [8, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026)."
+  - en: "Financial Times"
+    he: "הפייננשל טיימס"
+    variants: ["פיננשל טיימס", "פייננשיאל טיימס"]
+    scope: [money-men]
+    seen: [11, 0, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026)."
+  - en: "DAX"
+    he: "הדאקס"
+    variants: ["דקס"]
+    scope: [money-men]
+    seen: [2, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026)."
+  - en: "SoftBank"
+    he: "סופטבנק"
+    variants: ["סופט בנק"]
+    scope: [money-men]
+    seen: [5, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026)."
+  - en: "Deutsche Bank"
+    he: "דויטשה בנק"
+    variants: ["דויטשה באנק", "דוייטשה בנק"]
+    scope: [money-men]
+    seen: [5, 0, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026)."
+  - en: "McKinsey"
+    he: "מקינזי"
+    variants: ["מקינסי", "מק'קינזי"]
+    scope: [money-men]
+    seen: [10, 0, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026)."
+  - en: "Kroll"
+    he: "קרול"
+    variants: []
+    scope: [money-men]
+    seen: [6]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026). scope money-men (קרול is also a first name)"
+  - en: "Zatarra"
+    he: "זטארה"
+    variants: ["זאטארה"]
+    scope: [money-men]
+    seen: [3, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026)."
+  - en: "Bernie Madoff"
+    he: "מיידוף"
+    variants: ["מדוף", "מיידאוף"]
+    scope: [money-men]
+    seen: [21, 0, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026)."
+  - en: "Money Men (title)"
+    he: "אנשי הכסף"
+    variants: ["מאני מן"]
+    scope: [money-men]
+    seen: [2, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של money-men (12.12.2026). open question q3"
+  - en: "Ted Seides"
+    he: "טד סיידס"
+    variants: []
+    scope: [capital-allocators]
+    seen: [3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "David Swensen"
+    he: "דייוויד סוונסן"
+    variants: []
+    scope: [capital-allocators]
+    seen: [9]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Warren Buffett"
+    he: "וורן באפט"
+    variants: []
+    scope: [capital-allocators]
+    seen: [50]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Harriman House"
+    he: "הארימן האוס"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Protégé Partners"
+    he: "פרוטז'ה פרטנרס"
+    variants: []
+    scope: [capital-allocators]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Brahman Capital"
+    he: "ברהמן קפיטל"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Stonebridge Partners"
+    he: "סטונברידג' פרטנרס"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "J.H. Whitney"
+    he: "ג'יי אייץ' וויטני"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Gregg Clark"
+    he: "גרג קלארק"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Patrick O'Shaughnessy"
+    he: "פטריק או'שונסי"
+    variants: []
+    scope: [capital-allocators]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Steve Galbraith"
+    he: "סטיב גלבריית"
+    variants: []
+    scope: [capital-allocators]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026). surname follows the existing approved entry for John Kenneth Galbraith"
+  - en: "Jim Williams"
+    he: "ג'ים ויליאמס"
+    variants: []
+    scope: [capital-allocators]
+    seen: [5]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Ash Williams"
+    he: "אש ויליאמס"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Scott Malpass"
+    he: "סקוט מלפאס"
+    variants: []
+    scope: [capital-allocators]
+    seen: [4]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Vanguard"
+    he: "ואנגארד"
+    variants: []
+    scope: [capital-allocators]
+    seen: [22]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Charley Ellis"
+    he: "צ'רלי אליס"
+    variants: []
+    scope: [capital-allocators]
+    seen: [6]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Michael Mauboussin"
+    he: "מייקל מובוסן"
+    variants: []
+    scope: [capital-allocators]
+    seen: [3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "GMO"
+    he: "ג'י אם או"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "S&P 500"
+    he: "אס אנד פי חמש מאות"
+    variants: []
+    scope: [capital-allocators]
+    seen: [11]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "CNBC"
+    he: "סי אן בי סי"
+    variants: []
+    scope: [capital-allocators]
+    seen: [4]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Girls Inc."
+    he: "גירלז אינק"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Bob Raziano"
+    he: "בוב רזיאנו"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Jon Wertheim"
+    he: "ג'ון ורטהיים"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Larry King"
+    he: "לארי קינג"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Capital Group"
+    he: "קפיטל גרופ"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Adam Blitz"
+    he: "אדם בליץ"
+    variants: []
+    scope: [capital-allocators]
+    seen: [3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Mario Therrien"
+    he: "מריו טריאן"
+    variants: []
+    scope: [capital-allocators]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Jenny Heller"
+    he: "ג'ני הלר"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Kip McDaniel"
+    he: "קיפ מקדניאל"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Institutional Investor"
+    he: "אינסטיטושנל אינווסטור"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Annie Duke"
+    he: "אנני דיוק"
+    variants: []
+    scope: [capital-allocators]
+    seen: [6]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Ana Marshall"
+    he: "אנה מרשל"
+    variants: []
+    scope: [capital-allocators]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "William and Flora Hewlett Foundation"
+    he: "קרן ויליאם ופלורה היולט"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Gary Klein"
+    he: "גארי קליין"
+    variants: []
+    scope: [capital-allocators]
+    seen: [3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Andy Golden"
+    he: "אנדי גולדן"
+    variants: []
+    scope: [capital-allocators]
+    seen: [5]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Brian Portnoy"
+    he: "בריאן פורטנוי"
+    variants: []
+    scope: [capital-allocators]
+    seen: [5]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Tim Recker"
+    he: "טים רקר"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "James Irvine Foundation"
+    he: "קרן ג'יימס ארוויין"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Daylian Cain"
+    he: "דיילין קיין"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Chris Voss"
+    he: "כריס ווס"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Michael Lombardi"
+    he: "מייקל לומברדי"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Bill Walsh"
+    he: "ביל וולש"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Bill Belichick"
+    he: "ביל בליצ'יק"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "David \"Bull\" Gurfein"
+    he: "דייוויד גורפיין"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Jeff Solomon"
+    he: "ג'ף סולומון"
+    variants: []
+    scope: [capital-allocators]
+    seen: [3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Cowen"
+    he: "קאוון"
+    variants: []
+    scope: [capital-allocators]
+    seen: [5]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Greg Fleming"
+    he: "גרג פלמינג"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Rockefeller Capital Management"
+    he: "רוקפלר קפיטל"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "John Wooden"
+    he: "ג'ון וודן"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Thomas DeLong"
+    he: "תומס דלונג"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Randall Stutman"
+    he: "רנדל סטוטמן"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Jason Karp"
+    he: "ג'ייסון קארפ"
+    variants: []
+    scope: [capital-allocators]
+    seen: [3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Roz Hewsenian"
+    he: "רוז היוסניאן"
+    variants: []
+    scope: [capital-allocators]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Helmsley Charitable Trust"
+    he: "קרן הלמסלי"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Jen Prosek"
+    he: "ג'ן פרוסק"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Karl Scheer"
+    he: "קרל שיר"
+    variants: []
+    scope: [capital-allocators]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Ben Meng"
+    he: "בן מנג"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "CalPERS"
+    he: "קלפרס"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Chris Ailman"
+    he: "כריס איילמן"
+    variants: []
+    scope: [capital-allocators]
+    seen: [3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "New Zealand Super Fund"
+    he: "ניו זילנד סופר"
+    variants: []
+    scope: [capital-allocators]
+    seen: [0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Matt Whineray"
+    he: "מאט ויינריי"
+    variants: []
+    scope: [capital-allocators]
+    seen: [3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Ellen Ellison"
+    he: "אלן אליסון"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Seth Masters"
+    he: "סת' מאסטרס"
+    variants: []
+    scope: [capital-allocators]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Chris Brockmeyer"
+    he: "כריס ברוקמאייר"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Larry Kochard"
+    he: "לארי קוצ'רד"
+    variants: []
+    scope: [capital-allocators]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Jack Meyer"
+    he: "ג'ק מאייר"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Sam Sicilia"
+    he: "סם סיסיליה"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Bill Spitz"
+    he: "ביל ספיץ"
+    variants: []
+    scope: [capital-allocators]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Hiro Mizuno"
+    he: "הירו מיזונו"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Seth Alexander"
+    he: "סת' אלכסנדר"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "MIT"
+    he: "אם איי טי"
+    variants: []
+    scope: [capital-allocators]
+    seen: [3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "NEPC"
+    he: "אן אי פי סי"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Raphael (Raff) Arndt"
+    he: "רפאל ארנדט"
+    variants: []
+    scope: [capital-allocators]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Anne Martin"
+    he: "אן מרטין"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Wesleyan University"
+    he: "אוניברסיטת וסליאן"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Jon Harris"
+    he: "ג'ון האריס"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Richard Lawrence"
+    he: "ריצ'רד לורנס"
+    variants: []
+    scope: [capital-allocators]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Harry Markowitz"
+    he: "הארי מרקוביץ"
+    variants: []
+    scope: [capital-allocators]
+    seen: [9]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Peter L. Bernstein"
+    he: "פיטר ברנשטיין"
+    variants: []
+    scope: [capital-allocators]
+    seen: [6]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Basil Qunibi"
+    he: "בזיל קוניבי"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Novus"
+    he: "נובוס"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Jordi Visser"
+    he: "ג'ורדי ויסר"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Clare Flynn Levy"
+    he: "קלייר פלין לוי"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Essentia Analytics"
+    he: "אסנציה"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Cameron Hight"
+    he: "קמרון הייט"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Alpha Theory"
+    he: "אלפא תאוריה"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Mark Baumgartner"
+    he: "מארק באומגרטנר"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Sandra Robertson"
+    he: "סנדרה רוברטסון"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Christopher Seifel"
+    he: "כריסטופר סייפל"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Morgan Housel"
+    he: "מורגן האוזל"
+    variants: []
+    scope: [capital-allocators]
+    seen: [10]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Jon Hirtle"
+    he: "ג'ון הירטל"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Steve Rattner"
+    he: "סטיב ראטנר"
+    variants: []
+    scope: [capital-allocators]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+  - en: "Burton Malkiel"
+    he: "מלכיאל"
+    variants: ["מלקיאל"]
+    seen: [137, 0]
+    status: approved
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026). אסף בחר \"מלכיאל\" (q3, pilot-12)"
+  - en: "A Random Walk (concept and title)"
+    he: "הילוך אקראי"
+    variants: ["הליכה אקראית"]
+    scope: [a-random-walk-down-wall-street]
+    seen: [4, 3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026). Body follows title_he for both the title and the concept (q3)."
+  - en: "Robert Shiller"
+    he: "שילר"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [35]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Eugene Fama"
+    he: "פאמה"
+    variants: ["פמה"]
+    scope: [a-random-walk-down-wall-street]
+    seen: [8, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Kenneth French"
+    he: "פרנץ'"
+    variants: ["פרנץ"]
+    scope: [a-random-walk-down-wall-street]
+    seen: [8, 16]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Amos Tversky"
+    he: "טברסקי"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [21]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Terrance Odean"
+    he: "אודין"
+    variants: ["אודיאן"]
+    scope: [a-random-walk-down-wall-street]
+    seen: [3, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Brad Barber"
+    he: "ברבר"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Roger Ibbotson"
+    he: "איבוטסון"
+    variants: ["איבטסון"]
+    scope: [a-random-walk-down-wall-street]
+    seen: [2, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "William Sharpe"
+    he: "שארפ"
+    variants: ["שרפ"]
+    scope: [a-random-walk-down-wall-street]
+    seen: [16, 1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "John Lintner"
+    he: "לינטנר"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Fischer Black"
+    he: "בלאק"
+    variants: ["בלק"]
+    scope: [a-random-walk-down-wall-street]
+    seen: [7, 11]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Oskar Morgenstern"
+    he: "מורגנשטרן"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Charles Mackay"
+    he: "מקאי"
+    variants: ["מקיי"]
+    scope: [a-random-walk-down-wall-street]
+    seen: [1, 30]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Peter Garber"
+    he: "גרבר"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Jack Dreyfus"
+    he: "דרייפוס"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [3]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Irving Fisher"
+    he: "פישר"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [131]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Solomon Asch"
+    he: "אש"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [16]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026). Always with the first name סולומון, since אש alone reads as 'fire'."
+  - en: "Charles Kindleberger"
+    he: "קינדלברגר"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [19]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Ray Dalio"
+    he: "דליו"
+    variants: ["דאליו"]
+    scope: [a-random-walk-down-wall-street]
+    seen: [65, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Bridgewater"
+    he: "ברידג'ווטר"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [11]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Jeremy Siegel"
+    he: "סיגל"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [53]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "John Bogle"
+    he: "בוגל"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [207]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Wealthfront"
+    he: "וולת'פרונט"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Sanford C. Bernstein"
+    he: "סנפורד ברנשטיין"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Morningstar"
+    he: "מורנינגסטאר"
+    variants: ["מורנינגסטר"]
+    scope: [a-random-walk-down-wall-street]
+    seen: [11, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "David Dodd"
+    he: "דוד"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [17]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026). Possible reading ambiguity with the Hebrew name דוד; first name always given in the body."
+  - en: "John Burr Williams"
+    he: "ויליאמס"
+    variants: ["וויליאמס"]
+    scope: [a-random-walk-down-wall-street]
+    seen: [34, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Nifty Fifty"
+    he: "ניפטי פיפטי"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "NASDAQ"
+    he: "נאסדק"
+    variants: ["נאסד\"ק"]
+    scope: [a-random-walk-down-wall-street]
+    seen: [3, 0]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "Nikkei"
+    he: "ניקיי"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "REIT"
+    he: "קרן ריט"
+    variants: ["ריט"]
+    scope: [a-random-walk-down-wall-street]
+    seen: [0, 7]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
 
 terms:
   - en: hedge fund
@@ -308,3 +1687,53 @@ terms:
     why: '"הפד" מותר אחרי שהשם המלא הוזכר פעם אחת באותו סיכום'
 
 # הכלל לגרש: הגרש בשמות לועזיים הוא ' (אפוסטרוף רגיל), לא ׳. ראו qa/tts-rules.md כלל 6.
+  # --- נוסף מהכתיבה מחדש של פיילוט 9–12 (12.12.2026). draft = לא נאכף עד אישור ---
+  - en: "miniLab"
+    he: "מיני לאב"
+    variants: []
+    scope: [bad-blood]
+    seen: [4]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של bad-blood (12.12.2026). two words, no hyphen"
+  - en: "smart beta"
+    he: "בטא חכמה"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "risk parity"
+    he: "שוויון סיכון"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "dollar-cost averaging"
+    he: "מיצוע עלות"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "disposition effect"
+    he: "אפקט הנטייה"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "firm-foundation theory"
+    he: "תאוריית היסוד האיתן"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [2]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "castle-in-the-air theory"
+    he: "תאוריית טירות באוויר"
+    variants: []
+    scope: [a-random-walk-down-wall-street]
+    seen: [1]
+    status: draft
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
