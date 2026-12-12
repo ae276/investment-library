@@ -1666,6 +1666,23 @@ people:
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
 
+  - en: "Chuck Akre"
+    he: "אייקר"
+    variants: ["אקרי"]
+    status: approved
+    why: "אסף אישר \"אייקר\" לפי ההגייה (q3, 100-to-1-in-the-stock-market, batch-01, 12.12.2026). מופיע ב-100-baggers וב-100-to-1-in-the-stock-market."
+  - en: "Thomas Phelps"
+    he: "פלפס"
+    variants: []
+    scope: [100-to-1-in-the-stock-market, 100-baggers]
+    status: draft
+    why: "הוצע בסבב batch-01 (12.12.2026)."
+  - en: "Christopher Mayer"
+    he: "מאייר"
+    variants: []
+    scope: [100-baggers, 100-to-1-in-the-stock-market]
+    status: draft
+    why: "הוצע בסבב batch-01 (12.12.2026). scope נדרש: בקובץ capital-allocators \"ג'ק מאייר\" הוא Jack Meyer."
 terms:
   - en: hedge fund
     he: קרן גידור
