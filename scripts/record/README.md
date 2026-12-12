@@ -10,7 +10,7 @@
 
 ה-workflow ‏`Record a book (Gemini TTS)` מריץ את ההקלטה ב-GitHub Actions ומצרף את קובצי ה-MP3 לריצה.
 
-1. פעם אחת: שומרים את מפתח ה-API כ-secret בשם `GEMINI_API_KEY` (בריפו: Settings ‹ Secrets and variables ‹ Actions ‹ New repository secret).
+1. פעם אחת: שומרים את מפתח ה-API כ-secret בשם `GEMINI_API_KEY_FOR_RECORDER` (בריפו: Settings ‹ Secrets and variables ‹ Actions ‹ New repository secret).
 2. בלשונית Actions בוחרים את ה-workflow, לוחצים Run workflow ובוחרים `take`:
    - `trial`: הגרסה הרגילה וגרסת "לאוזן" של קטע הפתיחה, ואחריהן המקטע הראשון בחמישה קולות (14 בקשות).
    - `source` / `ear` / `audition`: כל חלק בנפרד.

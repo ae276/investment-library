@@ -18,7 +18,7 @@ EAR="narration/$SLUG.ear-opening.md"
 LOG="$(mktemp)"
 
 if [ -z "${GEMINI_API_KEY:-}" ] && [[ "${RECORD_ARGS:-}" != *--mock* ]]; then
-  echo "::error title=Missing API key::Add a repository secret named GEMINI_API_KEY (Settings > Secrets and variables > Actions)."
+  echo "::error title=Missing API key::Add a repository secret named GEMINI_API_KEY_FOR_RECORDER (Settings > Secrets and variables > Actions > Secrets)."
   exit 1
 fi
 if [ ! -f "content/books/$SLUG.md" ]; then

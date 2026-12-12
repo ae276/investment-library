@@ -1,7 +1,7 @@
 name: Record a book (Gemini TTS)
 
 # Started by hand from the Actions tab. Records with scripts/record/record.py and
-# attaches the MP3 files to the run. Needs the repository secret GEMINI_API_KEY.
+# attaches the MP3 files to the run. Needs the repository secret GEMINI_API_KEY_FOR_RECORDER.
 on:
   workflow_dispatch:
     inputs:
@@ -48,7 +48,8 @@ jobs:
           restore-keys: recordings-${{ inputs.slug }}-
       - name: Record
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # The repository secret is named GEMINI_API_KEY_FOR_RECORDER; GEMINI_API_KEY also works.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_FOR_RECORDER || secrets.GEMINI_API_KEY }}
           SLUG: ${{ inputs.slug }}
           TAKE: ${{ inputs.take }}
           VOICE: ${{ inputs.voice }}
