@@ -12,7 +12,7 @@ on:
       take:
         description: 'What to record. full-ear = the whole book from narration/<slug>.ear.md; trial = regular + ear version of the opening'
         type: choice
-        options: [full-ear, trial, source, ear, audition, full]
+        options: [full-ear, trial, source, ear, audition, full, backup-pull, backup-delete-r2]
         default: full-ear
       voice:
         description: Voice name (Iapetus was chosen on 12.12.2026)
@@ -29,7 +29,7 @@ on:
         default: false
 
 permissions:
-  contents: read
+  contents: write   # backup-pull pushes old recordings to the branch audio-backup-transfer
 
 concurrency:
   group: record-${{ inputs.slug }}
@@ -54,6 +54,7 @@ jobs:
           key: recordings-${{ inputs.slug }}-${{ github.run_id }}
           restore-keys: recordings-${{ inputs.slug }}-
       - name: Record
+        if: ${{ !startsWith(inputs.take, 'backup-') }}
         timeout-minutes: 60
         env:
           # The repository secret is named GEMINI_API_KEY_FOR_RECORDER; GEMINI_API_KEY also works.
@@ -74,6 +75,17 @@ jobs:
           SLUG: ${{ inputs.slug }}
           TAKE: ${{ inputs.take }}
         run: bash scripts/record/publish.sh
+      # Old recordings off R2: backup-pull copies audio-backup/* to the branch audio-backup-transfer
+      # (from there to Google Drive); backup-delete-r2 then deletes from R2 those with a same-size copy.
+      - name: Move old recordings off R2
+        if: startsWith(inputs.take, 'backup-')
+        env:
+          MODE: ${{ inputs.take == 'backup-pull' && 'pull' || 'delete-r2' }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash scripts/record/backup-transfer.sh
       # Saved even when the recording failed or timed out, so the next run does not pay for those chunks again
       - if: always()
         uses: actions/cache/save@v4

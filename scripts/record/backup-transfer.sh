@@ -3,6 +3,7 @@
 # to Google Drive ("ספריית ההשקעות - גיבוי הקלטות") and the branch is deleted.
 #   MODE=pull        copy every R2 object under audio-backup/ to the branch (R2 is not changed)
 #   MODE=delete-r2   delete from R2 the audio-backup/ objects whose copy is on the branch with the same size
+# Run as the take backup-pull / backup-delete-r2 of .github/workflows/record.yml.
 # Needs R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET; push access for GITHUB_TOKEN.
 set -Eeuo pipefail
 MODE="${MODE:?pull or delete-r2}"
