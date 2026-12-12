@@ -1,0 +1,19 @@
+{
+  "book": "1929-andrew-ross-sorkin",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו 36 טענות בטקסט המוקרא: 35 אומתו, אחת סותרת את המקור (minor), אין טענות שלא ניתנות לאימות, ולא נשארו טענות לא בדוקות. שנת ההוצאה, המו\"ל וכותרת המשנה אומתו בעמוד של פינגווין רנדום האוס: Viking, 14 באוקטובר 2025, 1929: Inside the Greatest Crash in Wall Street History–and How It Shattered a Nation. גם התפקידים אומתו: מיטשל בנשונל סיטי בנק, למונט בבית מורגן, ויטני ויו אס סטיל והרשעתו במעילה, ויגין, גלאס ופקורה, וכך גם עמדות המבקרים: ונדר וייר, רויו, ז'נייה, דורן וקירקוס. הממצא היחיד: לאקרס בספקטייטור מיוחסת המילה 'לחץ', שאינה מופיעה בביקורת שלו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "גם אקרס בספקטייטור רואה בו סיפור על תאווה לרווח, לחץ וייאוש" },
+      "problem": "אקרס מתאר את הספר כסיפור אנושי על תאווה לרווח ועל ייאוש (greed and desperation). המילה 'לחץ' לא מופיעה בביקורת שלו, ולכן היא מיוחסת לו בטעות. המשמעות הכללית לא משתנה.",
+      "evidence": { "url": "https://spectator.com/article/the-wall-street-crash-never-ceases-to-fascinate/", "excerpt": "Sorkin has brought to life a very human tale of greed and desperation" },
+      "proposal": { "old": "סיפור על תאווה לרווח, לחץ וייאוש", "new": "סיפור אנושי על תאווה לרווח ועל ייאוש" },
+      "confidence": 0.85
+    }
+  ]
+}

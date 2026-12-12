@@ -1,0 +1,9 @@
+{
+  "book": "21st-century-monetary-policy",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 3, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל 21 השינויים תואמים בדיוק ל-21 ההכרעות עם change: החלתי אותן מחדש על before.md וקיבלתי קובץ זהה לקובץ הנוכחי. ה-front matter לא השתנה, ו-lint נשאר ריק. הייחוסים החדשים לרייכלין (חפיפה בין מדיניות מוניטרית לרגולציה, היתרות בשפע וכסף דיגיטלי, השלכות חלוקתיות ועצמאות, הסכמה על חשיבות העצמאות), למלוני ולרן אומתו מול המקורות. גם ארתור ברנס ושלוש תוכניות ההקלה הכמותית נבדקו, וכך גם המעברים הסיבתיים. structure נשאר 3 בגלל structure-01, ממצא major שהועבר לאסף כ-q2. ציוני fidelity ו-coverage כוללים את הממצאים מסוג minor שהועברו לאסף (fidelity-06, שהוא q1, ו-coverage-03) או שנדחו. אין ממצא critical פתוח."
+}

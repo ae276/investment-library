@@ -1,0 +1,74 @@
+{
+  "book": "100-to-1-in-the-stock-market",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של פלפס: הון גדול נבנה מקנייה נכונה והחזקה ממושכת ('buying right and holding on'), כלומר זיהוי עסקים שמשקיעים מחדש רווחים בתשואה גבוהה לאורך עשרות שנים, בלי שהחזקה תתקן קנייה שגויה. הסיכום מציג את התזה נאמנה ובאיזון, כולל ההסתייגות של פלפס עצמו וארבע דרכי הצמיחה, וההבחנה בין דברי המחבר להמחשות של הסוקר עקבית. הבעיה העיקרית: ייחוס לשני סוקרים (אלמיידה וראנדל) שלא נמצא להם שום מקור, ופרק המקורות ריק. בממד הסיכון אין ממצאים: לא מוזכר אף נייר ערך, אין הבטחת תשואה, אין ציטוט ארוך ואין טענה פוגענית על אדם חי.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "הסקירות החיוביות, ובהן זו של אדריאנו אלמיידה וזו של בן ראנדל" },
+      "problem": "הסיכום מייחס סקירות לשני אנשים בשמם, אדריאנו אלמיידה ובן ראנדל. לאלמיידה הוא מייחס גם טענה עניינית: שפלפס מודה שלא תמיד פעל לפי מה שלמד. חיפושים ממוקדים לא העלו אף סקירה של אחד מהם על הספר, ופרק המקורות לא מפנה לשום מקור. לכן אי אפשר לדעת אם הדברים נאמרו, ומה בדיוק נאמר. הסקירות שכן אותרו (ValueWalk, ‏TIP556, ‏Aleph Blog) לא מזכירות שפלפס מודה בכך. אם לאסף יש קישורים לשתי הסקירות, אפשר להשאיר את השמות ולהוסיף את הקישורים לפרק המקורות. אחרת צריך להסיר את השמות ואת הטענה על ההודאה.",
+      "evidence": { "url": "https://www.valuewalk.com/100-to-1-in-the-stock-market-book-review/", "excerpt": "Not mentioned on the page: ... Phelps admitting he didn't follow his own advice (WebFetch summary of the review; searches for Almeida/Randall reviews returned nothing)" },
+      "proposal": {
+        "old": "הסקירות החיוביות, ובהן זו של אדריאנו אלמיידה וזו של בן ראנדל, מדגישות בעיקר את השילוב בין בחירה איכותית לבין משמעת החזקה. אלמיידה גם מזכיר שפלפס מודה שלא תמיד פעל בעצמו לפי מה שלמד. זו נקודה מועילה במיוחד. הבנת עיקרון אינה שווה ליכולת ליישם אותו תחת לחץ. אין צורך לראות בכך סתירה שמבטלת את הספר, אך גם אין להתעלם ממנה.",
+        "new": "סקירות חיוביות של הספר מדגישות בעיקר את השילוב בין בחירה איכותית לבין משמעת החזקה. כהערה של הסוקר, הבנת עיקרון אינה שווה ליכולת ליישם אותו תחת לחץ."
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "עם זאת, התיאור של הספר כהמלצה פשוטה לא למכור לעולם מחמיץ את ההסתייגויות המפורשות של פלפס" },
+      "problem": "המשפט הוא תשובה של הסוקר למרקל, אבל בלי סימון מפורש הוא נשמע כאילו מרקל לא שם לב להסתייגויות. בפועל מרקל התייחס אליהן. מגיב בדף הביקורת ציטט את ההסתייגות של פלפס, ומרקל השיב שהכותרת והרטוריקה של הספר סותרות אותה. בנוסף, לטענת מרקל הספר עצמו מציג את הדרך כקלה ('portraying it as easy'). זו ביקורת על הספר, לא רק על הקוראים. מומלץ לסמן שזו עמדת הסוקר.",
+      "evidence": { "url": "https://alephblog.com/?p=8474", "excerpt": "a way to make a lot of money that is hard to do, but portraying it as easy" },
+      "proposal": {
+        "old": "עם זאת, התיאור של הספר כהמלצה פשוטה לא למכור לעולם מחמיץ",
+        "new": "עם זאת, ובהערכה של הסוקר, התיאור של הספר כהמלצה פשוטה לא למכור לעולם מחמיץ"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "איכות הרווחים מקבלת בספר פרק משלה" },
+      "problem": "הסיכום מסומן provenance: unverified, והמשפט קובע עובדה על מבנה הספר (פרק נפרד) שלא נמצאה לה תמיכה במקורות. המקורות מאשרים שהנושא עצמו מופיע בספר: אזהרה מפני חשבונאות מתעתעת ומפני שימוש עיוור במכפיל. הם לא מאשרים שיש לו פרק משלו. מוצע לרכך.",
+      "evidence": { "url": "https://podscripts.co/podcasts/we-study-billionaires-the-investors-podcast-network/tip556-100-to-1-in-the-stock-market-by-thomas-phelps", "excerpt": "the best safeguard against slate of hand bookkeeping is to have nothing to do with it" },
+      "proposal": {
+        "old": "איכות הרווחים מקבלת בספר פרק משלה.",
+        "new": "איכות הרווחים היא נושא שהספר חוזר אליו."
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "העץ שאינו צומח לשמים הוא דימוי נוסף בספר" },
+      "problem": "המשפט מייחס לספר דימוי מסוים: עץ שאינו צומח עד השמים. לא נמצא מקור שמראה שפלפס השתמש בדימוי הזה. במקורות מופיע ניסוח קרוב, 'חוק נגד צמיחה בלתי מוגבלת'. הראיה חלשה כי היא מגיעה מאתר רשימות קריאה, ולכן מוצע רק לרכך את הייחוס ולא להחליף אותו בטענה חדשה.",
+      "evidence": { "url": "https://novelinvestor.com/notes/100-to-1-in-the-stock-market-by-thomas-phelps/", "excerpt": "In human relations, as in nature there seems to be a law against limitless growth." },
+      "proposal": {
+        "old": "העץ שאינו צומח לשמים הוא דימוי נוסף בספר.",
+        "new": "פלפס מזהיר גם מפני ההנחה שצמיחה יכולה להימשך בלי גבול."
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "לכן לא נוספה רשימת מקורות משוערת" },
+      "problem": "פרק המקורות ריק ומודיע שאין רשימת מקורות. ובכל זאת הגוף מייחס דברים למחבר ('פלפס עצמו כותב') ולחמישה אנשים בשמם, כך שהקורא לא יכול לבדוק אף ייחוס. חלק מהייחוסים אומתו בסבב הזה, ואפשר להוסיף את המקורות שלהם בלי לנחש: ביקורת מרקל (Aleph Blog, ‏2015); נאום אקרי מאפריל 2011 (תמליל ב-Hedge Fund Alpha); דף הספר אצל המו״ל Echo Point Books; פרק TIP556 של The Investor's Podcast. שם מופיעים ארבע הקטגוריות, 'buying right and holding on' והאזהרה שהחזקה מזיקה אם הקנייה לא נכונה. שינוי בפרק המקורות הוא החלטה של אסף. (המיקום מסומן בפסקה האחרונה של הקובץ, כי פרק המקורות נמצא אחרי הטקסט המוקרא.)",
+      "evidence": { "url": "https://hedgefundalpha.com/conferences/chuck-akre-an-investors-odyssey-the-search-for-outstanding-investments/", "excerpt": "really helped me focus on the issue of compounding capital" },
+      "proposal": {
+        "old": "לכן לא נוספה רשימת מקורות משוערת",
+        "new": "להחליף את ההודעה ברשימת קישורים מאומתים: https://alephblog.com/?p=8474 ; https://hedgefundalpha.com/conferences/chuck-akre-an-investors-odyssey-the-search-for-outstanding-investments/ ; https://echopointbooks.com/business-finance/100-to-1-in-the-stock-market-a-distinguished-security-analyst-tells-how-to-make-more-of-your-investment-opportunities ; https://www.theinvestorspodcast.com/episodes/100-to-1-in-the-stock-market-by-thomas-phelps/ (החלטה של אסף)"
+      },
+      "confidence": 0.8
+    }
+  ]
+}
