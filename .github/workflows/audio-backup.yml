@@ -1,0 +1,28 @@
+name: Move old recordings off R2
+
+# pull: copy R2 audio-backup/* to the branch audio-backup-transfer (for Google Drive).
+# delete-r2: after the files are in Google Drive, delete them from R2 (only those with a same-size copy on the branch).
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [pull, delete-r2]
+        default: pull
+
+permissions:
+  contents: write
+
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          MODE: ${{ inputs.mode }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash scripts/record/backup-transfer.sh

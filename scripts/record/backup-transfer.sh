@@ -1,0 +1,55 @@
+#!/usr/bin/env bash
+# Move old recordings out of R2 to the branch audio-backup-transfer, from where they are copied
+# to Google Drive ("ספריית ההשקעות - גיבוי הקלטות") and the branch is deleted.
+#   MODE=pull        copy every R2 object under audio-backup/ to the branch (R2 is not changed)
+#   MODE=delete-r2   delete from R2 the audio-backup/ objects whose copy is on the branch with the same size
+# Needs R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET; push access for GITHUB_TOKEN.
+set -Eeuo pipefail
+MODE="${MODE:?pull or delete-r2}"
+BRANCH=audio-backup-transfer
+WT=/tmp/backup-transfer
+
+command -v aws >/dev/null || pip install -q awscli
+export AWS_ACCESS_KEY_ID="$R2_ACCESS_KEY_ID" AWS_SECRET_ACCESS_KEY="$R2_SECRET_ACCESS_KEY" AWS_DEFAULT_REGION=auto
+export AWS_REQUEST_CHECKSUM_CALCULATION=when_required AWS_RESPONSE_CHECKSUM_VALIDATION=when_required
+R2=(aws s3api --endpoint-url "https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com" --output json)
+
+git config --global user.name "github-actions[bot]"
+git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+if git fetch -q --depth=1 origin "$BRANCH:refs/remotes/origin/$BRANCH" 2>/dev/null; then
+  git worktree add -q -B "$BRANCH" "$WT" "origin/$BRANCH"
+else
+  git worktree add -q --orphan -b "$BRANCH" "$WT"
+fi
+mkdir -p "$WT/backup"
+
+KEYS="$("${R2[@]}" list-objects-v2 --bucket "$R2_BUCKET" --prefix audio-backup/ --query 'Contents[].[Key,Size]' --output text 2>/dev/null | grep -v '^None' || true)"
+echo "R2 audio-backup/:"; echo "${KEYS:-  (empty)}"
+
+if [ "$MODE" = pull ]; then
+  n=0
+  while read -r key size; do
+    [ -n "$key" ] || continue
+    out="$WT/backup/$(basename "$key")"
+    "${R2[@]}" get-object --bucket "$R2_BUCKET" --key "$key" "$out" >/dev/null
+    [ "$(stat -c %s "$out")" = "$size" ] || { echo "::error::size mismatch for $key"; exit 1; }
+    n=$((n+1))
+  done <<< "$KEYS"
+  ( cd "$WT" && ls -l backup > backup/MANIFEST.txt && git add backup && \
+    { git diff --cached --quiet || git commit -qm "Old recordings from R2 audio-backup/ ($n files)"; } && \
+    git push -q origin "$BRANCH" )
+  echo "pulled $n file(s) to branch $BRANCH"
+elif [ "$MODE" = delete-r2 ]; then
+  n=0
+  while read -r key size; do
+    [ -n "$key" ] || continue
+    f="$WT/backup/$(basename "$key")"
+    if [ -f "$f" ] && [ "$(stat -c %s "$f")" = "$size" ]; then
+      "${R2[@]}" delete-object --bucket "$R2_BUCKET" --key "$key" >/dev/null
+      echo "deleted from R2: $key"; n=$((n+1))
+    else
+      echo "kept on R2 (no matching copy on the branch): $key"
+    fi
+  done <<< "$KEYS"
+  echo "deleted $n object(s) from R2"
+fi
