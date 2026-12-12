@@ -1,0 +1,373 @@
+{
+  "book": "a-random-walk-down-wall-street",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "gates": {},
+  "summary": "עברית שוטפת ברובה ונעימה להקראה, אבל יש כמה מילים שגויות או משובשות שמשנות משמעות או מבלבלות מאזין (בוטנים, מארץ, מתבעלת, הבוקרים, עגמומית הפסד, משוחדים). יש גם תעתיק לא עקבי של שם המחבר בין author_he (ברטון מלקיאל) לגוף הטקסט (בורטון מלכיאל) ואי-עקביות בשם הספר בעברית. נמצאו ממצאים נוספים מעבר ל-40 (למשל p35 'כשההכנסה עתידית עוד לפניכם', p3 'בעשרות השנים הקודמות', p16 'אם מחר יום שלישי', p23 'בעצמך' בגוף יחיד), והם לא נכללו. לידיעת סוקרים אחרים: p47 ציטוט מיוחס לכהנמן על הספר, ו-p7 מול p50 סתירה פנימית ('לא קשה להרוויח' מול 'קשה להרוויח').",
+  "glossary_candidates": [
+    { "en": "Burton Malkiel", "he": "מלכיאל", "variants": ["מלקיאל", "ברטון", "בורטון"], "note": "בגוף הטקסט 'מלכיאל' ו'בורטון' (עשרות הופעות). ב-author_he: 'ברטון מלקיאל'. מומלץ ליישר את author_he ל'בורטון מלכיאל'" },
+    { "en": "loss aversion", "he": "סלידה מהפסד", "variants": ["עגמומית הפסד", "עגמומית ההפסד"] },
+    { "en": "disposition effect", "he": "אפקט הנטייה", "variants": ["אפקט ההתנהלות"] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "בשנים עשר מהדורות" },
+      "problem": "אי התאמה במין: 'מהדורות' נקבה, ולכן 'שתים עשרה'",
+      "proposal": { "old": "בשנים עשר מהדורות", "new": "בשתים עשרה מהדורות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "שוק ההון: הליכה אקראית בוול סטריט, מאת" },
+      "problem": "שם הספר בעברית לא עקבי: title_he הוא 'הילוך אקראי בוול סטריט', ובגוף הטקסט (פסקאות 1, 48, 50) 'הליכה אקראית בוול סטריט'. יש לבדוק מהו השם שיצא לאור בעברית ולאחד. המושג 'הליכה אקראית' כמושג כללי יכול להישאר. הצעה להלן לפי title_he, בכפוף לבדיקה; אותו תיקון בפסקאות 48 ו-50",
+      "proposal": { "old": "שוק ההון: הליכה אקראית בוול סטריט, מאת", "new": "שוק ההון: הילוך אקראי בוול סטריט, מאת" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "טירות שלמות של חלומות עשירות" },
+      "problem": "'עשירות' לא מתאים ל'חלומות' (זכר) והביטוי מעורפל",
+      "proposal": { "old": "טירות שלמות של חלומות עשירות", "new": "טירות שלמות של חלומות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "מתכנס כל הדרמה" },
+      "problem": "אי התאמה במין: 'דרמה' נקבה",
+      "proposal": { "old": "מתכנס כל הדרמה", "new": "מתכנסת כל הדרמה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 5, "quote": "בעלי פסים ובוטנים יוצאי דופן" },
+      "problem": "'בוטנים' (cacahuetes) אינו תיאור סביר לצבעונים; כנראה מילה משובשת במקום 'כתמים'. לא ניתן לאמת בלי עותק הספר, יש לבדוק מול המקור",
+      "proposal": { "old": "בעלי פסים ובוטנים יוצאי דופן", "new": "בעלי פסים וכתמים יוצאי דופן" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "וזה דליק עוד קונים" },
+      "problem": "'דליק' סלנג/שיבוש של 'דלק'; לא משלב כתוב ולא ברור בהקראה",
+      "proposal": { "old": "וזה דליק עוד קונים", "new": "וזה משך עוד קונים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "אפשרה תשלומים בתשלומים: הורדת דמי הרשמה קטנים ואת השאר בשיעורין" },
+      "problem": "ניסוח מגושם ('תשלומים בתשלומים') ו'הורדת' אינו מתאים כאן; הכוונה כנראה לתשלום קטן מראש והשאר בהמשך",
+      "proposal": { "old": "אפשרה תשלומים בתשלומים: הורדת דמי הרשמה קטנים ואת השאר בשיעורין", "new": "אפשרה לשלם בשיעורין: דמי הרשמה קטנים מראש ואת השאר בהמשך" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 6, "quote": "אנשים רציונליים לחלוטין שנהיים קוסמים" },
+      "problem": "'נהיים קוסמים' לא מובן בקריאה ראשונה ('קוסמים' = magicians). ייתכן שהכוונה 'נסחפים' או 'הופכים לספקולנטים'. אין הצעת החלפה בטוחה בלי המקור, ולכן style בלבד",
+      "proposal": { "old": "שנהיים קוסמים", "new": "שנסחפים לטירוף" },
+      "confidence": 0.4
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "תעלות הים הדרומיות באמת היו הזדמנות כלכלית" },
+      "problem": "'תעלות הים הדרומיות' שגוי ולא עקבי עם 'חברת ים הדרום' בפסקה 6. אותו שיבוש בפסקה 10 ('ותעלות ים הדרום'). לעובדות: qa-facts",
+      "proposal": { "old": "תעלות הים הדרומיות באמת היו הזדמנות כלכלית", "new": "הסחר של ים הדרום באמת היה הזדמנות כלכלית" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "הפיתוי המדובב לזרוק" },
+      "problem": "'המדובב' מילה לא תקינה בהקשר; מיותרת",
+      "proposal": { "old": "הפיתוי המדובב לזרוק", "new": "הפיתוי לזרוק" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 10, "quote": "מארץ של אלף תשע מאות תשעים וחמש עד מרץ אלפיים" },
+      "problem": "'מארץ של' משובש ומטעה בהקראה (נקרא 'מארץ'); הכוונה לטווח שנים. הגרסה הנוכחית גם סותרת 'עד מרץ' בהמשך",
+      "proposal": { "old": "מארץ של אלף תשע מאות תשעים וחמש עד מרץ אלפיים", "new": "משנת אלף תשע מאות תשעים וחמש ועד מרץ אלפיים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "איבד כמונת שמונים אחוז מערכו" },
+      "problem": "'כמונת' אינה מילה בעברית; כנראה 'כמעט'",
+      "proposal": { "old": "איבד כמונת שמונים אחוז מערכו", "new": "איבד כמעט שמונים אחוז מערכו" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "כינו בפנים את אותן מניות" },
+      "problem": "'כינו בפנים' לא טבעי בעברית; הכוונה 'בינם לבין עצמם'",
+      "proposal": { "old": "כינו בפנים את אותן מניות", "new": "כינו בינם לבין עצמם את אותן מניות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "דיי טריידרים עזבו" },
+      "problem": "מילה זרה ('דיי טריידרים', גם באיות שגוי) שיש לה מקבילה עברית מקובלת",
+      "proposal": { "old": "דיי טריידרים עזבו", "new": "סוחרי יום עזבו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 11, "quote": "הפכה למתבעלת" },
+      "problem": "'מתבעלת' אינה מילה בעברית; המשפט לא מובן. ההקשר (הסיפור על עושר בן לילה) מצביע על 'מתלהבת', אך יש לבדוק מול המקור",
+      "proposal": { "old": "הפכה למתבעלת", "new": "הפכה למתלהבת" },
+      "confidence": 0.4
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 11, "quote": "ואנליסטים היו משוחדים בניגוד עניינים" },
+      "problem": "'משוחדים' = קיבלו שוחד, טענה חמורה בהרבה מ'ניגוד עניינים'. נראה שהכוונה 'נתונים בניגוד עניינים'. לבדיקת qa-fidelity-risk",
+      "proposal": { "old": "ואנליסטים היו משוחדים בניגוד עניינים", "new": "ואנליסטים היו נתונים בניגוד עניינים" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "ובאתו כמעט כל המערכת הפיננסית" },
+      "problem": "'באתו' שיבוש; הכוונה 'ואיתו'",
+      "proposal": { "old": "ובאתו כמעט כל המערכת הפיננסית", "new": "ואיתו כמעט כל המערכת הפיננסית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "נותן תשובה חד משמעית לתשובה שהמוח רוצה לשמוע" },
+      "problem": "ניסוח מגושם: 'תשובה ... לתשובה'",
+      "proposal": { "old": "נותן תשובה חד משמעית לתשובה שהמוח רוצה לשמוע", "new": "נותן את התשובה החד משמעית שהמוח רוצה לשמוע" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "המסחר והמיסים ההווה נשארת" },
+      "problem": "'ההווה' מיותר ומשבש את המשפט; בנוסף 'מיסים' מול 'מסים' באותה פסקה (ובשאר הטקסט 'מסים')",
+      "proposal": { "old": "אחרי עמלות המסחר והמיסים ההווה נשארת", "new": "אחרי עמלות המסחר והמסים נשארת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "הוא אנתמה לעולם האקדמי" },
+      "problem": "'אנתמה' מילה גבוהה וזרה, קשה להקראה ולהבנה בשמיעה ראשונה",
+      "proposal": { "old": "הוא אנתמה לעולם האקדמי", "new": "הוא מוקצה בעולם האקדמי" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "אבל לא לכם צריכות להיות אשליות" },
+      "problem": "ניסוח לא טבעי ומגושם",
+      "proposal": { "old": "אבל לא לכם צריכות להיות אשליות", "new": "אבל אל לכם לטפח אשליות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 18, "quote": "האנליסטים לא היו גרועים יותר ממודלים פשוטים" },
+      "problem": "ההקשר (טעויות עצומות ועקביות) מרמז על 'לא היו טובים יותר'. כפי שכתוב, המשפט נקרא כאילו האנליסטים היו טובים ממודלים פשוטים. שינוי עלול לשנות טענה, ולכן style; להעביר ל-qa-fidelity-risk ו-qa-facts",
+      "proposal": { "old": "האנליסטים לא היו גרועים יותר ממודלים פשוטים", "new": "האנליסטים לא היו טובים יותר ממודלים פשוטים" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "מודל תמחור הנכסים ההון" },
+      "problem": "סמיכות שגויה; השם המקובל 'מודל תמחור נכסי ההון'",
+      "proposal": { "old": "מודל תמחור הנכסים ההון", "new": "מודל תמחור נכסי ההון" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 24, "quote": "ועגמומית הפסד" },
+      "problem": "'עגמומית' אינו המונח המקובל ל-loss aversion (סלידה מהפסד); חוזר בפסקה 28 פעמיים. מאזין לא יבין. מומלץ להוסיף למילון",
+      "proposal": { "old": "ועגמומית הפסד", "new": "וסלידה מהפסד" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 25, "quote": "מחקרי הבוקרים טרנס אודין" },
+      "problem": "'הבוקרים' (cowboys) שגוי; הכוונה לחוקרים/פרופסורים",
+      "proposal": { "old": "מחקרי הבוקרים טרנס אודין", "new": "מחקריהם של החוקרים טרנס אודין" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "ומהצחוק של עצמו לאחור" },
+      "problem": "ניסוח מגושם, לא ברור",
+      "proposal": { "old": "ומהצחוק של עצמו לאחור", "new": "ומהצחוק על עצמו בדיעבד" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-27",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "ההטיה הרביעית היא עגמומית ההפסד" },
+      "problem": "אותו מונח כמו language-24",
+      "proposal": { "old": "ההטיה הרביעית היא עגמומית ההפסד", "new": "ההטיה הרביעית היא הסלידה מהפסד" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-28",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "מי שמבין את עגמומית ההפסד" },
+      "problem": "אותו מונח כמו language-24",
+      "proposal": { "old": "מי שמבין את עגמומית ההפסד", "new": "מי שמבין את הסלידה מהפסד" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-29",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "אפקט ההתנהלות" },
+      "problem": "תרגום לא מקובל ל-disposition effect; 'אפקט הנטייה' מקובל יותר. ודאות נמוכה, כדאי לבדוק",
+      "proposal": { "old": "אפקט ההתנהלות", "new": "אפקט הנטייה" },
+      "confidence": 0.45
+    },
+    {
+      "id": "language-30",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "שמונעת ממנה לקבל החלטות" },
+      "problem": "ההפניה 'ממנה' מעורפלת: הכוונה שהמערכת מונעת מהסלידה מהפסד להכתיב את החלטותיו של המשקיע",
+      "proposal": { "old": "שמונעת ממנה לקבל החלטות", "new": "שמונעת ממנה להכתיב את החלטותיו" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-31",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "התיק מתונה מעט" },
+      "problem": "אי התאמה במין: 'תיק' זכר",
+      "proposal": { "old": "התיק מתונה מעט", "new": "התיק מתון מעט" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-32",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "שקלו לפרוס בהדרגה" },
+      "problem": "'לפרוס' במקום 'לפרוש'",
+      "proposal": { "old": "שקלו לפרוס בהדרגה", "new": "שקלו לפרוש בהדרגה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-33",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "הדביקו בחברות" },
+      "problem": "'הדביקו ב' אינו שימוש תקין בעברית (תרגום מילולי של stick with)",
+      "proposal": { "old": "הדביקו בחברות", "new": "היצמדו לחברות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-34",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "מלכיאל סקפטי" },
+      "problem": "מילה זרה שיש לה מקבילה עברית מקובלת",
+      "proposal": { "old": "מלכיאל סקפטי", "new": "מלכיאל ספקן" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-35",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "מה שהתאפיין כקרנות בטא חכמה" },
+      "problem": "'התאפיין כ' אינו שימוש נכון; הכוונה 'מה שמכונה'",
+      "proposal": { "old": "מה שהתאפיין כקרנות בטא חכמה", "new": "מה שמכונה קרנות בטא חכמה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-36",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "שעימתה התחלנו" },
+      "problem": "ניסוח משובש; הכוונה 'שבה התחלנו'",
+      "proposal": { "old": "שעימתה התחלנו", "new": "שבה התחלנו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-37",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "וזו הרעיון היחיד שמקבלים עליו פיצוי" },
+      "problem": "אי התאמה במין, ובנוסף 'רעיון שמקבלים עליו פיצוי' לא הגיוני. בפסקה 22 נאמר 'הסיכון היחיד שמקבלים עליו פיצוי'",
+      "proposal": { "old": "וזו הרעיון היחיד שמקבלים עליו פיצוי", "new": "וזה הסיכון היחיד שמקבלים עליו פיצוי" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-38",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "עמלות מופרכות" },
+      "problem": "'מופרכות' (absurd) במקום 'מופרזות'",
+      "proposal": { "old": "עמלות מופרכות", "new": "עמלות מופרזות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-39",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 7, "quote": "לא קשה להרוויח כסף בשוק" },
+      "problem": "סתירה פנימית עם פסקה 50 ('קשה להרוויח כסף בשוק, אבל הרבה יותר קשה להימנע מהפיתויים'). שניהם מיוחסים לאותה מסקנה של מלכיאל. תיקון נוגע לתוכן; להעביר לעורך הראשי ול-qa-fidelity-risk",
+      "confidence": 0.7
+    },
+    {
+      "id": "language-40",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "בין יכולת לסיכון ונטייה לסיכון" },
+      "problem": "ניסוח לא ברור בהקראה ('יכולת לסיכון'); הכוונה ליכולת לשאת סיכון ולנטייה לקחת סיכון",
+      "proposal": { "old": "בין יכולת לסיכון ונטייה לסיכון", "new": "בין יכולת לשאת סיכון לבין נטייה לשאת סיכון" },
+      "confidence": 0.6
+    }
+  ]
+}

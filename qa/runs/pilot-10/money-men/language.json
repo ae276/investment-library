@@ -1,0 +1,187 @@
+{
+  "book": "money-men",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית תקינה, משלב אחיד וכתוב היטב להקראה. אין שגיאה שמשנה משמעות. הבעיות: אי התאמה במין במקום אחד, תעתיק לא עקבי של שם המחבר (מקרום בגוף הטקסט מול מקראם בשם המחבר באתר) ושל שם הספר (מאני מן מול אנשי הכסף), ומשפטים מגושמים בודדים. אין שמות מהמילון המאושר בספר זה.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "מורכבות כשלעצמה אינו הוכחה לעבירה" },
+      "problem": "אי התאמה במין: 'מורכבות' בנקבה, 'אינו' בזכר",
+      "proposal": { "old": "מורכבות כשלעצמה אינו הוכחה", "new": "מורכבות כשלעצמה אינה הוכחה" },
+      "confidence": 0.98
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "ספרו של דן מקרום משנת" },
+      "problem": "שם המחבר כתוב 'מקרום' בגוף הסיכום ובתקציר ו'מקראם' ב-author_he. 'מקרום' עלול להיקרא 'מַקְרוֹם'. הנהגה היא 'מַקְרָם', ולכן 'מקראם' מתאים יותר, והוא גם שם המחבר באתר. מומלץ להוסיף למילון. יש לעדכן גם את ה-blurb (שדה front matter).",
+      "proposal": { "old": "ספרו של דן מקרום משנת", "new": "ספרו של דן מקראם משנת" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "מקרום היה עיתונאי בפייננשל טיימס" },
+      "problem": "אותו שם מחבר, מופע שני באותה פסקה (ראו language-02)",
+      "proposal": { "old": "מקרום היה עיתונאי", "new": "מקראם היה עיתונאי" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "זהו המעסיק של מקרום" },
+      "problem": "אותו שם מחבר, מופע שלישי (ראו language-02)",
+      "proposal": { "old": "המעסיק של מקרום", "new": "המעסיק של מקראם" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "מאני מן, ספרו של דן מקרום" },
+      "problem": "שם הספר בגוף הסיכום הוא 'מאני מן' (שלוש פעמים: פסקאות 1, 36, 39), ואילו title_he באתר הוא 'אנשי הכסף'. יש לבחור צורה אחת. לא ידוע לי תרגום עברי שיצא לאור, ולכן ההכרעה לאסף. ההצעה נשענת על title_he הקיים.",
+      "proposal": { "old": "מאני מן, ספרו של", "new": "אנשי הכסף, ספרו של" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "אפשר לקרוא את מאני מן גם כסיפור" },
+      "problem": "שם הספר, מופע שני (ראו language-05)",
+      "proposal": { "old": "לקרוא את מאני מן גם", "new": "לקרוא את אנשי הכסף גם" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "הביקורות על מאני מן מחזירות את ההשקעה" },
+      "problem": "שם הספר, מופע שלישי (ראו language-05)",
+      "proposal": { "old": "הביקורות על מאני מן", "new": "הביקורות על אנשי הכסף" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "ואיזה שירות מספק העסק שנרכש, אילו לקוחות משלמים לה" },
+      "problem": "ו' מיותרת בתחילת שאלה באמצע רשימה. 'לה' מתייחס ל'עסק', שהוא זכר",
+      "proposal": { "old": "ואיזה שירות מספק העסק שנרכש, אילו לקוחות משלמים לה", "new": "איזה שירות מספק העסק שנרכש, אילו לקוחות משלמים לו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "וגם ההסבר לכך שקשה לבדוק את שני הדברים" },
+      "problem": "ברשימה שלושה פריטים (מקור הרווח, המחזיק בכסף, ההסבר), ו'שני הדברים' לא ברור",
+      "proposal": { "old": "וגם ההסבר לכך שקשה לבדוק את שני הדברים", "new": "וגם ההסבר לכך שקשה לבדוק את כל אלה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "מעבר לשאלה אם התזה נכונה" },
+      "problem": "'תזה' מילה זרה, ויש מקבילה עברית מקובלת",
+      "proposal": { "old": "אם התזה נכונה", "new": "אם הטענה נכונה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "לאחד יש מסמך, לאחר יש תחושת אי נוחות" },
+      "problem": "'לאחר' עלול להישמע כמילת היחס 'לאחר' (אחרי) ולא כ'לאדם אחר'. בהקראה זה מבלבל",
+      "proposal": { "old": "לאחד יש מסמך, לאחר יש תחושת אי נוחות", "new": "לאחד יש מסמך, לשני יש תחושת אי נוחות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "גם שמות מכובדים עשויים להיות קשורים אליה" },
+      "problem": "'אליה' ללא מוקד: הפסקה עוסקת בהנהלה, בשותף ובמסמך, והחברה אינה נזכרת במשפט הקודם",
+      "proposal": { "old": "גם שמות מכובדים עשויים להיות קשורים אליה", "new": "גם שמות מכובדים עשויים להיות קשורים לחברה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "אלא מה בדיוק בדק, למי דיווח ומה היו גבולות האחריות שקיבל על עצמו" },
+      "problem": "הנושא של 'בדק' ו'דיווח' חסר ('מי שהוזכר'), ובקריאה קולית המשפט נשמע תלוי באוויר",
+      "proposal": { "old": "אלא מה בדיוק בדק, למי דיווח", "new": "אלא מה בדיוק בדק כל אחד מהם, למי דיווח" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "של ההקשר, התאריך, המחבר והקשר שלהם לפעילות שבמחלוקת" },
+      "problem": "חזרה צורמת על 'הקשר' בשתי משמעויות באותו משפט",
+      "proposal": { "old": "ההקשר, התאריך, המחבר והקשר שלהם לפעילות שבמחלוקת", "new": "ההקשר, התאריך, המחבר וזיקתם לפעילות שבמחלוקת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "חברה בעלת נישה מסובכת" },
+      "problem": "'נישה' מילה זרה, ויש מקבילה עברית",
+      "proposal": { "old": "חברה בעלת נישה מסובכת", "new": "חברה בתחום צר ומסובך" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 4, "quote": "טעות בחיבור בין המושגים יכולה להפוך עסק רגיל" },
+      "problem": "'טעות בחיבור' כבד; הכוונה לבלבול בין המושגים",
+      "proposal": { "old": "טעות בחיבור בין המושגים", "new": "בלבול בין המושגים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 28, "quote": "וכל ההליכים עוד אינם יכולים להיכלל בספר" },
+      "problem": "ניסוח מגושם ועמום: לא ברור אם הכוונה ל'לא כל ההליכים' או ל'אף הליך'. לא הוצע ניסוח מחדש כדי לא לשנות טענה. על העורך לבדוק מול הביקורת של ג'קמן ואז לנסח",
+      "proposal": { "old": "וכל ההליכים עוד אינם יכולים להיכלל בספר", "new": "ולא כל ההליכים יכלו להיכלל בספר" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 15, "quote": "וגם כלי בידי החברה בניסיון לפגוע באמינותה" },
+      "problem": "'באמינותה' עמום: אמינות החברה, החקירה או העיתונאי. המשפט קשה להבנה בקריאה ראשונה. מומלץ לציין במפורש מי נפגע, בכפוף לבדיקת המשמעות המקורית",
+      "proposal": { "old": "בניסיון לפגוע באמינותה", "new": "יש להבהיר את מושא האמינות (החקירה או המבקר) לפי הכוונה המקורית" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "החשיבות היא בהיפוך הנטל" },
+      "problem": "'היפוך הנטל' מונח משפטי מדויק, והשימוש כאן חופשי ועלול להטעות. הכוונה: במקום לבדוק את החברה נבדקו מי שחשפו אותה",
+      "proposal": { "old": "החשיבות היא בהיפוך הנטל", "new": "החשיבות היא בהיפוך הכיוון: הבדיקה עברה מהחברה אל מי שפרסמו" },
+      "confidence": 0.5
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Dan McCrum", "he": "מקראם", "variants": ["מקרום"] },
+    { "en": "Wirecard", "he": "ויירקארד", "variants": ["וויירקארד", "וירקארד"] },
+    { "en": "Money Men", "he": "אנשי הכסף", "variants": ["מאני מן"] },
+    { "en": "John Lanchester", "he": "לנצ'סטר", "variants": ["לנצ'סטר", "לנקסטר"] },
+    { "en": "Robert Jackman", "he": "ג'קמן", "variants": ["ג'אקמן"] },
+    { "en": "Marcus Braun", "he": "מרקוס בראון", "variants": [] }
+  ]
+}

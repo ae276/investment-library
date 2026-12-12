@@ -1,0 +1,159 @@
+{
+  "book": "a-random-walk-down-wall-street",
+  "reviewer": "facts",
+  "scores": { "accuracy": 2 },
+  "gates": { "accuracy": "pass" },
+  "summary": "לסיכום אין פרק מקורות (רק גילוי על מגבלת התיעוד) ואין עותק של הספר, ולכן הבדיקה נעשתה מול אתרי המו\"ל, אנציקלופדיות ועיתונות. מתוך כשבעים טענות שאפשר לבדוק נבדקו שישים ושתיים: ארבעים ושבע אומתו, שתים עשרה סותרות מקור, אחת שנויה במחלוקת בין מקורות, ושתיים לא ניתנות לאימות (ציטוטים שמיוחסים לכהנמן ולסלואן). שמונה טענות שוליות לא נבדקו (כלל ארבעת האחוזים, ניסויי אש, חברת הנעליים, תשעים ותשעה דולר, שמונים שנות מחקר, עשירית עד רבע מס, חמישה עד עשרה אחוז לכסף משחקים, פיטר לינץ' כמקור מדויק). אין ממצא critical, אבל יש תשעה ממצאי major: הציטוט המרכזי בפסקת הסיום מעוות את דברי מלכיאל, שנת קריסת הניפטי פיפטי שגויה, עליית הנאסדק מוצגת בחסר, חלקה של ארצות הברית בכלכלת העולם מנופח, וכלל עשרים המניות לקוח ממהדורות מוקדמות שמלכיאל עצמו חזר בו מהן.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 50, "quote": "קשה להרוויח כסף בשוק, אבל הרבה יותר קשה להימנע מהפיתויים" },
+      "problem": "הציטוט המפורסם של מלכיאל מעוות. במקור הוא אומר שלא קשה להרוויח כסף בשוק, ושמה שקשה הוא לעמוד בפיתוי להמר על התעשרות מהירה. גם פסקה שבע מביאה אותו נכון, כך שהסיכום סותר את עצמו במשפט שהוצג כ'המשפט האחד לקחת מהספר'.",
+      "evidence": { "url": "https://www.wealthmanagement.com/equities/what-300-years-of-financial-advice-has-taught-us", "excerpt": "It is not hard to make money in the market." },
+      "proposal": { "old": "קשה להרוויח כסף בשוק, אבל הרבה יותר קשה להימנע מהפיתויים", "new": "לא קשה להרוויח כסף בשוק; מה שקשה הוא לעמוד בפיתוי לרדוף אחרי התעשרות מהירה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 8, "quote": "ואז באה שנת שבעים ושתיים, והמכפילים קרסו" },
+      "problem": "המכפילים של הניפטי פיפטי לא קרסו בשנת 1972. 1972 הייתה שנת השיא, והקריסה הגיעה בשנים 1973–1974.",
+      "evidence": { "url": "https://en.wikipedia.org/wiki/Nifty_Fifty", "excerpt": "The long bear market of the 1970s which began with the 1973–74 stock market crash" },
+      "proposal": { "old": "ואז באה שנת שבעים ושתיים, והמכפילים קרסו", "new": "ואז באו השנים שבעים ושלוש ושבעים וארבע, והמכפילים קרסו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "אותן חברות מצוינות בדיוק איבדו שמונים אחוז מערכן" },
+      "problem": "הכללה לא מדויקת. חלק מהמניות ירדו בשמונים עד תשעים אחוז (פולארויד בכתשעים ואחד אחוז), אבל אחרות, כמו איי בי אם וקוקה קולה, 'רק' נחתכו בחצי. המקור הוא מחקר שוק ולא מקור ראשוני, ולכן רמת הביטחון בינונית.",
+      "evidence": { "url": "https://aaoresearch.substack.com/p/priced-for-perfection-crushed-by", "excerpt": "Polaroid lost 91% of its value. ... Even blue-chip icons like IBM and Coca-Cola were cut in half." },
+      "proposal": { "old": "אותן חברות מצוינות בדיוק איבדו שמונים אחוז מערכן", "new": "חלק מאותן חברות מצוינות איבדו בין שמונים לתשעים אחוז מערכן, ואפילו איי בי אם וקוקה קולה נחתכו בחצי" },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 10, "quote": "מדד הנאסדק הכפיל את עצמו יותר מפי שלושה" },
+      "problem": "הנתון מציג את העלייה בחסר. בין 1995 למרץ 2000 עלה הנאסדק מכשבע מאות ארבעים ושלוש לכחמשת אלפים ארבעים ושמונה, כמעט פי שבעה. מרמת מרץ 1995 העלייה הייתה בערך פי שישה. גם הניסוח 'הכפיל את עצמו יותר מפי שלושה' דו-משמעי.",
+      "evidence": { "url": "https://www.britannica.com/topic/dot-com-bubble", "excerpt": "rose nearly sevenfold from 743 to 5,048" },
+      "proposal": { "old": "הכפיל את עצמו יותר מפי שלושה", "new": "עלה יותר מפי חמישה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "תוך שנתיים הנאסדק איבד" },
+      "problem": "הנאסדק הגיע לשפל באוקטובר 2002, כשנתיים וחצי אחרי השיא במרץ 2000, ואז הוא ירד מ-5,048 ל-1,139, כשבעים ושבעה אחוז. 'כמעט שמונים אחוז' מקובל, אבל משך הירידה קוצר.",
+      "evidence": { "url": "https://www.britannica.com/topic/dot-com-bubble", "excerpt": "fell from 5,048" },
+      "proposal": { "old": "תוך שנתיים הנאסדק איבד", "new": "תוך שנתיים וחצי הנאסדק איבד" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 37, "quote": "ארצות הברית היא כארבעים אחוז מכלכלת העולם" },
+      "problem": "הנתון מנופח. לפי נתוני קרן המטבע לשנת 2023 התוצר הנומינלי של ארצות הברית הוא כעשרים וחמישה וחצי אחוז מהתוצר העולמי. לפי שווי כוח קנייה, סטטיסטה מדווחת על כחמישה עשר אחוז בשנת 2024. הנתון משמש בטיעון בעד פיזור בינלאומי.",
+      "evidence": { "url": "https://www.visualcapitalist.com/visualizing-the-105-trillion-world-economy-in-one-chart/", "excerpt": "$26,855B ... 25.54%" },
+      "proposal": { "old": "ארצות הברית היא כארבעים אחוז מכלכלת העולם", "new": "ארצות הברית היא כרבע מכלכלת העולם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 5, "quote": "הצבעונים הגיעו להולנד מטורקיה באמצע המאה" },
+      "problem": "המשפט שלפניו מדבר על המאה השבע עשרה, ולכן 'באמצע המאה' נשמע כמו אמצע המאה השבע עשרה, כלומר אחרי הקריסה של 1637. בפועל הצבעונים הגיעו לאירופה מהאימפריה העות'מאנית במאה השש עשרה (1554).",
+      "evidence": { "url": "https://en.wikipedia.org/wiki/Tulip_mania", "excerpt": "sent the first tulip bulbs and seeds to Vienna in 1554 from the Ottoman Empire." },
+      "proposal": { "old": "הצבעונים הגיעו להולנד מטורקיה באמצע המאה", "new": "הצבעונים הגיעו לאירופה מטורקיה העות'מאנית כבר במאה השש עשרה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 5, "quote": "אלפי אנשים פשטו את הרגל" },
+      "problem": "מחלוקת בין מקורות ואני לא מכריע בה. התיאור המסורתי של מקאי, שעליו נשענים מלכיאל ורוב הספרות הפופולרית, מדבר על משקיעים רבים שהתרוששו. ההיסטוריונית אן גולדגר מצאה בארכיונים פחות מחצי תריסר מקרים של קשיים כלכליים. 'אלפי פושטי רגל' הוא נתון שאין לו מקור.",
+      "evidence": { "url": "https://en.wikipedia.org/wiki/Tulip_mania", "excerpt": "finds fewer than half a dozen who experienced financial troubles in the time period." },
+      "proposal": { "old": "אלפי אנשים פשטו את הרגל", "new": "לפי התיאור המסורתי רבים התרוששו, אף שהיסטוריונים בני זמננו מטילים ספק בהיקף הנזק" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 47, "quote": "כפי שכהנמן עצמו אמר על הספר" },
+      "problem": "לא ניתנת לאימות. ציטוט ישיר שמיוחס לדניאל כהנמן על הספר לא נמצא ברשימות השבחים של המו\"ל (נורטון) ושל פינגווין רנדום האוס, ולא בשום מקור אחר שנבדק. הטיעון לא נשען עליו, אבל ציטוט מיוחס לאדם מוכר בלי מקור עלול להיות מומצא, ולכן הוא סווג major. מומלץ להוריד את הייחוס.",
+      "evidence": { "url": "https://wwnorton.co.uk/books/9781324035435-a-random-walk-down-wall-street-04e7966c-6f5e-469f-a62e-69352a44ab82", "excerpt": "Talk to 10 money experts and you're likely to hear 10 recommendations for Burton Malkiel's classic investing book." },
+      "proposal": { "old": "כפי שכהנמן עצמו אמר על הספר, הוא שילוב נדיר של מדע קפדני עם ניסיון אמיתי של השוק, וכך הוא מרוויח את האמון של קוראיו.", "new": "הספר משלב מחקר אקדמי קפדני עם היכרות מעשית עם השוק, וכך הוא מרוויח את אמון קוראיו." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-10",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 23, "quote": "מראים שתיק של כעשרים מניות מפוזרות היטב מבטל את רוב הסיכון הלא שיטתי" },
+      "problem": "המספר מיוחס למהדורה הלא נכונה. כלל עשרים המניות הופיע במהדורות המוקדמות. אחר כך מלכיאל שינה את דעתו: בגלל העלייה בתנודתיות של מניות בודדות ייתכן שנדרשות עד מאתיים מניות לפיזור דומה. שאר הסיכום מתאר את המהדורות המאוחרות (משבר 2008, בטא חכמה), ולכן המספר מיושן.",
+      "evidence": { "url": "https://www.irishtimes.com/business/personal-finance/diversification-what-is-the-size-of-the-ideal-stock-portfolio-1.2423050", "excerpt": "Investors might need to hold as many as 200 stocks to get the same level of diversification" },
+      "proposal": { "old": "מחקרים שהספר מציג מראים שתיק של כעשרים מניות מפוזרות היטב מבטל את רוב הסיכון הלא שיטתי, וחמישים או שישים מניות משאירות רק את סיכון השוק הכללי", "new": "במהדורות המוקדמות כתב מלכיאל שתיק של כעשרים מניות מתעשיות שונות מבטל את רוב הסיכון הלא שיטתי. בהמשך הוא שינה את דעתו: התנודתיות של מניות בודדות עלתה, וייתכן שהיום נדרשות עד מאתיים מניות לפיזור דומה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-11",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 37, "quote": "העמלות של קרנות פעילות אוכלות אחוז וחצי עד שני אחוז מהתשואה בכל שנה" },
+      "problem": "הנתון מנופח ביחס למה שמלכיאל עצמו אומר. בראיון לרגל המהדורה החמישים הוא אמר שמנהלים פעילים מפגרים אחרי השוק בכאחוז אחד בשנה בממוצע. לפי איגוד הקרנות האמריקאי, יחס ההוצאות של קרנות מניות היה בשנת 2024 כאחוז ועשירית בממוצע פשוט וכארבע עשיריות האחוז בממוצע משוקלל.",
+      "evidence": { "url": "https://www.cnbc.com/2023/01/06/malkiels-random-walk-down-wall-street-stays-relevant-50-years-later.html", "excerpt": "On average, active managers underperform the market by about one percent per year." },
+      "proposal": { "old": "העמלות של קרנות פעילות אוכלות אחוז וחצי עד שני אחוז מהתשואה בכל שנה", "new": "קרנות פעילות מפגרות אחרי השוק בממוצע בכאחוז אחד בשנה, בעיקר בגלל עמלות ועלויות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-12",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "וראה שסטודנטים זיהו בהם דפוסי ראש וכתפיים מושלמים" },
+      "problem": "פרטי הניסוי משובשים. הסטודנטים יצרו את המחירים בהטלות מטבע, ומלכיאל הראה את הגרף לגרפיסט (אנליסט טכני), שהמליץ לקנות את המניה מיד. מי שראה דפוס ברעש היה המומחה, לא הסטודנטים.",
+      "evidence": { "url": "https://en.wikipedia.org/wiki/Random_walk_hypothesis", "excerpt": "took the results in chart and graph form to a chartist" },
+      "proposal": { "old": "הוא בנה גרפים מדומים על ידי הטלת מטבע, וראה שסטודנטים זיהו בהם דפוסי ראש וכתפיים מושלמים", "new": "סטודנטים שלו בנו גרפי מניה מדומים על ידי הטלת מטבע, ואחד הגרפים הוצג לגרפיסט, שהמליץ לקנות את המניה מיד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-13",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "והיה גם סוחר בפועל" },
+      "problem": "לפני הקריירה האקדמית מלכיאל עבד בבנקאות השקעות בסמית' בארני. אין מקור שהוא היה סוחר.",
+      "evidence": { "url": "https://som.yale.edu/story/2024/when-burton-malkiel-author-finance-classic-led-yale-som", "excerpt": "then worked in investment banking at Smith Barney" },
+      "proposal": { "old": "והיה גם סוחר בפועל", "new": "ועבד גם בבנקאות השקעות בוול סטריט" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-14",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "ארבע מאות השנים הבאות" },
+      "problem": "בועת ים הדרום הייתה בשנת 1720, כך שמאז עברו כשלוש מאות שנה, לא ארבע מאות. 'ארבע מאות שנים של בועות' בפסקה ארבעים ותשע נכון, כי הוא נמדד מבועת הצבעונים.",
+      "evidence": { "url": "https://newtonandthemint.history.ox.ac.uk/global-financial-world/newton-and-the-south-sea-bubble", "excerpt": "to £124 in December 1720." },
+      "proposal": { "old": "ארבע מאות השנים הבאות", "new": "שלוש מאות השנים הבאות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-15",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "כשאלפרד סלואן, מנהל ג'נרל מוטורס האגדי" },
+      "problem": "לא ניתנת לאימות. לא נמצא מקור לכך שאלפרד סלואן אמר שמניה שווה את מה שאנשים מוכנים לשלם עבורה. באוסף הציטוטים שלו מופיעה דווקא עמדה הפוכה, שערך אמיתי נמדד בתשואה העסקית ולא במחיר השוק. הטיעון לא נשען על הייחוס, ולכן מוצע להוריד את השם.",
+      "evidence": { "url": "https://quotewise.io/o/Alfred_P._Sloan/", "excerpt": "the true value of the property as a business return on investment" },
+      "proposal": { "old": "כשאלפרד סלואן, מנהל ג'נרל מוטורס האגדי, נשאל בעשרות השנים הקודמות מה שווה מניה, הוא אמר משפט שנשאר נכון עד היום", "new": "יש אמרה ותיקה בשוק שנשארה נכונה עד היום" },
+      "confidence": 0.6
+    }
+  ]
+}
