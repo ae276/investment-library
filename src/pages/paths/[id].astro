@@ -3,14 +3,15 @@ import { getCollection, getEntries, type CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import BookCard from '../../components/BookCard.astro';
 import Icon from '../../components/Icon.astro';
-import { allCategories, url } from '../../lib/books';
+import { allCategories, hasSummary, url } from '../../lib/books';
 
 export async function getStaticPaths() {
   const paths = await getCollection('paths');
   return paths.map((p) => ({ params: { id: p.id }, props: { path: p } }));
 }
 const { path } = Astro.props as { path: CollectionEntry<'paths'> };
-const [books, cats] = await Promise.all([getEntries(path.data.books), allCategories()]);
+const [entries, cats] = await Promise.all([getEntries(path.data.books), allCategories()]);
+const books = entries.filter(hasSummary); // books without a summary are hidden
 ---
 <Base title={path.data.name} description={`מסלול האזנה: ${path.data.name}. ${path.data.description ?? ''}`} nav="paths">
   <div class="wrap page-head">

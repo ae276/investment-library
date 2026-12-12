@@ -7,7 +7,7 @@ import Cover from '../../components/Cover.astro';
 import PlayButton from '../../components/PlayButton.astro';
 import Icon from '../../components/Icon.astro';
 import {
-  allBooks, allCategories, bookAudio, bookCover, bookUrl, categoryUrl, coverColor, minutesLabel,
+  allBooks, allCategories, bookAudio, bookCover, bookUrl, categoryUrl, coverColor, isDraft, minutesLabel,
   nextInCategory, related, stats, type Book,
 } from '../../lib/books';
 import { fmt } from '../../scripts/store';
@@ -20,11 +20,11 @@ const { book } = Astro.props as { book: Book };
 const [books, cats] = await Promise.all([allBooks(), allCategories()]);
 const d = book.data;
 const cat = cats.find((c) => c.id === d.category.id)!;
-const recorded = d.status === 'recorded';
+const draft = isDraft(book);
 const s = stats(book);
 const { Content } = await render(book);
 const more = related(book, books, 10);
-const next = recorded ? nextInCategory(book, books) : undefined;
+const next = nextInCategory(book, books);
 
 const description = (d.blurb || d.note || `${d.title_he} מאת ${d.author_he}`).slice(0, 300);
 const pageUrl = new URL(bookUrl(book), SITE.url).href;
@@ -43,7 +43,7 @@ const jsonld = {
     ...(d.year && { datePublished: String(d.year) }),
     ...(bookCover(book) && { image: bookCover(book) }),
   },
-  ...(recorded && {
+  ...{
     audio: {
       '@type': 'AudioObject',
       name: `${d.title_he} - סיכום מוקלט`,
@@ -52,19 +52,19 @@ const jsonld = {
       inLanguage: 'he',
       ...(d.audio?.duration && { duration: `PT${Math.round(d.audio.duration)}S` }),
     },
-  }),
+  },
   ...(d.updated || d.added ? { dateModified: (d.updated ?? d.added)!.toISOString().slice(0, 10) } : {}),
 };
 ---
 <Base
-  title={`${d.title_he} (${d.title}) - ${recorded ? 'סיכום מוקלט בעברית' : 'בהפקה'}`}
+  title={`${d.title_he} (${d.title}) - סיכום מוקלט בעברית`}
   description={description}
   image={bookCover(book)}
   type="book"
   jsonld={jsonld}
   tint={coverColor(book, cats)}
 >
-  {recorded && <div class="readbar" aria-hidden="true"><i data-readbar></i></div>}
+  <div class="readbar" aria-hidden="true"><i data-readbar></i></div>
   <article class="wrap" data-book={book.id}>
     <header class="book-hero">
       <div class="book-cover"><Cover book={book} cats={cats} eager /></div>
@@ -77,23 +77,20 @@ const jsonld = {
           ? <ul class="blurb">{d.takeaways.map((t) => <li>{t}</li>)}</ul>
           : d.blurb && <p class="blurb">{d.blurb}</p>}
         {d.note && <p class="note">הערה: {d.note}</p>}
-        {recorded ? (
-          <>
-            <div class="facts">
-              <span><b>{minutesLabel(s.listenMin, s.listenExact)}</b> האזנה</span>
-              <span><b>{minutesLabel(s.readMin, false)}</b> קריאה</span>
-            </div>
-            <div class="actions">
-              <PlayButton book={book} cats={cats} variant="primary" label={minutesLabel(s.listenMin, s.listenExact)} />
-              <a class="btn ghost" href="#text">קראו</a>
-              <button type="button" class="btn ghost" data-listened-toggle data-id={d.id} aria-pressed="false">
-                <Icon name="check" size={15} /> האזנתי
-              </button>
-            </div>
-          </>
-        ) : (
-          <p class="planned-note">הסיכום של הספר הזה עדיין בהפקה. בינתיים אפשר להאזין לספרים אחרים באותו נושא.</p>
+        <div class="facts">
+          <span><b>{minutesLabel(s.listenMin, s.listenExact)}</b> האזנה</span>
+          <span><b>{minutesLabel(s.readMin, false)}</b> קריאה</span>
+        </div>
+        {draft && (
+          <p class="draft-note"><b>טיוטה.</b> הסיכום וההקלטה עדיין לא עברו עריכה מחדש והקלטה בגרסה הסופית.</p>
         )}
+        <div class="actions">
+          <PlayButton book={book} cats={cats} variant="primary" label={minutesLabel(s.listenMin, s.listenExact)} />
+          <a class="btn ghost" href="#text">קראו</a>
+          <button type="button" class="btn ghost" data-listened-toggle data-id={d.id} aria-pressed="false">
+            <Icon name="check" size={15} /> האזנתי
+          </button>
+        </div>
       </div>
     </header>
 
@@ -105,11 +102,9 @@ const jsonld = {
       </nav>
     )}
 
-    {recorded && (
-      <section class="prose-panel" id="text" aria-label="התקציר המלא">
-        <div class="prose" data-prose><Content /></div>
-      </section>
-    )}
+    <section class="prose-panel" id="text" aria-label="התקציר המלא">
+      <div class="prose" data-prose><Content /></div>
+    </section>
 
     {next && (
       <a class="next glass" href={bookUrl(next)}>

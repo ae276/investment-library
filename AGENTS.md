@@ -57,7 +57,7 @@ Summary paragraphs, separated by a blank line.
 
 `cover` may also be a full `https://` URL (used for 28 classics whose covers come from Open Library).
 
-Optional fields: `subtitle` (edition note), `tags`, `level` (`מבוא` / `בינוני` / `מתקדם`), `takeaways` (list, shown instead of the blurb at the top of the book page), `chapters` (`[{title, start}]`, seconds, shown as a clickable table of contents), `updated`, `provenance: unverified`, `qa_status` and `qa_date` (written only by the quality-control run).
+Optional fields: `subtitle` (edition note), `tags`, `level` (`מבוא` / `בינוני` / `מתקדם`), `takeaways` (list, shown instead of the blurb at the top of the book page), `chapters` (`[{title, start}]`, seconds, shown as a clickable table of contents), `updated`, `provenance: unverified`, `qa_status` and `qa_date` (written only by the quality-control run), `rerecorded` (date of the final re-recording; see Rules).
 
 To mark a planned book as recorded: add `audio.file`, change `status` to `recorded`, add the summary body.
 
@@ -70,6 +70,8 @@ To mark a planned book as recorded: add `audio.file`, change `status` to `record
 - The blurb is also the hover summary on every cover: keep it to 2-3 sentences.
 - Every UI change is checked on mobile and desktop, light and dark (screenshots in the PR).
 - Keep `listened_v1` (localStorage key) as is: users' "listened" marks depend on it.
+- **Only books with a summary appear on the site.** A file in `content/books/` with `status: planned` (no summary) is hidden everywhere (cards, shelves, categories, paths, search, no page). It stays in the work list. **Never delete a book file, or remove a book from the list, without Asaf's explicit approval.**
+- **Draft vs final.** A book with a summary is shown with a "טיוטה" label until it is final: `qa_status` is `approved` / `approved-after-fixes` **and** the front-matter field `rerecorded: <date>` is set. Set `rerecorded` only in the PR that publishes the new final recording (the re-recording step); the label disappears by itself.
 
 ## Quality control
 
