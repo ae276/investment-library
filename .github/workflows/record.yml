@@ -20,6 +20,9 @@ on:
       style:
         description: Style (optional; one short direction in English)
         default: ''
+      voices:
+        description: 'audition only: comma-separated voices to compare on the first paragraph'
+        default: 'Charon,Sulafat,Sadaltager,Achird,Kore'
 
 permissions:
   contents: read
@@ -54,6 +57,7 @@ jobs:
           TAKE: ${{ inputs.take }}
           VOICE: ${{ inputs.voice }}
           STYLE: ${{ inputs.style }}
+          VOICES: ${{ inputs.voices }}
         run: bash scripts/record/run-take.sh
       - if: always()
         uses: actions/upload-artifact@v4
