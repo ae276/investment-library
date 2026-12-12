@@ -1,0 +1,9 @@
+{
+  "book": "a-random-walk-down-wall-street",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 3, "fidelity": 4, "coverage": 4, "structure": 3, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "fail" },
+  "new_problems": [],
+  "summary": "הבעיה היחידה מ-verify-1 תוקנה: השורה הריקה בין 'הכירו במגבלות, ותנצחו בעזרתן.' (שורה 119) לבין 'מבט אחרון על השפעת הספר' (שורה 121) חזרה. ב-decisions.json נוספה הכרעה אחת בלבד (verify-1:new_problems[0], accept), ו-44 ה-accept ו-17 ה-modify הם בדיוק 60 השינויים מסבב 1 ועוד התיקון הזה. החלה מכנית של כל ההכרעות על before.md נותנת קובץ זהה לקובץ הנוכחי, ולכן זה השינוי היחיד מאז verify-1. ה-front matter לא השתנה, ו-qa-lint מחזיר אפס ממצאים. הציונים לא השתנו מ-verify-1. שער הסיכון נשאר fail כי q2 (risk-01 עד risk-04, critical) עדיין פתוחה אצל אסף, וגם q1, q3 ו-q4 פתוחות."
+}

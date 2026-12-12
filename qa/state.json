@@ -53,7 +53,18 @@
       "state": "pending"
     },
     "a-random-walk-down-wall-street": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-12",
+      "run": "pilot-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.3
     },
     "a-short-history-of-financial-euphoria": {
       "state": "pending"
