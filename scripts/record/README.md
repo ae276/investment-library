@@ -6,7 +6,20 @@
 
 **מצב:** ניסוי על ספר אחד. הסקריפט נבדק בלי ה-API (חלוקה, פענוח אודיו, הרכבה, נרמול, קידוד). הקריאה ל-API עצמה לא הורצה עדיין: הבקשה הראשונה שלך היא הבדיקה שלה.
 
-## התקנה
+## הרצה בענן (בלי התקנה על המחשב)
+
+ה-workflow ‏`Record a book (Gemini TTS)` מריץ את ההקלטה ב-GitHub Actions ומצרף את קובצי ה-MP3 לריצה.
+
+1. פעם אחת: שומרים את מפתח ה-API כ-secret בשם `GEMINI_API_KEY` (בריפו: Settings ‹ Secrets and variables ‹ Actions ‹ New repository secret).
+2. בלשונית Actions בוחרים את ה-workflow, לוחצים Run workflow ובוחרים `take`:
+   - `trial`: הגרסה הרגילה וגרסת "לאוזן" של קטע הפתיחה, ואחריהן המקטע הראשון בחמישה קולות (14 בקשות).
+   - `source` / `ear` / `audition`: כל חלק בנפרד.
+   - `full`: הספר המלא.
+3. בסוף הריצה מורידים את הקבצים מ-Artifacts בתחתית עמוד הריצה.
+
+ריצה שנעצרה במכסה היומית שומרת את מה שהוקלט. מריצים שוב את אותו `take` והיא ממשיכה. אם ריצה נכשלת, סוף הפלט מופיע כהערת שגיאה בראש עמוד הריצה.
+
+## התקנה מקומית
 
 ```bash
 pip install -r scripts/record/requirements.txt
@@ -15,7 +28,7 @@ export GEMINI_API_KEY=...        # ב-Windows: setx GEMINI_API_KEY "..."
 
 המפתח נוצר ב-Google AI Studio. הקרדיט החודשי של מנוי Pro חל רק על מפתח בתשלום.
 
-## הניסוי על ספר 1
+## הניסוי על ספר 1 (הרצה מקומית)
 
 ```bash
 S=credit-risk-pricing-measurement-management

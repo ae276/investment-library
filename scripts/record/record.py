@@ -191,7 +191,10 @@ def synthesize_with_retry(client, args, text: str) -> tuple[np.ndarray, int]:
             msg = f"{type(e).__name__}: {e}"
             quota = "429" in msg or "RESOURCE_EXHAUSTED" in msg
             blocked = "content_blocked" in msg or "SAFETY" in msg
-            if blocked or attempt == len(waits):
+            # A request the API rejects outright (bad key, bad argument, unknown model) will not pass on a retry.
+            rejected = any(t in msg for t in ("INVALID_ARGUMENT", "BadRequest", "PERMISSION_DENIED", "PermissionDenied",
+                                              "UNAUTHENTICATED", "Authentication", "NOT_FOUND", "NotFound", "API key"))
+            if blocked or rejected or attempt == len(waits):
                 if quota:
                     raise QuotaStop(msg[:300])
                 raise
@@ -392,7 +395,7 @@ def main() -> None:
         stopped = None
 
         for c in chunks:
-            key = hashlib.sha1("|".join([args.model, voice, args.style, c["text"]]).encode()).hexdigest()[:10]
+            key = hashlib.sha1("|".join(["mock" if args.mock else args.model, voice, args.style, c["text"]]).encode()).hexdigest()[:10]
             path = chunk_dir / f"{c['i']:03d}.{voice.lower()}.{key}.wav"
             if c["i"] in redo and path.exists():
                 path.unlink()
