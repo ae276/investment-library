@@ -207,11 +207,23 @@ class QuotaStop(Exception):
 
 
 def synthesize_with_retry(client, args, text: str) -> tuple[np.ndarray, int]:
+    # A request that gets no answer is common (about one in four on 12.12.2026) and says nothing
+    # about the next one: an answered request takes ~10-20 s. So a timeout is retried at once,
+    # several times; other errors (rate limit, server error) wait longer between tries.
+    timeouts, max_timeouts = 0, 8
     waits = [20, 45, 90]
-    for attempt in range(len(waits) + 1):
+    attempt = 0
+    while True:
         started = time.time()
         try:
             return synthesize(client, args.model, args.voice, args.style, text, args.timeout)
+        except TimeoutError as e:
+            timeouts += 1
+            if timeouts >= max_timeouts:
+                raise
+            print(f"    no answer after {time.time() - started:.0f}s; asking again ({timeouts}/{max_timeouts - 1})", flush=True)
+            time.sleep(3)
+            continue
         except Exception as e:
             msg = f"{type(e).__name__}: {e} (after {time.time() - started:.0f}s)"
             quota = "429" in msg or "RESOURCE_EXHAUSTED" in msg
@@ -223,9 +235,9 @@ def synthesize_with_retry(client, args, text: str) -> tuple[np.ndarray, int]:
                 if quota:
                     raise QuotaStop(msg[:300])
                 raise
-            print(f"    request failed ({msg[:120]}); retry in {waits[attempt]}s")
+            print(f"    request failed ({msg[:120]}); retry in {waits[attempt]}s", flush=True)
             time.sleep(waits[attempt])
-    raise AssertionError
+            attempt += 1
 
 
 def mock_synthesize(text: str) -> tuple[np.ndarray, int]:
@@ -360,7 +372,7 @@ def main() -> None:
     ap.add_argument("--redo", help="comma-separated chunk numbers to record again")
     ap.add_argument("--retakes", type=int, default=2, help="automatic retakes of a faulty chunk")
     ap.add_argument("--rpm", type=float, default=8, help="requests per minute to stay under")
-    ap.add_argument("--timeout", type=float, default=120, help="seconds to wait for one request")
+    ap.add_argument("--timeout", type=float, default=50, help="seconds to wait for one request (answered requests take ~10-20 s)")
     ap.add_argument("--min-wpm", type=float, default=70)
     ap.add_argument("--max-wpm", type=float, default=240)
     ap.add_argument("--gap", type=float, default=0.7, help="seconds of silence between chunks")
