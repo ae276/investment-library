@@ -17,7 +17,7 @@ function score(e: Entry, tokens: string[]): number {
     if (!s) return 0; // every word must match somewhere
     total += s;
   }
-  return total + (e.recorded ? 6 : 0);
+  return total + (e.draft ? 0 : 6); // final versions first
 }
 
 export function search(entries: Entry[], q: string): Entry[] {

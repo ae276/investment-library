@@ -51,6 +51,10 @@ const books = defineCollection({
       // Quality control (qa/README.md). Only "approved" books go to high-quality recording.
       qa_status: z.enum(['approved', 'approved-after-fixes', 'needs-decision', 'needs-rewrite']).optional(),
       qa_date: z.coerce.date().optional(),
+      // Date the book was re-recorded in its final version after passing quality control.
+      // Written only by the re-recording step. A book is shown as a draft until it has both an
+      // approved qa_status and this date (see isFinal in src/lib/books.ts).
+      rerecorded: z.coerce.date().optional(),
     })
     .superRefine((b, ctx) => {
       if (b.status === 'recorded' && !b.audio)

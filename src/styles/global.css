@@ -206,7 +206,7 @@ html[data-theme='dark'] .theme-toggle .moon { display: none; }
 @media (hover: none) { .play-float { opacity: 1; visibility: visible; width: 32px; height: 32px; bottom: 8px; inset-inline-end: 8px; background: rgba(28, 28, 30, .78); } }
 .play-float.is-playing { opacity: 1; visibility: visible; }
 
-/* ============ Lists of links (topics, upcoming) ============ */
+/* ============ Lists of links (topics) ============ */
 .chips { display: flex; flex-wrap: wrap; gap: 10px; }
 .chip { padding: 9px 16px; border-radius: var(--r-pill); background: var(--glass-strong); font-size: 15px; border: 1px solid var(--glass-line); }
 .chip:hover { background: var(--btn); color: var(--on-btn); }
@@ -260,7 +260,9 @@ html[data-theme='dark'] .theme-toggle .moon { display: none; }
 @media (max-width: 560px) { .book-info .actions .primary { flex-basis: 100%; } .book-info .actions .ghost { flex: 1; } }
 .facts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 14px; font-size: 14px; color: var(--ink-2); }
 .facts b { color: var(--ink); font-weight: 700; }
-.planned-note { margin-top: 16px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: 16px; color: var(--ink-2); font-size: 14px; }
+.draft-tag { position: absolute; bottom: 8px; inset-inline-start: 8px; z-index: 3; padding: 2px 9px; border-radius: var(--r-pill); background: var(--glass-strong); border: 1px solid var(--glass-line); color: var(--ink); font-size: 11.5px; font-weight: 700; line-height: 1.6; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); pointer-events: none; }
+.draft-note { margin-top: 14px; padding: 10px 14px; border: 1px dashed var(--line); border-radius: 16px; color: var(--ink-2); font-size: 14px; }
+.draft-note b { color: var(--ink); }
 @media (min-width: 860px) {
   .book-hero { flex-direction: row; align-items: center; gap: 56px; padding-top: 36px; }
   .book-cover { width: 240px; }
