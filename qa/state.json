@@ -612,17 +612,17 @@
     },
     "money-men": {
       "state": "needs-decision",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "run": "pilot-10",
       "scores": {
         "accuracy": 5,
-        "fidelity": 3,
-        "coverage": 3,
-        "structure": 4,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
         "language": 4,
-        "audio": 3
+        "audio": 4
       },
-      "weighted": 3.8
+      "weighted": 4.8
     },
     "money-of-the-mind": {
       "state": "pending"
