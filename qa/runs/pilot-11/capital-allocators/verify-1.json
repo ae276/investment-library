@@ -1,0 +1,31 @@
+{
+  "book": "capital-allocators",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 3, "fidelity": 4, "coverage": 2, "structure": 2, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "10 קטעי הבדלים, וכולם ממופים להכרעות: language-07 (פסקה 2), fidelity-03 (פסקה 3), facts-02/03 ו-fidelity-02 (פסקה 4), language-02/audio-01 (פסקה 5), fidelity-01/coverage-08/language-03 (פסקה 6), language-04 (פסקה 10), fidelity-04/language-05/audio-02 (פסקה 12), audio-03 (פסקה 14), ושני extra_changes בפרק המקורות. אין שינוי בלי הכרעה, ואין הכרעת accept או modify שלא הוחלה.",
+    "evidence": [
+      { "finding": "fidelity-01", "url": "https://www.businesswire.com/news/home/20210217005167/en/", "excerpt": "Comprehensive 'Initial Manager Meeting Outline' that highlights due diligence topics and questions", "note": "תומך בנוסח החדש. ההודעה מתאריך 17 בפברואר 2021 והספר יצא ב-23 במרץ 2021, ולכן 'לקראת צאת הספר' מדויק. הנוסח מייחס את הטענה להודעה לעיתונות ולא להוצאה, ולכן אינו תלוי בשאלה מי הפיץ את ההודעה (השליפה לא אישרה את זהות המפיץ)." },
+      { "finding": "fidelity-03", "url": "https://harriman-house.com/authors/ted-seides/capital-allocators/9780857198860", "excerpt": "He started in 1992 at the Yale University Investments Office... Ted spent five years learning under David's tutelage", "note": "תומך במשפט 'בתחילת דרכו חמש שנים תחת סוונסן במשרד ההשקעות של ייל', המיוחס להוצאה." },
+      { "finding": "facts-02", "url": "https://panmacmillan.com/authors/ted-seides/capital-allocators/9780857198860", "excerpt": "interviewing, decision-making, negotiations, leadership, and management ... governance, strategy, process, technological innovation, and uncertainty", "note": "תומך בתוספות. אותו נוסח מופיע גם בתקציר של Harriman House." }
+    ],
+    "sources_section": "המקורות Pan Macmillan ו-Business Wire נוספו, התווית של Harriman House עודכנה, והמשפט שלפיו חומר ההוצאה משמש 'בלבד' לזיהוי תוקן בהתאם.",
+    "meaning": "תיקוני הלשון וההקראה לא שינו אף טענה. בתיקון fidelity-04 נמחק משפט כפול, וההתמקדות מיוחסת במפורש למבקר, בהתאם להקשר הפסקה.",
+    "front_matter": "לא השתנה (hash זהה).",
+    "lint": "התוצאה [] זהה ל-lint.json ([]). בטקסט המוקרא 938 מילים (לפני התיקון: 882)."
+  },
+  "open_findings": {
+    "accuracy": "facts-01 (major, ייחוס המבקר, הועבר כ-q1), facts-04 (minor, שמונה טענות שלא אומתו מול הפי די אף, q1)",
+    "fidelity": "fidelity-05 (minor, q1), fidelity-06 (minor, provenance, q3)",
+    "coverage": "coverage-01 עד coverage-06 (major), coverage-07 (minor), כולם ב-q2. התוספות מזכירות שמות פרקים בלבד, בלי תוכן.",
+    "structure": "structure-01 (938 מילים מול מינימום של 3,000), structure-02 (הסתייגויות חוזרות), structure-03, כולם ב-q2. structure-04 טופל חלקית במשפט על ייל.",
+    "language": "language-01 (minor, נדחה); language-06/08/09/10 (style, נדחו)",
+    "audio": "audio-04 (minor, ניקוד השם ברטמרק, תלוי ב-q1)"
+  },
+  "weighted_average": 3.1,
+  "expected_status": "needs-rewrite (כיסוי 2), ובנוסף שאלות פתוחות לאסף q1 עד q3",
+  "summary": "כל התיקונים תואמים הכרעות ונתמכים במקורות. ההחלפה של 'כביכול' אומתה מול הודעת העיתונות ב-Business Wire, ופרק המקורות עודכן. אין בעיה חדשה, ולכן הסבב עובר. עם זאת, הכיסוי והמבנה נשארים 2 (938 מילים, רוב הפרקים חסרים) ושאלת ייחוס הביקורת (q1) עדיין פתוחה, ולכן הסטטוס הצפוי הוא needs-rewrite."
+}

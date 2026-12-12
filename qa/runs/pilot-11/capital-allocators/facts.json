@@ -1,0 +1,49 @@
+{
+  "book": "capital-allocators",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו 20 טענות: 10 אומתו (מחבר, שנה, בסיס הפודקאסט, חלוקה לשלושה חלקים, תוכן החלק הראשון והשלישי, הכותרת והתאריך השונים בעמוד האתר, ברטמרק כממייסדי האתר, ניסיון הצוות, אזכור הריאיון), 1 סותרת חלקית (תיאור החלק השני חסר), 9 לא ניתנות לאימות. מסמך הביקורת המלא (קובץ פי די אף) לא היה נגיש לבודק, ולכן החותם עליו ותוכן הביקורת (סוונסן, עוגה וציפוי, עצות סותרות, מנהלים חיצוניים מול ניהול פנימי, נכסים נזילים ופיזיים) לא נבדקו מול המקור. עמוד האתר הציבורי חתום בשם מאטס לרסון. אין טענות לא בדוקות שנותרו מעבר לאלה. הערה לסוקר הכיסוי: לספר יש נספח בשם Initial Manager Meeting Outline, כלומר מתווה לפגישה ראשונה עם מנהל, והסיכום בפסקה שש לא מזכיר אותו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 1, "quote": "דרך הביקורת המקצועית של בו ברטמרק, הספר מצטייר כחיבור בין מיומנויות אנושיות" },
+      "problem": "כל הסיכום מייחס את הביקורת לבו ברטמרק, על סמך חתימה במסמך הפי די אף. המסמך לא היה נגיש לבדיקה. עמוד האתר הציבורי חתום בשם מאטס לרסון ב-27 ביולי 2021 ומדבר בגוף ראשון על ריאיון הזום. תאריך סוף יולי מתאים בכל מקרה. הזהות של החותם לא אומתה, והייחוס חוזר בפסקאות 1, 2, 3, 7 ועוד. מומלץ שהעורך או אסף יפתחו את קובץ הפי די אף ויאשרו את החתימה. אם זה לא אפשרי, כדאי לייחס לאתר ולא לאדם.",
+      "evidence": { "url": "https://www.investingbythebooks.com/book-reviews-chronologically/2021/7/27/seides-ted-capital-allocators", "excerpt": "First read his book, see this review, and then watch the zoom interview I did." },
+      "proposal": { "old": "דרך הביקורת המקצועית של בו ברטמרק", "new": "דרך הביקורת המקצועית שפורסמה באתר אינווסטינג ביי דה בוקס" },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "השני עוסק במסגרות השקעה, מן הממשל הארגוני ועד תהליך העבודה" },
+      "problem": "החלק השני בספר לא נגמר בתהליך העבודה. הוא כולל גם אסטרטגיה, חדשנות טכנולוגית ומקרה בוחן של אי ודאות. לפי תוכן העניינים, פרקים 6 עד 10 הם Governance, Investment Strategy, Investment Process, Technological Innovation ו-Case Study of Uncertainty.",
+      "evidence": { "url": "https://panmacmillan.com/authors/ted-seides/capital-allocators/9780857198860", "excerpt": "Investment frameworks across governance, strategy, process, technological innovation, and uncertainty." },
+      "proposal": { "old": "מן הממשל הארגוני ועד תהליך העבודה", "new": "מן הממשל הארגוני, דרך האסטרטגיה ותהליך העבודה, ועד חדשנות טכנולוגית ואי ודאות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 4, "quote": "ארגז כלים הכולל ריאיון, קבלת החלטות והובלה" },
+      "problem": "זה לא שגוי, כי כתוב שהחלק 'כולל'. אבל החלק הראשון מכיל חמישה פרקים: ריאיון, קבלת החלטות, משא ומתן, הובלה וניהול.",
+      "evidence": { "url": "https://panmacmillan.com/authors/ted-seides/capital-allocators/9780857198860", "excerpt": "Best practices for interviewing, decision-making, negotiations, leadership, and management." },
+      "proposal": { "old": "ארגז כלים הכולל ריאיון, קבלת החלטות והובלה", "new": "ארגז כלים הכולל ריאיון, קבלת החלטות, משא ומתן, הובלה וניהול" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "ברטמרק מתאר את התוצאה כהמשך מעניין לרעיונות של דייוויד סוונסן" },
+      "problem": "שמונה טענות על תוכן הביקורת לא אומתו כי מסמך הפי די אף לא היה נגיש: ההמשך לרעיונות סוונסן (פסקה 3), רעיונות שמוכרים ממחברים אחרים (פסקה 5), הממשל הארגוני ובעלי העניין (פסקה 7), דימוי העוגה והציפוי (פסקה 9), עצות רבות מדי ולעיתים סותרות ורצון ביותר מסיידס עצמו (פסקה 10), החזרה לשיחות המקוריות (פסקה 11), מנהלים חיצוניים מול ניהול פנימי (פסקה 12), ונכסים נזילים, פיזיים וחלופיים (פסקה 13). כולן כבר מנוסחות כדברי המבקר, ולכן אין צורך בניסוח זהיר יותר. עם זאת, צריך לאמת אותן מול המסמך לפני ההקלטה. יש תמיכה חלקית: החלק השלישי בספר נקרא Nuggets of Wisdom, ובעמוד האתר הכותב מספר שהאזין להרבה פרקי פודקאסט.",
+      "evidence": { "url": "https://www.investingbythebooks.com/book-reviews-chronologically/2021/7/27/seides-ted-capital-allocators", "excerpt": "consumed an unhealthy amount of podcasts, with Ted as host and Ted as a guest." },
+      "proposal": { "action": "אין תיקון נקודתי. הניסוח כבר מייחס את הטענות למבקר. צריך לאמת את שמונה הטענות מול קובץ הפי די אף של הביקורת. כל טענה שלא תימצא שם יש להשמיט." },
+      "confidence": 0.4
+    }
+  ]
+}
