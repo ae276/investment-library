@@ -1,0 +1,17 @@
+{
+  "book": "bad-blood",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 5, "language": 5, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "1_changes_match_decisions": "מול הנוסח של סבב 1 השתנו רק פסקאות 28 ו-36, בשמונה שורות diff ו-11 תווים נטו. כל שינוי תואם בדיוק את ה-old וה-new של אחת משתי ההכרעות ב-round_2, ושתי ההכרעות הוחלו. אין לנו עותק שמור של הקובץ אחרי סבב 1, ולכן הנוסח של סבב 1 שוחזר: לקחתי את הקובץ הנוכחי והחזרתי בו את שני התיקונים לאחור. הנוסח המשוחזר שונה מ-rewrite-review/before.md באותן 33 פסקאות בדיוק שדווחו ב-verify-1, והן 1, 3-6, 9-12, 14-19, 21-24, 26, 28-31, 34-36, 38-40 ו-42-44. הקובץ נכתב בשעה 14:29:51, אחרי verify-1 (14:29:21). מלבד bad-blood.md לא השתנה שום קובץ תוכן, קוד, glossary, rubric או tts-rules.",
+    "2_no_new_errors": "פסקה 28 נבדקה מול העותק, בשורות 6643-6646: 'the ad had to be pulled a couple of weeks after it started airing because a local doctor complained'. הקשר הסיבתי חזר, ושאר העובדות לא השתנו: רופא מקומי, חולים שהגיעו לסניפים, ובדיקות שבכל זאת דורשות מחט. פסקה 36 נבדקה בשורות 8604-8632: הכינוי 'tabloid' נאמר באסיפה בקפטריה, והקריאה של בלוואני נגד קארירו נשמעה באותה אסיפה ('After she answered a few more questions... asked Balwani if he would lead them in a chant'). לכן 'באותה אסיפה' מדויק. לא נוספה השלמת תוכן.",
+    "3_meaning_preserved": "בשני התיקונים לא נוספה ולא נמחקה אף טענה. בפסקה 28 חזרה הסיבתיות שהייתה בספר ובנוסח שלפני סבב 1. בפסקה 36 ההפניה לאסיפה הראשונה ברורה יותר: בין שני האזכורים יש משפט על כנס הטכנולוגיה, אבל 'אסיפה' ו'כנס' הן מילים שונות, ולכן ההפניה חד-משמעית. אין שום שינוי שנוגע לסיכון.",
+    "4_front_matter": "ה-front matter זהה ל-rewrite-review/before.md. ה-blurb, provenance וכל השדות האחרים לא השתנו. ההבדל ב-blurb מול HEAD הגיע משלב הכתיבה מחדש, והוא עדיין ממתין לאסף ב-q10, כמו שנכתב ב-verify-1.",
+    "5_lint": "הפקודה node scripts/qa-lint.mjs bad-blood מחזירה '0 findings', והגרסה עם --json מחזירה []. אין ממצא חדש מעבר ל-lint.json. lint-01 נשאר סגור."
+  },
+  "scores_rationale": "accuracy 5: כל ממצאי העובדות תוקנו. fidelity 4: הבעיה מ-verify-1 בפסקה 28 נפתרה, אבל fidelity-09 (provenance, minor) הועבר לאסף ב-q11 ועדיין פתוח. coverage 5, structure 5, language 5: בלי שינוי מסבב 1. מה שנשאר פתוח הוא הערות סגנון שנדחו או הועברו לאסף. audio 4: החלק של audio-11 והניקודים החלקיים עדיין ממתינים לאסף ב-q13. שערים: אין אף ממצא critical פתוח, גם לא בין הממצאים שהועברו לאסף. אלה fidelity-09 (minor) והערות הסגנון structure-04, structure-05, language-23 ו-audio-12.",
+  "summary": "שני התיקונים של סבב 2 הוחלו כלשונם ונכונים מול עותק הספר. בפסקה 28 חזר הקשר הסיבתי, ובפסקה 36 הובהר שמדובר באותה אסיפה. מאז סבב 1 לא השתנה שום דבר אחר, ה-front matter זהה ו-lint נקי. נשארו שאלות פתוחות לאסף (q2, q7, q10, q11, q13), אבל הן לא חוסמות."
+}

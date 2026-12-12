@@ -1,0 +1,134 @@
+{
+  "book": "bad-blood",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "fail" },
+  "summary": "תזת הספר: תראנוס בהנהלת הולמס ובלוואני הסתירה בתוך החברה שהטכנולוגיה אינה עובדת והציגה למשקיעים, לשותפים ולמטופלים יכולות שלא היו לה. לפי GQ הספר טוען שהולמס דמתה למנהיגת כת יותר מאשר לנוכלת מתוחכמת. הסיכום מציג את התזה בעיקר דרך המסגרת 'חזון מול הוכחה', ובדרך כלל מייחס כראוי לארבע הביקורות שבמקורות. הבעיות: קריאת 'מנהיגת הכת' מיוחסת למבקר אף שלפי GQ היא טענת הספר, ובפסקה 1 נאמר בקול הסוקר, בלי ייחוס, שהולמס 'שיקרה'. אין בגוף הסיכום אירועים מאוחרים ל-2018 (המשפט, ההרשעות או גזר הדין), אין ייעוץ השקעות ואין ציטוטים מהספר.",
+  "findings": [
+    {
+      "id": "risk-01",
+      "dimension": "risk",
+      "severity": "critical",
+      "location": { "paragraph": 1, "quote": "הסיפור אינו עוסק רק באישה אחת ששיקרה." },
+      "problem": "טענת חוסר יושר על אדם חי (אליזבת הולמס) נאמרת בקול הסוקר כעובדה, בלי ייחוס לספר או למבקר ובלי עיגון משפטי. לטענה יש בסיס: בינואר 2022 הולמס הורשעה בהונאת משקיעים, ופייל, שהביקורת שלו נמצאת בפרק המקורות, כותב עליה 'was a crook'. אבל הסיכום עצמו מצהיר (פסקה 2 ופרק המקורות) שהוא אינו עוסק בהליכים המשפטיים שאחרי 2018, ולכן אין בטקסט שום עיגון לקביעה. בנוסף, היא זוכתה באישומים הנוגעים למטופלים, כך ש'שיקרה' בלי פירוט רחב מהממצא המשפטי. יש גם סתירה פנימית: בפסקה 35 הסיכום עצמו מזהיר מפני הסקת מרמה בלי ראיות. לכן נדרש ניסוח מיוחס. ההחלטה עוברת לאסף.",
+      "evidence": {
+        "url": "https://www.npr.org/2022/01/03/1063973490/elizabeth-holmes-trial-verdict-guilty-theranos",
+        "excerpt": "A jury found Elizabeth Holmes guilty of defrauding investors ... not guilty on four other fraud-related charges [patients]"
+      },
+      "proposal": {
+        "old": "הסיפור אינו עוסק רק באישה אחת ששיקרה.",
+        "new": "לפי הביקורות, הספר אינו עוסק רק בהטעיה שהוא מייחס למייסדת אחת."
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 5, "quote": "זאת קריאה ביקורתית של המבקר, לא אבחנה רפואית של המייסדת." },
+      "problem": "ייחוס הפוך. לפי ביקורת GQ, ההשוואה של הולמס למנהיגת כת שאנשים נשבו בה היא טענת הספר עצמו: 'Bad Blood argues that Holmes was less an impressive con artist, but something more akin to a cult leader'. הסיכום מציג אותה כקריאה של המבקר בלבד, ובכך מחמיץ את אחת הטענות המרכזיות של קארירו על הולמס. רק התווית 'classic narcissist' היא של המבקר, והסיכום נמנע ממנה בצדק.",
+      "evidence": {
+        "url": "https://www.yahoo.com/lifestyle/em-bad-blood-em-review-160013620.html",
+        "excerpt": "Bad Blood argues that Holmes was less an impressive con artist, but something more akin to a cult leader."
+      },
+      "proposal": {
+        "old": "זאת קריאה ביקורתית של המבקר, לא אבחנה רפואית של המייסדת.",
+        "new": "לפי המבקר, זאת גם טענת הספר עצמו: הקסם של המייסדת דמה יותר לזה של מנהיגת כת מאשר למצג מתוחכם. אין בכך אבחנה רפואית של המייסדת."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "אין מכאן מסקנה שכל מי ששתק הסכים למרמה" },
+      "problem": "המילה 'מרמה' מוצגת בקול הסוקר כעובדה מוסכמת, אף שבמקום אחר (פסקה 35) הסיכום מקפיד להבחין בין מה שהביקורות מתארות לבין קביעה של מרמה. דייוויס, למשל, כותב בזהירות 'if not outright fraud'. מוטב לייחס, כדי שהסיכום יהיה עקבי.",
+      "evidence": {
+        "url": "https://www.insideprecisionmedicine.com/news-and-features/book-review-bad-blood-by-john-carreyrou/",
+        "excerpt": "poster child for corporate secrecy, bullying and mismanagement – if not outright fraud"
+      },
+      "proposal": {
+        "old": "אין מכאן מסקנה שכל מי ששתק הסכים למרמה",
+        "new": "אין מכאן מסקנה שכל מי ששתק הסכים למה שהספר מתאר כהטעיה"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "באד בלאד מצטייר בביקורות כספר על ההבדל בין חזון לבין הוכחה, ועל המחיר של טשטוש ההבדל הזה." },
+      "problem": "משפט התזה המסכם מציג את הספר כספר על 'חזון מול הוכחה'. זו סינתזה של הסוקר, והיא מרככת את מה שכל ארבע הביקורות מתארות כלב הספר: הסתרה והטעיה מכוונות בתוך החברה (Secrets and Lies). פסקה 35 כן מזכירה הסתרה, אבל משפט התזה צריך לשקף אותה, בניסוח מיוחס לספר.",
+      "evidence": {
+        "url": "https://www.mcgill.ca/oss/node/7309",
+        "excerpt": "former employees realized their bosses were committing fraud (Jarry); Faille: the company was 'a house of cards'"
+      },
+      "proposal": {
+        "old": "באד בלאד מצטייר בביקורות כספר על ההבדל בין חזון לבין הוכחה, ועל המחיר של טשטוש ההבדל הזה.",
+        "new": "באד בלאד מצטייר בביקורות כספר על ההבדל בין חזון לבין הוכחה, על ההסתרה שהספר מתאר בתוך החברה ועל המחיר של טשטוש ההבדל הזה."
+      },
+      "confidence": 0.55
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "הסקירה הזאת מבוססת על ביקורות מקצועיות מלאות ולא על קריאה ישירה בספר." },
+      "problem": "הסיכום מצהיר במפורש שהוא מבוסס רק על מקורות משניים, אבל ב-front matter חסר השדה provenance: unverified. בדקתי לפי סעיף 6: אין מספרי עמודים, אין ציטוטים מהספר ואין סדר פרקים מדויק. ההערות על מבנה הספר (תחילה חזרתית, חלק מאוחר איטי, אחרית דבר קצרה) מיוחסות כולן לביקורות. המטא-דאטה בלבד לא תואמת.",
+      "evidence": {
+        "url": "https://www.yahoo.com/lifestyle/em-bad-blood-em-review-160013620.html",
+        "excerpt": "the book stumbles a bit in its third act (GQ). The structural claims are sourced to reviews."
+      },
+      "proposal": {
+        "old": "src: true",
+        "new": "src: true\nprovenance: unverified"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 14, "quote": "בדוגמה מספרית מקורית, מכשיר מזהה נכון שמונה מתוך עשר דגימות." },
+      "problem": "הדוגמה המקורית (מוחקים שתיים מתוך עשר) קרובה מאוד למקרה האמיתי שג'ארי מביא מהספר (בבדיקת ויטמין די נפסלו שתיים מתוך שתים עשרה תוצאות כחריגות). הסימון 'מקורית' תקין, אבל יש סיכון שהמאזין יבלבל ביניהם. אפשר במקום זה להביא את המקרה האמיתי בייחוס לג'ארי.",
+      "evidence": {
+        "url": "https://www.mcgill.ca/oss/node/7309",
+        "excerpt": "two of 12 control results were discarded as 'outliers' ... 'cherry-picking the data they liked'"
+      },
+      "proposal": {
+        "old": "בדוגמה מספרית מקורית, מכשיר מזהה נכון שמונה מתוך עשר דגימות.",
+        "new": "לפי ג'ארי, בבדיקה אחת שתוארה בספר נפסלו שתיים מתוך שתים עשרה תוצאות ביקורת כחריגות. בדוגמה מספרית מקורית ופשוטה יותר, מכשיר מזהה נכון שמונה מתוך עשר דגימות."
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 0, "quote": "blurb: איך חזון רפואי רצוי הפך להגנה על טענות שלא הוכחו?" },
+      "problem": "ה-blurb תואם את גוף הסיכום ואת הספר, ואין בו ייחוס שגוי. הערה בלבד: הוא בן ארבעה משפטים, ושניים מהם הם מטא על המקורות. לפי AGENTS.md ה-blurb צריך להיות שניים-שלושה משפטים, כי הוא מופיע גם כתקציר בריחוף מעל העטיפה. כל שינוי ב-blurb עובר לאסף.",
+      "evidence": {
+        "url": "https://www.penguinrandomhouse.com/books/549478/bad-blood-by-john-carreyrou/",
+        "excerpt": "Publisher page; blurb content consistent with the four reviews."
+      },
+      "proposal": {
+        "old": " מבוססת על ארבע ביקורות מקצועיות, עם המחלוקת על קצב הספר וגבולות ההוכחה. עוסקת בספר המקורי מ-2018, לא באחרית הדבר המאוחרת.",
+        "new": " מבוססת על ארבע ביקורות מקצועיות על הספר המקורי מ-2018."
+      },
+      "confidence": 0.5
+    }
+  ],
+  "notes": {
+    "checked_and_clean": [
+      "אירועים אחרי 2018: גוף הסיכום לא מזכיר את כתב האישום (יוני 2018), את המשפט (2021–2022), את ההרשעות או את גזר הדין. פרק המקורות מבהיר שאחרית הדבר על גזר הדין, שמוזכרת על העטיפה, לא נסקרה.",
+      "סאני בלוואני (פסקה 19): התיאור (דרישה לנאמנות, לחץ על שעות עבודה, יחס עוין) מיוחס למבקר ב-GQ ונתמך בה ('He harangued people about the number of hours they work', 'petty to straight-up vindictive').",
+      "רופרט מרדוק (פסקה 27): מגובה בפייל ובדייוויס ('no evidence that Murdoch sought to interfere').",
+      "עורכי הדין (פסקה 22) ומשפחת פויז (פסקה 23): מיוחסים לדייוויס ולפייל. הסיכום לא חוזר על הכינוי 'patent troll' שפייל משתמש בו לריצ'רד פויז.",
+      "ההדגמות (פסקה 10), כמות הדם והמכשירים של יצרנים אחרים כמו סימנס וביו-ראד (פסקה 12), בחירת התוצאות (פסקה 13) ובדיקת המטופלת ההרה שנבדקה מחדש (פסקה 15) נתמכים כולם בג'ארי או בדייוויס.",
+      "נזק למטופלים (פסקה 15): הסיכום זהיר ותואם את דייוויס ('That no serious medical harm was done is something of a miracle').",
+      "ייעוץ השקעות: פסקאות 30–32 הן הרחבות כלליות שמסומנות כמקוריות ('לא ... עצה להשקעה מסוימת'), ואין בהן נייר ערך, קרן או הבטחת תשואה.",
+      "ציטוט ארוך: אין ציטוטים מילוליים מהספר."
+    ],
+    "sources_access": "את ביקורות GQ ו-McGill קראתי דרך עותקים זהים: GQ דרך Yahoo, ואת McGill דרך הכתובת mcgill.ca/oss/node/7309, כי הכתובות שבפרק המקורות לא נפתחו ישירות. ביקורת פייל וביקורת דייוויס נקראו בכתובות המקור."
+  }
+}

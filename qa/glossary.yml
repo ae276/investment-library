@@ -61,10 +61,10 @@ people:
     why: הנפוצה
   - en: Richard Thaler
     he: תיילר
-    variants: ["ת'יילר", טיילר]
-    seen: [32, 3, 4]
+    variants: ["ת'יילר"]
+    seen: [32, 3]
     status: approved
-    why: הנפוצה. "טיילר" הוא שם אחר
+    why: 'הנפוצה. "טיילר" הוסר מהווריאנטים: זה גם השם Tyler (למשל טיילר שולץ ב-Bad Blood)'
   - en: Cass Sunstein
     he: סאנסטיין
     variants: [סנסטיין, סאנסטין]
@@ -109,7 +109,19 @@ people:
     status: approved
     why: כלל הגרש האחיד
 
+  - en: Kevin Nguyen
+    he: נְוֶן
+    variants: [נווין]
+    seen: [0, 0]
+    status: draft
+    why: 'לפי ההגייה שלו עצמו (nuh-WEN). נוסף בסבב pilot-09 (q7). ממתין לאישור אסף'
   # --- שם המחבר באתר שונה משמו בגוף הסיכום ---
+  - en: John Carreyrou
+    he: קארירו
+    variants: [קרירו]
+    seen: [0, 0]
+    status: draft
+    why: 'כמו ב-author_he. נוסף בסבב pilot-09 (q7). ממתין לאישור אסף'
   - en: Anat Admati
     he: ענת אדמתי
     variants: [אנט אדמטי, ענת אדמטי]

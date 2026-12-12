@@ -1,0 +1,160 @@
+{
+  "book": "money-men",
+  "reviewer": "language",
+  "round": "rewrite",
+  "scores": { "language": 4 },
+  "summary": "עברית כתובה, בהירה ורהוטה, עם משפטים קצרים ומתאימים להקראה. התעתיק עקבי לכל אורך הטקסט (ויירקארד, מרסלק, בראון, מרפי, ארנסט אנד יאנג, קיי פי אם ג'י, זטארה, מקינזי, סופטבנק), ואין בו צורות כפולות. נמצאו שגיאות נקודתיות (לפוטר, שהייתה כל הפיקוח, במילא, דלת הזזה), שני מקומות שבהם ההקראה עלולה להטעות (מכר, שותפה טען) ומילה אחת שמשמעותה שונה מהמכוון כנראה (פרוצות). אין ממצא על שם המחבר ועל שם הספר, לפי ההנחיה.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 21, "quote": "התכתבויות פרוצות" },
+      "problem": "פרוצות פירושו מופקרות או מגונות, וכנראה הכוונה להתכתבויות שנפרצו. בהקראה המילה מטעה. נא לוודא מול הספר.",
+      "proposal": { "old": "התכתבויות פרוצות", "new": "התכתבויות שנפרצו" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-02",
+      "dimension": "grammar",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "ובמקום לפוטר קיבל קידום" },
+      "problem": "לפוטר הוא שם פועל פעיל (לפטר אחרים). הכוונה שהוא לא פוטר.",
+      "proposal": { "old": "ובמקום לפוטר קיבל קידום", "new": "ובמקום שיפוטר קיבל קידום" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "grammar",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "שהייתה כל הפיקוח" },
+      "problem": "ניסוח לא תקין. הכוונה שארנסט אנד יאנג הייתה גורם הפיקוח היחיד.",
+      "proposal": { "old": "שהייתה כל הפיקוח", "new": "שהייתה גורם הפיקוח היחיד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "grammar",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "שבמילא איש אינו מתעניין בתיק" },
+      "problem": "הכתיב הנכון הוא ממילא. בנוסף זה משלב דיבורי.",
+      "proposal": { "old": "שבמילא איש אינו מתעניין בתיק", "new": "שאיש אינו מתעניין בתיק בכל מקרה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "grammar",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "חסם את דלת הזזה בביתו" },
+      "problem": "אחרי את נדרש יידוע: דלת ההזזה.",
+      "proposal": { "old": "חסם את דלת הזזה בביתו", "new": "חסם את דלת ההזזה בביתו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "tts-ambiguity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "ומכר ותיק מעולם האכיפה" },
+      "problem": "מכר, ללא ניקוד, קרוי בהקראה גם כפועל (מָכַר). הקורא עלול להבין שמישהו מכר. הכוונה למכר, כלומר מי שהכיר.",
+      "proposal": { "old": "ומכר ותיק מעולם האכיפה", "new": "ואיש ותיק מעולם האכיפה, שהכיר אותו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "grammar",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "שותפה טען שגם הוא לא היה מעורב" },
+      "problem": "שותפה (השותף שלה) נקרא כשם עצם נקבה, ולכן הפועל טען בזכר נשמע שגוי. בהקראה לא ברור שמדובר בשותף של המייסדת.",
+      "proposal": { "old": "שותפה טען שגם הוא לא היה מעורב", "new": "השותף שלה טען שגם הוא לא היה מעורב" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "grammar",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "הם שווה מזומן" },
+      "problem": "אי התאמה במספר. המונח החשבונאי הוא שווי מזומנים.",
+      "proposal": { "old": "הם שווה מזומן, ואינם מוגבלים", "new": "הם שווי מזומנים, ואינם מוגבלים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "clumsy",
+      "severity": "style",
+      "location": { "paragraph": 30, "quote": "ובו עדות על דליפה שלא נחתמה" },
+      "problem": "שלא נחתמה נקשר בהקראה לדליפה, ולא לעדות. כדי לא לשנות את המשמעות, יש לבדוק מול הספר מה לא נחתם.",
+      "proposal": { "old": "ובו עדות על דליפה שלא נחתמה", "new": "ובו עדות לא חתומה על דליפה" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-10",
+      "dimension": "register",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "מרח אותם חודשים" },
+      "problem": "מרח הוא סלנג, ובהקראה נשמע כמו מריחה של משהו.",
+      "proposal": { "old": "מרח אותם חודשים", "new": "משך אותם בזמן חודשים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "register",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "תהה אם הכול כשר" },
+      "problem": "כשר במובן של תקין הוא דיבורי.",
+      "proposal": { "old": "תהה אם הכול כשר", "new": "תהה אם הכול תקין" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-12",
+      "dimension": "clumsy",
+      "severity": "style",
+      "location": { "paragraph": 11, "quote": "פוזרו העסקאות על פני מספרים רבים של בתי עסק" },
+      "problem": "מספרים רבים של בתי עסק הוא ניסוח כבד.",
+      "proposal": { "old": "פוזרו העסקאות על פני מספרים רבים של בתי עסק", "new": "פוזרו העסקאות על פני בתי עסק רבים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "clumsy",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "שהמשפטים הפליליים עוד היו לפני כולם" },
+      "problem": "המשפטים נשמע כמו משפטים בדקדוק, ולפני כולם אינו ברור. הכוונה שההליכים טרם החלו.",
+      "proposal": { "old": "שהמשפטים הפליליים עוד היו לפני כולם", "new": "שהמשפטים הפליליים טרם החלו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14",
+      "dimension": "clumsy",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "שלאיש הייתה נטייה להגזים" },
+      "problem": "שלאיש נשמע כמו שלאיש (לאף אחד) ואינו מזהה מי הכוונה. כדאי לציין שהכוונה לאותו מחבר דוח, בכפוף לבדיקה מול הספר.",
+      "proposal": { "old": "שלאיש הייתה נטייה להגזים", "new": "שלאותו אדם הייתה נטייה להגזים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-15",
+      "dimension": "clumsy",
+      "severity": "style",
+      "location": { "paragraph": 23, "quote": "במקום זה המליץ לפתוח" },
+      "problem": "במקום זאת הוא התקין.",
+      "proposal": { "old": "במקום זה המליץ לפתוח", "new": "במקום זאת המליץ לפתוח" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Wirecard", "he": "ויירקארד", "variants": ["וירקארד", "וויירקארד"], "note": "מופיע כ-ויירקארד בכל 40 ההופעות. אין צורות שונות בטקסט. הנהגה: וַיְירְקָארְד. ללא מילון, השם מועמד לנהגה ״וירקארד״ בלי הכפלה" },
+    { "en": "Jan Marsalek", "he": "מרסלק", "variants": ["מרשלק", "מארסלק"], "note": "עקבי בטקסט. scope: money-men" },
+    { "en": "Markus Braun", "he": "בראון", "variants": [], "note": "עקבי. scope: money-men" },
+    { "en": "Paul Murphy", "he": "מרפי", "variants": ["מורפי"], "note": "עקבי. scope: money-men. בהופעה הראשונה פול מרפי" },
+    { "en": "Ernst & Young", "he": "ארנסט אנד יאנג", "variants": ["ארנסט ויאנג", "ארנסט אנד יונג"], "note": "עקבי" },
+    { "en": "KPMG", "he": "קיי פי אם ג'י", "variants": ["קי.פי.אם.ג'י"], "note": "עקבי, אות ג' עם גרש תקני" },
+    { "en": "Financial Times", "he": "הפייננשל טיימס", "variants": ["פיננשל טיימס", "פייננשיאל טיימס"], "note": "עקבי" },
+    { "en": "SoftBank", "he": "סופטבנק", "variants": ["סופט בנק"], "note": "עקבי" },
+    { "en": "Deutsche Bank", "he": "דויטשה בנק", "variants": ["דויטשה באנק", "דוייטשה בנק"], "note": "הופיע פעם אחת" },
+    { "en": "McKinsey", "he": "מקינזי", "variants": ["מקינסי", "מק'קינזי"], "note": "עקבי" },
+    { "en": "Kroll", "he": "קרול", "variants": [], "note": "scope: money-men. קרול גם שם פרטי" },
+    { "en": "Zatarra", "he": "זטארה", "variants": ["זאטארה"], "note": "עקבי" },
+    { "en": "Bernie Madoff", "he": "מיידוף", "variants": ["מדוף", "מיידאוף"], "note": "הופיע פעם אחת" },
+    { "en": "DAX", "he": "הדאקס", "variants": ["דקס"], "note": "עקבי" }
+  ]
+}

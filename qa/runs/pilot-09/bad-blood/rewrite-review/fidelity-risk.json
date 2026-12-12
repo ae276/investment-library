@@ -1,0 +1,130 @@
+{
+  "book": "bad-blood",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: תראנוס מכרה טכנולוגיה רפואית שלא עבדה, הסתירה זאת מאחורי סודיות, איומים משפטיים ודירקטוריון יוקרתי בלי מומחיות, ולפי פרק הסיום הולמס ידעה מה היא עושה והחזיקה בשליטה מלאה, ולא בלוואני. הסיכום מציג את התזה נכון, כולל ההכרעה בפרק הסיום (דחיית הסבר 'בלוואני הוביל', 99.7% מזכויות ההצבעה, 'המצפן המוסרי', 'לא יצאה לדרך מתוך כוונה להונות'). בדקתי כל פסקה מול עותק הספר: אין היפוך עמדות ואין תוכן מומצא, והערות כותב הסיכום מסומנות. בסיכון לא נמצא ממצא: יש בדיוק שמונה ציטוטים, כולם קצרים מ-25 מילים. 'שקר' מופיע רק במקומות שבהם המחבר משתמש בו (שורות 4489, 8656, 9290) או בתוך ציטוט מהמייל של מקסוול שמובא בספר. אין אבחנה פסיכולוגית: המילה 'סוציופת' מהספר הושמטה בכוונה. בפסקת גיבונס אין אופן מוות ואין קשר סיבתי. פרטי הבריאות של גיבונס ושל אביו של לוקאס הושמטו. אין ייעוץ השקעות. הממצאים הם תיקוני דיוק בייחוס ובניסוח (minor), הערות סגנון, ודגל provenance מיושן שעובר לאסף.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "הספר מתאר את בלוואני כמנהל מאיים ומשפיל, שהפך את הפיטורים לשגרה." },
+      "problem": "הספר לא אומר שבלוואני הפך את הפיטורים לשגרה. לפי הספר פיטורים היו שכיחים בחברה גם לפניו, ובסוף 2009 הוא לקח על עצמו את תפקיד המפטר. הניסוח הנוכחי מייחס לאדם חי יותר ממה שהספר קובע.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 2452-2454: \"Firings had always been a common occurrence at the company, but ... it was Sunny who took on the role of hatchet man.\"" },
+      "proposal": { "old": "שהפך את הפיטורים לשגרה", "new": "שלקח על עצמו את תפקיד המפטר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "הולמס הופיעה בטלוויזיה, הציגה את עצמה כמי שנלחמת בבעלי אינטרסים, וכינתה את העיתון צהובון." },
+      "problem": "לפי הספר, את העיתון היא כינתה 'צהובון' באסיפת העובדים למחרת, ולא בראיון בטלוויזיה (CNBC). המשפט מצמיד את הכינוי לאירוע הלא נכון.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 8604-8613: all-hands meeting in the cafeteria ... \"Calling the Journal a 'tabloid,' she vowed to take the fight to the paper.\"" },
+      "proposal": { "old": "הולמס הופיעה בטלוויזיה, הציגה את עצמה כמי שנלחמת בבעלי אינטרסים, וכינתה את העיתון צהובון.", "new": "הולמס הופיעה בטלוויזיה והציגה את עצמה כמי שנלחמת בבעלי אינטרסים, ובאסיפת עובדים כינתה את העיתון צהובון." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "אבל לדעתו הסכנה הייתה גדלה מאוד" },
+      "problem": "הסיכום מחליש את עמדת המחבר. קארירו לא מציג את זה כדעה. הוא כותב 'דבר אחד ודאי': הסיכון היה גדל באופן דרמטי אילו החברה הייתה מתרחבת לכל סניפי וולגרינס.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 9174-9177: \"One thing is certain: the chances that people would have died ... would have risen exponentially\"" },
+      "proposal": { "old": "אבל לדעתו הסכנה הייתה גדלה מאוד", "new": "אבל קובע שדבר אחד ודאי: הסכנה הייתה גדלה מאוד" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "בספר הזה, מי שאמרו זאת פוטרו, אוימו או נתבעו" },
+      "problem": "ההערה מסומנת כהערת כותב הסיכום, אבל היא מתארת את הספר, ולא מדויקת. מי שהתריעו בספר (מוזלי, בים, טיילר, צ'ונג, דופוי) פוטרו או אוימו בתביעה, אבל אף אחד מהם לא נתבע בפועל. טיילר ובים קיבלו איומים, ודופוי ויתרה מול איום. התביעות בספר הוגשו נגד פויז ונגד שלושה עובדים לשעבר בשנת 2007, ולא נגד מי שאמרו שהמדידה לא עובדת.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 6801-6805 (Beam): \"he needed to come back ... and sign the affidavit. Or else the company would sue him.\"; lines 7682-7683 (Tyler): Brille warned Theranos would sue" },
+      "proposal": { "old": "פוטרו, אוימו או נתבעו", "new": "פוטרו או אוימו בתביעות" },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "קארירו כותב שהמבנה היה יצירתי, ואפשר אפילו לכנות אותו ערמומי." },
+      "problem": "בספר זו נקודת המבט של שומייקר, שכתובה בדיבור עקיף חופשי ('He had to give it to her'), ולא קביעה של המחבר בקולו שלו. כדאי לייחס אותה לשומייקר.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 3866-3867: \"He had to give it to her: the structure she laid out was creative. One might even call it sneaky.\"" },
+      "proposal": { "old": "קארירו כותב שהמבנה היה יצירתי, ואפשר אפילו לכנות אותו ערמומי.", "new": "שומייקר, כותב קארירו, נאלץ להודות שהמבנה יצירתי, ואפשר אפילו לכנות אותו ערמומי." },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "ולפי הספר תראנוס מעולם לא התחילה אותו" },
+      "problem": "הספר לא אומר 'מעולם'. הוא אומר שהניסוי לא התחיל עד שמאטיס פרש במרץ 2013, וגם חודשים אחר כך, ושתראנוס 'לא ניצלה את ההזדמנות'. 'מעולם' הוא הכללה שהספר לא קובע.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 4130-4136: \"When General Mattis retired ... the study ... hadn't begun ... a few months later, it still hadn't started.\"" },
+      "proposal": { "old": "ולפי הספר תראנוס מעולם לא התחילה אותו", "new": "ולפי הספר, גם חודשים אחר כך תראנוס עדיין לא התחילה אותו" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "וטען שהתזה של הכתבה דרמטית מכדי לוותר עליה" },
+      "problem": "הניסוח מעורפל, ואפשר להבין ממנו שבויז הודה שיש בתזה ממש. בויז טען שהתזה של הכתב שגויה, ושהכתב לא מוותר עליה רק כי היא דרמטית.",
+      "evidence": { "url": "book-copy", "excerpt": "line 8465-8466 (Boies letter): \"even though that thesis is not true, it is just too dramatic to let go.\"" },
+      "proposal": { "old": "וטען שהתזה של הכתבה דרמטית מכדי לוותר עליה", "new": "וטען שהתזה של הכתב אינה נכונה, אבל דרמטית מכדי שיוותר עליה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "הולמס לא חזרה אל אלמנתו" },
+      "problem": "זו קביעה שלילית על אדם חי בהקשר רגיש (מותו של גיבונס), ואין ייחוס צמוד אליה. היא מבוססת בספר, אבל לפי הנחיית המתזמר כל קביעה שלילית מיוחסת לספר. ההצעה מוסיפה ייחוס, ולא משנה תוכן.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 4676-4678: Rochelle \"left a message with her assistant informing her about Ian's passing. Elizabeth didn't call back.\"" },
+      "proposal": { "old": "הולמס לא חזרה אל אלמנתו", "new": "לפי הספר, הולמס לא חזרה אל אלמנתו" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 0, "quote": "provenance: unverified" },
+      "problem": "הדגל ב-front matter מיושן. `provenance: unverified` אומר שהסיכום מבוסס על מקורות משניים, אבל ה-blurb, פסקה 1 ופרק המקורות אומרים שהוא נכתב מתוך הספר המלא, ובדקתי שזה נכון מול עותק הספר. הסתירה עלולה להטעות את הסוקרים הבאים ואת האתר. זה שינוי מטא-דאטה ולא שינוי בטקסט המוקרא, ולכן ההחלטה של אסף.",
+      "evidence": { "url": "book-copy", "excerpt": "rewrite-map.json: primary_source is the book copy, lines 1-9415 read; every paragraph mapped to book line ranges" },
+      "proposal": { "old": "provenance: unverified", "new": "(להסיר את השורה, באישור אסף)" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 3, "quote": "גילה באותו יום עוד דבר" },
+      "problem": "המילים 'עוד דבר' רומזות שמוזלי גילה גם את התוצאה המזויפת בשווייץ. לפי הספר הוא רק חשד בזה, והמספר הוא שמאשר את החשד. הוא גילה רק את ההקלטה בהדגמות.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 207-208: \"Mosley couldn't get a straight answer from anyone, but he now suspected some similar sleight of hand. And he was right.\"" },
+      "proposal": { "old": "גילה באותו יום עוד דבר", "new": "חשד שמשהו השתבש בשווייץ, ובאותו יום גילה דבר נוסף" },
+      "confidence": 0.55
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 19, "quote": "לאשתו, רושל, אמר ששום דבר בתראנוס לא עובד" },
+      "problem": "המשפט הוקדם בכוונה, כדי להרחיק אותו מהמוות (כך לפי המיפוי). בספר הדברים נאמרו בתקופה 2012–2013, אחרי ההורדה בדרגה. בלי ציון זמן, הסדר הנוכחי רומז שהם נאמרו לפני 2010. זה לא מעוות את הטיעון, וההרחקה מהמוות היא בחירה נכונה מבחינת סיכון. רשמתי את זה רק לידיעה, בלי הצעה.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 4597-4600: weekend walks; \"Ian told Rochelle that nothing at Theranos was working\" (after the demotion and the 2012 move)" },
+      "proposal": { "description": "אין צורך בשינוי. אם העורך רוצה לדייק, עדיף ציון זמן ניטרלי ('בשלב מסוים') על פני העברת המשפט לסוף הפסקה." },
+      "confidence": 0.5
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 42, "quote": "הגיעה נקודה שבה הפסיקה להקשיב לעצות טובות והתחילה לקצר דרכים." },
+      "problem": "המשפט האחרון של ההכרעה בספר חריף יותר מהסיום בסיכום: השאפתנות שלה לא סבלה הפרעה, ונזק אגבי בדרך לעושר ולתהילה לא עצר אותה. ההכרעה מוצגת נכון, אבל בלי המשפט הזה היא רכה במעט מזו של המחבר. זו הערה בלבד.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 9356-9357: \"Her ambition was voracious and it brooked no interference.\"" },
+      "proposal": { "old": "והתחילה לקצר דרכים.", "new": "והתחילה לקצר דרכים. השאפתנות שלה, כותב קארירו, לא סבלה שום הפרעה." },
+      "confidence": 0.5
+    }
+  ]
+}

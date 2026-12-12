@@ -1,0 +1,30 @@
+{
+  "book": "money-men",
+  "round": 1,
+  "review": "book-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 3, "coverage": 3, "structure": 4, "language": 4, "audio": 3 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "החלתי מחדש את 15 ה-change של decisions.json (5 ב-facts-01/fidelity-01, ואחד בכל אחד מאלה: fidelity-03, coverage-03, coverage-05, coverage-06, language-01, language-02, language-04, language-11, audio-01, audio-02) על book-review/before.md. כל old הופיע פעם אחת בדיוק, והתוצאה זהה בייט לבייט לקובץ הנוכחי. אין שינוי שאין לו הכרעה, וכל הכרעות accept/modify הוחלו. להכרעות escalate ו-reject אין שינוי בקובץ.",
+    "nothing_needing_asaf": "ה-front matter (שורות 1-19) זהה ל-before.md: blurb, title_he, author_he, qa_status ו-qa_date לא השתנו, ולא נוסף provenance (q4). שם המחבר בגוף הטקסט נשאר 'מקרום' (q1), 'מאני מן' נשאר (q3). לא הוחלו q5 (EY), q6 (מבנה) ו-q8 (מרסלק והתקפת הנגד). לא הוזכרו בשם מרסלק, פאב גיל או סטפניה פלמה. התוספות הן חמישה משפטים בודדים (כמאה ועשר מילים בסך הכול), כל אחד מיוחס לספר. אין פסקה חדשה ואין תוספת גדולה.",
+    "source_verification": [
+      "facts-01/fidelity-01, פסקה 17 (book-copy, שורות 5233-5243, 5349-5352): 'She began to approach journalists ... she sent me a pseudonymous email', 'When Gill found out', 'gently trying to coax Gill into handing over the goods'. 'פנתה ראשונה לעיתון, בלי ידיעתו, ורק אחר כך הוא עצמו מסר את המסמכים' תואם.",
+      "coverage-05, פסקה 17 (book-copy, שורה 112 ושורות 5096-5103, 5154-5156): 'Wirecard's Asian legal counsel in Singapore', 'Gill reported all of this up to Wirecard's head of compliance', 'Project Tiger was taken out of his hands'. תואם, כולל הניסוח שהבדיקה נפתחה בעקבות הדיווח ולא בידיו.",
+      "coverage-03, פסקה 11 (book-copy, שורות 9252-9255): 'Since 2016 practically all of Wirecard's much vaunted Ebitda ... came from commissions supposedly paid by the three partners in Dubai, Singapore and Manila'. תואם. 'רווח תפעולי' במקום Ebitda הוא פישוט מכוון להקראה, ואינו משנה את הטענה.",
+      "fidelity-03, פסקה 22 (book-copy, שורות 9746-9747): 'By November the criminal case against Stefania Palma and me had been dropped'. תואם, ו'עמיתתו' בלשון נקבה נכון.",
+      "coverage-06, פסקה 36 (book-copy, Conclusion, שורות 9767-9769): 'Protect whistleblowers, I said, and inject sunlight into corporate affairs'. תואם, ומיוחס למחבר.",
+      "פריט המקורות החדש (book-copy, שורות 4-6 ו-11205-11207): הכותרת 'A Hot Start-up, a Billion-dollar Fraud, a Fight for the Truth', ו-'First published in Great Britain in 2022 by Bantam Press'. תואם. אין קישור לעותק."
+    ],
+    "sources_statement": "ההצהרה החדשה מדויקת. בפסקה 2, בפסקה 40 ובפרק המקורות כתוב שהסקירה נכתבה מביקורות ונבדקה ותוקנה מול הספר. זה מתאים ל-facts.json: 45 טענות נבדקו מול העותק, 44 אומתו ואחת תוקנה. ההצהרה לא טוענת שהסקירה נכתבה מהספר. 'הבסיס המרכזי הוא הביקורת של לנצ'סטר' נשאר נכון, וההצהרות הישנות 'אינה קריאה ישירה בספר' הוסרו מכל שלושת המקומות. המשפט 'המשפטים שפותחים ב\"לפי הספר\" או ב\"בספר\" נשענים עליו' נכון לארבעה מהמשפטים החדשים. יש בו אי-דיוק קטן לשני הכיוונים, ראו notes.",
+    "meaning_preserved": "language-01 ('לאמון'), language-02 ('מקור לכל סוגי הידע'), language-04 ('להחיל אותה על'), language-11 ('נתקלו'), audio-01 ('תניב תוצאות', בהתאמה לנקבה של 'החקירה') ו-audio-02 ('מתגבשים ספקות'): אף אחד מהתיקונים לא משנה טענה.",
+    "lint": "node scripts/qa-lint.mjs money-men --json מחזיר [] (0 findings). גם ב-lint.json היה [], ולכן אין ממצא חדש.",
+    "open_after_fixes": "ממצאים שנשארו פתוחים ומורידים ציון: fidelity-02 (major, ה-blurb, q2), fidelity-04 (minor, EY, q5), coverage-01/facts-02 (major, EY, q5), coverage-02 ו-coverage-04 (minor, q8), structure-01 (minor, q6), language-03 ו-language-05 (minor, נדחו), audio-03 (minor, נדחה), וגם שם המחבר 'מקרום' שה-TTS עלול לקרוא 'מַקְרוֹם' (major לפי המחוון, q1, פתוח מסבב pilot-10). תוקנו: facts-01, fidelity-01, fidelity-03, coverage-03, coverage-05, coverage-06, language-01, 02, 04, 11, audio-01 ו-audio-02. אין ממצא critical פתוח."
+  },
+  "notes": [
+    "minor, לא חוסם: פרק המקורות, שורה 103. המשפט 'המשפטים שפותחים ב\"לפי הספר\" או ב\"בספר\" נשענים עליו' לא מדויק לגמרי בשני כיוונים. (1) בפסקה 31 (שורה 81) יש משפט ישן שפותח ב'בספר אפשר לדלג בין שנים...'. זו הערה כללית על צורת הסיפור, ולא תוכן שנבדק מול הספר. (2) המשפט החדש בפסקה 36, 'המחבר עצמו מסיק בסוף הספר...', נשען על הספר אבל לא פותח באחד מהצירופים. אם הנוסח ייפתח מחדש (q7 או q5/q8), אפשר לכתוב 'המשפטים שמיוחסים במפורש לספר נשענים עליו'.",
+    "לידיעת אסף: בעותק שסופק (/home/claude/book-copies/money-men.txt) מופיע הסימן 'OceanofPDF.com' בכל עמוד. זה מרמז שהוא הגיע מאתר הפצה לא מורשה. לא העתקתי ממנו לריפו יותר מציטוטים קצרים בקובץ הזה, ואין אליו קישור."
+  ],
+  "summary": "כל 15 ההחלפות תואמות את ההכרעות מילה במילה. חמש התוספות מהספר אומתו מול העותק, ההצהרה החדשה על המקורות מדויקת, ה-front matter לא השתנה, לא הוחל דבר שמחכה לאסף, ו-lint נקי. נאמנות, כיסוי והקראה נשארים 3 בגלל ממצאי major שהועברו לאסף (ה-blurb, EY ושם המחבר). אין ממצא critical, ולכן כל השערים עוברים."
+}

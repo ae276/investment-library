@@ -1,0 +1,28 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 3,
+      "quote": "כדי להמחיש את המסקנה הקיצונית של התאוריה הוא כתב: \"קוף עם עי…"
+    },
+    "problem": "משפט של 47 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 54,
+      "quote": "וכך כתב אז: \"מה שאנחנו צריכים הוא קרן נאמנות בלי עמלת הצטרפו…"
+    },
+    "problem": "משפט של 43 מילים",
+    "confidence": 1
+  }
+]
