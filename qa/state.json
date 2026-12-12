@@ -53,8 +53,8 @@
       "state": "pending"
     },
     "a-random-walk-down-wall-street": {
-      "state": "needs-decision",
-      "date": "2026-12-11",
+      "state": "approved-after-fixes",
+      "date": "2026-12-12",
       "run": "pilot-12",
       "scores": {
         "accuracy": 5,
