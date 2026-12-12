@@ -1,0 +1,165 @@
+{
+  "book": "bad-blood",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית כתובה, בהירה ורהוטה בדרך כלל, בלי שגיאות דקדוק שמשנות משמעות. הבעיות: שם המחבר נכתב בשתי צורות (גוף הסיכום מול author_he), שם הספר בגוף הסיכום הוא תעתיק 'באד בלאד' בעוד title_he הוא 'דם רע', ומעט ניסוחים מגושמים או לא מדויקים (לפי סקירתו את הספר, גיבורה שהפכה לנבל, נהנים מרמות כוח, ועוד). אין שמות במילון approved שחלים על הספר הזה.",
+  "glossary_candidates": [
+    { "en": "John Carreyrou", "he": "קארירו", "variants": ["קרירו"] },
+    { "en": "Bad Blood (שם הספר)", "he": "דם רע", "variants": ["באד בלאד"] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "ספרו של ג'ון קרירו משנת" },
+      "problem": "שם המחבר נכתב 'קרירו' בגוף הסיכום וב-author_he 'קארירו'. שתי צורות לאותו שם. הצורה עם א' נקראת נכון יותר בקול ותואמת את האתר",
+      "proposal": { "old": "ג'ון קרירו", "new": "ג'ון קארירו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "באד בלאד, סודות ושקרים בחברת הזנק מעמק הסיליקון" },
+      "problem": "שם הספר מופיע כתעתיק 'באד בלאד', ואילו title_he באתר הוא 'דם רע'. כלל התרגום העקבי של שמות ספרים דורש שם עברי אחד. אותו שם מופיע גם בפסקאות 35 ו-40",
+      "proposal": { "old": "באד בלאד, סודות ושקרים בחברת הזנק", "new": "דם רע: סודות ושקרים בחברת הזנק" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "בסיכום, באד בלאד מצטייר" },
+      "problem": "המשך של language-02: אותו שם ספר בצורת תעתיק במקום 'דם רע'",
+      "proposal": { "old": "בסיכום, באד בלאד מצטייר", "new": "בסיכום, דם רע מצטייר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "הביקורות על באד בלאד מתארות" },
+      "problem": "המשך של language-02: אותו שם ספר בצורת תעתיק במקום 'דם רע'",
+      "proposal": { "old": "הביקורות על באד בלאד", "new": "הביקורות על דם רע" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "לפי סקירתו את הספר" },
+      "problem": "מילת יחס שגויה: 'סקירתו את הספר'. סמיכות עם 'את' אינה תקינה",
+      "proposal": { "old": "לפי סקירתו את הספר", "new": "לפי ביקורתו על הספר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "והסכימו להסבירו החוצה למרות הפחד" },
+      "problem": "'להסבירו החוצה' מגושם, וההיגד 'הפער' בזכר לא ברור בקריאה ראשונה",
+      "proposal": { "old": "והסכימו להסבירו החוצה למרות הפחד", "new": "והסכימו לדבר עליו בפומבי למרות הפחד" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "רואים חלקים שונים ונהנים מרמות כוח שונות" },
+      "problem": "'נהנים מרמות כוח' ניסוח מטעה: המשמעות היא שיש להם רמות כוח שונות, לא שהם נהנים מהן",
+      "proposal": { "old": "רואים חלקים שונים ונהנים מרמות כוח שונות", "new": "רואים חלקים שונים ויש להם רמות כוח שונות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "סיפור על גיבורה שהפכה לנבל" },
+      "problem": "אי התאמה במין: 'גיבורה' בנקבה ו'נבל' בזכר",
+      "proposal": { "old": "סיפור על גיבורה שהפכה לנבל", "new": "סיפור על גיבורה שהפכה לדמות שלילית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "הרצון בטוב עלול להפוך לחומר שמגן על השקר" },
+      "problem": "'חומר שמגן' מטאפורה לא טבעית וקשה להבנה בהקראה",
+      "proposal": { "old": "להפוך לחומר שמגן על השקר", "new": "להפוך למגן של השקר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "כך הבדיקות היו עשויות להגיע מן המעבדה אל הציבור הרחב" },
+      "problem": "'כך' בפתיחה עמום (תוצאה או אופן?), והמשפט נקרא כאילו הבדיקות כבר לא הגיעו. קשה בקריאה ראשונה",
+      "proposal": { "old": "כך הבדיקות היו עשויות להגיע מן המעבדה אל הציבור הרחב", "new": "שותפויות כאלה היו עשויות להביא את הבדיקות מן המעבדה אל הציבור הרחב" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "שכבת הגנה על הנרטיב המרכזי" },
+      "problem": "'נרטיב' מילה לועזית שיש לה מקבילה עברית מקובלת",
+      "proposal": { "old": "שכבת הגנה על הנרטיב המרכזי", "new": "שכבת הגנה על הסיפור המרכזי" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "מן הלוגו המופיע במצגת" },
+      "problem": "'לוגו' מילה לועזית, ויש 'סמל'",
+      "proposal": { "old": "מן הלוגו המופיע במצגת", "new": "מן הסמל המופיע במצגת" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "נפרדת מן ההתלהבות מן החזון" },
+      "problem": "שתי מילות יחס 'מן' ברצף מכבידות על ההקראה",
+      "proposal": { "old": "נפרדת מן ההתלהבות מן החזון", "new": "נפרדת מההתלהבות מהחזון" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "הסיפור הרחב מתהווה מקשרים בין אנשים" },
+      "problem": "מילת יחס חסרה: 'מתהווה מקשרים' אינו טבעי",
+      "proposal": { "old": "הסיפור הרחב מתהווה מקשרים בין אנשים", "new": "הסיפור הרחב מתהווה מתוך קשרים בין אנשים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 4, "quote": "דווקא להפך." },
+      "problem": "'דווקא להפך' מדוברת ומיותרת. 'להפך' מספיק",
+      "proposal": { "old": "דווקא להפך.", "new": "להפך." },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 16, "quote": "מתוך הביקורות עולה ביקורת על העברה לא זהירה" },
+      "problem": "חזרה על השורש ב-ק-ר באותו משפט ('ביקורות... ביקורת')",
+      "proposal": { "old": "מתוך הביקורות עולה ביקורת על העברה לא זהירה", "new": "הביקורות מותחות ביקורת על העברה לא זהירה" },
+      "confidence": 0.4
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 36, "quote": "גם השפה של הצלחה וכישלון צריכה לכלול יותר ממשקיעים" },
+      "problem": "'השפה של הצלחה וכישלון' מעורפל בקריאה ראשונה. כוונת המשפט היא הדיון בהצלחה ובכישלון",
+      "proposal": { "old": "גם השפה של הצלחה וכישלון צריכה לכלול יותר ממשקיעים", "new": "גם הדיון בהצלחה ובכישלון צריך לכלול יותר ממשקיעים" },
+      "confidence": 0.5
+    }
+  ]
+}

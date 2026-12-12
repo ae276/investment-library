@@ -1,0 +1,15 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 12,
+      "quote": "התשובה שקיבל, לפי הספר, משקפת את מה שקארירו מכנה פחד מהחמצה:…"
+    },
+    "problem": "משפט של 37 מילים",
+    "confidence": 1
+  }
+]

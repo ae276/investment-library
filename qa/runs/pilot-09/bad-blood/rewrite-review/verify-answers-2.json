@@ -1,0 +1,15 @@
+{
+  "book": "bad-blood",
+  "round": "answers-2",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 5, "language": 5, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "1_source": "עבר. ב-Palo Alto Online (7.12.2022) כתוב: 'a prison term of 12 years and 11 months, followed by three years of supervised release'. הנוסח מופיע גם בפתיח וגם בתיאור המטא של העמוד. העמוד כותב 'A federal judge on Wednesday sentenced', ו-7.12.2022 אכן חל ביום רביעי, כך שגם התאריך בגוף נתמך. הנתון '155 months' לא מופיע בעמוד, וגם אין בו צורך. ה-excerpt ב-decisions.json הוא ציטוט מדויק מהעמוד. בנוסף נבדקו שוב ה-excerpts המעודכנים של ABC7 ('was sentenced to 135 months, or 11 1/4 years, in prison on Friday', בעמוד מ-18.11.2022) ושל NPR ('nearly 13 years in prison', וההרשעה ביולי בכל שנים עשר הסעיפים). שניהם ציטוטים ולא פרפרזה, כפי שנדרש ב-verify-answers-01.",
+    "2_scope": "עבר. ב-git diff מול HEAD של content/books/bad-blood.md יש רק השינויים שתועדו ב-verify-answers (הסרת provenance, הפסקה הנפרדת 'מחוץ לספר' וזיכוי הסעיפים, ועדכון פרק המקורות), ובנוסף שני שינויים חדשים. (1) שורת Palo Alto Online ברשימה שבתוך ה-div. (2) 'Palo Alto Online' במשפט 'העובדות האלה נלקחו מהדיווחים של...'. שני השינויים תואמים ל-follow_up[2] ולהכרעה הראשית ב-round_answers. ספירת המילים זהה למה שנמדד ב-verify-answers: פסקת האפילוג 134 מילים, פסקת הרקע 78 מילים. פסקת המקורות עלתה מ-151 ל-154 מילים, בדיוק שלוש המילים של 'Palo Alto Online'. ה-front matter לא השתנה מעבר להסרת provenance שכבר אושרה. מחוץ לקובץ הסיכום, ב-content/, ב-src/, ב-site.config.mjs וב-glossary אין שינוי. ב-decisions.json הוחלפו ה-excerpts, נוספו evidence_note ו-follow_up[2], והקובץ תקין כ-JSON.",
+    "3_lint": "עבר. node scripts/qa-lint.mjs bad-blood מחזיר '0 findings', והגרסה עם --json מחזירה []. אין ממצא חדש לעומת lint.json, ו-lint-01 נשאר סגור."
+  },
+  "scores_rationale": "accuracy 5: verify-answers-01 נסגר, כי לעונש של בלוואני, שתים עשרה שנים ואחד עשר חודשים, יש עכשיו מקור מוצג שאומר זאת במפורש. כל עובדות הרקע נתמכות בציטוטים. fidelity, coverage, structure ו-language: 5, ללא שינוי מ-verify-answers. audio 4: ללא שינוי, כי החלק של audio-11 לא הוחל לפי q13, אפשרות א, והוא עדיין מוריד. השינויים בסבב הזה נמצאים רק בפרק המקורות, שלא מוקרא. שערים: אין ממצא critical פתוח.",
+  "summary": "הבעיה היחידה מהבדיקה הקודמת נסגרה. Palo Alto Online כותב במפורש '12 years and 11 months', והוא מופיע עכשיו ברשימת המקורות ובמשפט המקורות, וה-excerpts ב-decisions.json הם ציטוטים מדויקים. מאז verify-answers השתנו רק פרק המקורות ו-decisions.json, ו-lint נקי."
+}
