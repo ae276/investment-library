@@ -102,17 +102,17 @@
     },
     "bad-blood": {
       "state": "needs-decision",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "run": "pilot-09",
       "scores": {
         "accuracy": 5,
-        "fidelity": 3,
-        "coverage": 3,
-        "structure": 4,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
         "language": 5,
-        "audio": 5
+        "audio": 4
       },
-      "weighted": 4.1
+      "weighted": 4.7
     },
     "barbarians-at-the-gate": {
       "state": "pending"
