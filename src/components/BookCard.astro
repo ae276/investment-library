@@ -1,17 +1,18 @@
 ---
-import { bookUrl, minutesLabel, stats, type Book, type Category } from '../lib/books';
+import { bookUrl, isDraft, minutesLabel, stats, type Book, type Category } from '../lib/books';
 import Cover from './Cover.astro';
 import PlayButton from './PlayButton.astro';
 interface Props { book: Book; cats: Category[] }
 const { book, cats } = Astro.props;
-const recorded = book.data.status === 'recorded';
 const s = stats(book);
-const dur = recorded ? minutesLabel(s.listenMin, s.listenExact) : 'בהפקה';
+const dur = minutesLabel(s.listenMin, s.listenExact);
+const draft = isDraft(book);
 ---
 <article class="card" data-book-id={book.data.id} data-slug={book.id}>
   <div class="cover-box">
     <a href={bookUrl(book)} tabindex="-1" aria-hidden="true"><Cover book={book} cats={cats} summary={dur} /></a>
-    {recorded && <PlayButton book={book} cats={cats} />}
+    {draft && <span class="draft-tag">טיוטה</span>}
+    <PlayButton book={book} cats={cats} />
   </div>
   <a class="card-link" href={bookUrl(book)}>
     <h3>{book.data.title_he}</h3>

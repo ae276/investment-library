@@ -44,9 +44,18 @@ export const bookCover = (b: Book) => {
   return existsSync(`public/covers/${b.id}.jpg`) ? url(`covers/${b.id}.jpg`) : c;
 };
 
-/** All books in catalog order (category order, then id). */
+/** A book is shown on the site only if it has a summary. Books without one stay in content/books (the work list), hidden. */
+export const hasSummary = (b: Book) => b.data.status === 'recorded' && wordCount(b.body) > 0;
+
+/** Final = passed quality control AND re-recorded afterwards. Every other book with a summary is a draft. */
+export const isFinal = (b: Book) =>
+  (b.data.qa_status === 'approved' || b.data.qa_status === 'approved-after-fixes') && Boolean(b.data.rerecorded);
+export const isDraft = (b: Book) => hasSummary(b) && !isFinal(b);
+
+/** Books to show on the site, in catalog order (category order, then id). Books without a summary are left out. */
 export async function allBooks() {
-  const [books, cats] = await Promise.all([getCollection('books'), getCollection('categories')]);
+  const [all, cats] = await Promise.all([getCollection('books'), getCollection('categories')]);
+  const books = all.filter(hasSummary);
   const order = new Map(cats.map((c, i) => [c.id, i]));
   return books.sort(
     (a, b) => order.get(a.data.category.id)! - order.get(b.data.category.id)! || a.data.id - b.data.id,
@@ -57,7 +66,7 @@ export async function allCategories() {
   return getCollection('categories');
 }
 
-/** Recently added recorded books, newest first. */
+/** Recently added books, newest first. */
 export function recent(books: Book[], n = 12) {
   return books
     .filter((b) => b.data.status === 'recorded')

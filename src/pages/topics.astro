@@ -1,30 +1,25 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
-import { allBooks, allCategories, categoryUrl, url } from '../lib/books';
+import { allBooks, allCategories, categoryUrl } from '../lib/books';
 
 const [books, cats] = await Promise.all([allBooks(), allCategories()]);
 const rows = cats.map((c) => {
   const inCat = books.filter((b) => b.data.category.id === c.id);
-  return { c, rec: inCat.filter((b) => b.data.status === 'recorded').length, all: inCat.length };
+  return { c, n: inCat.length };
 });
-const planned = books.filter((b) => b.data.status === 'planned').length;
 ---
 <Base title="נושאים" description="כל נושאי ספריית ההשקעות: השקעות ערך, מאקרו, משברים, אשראי, נדל״ן ועוד." nav="topics">
   <div class="wrap page-head">
     <h1 class="page-title">נושאים</h1>
     <p class="page-lead">{cats.length} תחומים, מהשקעות ערך ועד נדל"ן.</p>
     <div class="panel glass rows" style="margin-top: 24px">
-      {rows.map(({ c, rec, all }) => (
+      {rows.map(({ c, n }) => (
         <a href={categoryUrl(c.id)}>
-          <span class="title"><b>{c.data.name}</b><span>{rec} מוקלטים{all > rec ? ` · ${all - rec} בהפקה` : ''}</span></span>
+          <span class="title"><b>{c.data.name}</b><span>{n} מוקלטים</span></span>
           <small><Icon name="chev-left" size={12} /></small>
         </a>
       ))}
-      <a href={url('upcoming/')}>
-        <span class="title"><b>בהפקה</b><span>{planned} ספרים שעוד לא הוקלטו</span></span>
-        <small><Icon name="chev-left" size={12} /></small>
-      </a>
     </div>
   </div>
 </Base>
