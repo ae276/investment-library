@@ -1,0 +1,24 @@
+{
+  "book": "money-men",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 3, "coverage": 3, "structure": 4, "language": 4, "audio": 3 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "ב-diff יש 13 קטעים ו-14 החלפות (בפסקה 17 שתיים: fidelity-04 ו-language-14). כל אחת מהן תואמת את ה-change של הכרעת accept או modify, מילה במילה. כל 14 ההכרעות שבהן יש change הוחלו. אין שינוי שאין לו הכרעה.",
+    "source_verification": [
+      "facts-01/fidelity-05 (LRB): 'made extensive use of private detectives to follow him and there were repeated attempts to hack his email'. הנוסח החדש תואם, ואינו מייחס את הפעולות לגורם מסוים.",
+      "facts-02 (GIJN): 'he neglected to consult an FT attorney before posting the link'. תואם.",
+      "fidelity-04 (LRB): לפי הביקורת, האם היא ששלחה את הקבצים לעיתון ('actually it was the whistleblower's mother'). תואם.",
+      "structure-03 (LRB): 'seventy gigabytes of data proving that the company was falsifying its accounts by round-tripping', וגם העברות כספים 'just in time to satisfy the inspecting auditors'. 'הצביע על' זהיר יותר מהמקור, ו'תמונה מטעה בזמן בדיקה' נתמך במקור.",
+      "fidelity-06/coverage-02/language-17 (Spear's): 'If Money Men has a flaw, it's one that can't be helped'. מנהל בכיר ש-'disappears in the closing chapters'. הספר נכתב לפני המשפט הפלילי של המנכ״ל לשעבר. שם בדוי שלא נחשף. תואם. לא נוסף שם ולא יוחסו מעשים.",
+      "fidelity-02/fidelity-03: ייחוס ל'לפי הסקירה הזאת'. זה מצמצם את מה שמיוחס לספר, ולא מוסיף טענה. בהכרעה על fidelity-03 הובא ציטוט מ-GIJN, 'look at the amounts ... rather than the practices', והוא קיים במקור."
+    ],
+    "meaning_preserved": "שמונת תיקוני הלשון וההקראה (language-01, 08, 11, 12, 14, 16, 18) לא משנים אף טענה. language-18 ('באמינות החקירה') מתיישב עם ההקשר של תלונת BaFin נגד המחבר אצל לנצ'סטר.",
+    "front_matter": "זהה ל-before.md, כולל ה-blurb. גם פרק המקורות זהה. לא נוספה השלמת תוכן שמחייבת מקור חדש.",
+    "lint": "node scripts/qa-lint.mjs money-men --json מחזיר []. ב-lint.json הקודם היה [] גם כן, כך שאין ממצא חדש.",
+    "open_after_fixes": "נשארו פתוחים, ומורידים ציון, הממצאים שהועברו לאסף: fidelity-01 (major, ה-blurb, q2), coverage-01 (major, EY, q5), audio-02 (major, שם המחבר 'מקרום', q1), language-02 עד 07 (minor, q1 ו-q3), audio-03, fidelity-07, coverage-03, structure-01 ו-structure-02 (minor). אין ממצא critical פתוח."
+  },
+  "summary": "כל 14 ההחלפות תואמות את ההכרעות. תיקוני העובדה והייחוס אומתו מול LRB, Spear's ו-GIJN. ה-front matter ופרק המקורות לא השתנו, ו-lint נקי. הציונים בממדים נאמנות, כיסוי והקראה נשארים 3, כי שלושה ממצאי major הועברו לאסף (ה-blurb, EY ושם המחבר). אין ממצא critical, ולכן כל השערים עוברים. הסטטוס תלוי בתשובות ל-q1 עד q6."
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "major",
+    "location": {
+      "paragraph": 14,
+      "quote": "מנהל הקרן הלונדוני הסביר את המנגנון, ובלשונו: \"כשמזייפים רוו…"
+    },
+    "problem": "משפט של 55 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 48,
+      "quote": "כתב המחבר על תשובתו: \"הגנו על חושפי מידע, אמרתי, והכניסו אור…"
+    },
+    "problem": "משפט של 37 מילים",
+    "confidence": 1
+  }
+]
