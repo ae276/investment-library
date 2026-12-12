@@ -11,7 +11,7 @@ set -Eeuo pipefail
 
 : "${SLUG:?set SLUG to the book slug}"
 TAKE="${TAKE:-trial}"
-VOICE="${VOICE:-Charon}"
+VOICE="${VOICE:-Iapetus}"
 STYLE="${STYLE:-}"
 VOICES="${VOICES:-Charon,Sulafat,Sadaltager,Achird,Kore}"
 EAR="narration/$SLUG.ear-opening.md"

@@ -326,7 +326,7 @@ def main() -> None:
     ap.add_argument("--paragraphs", help="only these paragraphs of the spoken text, e.g. 1-7")
     ap.add_argument("--name", help="name of this take; default: the voice name")
     ap.add_argument("--model", default="gemini-3.8-flash-tts")
-    ap.add_argument("--voice", default="Charon")
+    ap.add_argument("--voice", default="Iapetus")
     ap.add_argument("--style", default="", help="one short, constant delivery direction; empty = the model's natural read")
     ap.add_argument("--audition", help="comma-separated voices: record only the first chunk with each")
     ap.add_argument("--max-tokens", type=int, default=400, help="input tokens per request (keep under ~500)")

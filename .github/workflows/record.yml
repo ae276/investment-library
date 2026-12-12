@@ -15,8 +15,8 @@ on:
         options: [trial, source, ear, audition, full]
         default: trial
       voice:
-        description: Voice name
-        default: Charon
+        description: Voice name (Iapetus was chosen on 12.12.2026)
+        default: Iapetus
       style:
         description: Style (optional; one short direction in English)
         default: ''
