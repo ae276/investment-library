@@ -17,9 +17,18 @@
   ],
   "books": {
     "100-baggers": {
-      "state": "in-review",
+      "state": "needs-decision",
       "date": "2026-12-12",
-      "run": "batch-01"
+      "run": "batch-01",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.5
     },
     "100-to-1-in-the-stock-market": {
       "state": "needs-decision",
