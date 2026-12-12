@@ -439,6 +439,7 @@ def main() -> None:
         chunk_dir.mkdir(parents=True, exist_ok=True)
         results, pieces, sr = [], [], 24000
         stopped = None
+        unanswered = []  # chunks the API never answered; the run goes on and they are retried next time
 
         for c in chunks:
             key = hashlib.sha1("|".join(["mock" if args.mock else args.model, voice, args.style, c["text"]]).encode()).hexdigest()[:10]
@@ -464,6 +465,11 @@ def main() -> None:
                     except QuotaStop as e:
                         stopped = str(e)
                         break
+                    except TimeoutError as e:
+                        unanswered.append(c["i"])
+                        print(f"  {c['i']:>3}  SKIPPED, no answer ({e}); paragraphs {c['paras']}: {c['text'][:80]}...", flush=True)
+                        pcm = None
+                        break
                     check = check_chunk(pcm, sr, c["words"])
                     fault = hard_fail(check, args)
                     if not fault or takes > args.retakes:
@@ -471,6 +477,8 @@ def main() -> None:
                     print(f"  {c['i']:>3}  retake: {fault}")
                 if stopped:
                     break
+                if pcm is None:
+                    continue
                 write_wav(path, pcm, sr)
             print(f"  {c['i']:>3}  {voice:<12} {check['seconds']:>6.1f}s  {check['wpm']:>5.1f} wpm  "
                   f"pitch {check['pitch_hz'] or '-':>6}  {'cached' if not takes else f'{takes} take(s)'}"
@@ -483,6 +491,10 @@ def main() -> None:
             print(f"\nQuota reached after {len(results)} of {len(chunks)} chunks. The recorded chunks are saved; "
                   f"run the same command again later to continue.\n  {stopped}")
             return
+        if unanswered:
+            print(f"\nNOT ASSEMBLED: {len(unanswered)} of {len(chunks)} chunks got no answer: {unanswered}. "
+                  f"The other chunks are saved; run the same take again to retry only these.")
+            sys.exit(3)
 
         if args.audition:
             pcm, _ = normalise(pieces[0], sr, args.lufs)
