@@ -1,0 +1,47 @@
+{
+  "book": "7-powers",
+  "round": "answers",
+  "result": "fail",
+  "scores": { "accuracy": 5, "fidelity": 3, "coverage": 4, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [
+    {
+      "id": "verify-answers-01",
+      "severity": "major",
+      "dimension": "fidelity",
+      "location": "פסקת הדוגמאות החדשה (q4), אחרי רשימת הקטגוריות, המשפט השלישי: 'אובר וליפט מדגימות יתרונות רשת, וגם את האפשרות שיותר מחברה אחת תיהנה מאותה רשת.'",
+      "problem": "הלמר מביא את אובר וליפט כדוגמה הפוכה: יש שם אפקט רשת, אבל אין כוח, כי שתי החברות נהנות ממנו. לדבריו היתרון של אובר הוא בעצם יתרון לגודל. בפסקה שמציגה 'דוגמאות שהלמר עצמו הביא' לקטגוריות, המשפט נשמע כאילו אובר היא הדוגמה שלו לכוח של יתרונות רשת. החלק השני של המשפט מזכיר את התחרות, אבל לא את המסקנה שאין כאן כוח. גם 'מאותה רשת' לא נאמר: כל חברה נהנית מאפקט רשת משלה באותו שוק.",
+      "evidence": [
+        { "url": "https://www.nfx.com/post/seven-powers", "excerpt": "They'll both benefit from the network economies and so it actually isn't a source of power." },
+        { "url": "https://www.nfx.com/post/seven-powers", "excerpt": "there are network effects here, but the problem is that more than one company can benefit." }
+      ],
+      "fix": "להחליף את המשפט בנוסח שמציג את אובר כדוגמת נגד, למשל: 'אובר וליפט משמשות אצלו דוגמה הפוכה: יש להן אפקט רשת, אבל מפני ששתיהן נהנות ממנו באותו שוק, הוא אינו מקור כוח.' בלי 'מאותה רשת'. אין צורך לשנות את פרק המקורות. התווית של NFX ('Helmer's company examples for the Powers') עדיין נכונה."
+    }
+  ],
+  "checks": {
+    "changes_vs_decisions": "כל השינויים ב-git diff HEAD תואמים להכרעות עם source: asaf. q1: ה-blurb, לפי ה-ready_text. q2: נוספה השורה provenance: unverified. q3: שש ההחלפות כלשונן (איחוד 25 לתוך 24, קיצור 38, משפט נמחק מ-30, משפט נמחק מ-28, פסקה 36 נמחקה, משפט על המבקרים נוסף לפסקה 1). q4: הפסקה החדשה כלשונה. q5: פסקאות 26 ו-29 ופרק המקורות. לא מצאתי שינוי בלי הכרעה, ולא הכרעת accept או modify שלא הוחלה.",
+    "front_matter": "השתנו רק שתי השורות של q1 ו-q2. אסף אישר את שתיהן, והמתזמר החיל אותן. provenance הוא שדה אופציונלי בסכמה. שאר השורות זהות.",
+    "sources_verified": [
+      { "claim": "נטפליקס כדוגמה ליתרונות לגודל: עלות התוכן מתחלקת בין המנויים", "url": "https://www.nfx.com/post/seven-powers", "excerpt": "The example I use in my book of scale economies is Netflix.", "result": "אומת. זו הדוגמה של הלמר עצמו" },
+      { "claim": "אובר וליפט כדוגמה ליתרונות רשת", "url": "https://www.nfx.com/post/seven-powers", "excerpt": "it actually isn't a source of power", "result": "הדוגמה של הלמר, אבל הוצגה הפוך. ראו verify-answers-01" },
+      { "claim": "טסלה מול יצרניות הרכב הוותיקות כדוגמה למיצוב נגדי", "url": "https://www.nfx.com/post/seven-powers", "excerpt": "this is what VW is facing now against Tesla", "result": "אומת. הלמר נוקב בפולקסווגן ואחר כך מרחיב ליצרניות הוותיקות. הטיעון על רשת הסוכנויות הוא של ג'ף לוסון, ולא נכנס לטקסט" },
+      { "claim": "הצוות היצירתי של פיקסאר כמשאב נדיר שמתחרים לא הצליחו להשיג", "url": "https://www.nfx.com/post/seven-powers", "excerpt": "The entire group is the cornered resource. ... If DreamWorks wanted to hire them away, they wouldn't go.", "result": "אומת. גם דיסני ניסתה לגייס חלק מהם בחזרה ולא הצליחה" },
+      { "claim": "דל מונטה כדוגמה למותג: משלמים יותר על מוצר זהה", "url": "https://www.nfx.com/post/seven-powers", "excerpt": "they'd probably find they were identical ... you'll pay more for the Del Monte brand", "result": "אומת. כל הדוגמאות נאמרו בפי הלמר, לא בתיבות העריכה של NFX (הן כוללות למשל את SAP, שלא נכנסה לטקסט)" },
+      { "claim": "ההגעה לכוח כמעשה יצירתי, לפענח ולא להעתיק", "url": "https://www.nfx.com/post/seven-powers", "excerpt": "getting to a position of power is a creative act ... You're not just copying something", "result": "אומת. התרגום נאמן" },
+      { "claim": "תכנון אסטרטגי הוא סתירה פנימית, ואסטרטגיה מעוצבת תוך כדי פעולה", "url": "https://www.nfx.com/post/seven-powers", "excerpt": "strategic planning is essentially an oxymoron ... you don't sit down and think through logically and design strategy, but you actually craft it", "result": "אומת. 'oxymoron' תורגם כ'סתירה פנימית', וזה מדויק. הלמר מייחס את רעיון ה-craft למינצברג. 'וניסוי' הוא הרחבה קלה של 'craft', ואינו משנה את הטענה. הערת סגנון בלבד" },
+      { "claim": "בחינת הכוח מול כל סוג של מתחרה: קיים ופוטנציאלי, ישיר ועקיף", "url": "https://acquired.fm/episodes/7-powers-with-hamilton-helmer", "excerpt": "you have to look at power versus every type of competitor. Existing and potential, but also direct and functional.", "result": "אומת. את 'functional' הלמר מגדיר כמי שעונה על אותו צורך בדרך אחרת. 'עקיף, כלומר מי שמציע פתרון אחר לאותו צורך' הוא תרגום נאמן. יחידת עסק וספקים לא מופיעים בראיון, ולכן נכון שהחלק על יחידת העסק נמחק ושהחלק על הספק סומן 'מעבר לדבריו'" }
+    ],
+    "chin": "בכל הקובץ אין 'צ'ין', 'קומונקוג' או Commoncog: לא בגוף, לא בפסקת ההסבר ולא ברשימת הקישורים. שתי הטענות שנשענו עליו נשענות עכשיו על NFX ועל Acquired, והסיפא מסומנת כהרחבה. לא נשארה טענה שנשענת עליו.",
+    "q3_cuts": "לא נעלם רעיון מרכזי. משפט הסיכום של 25 נשאר בתוך 24, שלושת המבקרים מיוחסים ב-38, ההקשר המקצועי של מרטין וקריבלו עבר לפסקה 1, וההשמטות שהיו בפסקה 36 מופיעות בפרק המקורות. אבד רק הצירוף 'מרטין מסכים עם רבים מרעיונות הספר', וזה ניואנס קטן. המעברים 27 ל-28, 29 ל-30 ו-'הספר מציע תרומה' ל-38 תקינים. 39 פסקאות, כולן מופרדות בשורה ריקה אחת, בלי שורות כפולות ובלי פסקאות דבוקות.",
+    "lint": "node scripts/qa-lint.mjs 7-powers --json החזיר []. אין ממצא חדש לעומת lint.json.",
+    "word_count": "3,145 מילים בטקסט המוקרא, בטווח של 3,000 עד 7,000.",
+    "audio": "שמות החברות החדשים (נטפליקס, אובר, ליפט, טסלה, פיקסאר, דל מונטה) כתובים בעברית ובכתיב המקובל בספרייה. אין מספרים, קיצורים או אותיות לטיניות בטקסט המוקרא. הטקסט מוכן להקראה."
+  },
+  "open_items": [
+    "verify-answers-01 (major, fidelity): אובר וליפט. ראו new_problems",
+    "הצעה, לא חוסם: בפסקת יתרונות הגודל (מיד אחרי הפסקה החדשה) המחשת עלות התוכן מיוחסת לקריבלו, אחרי שבפסקה הקודמת נטפליקס כבר הוצגה כדוגמה של הלמר. זו חזרה קלה (structure, minor). אפשר לשנות ל'גם קריבלו מביא את ההמחשה הזאת', או להשאיר",
+    "coverage-02 (minor): שיוך שאר הכוחות לשלבים. לא נמצא מקור מותר",
+    "language-03, 08 ו-12 (minor): נדחו"
+  ],
+  "summary": "תשובות אסף הוחלו כלשונן, ולא נשארה טענה שנשענת על צ'ין. הייחוסים החדשים להלמר ב-NFX וב-Acquired נאמנים, וה-lint נקי (3,145 מילים). בעיה חדשה אחת (major): בפסקת הדוגמאות אובר וליפט מוצגות כדוגמה לכוח של יתרונות רשת, אבל הלמר מביא אותן כדוגמה לאפקט רשת שאינו מקור כוח. צריך לתקן משפט אחד בסבב 2."
+}

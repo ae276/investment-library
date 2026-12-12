@@ -106,12 +106,13 @@
     { "lines": "448-451", "note": "The potash reader 'held onto it for 3 years' but 'sold it around 1996' after buying in 1992. The summary says 'after a few years'." },
     { "lines": "2181", "note": "Amazon valuation table header reads 'Price on 5/28/25', presumably 2015. Not used." },
     { "lines": "4301-4523", "note": "pdftotext running heads in chapter 12 read 'STOCK BUYBACKS' (layout artifact)." },
-    { "lines": "6031-6033", "note": "Akre's '$1 into nearly $20 vs $5.59 for the S&P 500' has no explicit period (the letters span 1993-2013). The summary gives no period." }
+    { "lines": "6031-6033", "note": "Akre's '$1 into nearly $20 vs $5.59 for the S&P 500' has no explicit period (the letters span 1993-2013). The summary gives no period." },
+    { "lines": "5379-5380 vs 5403", "note": "See's Candies: the book first gives 'about $4 million' of tangible assets, but doubling prices then requires '$8 million in additional investment', which implies $8 million of starting tangible assets (Buffett's 1983 letter is said to give $8 million; not verified in this session). The summary omits the starting figure, says 'מעט נכסים מוחשיים' as the book does, and keeps the consistent figures: $8 million added, $25 million gain in value, more than three to one vs one to one (rewrite-review, language-16)." }
   ],
   "glossary_candidates": [
     { "en": "Christopher Mayer", "he": "כריסטופר מאייר", "note": "as author_he; distinct from Jack Meyer 'ג'ק מאייר' (capital-allocators)" },
     { "en": "Thomas Phelps", "he": "תומס פלפס" },
-    { "en": "Chuck Akre", "he": "צ'אק אקרי", "note": "pronounced AK-ree" },
+    { "en": "Chuck Akre", "he": "צ'אק אייקר", "note": "pronounced AY-ker. Canonical form approved by Asaf (q3 of 100-to-1-in-the-stock-market, answers round, 12.12.2026); variant to flag: אקרי. All seven occurrences in this book replaced." },
     { "en": "Agora Financial", "he": "אגורה פייננשל", "note": "spelling follows the draft entry 'הפייננשל טיימס'" },
     { "en": "Wall Street Journal", "he": "הוול סטריט ג'ורנל" },
     { "en": "Barron's", "he": "בארונס" },
@@ -126,7 +127,7 @@
     { "en": "Hansen / Monster Beverage", "he": "הנסן / מונסטר" },
     { "en": "Chip Maloney", "he": "צ'יפ מאלוני" },
     { "en": "MTY Foods", "he": "אם טי וויי פודס" },
-    { "en": "Stanley Ma", "he": "סטנלי מה", "note": "'מה' alone reads as 'what'; always with the first name" },
+    { "en": "Stanley Ma", "he": "סטנלי מא", "note": "changed from 'סטנלי מה' (rewrite-review, language-01 + audio-04): 'מה' reads as the word 'what'; 'מא' is pronounced the same and is not a word. Always with the first name." },
     { "en": "Motilal Oswal", "he": "מוטילאל אוסוואל" },
     { "en": "Kevin Martelli", "he": "קווין מרטלי" },
     { "en": "AutoZone", "he": "אוטוזון" },
@@ -165,7 +166,7 @@
     { "en": "Eddie Lampert", "he": "אדי למפרט" },
     { "en": "Loews / Tisch family", "he": "לואוז / משפחת טיש" },
     { "en": "Pat Dorsey", "he": "פט דורסי" },
-    { "en": "Matthew Berry", "he": "מתיו ברי", "note": "'ברי' could be misread; always with the first name on first mention" },
+    { "en": "Matthew Berry", "he": "מתיו בֶּרִי", "note": "partial niqqud on the surname (rewrite-review, audio-05): unpointed 'ברי' can be read as 'בַּרִי'. Both occurrences in the body are pointed. Always with the first name on first mention." },
     { "en": "Dalbar", "he": "דלבר" },
     { "en": "Ralph Wanger", "he": "ראלף וונגר" },
     { "en": "Carson Block", "he": "קרסון בלוק" },
