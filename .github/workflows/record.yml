@@ -34,7 +34,7 @@ concurrency:
 jobs:
   record:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -43,13 +43,14 @@ jobs:
           cache: pip
           cache-dependency-path: scripts/record/requirements.txt
       - run: pip install -r scripts/record/requirements.txt
-      # Chunks recorded in earlier runs, so a take that stopped on the daily quota continues
-      - uses: actions/cache@v4
+      # Chunks recorded in earlier runs, so a take that stopped (quota, timeout, error) continues
+      - uses: actions/cache/restore@v4
         with:
           path: recordings
           key: recordings-${{ inputs.slug }}-${{ github.run_id }}
           restore-keys: recordings-${{ inputs.slug }}-
       - name: Record
+        timeout-minutes: 60
         env:
           # The repository secret is named GEMINI_API_KEY_FOR_RECORDER; GEMINI_API_KEY also works.
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_FOR_RECORDER || secrets.GEMINI_API_KEY }}
@@ -59,6 +60,12 @@ jobs:
           STYLE: ${{ inputs.style }}
           VOICES: ${{ inputs.voices }}
         run: bash scripts/record/run-take.sh
+      # Saved even when the recording failed or timed out, so the next run does not pay for those chunks again
+      - if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: recordings
+          key: recordings-${{ inputs.slug }}-${{ github.run_id }}
       - if: always()
         uses: actions/upload-artifact@v4
         with:

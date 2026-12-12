@@ -114,13 +114,37 @@ def make_client():
         from google import genai
     except ImportError:
         raise SystemExit("Missing SDK. Run: pip install -r scripts/record/requirements.txt")
-    return genai.Client(http_options={"api_version": "v1beta"})
+    # Client-level timeout (milliseconds) so no call, countTokens included, can wait forever.
+    return genai.Client(http_options={"api_version": "v1beta", "timeout": 240_000})
+
+
+def with_deadline(fn, seconds: float):
+    """Run fn() in a daemon thread and give up after `seconds`. A request that never answers
+    is abandoned instead of holding the whole run until the job timeout."""
+    import threading
+
+    box: dict = {}
+
+    def run():
+        try:
+            box["value"] = fn()
+        except BaseException as e:  # passed back to the caller
+            box["error"] = e
+
+    t = threading.Thread(target=run, daemon=True)
+    t.start()
+    t.join(seconds)
+    if t.is_alive():
+        raise TimeoutError(f"no answer from the API after {seconds:.0f}s")
+    if "error" in box:
+        raise box["error"]
+    return box["value"]
 
 
 def calibrate(client, model: str, sample: str) -> float | None:
     """Characters per input token for this text, from one countTokens call."""
     try:
-        total = client.models.count_tokens(model=model, contents=sample).total_tokens
+        total = with_deadline(lambda: client.models.count_tokens(model=model, contents=sample), 60).total_tokens
         return len(sample) / total if total else None
     except Exception as e:  # countTokens may not be offered for the TTS model
         print(f"  countTokens not available ({type(e).__name__}); using the default ratio")
@@ -168,13 +192,13 @@ def synthesize(client, model: str, voice: str, style: str, text: str, timeout: f
     content = {"type": "text", "text": text}
     if style:
         content["annotations"] = [{"type": "speech_metadata", "style": style}]
-    interaction = client.interactions.create(
+    interaction = with_deadline(lambda: client.interactions.create(
         model=model,
         input=[{"type": "user_input", "content": [content]}],
         response_format={"type": "audio"},
         generation_config={"speech_config": [{"voice": voice}]},
         timeout=timeout,
-    )
+    ), timeout + 15)
     return decode_audio(audio_from(interaction))
 
 
@@ -185,10 +209,11 @@ class QuotaStop(Exception):
 def synthesize_with_retry(client, args, text: str) -> tuple[np.ndarray, int]:
     waits = [20, 45, 90]
     for attempt in range(len(waits) + 1):
+        started = time.time()
         try:
             return synthesize(client, args.model, args.voice, args.style, text, args.timeout)
         except Exception as e:
-            msg = f"{type(e).__name__}: {e}"
+            msg = f"{type(e).__name__}: {e} (after {time.time() - started:.0f}s)"
             quota = "429" in msg or "RESOURCE_EXHAUSTED" in msg
             blocked = "content_blocked" in msg or "SAFETY" in msg
             # A request the API rejects outright (bad key, bad argument, unknown model) will not pass on a retry.
@@ -335,7 +360,7 @@ def main() -> None:
     ap.add_argument("--redo", help="comma-separated chunk numbers to record again")
     ap.add_argument("--retakes", type=int, default=2, help="automatic retakes of a faulty chunk")
     ap.add_argument("--rpm", type=float, default=8, help="requests per minute to stay under")
-    ap.add_argument("--timeout", type=float, default=180)
+    ap.add_argument("--timeout", type=float, default=120, help="seconds to wait for one request")
     ap.add_argument("--min-wpm", type=float, default=70)
     ap.add_argument("--max-wpm", type=float, default=240)
     ap.add_argument("--gap", type=float, default=0.7, help="seconds of silence between chunks")
@@ -408,6 +433,7 @@ def main() -> None:
             else:
                 while True:
                     takes += 1
+                    print(f"  {c['i']:>3}  requesting ({c['words']} words, take {takes}) {time.strftime('%H:%M:%S')}", flush=True)
                     wait = interval - (time.time() - last_call)
                     if needs_api and wait > 0:
                         time.sleep(wait)
