@@ -10,11 +10,12 @@ status: recorded
 blurb: "דיאנה הנריקס מתארת את הדרך למפולת אוקטובר 1987 ואת הסכנה שהמסחר והתשלומים יפסיקו לפעול: משבר הכסף של 1980, עליית המוסדות, חוזים עתידיים, ביטוח תיקים, היריבות בין ניו יורק לשיקגו, פיקוח מפוצל ואשראי חירום. סקירה מקורית בעברית על ההבדל בין הגנה בתיק בודד לבין סיכון מערכתי, לצד ביקורת על המשקל שניתן לרקע הכלכלי הרחב ועל גבולות ההסבר המוסדי. אינה הקראה, תחזית או מדריך מסחר."
 note: הקריסה של 1987
 src: true
+provenance: unverified
 audio:
   file: a-first-class-catastrophe.mp3
 cover: a-first-class-catastrophe.jpg
 added: 2026-11-16
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-13
 ---
 

@@ -1,6 +1,6 @@
 # דוח בקרת איכות: A Colossal Failure of Common Sense
 
-סבב `batch-02` · **סטטוס: ממתין להחלטתך** (`needs-decision`) · ממוצע משוקלל 4.3
+סבב `batch-02` · **סטטוס: מאושר אחרי תיקונים** (`approved-after-fixes`) · ממוצע משוקלל 4.3
 
 ## ציונים ושערים
 

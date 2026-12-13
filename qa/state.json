@@ -87,7 +87,7 @@
       "weighted": 4.4
     },
     "a-colossal-failure-of-common-sense-lawrence-mcdonald": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-13",
       "run": "batch-02",
       "scores": {
@@ -101,21 +101,21 @@
       "weighted": 4.3
     },
     "a-demon-of-our-own-design-richard-bookstaber": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-13",
       "run": "batch-02",
       "scores": {
         "accuracy": 5,
-        "fidelity": 4,
+        "fidelity": 5,
         "coverage": 4,
-        "structure": 3,
+        "structure": 4,
         "language": 4,
-        "audio": 4
+        "audio": 5
       },
-      "weighted": 4.2
+      "weighted": 4.6
     },
     "a-first-class-catastrophe": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-13",
       "run": "batch-02",
       "scores": {
@@ -143,18 +143,18 @@
       "weighted": 4.1
     },
     "a-man-for-all-markets": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-13",
       "run": "batch-02",
       "scores": {
         "accuracy": 5,
-        "fidelity": 4,
+        "fidelity": 5,
         "coverage": 4,
         "structure": 4,
         "language": 4,
         "audio": 5
       },
-      "weighted": 4.4
+      "weighted": 4.6
     },
     "a-monetary-history-of-the-united-states": {
       "state": "pending"

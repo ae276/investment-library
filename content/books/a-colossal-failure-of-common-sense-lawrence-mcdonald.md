@@ -1,20 +1,21 @@
 ---
 id: 261
 title: A Colossal Failure of Common Sense
-title_he: כישלון כביר של שכל ישר
+title_he: כישלון עצום של השכל הישר
 author: Lawrence McDonald
 author_he: לורנס מקדונלד
 year: 2009
 category: financial-history
 status: recorded
-blurb: "לורנס מקדונלד ופטריק רובינסון מתארים את נפילת ליהמן דרך עיניו של סוחר שעבד בחברה עד תחילת 2008. סקירה מקורית בעברית על אזהרות שלא שינו החלטות, מינוף, מימון ותמריצי צמיחה. בוחנת גם את מגבלות המספר מבפנים: עזיבתו לפני הקריסה, השחזור המאוחר של אירועים והנטייה להעדיף את קבוצתו ולהאשים את הצמרת. מבוססת על ביקורות מקצועיות מלאות, מתייחסת למהדורת 2009 ואינה הקראה, תחזית או ייעוץ השקעות."
+blurb: "לורנס מקדונלד ופטריק רובינסון מתארים את נפילת ליהמן דרך עיניו של סוחר שעבד בחברה עד שפוטר בתחילת 2008. הסקירה, המבוססת על ביקורות מקצועיות של מהדורת 2009, עוסקת באזהרות שלא שינו החלטות, במינוף ובתמריצי צמיחה, ובוחנת את מגבלות המספר: שחזור של אירועים שבהם לא היה נוכח והנטייה להעדיף את קבוצתו. אינה הקראה של הספר ואינה ייעוץ השקעות."
 note: קריסת ליהמן מבפנים
 src: true
+provenance: unverified
 audio:
   file: a-colossal-failure-of-common-sense-lawrence-mcdonald.mp3
 cover: a-colossal-failure-of-common-sense-lawrence-mcdonald.jpg
 added: 2026-11-17
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-13
 ---
 
