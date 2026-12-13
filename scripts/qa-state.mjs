@@ -3,7 +3,8 @@
 //
 //   node scripts/qa-state.mjs init            create state.json (keeps existing entries)
 //   node scripts/qa-state.mjs next            the next book(s) to review: the next pilot book while the pilot
-//                                             is running, afterwards the next batch of `batchSize` books
+//                                             is running, afterwards the next batch of `batchSize` books,
+//                                             in importance order (qa/priority.json)
 //   node scripts/qa-state.mjs set <slug> <state> [--run <id>] [--scores '{"accuracy":5,...}']
 //   node scripts/qa-state.mjs summary         counts per state
 //
@@ -50,7 +51,11 @@ if (cmd === 'init') {
     console.error('(resuming books left in review)');
   } else {
     const pilot = s.pilot.filter(open);
-    const list = pilot.length ? pilot.slice(0, 1) : Object.keys(s.books).filter(open).slice(0, s.batchSize);
+    // Importance order from qa/priority.json (see qa/priority.md); books missing from it come last, alphabetically.
+    const prio = existsSync('qa/priority.json') ? JSON.parse(readFileSync('qa/priority.json', 'utf8')).order : [];
+    const keys = Object.keys(s.books);
+    const ordered = [...prio.filter((k) => s.books[k]), ...keys.filter((k) => !prio.includes(k))];
+    const list = pilot.length ? pilot.slice(0, 1) : ordered.filter(open).slice(0, s.batchSize);
     console.log(list.join('\n'));
     console.error(pilot.length ? `(pilot: one book at a time, ${pilot.length} left)` : `(batch of ${list.length})`);
   }
