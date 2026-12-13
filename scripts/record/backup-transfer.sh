@@ -34,6 +34,20 @@ if [ "$MODE" = final ]; then
   mkdir -p "$WT/final"
   "${R2[@]}" get-object --bucket "$R2_BUCKET" --key "$KEY" "$WT/final/$SLUG.mp3" >/dev/null
   SIZE="$(stat -c %s "$WT/final/$SLUG.mp3")"
+  # Straight to Google Drive when the Apps Script uploader is set up (scripts/record/drive-upload.gs)
+  if [ -n "${DRIVE_UPLOAD_URL:-}" ] && [ -n "${DRIVE_UPLOAD_TOKEN:-}" ]; then
+    base64 -w0 "$WT/final/$SLUG.mp3" > /tmp/final.b64
+    ANSWER="$(curl -sS -L --max-time 600 -H 'Content-Type: text/plain' --data-binary @/tmp/final.b64 \
+      "$DRIVE_UPLOAD_URL?token=$(python3 -c 'import os,urllib.parse;print(urllib.parse.quote(os.environ["DRIVE_UPLOAD_TOKEN"]))')&name=$SLUG.mp3")"
+    echo "drive: $ANSWER"
+    GOT="$(echo "$ANSWER" | python3 -c 'import json,sys;d=json.load(sys.stdin);print(d.get("size") if d.get("ok") else "")' 2>/dev/null || true)"
+    if [ "$GOT" = "$SIZE" ]; then
+      echo "final: $KEY ($SIZE bytes) saved to Google Drive as $SLUG.mp3"
+      [ -n "${GITHUB_STEP_SUMMARY:-}" ] && echo "- Saved to Google Drive: $SLUG.mp3 ($SIZE bytes)" >> "$GITHUB_STEP_SUMMARY"
+      exit 0
+    fi
+    echo "::warning title=Drive upload failed::The Drive uploader answered: ${ANSWER:0:200}. Falling back to the transfer branch."
+  fi
   ( cd "$WT" && git add final && { git diff --cached --quiet || git commit -qm "Final recording: $SLUG ($SIZE bytes)"; } && git push -q origin "$BRANCH" )
   echo "final: $KEY ($SIZE bytes) -> branch $BRANCH, final/$SLUG.mp3"
   exit 0
