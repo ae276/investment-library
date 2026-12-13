@@ -1,0 +1,9 @@
+{
+  "book": "a-first-class-catastrophe",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 4, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "verify-1-01 תוקן: git diff HEAD מראה שינוי אחד בלבד בסיכום, בפסקה עשרים ואחת, והוא תואם את הכרעת ה-modify. ה-front matter לא השתנה. פתחתי את מוריס ב-Business Standard: 'at an impromptu news conference during the worst days of the crisis' תומך ב'מאוחר יותר, בימים הקשים ביותר של המשבר', ו-'Actually, Reagan was right. The economy was fine.' תומך ב'מוריס חולק עליה'. 'עליה' מתייחס להנריקס, ו'חולק על' בהקשר הזה נקרא חוֹלֵק בלי ניקוד, ולכן אין כאן הפרה של כלל אחת עשרה. המשפט באורך עשרים ושמונה מילים, הפסקה מאה ארבעים וחמש מילים, ו-lint ריק כמו ב-lint.json. accuracy עלה מ-3 ל-4. נשארו פתוחים שמונת הייחוסים למהטה ולשולמן, שעדיין לא אומתו (minor), ו-q1 על provenance, שממתינה לאסף ואינה critical."
+}

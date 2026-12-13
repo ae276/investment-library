@@ -1,0 +1,21 @@
+{
+  "book": "a-man-for-all-markets",
+  "round": 1,
+  "result": "fail",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [
+    {
+      "id": "verify-1-01",
+      "check": 2,
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "היל, לעומתם, מעיר שהמחבר רומז על קרבה לפרס נובל בלי לפרט." },
+      "problem": "המילים 'בלי לפרט' מייחסות להיל ביקורת שאינה בדבריו. היל כותב רק שתורפ 'suggests he scooped' את שולס ובלאק, ושהמשמעות היא שפרס הנובל היה יכול להיות שלו. בשום מקום הוא לא כותב שתורפ לא מפרט את הטענה. ההערה היחידה שלו על פרט חסר נוגעת לרווחים של תורפ ('doesn't say how much he earned'), ולא לתמחור האופציות או לנובל. המילים האלה הגיעו מהפרפרזה של הסוקר בממצא fidelity-03 ולא מהמקור.",
+      "evidence": { "url": "https://www.hillinvestmentgroup.com/2017/06/26/if-anyone-could-beat-the-market/", "excerpt": "The implication is that Nobel prize would have been his, had he played his cards right." },
+      "proposal": { "old": "מעיר שהמחבר רומז על קרבה לפרס נובל בלי לפרט.", "new": "מעיר שהמחבר רומז שפרס נובל יכול היה להיות שלו, ומציין שייתכן שבסיפור יש הגזמות." },
+      "note": "חלופה מינימלית: למחוק רק את 'בלי לפרט'. החלק השני בהצעה נשען על 'a few potential exaggerations' של היל, שהעורך עצמו כבר בדק ב-fidelity-03, והוא שומר על הניגוד שיוצרת המילה 'לעומתם'."
+    }
+  ],
+  "summary": "כל אחד מעשרים ותשעה גושי השינוי תואם הכרעה ב-decisions.json. כל הכרעות accept ו-modify הוחלו. ה-front matter לא השתנה. ה-lint נקי, ואין בו ממצא חדש. ארבע השאלות לאסף (q1 עד q4) לא הוחלו, כנדרש. בדקתי את הייחוסים החדשים מול המקורות עצמם, והם תואמים: טאלב בהקדמה ('at times… James Bond thriller'), המחשב הלביש ב-FAJ, באפט ב-1969, קתדרה עם משיכה של שני אחוזים, Thorp-Black-Scholes ברציונל ווק, שלושת העקרונות ו-clearly reasoned opinions ב-FAJ, וסגירת הקרן בשתי הביקורות. בעיה חדשה אחת: 'בלי לפרט' שנוסף לדברי היל אינו במקור. התיקון הוא מילה אחת או שתיים. את פרופיל muckrack של נגרג'אן לא יכולתי לפתוח, אבל הניסוח החדש בפרק המקורות (שאינו מוקרא) זהיר יותר מהקודם, ולא נוספה בו טענה חדשה. הציונים משקפים גם את הממצאים שנדחו ואת אלה שהועברו לאסף: language-01, fidelity-06, הקיצור של פסקה שלוש לפי q4, structure-02 ו-coverage-02/03."
+}

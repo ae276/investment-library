@@ -1,0 +1,9 @@
+{
+  "book": "a-man-for-all-markets",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "לפי git diff HEAD, מאז סבב 1 השתנה בקובץ רק משפט אחד בפסקה שמונה עשרה. השינוי תואם בדיוק את הכרעת ה-modify ל-verify-1-01 ב-decisions.json. ה-front matter לא השתנה, וה-lint מחזיר מערך ריק, כלומר אין ממצא חדש לעומת lint.json. בדקתי את המאמר של היל: 'The implication is that Nobel prize would have been his, had he played his cards right' תואם את 'רומז שפרס נובל יכול היה להיות שלו', והמילים 'בלי לפרט' הוסרו. ההחלטה לא להוסיף 'הגזמות' מוצדקת, כי 'a few potential exaggerations' מופיע בפסקה השנייה של המאמר ומתייחס לסיפור כולו, ואילו הטענה על שולס, בלאק והנובל מופיעה רק בפסקה הרביעית. אם המילה תיכנס כאן, היא תיקרא כהסתייגות מהטענה הזאת דווקא. 'לעומתם' עדיין מוצדק, כי היל מציג את הדבר כרמז של המחבר ולא כהישג. 'שלו' מתייחס בבירור למחבר, והמקרה שונה מ-language-18. הציונים זהים לסבב 1: ממצא verify-1-01 היה minor ונסגר. הממצאים שנדחו והאלה שהועברו לאסף (language-01, fidelity-06, fidelity-07 ושאלות q1 עד q4) עדיין מורידים. אף אחד מהם אינו critical."
+}

@@ -1,0 +1,79 @@
+{
+  "book": "a-history-of-interest-rates",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו 32 טענות: 23 אומתו, 2 אי-דיוקים קלים בייחוס למרקל (minor), 7 לא ניתנות לאימות (4 על הסקירה המיוחסת לצ'רלס לאונרד, 1965, ו-2 על תוכן פרק הפתיחה; בסך הכול ממצא major אחד ו-4 minor), ואין סתירה מהותית. אומתו: המחברים, המהדורה הראשונה (1963, הומר לבדו), תרומתו של סילה למהדורות המאוחרות, המהדורה הרביעית (אוגוסט 2005, פרק 29 עד 2005), מבנה הספר ותוכן העניינים (כולל יפן, רוסיה, סין, אמריקה הלטינית ואזור הסטרלינג), ההמלצה של דייוויד ג'ראצ'וטי (עורך ראשי של REP. Magazine) ורוב מסקנותיו של דייוויד מרקל (Aleph Blog, 2008). הערות לעורך: פרק המקורות ריק, ואפשר להוסיף אליו את המקורות שאומתו: wealthmanagement.com/wealth-management-industry-trends/educate-yourself-on-the-beach, alephblog.com/?p=1174, ותוכן העניינים באתר Wiley. ההמלצה של ג'ראצ'וטי היא מיולי 2004, כלומר נכתבה על המהדורה השלישית ולא על הרביעית. השתמשתי ב-27 שאילתות, ולא נשארו טענות שלא נבדקו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 7, "quote": "סקירה מוקדמת של הספר, שכתב צ'רלס לאונרד בשנת אלף תשע מאות שישים וחמש, מדגישה נקודה חשובה" },
+      "problem": "לא מצאתי במאגרים (Cambridge/JEH, RePEc, JSTOR דרך חיפוש) סקירה של הספר מאת צ'רלס לאונרד משנת 1965. הסקירה המוקדמת שכן נמצאה היא של J. K. Horsefield ב-Journal of Economic History, ספטמבר 1964. מצאתי רק את Charles F. Leonard, הוגה ג'ורג'יסטי שכתב ב-1964 על ריבית והון, ולא את הסקירה עצמה. שלוש פסקאות (7, 11, 27) מייחסות לסקירה הזאת תוכן, והסייג בפסקה 27 נשען עליה. אם העורך מאתר את המקור, כדאי להשאיר את הייחוס ולהוסיף את המקור לפרק המקורות. אם לא, יש להסיר את הייחוס.",
+      "evidence": { "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/history-of-interest-rates-2000-b-c-to-the-present-by-sidney-homer-new-brunswick-n-j-rutgers-university-press-1963-pp-xvi-617-1000/AA46C1C25E72172CC9DF91C203DB63F6", "excerpt": "A History of Interest Rates, 2000 B. C. to the Present. By Sidney Homer, New Brunswick, N. J.: Rutgers University Press, 1963." },
+      "proposal": { "old": "סקירה מוקדמת של הספר, שכתב צ'רלס לאונרד בשנת אלף תשע מאות שישים וחמש, מדגישה נקודה חשובה", "new": "אפשר להדגיש כאן נקודה חשובה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "הסקירה המוקדמת של לאונרד מתארת את השילוב שהתפתח בהדרגה" },
+      "problem": "ייחוס נוסף לסקירה של לאונרד שלא ניתן לאמת (ראו facts-01). אם המקור לא יאותר, יש להסיר את הייחוס.",
+      "evidence": { "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/history-of-interest-rates-2000-b-c-to-the-present-by-sidney-homer-new-brunswick-n-j-rutgers-university-press-1963-pp-xvi-617-1000/AA46C1C25E72172CC9DF91C203DB63F6", "excerpt": "A History of Interest Rates, 2000 B. C. to the Present. By Sidney Homer, New Brunswick, N. J.: Rutgers University Press, 1963." },
+      "proposal": { "old": "הסקירה המוקדמת של לאונרד מתארת את השילוב שהתפתח בהדרגה", "new": "אפשר לתאר את השילוב שהתפתח בהדרגה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "הסקירה המוקדמת של לאונרד מציינת שהוא מספק גורמים והקשרים" },
+      "problem": "ייחוס שלישי לסקירה של לאונרד שלא ניתן לאמת (ראו facts-01). הסייג עצמו סביר, אבל אם המקור לא יאותר צריך להציג אותו כהערכת הסקירה ולא כדברי מבקר.",
+      "evidence": { "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/history-of-interest-rates-2000-b-c-to-the-present-by-sidney-homer-new-brunswick-n-j-rutgers-university-press-1963-pp-xvi-617-1000/AA46C1C25E72172CC9DF91C203DB63F6", "excerpt": "A History of Interest Rates, 2000 B. C. to the Present. By Sidney Homer, New Brunswick, N. J.: Rutgers University Press, 1963." },
+      "proposal": { "old": "הסקירה המוקדמת של לאונרד מציינת שהוא מספק גורמים והקשרים", "new": "כאוסף היסטורי, הוא מספק גורמים והקשרים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "בפרק הפתיחה מבחינים המחברים בין מתנה, הלוואה והלוואה בריבית לפי ציפיית ההחזר." },
+      "problem": "לפי תוכן העניינים, הפרק הראשון עוסק באשראי ובריבית בתקופה הפרהיסטורית והפרימיטיבית, ולכן ההתייחסות להשערות על שלבים פרהיסטוריים מאומתת. אבל לא מצאתי מקור מורשה שמאמת את ההבחנה הספציפית בין מתנה, הלוואה והלוואה בריבית. ההבחנה עומדת גם בלי הייחוס לספר.",
+      "evidence": { "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471732834,descCd-tableOfContents.html", "excerpt": "Prehistoric and Primitive Credit and Interest" },
+      "proposal": { "old": "בפרק הפתיחה מבחינים המחברים בין מתנה, הלוואה והלוואה בריבית לפי ציפיית ההחזר.", "new": "אפשר להבחין בין מתנה, הלוואה והלוואה בריבית לפי ציפיית ההחזר." },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "בפרק הפתיחה מופיעה חלוקה בין הלוואות יצרניות ארוכות" },
+      "problem": "לא מצאתי מקור מורשה שמאמת את החלוקה לארבעה סוגי הלוואות בפרק הפתיחה: יצרניות ארוכות, אשראי שוטף קצר, צריכה וממשלות. תוכן העניינים מאמת רק את נושא הפרק.",
+      "evidence": { "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471732834,descCd-tableOfContents.html", "excerpt": "Prehistoric and Primitive Credit and Interest" },
+      "proposal": { "old": "בפרק הפתיחה מופיעה חלוקה בין הלוואות יצרניות ארוכות", "new": "אפשר להבחין בין הלוואות יצרניות ארוכות" },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "עשויים להיות חזקים יותר מכפי שנראה בזמן אמת" },
+      "problem": "מרקל כותב שהמחזור הכלכלי בעולם מתואם בדרך כלל יותר מכפי שרוב האנשים מאמינים, גם בעת העתיקה. הוא לא כותב 'יותר מכפי שנראה בזמן אמת'. הסטייה קטנה אבל משנה את הדגש.",
+      "evidence": { "url": "https://alephblog.com/?p=1174", "excerpt": "The economic cycle across the world is usually more correlated than most people believe" },
+      "proposal": { "old": "עשויים להיות חזקים יותר מכפי שנראה בזמן אמת", "new": "חזקים בדרך כלל יותר מכפי שרוב האנשים מאמינים, גם בעת העתיקה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "הוא אף מציע שהדגשה רבה יותר של נושאים כלליים הייתה יכולה לייצר ספר קצר ונגיש יותר." },
+      "problem": "האמירה לא מופיעה בגוף הסקירה של מרקל. היא מופיעה בתשובה שלו לתגובה של קורא, והיא מתייחסת לנושאים רחבים במאות התשע עשרה והעשרים. המילה 'נגיש' לא מופיעה במקור.",
+      "evidence": { "url": "https://alephblog.com/?p=1174", "excerpt": "It could have been a shorter book if they had focused more on broad themes in the 1800s and 1900s" },
+      "proposal": { "old": "הוא אף מציע שהדגשה רבה יותר של נושאים כלליים הייתה יכולה לייצר ספר קצר ונגיש יותר.", "new": "בתשובה לקורא הוא אף הוסיף שהספר היה יכול להיות קצר יותר אילו התמקד בנושאים רחבים במאות התשע עשרה והעשרים." },
+      "confidence": 0.75
+    }
+  ]
+}

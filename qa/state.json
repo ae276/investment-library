@@ -87,19 +87,74 @@
       "weighted": 4.4
     },
     "a-colossal-failure-of-common-sense-lawrence-mcdonald": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-13",
+      "run": "batch-02",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.3
     },
     "a-demon-of-our-own-design-richard-bookstaber": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-13",
+      "run": "batch-02",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.6
     },
     "a-first-class-catastrophe": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-13",
+      "run": "batch-02",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.1
     },
     "a-history-of-interest-rates": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-13",
+      "run": "batch-02",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.1
     },
     "a-man-for-all-markets": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-13",
+      "run": "batch-02",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.6
     },
     "a-monetary-history-of-the-united-states": {
       "state": "pending"

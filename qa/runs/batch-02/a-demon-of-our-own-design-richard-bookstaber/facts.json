@@ -1,0 +1,79 @@
+{
+  "book": "a-demon-of-our-own-design-richard-bookstaber",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו 34 טענות: 27 אומתו, 0 סותרות, 7 לא ניתנות לאימות (כולן minor). אין עותק של הספר, ולכן הבדיקה נשענה על מקורות משניים: Fridson באתר CFA, Larsson ב-Investing By The Books, הפרופיל והתמליל של NPR, תוכן העניינים של Wiley באתר O'Reilly והבלוג של המחבר. העובדות המרכזיות אומתו: שנת אלפיים ושבע, התפקידים במורגן סטנלי ובסלומון, ביטוח התיק דרך חוזים עתידיים ב-1987, פרקי סלומון ו-LTCM, דוגמת רוסיה וברזיל, והביקורות של Fridson ו-Larsson. כל שבע הטענות שלא אומתו מיוחסות ל-Financial Times (הביקורת של Authers והריאיון עם המחבר), שנמצא מאחורי חומת תשלום ולא נפתח, או לדיון על שקיפות שלא נמצא לו מקור. 27 שאילתות וקריאות מקור נוצלו, ולא נשארו טענות שלא נבדקו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "בריאיון המשלים בפייננשל טיימס הוא מסביר מדוע שקט בשוק לא בהכרח העיד על עומק רב" },
+      "problem": "לא ניתן לאמת. הייחוס לריאיון ב-FT לא נבדק, כי ft.com חסום בחומת תשלום. נושא סלומון מאומת: לפי תוכן העניינים, פרקים ארבע וחמש עוסקים בסלומון ובסגירת יחידת הארביטראז' שלה. ההסבר על שוק שקט שהמתין לפירוק לא נמצא במקור פתוח. אם העורך לא יכול לאשר את הטקסט ב-FT, מוצע לייחס את הדברים למחבר בלי לנקוב במקור.",
+      "evidence": { "url": "https://gfmag.com/features/a-demon-of-our-own-design-markets-hedge-funds-and-the-perils-of-financial-innovation/", "excerpt": "From the 1987 crash to Citigroup closing the Salomon Arb unit" },
+      "proposal": { "old": "בריאיון המשלים בפייננשל טיימס הוא מסביר מדוע שקט", "new": "לפי המחבר, שקט" },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "גם בריאיון המקצועי בוקסטבר מכיר בחשיבותם של תמחור, מיפוי חשיפות ומבחני קיצון" },
+      "problem": "לא ניתן לאמת. מדובר בריאיון ב-FT, שחסום בחומת תשלום. הרקע של המחבר כמנהל סיכונים מאומת, ולכן מוצע לבסס את המשפט עליו ולא על הריאיון.",
+      "evidence": { "url": "https://en.wikipedia.org/wiki/Richard_Bookstaber", "excerpt": "In 1994 he moved to Salomon Brothers where he was the Managing Director in charge of firmwide risk." },
+      "proposal": { "old": "גם בריאיון המקצועי בוקסטבר מכיר", "new": "גם בוקסטבר עצמו, כמי שעסק בניהול סיכונים, מכיר" },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "המבקר בפייננשל טיימס מדגיש את הדימוי הזה." },
+      "problem": "לא ניתן לאמת שהמבקר ב-FT מדגיש את דימוי התיקן, כי הביקורת חסומה בחומת תשלום. בקטע של FT שמצוטט באתר Powell's אין אזכור של תיקנים. מה שכן מאומת: הדימוי מרכזי בספר, ופרק עשר נקרא Cockroaches and Hedge Funds.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/a-demon-of/9781118045589/", "excerpt": "Chapter 10: Cockroaches and Hedge Funds" },
+      "proposal": { "old": "המבקר בפייננשל טיימס מדגיש את הדימוי הזה.", "new": "אחד מפרקי הספר אף נקרא על שם התיקנים וקרנות הגידור." },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "גם המבקר בעיתון הפיננסי מעלה שאלה דומה." },
+      "problem": "לא ניתן לאמת את הייחוס ל-FT, כי הביקורת חסומה בחומת תשלום. שאלה דומה, איך יגרמו לשחקנים לוותר על חדשנות מופרזת, מאומתת אצל Fridson. מוצע לייחס אותה אליו.",
+      "evidence": { "url": "https://rpc.cfainstitute.org/research/financial-analysts-journal/2007/a-demon-of-our-own-design-markets", "excerpt": "How 'we' can be induced to refrain from excessive innovation is left unexplained." },
+      "proposal": { "old": "גם המבקר בעיתון הפיננסי מעלה שאלה דומה.", "new": "גם הביקורת של פרידסון מובילה לשאלה דומה." },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "אבל בריאיון המקצועי המלא הוא מציע להבחין בין פיקוח ישיר על קבוצה מגוונת של קרנות" },
+      "problem": "לא ניתן לאמת את ההבחנה הזאת בריאיון ב-FT, שחסום בחומת תשלום. הכיוון הכללי עקבי עם עמדות המחבר מאותה תקופה, כלומר שליטה במינוף והגבלת מרוץ המוצרים החדשים, לפי עדותו בקונגרס כפי שפורסמה ב-Multinational Monitor. ההבחנה המפורשת בין קרנות לבנקים לא נמצאה במקור פתוח. העורך צריך לאשר אותה מול FT או לרכך את הייחוס.",
+      "evidence": { "url": "https://www.multinationalmonitor.org/mm2008/072008/bookstaber.html", "excerpt": "I suggest the regulatory system actively engage in controlling leverage and in limiting the arms race of innovative products." },
+      "proposal": { "old": "אבל בריאיון המקצועי המלא הוא מציע להבחין", "new": "אבל בהתבטאויותיו מאותה תקופה הוא מציע להבחין" },
+      "confidence": 0.45
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "בוקסטבר מדגיש את האפשרות שהידיעה עצמה תשנה את המערכת." },
+      "problem": "לא ניתן לאמת. לא נמצא מקור, לא ביקורת ולא ריאיון, שמייחס לבוקסטבר את הטענה שפרסום מידע על חשיפות ישנה את המערכת. תוכן העניינים מראה רק תת-פרק בשם Too much Information בפרק עשר, וזה לא מספיק. מוצע לנסח כפרשנות ולא כעמדה מפורשת של המחבר.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/-/9781118045589/", "excerpt": "Too much Information" },
+      "proposal": { "old": "בוקסטבר מדגיש את האפשרות שהידיעה עצמה תשנה את המערכת.", "new": "מן הדיון בספר אפשר להבין שהידיעה עצמה עשויה לשנות את המערכת." },
+      "confidence": 0.4
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "אך גם הוא אינו מניח שהענף יוותר בקלות על רווחים" },
+      "problem": "חלק מאומת וחלק לא. הקטע של FT שמצוטט באתר Powell's מתאר את הספר כבהיר ורלוונטי למשבר הנזילות, וזה מאומת. לעומת זאת, הטענה שהמבקר ב-FT לא מניח שהענף יוותר על רווחים לא אומתה, כי הביקורת המלאה חסומה. מוצע להשמיט את החצי הזה.",
+      "evidence": { "url": "https://www.powells.com/book/-9780471227274", "excerpt": "The book covers a lot about risk management that is relevant to capital markets conditions today and the liquidity crisis." },
+      "proposal": { "old": ", אך גם הוא אינו מניח שהענף יוותר בקלות על רווחים", "new": "" },
+      "confidence": 0.45
+    }
+  ]
+}

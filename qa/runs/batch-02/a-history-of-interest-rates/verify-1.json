@@ -1,0 +1,74 @@
+{
+  "book": "a-history-of-interest-rates",
+  "round": 1,
+  "result": "fail",
+  "scores": { "accuracy": 3, "fidelity": 3, "coverage": 4, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "checks": {
+    "changes_match_decisions": "pass: כל שינוי בגוף הטקסט ובפרק המקורות תואם הכרעה ב-decisions.json, וכל הכרעות accept ו-modify הוחלו. נבדק בהשוואה מילה במילה בין before.md לקובץ הנוכחי.",
+    "front_matter": "pass: לא השתנה (זהה ל-before.md, כולל provenance: unverified).",
+    "lint": "pass: node scripts/qa-lint.mjs --json מחזיר [], כמו lint.json.",
+    "leonard": "בטקסט המוקרא לא נשאר ייחוס ללאונרד. השם עדיין מופיע בפסקת הפתיחה של פרק המקורות, ראו new_problems.",
+    "numbers": "בתוכן החדש אין שיעורי ריבית. השנים שנוספו (אלף שבע מאות, אלף ותשע מאות, אלף תשע מאות ארבעים ושש עד אלף תשע מאות ותשעים, אלפיים וארבע) אומתו מול תוכן העניינים של Wiley ומול WealthManagement. המספר היחיד בטקסט כולו הוא הדוגמה של מאה וחמישה שקלים, שהייתה קיימת קודם ומסומנת כהמחשה של הסוקר.",
+    "sources_opened": "Wiley TOC, Boffins (תיאור המו\"ל), Everand (מבוא ופרק 1), Aleph Blog, WealthManagement, Cambridge/JEH. אומתו: פסקה 2 (שני הציטוטים מהמבוא, ג'ראצ'וטי ביולי 2004 על המהדורה השלישית), פסקה 9 (פרק 6), פסקה 18 (פרקים 17-18 על ארצות הברית, פרק 18 הארוך בספר, כ-71 עמודים), פסקה 23 (מסקנה 6 של מרקל), פסקה 27 (התשובה לקורא מ-30.12.2009), פסקה 28 (\"It is not the purpose of this book...\", \"none will be sponsored\"), המסקנה השביעית של מרקל, סולון, \"לא יופתע מתנודתיות\", ירידה מימי הביניים עד אמצע המאה העשרים, הסקירה של הורספילד מ-1964 בלי שום אזכור ללאונרד. הבעיות שנמצאו מפורטות ב-new_problems."
+  },
+  "new_problems": [
+    {
+      "id": "verify-1-01",
+      "check": 2,
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 15, "quote": "לדבריהם, אפשר לזהות ירידה הדרגתית בריבית כל עוד אומה או תרבות התפתחה ושגשגה, ועלייה חדה כאשר היא שקעה ונפלה." },
+      "problem": "הכללה שמיוחסת למחברים. במבוא הדפוס הזה מתואר רק לגבי שלוש תרבויות עתיקות, בבל, יוון ורומא, והמבוא אף מסייג שההיסטוריה אינה חייבת לחזור על עצמה בדפוס מסודר. הסיכום מציג אותו כחוק כללי לכל אומה. בפסקה 16 הסיכום נשען על ההכללה הזאת ('מתיישבת עם הדפוס שבמבוא: ירידה בריבית בתקופות של שגשוג, ועלייה כשהיסודות מתערערים').",
+      "evidence": { "url": "https://www.everand.com/book/343305125/A-History-of-Interest-Rates", "excerpt": "Introduction, on Babylonia, Greece and Rome: \"a progressive decline in interest rates as the nation or culture developed and throve\"; history need not \"repeat itself in any neat pattern\"" },
+      "fix": {
+        "old": "לדבריהם, אפשר לזהות ירידה הדרגתית בריבית כל עוד אומה או תרבות התפתחה ושגשגה, ועלייה חדה כאשר היא שקעה ונפלה.",
+        "new": "לדבריהם, בבבל, ביוון וברומא ירדה הריבית בהדרגה כל עוד התרבות התפתחה ושגשגה, ועלתה בחדות כאשר היא שקעה ונפלה. הם גם מסייגים שההיסטוריה אינה חייבת לחזור על עצמה בדפוס מסודר.",
+        "also": "בפסקה 16: 'והיא מתיישבת עם הדפוס שבמבוא: ירידה בריבית בתקופות של שגשוג, ועלייה כשהיסודות מתערערים' → 'והיא מזכירה את הדפוס שהמחברים מתארים בעולם העתיק'."
+      }
+    },
+    {
+      "id": "verify-1-02",
+      "check": 2,
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 15, "quote": "עלו ריביות שוק רבות לטווח ארוך, על לווים איתנים, לרמות שלא נראו קודם לכן." },
+      "problem": "המבוא מסייג במפורש: לרמות שלא נראו 'בהיסטוריה המודרנית'. בלי הסייג, בספר שמתחיל בעולם העתיק, שבו הריביות היו גבוהות יותר, המשפט אומר שזו הייתה הריבית הגבוהה בכל ההיסטוריה. זה שינוי משמעות.",
+      "evidence": { "url": "https://www.everand.com/book/343305125/A-History-of-Interest-Rates", "excerpt": "\"pushed many long-term market rates on prime credits up to levels never before approached, much less reached, in modern history\"" },
+      "fix": { "old": "לרמות שלא נראו קודם לכן.", "new": "לרמות שלא נראו קודם לכן בעת החדשה." }
+    },
+    {
+      "id": "verify-1-03",
+      "check": 2,
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "לפי אותו תיאור, התנודתיות העצומה של הריבית במאה העשרים מעידה שזו תקופה של הפרזות פוליטיות וכלכליות. זו טענה פרשנית מפורשת של המחברים," },
+      "problem": "שתי בעיות. (א) הטענה על 'הפרזות' מופיעה בבלורב של המו\"ל ולא במבוא. אבל המשפט שאחריה, 'זו טענה פרשנית מפורשת של המחברים', נשמע כאילו גם היא שלהם. (ב) עקומת החום מתייחסת במקור ל'כל אומה תעשייתית', ולא לכל אומה.",
+      "evidence": [
+        { "url": "https://www.boffinsbookshop.com.au/books/9780471732839/history-of-interest-rates", "excerpt": "\"Given the enormous volatility of rates in the 20th century, this implies we're living in age of political and economic excesses\" (publisher blurb)" },
+        { "url": "https://www.everand.com/book/343305125/A-History-of-Interest-Rates", "excerpt": "\"the free market long-term rates of interest for any industrial nation, properly charted, provide a sort of fever chart\"" }
+      ],
+      "fix": "להעביר את המשפט 'זו טענה פרשנית מפורשת של המחברים' כך שיבוא מיד אחרי משפט עקומת החום. 'של אומה' → 'של אומה תעשייתית'. את משפט התנודתיות לייחס למו\"ל במפורש, למשל: 'המו\"ל מוסיף בתיאורו שהתנודתיות העצומה של הריבית במאה העשרים מעידה על תקופה של הפרזות פוליטיות וכלכליות.'"
+    },
+    {
+      "id": "verify-1-04",
+      "check": 2,
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "לפי המחברים, הריבית ארוכת הטווח בשוק חופשי מעידה גם על הבריאות הכלכלית והפוליטית של אומה." },
+      "problem": "אותה הכללה כמו ב-verify-1-03: במקור הטענה נאמרת על אומה תעשייתית.",
+      "evidence": { "url": "https://www.everand.com/book/343305125/A-History-of-Interest-Rates", "excerpt": "\"for any industrial nation, properly charted, provide a sort of fever chart\"" },
+      "fix": { "old": "של אומה.", "new": "של אומה תעשייתית." }
+    },
+    {
+      "id": "verify-1-05",
+      "check": 1,
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "section": "מקורות והיקף הסקירה", "quote": "הייחוס לסקירה של צ'רלס לאונרד משנת 1965, שהופיע בגרסה קודמת, הוסר: המקור לא אותר." },
+      "problem": "השינוי תואם את הכרעה fidelity-06, אבל זה הרמז האחרון ללאונרד בדף. זה גם תיעוד של תהליך העבודה בדף שמתפרסם באתר. התיעוד המלא כבר נמצא ב-decisions.json. הפסקה לא מוקראת, ולכן אין לזה השפעה על ההקלטה.",
+      "fix": "למחוק את המשפט מפסקת הפתיחה של פרק המקורות."
+    }
+  ],
+  "summary": "כל התיקונים תואמים להכרעות, ה-front matter לא השתנה, ה-lint נקי, ואין בטקסט שיעורי ריבית בלי מקור. אבל פסקת הדפוסים שנוספה (15) מכלילה לכל אומה דפוס שהמבוא מתאר רק בבבל, ביוון וברומא, ומשמיטה את הסייג 'בעת החדשה' משיאי הריבית של שנות השבעים והשמונים. בפסקת עקומת החום (16) טענת ה'הפרזות' של המו\"ל נשמעת כטענת המחברים. נדרש סבב 2: חמישה תיקונים נקודתיים, שניים מהם major."
+}

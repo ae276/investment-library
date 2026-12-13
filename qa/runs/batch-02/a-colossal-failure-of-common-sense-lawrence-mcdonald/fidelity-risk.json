@@ -1,0 +1,137 @@
+{
+  "book": "a-colossal-failure-of-common-sense-lawrence-mcdonald",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של מקדונלד: ליהמן לא נרקב מבפנים אלא 'מהראש'. הסוחרים בקומה הרביעית ראו את סכנת הדיור והמינוף והזהירו (קירק, גלבנד, מקארתי), אבל הצמרת המבודדת בקומה השלושים ואחת, פולד וגרגורי, המשיכה לדחוף לצמיחה ולמינוף. לטענתו, הממשלה הייתה צריכה להחליף את ההנהלה ולכפות פירוק מבוקר במקום לתת לבנק לקרוס. הסיכום מציג את התזה נאמנה: הוא מייחס אותה למחבר ומפריד בעקביות בין טענות המחבר, דברי המבקרים וניתוח הסוקר. הסוקר מסמן את דוגמת המינוף כהמחשה ואת מסקנות הניהול כמסקנות שלו ולא של הספר. אומתו מול המקורות: ריינגולד בפורצ'ן (ארבע שנים, הקומה הרביעית, פוטר בתחילת 2008, השורט על חברות הבנייה והשאלה המוסרית, טענת הקנאה, 'engaging and even funny', הדחת גרגורי וקלאן, 'well-enough sourced'), האקונומיסט בנוסח הסינדיקציה בסטאר טריביון ('largely rings true', אין מקורות לסצנות שאחרי הפיטורים, 'absolutely slanderous'), NPR (מאה וחמישים מרואיינים, 'controlled unwind', לא פגש את פולד, הפגישה עם פולסון), ביזנס סטנדרד (מקארתי וה'קרחון', 'primer for any CEO') ורוסר (בוז לאנשי המשכנתאות לעומת שבח לעסקאות המחבר, מינוף משותף). את בוקפורום ואת מנג'מנט טודיי לא בדקתי: כתובת בוקפורום מפנה לגיליון הנוכחי, ואת ביקורת מנג'מנט טודיי לא מצאתי בחיפוש. לכן הייחוסים אליהם בפסקאות 3, 7, 30, 34 ו-35 לא נבדקו, ואין לגביהם ממצא. נמצאו שישה ממצאי minor: ייחוס 'לא פגש את פולד' לביקורות ולריינגולד, כשהמקור הוא NPR (פסקה 14 ופרק המקורות), 'עזב' כשהמקורות אומרים שפוטר (פסקה 4), הסתייגות של פולד מדימוי ההסתגרות שלא מצאתי לה ראיה (פסקה 14), דחייה של טענה בלי לומר מי טען אותה (פסקה 22), אירוע מהספר שמנוסח כאפשרות היפותטית (פסקה 8) וחסר `provenance: unverified`. יש גם הערת סגנון על אורך ה-blurb. בממד הסיכון אין ממצאים: אין ייעוץ השקעות (יש הסתייגויות מפורשות בפסקאות 1 ו-40 וב-blurb), אין ציטוטים מילוליים מהספר, והביקורת על פולד, גרגורי, פולסון וקלאן, שכולם בחיים, מנוסחת כתיאור המחבר ומסויגת. אין בסיכום טענה על הונאה או פשע.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "לפי הביקורות, מקדונלד עצמו לא פגש את פולד" },
+      "problem": "הטענה שמקדונלד לא פגש את פולד מיוחסת 'לביקורות', אבל המקור שמצאתי לה הוא כתבת NPR, שהסיכום עצמו מסווג בפרק המקורות כ'ריאיון וכתבה, לא ביקורת עצמאית'. ריינגולד בפורצ'ן כותבת רק שמקדונלד לא ראה את פולד בזירת המסחר, ושלא פגש את פיטרסון ושוורצמן מבלקסטון. התוכן נכון, אבל הייחוס צריך להיות ל-NPR.",
+      "evidence": {
+        "url": "https://www.npr.org/2009/07/21/106760200/ex-insiders-book-details-lehman-brothers-collapse",
+        "excerpt": "Richard Fuld, CEO of Lehman, had his office there, but McDonald never met him and neither did most of his colleagues"
+      },
+      "proposal": {
+        "old": "לפי הביקורות, מקדונלד עצמו לא פגש את פולד",
+        "new": "לפי הדיווח ברדיו הציבורי האמריקאי, מקדונלד עצמו לא פגש את פולד"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "field": "sources", "quote": "author departure, reconstruction, never met Fuld, departmental and moral conflicts." },
+      "problem": "בפרק המקורות, ההערה לביקורת של ריינגולד מייחסת לה את הטענה 'never met Fuld'. אצל ריינגולד מופיע רק שמקדונלד לא ראה את פולד מבקר בזירת המסחר. את 'לא פגש' היא כותבת על פיטרסון ושוורצמן. 'לא פגש' מגיע מ-NPR. בהערה הזאת כדאי גם לכתוב 'laid off' במקום 'departure' (ראו fidelity-03).",
+      "evidence": {
+        "url": "https://app.fortunechina.com/mobile/article/22016.html",
+        "excerpt": "never saw Fuld visit the trading floor once while McDonald was employed"
+      },
+      "proposal": {
+        "old": "author departure, reconstruction, never met Fuld, departmental and moral conflicts.",
+        "new": "author laid off early 2008, reconstruction, Fuld never seen on the trading floor, departmental and moral conflicts."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "הוא עזב לפני פשיטת הרגל בספטמבר." },
+      "problem": "הסיכום כותב בכל מקום שמקדונלד 'עזב' את ליהמן (גם ב-blurb ובפרק המקורות). שתי הביקורות שבפרק המקורות כותבות שהוא פוטר: ריינגולד כותבת 'laid off', והאקונומיסט כותב 'fired'. הפרט הזה נוגע ישירות לשאלת העמדה של המספר, שהסיכום דן בה בהרחבה (פסקאות 4, 35 ו-40). לכן כדאי לא לרכך אותו.",
+      "evidence": {
+        "url": "https://app.fortunechina.com/mobile/article/22016.html",
+        "excerpt": "was laid off in early 2008 (The Economist, via startribune.com/lehman-brothers-and-the-crisis/59084147: \"fired in early 2008\")"
+      },
+      "proposal": {
+        "old": "הוא עזב לפני פשיטת הרגל בספטמבר.",
+        "new": "לפי הביקורות בפורצ׳ן ובאקונומיסט הוא פוטר, כמה חודשים לפני פשיטת הרגל בספטמבר."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "גם פולד הסתייג בפומבי מן הדימוי של מנהל המסתגר ללא הפסקה במשרדו." },
+      "problem": "בנוסח של ביקורת האקונומיסט שהצלחתי לפתוח (סינדיקציה בסטאר טריביון), פולד רק מכנה את הספר 'absolutely slanderous'. לא מצאתי שם הכחשה ספציפית של דימוי ההסתגרות. הנוסח שבאינדיאן אקספרס, שמופיע בפרק המקורות, לא נפתח לי, ואולי הפרט מופיע בו. לכן רמת הביטחון נמוכה. אם אי אפשר לאמת, עדיף ניסוח שמבוסס על מה שתועד.",
+      "evidence": {
+        "url": "https://www.startribune.com/lehman-brothers-and-the-crisis/59084147",
+        "excerpt": "Fuld called McDonald's account \"absolutely slanderous.\""
+      },
+      "proposal": {
+        "old": "גם פולד הסתייג בפומבי מן הדימוי של מנהל המסתגר ללא הפסקה במשרדו.",
+        "new": "גם פולד, לפי האקונומיסט, דחה בפומבי את התיאור שבספר וכינה אותו משמיץ."
+      },
+      "confidence": 0.45
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "זו בעיה של פרשנות ושל כוח, לא הוכחה שהחלטת חילוץ הוכרעה רק בגלל עלבון בשיחה." },
+      "problem": "הפסקה דוחה טענה ('החלטת החילוץ הוכרעה בגלל עלבון', 'טענה אישית כזאת') ולא אומרת מי טען אותה. המאזין יכול להבין שזו טענת הספר, אבל אין לכך עקבות במקורות. לפי NPR, מקדונלד מתאר את הפגישה המתוחה עם פולסון באביב 2008 כתחילת הצרות של ליהמן. כשלא ברור מה נדחה, גם לא ברור מה המחבר טוען. כדאי לייחס במפורש את הטענה שנבחנת, או לנסח את הדחייה על תנאי.",
+      "evidence": {
+        "url": "https://www.npr.org/2009/07/21/106760200/ex-insiders-book-details-lehman-brothers-collapse",
+        "excerpt": "Fuld told Paulson: \"Don't tell me how to do things; I'll do things at my speed.\" McDonald calls this the start of Lehman's problems."
+      },
+      "proposal": {
+        "old": "זו בעיה של פרשנות ושל כוח, לא הוכחה שהחלטת חילוץ הוכרעה רק בגלל עלבון בשיחה.",
+        "new": "מקדונלד רואה בפגישה המתוחה הזאת את תחילת הצרות של ליהמן. זו בעיה של פרשנות ושל כוח, אבל אין בה הוכחה שהחלטת החילוץ הוכרעה רק בגלל עימות אישי בשיחה."
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "אחת הדוגמאות הבולטות היא האפשרות שקבוצה אחת בתוך בנק מהמרת נגד חברות הבנייה" },
+      "problem": "מה שמוצג כ'אפשרות' היפותטית הוא אירוע שהספר מתאר. לפי ריינגולד, אחרי הערה של אלכס קירק ב-2005 שורטו סוחרי החוב את מניות חברות הבנייה, בזמן שליהמן מכרה את המשכנתאות שהזינו את הבועה. בניסוח הנוכחי לא ברור שמדובר בתוכן הספר, ומתקבל רושם של המחשה של הסוקר.",
+      "evidence": {
+        "url": "https://app.fortunechina.com/mobile/article/22016.html",
+        "excerpt": "After a 2005 comment from Alex Kirk, debt traders shorted homebuilder stocks (paraphrase of Reingold's review)"
+      },
+      "proposal": {
+        "old": "אחת הדוגמאות הבולטות היא האפשרות שקבוצה אחת בתוך בנק מהמרת נגד חברות הבנייה",
+        "new": "אחת הדוגמאות הבולטות בספר היא סוחרי החוב בליהמן, שלפי הביקורת בפורצ׳ן הימרו נגד מניות חברות הבנייה"
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "field": "front-matter", "quote": "src: true" },
+      "problem": "הסיכום מבוסס במוצהר על מקורות משניים בלבד (פסקה 1 ופרק המקורות), ואין לו עותק של הספר, אבל אין בו `provenance: unverified`. לפי qa/README.md ('כשאין עותק'), סיכום כזה מסומן כך, אלא אם אסף החליט אחרת. ההחלטה לאסף. עוד בדקתי: הסיכום לא מציג מספרי עמודים, סדר פרקים או ציטוטים ארוכים, כך שאין בו פרטים שאפשר לדעת רק מקריאת הספר.",
+      "evidence": {
+        "url": "file:///home/claude/investment-library/qa/README.md",
+        "excerpt": "הסיכום מסומן `provenance: unverified` אלא אם אסף החליט אחרת."
+      },
+      "proposal": {
+        "old": "src: true",
+        "new": "src: true\nprovenance: unverified"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": null, "field": "blurb", "quote": "מבוססת על ביקורות מקצועיות מלאות, מתייחסת למהדורת 2009 ואינה הקראה, תחזית או ייעוץ השקעות." },
+      "problem": "תוכן ה-blurb תואם לגוף הסיכום ולספר, אבל יש בו ארבעה משפטים. AGENTS.md קובע שניים או שלושה, כי ה-blurb משמש גם כסיכום בריחוף על הכריכה. שינוי ב-blurb מועבר לאסף. אם fidelity-03 יתקבל, אפשר לשקול גם את המילה 'עזיבתו'.",
+      "evidence": {
+        "url": "file:///home/claude/investment-library/AGENTS.md",
+        "excerpt": "The blurb is also the hover summary on every cover: keep it to 2-3 sentences."
+      },
+      "proposal": {
+        "old": "לורנס מקדונלד ופטריק רובינסון מתארים את נפילת ליהמן דרך עיניו של סוחר שעבד בחברה עד תחילת 2008. סקירה מקורית בעברית על אזהרות שלא שינו החלטות, מינוף, מימון ותמריצי צמיחה. בוחנת גם את מגבלות המספר מבפנים: עזיבתו לפני הקריסה, השחזור המאוחר של אירועים והנטייה להעדיף את קבוצתו ולהאשים את הצמרת. מבוססת על ביקורות מקצועיות מלאות, מתייחסת למהדורת 2009 ואינה הקראה, תחזית או ייעוץ השקעות.",
+        "new": "לורנס מקדונלד ופטריק רובינסון מתארים את נפילת ליהמן דרך עיניו של סוחר שעבד בחברה עד תחילת 2008. הסקירה, המבוססת על ביקורות מקצועיות של מהדורת 2009, עוסקת באזהרות שלא שינו החלטות, במינוף ובתמריצי צמיחה, ובוחנת את מגבלות המספר: יציאתו לפני הקריסה, השחזור המאוחר והנטייה להעדיף את קבוצתו. אינה הקראה של הספר ואינה ייעוץ השקעות."
+      },
+      "confidence": 0.7
+    }
+  ]
+}
