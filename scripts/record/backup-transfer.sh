@@ -3,11 +3,14 @@
 # to Google Drive ("ספריית ההשקעות - גיבוי הקלטות") and the branch is deleted.
 #   MODE=pull        copy every R2 object under audio-backup/ to the branch (R2 is not changed)
 #   MODE=delete-r2   delete from R2 the audio-backup/ objects whose copy is on the branch with the same size
+#   MODE=final       copy the published audio of SLUG (audio/<file> on R2) to the branch audio-final-transfer,
+#                    from where it is copied to Google Drive as the final version
 # Run as the take backup-pull / backup-delete-r2 of .github/workflows/record.yml.
 # Needs R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET; push access for GITHUB_TOKEN.
 set -Eeuo pipefail
-MODE="${MODE:?pull or delete-r2}"
+MODE="${MODE:?pull, delete-r2 or final}"
 BRANCH=audio-backup-transfer
+[ "$MODE" = final ] && BRANCH=audio-final-transfer
 WT=/tmp/backup-transfer
 
 command -v aws >/dev/null || pip install -q awscli
@@ -23,6 +26,18 @@ else
   git worktree add -q --orphan -b "$BRANCH" "$WT"
 fi
 mkdir -p "$WT/backup"
+
+if [ "$MODE" = final ]; then
+  : "${SLUG:?set SLUG}"
+  FILE="$(sed -n '/^audio:/,/^[a-z]/p' "content/books/$SLUG.md" | sed -n 's/^ *file: *//p' | head -1 | tr -d '"'"'"' ')"
+  KEY="audio/${FILE:-$SLUG.mp3}"
+  mkdir -p "$WT/final"
+  "${R2[@]}" get-object --bucket "$R2_BUCKET" --key "$KEY" "$WT/final/$SLUG.mp3" >/dev/null
+  SIZE="$(stat -c %s "$WT/final/$SLUG.mp3")"
+  ( cd "$WT" && git add final && { git diff --cached --quiet || git commit -qm "Final recording: $SLUG ($SIZE bytes)"; } && git push -q origin "$BRANCH" )
+  echo "final: $KEY ($SIZE bytes) -> branch $BRANCH, final/$SLUG.mp3"
+  exit 0
+fi
 
 KEYS="$("${R2[@]}" list-objects-v2 --bucket "$R2_BUCKET" --prefix audio-backup/ --query 'Contents[].[Key,Size]' --output text 2>/dev/null | grep -v '^None' || true)"
 echo "R2 audio-backup/:"; echo "${KEYS:-  (empty)}"

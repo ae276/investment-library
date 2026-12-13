@@ -12,7 +12,7 @@ on:
       take:
         description: 'What to record. full-ear = the whole book from narration/<slug>.ear.md; trial = regular + ear version of the opening'
         type: choice
-        options: [full-ear, trial, source, ear, audition, full, backup-pull, backup-delete-r2]
+        options: [full-ear, trial, source, ear, audition, full, final-pull, backup-pull, backup-delete-r2]
         default: full-ear
       voice:
         description: Voice name (Iapetus was chosen on 12.12.2026)
@@ -24,7 +24,7 @@ on:
         description: 'audition only: comma-separated voices to compare on the first paragraph'
         default: 'Charon,Sulafat,Sadaltager,Achird,Kore'
       publish:
-        description: 'full / full-ear only: replace the audio on R2 with this take (the old file is kept in audio-backup/)'
+        description: 'full / full-ear only: replace the audio on R2 with this take, and save it to Google Drive (the old file is not kept)'
         type: boolean
         default: false
 
@@ -54,7 +54,7 @@ jobs:
           key: recordings-${{ inputs.slug }}-${{ github.run_id }}
           restore-keys: recordings-${{ inputs.slug }}-
       - name: Record
-        if: ${{ !startsWith(inputs.take, 'backup-') }}
+        if: ${{ !startsWith(inputs.take, 'backup-') && inputs.take != 'final-pull' }}
         timeout-minutes: 130
         env:
           # The repository secret is named GEMINI_API_KEY_FOR_RECORDER; GEMINI_API_KEY also works.
@@ -75,6 +75,18 @@ jobs:
           SLUG: ${{ inputs.slug }}
           TAKE: ${{ inputs.take }}
         run: bash scripts/record/publish.sh
+      # The published recording goes to the branch audio-final-transfer, from where it is saved to Google Drive.
+      # final-pull does this alone for a book that is already published.
+      - name: Hand the final recording over for Google Drive
+        if: (inputs.publish && (inputs.take == 'full' || inputs.take == 'full-ear')) || inputs.take == 'final-pull'
+        env:
+          MODE: final
+          SLUG: ${{ inputs.slug }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash scripts/record/backup-transfer.sh
       # Old recordings off R2: backup-pull copies audio-backup/* to the branch audio-backup-transfer
       # (from there to Google Drive); backup-delete-r2 then deletes from R2 those with a same-size copy.
       - name: Move old recordings off R2

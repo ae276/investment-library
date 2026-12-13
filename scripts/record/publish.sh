@@ -3,7 +3,7 @@
 #   SLUG=<slug> TAKE=full-ear bash scripts/record/publish.sh
 # Needs the repository secrets R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET.
 #
-# 1. Copy the current audio/<file> to audio-backup/<slug>.<UTC timestamp>.mp3 (server-side; skipped if none).
+# 1. Only with KEEP_OLD=1: copy the current audio/<file> to audio-backup/<slug>.<UTC timestamp>.mp3.
 # 2. Upload recordings/<slug>/<take>/<slug>.<take>.mp3 as audio/<file>, where <file> is audio.file
 #    in content/books/<slug>.md, so the site needs no change to play the new recording.
 # 3. Read the object back from R2 and from the public address, and check the size matches.
@@ -35,13 +35,14 @@ export AWS_REQUEST_CHECKSUM_CALCULATION=when_required AWS_RESPONSE_CHECKSUM_VALI
 R2=(aws s3api --endpoint-url "https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com" --output json)
 
 echo "bucket object: $KEY"
-if OLD="$("${R2[@]}" head-object --bucket "$R2_BUCKET" --key "$KEY" 2>/dev/null)"; then
+# The previous recording is not kept (decided 13.12.2026); KEEP_OLD=1 copies it to audio-backup/ first.
+if [ "${KEEP_OLD:-0}" = 1 ] && OLD="$("${R2[@]}" head-object --bucket "$R2_BUCKET" --key "$KEY" 2>/dev/null)"; then
   echo "current file: $(echo "$OLD" | python3 -c 'import json,sys;d=json.load(sys.stdin);print(d["ContentLength"],"bytes, modified",d["LastModified"])')"
   "${R2[@]}" copy-object --bucket "$R2_BUCKET" --copy-source "$R2_BUCKET/$KEY" --key "$BACKUP" >/dev/null
   "${R2[@]}" head-object --bucket "$R2_BUCKET" --key "$BACKUP" >/dev/null
   echo "backup: $BACKUP"
 else
-  echo "no current file at $KEY; nothing to back up"
+  echo "previous recording at $KEY is replaced without a backup"
   BACKUP=""
 fi
 
@@ -65,6 +66,5 @@ if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
     echo "### Published"
     echo "- New recording: [$KEY]($URL) ($SIZE bytes)"
     [ -n "$BACKUP" ] && echo "- Previous recording kept as \`$BACKUP\`"
-    echo "- To undo: copy \`$BACKUP\` back to \`$KEY\`"
   } >> "$GITHUB_STEP_SUMMARY"
 fi
