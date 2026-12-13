@@ -1,0 +1,69 @@
+{
+  "book": "a-history-of-interest-rates",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 2 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "תזת הספר: תמונה רציפה של ארבעת אלפים שנות ריבית, בהקשר הפוליטי, הכלכלי והמוסדי שלה, מערערת את רוב התפיסות המוקדמות על ריבית גבוהה, נמוכה או ממוצעת, אף שאינה אומרת היכן תהיה הריבית בעתיד. המחברים גם רואים בריבית ארוכת טווח בשוק חופשי מעין ׳עקומת חום׳ של הבריאות הכלכלית והפוליטית של אומה, ובתנודתיות של המאה העשרים סימן להפרזה. הסיכום מציג נכון את חלקה הראשון של התזה ואת מבנה הספר: חמשת החלקים ועשרים ותשעה הפרקים תואמים לתוכן העניינים של Wiley, ופרטי פרק הפתיחה (מתנה, הלוואה והלוואה בריבית; ארבעה סוגי הלוואות; השערות על הלוואות זרעים ובעלי חיים) אומתו בתצוגת הספר. אבל טענת ׳עקומת החום׳, הטענה הפרשנית המפורשת ביותר של המחברים, חסרה. ההבחנה בין קולות טובה מאוד: כל הייחוסים למרקל נמצאו במקור, ההמחשה בפסקה 18 מסומנת כהמחשה של הסוקר, והסייגים הכלליים מוצגים כשאלות ניתוח ולא כטענות הספר. הבעיות: (א) שתי הטענות שמיוחסות להמלצה של ג׳ראצ׳וטי הן בעצם ציטוטים מהמבוא של הספר, שהוא מביא; (ב) לא מצאתי עקבות לסקירה של צ׳רלס לאונרד משנת 1965, שמשמשת מקור בשלוש פסקאות (הסקירה האקדמית שמצאתי מ-1964 היא של J. K. Horsefield ב-Journal of Economic History); (ג) פרק המקורות ריק ואף מצהיר שאין מקורות מאומתים, בעוד הטקסט נשען במפורש על שלוש סקירות ועל פרטים מתוך הספר. הערה: הסקירה של מרקל מתפרסמת בבלוג אישי בשמו (Aleph Blog), של משקיע מקצועי מזוהה. היא אינה אנונימית, אבל זו ראיה חלשה יותר מכתב עת. סיכון: אין ייעוץ השקעות (פסקאות 23, 29 ו-31 שוללות במפורש המלצה או תחזית), אין ציטוט מילולי מהספר ואין טענה פוגענית על אדם חי.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 31, "quote": "הוא שהמספר מקבל משמעות רק בתוך מערכת של זמן, סיכון ומוסדות." },
+      "problem": "הטענה הפרשנית המפורשת ביותר של המחברים חסרה בסיכום. לפי תיאור המו״ל, הומר וסילה כותבים שריבית ארוכת טווח בשוק חופשי היא מעין ׳עקומת חום׳ של הבריאות הכלכלית והפוליטית של אומה, ומפרשים את התנודתיות הגבוהה של המאה העשרים כסימן לתקופה של הפרזה פוליטית וכלכלית. במקום זה, ה׳מסר המרכזי׳ בפסקה 31 מנוסח כסייג מתודולוגי בלבד, ורוב המסקנות התוכניות בסיכום מיוחסות למבקר (מרקל) ולא למחברים. כך המאזין לא שומע שהמחברים עצמם מציעים קריאה אבחונית של רמת הריבית.",
+      "evidence": { "url": "https://www.boffinsbookshop.com.au/books/9780471732839/history-of-interest-rates", "excerpt": "long-term free-market rates ... 'a sort of fever chart of the economic and political health of that nation' (publisher description; same text in the Everand listing)" },
+      "proposal": { "old": "הוא שהמספר מקבל משמעות רק בתוך מערכת של זמן, סיכון ומוסדות.", "new": "הוא שהמספר מקבל משמעות רק בתוך מערכת של זמן, סיכון ומוסדות. לפי תיאור המו״ל, המחברים רואים בריבית ארוכת טווח בשוק חופשי מעין עקומת חום של הבריאות הכלכלית והפוליטית של אומה, ובתנודתיות החריפה של המאה העשרים סימן לתקופה של הפרזה פוליטית וכלכלית." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "בהמלצה המקצועית שפרסם דייוויד ג'ראצ'וטי" },
+      "problem": "שתי הטענות שהסיכום מייחס להמלצה של ג׳ראצ׳וטי (שהיסטוריה מקיפה מערערת תפיסות מוקדמות על ריבית גבוהה, נמוכה או ממוצעת, ושידע על העבר אינו אומר היכן תהיה הריבית בעתיד) הן ציטוטים מהמבוא של הספר עצמו. ג׳ראצ׳וטי מביא אותן במאמר כציטוט מהספר. זה ייחוס שגוי בכיוון ׳מקל׳: עמדת המחברים מוצגת כהערת מבקר. התיקון חשוב מפני שזו המסגרת של הסיכום כולו (היסטוריה כן, תחזית לא), והיא של המחברים. התיקון גם פותר את ההערה של qa-language על המילה ׳המלצה׳ שחוזרת.",
+      "evidence": { "url": "https://www.wealthmanagement.com/wealth-management-industry-trends/educate-yourself-on-the-beach", "excerpt": "\"will unsettle most preconceived ideas of what is a high rate or a low rate\" ... \"will not tell them where interest rates will be in the future\" (quoted from the book's Introduction; confirmed in the publisher preview on Everand)" },
+      "proposal": { "old": "בהמלצה המקצועית שפרסם דייוויד ג'ראצ'וטי, עורך מגזין לאנשי מקצוע בתחום ההשקעות, מודגש שהיכרות היסטורית יכולה לשנות תפיסות מוקדמות לגבי ריבית גבוהה, נמוכה או ממוצעת. אותה המלצה גם מבהירה מה ההיסטוריה אינה מספקת: ידע על העבר אינו אומר היכן יהיו הריביות בעתיד.", "new": "במבוא לספר כותבים המחברים, כפי שמצטט גם דייוויד ג'ראצ'וטי, עורך מגזין לאנשי מקצוע בתחום ההשקעות, שתמונה מקיפה של תולדות הריבית תערער את רוב התפיסות המוקדמות לגבי ריבית גבוהה, נמוכה או ממוצעת. באותו מבוא הם גם מבהירים מה ההיסטוריה אינה מספקת: ידע על העבר אינו אומר היכן יהיו הריביות בעתיד." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 7, "quote": "סקירה מוקדמת של הספר, שכתב צ'רלס לאונרד בשנת אלף תשע מאות שישים וחמש, מדגישה נקודה חשובה:" },
+      "problem": "לא מצאתי עקבות לסקירה של צ׳רלס לאונרד על הספר משנת 1965. לא מצאתי אותה ב-Cambridge Core, ב-RePEc ובחיפושים כלליים. מה שמצאתי: סקירה של J. K. Horsefield ב-Journal of Economic History (ספטמבר 1964), וחוות דעת של הימן מינסקי על כתב היד (1961). המקור משמש לשלוש טענות פרשניות (פסקאות 7, 11 ו-27) ולא מופיע בפרק המקורות. הייתכן שהמקור קיים בכתב עת שלא נבדק (JSTOR לא זמין לי), ולכן הביטחון בינוני. אם אסף או qa-facts מאתרים את הסקירה, צריך להוסיף אותה לפרק המקורות ולהשאיר את הייחוס. אם לא, צריך להעביר את הטענות לקול של הסוקר, כמו בהצעה.",
+      "evidence": { "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/history-of-interest-rates-2000-b-c-to-the-present-by-sidney-homer-new-brunswick-n-j-rutgers-university-press-1963-pp-xvi-617-1000/AA46C1C25E72172CC9DF91C203DB63F6", "excerpt": "Review by J. K. Horsefield, Journal of Economic History 24(3), Sept. 1964, pp. 401-403 (the only early journal review located; no Leonard review found)" },
+      "proposal": { "old": "סקירה מוקדמת של הספר, שכתב צ'רלס לאונרד בשנת אלף תשע מאות שישים וחמש, מדגישה נקודה חשובה:", "new": "כדאי להדגיש כאן נקודה חשובה:" },
+      "confidence": 0.55
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "הסקירה המוקדמת של לאונרד מתארת את השילוב שהתפתח בהדרגה:" },
+      "problem": "המשך של fidelity-03: אותו מקור שלא אותר. אם הסקירה לא מאותרת, התיאור צריך לעבור לקול של הסוקר. התוכן עצמו (ציבור שמחפש הכנסה בטוחה, חוב ממשלתי אחיד וסחיר, שוק כספים) סביר ואינו מוצג כטענת הספר.",
+      "evidence": { "url": "https://econpapers.repec.org/RePEc:cup:jechis:v:24:y:1964:i:03:p:401-403_06", "excerpt": "RePEc lists the 1964 JEH review (Horsefield); no 1965 Leonard review located" },
+      "proposal": { "old": "הסקירה המוקדמת של לאונרד מתארת את השילוב שהתפתח בהדרגה:", "new": "אפשר לתאר את השילוב שהתפתח בהדרגה:" },
+      "confidence": 0.5
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "הסקירה המוקדמת של לאונרד מציינת שהוא מספק גורמים והקשרים" },
+      "problem": "המשך של fidelity-03. כאן מיוחס ללאונרד שיפוט ביקורתי ספציפי (הספר אינו מכריע בשאלת הריבית על הון במובן המופשט). אם המקור לא מאותר, השיפוט צריך להיות מוצג כהערכת הסוקר.",
+      "evidence": { "url": "https://www.cambridge.org/core/journals/journal-of-economic-history/article/abs/history-of-interest-rates-2000-b-c-to-the-present-by-sidney-homer-new-brunswick-n-j-rutgers-university-press-1963-pp-xvi-617-1000/AA46C1C25E72172CC9DF91C203DB63F6", "excerpt": "Only located early review: Horsefield, JEH 1964" },
+      "proposal": { "old": "הסקירה המוקדמת של לאונרד מציינת שהוא מספק גורמים והקשרים, אך אינו נותן תשובה סופית לשאלה של ריבית על הון במובן מופשט.", "new": "לפי הערכת הסקירה הזאת, הספר מספק גורמים והקשרים, אך אינו נותן תשובה סופית לשאלה של ריבית על הון במובן מופשט." },
+      "confidence": 0.5
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 32, "quote": "לא ניתן לאמת מן התיעוד הזמין אילו מקורות שימשו בפועל לכתיבת התקציר ולהפקת ההקלטה." },
+      "problem": "פרק המקורות ריק ומצהיר שאין מקורות מאומתים, אבל הטקסט נשען במפורש על שלוש סקירות (ג׳ראצ׳וטי, מרקל, לאונרד) ועל פרטים שאפשר לדעת רק מהספר: החלוקה בפרק הפתיחה למתנה, הלוואה והלוואה בריבית, ארבעת סוגי ההלוואות, ותוכן העניינים של המהדורה הרביעית. לפי qa/README.md, כל טענה ממקור משני צריכה להופיע בפרק המקורות, ולפי כלל 6 פרטים מתוך הספר צריכים מקור. בדקתי: פרטי פרק הפתיחה נכונים (תצוגת הספר ב-Everand, המבוא ופרק 1) ותוכן העניינים תואם ל-Wiley. לכן מספיק להוסיף את המקורות, ואין צורך למחוק טקסט. המספור: הפרק הוא אחרי פסקה 31, מחוץ לטקסט המוקרא.",
+      "evidence": { "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471732834,descCd-tableOfContents.html", "excerpt": "Parts One-Five, chapters 1-29: Ancient Times ... Japan, the old sterling area, Russia, China, Latin America, 1990-2005 (summary of Wiley TOC)" },
+      "proposal": { "old": "לא ניתן לאמת מן התיעוד הזמין אילו מקורות שימשו בפועל לכתיבת התקציר ולהפקת ההקלטה. לכן לא נוספה רשימת מקורות משוערת, ואין לראות בדף זה אישור שהתקציר מבוסס על ביקורות מקצועיות או מכסה את הספר במלואו. הטקסט וההקלטה המקוריים נשמרו ללא שינוי; הוספה זו היא גילוי על מגבלת התיעוד, לא בדיקת תוכן מחודשת.", "new": "התקציר מבוסס על מקורות משניים ועל תצוגת הספר שפרסם המו״ל, ולא על קריאה מלאה של הספר.\n\n<div class=\"sources\" dir=\"ltr\">\n\n- [David Geracioti, \"Educate Yourself on the Beach\", REP. Magazine (WealthManagement.com), 2004](https://www.wealthmanagement.com/wealth-management-industry-trends/educate-yourself-on-the-beach)\n- [David Merkel, \"Book Review: A History of Interest Rates\", Aleph Blog, 2008](https://alephblog.com/?p=1174)\n- [Wiley: A History of Interest Rates, 4th ed., table of contents](https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471732834,descCd-tableOfContents.html)\n- [Publisher preview of the 4th edition (Introduction, Chapter 1)](https://www.everand.com/book/343305125/A-History-of-Interest-Rates)\n\n</div>" },
+      "confidence": 0.8
+    }
+  ]
+}

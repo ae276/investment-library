@@ -87,19 +87,29 @@
       "weighted": 4.4
     },
     "a-colossal-failure-of-common-sense-lawrence-mcdonald": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-12",
+      "run": "batch-02"
     },
     "a-demon-of-our-own-design-richard-bookstaber": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-12",
+      "run": "batch-02"
     },
     "a-first-class-catastrophe": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-12",
+      "run": "batch-02"
     },
     "a-history-of-interest-rates": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-12",
+      "run": "batch-02"
     },
     "a-man-for-all-markets": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-12",
+      "run": "batch-02"
     },
     "a-monetary-history-of-the-united-states": {
       "state": "pending"

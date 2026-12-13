@@ -1,0 +1,169 @@
+{
+  "book": "a-first-class-catastrophe",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הנריקס: מפולת 1987 לא הייתה רק ירידה חדה. היא חשפה שוק שעלול 'להתפרק ולחדול לתפקד', ונולדה משילוב של שווקים תחרותיים, ממוחשבים ומקושרים (חוזים עתידיים בשיקגו, ביטוח תיקים, מוסדות ענק שפועלים בעדר) עם פיקוח מפוצל שעסוק בהגנה על תחומו. הלקחים לא נלמדו, ו-2008 חזרה על אותו דפוס, ולכן לדעתה צריך לבנות את הפיקוח מחדש. הסיכום מציג את התזה נאמנה ברובה: ההבחנה בין שוק שיורד לשוק שמתפרק, אזהרת פילן, הקשר בין ניו יורק לשיקגו, ביטוח תיקים, הפיקוח המפוצל, יום שלישי ותפקיד הפד. הוא גם מסמן היטב את ההסברים הלימודיים של הסוקר ואת ביקורתו של שולמן. החולשה העיקרית היא שבכמה מקומות ההסתייגויות של הסוקר צמודות לתיאור עמדת המחברת, בלי סימון ברור שהן שלו. כך המחברת נשמעת מתונה ממה שהיא: בפיקוח (פסקאות 8 ו-32), ב-2008 (פסקה 31), בשוק היעיל (פסקה 36, שם עמדתה מיוחסת רק לפבלישרס ויקלי) ובהשוואה בין רייגן להובר (פסקה 21). אומתו מול המקורות: ראיון המוניטור (נפתח דרך proof.csmonitor.com), מקלין, ג'ובין, קירקוס ופבלישרס ויקלי. נבדקו גם מקורות שאינם ברשימה: ביקורת מוריס בניו יורק טיימס, בסינדיקציה מלאה ב-Business Standard, ראיון WBUR, דף Talks at GS ותקציר ביקורת מלכיאל ב-Bookmarks. את ביקורת מהטה בוושינגטון פוסט ואת הבלוג של שולמן לא הצלחתי לפתוח. לכן הייחוסים אליהם לא אומתו (פסקאות 7, 16, 19, 21, 25, 27, 29, 35), אבל גם לא נמצא דבר שסותר אותם. בממד הסיכון אין ממצאים. אין ייעוץ השקעות: הפסקאות למשקיע (37 ו-38) מסומנות כמסקנות לימודיות, ויש הסתייגויות בפסקאות 30, 33 ו-41. אין ציטוט מילולי מהספר. אין טענה פוגענית על אדם חי: שופקורן ומנוצ'ין מוזכרים באור חיובי, וגרינברג ופילן אינם בחיים ואינם מוזכרים לרעה.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 8, "quote": "אין כאן טענה שאיחוד של רשויות מבטיח פתרון למשבר. הלקח הצר יותר הוא שהסיכון לא התאים למפת האחריות." },
+      "problem": "המשפט בא מיד אחרי 'הנריקס מדגישה', ולכן המאזין יבין שהמחברת עצמה אינה טוענת לאיחוד הפיקוח ומסתפקת בלקח צר. המקורות מראים את ההפך. לפי מוריס בניו יורק טיימס, היא מתארת את המפקחים כ'ridiculously fragmented ... fatally focused on protecting turf'. בראיון ל-WBUR היא קוראת 'to wipe the blackboard clean'. מלכיאל ב-WSJ תוקף דווקא את טענתה שהיעדר פיקוח מאוחד תרם למפולת. ההסתייגות לגיטימית, אבל היא של הסוקר וצריך לסמן אותה כך.",
+      "evidence": {
+        "url": "https://www.business-standard.com/article/beyond-business/the-day-wall-street-collapsed-117111900749_1.html",
+        "excerpt": "regulators \"poorly equipped, ridiculously fragmented, technologically naïve and fatally focused on protecting turf\" (Morris, NYT, syndicated). WBUR: \"We need to wipe the blackboard clean.\""
+      },
+      "proposal": {
+        "old": "אין כאן טענה שאיחוד של רשויות מבטיח פתרון למשבר. הלקח הצר יותר הוא שהסיכון לא התאים למפת האחריות.",
+        "new": "לפי ביקורתו של צ'רלס מוריס בניו יורק טיימס, היא מתארת את המפקחים כמפוצלים באופן מגוחך וכמי שעסוקים בהגנה על תחומם, ובראיונות על הספר היא קוראת לבנות את הפיקוח מחדש. בקריאה זהירה יותר, שהיא של הסקירה ולא של המחברת, אפשר להסתפק בלקח צר: הסיכון לא התאים למפת האחריות."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 36, "quote": "הביקורת בפבלישרס ויקלי מציגה את הספר כהפרכה חזקה של האמונה בהחלטות רציונליות ובשווקים שמתקנים את עצמם." },
+      "problem": "הפסקה מציגה את הטענה נגד השוק היעיל כפרשנות של מבקר (פבלישרס ויקלי), ומסייגת אותה. אבל זו גם עמדתה המפורשת של המחברת. בהרצאה על הספר ב-Talks at GS היא אמרה שהשערת השוק היעיל 'utterly failed to explain 1987'. כך עמדה של המחברת מוצגת כפרשנות של מבקר, וההסתייגות של הסוקר נשמעת כוויכוח עם המבקר ולא עם הספר. זו בעיה של 'מי אמר מה'.",
+      "evidence": {
+        "url": "https://www.goldmansachs.com/insights/talks-at-gs/diana-henriques",
+        "excerpt": "the efficient market hypothesis \"utterly failed to explain 1987\"; \"human nature is what produced Black Monday.\""
+      },
+      "proposal": {
+        "old": "הביקורת בפבלישרס ויקלי מציגה את הספר כהפרכה חזקה של האמונה בהחלטות רציונליות ובשווקים שמתקנים את עצמם.",
+        "new": "הביקורת בפבלישרס ויקלי מציגה את הספר כהפרכה חזקה של האמונה בהחלטות רציונליות ובשווקים שמתקנים את עצמם, וגם הנריקס עצמה אמרה בהרצאה על הספר שהשערת השוק היעיל נכשלה לגמרי בהסבר של שמונים ושבע. ההסתייגות שבהמשך היא של הסקירה."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "היא סבורה שהמערכת המפוצלת לא למדה מספיק, ושיש צורך במבט שמתאים לקשרים הכלכליים בפועל." },
+      "problem": "הייחוס נכון, אבל הוא מרכך את עמדת המחברת. בראיון למוניטור, שמופיע בפרק המקורות, היא אומרת שאיש אינו מפקח על 'הפיל כולו' ושהלקחים 'haven't been dealt with today'. ב-WBUR היא אומרת שתיקונים כמו דוד-פרנק אינם מספיקים. 'לא למדה מספיק' ו'מבט שמתאים' חלשים מזה.",
+      "evidence": {
+        "url": "https://proof.csmonitor.com/Books/chapter-and-verse/2017/0929/History-s-great-stock-crash-Not-1929-or-2008-but-1987",
+        "excerpt": "\"No one is regulating the entire elephant.\" The lessons of 1987 \"haven't been dealt with today.\""
+      },
+      "proposal": {
+        "old": "היא סבורה שהמערכת המפוצלת לא למדה מספיק, ושיש צורך במבט שמתאים לקשרים הכלכליים בפועל.",
+        "new": "היא סבורה שהמערכת המפוצלת לא למדה את לקחי שמונים ושבע, ובראיון על הספר אמרה שאיש אינו מפקח על השוק כולו. לדעתה אין די בתיקונים נקודתיים, וצריך לבנות את הפיקוח מחדש כך שיתאים לקשרים הכלכליים בפועל."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "צריך להבחין בין דמיון במנגנון לבין זהות בסיבות." },
+      "problem": "ההסתייגות ('המפולת של שמונים ושבע אינה המשבר של אלפיים ושמונה') באה מיד אחרי 'מה שחוזר בתיאור של המחברת', ולכן נשמעת כחלק מעמדתה. המחברת דווקא מדגישה את הזהות. ב-WBUR היא אומרת 'Exactly the same thing happened in 2008', ומוריס כותב שהיא 'quite right' שהמורכבות הכמותית של שנות השמונים הובילה לקריסה של 2007–2008. ההבחנה לגיטימית, אבל היא של הסוקר.",
+      "evidence": {
+        "url": "https://www.wbur.org/hereandnow/2017/09/18/diana-henriques-first-class-catastrophe",
+        "excerpt": "\"Exactly the same thing happened in 2008,\" with too-big-to-fail investors, untested derivatives and fragmented oversight."
+      },
+      "proposal": {
+        "old": "צריך להבחין בין דמיון במנגנון לבין זהות בסיבות.",
+        "new": "המחברת עצמה אומרת בראיון שבאלפיים ושמונה קרה בדיוק אותו דבר. בקריאה זהירה יותר, שהיא של הסקירה, צריך להבחין בין דמיון במנגנון לבין זהות בסיבות."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "בינתיים גורמי ממשל ופיקוח שידרו ביטחון." },
+      "problem": "ההמשך ('מסר שנועד להרגיע עשוי לשקף אמונה אמיתית... פועל בתום לב') הוא פרשנות מקילה של הסוקר. הוא לא מסומן ככזה, ולכן אפשר לייחס אותו לספר. לפי מוריס בניו יורק טיימס, הנריקס חריפה יותר: היא משווה את דברי ההרגעה של רייגן לשאננות של הובר ב-1930. מוריס חולק עליה ('Reagan was right. The economy was fine'). כדאי לייחס את שתי העמדות לבעליהן ולסמן את הפרשנות כשל הסקירה.",
+      "evidence": {
+        "url": "https://www.business-standard.com/article/beyond-business/the-day-wall-street-collapsed-117111900749_1.html",
+        "excerpt": "Morris: Henriques wrongly compares Reagan's comments to Hoover's complacency in 1930; \"Actually, Reagan was right. The economy was fine.\""
+      },
+      "proposal": {
+        "old": "בינתיים גורמי ממשל ופיקוח שידרו ביטחון.",
+        "new": "בינתיים גורמי ממשל ופיקוח שידרו ביטחון. לפי ביקורתו של צ'רלס מוריס בניו יורק טיימס, הנריקס משווה את דברי ההרגעה של הנשיא רייגן לשאננות של הנשיא הובר בשנת אלף תשע מאות ושלושים, ומוריס חולק עליה וסבור שהכלכלה הייתה אז בריאה. ההסבר שבהמשך, על מידע חלקי ותום לב, הוא של הסקירה."
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "הספר והביקורות השתמשו גם בהמחשות של אלפי נקודות לפי רמות מדד בזמנן." },
+      "problem": "המשפט מתאר מה עשה הספר עצמו, בלי מקור. במקורות שנבדקו, ההמחשה באלפי נקודות מופיעה בקירקוס ('the Dow Jones would have to fall by 5,000 points'). לא מצאתי מקור שמראה שהספר עצמו משתמש בה. כשהספר לא נקרא, לא מתארים את תוכנו בלי מקור.",
+      "evidence": {
+        "url": "https://www.kirkusreviews.com/book-reviews/diana-b-henriques/a-first-class-catastrophe/print",
+        "excerpt": "to reach the 1987 crash's decline level today, \"the Dow Jones would have to fall by 5,000 points.\""
+      },
+      "proposal": {
+        "old": "הספר והביקורות השתמשו גם בהמחשות של אלפי נקודות לפי רמות מדד בזמנן.",
+        "new": "חלק מן הביקורות, למשל בקירקוס, תרגמו את הירידה לאלפי נקודות לפי רמת המדד בזמן כתיבתן."
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "field": "front matter", "quote": "src: true" },
+      "problem": "הסיכום מבוסס כולו על מקורות משניים, ופרק המקורות אומר זאת במפורש, אבל אין בו 'provenance: unverified'. לפי qa/README.md, סיכום שנכתב בלי עותק מסומן כך אלא אם אסף החליט אחרת. ההחלטה עוברת לאסף.",
+      "evidence": {
+        "url": "file:///home/claude/investment-library/qa/README.md",
+        "excerpt": "הסיכום מסומן `provenance: unverified` אלא אם אסף החליט אחרת."
+      },
+      "proposal": {
+        "old": "src: true",
+        "new": "src: true\nprovenance: unverified"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "field": "sources", "quote": "- [Randy Dotinga, Christian Science Monitor," },
+      "problem": "פרק המקורות אומר שביקורת הניו יורק טיימס הייתה זמינה רק בחלקה. היא זמינה במלואה בסינדיקציה של NYT News Service ב-Business Standard, וממצאים 01, 04 ו-05 נשענים עליה. ממצא 02 נשען על דף Talks at GS. אם העורך מחיל אותם, צריך להוסיף את שני המקורות לרשימה ולעדכן את המשפט על הניו יורק טיימס בפרוזה של פרק המקורות.",
+      "evidence": {
+        "url": "https://www.business-standard.com/article/beyond-business/the-day-wall-street-collapsed-117111900749_1.html",
+        "excerpt": "Review of A First-Class Catastrophe by Charles R. Morris, New York Times News Service."
+      },
+      "proposal": {
+        "old": "- [Randy Dotinga, Christian Science Monitor,",
+        "new": "- [Charles R. Morris, The New York Times Book Review, syndicated in full by NYT News Service in Business Standard, November 2017. Professional whole-book review: portfolio insurance, like-minded institutions, fragmented regulators, Reagan/Hoover comparison and the reviewer's disagreement, link to 2007-8.](https://www.business-standard.com/article/beyond-business/the-day-wall-street-collapsed-117111900749_1.html)\n- [Diana Henriques, Talks at GS, Goldman Sachs, 2018. Author talk on the book: efficient-market hypothesis and human nature. Author intent only.](https://www.goldmansachs.com/insights/talks-at-gs/diana-henriques)\n- [Randy Dotinga, Christian Science Monitor,"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": null, "field": "blurb", "quote": "לצד ביקורת על המשקל שניתן לרקע הכלכלי הרחב ועל גבולות ההסבר המוסדי" },
+      "problem": "ה-blurb תואם לגוף הסיכום ולספר. אבל 'ביקורת על גבולות ההסבר המוסדי' מנוסחת כאילו זו ביקורת מקובלת. בגוף הסיכום היא בעיקר בקול הסוקר (פסקאות 32 ו-41). המבקר שטוען זאת במפורש הוא ברטון מלכיאל ב-WSJ, והוא לא מצוטט בסיכום. מספיק לציין שזו ביקורת של מבקרים. שינוי ב-blurb עובר לאסף.",
+      "evidence": {
+        "url": "https://bookmarks.reviews/reviews/a-first-class-catastrophe-the-road-to-black-monday-the-worst-day-in-wall-street-history",
+        "excerpt": "Malkiel (WSJ, Mixed): \"It is unsupportable to claim that the institutional structure of the U.S. market and a lack of unified regulation...\""
+      },
+      "proposal": {
+        "old": "לצד ביקורת על המשקל",
+        "new": "לצד ביקורת של מבקרים על המשקל"
+      },
+      "confidence": 0.5
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 18, "quote": "הספר חזק בתיאור המבוכה בזמן אמת" },
+      "problem": "שיפוט על איכות הספר מוצג כעובדה, בלי ייחוס. הוא תואם את השבחים של מוריס ('gripping, almost minute-by-minute'), אבל לא את המקורות שברשימה.",
+      "evidence": {
+        "url": "https://www.business-standard.com/article/beyond-business/the-day-wall-street-collapsed-117111900749_1.html",
+        "excerpt": "Morris describes her account as \"gripping, almost minute-by-minute.\""
+      },
+      "proposal": {
+        "old": "הספר חזק בתיאור המבוכה בזמן אמת",
+        "new": "לפי הביקורות, הספר חזק בתיאור המבוכה בזמן אמת"
+      },
+      "confidence": 0.5
+    }
+  ]
+}

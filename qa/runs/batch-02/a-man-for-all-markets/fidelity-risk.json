@@ -1,0 +1,79 @@
+{
+  "book": "a-man-for-all-markets",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "תזת הספר: תורפ מספר כיצד הפעיל את השיטה המדעית (למצוא בעיה, לבנות תאוריה, לבדוק אותה ולפעול לפיה כשיש לו עצמו מה להפסיד) כדי למצוא יתרון סטטיסטי בבלאק ג'ק, ברולטה ובשוק ההון. הוא מסכם שמי שאין לו יתרון מבוסס, או מנהל שיש לו יתרון כזה, מוטב שיחזיק תיק פסיבי ומפוזר. הסיכום מציג את התזה נכון, כולל העצה הפסיבית כעמדת המחבר (פסקה 28, תואם ל-FAJ). הוא זהיר מאוד בהפרדה בין המחבר, המבקרים והסוקר, וכמעט כל הרחבה של הסוקר מסומנת. בדקתי את סיפורי מורס, רצף ההפסדים בבלאק ג'ק, שאנון והרולטה, כתבי האופציה, באפט, פרינסטון ניופורט, מיידוף, קלי, הפילנתרופיה וההסתייגויות של היל. כולם נמצאו במקורות, ולא נמצא תוכן מומצא שמיוחס לספר. הבעיות הן בייחוס לבעלי הדעה: משפט 'סיפור המתח' הוא של טאלב בהקדמה, לא של המבקר (major). יש הערכה שמיוחסת למבקר ה-FAJ ואינה בביקורת שלו. נאמר ש'המקורות האחרים' רואים בתמחור האופציות הישג, אף שהיל ספקן בדיוק בנקודה הזו. ויש כמה הפניות עמומות ל'הביקורת'. בכותרת חסר provenance: unverified. בדיקת סעיף 6 עברה: אין בסיכום מספרי עמודים, אין ציטוטים מהספר ואין סדר פרקים. ממד הסיכון נקי: העצה הפסיבית מיוחסת לתורפ ומסויגת במפורש, ואין בסיכום ציטוטים ארוכים. רודי ג'וליאני ופיטר מיידוף לא מוזכרים, וברני מיידוף נפטר ב-2021 אחרי הרשעה. מגבלות הבדיקה: את הבלוג של ג'ובין לא הצלחתי לפתוח, כי הכתובת מפנה לעצמה בלולאה. לכן בדקתי את טענותיה מול הגרסה שלה ב-ValueWalk מאותו תאריך (22 בינואר 2017). בדף של The Rational Walk לא מופיע שם הכותב, ולכן לא אימתתי שהביקורת היא של ראווי נגרג'אן. בפרק המקורות הכתובת שלה היא rationalwalk.com/p/…, אבל הדף נפתח רק בכתובת rationalwalk.com/book-review-a-man-for-all-markets/.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 4, "quote": "המבקר באתר מתרשם גם מן העלילה. לדעתו, חלקים מן הספר מזכירים סיפור מתח ולא זיכרונות של מתמטיקאי." },
+      "problem": "ההשוואה לסיפור מתח (במקור: מותחן של ג'יימס בונד) היא של נסים טאלב בהקדמה לספר. המבקר ב-The Rational Walk רק מביא אותה ('Taleb points out'), ולא מוסיף שהוא מסכים. הסיכום מציג אותה כדעתו של המבקר ('לדעתו'). בנוסף, 'המבקר באתר' לא אומר לאיזה אתר הכוונה.",
+      "evidence": { "url": "https://www.rationalwalk.com/book-review-a-man-for-all-markets/", "excerpt": "reads more like a James Bond thriller than the memoir of a mathematician (attributed to Taleb's foreword)" },
+      "proposal": { "old": "המבקר באתר מתרשם גם מן העלילה. לדעתו, חלקים מן הספר מזכירים סיפור מתח ולא זיכרונות של מתמטיקאי.", "new": "המבקר ברציונל ווק מביא גם את דבריו של נסים טאלב בהקדמה לספר: לפעמים הספר נקרא כמו סיפור מתח, ולא כמו זיכרונות של מתמטיקאי." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "המבקר במכון למנתחים פיננסיים רואה בחלק הזה תועלת רבה גם למי שאינו עוסק במסחר כמותי." },
+      "problem": "בביקורת ב-FAJ אין קביעה שהחלק המאוחר מועיל גם למי שאינו עוסק במסחר כמותי. המבקר משבח את העמדות המנומקות בחלק הזה, על יעילות השוק, צמיחה מצטברת והקצאת נכסים. מצד שני הוא כותב שקריטריון קלי חשוב לסוחרים, 'if not necessarily for money managers', ושהספר היה מועיל יותר לקוראים מעולם הפיננסים אילו הרחיב על 'ספירת הקלפים' של השווקים. ההערכה שבסיכום מייחסת למבקר יותר ממה שכתב.",
+      "evidence": { "url": "https://rpc.cfainstitute.org/research/financial-analysts-journal/2017/a-man-for-all-markets", "excerpt": "final section: reasoned views on market efficiency, compound growth, asset allocation (paraphrase); Kelly core for traders, \"if not necessarily for money managers\"" },
+      "proposal": { "old": "המבקר במכון למנתחים פיננסיים רואה בחלק הזה תועלת רבה גם למי שאינו עוסק במסחר כמותי.", "new": "המבקר במכון למנתחים פיננסיים משבח את העמדות המנומקות שבחלק הזה, על יעילות השוק, צמיחה מצטברת והקצאת נכסים." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "גם המקורות האחרים רואים בכך הישג." },
+      "problem": "ב-The Rational Walk אכן רואים בזה הישג: המבקר מציע לקרוא לנוסחה Thorp-Black-Scholes. אבל היל, שהוא אחד מ'המקורות האחרים', ספקן דווקא בנקודה הזו. לדבריו, תורפ רומז שכמעט חלק את פרס נובל עם שולס ובלאק אבל לא מפרט, וייתכן שתיבל את הסיפור ב'כמה הגזמות אפשריות'. את ג'ובין לא בדקתי בנקודה הזו. ההכללה מטשטשת מחלוקת שהסיכום עצמו מבקש לשמור עליה (פסקאות 5 ו-29).",
+      "evidence": { "url": "https://www.hillinvestmentgroup.com/2017/06/26/if-anyone-could-beat-the-market/", "excerpt": "spiced up his story with a few potential exaggerations; implies he nearly shared a Nobel Prize, without details (paraphrase)" },
+      "proposal": { "old": "גם המקורות האחרים רואים בכך הישג.", "new": "גם המבקר ברציונל ווק רואה בכך הישג. היל, לעומתם, מעיר שהמחבר רומז על קרבה לפרס נובל בלי לפרט." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "לפי הביקורת המפורטת, השיחה כללה" },
+      "problem": "'הביקורת המפורטת' עמומה, כי לפי פרק המקורות יש שלוש ביקורות מפורטות. פרטי השיחה עם באפט (גידור כתבי אופציה וארביטראז' מיזוגים) לקוחים מ-The Rational Walk. גם הניגוד בין השקעת ערך לבין ערך יחסי, שמוצג באותה פסקה כחלק מ'ההרחבה של הסקירה', מופיע כבר בביקורת ב-FAJ, כלומר ההרחבה נשענת על המבקר. אותה עמימות יש בפסקה 22 ('הביקורת מדגישה גם את סגירת הקרן') ובפסקה 33 ('בביקורת המפורטת'). בשני המקרים המקור הוא The Rational Walk. מומלץ שהעורך יחיל אותו תיקון גם שם.",
+      "evidence": { "url": "https://www.rationalwalk.com/book-review-a-man-for-all-markets/", "excerpt": "Both discussed warrant hedging and merger arbitrage (paraphrase); FAJ: value investing versus relative value" },
+      "proposal": { "old": "לפי הביקורת המפורטת, השיחה כללה", "new": "לפי הביקורת ברציונל ווק, השיחה כללה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "העיקרון המקצועי החזק ביותר שמדגיש המבקר במכון למנתחים פיננסיים הוא להמתין עם המסקנה עד שבודקים את הראיות." },
+      "problem": "המבקר ב-FAJ מונה שלושה עקרונות 'אוניברסליים' ולא מדרג אותם: לא לקבל דבר כמובן מאליו, להמתין עם השיפוט עד שבודקים את הראיות, ולמצוא בעיה, לבנות תאוריה, לבדוק ולפעול. 'החזק ביותר' הוא דירוג שלא נמצא בביקורת. נכון שבסיום הביקורת הוא חוזר לשיפוט שמבוסס על ראיות, וזה מצדיק את הדגש, אבל לא את הסופרלטיב.",
+      "evidence": { "url": "https://rpc.cfainstitute.org/research/financial-analysts-journal/2017/a-man-for-all-markets", "excerpt": "three principles listed as universal, unranked; withhold judgment until you review the evidence is the second (paraphrase)" },
+      "proposal": { "old": "העיקרון המקצועי החזק ביותר שמדגיש המבקר במכון למנתחים פיננסיים הוא", "new": "אחד משלושת העקרונות שהמבקר במכון למנתחים פיננסיים מציג כאוניברסליים, ושאליו הוא חוזר בסיום הביקורת, הוא" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "הספר המלא לא נקרא כאן, וכל טענה מתייחסת" },
+      "problem": "הסיכום מצהיר שהוא מבוסס על ביקורות ושהספר לא נקרא, אבל בכותרת הקובץ אין provenance: unverified, כפי ש-qa/README.md דורש כשאין עותק. בדיקת סעיף 6 עברה: אין בסיכום מספרי עמודים, אין ציטוטים מהספר ואין סדר פרקים מדויק. הסכומים בסיפור רצף ההפסדים בבלאק ג'ק הושמטו, כראוי.",
+      "evidence": { "url": "internal", "excerpt": "פסקה 2: \"הספר המלא לא נקרא כאן\"; בכותרת הקובץ אין provenance" },
+      "proposal": { "old": "src: true", "new": "src: true\nprovenance: unverified" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 0, "quote": "לא על קריאה ישירה בו. ללא הוראות להימורים או המלצה להשקעה." },
+      "problem": "תוכן ה-blurb תואם לגוף הסיכום ולספר. אבל יש בו ארבעה משפטים, ו-AGENTS.md קובע שניים-שלושה. ההצעה מאחדת את שני המשפטים האחרונים ולא משנה את התוכן. כל שינוי ב-blurb עובר לאסף.",
+      "evidence": { "url": "internal", "excerpt": "AGENTS.md: The blurb is also the hover summary on every cover: keep it to 2-3 sentences." },
+      "proposal": { "old": "לא על קריאה ישירה בו. ללא הוראות להימורים או המלצה להשקעה.", "new": "לא על קריאה ישירה בו, וללא הוראות להימורים או המלצה להשקעה." },
+      "confidence": 0.5
+    }
+  ]
+}
