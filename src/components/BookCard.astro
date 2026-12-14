@@ -8,7 +8,7 @@ const s = stats(book);
 const dur = minutesLabel(s.listenMin, s.listenExact);
 const draft = isDraft(book);
 ---
-<article class="card" data-book-id={book.data.id} data-slug={book.id}>
+<article class="card" data-book-id={book.data.id} data-slug={book.id} data-draft={draft ? "" : undefined}>
   <div class="cover-box">
     <a href={bookUrl(book)} tabindex="-1" aria-hidden="true"><Cover book={book} cats={cats} summary={dur} /></a>
     {draft && <span class="draft-tag">טיוטה</span>}

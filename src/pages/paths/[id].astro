@@ -3,7 +3,8 @@ import { getCollection, getEntries, type CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import BookCard from '../../components/BookCard.astro';
 import Icon from '../../components/Icon.astro';
-import { allCategories, hasSummary, url } from '../../lib/books';
+import FinalFilter from '../../components/FinalFilter.astro';
+import { allCategories, hasSummary, isFinal, url } from '../../lib/books';
 
 export async function getStaticPaths() {
   const paths = await getCollection('paths');
@@ -14,13 +15,15 @@ const [entries, cats] = await Promise.all([getEntries(path.data.books), allCateg
 const books = entries.filter(hasSummary); // books without a summary are hidden
 ---
 <Base title={path.data.name} description={`מסלול האזנה: ${path.data.name}. ${path.data.description ?? ''}`} nav="paths">
-  <div class="wrap page-head">
+  <div class="wrap page-head" data-final-scope>
     <a class="back" href={url('paths/')}><Icon name="chev-right" size={12} /> כל המסלולים</a>
     <div class="kicker" style="margin-top: 12px">מסלול · {books.length} ספרים</div>
     <h1 class="page-title">{path.data.name}</h1>
     {path.data.description && <p class="page-lead">{path.data.description}. מומלץ להאזין לפי הסדר.</p>}
+    <div class="filter-row"><FinalFilter count={books.filter(isFinal).length} /></div>
     <ol class="grid" style="margin-top: 26px">
       {books.map((b) => <li><BookCard book={b} cats={cats} /></li>)}
     </ol>
+    <p class="empty" data-final-empty hidden>עוד אין במסלול הזה ספרים בגרסה סופית.</p>
   </div>
 </Base>

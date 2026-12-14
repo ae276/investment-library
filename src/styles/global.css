@@ -228,6 +228,10 @@ html[data-theme='dark'] .theme-toggle .moon { display: none; }
 .count { font-size: 14px; color: var(--ink-2); }
 .chip-btn { font-size: 14px; padding: 7px 14px; border-radius: var(--r-pill); background: var(--glass-strong); border: 1px solid var(--glass-line); }
 .chip-btn[aria-pressed='true'] { background: var(--btn); color: var(--on-btn); }
+.chip-btn small { color: inherit; opacity: .65; margin-inline-start: 6px; }
+.toolbar-btns { display: inline-flex; flex-wrap: wrap; gap: 8px; }
+.filter-row { margin-top: 18px; }
+html[data-final-only] [data-final-scope] .card[data-draft], .final-hidden { display: none; }
 .empty { color: var(--ink-2); padding: 34px 0; text-align: center; }
 
 /* ============ Search page ============ */

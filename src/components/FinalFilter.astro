@@ -1,0 +1,7 @@
+---
+// Toggle: show only books in their final version (re-recorded after quality control).
+// The choice is kept in this browser (scripts/final-filter.ts). `count` = number of final books.
+interface Props { count: number }
+const { count } = Astro.props;
+---
+<button type="button" class="chip-btn" data-final-filter aria-pressed="false">רק גרסה סופית<small>{count}</small></button>

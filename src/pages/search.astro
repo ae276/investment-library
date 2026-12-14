@@ -1,7 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
-import { url } from '../lib/books';
+import FinalFilter from '../components/FinalFilter.astro';
+import { allBooks, isFinal, url } from '../lib/books';
+
+const finalCount = (await allBooks()).filter(isFinal).length;
 ---
 <Base title="חיפוש" description="חיפוש ספר, מחבר או נושא בספריית ההשקעות." nav="search">
   <div class="wrap page-head">
@@ -12,7 +15,7 @@ import { url } from '../lib/books';
       <input id="q" type="search" placeholder="ספר, מחבר או נושא" autocomplete="off" enterkeyhint="search" />
     </div>
     <p class="page-lead" data-search-hint>אפשר לחפש בעברית או באנגלית: גרהם, אשראי, בועות, Kahneman.</p>
-    <div class="toolbar"><span class="count" data-results-count aria-live="polite"></span></div>
+    <div class="toolbar"><span class="count" data-results-count aria-live="polite"></span><FinalFilter count={finalCount} /></div>
     <div class="grid" data-results-grid></div>
   </div>
 </Base>
