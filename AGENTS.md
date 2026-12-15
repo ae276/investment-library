@@ -10,7 +10,7 @@ Built with Astro, deployed to GitHub Pages by GitHub Actions. Audio and covers l
 | `content/books/<slug>.md` | **One file per book.** YAML front matter + the summary text in Markdown. The file name is the slug and the URL (`/books/<slug>/`). |
 | `content/categories.yml` | The 20 categories, in site order. Books refer to a category by `id`. |
 | `content/paths.yml` | Learning paths (home page and /paths/). `books:` is an ordered list of slugs. |
-| `content/home.yml` | Which topic shelves the home page shows, in order (category ids). |
+| `content/home.yml` | Which topic shelves come first on the home page (category ids). All other categories with books follow in site order. |
 | `site.config.mjs` | **All addresses**: site URL, base path, R2 media URL, analytics token. Change a domain here only. |
 | `src/content.config.ts` | The schema. The build fails if a book file doesn't match it. |
 | `src/` | Layouts, components, pages, player and search scripts, styles. |

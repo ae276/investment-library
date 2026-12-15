@@ -12,13 +12,11 @@ const [books, cats, paths] = await Promise.all([allBooks(), allCategories(), get
 // allBooks() already leaves out books without a summary
 const finalCount = books.filter(isFinal).length;
 const byCat = (id: string) => books.filter((b) => b.data.category.id === id);
-const shelves = homeShelves(cats).map((c) => ({ c, list: byCat(c.id) })).filter((s) => s.list.length > 0);
-const shelfIds = new Set(shelves.map((s) => s.c.id));
-// Topics that have final versions but no shelf of their own on the home page: shown (final books only) while the filter is on
-const extraFinal = cats
-  .map((c) => ({ c, list: byCat(c.id).filter(isFinal) }))
-  .filter((s) => s.list.length > 0 && !shelfIds.has(s.c.id));
-const otherTopics = cats.map((c) => ({ c, n: byCat(c.id).length })).filter((t) => t.n > 0 && !shelfIds.has(t.c.id));
+// Every topic with books gets a shelf: the ones in content/home.yml first (in that order), then the rest in site order
+const pinned = homeShelves(cats);
+const ordered = [...pinned, ...cats.filter((c) => !pinned.some((p) => p.id === c.id))];
+const shelves = ordered.map((c) => ({ c, list: byCat(c.id) })).filter((s) => s.list.length > 0);
+const allTopics = shelves.map(({ c, list }) => ({ c, n: list.length }));
 ---
 <Base nav="home">
   <div class="wrap" data-home data-final-scope data-search-url={url('search/')}>
@@ -59,11 +57,6 @@ const otherTopics = cats.map((c) => ({ c, n: byCat(c.id).length })).filter((t) =
     {shelves.map(({ c, list }) => (
       <Shelf id={`shelf-${c.id}`} title={c.data.name} books={list} cats={cats} href={categoryUrl(c.id)} count={list.length} finalCount={list.filter(isFinal).length} />
     ))}
-    {extraFinal.map(({ c, list }) => (
-      <div class="final-only-shelf">
-        <Shelf id={`shelf-final-${c.id}`} title={c.data.name} books={list} cats={cats} href={categoryUrl(c.id)} count={list.length} finalCount={list.length} />
-      </div>
-    ))}
 
     <section class="shelf">
       <div class="shelf-head"><h2>מסלולי למידה</h2><span class="spacer"></span><a class="all" href={url('paths/')}>הכל</a></div>
@@ -81,7 +74,7 @@ const otherTopics = cats.map((c) => ({ c, n: byCat(c.id).length })).filter((t) =
     <section class="shelf panel glass">
       <div class="shelf-head"><h2>כל הנושאים</h2></div>
       <div class="chips">
-        {otherTopics.map(({ c, n }) => <a class="chip" href={categoryUrl(c.id)}>{c.data.name}<small>{n}</small></a>)}
+        {allTopics.map(({ c, n }) => <a class="chip" href={categoryUrl(c.id)}>{c.data.name}<small>{n}</small></a>)}
       </div>
     </section>
   </div>
