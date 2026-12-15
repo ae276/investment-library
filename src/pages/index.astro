@@ -10,7 +10,8 @@ import { homeShelves } from '../lib/home';
 
 const [books, cats, paths] = await Promise.all([allBooks(), allCategories(), getCollection('paths')]);
 // allBooks() already leaves out books without a summary
-const finalCount = books.filter(isFinal).length;
+const finalBooks = books.filter(isFinal);
+const finalCount = finalBooks.length;
 const byCat = (id: string) => books.filter((b) => b.data.category.id === id);
 const shelves = homeShelves(cats).map((c) => ({ c, list: byCat(c.id) })).filter((s) => s.list.length > 0);
 const shelfIds = new Set(shelves.map((s) => s.c.id));
@@ -52,9 +53,19 @@ const otherTopics = cats.map((c) => ({ c, n: byCat(c.id).length })).filter((t) =
 
     <p class="empty" data-final-empty hidden>עוד אין ספרים בגרסה סופית. הספרים עוברים עריכה והקלטה מחדש, ויופיעו כאן כשיסיימו.</p>
 
-    {shelves.map(({ c, list }) => (
-      <Shelf id={`shelf-${c.id}`} title={c.data.name} books={list} cats={cats} href={categoryUrl(c.id)} count={list.length} />
-    ))}
+    <!-- All final versions, whatever their topic (the topic shelves below show only some topics). Visible only while the filter is on. -->
+    {finalCount > 0 && (
+      <div class="final-only-shelf">
+        <Shelf id="shelf-final" title="גרסאות סופיות" books={finalBooks} cats={cats} count={finalCount} />
+      </div>
+    )}
+
+    <!-- Hidden while the filter is on: the "גרסאות סופיות" shelf above replaces them, so no book shows twice -->
+    <div class="topic-shelves">
+      {shelves.map(({ c, list }) => (
+        <Shelf id={`shelf-${c.id}`} title={c.data.name} books={list} cats={cats} href={categoryUrl(c.id)} count={list.length} />
+      ))}
+    </div>
 
     <section class="shelf">
       <div class="shelf-head"><h2>מסלולי למידה</h2><span class="spacer"></span><a class="all" href={url('paths/')}>הכל</a></div>
