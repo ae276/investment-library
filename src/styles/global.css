@@ -230,6 +230,8 @@ html[data-theme='dark'] .theme-toggle .moon { display: none; }
 .count { font-size: 14px; color: var(--ink-2); }
 .chip-btn { font-size: 14px; padding: 7px 14px; border-radius: var(--r-pill); background: var(--glass-strong); border: 1px solid var(--glass-line); }
 .chip-btn[aria-pressed='true'] { background: var(--btn); color: var(--on-btn); }
+.btn.ghost[data-final-filter][aria-pressed='true'] { background: var(--btn); color: var(--on-btn); border-color: transparent; }
+.btn small { color: inherit; opacity: .65; margin-inline-start: 6px; }
 .chip-btn small { color: inherit; opacity: .65; margin-inline-start: 6px; }
 .toolbar-btns { display: inline-flex; flex-wrap: wrap; gap: 8px; }
 .filter-row { margin-top: 18px; }
