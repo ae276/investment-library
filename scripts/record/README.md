@@ -10,11 +10,12 @@
 
 ה-workflow ‏`Record a book (Gemini TTS)` מריץ את ההקלטה ב-GitHub Actions ומצרף את קובצי ה-MP3 לריצה.
 
-1. פעם אחת: שומרים את מפתח ה-API כ-secret בשם `GEMINI_API_KEY` (בריפו: Settings ‹ Secrets and variables ‹ Actions ‹ New repository secret).
+1. פעם אחת: שומרים את מפתח ה-API כ-secret בשם `GEMINI_API_KEY_FOR_RECORDER` (בריפו: Settings ‹ Secrets and variables ‹ Actions ‹ New repository secret).
 2. בלשונית Actions בוחרים את ה-workflow, לוחצים Run workflow ובוחרים `take`:
    - `trial`: הגרסה הרגילה וגרסת "לאוזן" של קטע הפתיחה, ואחריהן המקטע הראשון בחמישה קולות (14 בקשות).
-   - `source` / `ear` / `audition`: כל חלק בנפרד.
-   - `full`: הספר המלא.
+   - `source` / `ear` / `audition`: כל חלק בנפרד. ב-`audition` אפשר לשנות את רשימת הקולות בשדה `voices`.
+   - `full-ear`: הספר המלא מתסריט "לאוזן" (`narration/<slug>.ear.md`). זו ברירת המחדל מ-12.12.2026, בקול Iapetus.
+   - `full`: הספר המלא מהטקסט המאושר כפי שהוא.
 3. בסוף הריצה מורידים את הקבצים מ-Artifacts בתחתית עמוד הריצה.
 
 ריצה שנעצרה במכסה היומית שומרת את מה שהוקלט. מריצים שוב את אותו `take` והיא ממשיכה. אם ריצה נכשלת, סוף הפלט מופיע כהערת שגיאה בראש עמוד הריצה.
@@ -75,7 +76,7 @@ python scripts/record/record.py $S --voice <הקול שנבחר> --name full
 
 - שקט נחתך בקצות כל מקטע, עם 0.7 שניות בין מקטעים (`--gap`) וכפול לפני כותרת.
 - נרמול ל-19- LUFS (`--lufs`), שיאים מתחת ל-1- dBFS.
-- MP3 מונו 96 kbps (`--kbps`), 24 קילוהרץ.
+- MP3 מונו 64 kbps (`--kbps`), 24 קילוהרץ. ספר 1 פורסם ב-96 kbps; מ-12.12.2026 ברירת המחדל היא 64, כדי שכל ההקלטות ייכנסו ב-10GB של R2.
 - `report.json` כולל את נקודת ההתחלה של כל מקטע בשניות. מזה אפשר לגזור `chapters` ו-`audio.duration`.
 
 ## גרסת "לאוזן" (`narration/`)
@@ -92,3 +93,9 @@ python scripts/record/record.py $S --voice <הקול שנבחר> --name full
 מה נוסף בניסוח: הגדרת המרווח הוקדמה מפסקה 5 לפתיחה, והמשפט "התשובה המתבקשת היא" הוא מסגור של "האפשרות לכשל חשובה".
 
 לפני שגרסה כזאת מוקלטת לספר שלם היא צריכה לעבור את בודק העובדות של `/qa-run`.
+
+## שמירת הגרסה הסופית ב-Google Drive
+
+כל ספר שמתפרסם ל-R2 (`publish`) נשמר גם בתיקייה "ספריית ההשקעות - גיבוי הקלטות" ב-Drive. ההקלטה הישנה לא נשמרת. ספר שכבר פורסם נשמר עם `take` = `final-pull`.
+
+המחבר של Claude ל-Drive מוגבל לקבצים של עד כ-7MB, וההקלטות גדולות יותר. לכן ההעלאה עוברת דרך Apps Script קטן (`scripts/record/drive-upload.gs`) שמקבל את הקובץ וכותב אותו רק לתיקייה הזאת. הוראות ההתקנה בראש הקובץ. כל עוד ה-secrets `DRIVE_UPLOAD_URL` ו-`DRIVE_UPLOAD_TOKEN` לא מוגדרים, הקובץ נשמר בענף `audio-final-transfer`.

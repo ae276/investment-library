@@ -1,7 +1,7 @@
 name: Record a book (Gemini TTS)
 
 # Started by hand from the Actions tab. Records with scripts/record/record.py and
-# attaches the MP3 files to the run. Needs the repository secret GEMINI_API_KEY.
+# attaches the MP3 files to the run. Needs the repository secret GEMINI_API_KEY_FOR_RECORDER.
 on:
   workflow_dispatch:
     inputs:
@@ -10,19 +10,26 @@ on:
         required: true
         default: credit-risk-pricing-measurement-management
       take:
-        description: 'What to record. trial = regular + ear version of the opening, then five voices'
+        description: 'What to record. full-ear = the whole book from narration/<slug>.ear.md; trial = regular + ear version of the opening'
         type: choice
-        options: [trial, source, ear, audition, full]
-        default: trial
+        options: [full-ear, trial, source, ear, audition, full, final-pull, backup-pull, backup-delete-r2, backup-delete-branches]
+        default: full-ear
       voice:
-        description: Voice name
-        default: Charon
+        description: Voice name (Iapetus was chosen on 12.12.2026)
+        default: Iapetus
       style:
         description: Style (optional; one short direction in English)
         default: ''
+      voices:
+        description: 'audition only: comma-separated voices to compare on the first paragraph'
+        default: 'Charon,Sulafat,Sadaltager,Achird,Kore'
+      publish:
+        description: 'full / full-ear only: replace the audio on R2 with this take, and save it to Google Drive (the old file is not kept)'
+        type: boolean
+        default: false
 
 permissions:
-  contents: read
+  contents: write   # backup-pull pushes old recordings to the branch audio-backup-transfer
 
 concurrency:
   group: record-${{ inputs.slug }}
@@ -31,7 +38,7 @@ concurrency:
 jobs:
   record:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,20 +47,65 @@ jobs:
           cache: pip
           cache-dependency-path: scripts/record/requirements.txt
       - run: pip install -r scripts/record/requirements.txt
-      # Chunks recorded in earlier runs, so a take that stopped on the daily quota continues
-      - uses: actions/cache@v4
+      # Chunks recorded in earlier runs, so a take that stopped (quota, timeout, error) continues
+      - uses: actions/cache/restore@v4
         with:
           path: recordings
           key: recordings-${{ inputs.slug }}-${{ github.run_id }}
           restore-keys: recordings-${{ inputs.slug }}-
       - name: Record
+        if: ${{ !startsWith(inputs.take, 'backup-') && inputs.take != 'final-pull' }}
+        timeout-minutes: 130
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # The repository secret is named GEMINI_API_KEY_FOR_RECORDER; GEMINI_API_KEY also works.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_FOR_RECORDER || secrets.GEMINI_API_KEY }}
           SLUG: ${{ inputs.slug }}
           TAKE: ${{ inputs.take }}
           VOICE: ${{ inputs.voice }}
           STYLE: ${{ inputs.style }}
+          VOICES: ${{ inputs.voices }}
         run: bash scripts/record/run-take.sh
+      - name: Publish to R2
+        if: inputs.publish && (inputs.take == 'full' || inputs.take == 'full-ear')
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+          SLUG: ${{ inputs.slug }}
+          TAKE: ${{ inputs.take }}
+        run: bash scripts/record/publish.sh
+      # The published recording goes to the branch audio-final-transfer, from where it is saved to Google Drive.
+      # final-pull does this alone for a book that is already published.
+      - name: Hand the final recording over for Google Drive
+        if: (inputs.publish && (inputs.take == 'full' || inputs.take == 'full-ear')) || inputs.take == 'final-pull'
+        env:
+          MODE: final
+          SLUG: ${{ inputs.slug }}
+          DRIVE_UPLOAD_URL: ${{ secrets.DRIVE_UPLOAD_URL }}
+          DRIVE_UPLOAD_TOKEN: ${{ secrets.DRIVE_UPLOAD_TOKEN }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash scripts/record/backup-transfer.sh
+      # Old recordings off R2: backup-pull copies audio-backup/* to the branch audio-backup-transfer
+      # (from there to Google Drive); backup-delete-r2 then deletes from R2 those with a same-size copy.
+      - name: Move old recordings off R2
+        if: startsWith(inputs.take, 'backup-')
+        env:
+          MODE: ${{ inputs.take == 'backup-pull' && 'pull' || (inputs.take == 'backup-delete-branches' && 'delete-branches' || 'delete-r2') }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET: ${{ secrets.R2_BUCKET }}
+        run: bash scripts/record/backup-transfer.sh
+      # Saved even when the recording failed or timed out, so the next run does not pay for those chunks again
+      - if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: recordings
+          key: recordings-${{ inputs.slug }}-${{ github.run_id }}
       - if: always()
         uses: actions/upload-artifact@v4
         with:

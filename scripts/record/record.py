@@ -114,13 +114,37 @@ def make_client():
         from google import genai
     except ImportError:
         raise SystemExit("Missing SDK. Run: pip install -r scripts/record/requirements.txt")
-    return genai.Client(http_options={"api_version": "v1beta"})
+    # Client-level timeout (milliseconds) so no call, countTokens included, can wait forever.
+    return genai.Client(http_options={"api_version": "v1beta", "timeout": 240_000})
+
+
+def with_deadline(fn, seconds: float):
+    """Run fn() in a daemon thread and give up after `seconds`. A request that never answers
+    is abandoned instead of holding the whole run until the job timeout."""
+    import threading
+
+    box: dict = {}
+
+    def run():
+        try:
+            box["value"] = fn()
+        except BaseException as e:  # passed back to the caller
+            box["error"] = e
+
+    t = threading.Thread(target=run, daemon=True)
+    t.start()
+    t.join(seconds)
+    if t.is_alive():
+        raise TimeoutError(f"no answer from the API after {seconds:.0f}s")
+    if "error" in box:
+        raise box["error"]
+    return box["value"]
 
 
 def calibrate(client, model: str, sample: str) -> float | None:
     """Characters per input token for this text, from one countTokens call."""
     try:
-        total = client.models.count_tokens(model=model, contents=sample).total_tokens
+        total = with_deadline(lambda: client.models.count_tokens(model=model, contents=sample), 60).total_tokens
         return len(sample) / total if total else None
     except Exception as e:  # countTokens may not be offered for the TTS model
         print(f"  countTokens not available ({type(e).__name__}); using the default ratio")
@@ -164,17 +188,31 @@ def audio_from(interaction) -> bytes | str:
     raise ValueError("the response has no audio")
 
 
+def synthesize_gc(client, model: str, voice: str, style: str, text: str, timeout: float) -> tuple[np.ndarray, int]:
+    """The request through generateContent. The primary endpoint: it reports an exhausted quota
+    with 429 straight away, so a run stops cleanly instead of waiting on requests that never answer."""
+    part = {"text": text}
+    if style:
+        part["speech_metadata"] = {"style": style}
+    response = with_deadline(lambda: client.models.generate_content(
+        model=model,
+        contents=[{"role": "user", "parts": [part]}],
+        config={"response_modalities": ["AUDIO"], "speech_config": {"voice_config": {"voice": voice}}},
+    ), timeout + 15)
+    return decode_audio(response.candidates[0].content.parts[0].inline_data.data)
+
+
 def synthesize(client, model: str, voice: str, style: str, text: str, timeout: float) -> tuple[np.ndarray, int]:
     content = {"type": "text", "text": text}
     if style:
         content["annotations"] = [{"type": "speech_metadata", "style": style}]
-    interaction = client.interactions.create(
+    interaction = with_deadline(lambda: client.interactions.create(
         model=model,
         input=[{"type": "user_input", "content": [content]}],
         response_format={"type": "audio"},
         generation_config={"speech_config": [{"voice": voice}]},
         timeout=timeout,
-    )
+    ), timeout + 15)
     return decode_audio(audio_from(interaction))
 
 
@@ -183,12 +221,29 @@ class QuotaStop(Exception):
 
 
 def synthesize_with_retry(client, args, text: str) -> tuple[np.ndarray, int]:
+    # An unanswered request (one in four on the afternoon of 12.12.2026, nearly all that evening)
+    # turned out to be the Interactions endpoint going silent once the quota was used up. An answered
+    # request takes ~10-17 s, so a timeout is retried at once on the other endpoint; a 429 waits
+    # 20/45/90 s (per-minute limit) and then stops the run, keeping what was recorded (daily limit).
+    timeouts, max_timeouts = 0, 16
     waits = [20, 45, 90]
-    for attempt in range(len(waits) + 1):
+    attempt = 0
+    while True:
+        started = time.time()
+        # generateContent first: when the quota is used up it answers 429 at once, while the
+        # Interactions endpoint just never answers (seen on 12.12.2026). Interactions is the fallback.
+        call = synthesize if timeouts % 2 else synthesize_gc
         try:
-            return synthesize(client, args.model, args.voice, args.style, text, args.timeout)
+            return call(client, args.model, args.voice, args.style, text, args.timeout)
+        except TimeoutError as e:
+            timeouts += 1
+            if timeouts >= max_timeouts:
+                raise
+            print(f"    no answer after {time.time() - started:.0f}s; asking again ({timeouts}/{max_timeouts - 1})", flush=True)
+            time.sleep(3)
+            continue
         except Exception as e:
-            msg = f"{type(e).__name__}: {e}"
+            msg = f"{type(e).__name__}: {e} (after {time.time() - started:.0f}s)"
             quota = "429" in msg or "RESOURCE_EXHAUSTED" in msg
             blocked = "content_blocked" in msg or "SAFETY" in msg
             # A request the API rejects outright (bad key, bad argument, unknown model) will not pass on a retry.
@@ -198,9 +253,9 @@ def synthesize_with_retry(client, args, text: str) -> tuple[np.ndarray, int]:
                 if quota:
                     raise QuotaStop(msg[:300])
                 raise
-            print(f"    request failed ({msg[:120]}); retry in {waits[attempt]}s")
+            print(f"    request failed ({msg[:120]}); retry in {waits[attempt]}s", flush=True)
             time.sleep(waits[attempt])
-    raise AssertionError
+            attempt += 1
 
 
 def mock_synthesize(text: str) -> tuple[np.ndarray, int]:
@@ -326,7 +381,7 @@ def main() -> None:
     ap.add_argument("--paragraphs", help="only these paragraphs of the spoken text, e.g. 1-7")
     ap.add_argument("--name", help="name of this take; default: the voice name")
     ap.add_argument("--model", default="gemini-3.8-flash-tts")
-    ap.add_argument("--voice", default="Charon")
+    ap.add_argument("--voice", default="Iapetus")
     ap.add_argument("--style", default="", help="one short, constant delivery direction; empty = the model's natural read")
     ap.add_argument("--audition", help="comma-separated voices: record only the first chunk with each")
     ap.add_argument("--max-tokens", type=int, default=400, help="input tokens per request (keep under ~500)")
@@ -335,12 +390,12 @@ def main() -> None:
     ap.add_argument("--redo", help="comma-separated chunk numbers to record again")
     ap.add_argument("--retakes", type=int, default=2, help="automatic retakes of a faulty chunk")
     ap.add_argument("--rpm", type=float, default=8, help="requests per minute to stay under")
-    ap.add_argument("--timeout", type=float, default=180)
+    ap.add_argument("--timeout", type=float, default=25, help="seconds to wait for one request (answered requests take ~10-17 s; unanswered ones never answer)")
     ap.add_argument("--min-wpm", type=float, default=70)
     ap.add_argument("--max-wpm", type=float, default=240)
     ap.add_argument("--gap", type=float, default=0.7, help="seconds of silence between chunks")
     ap.add_argument("--lufs", type=float, default=-19.0)
-    ap.add_argument("--kbps", type=int, default=96)
+    ap.add_argument("--kbps", type=int, default=64, help="MP3 bit rate; 64 since 12.12.2026 (book 1 was published at 96)")
     ap.add_argument("--price", type=float, default=9.0, help="USD per 1M audio output tokens, for the cost line")
     ap.add_argument("--dry-run", action="store_true", help="show the chunks and stop; no API call")
     ap.add_argument("--mock", action="store_true", help="test the pipeline with tones instead of the API")
@@ -358,9 +413,18 @@ def main() -> None:
 
     needs_api = not (args.dry_run or args.mock)
     client = make_client() if needs_api else None
+    # The ratio decides the chunk borders, and the chunk cache is keyed on chunk text, so a
+    # ratio measured once for a source file is kept and reused (otherwise a countTokens
+    # failure on a later run would re-chunk the book and record it all again).
+    ratio_file = OUT / args.slug / f"chars-per-token.{source.stem}.json"
     cpt = args.chars_per_token
+    if not cpt and ratio_file.exists():
+        cpt = json.loads(ratio_file.read_text())["chars_per_token"]
     if not cpt and client:
         cpt = calibrate(client, args.model, text_all[:3000])
+        if cpt:
+            ratio_file.parent.mkdir(parents=True, exist_ok=True)
+            ratio_file.write_text(json.dumps({"chars_per_token": cpt}))
     measured = bool(cpt)
     cpt = cpt or 2.5  # cautious default for pointed Hebrew: more tokens assumed, shorter chunks
 
@@ -393,6 +457,7 @@ def main() -> None:
         chunk_dir.mkdir(parents=True, exist_ok=True)
         results, pieces, sr = [], [], 24000
         stopped = None
+        unanswered = []  # chunks the API never answered; the run goes on and they are retried next time
 
         for c in chunks:
             key = hashlib.sha1("|".join(["mock" if args.mock else args.model, voice, args.style, c["text"]]).encode()).hexdigest()[:10]
@@ -408,6 +473,7 @@ def main() -> None:
             else:
                 while True:
                     takes += 1
+                    print(f"  {c['i']:>3}  requesting ({c['words']} words, take {takes}) {time.strftime('%H:%M:%S')}", flush=True)
                     wait = interval - (time.time() - last_call)
                     if needs_api and wait > 0:
                         time.sleep(wait)
@@ -417,6 +483,11 @@ def main() -> None:
                     except QuotaStop as e:
                         stopped = str(e)
                         break
+                    except TimeoutError as e:
+                        unanswered.append(c["i"])
+                        print(f"  {c['i']:>3}  SKIPPED, no answer ({e}); paragraphs {c['paras']}: {c['text'][:80]}...", flush=True)
+                        pcm = None
+                        break
                     check = check_chunk(pcm, sr, c["words"])
                     fault = hard_fail(check, args)
                     if not fault or takes > args.retakes:
@@ -424,6 +495,8 @@ def main() -> None:
                     print(f"  {c['i']:>3}  retake: {fault}")
                 if stopped:
                     break
+                if pcm is None:
+                    continue
                 write_wav(path, pcm, sr)
             print(f"  {c['i']:>3}  {voice:<12} {check['seconds']:>6.1f}s  {check['wpm']:>5.1f} wpm  "
                   f"pitch {check['pitch_hz'] or '-':>6}  {'cached' if not takes else f'{takes} take(s)'}"
@@ -436,6 +509,10 @@ def main() -> None:
             print(f"\nQuota reached after {len(results)} of {len(chunks)} chunks. The recorded chunks are saved; "
                   f"run the same command again later to continue.\n  {stopped}")
             return
+        if unanswered:
+            print(f"\nNOT ASSEMBLED: {len(unanswered)} of {len(chunks)} chunks got no answer: {unanswered}. "
+                  f"The other chunks are saved; run the same take again to retry only these.")
+            sys.exit(3)
 
         if args.audition:
             pcm, _ = normalise(pieces[0], sr, args.lufs)
