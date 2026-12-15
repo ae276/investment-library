@@ -238,7 +238,6 @@ html[data-theme='dark'] .theme-toggle .moon { display: none; }
 html[data-final-only] [data-final-scope] .card[data-draft], .final-hidden { display: none; }
 .final-only-shelf { display: none; }
 html[data-final-only] .final-only-shelf { display: block; }
-html[data-final-only] .topic-shelves { display: none; }
 .empty { color: var(--ink-2); padding: 34px 0; text-align: center; }
 
 /* ============ Search page ============ */
