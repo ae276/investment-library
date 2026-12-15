@@ -1,0 +1,60 @@
+{
+  "book": "principles-of-corporate-finance",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו 39 טענות: 26 טענות עובדתיות (מחברים, מהדורות, שנים, תוכן הספר, הריאיון עם אדמנס) ו-13 דוגמאות מספריות עצמאיות שהחשבון שלהן נבדק. 37 אומתו, 1 שנויה במחלוקת בין מקורות (שנת ההוצאה הראשונה ב-front matter: 1980 או 1981), 1 לא עקבית (רשימת המחברים ב-front matter בלי אדמנס), 0 לא ניתנות לאימות. הסיכום מתייחס במפורש למהדורה החמש עשרה, הגרסה של 2025 (2025 Release) של ברילי, מאיירס, אלן ואדמנס, וזה מאומת. תוכן הספר שמתואר תואם את תוכן העניינים של המהדורה הארבע עשרה (מימון התנהגותי, פרק עסק אחראי, תיאוריית האיזון וסדר העדיפויות, APV, אופציות ריאליות). כל החישובים בדוגמאות נכונים. פרק המקורות ריק, אף שהטקסט נשען על ריאיון עם אדמנס (facts-03). נוצלו 9 שאילתות, ולא נשארו טענות לא בדוקות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 0, "quote": "year: 1981" },
+      "problem": "front matter, לא מוקרא. שני סוגי מקורות חלוקים על שנת ההוצאה הראשונה. קטלוג הספרייה של נוטרדאם וביקורת אקדמית בת התקופה (Journal of Banking & Finance, 1982) רושמים 1981 (McGraw-Hill, ©1981). Poets&Quants וויקיפדיה כותבים 'First published in 1980', וויקיפדיה מוסיפה 'initially published in October 1980'. ייתכן שהספר יצא בסוף 1980 ונושא זכויות יוצרים של 1981, אבל לא הכרעתי. ההחלטה לאסף.",
+      "evidence": {
+        "url": "https://findit.library.nd.edu/Record/000936637",
+        "excerpt": "New York : McGraw-Hill [1981], ©1981.",
+        "url_2": "https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/",
+        "excerpt_2": "First published in 1980 by Richard Brealey and Stewart Myers, Principles of Corporate Finance has long been known as the 'Bible of Finance.'",
+        "url_3": "https://ideas.repec.org/a/eee/jbfina/v6y1982i2p305-307.html"
+      },
+      "proposal": { "old": "year: 1981", "new": "year: 1981", "note": "אין שינוי מוצע. אם המוסכמה של הספרייה היא תאריך זכויות היוצרים, 1981 נשאר. אם היא מועד היציאה לחנויות, 1980. ההחלטה לאסף." },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 0, "quote": "author: Brealey, Myers & Allen" },
+      "problem": "front matter, לא מוקרא. ה-blurb והטקסט מתייחסים במפורש לגרסת 2025, המהדורה החמש עשרה, ומציינים שאדמנס הצטרף. המו\"ל מונה ארבעה מחברים לגרסה הזאת, ואדמנס מחבר שותף מאז המהדורה הארבע עשרה (2022). השדות author ו-author_he מונים שלושה מחברים בלבד, ולכן אינם עקביים עם המהדורה שהסיכום סוקר.",
+      "evidence": {
+        "url": "https://www.mheducation.co.uk/principles-of-corporate-finance-2025-release-ise-9781265087586-emea-group",
+        "excerpt": "By Richard A. Brealey, Stewart C. Myers, Franklin Allen, Alex Edmans",
+        "url_2": "https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/",
+        "excerpt_2": "Edmans was first added as a co-author in 2022 when he was asked to rewrite several chapters."
+      },
+      "proposal": {
+        "old": "author: Brealey, Myers & Allen\nauthor_he: ריצ'רד בריילי, סטיוארט מאיירס ופרנקלין אלן",
+        "new": "author: Brealey, Myers, Allen & Edmans\nauthor_he: ריצ'רד בריילי, סטיוארט מאיירס, פרנקלין אלן ואלכס אדמנס",
+        "note": "התעתיק בריילי לעומת ברילי שבטקסט הוא עניין של סוקר העברית. כאן רק השלמת המחבר."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "בריאיון על העדכון לספר, אדמנס מדגיש את הצורך להתמודד גם עם פשרות" },
+      "problem": "הטענה מאומתת, אבל המקור שלה, ושאר המקורות שמאמתים את פרטי המהדורה, לא מופיעים בפרק המקורות. לפי qa/README.md, כשאין עותק של הספר, כל טענה ממקור משני חייבת להופיע בפרק המקורות. כרגע הפרק מכיל רק הודעה שאין רשימה.",
+      "evidence": {
+        "url": "https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/",
+        "excerpt": "We need to be clear about trade-offs."
+      },
+      "proposal": {
+        "old": null,
+        "new": "להוסיף לפרק המקורות לפחות את: הריאיון עם אדמנס ב-Poets&Quants (https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/), דף הספר אצל McGraw Hill, גרסת 2025 (https://www.mheducation.com/highered/product/principles-corporate-finance-brealey.html), ואת ה-front matter ותוכן העניינים של המהדורה הארבע עשרה (https://info.mheducation.com/rs/128-SJW-347/images/bre80948_fm_i-xxx.pdf). את נוסח ההודעה הקיימת בפרק משאירים להחלטת העורך."
+      },
+      "confidence": 0.8
+    }
+  ]
+}

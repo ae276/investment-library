@@ -1,0 +1,267 @@
+{
+  "book": "principles-of-corporate-finance",
+  "round": 1,
+  "scope": "rewrite-review",
+  "decisions": [
+    {
+      "findings": ["facts-01", "fidelity-01"],
+      "decision": "modify",
+      "reason": "בדקתי בעותק: את הסיבה השנייה, מזלה של ארצות הברית, המחברים בודקים ודוחים מיד, כי הפרמיה האמריקאית הייתה ממוצעת בדיוק. לכן החלפתי את הדוגמה בסיבה הראשונה, ירידת תשואת הדיבידנד, שהספר מביא כעובדה. 'מגזימה' שונה ל'עשויה להגזים' לפי may overstate. במקום 'כשני' כתבתי 'בערך שני', לפי audio-04.",
+      "evidence": [
+        { "url": "book-copy", "location": "ch7, lines 9579-9580", "excerpt": "Here are three reasons why history may overstate the risk premium that investors demand today." },
+        { "url": "book-copy", "location": "ch7, lines 9585-9586", "excerpt": "Between 1926 and 2000 this decline in yield added about 2 percent a year to the return on common stocks." },
+        { "url": "book-copy", "location": "ch7, lines 9665-9666", "excerpt": "There is no evidence here that U.S. investors have been particularly fortunate; the USA was exactly average" }
+      ],
+      "change": {
+        "old": "המחברים מביאים שלוש סיבות לחשוב שההיסטוריה מגזימה בפרמיה שמשקיעים דורשים היום, ובהן ההצלחה החריגה של ארצות הברית במאה העשרים.",
+        "new": "המחברים מביאים שלוש סיבות לכך שההיסטוריה עשויה להגזים בפרמיה שמשקיעים דורשים היום, ובהן ירידה ארוכת טווח בתשואת הדיבידנד, שלדבריהם הוסיפה בערך שני אחוזים בשנה לתשואת המניות."
+      }
+    },
+    {
+      "findings": ["facts-02"],
+      "decision": "accept",
+      "reason": "לפי העותק, המבקרים לא טענו שהפרויקט לא יחזיר את המיליארד. הם טענו שאין לו סיכוי לתשואה מספקת על המיליארד.",
+      "evidence": { "url": "book-copy", "location": "ch6, lines 7433-7435", "excerpt": "continue with a project that offered no prospect of a satisfactory return on that $1 billion" },
+      "change": {
+        "old": "ומבקריה טענו שאין טעם להמשיך פרויקט שלא יחזיר את המיליארד",
+        "new": "ומבקריה טענו שאין טעם להמשיך פרויקט שלא צפויה לו תשואה מספקת על המיליארד"
+      }
+    },
+    {
+      "findings": ["facts-03"],
+      "decision": "modify",
+      "reason": "בספר יש כאן תנאי: יסודות השיטה קורסים רק אם בעלי המניות מנותקים משוק הון תקין. 'עלול לערער' מטשטש את התנאי ולא אומר אותו. לכן פיצלתי את המשפט: משפט אחד להבחנה בין מגבלה קשה לרכה, ומשפט שני לתנאי ולכך שמגבלה קשה נדירה בחברות אמריקאיות. אחרי השינוי יש בפסקה כמאה חמישים וחמש מילים.",
+      "evidence": { "url": "book-copy", "location": "ch5 summary, lines 6760-6763", "excerpt": "If that barrier also implies that the firm's shareholders lack free access to a well-functioning capital market, the very foundations of net present value crumble." },
+      "change": {
+        "old": "המחברים מבחינים בין מגבלה קשה, מחסום אמיתי מול שוק ההון שמערער את יסודות השיטה, לבין מגבלה רכה שהחברה מטילה על עצמה לשם בקרה.",
+        "new": "המחברים מבחינים בין מגבלה קשה, מחסום אמיתי מול שוק ההון, לבין מגבלה רכה שהחברה מטילה על עצמה לשם בקרה. לדבריהם, מגבלה קשה מערערת את יסודות השיטה אם גם בעלי המניות אינם נהנים מגישה חופשית לשוק הון תקין, ובחברות אמריקאיות היא נדירה."
+      }
+    },
+    {
+      "findings": ["facts-04"],
+      "decision": "reject",
+      "reason": "פתחתי את הריאיון. אדמנס אומר בעצמו בתשובה שלו 'I've integrated sustainability throughout the book', ובהמשך מסביר למה לא בפרק אחד. לכן הייחוס בפסקה שלושים ושמונה נכון, ואין מה לתקן. הניסוח 'rather than throwing them into a single chapter' הוא אכן של הכתבת, אבל אדמנס אומר אותו רעיון במילים שלו, כמו שסוקר הנאמנות מצא.",
+      "evidence": [
+        { "url": "https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/", "excerpt": "I've integrated sustainability throughout the book" },
+        { "url": "https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/", "excerpt": "If you pigeonhole it into one chapter that only gets read if students choose an elective, you've lost the battle." }
+      ]
+    },
+    {
+      "findings": ["facts-05", "fidelity-03"],
+      "decision": "modify",
+      "reason": "לפי LBS, השינויים המתוארים בפסקה שלושים ושבע הם של המהדורה הארבע עשרה. השתמשתי במשפט המסגרת של fidelity-03, שקצר יותר, אבל בלי שנה למהדורה הארבע עשרה. השנה של ההודעה, אלפיים עשרים ושתיים, כבר מופיעה במשפט הבא. הוספתי 'במהדורה הארבע עשרה' למשפט על הפרק החדש, כדי שיהיה ברור לאיזו מהדורה שייכים השינויים. לפי שתי ההערות התאמתי גם את המשפט המקביל בפסקה הראשונה.",
+      "evidence": [
+        { "url": "https://london.edu/news/edmans-joins-principles-of-corporate-finance-2046", "excerpt": "co-authored the 14th edition ... The release marks the most substantial revision the book has undergone in more than a decade." }
+      ],
+      "change": [
+        { "old": "הפסקאות הבאות מתארות את המהדורה החמש עשרה משנת אלפיים עשרים וחמש, לפי מקורות שמתארים אותה, ולא לפי קריאה בה.", "new": "הפסקאות הבאות מתארות את שתי המהדורות האחרונות, הארבע עשרה והחמש עשרה, לפי מקורות שמתארים אותן, ולא לפי קריאה בהן." },
+        { "old": "לפי ההודעה נוסף פרק חדש על עסק אחראי", "new": "לפי ההודעה, במהדורה הארבע עשרה נוסף פרק חדש על עסק אחראי" },
+        { "old": "אחרי הפרק האחרון באות פסקאות נפרדות על המהדורה החמש עשרה, משנת אלפיים עשרים וחמש. הן נשענות על מקורות שמתארים אותה, ולא על קריאה בה, וכך הן גם מוצגות.", "new": "אחרי הפרק האחרון באות פסקאות נפרדות על המהדורה הארבע עשרה ועל המהדורה החמש עשרה, משנת אלפיים עשרים וחמש. הן נשענות על מקורות שמתארים אותן, ולא על קריאה בהן, וכך הן גם מוצגות." }
+      ]
+    },
+    {
+      "findings": ["facts-06", "fidelity-05", "structure-02"],
+      "decision": "modify",
+      "reason": "שלושה סוקרים מצביעים על אותו מקום. המהדורות המאוחרות מתוארות בשלוש פסקאות, ולא בארבע. מכל אחת מההצעות לקחתי חלק: את 'שלוש' מ-facts-06, את המהדורה הארבע עשרה מ-fidelity-05, ואת פסקת הסיכום מ-structure-02. 'המהדורה הזאת לא נקראה' תוקן לרבים. השינוי כולו בפרק המקורות, שאינו מוקרא.",
+      "evidence": { "url": "qa/runs/batch-03/principles-of-corporate-finance/rewrite-map.json", "excerpt": "fifteenth_edition_secondary: paragraphs 37-39, separate and attributed" },
+      "change": {
+        "old": "ארבע הפסקאות שאחרי הפרק האחרון מתארות את המהדורה החמש עשרה (2025 Release, ברילי, מאיירס, אלן ואדמנס). המהדורה הזאת לא נקראה:",
+        "new": "שלוש הפסקאות שאחרי הפרק האחרון מתארות את המהדורה הארבע עשרה ואת המהדורה החמש עשרה (2025 Release, ברילי, מאיירס, אלן ואדמנס), ואחריהן באה פסקת סיכום. המהדורות האלה לא נקראו:"
+      }
+    },
+    {
+      "findings": ["facts-07", "fidelity-02", "structure-01"],
+      "decision": "escalate",
+      "question": "q5",
+      "reason": "ה-blurb הוא שדה ב-front matter, והוא כבר בשאלה q5 הפתוחה, עם נוסח מוכן. שלושת הסוקרים תומכים בהחלפה. הנוסח של fidelity-02 הוא אפשרות א ב-q5. לא פתחתי שאלה חדשה.",
+      "applied": false
+    },
+    {
+      "findings": ["fidelity-04"],
+      "decision": "accept",
+      "reason": "בעותק כתוב 'In most instances'. בלי הסייג, ההערה של הסיכום מציגה את העמדה כגורפת יותר ממה שהיא. 'בעיקר' מתאים לכך שהנושא עולה גם בפרק שלושים וארבע.",
+      "evidence": [
+        { "url": "book-copy", "location": "ch2, lines 1506-1508", "excerpt": "In most instances there is little conflict between doing well (maximizing value) and doing good." },
+        { "url": "book-copy", "location": "ch34, lines 59618-59620", "excerpt": "a belief, widespread in Europe, that the firm should act in the interests of all its stakeholders" }
+      ],
+      "change": {
+        "old": "במהדורה השביעית שאלת בעלי העניין תופסת סעיף קצר בפרק השני, שבו המחברים כותבים שאין כמעט סתירה",
+        "new": "במהדורה השביעית שאלת בעלי העניין נדונה בעיקר בסעיף קצר בפרק השני, שבו המחברים כותבים שברוב המקרים כמעט אין סתירה"
+      }
+    },
+    {
+      "findings": ["fidelity-06"],
+      "decision": "escalate",
+      "question": ["q2", "q4"],
+      "reason": "השדות author, author_he ו-provenance שייכים ל-front matter. הם כבר בשאלות q2 ו-q4 הפתוחות, ולא פתחתי שאלה חדשה. מהממצא עולה רק דבר אחד: מבחינת נאמנות, ב-q2 מתאימות אפשרויות א ו-ג, וב-q4 מתאימות אפשרויות א ו-ב.",
+      "applied": false
+    },
+    {
+      "findings": ["coverage-01"],
+      "decision": "reject",
+      "reason": "הסוקר עצמו מציין שההצעה אופציונלית ושאפשר להשאיר. הדחיסה בחלקים שבע עד תשע היא הכרעה מתועדת ב-rewrite-map.json, והרעיון של פרק שלושים ושתיים כבר מופיע בפסקה. הוספת משפט על ניהול מזומנים מחייבת לקרוא מחדש את פרק שלושים ואחת, ואין כאן רעיון מרכזי שחסר."
+    },
+    {
+      "findings": ["structure-03"],
+      "decision": "reject",
+      "reason": "הסוקר כותב שאין צורך בפעולה. החזרה על הגילוי בפתיחה ובסיום מכוונת, כי מאזין עשוי להגיע רק לאחד מהם."
+    },
+    {
+      "findings": ["structure-04"],
+      "decision": "reject",
+      "reason": "זה ממצא style. chapters הוא שדה ב-front matter, והזמנים בשניות נקבעים רק אחרי ההקלטה. כך הוכרע גם בסבב 1 של הספר הזה וב-batch-02. את חלוקת הפרקים לפי מספרי פסקאות אפשר להעביר לשלב ההקלטה."
+    },
+    {
+      "findings": ["language-01"],
+      "decision": "escalate",
+      "question": "q3",
+      "reason": "author_he הוא שדה ב-front matter, והאיות של ברילי כבר נמצא בשאלה q3 הפתוחה. לא פתחתי שאלה חדשה.",
+      "applied": false
+    },
+    {
+      "findings": ["language-02"],
+      "decision": "modify",
+      "reason": "'ועוד המגרש' בלי פועל קשה למעקב בהאזנה. כתבתי 'ההשקעה כולה' ולא 'העלות הכוללת', כי במשפט שאחר כך הערך הנוכחי הנקי מוגדר כהפרש בין הערך להשקעה.",
+      "change": {
+        "old": "ההקמה עולה שלוש מאות אלף, ועוד המגרש, שאפשר היה למכור, ובסך הכול שלוש מאות וחמישים אלף.",
+        "new": "ההקמה עולה שלוש מאות אלף, ולזה מצטרף שווי המגרש, שאפשר היה למכור, כך שההשקעה כולה היא שלוש מאות וחמישים אלף."
+      }
+    },
+    {
+      "findings": ["language-03", "audio-05"],
+      "decision": "accept",
+      "reason": "בספר כתוב 'a banker approaches', כלומר מדובר באדם, אבל 'בנקאית' בראש משפט לא נשמעת ברור בהאזנה. 'בנק' שומר על המשמעות, הלוואה שמוצעת מגורם בנקאי, ולא משנה את הדוגמה.",
+      "evidence": { "url": "book-copy", "location": "ch2, line 1171", "excerpt": "Suppose a banker approaches." },
+      "change": { "old": "בנקאית מציעה לחברה יציבה הלוואה", "new": "בנק מציע לחברה יציבה הלוואה" }
+    },
+    {
+      "findings": ["language-04"],
+      "decision": "modify",
+      "reason": "בדקתי בעותק: הסכום חמישים וחמישה דולר וחמישים ושישה סנט הוא שווי המניה בלי צמיחה. זה הרווח למניה, שמונה דולר ושלושים ושלושה סנט, כשהוא מהוון כזרם קבוע בחמישה עשר אחוזים. בנוסח הקודם הסכום תואר כרווח למניה, וזו טעות. ההצעה של הסוקר לא אומרת מה מהוונים, ולכן כתבתי את הרווח עצמו ואת אופן ההיוון. אחרי השינוי יש בפסקה כמאה שישים ואחת מילים.",
+      "evidence": [
+        { "url": "book-copy", "location": "ch4, lines 4382, 4390-4393", "excerpt": "Suppose that Fledgling has earnings per share of $8.33 ... The capitalized value of Fledgling's earnings per share if it had a no-growth policy would be ... $55.56" }
+      ],
+      "change": {
+        "old": "בלי צמיחה, הרווח שלה למניה היה שווה כחמישים וחמישה וחצי דולר.",
+        "new": "בלי צמיחה, המניה הייתה שווה רק את הרווח למניה, שמונה דולר ושלושים ושלושה סנט, מהוון כזרם קבוע: כחמישים וחמישה וחצי דולר."
+      }
+    },
+    {
+      "findings": ["language-05"],
+      "decision": "accept",
+      "reason": "בלי שם העצם לא שומעים שמדובר בשיעור תשואה פנימי. התוספת היא מילה אחת.",
+      "change": { "old": "יותר משיעור אחד, פרויקטים חלופיים", "new": "יותר משיעור תשואה אחד, פרויקטים חלופיים" }
+    },
+    {
+      "findings": ["language-06"],
+      "decision": "accept",
+      "reason": "'הוא' במקום 'זה' מתאים למשלב הכתוב של שאר הסיכום, והמשמעות לא משתנה.",
+      "change": { "old": "להשתמש בו לכל פרויקט זה הליך מסוכן", "new": "להשתמש בו לכל פרויקט הוא הליך מסוכן" }
+    },
+    {
+      "findings": ["language-07"],
+      "decision": "reject",
+      "reason": "זו העדפת סגנון שאין מאחוריה כלל. 'מונעת סיכוי' מובן, ו'מגינה מפני סיכוי' אינו בהיר יותר באופן ברור."
+    },
+    {
+      "findings": ["language-08"],
+      "decision": "modify",
+      "reason": "המשפט צריך מילת קישור. בהצעה של הסוקר יש מירכאות סביב 'חוק שני', ומירכאות לא נשמעות בהקראה, ולכן כתבתי 'שהשם' במקומן.",
+      "change": { "old": "שאין חוק ראשון, פשוט חוק שני נשמע טוב יותר", "new": "שאין חוק ראשון, ושהשם חוק שני פשוט נשמע טוב יותר" }
+    },
+    {
+      "findings": ["language-09"],
+      "decision": "accept",
+      "reason": "ספרתי בספרייה: 'סלידה מהפסד' מופיע עשר פעמים בשישה סיכומים, ו'שנאת הפסד' פעמיים. זה תואם את כלל הבחירה במילון, הצורה הנפוצה בטקסט.",
+      "change": { "old": "בשנאת הפסד", "new": "בסלידה מהפסד" }
+    },
+    {
+      "findings": ["language-10", "audio-06"],
+      "decision": "modify",
+      "reason": "בעותק כתוב 'On the right ... On the left ... in the center', ולכן השארתי את הימין, השמאל והמרכז, שהם הדימוי של המחברים. ההצעות של שני הסוקרים מוחקות אותו. הבעיה האמיתית היא היעדר נשוא, ולכן הוספתי 'עומדים' בשלוש העמדות.",
+      "evidence": { "url": "book-copy", "location": "ch16, lines 26727-26730", "excerpt": "On the right there is a conservative group ... On the left, there is a radical group ... And in the center" },
+      "change": {
+        "old": "בימין, השמרנים, שלפיהם חלוקה גבוהה מעלה ערך. בשמאל, מי שטוען שבגלל מס גבוה יותר על דיבידנד מאשר על רווחי הון, חלוקה מורידה ערך. ובמרכז, מודיליאני ומילר, שהראו",
+        "new": "בימין עומדים השמרנים, שלפיהם חלוקה גבוהה מעלה ערך. בשמאל עומדים מי שטוענים שבגלל מס גבוה יותר על דיבידנד מאשר על רווחי הון, חלוקה מורידה ערך. ובמרכז עומדים מודיליאני ומילר, שהראו"
+      }
+    },
+    {
+      "findings": ["language-11"],
+      "decision": "modify",
+      "reason": "'שכיף' לא מתאים למשלב. אבל המשפט הוא ציטוט מסומן, ולכן החלפתי רק את המילה הזאת. השארתי 'קשה לזכות בו' ולא כתבתי 'לנצח', שעלול להיקרא 'לָנֶצַח' (נדחה בסבב 1, language-17). המקור: 'a game that's fun to play but hard to win'.",
+      "evidence": { "url": "book-copy", "location": "ch17, lines 29252-29253", "excerpt": "is a game that's fun to play but hard to win" },
+      "change": { "old": "משחק שכיף לשחק בו אבל קשה לזכות בו", "new": "משחק שמהנה לשחק בו אבל קשה לזכות בו" }
+    },
+    {
+      "findings": ["language-12"],
+      "decision": "accept",
+      "reason": "'מזהירים מפני בלבול' הוא המבנה התקני, וההצעה לא משנה את המשמעות.",
+      "change": { "old": "הם מזהירים גם לא לבלבל בין", "new": "הם מזהירים גם מפני בלבול בין" }
+    },
+    {
+      "findings": ["language-13"],
+      "decision": "reject",
+      "reason": "אין במילון כלל שמעדיף 'חכירה'. 'ליסינג' הוא המונח הנפוץ בעברית מקצועית, והסוקר עצמו משאיר אותו בהמשך הפסקה. הפסקה גם מסבירה אותו מיד: 'שכירות ארוכה של ציוד'."
+    },
+    {
+      "findings": ["language-14", "audio-07"],
+      "decision": "accept",
+      "reason": "שני סוקרים על אותו מקום. 'עסקאות החלף' הוא המונח המקובל לסוואפ, ובשמיעה 'החלפות' נשמע כפעולה רגילה (כלל הקראה אחת עשרה).",
+      "change": { "old": "והחלפות, למשל של ריבית קבועה בריבית משתנה", "new": "ועסקאות החלף, למשל של ריבית קבועה בריבית משתנה" }
+    },
+    {
+      "findings": ["language-15"],
+      "decision": "reject",
+      "reason": "זה ממצא style. הסוקר עצמו בטוח בו רק ב-0.4. ההצעה מוסיפה תיאור, והדוגמה שבאה מיד אחריו כבר מבהירה מה המשחק עושה."
+    },
+    {
+      "findings": ["language-16", "audio-01"],
+      "decision": "modify",
+      "reason": "שני סוקרים על אותו מקום. בלי היחידה, 'חמישים ושישה יום' נשמע כמשך זמן (כלל הקראה אחת). הוספתי 'דולר', ו'לכן' כדי להפריד בין המחיר לזמן.",
+      "change": { "old": "לעומת חמישים ושישה יום קודם", "new": "לעומת חמישים ושישה דולר יום קודם לכן" }
+    },
+    {
+      "findings": ["language-17"],
+      "decision": "reject",
+      "reason": "זה ממצא style. 'שואלים אם' במובן של whether הוא עברית תקנית, ו'שהרי' משנה את היחס הלוגי בין השאלה לבין הראיה."
+    },
+    {
+      "findings": ["language-18"],
+      "decision": "reject",
+      "reason": "בדקתי בריאיון: אדמנס אומר 'sustainability is just like a long-term investment'. לכן 'כמו' נאמן למקור, ו'כהשקעה' היה מחמיר את דבריו.",
+      "evidence": { "url": "https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/", "excerpt": "sustainability is just like a long-term investment" }
+    },
+    {
+      "findings": ["language-19"],
+      "decision": "modify",
+      "reason": "הבעיה אמיתית: 'צריך' ביחיד ו'ברורים' ברבים. אבל ההצעה, 'צריך להיות ברור', משנה את המשמעות, כי אצל אדמנס מי שצריך להיות ברור הוא הדובר: 'We need to be clear about trade-offs'. לכן כתבתי 'צריך לדבר בבהירות'.",
+      "evidence": { "url": "https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/", "excerpt": "We need to be clear about trade-offs." },
+      "change": { "old": "לדבריו צריך להיות ברורים לגבי פשרות,", "new": "לדבריו צריך לדבר בבהירות על פשרות," }
+    },
+    {
+      "findings": ["audio-02"],
+      "decision": "accept",
+      "reason": "לפי כלל הקראה אחת: בלי 'אחוזים', ברשימה של מספרים קל לשמוע 'ארבעה עשר' ו'שש' כשני מספרים נפרדים.",
+      "change": { "old": "עלות ההון העצמי ארבעה עשר נקודה שש,", "new": "עלות ההון העצמי ארבעה עשר נקודה שש אחוזים," }
+    },
+    {
+      "findings": ["audio-03"],
+      "decision": "accept",
+      "reason": "לפי כלל הקראה אחת: סכום צריך להופיע עם מטבע.",
+      "change": { "old": "השווי אחרי ההשקעה היה שני מיליון.", "new": "השווי אחרי ההשקעה היה שני מיליון דולר." }
+    },
+    {
+      "findings": ["audio-04"],
+      "decision": "modify",
+      "reason": "החלתי את שתי ההחלפות שהסוקר ציין במפורש. ב'כשלוש' כתבתי 'קרוב לשלוש', כי בספר כתוב 'almost $200 million' ועוד מאה מיליון, ולכן הסכום מעט פחות משלוש מאות. לא החלתי את ההמלצה הכללית על שאר המופעים: ברובם ההקשר מכריע, ואין עדיין כלל כתוב. כדאי לבדוק את זה כשייקבעו הכללים למנוע ההקלטה.",
+      "evidence": { "url": "book-copy", "location": "ch2, line 1536", "excerpt": "paying almost $200 million in fines and establishing a $100 million fund" },
+      "change": [
+        { "old": "והחוב הקיים איבד כשנים עשר אחוזים", "new": "והחוב הקיים איבד בערך שנים עשר אחוזים" },
+        { "old": "הסתכמו בכשלוש מאות מיליון דולר", "new": "הסתכמו בקרוב לשלוש מאות מיליון דולר" }
+      ]
+    }
+  ],
+  "questions": [],
+  "open_questions_referenced": ["q2", "q3", "q4", "q5"],
+  "summary": "ארבעים וארבעה ממצאים מחמשת הסוקרים, ו-lint ריק. אחרי איחוד של שבע קבוצות נשארו שלושים וארבע הכרעות: עשר התקבלו, שתים עשרה שונו, תשע נדחו ושלוש הועברו לאסף. שלוש ההעברות הפנו לשאלות שכבר פתוחות (q2 עד q5), ולא נפתחה שאלה חדשה. התיקונים המהותיים: בפסקה אחת עשרה הוחלפה הסיבה שהספר מפריך, מזלה של ארצות הברית, בירידת תשואת הדיבידנד. בפסקה שבע תוקן תיאור הסכום של חמישים וחמישה וחצי דולר: זה שווי המניה בלי צמיחה, ולא הרווח למניה. בפסקה תשע תוקנו טענת המבקרים של לוקהיד והתנאי של שוק הון תקין. בפסקאות אחת ושלושים ושבע הופרדו המהדורה הארבע עשרה והחמש עשרה. בפסקה שלושים ותשע נוסף הסייג 'ברוב המקרים'. בפרק המקורות 'ארבע' תוקן ל'שלוש'. facts-04 נדחה, כי אדמנס עצמו אומר בריאיון 'I've integrated sustainability throughout the book'. מספר הציטוטים נשאר שמונה. ה-front matter לא שונה."
+}

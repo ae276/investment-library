@@ -116,6 +116,12 @@ people:
     status: approved
     why: 'לפי ההגייה שלו עצמו (nuh-WEN). נוסף בסבב pilot-09 (q7). אסף אישר ב-12.12.2026'
   # --- שם המחבר באתר שונה משמו בגוף הסיכום ---
+  - en: Richard Brealey
+    he: ברילי
+    variants: [בריילי]
+    seen: [4, 0]
+    status: approved
+    why: 'נוסף בסבב batch-03 (q3 של principles-of-corporate-finance). אסף אישר ב-15.12.2026'
   - en: John Carreyrou
     he: קארירו
     variants: [קרירו]
@@ -1683,6 +1689,13 @@ people:
     scope: [100-baggers, 100-to-1-in-the-stock-market]
     status: draft
     why: "הוצע בסבב batch-01 (12.12.2026). scope נדרש: בקובץ capital-allocators \"ג'ק מאייר\" הוא Jack Meyer."
+  - en: "Paul Meehl"
+    he: "מיל"
+    variants: [מיהל]
+    scope: [thinking-fast-and-slow]
+    seen: [0, 0]
+    status: draft
+    why: "Meehl נהגה מִיל. נוסף מסבב batch-03 (15.12.2026)."
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -1754,3 +1767,52 @@ terms:
     seen: [1]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+  - en: "prospect theory"
+    he: "תורת הפרוספקט"
+    variants: []
+    scope: [thinking-fast-and-slow]
+    seen: [0]
+    status: draft
+    why: "מונח בסיכום של כהנמן. אסף אישר את המונחים (q3, batch-03, 15.12.2026); טיוטה עד יישור מול התרגום העברי."
+  - en: "loss aversion"
+    he: "סלידה מהפסד"
+    variants: []
+    scope: [thinking-fast-and-slow]
+    seen: [0]
+    status: draft
+    why: "מונח בסיכום של כהנמן. אסף אישר את המונחים (q3, batch-03, 15.12.2026); טיוטה עד יישור מול התרגום העברי."
+  - en: "priming"
+    he: "הטרמה"
+    variants: []
+    scope: [thinking-fast-and-slow]
+    seen: [0]
+    status: draft
+    why: "מונח בסיכום של כהנמן. אסף אישר את המונחים (q3, batch-03, 15.12.2026); טיוטה עד יישור מול התרגום העברי."
+  - en: "endowment effect"
+    he: "אפקט הבעלות"
+    variants: []
+    scope: [thinking-fast-and-slow]
+    seen: [0]
+    status: draft
+    why: "מונח בסיכום של כהנמן. אסף אישר את המונחים (q3, batch-03, 15.12.2026); טיוטה עד יישור מול התרגום העברי."
+  - en: "illusion of validity"
+    he: "אשליית התוקף"
+    variants: []
+    scope: [thinking-fast-and-slow]
+    seen: [0]
+    status: draft
+    why: "מונח בסיכום של כהנמן. אסף אישר את המונחים (q3, batch-03, 15.12.2026); טיוטה עד יישור מול התרגום העברי."
+  - en: "affect heuristic"
+    he: "היוריסטיקת הרגש"
+    variants: []
+    scope: [thinking-fast-and-slow]
+    seen: [0]
+    status: draft
+    why: "מונח בסיכום של כהנמן. אסף אישר את המונחים (q3, batch-03, 15.12.2026); טיוטה עד יישור מול התרגום העברי."
+  - en: "WYSIATI"
+    he: "וִיזְיָאטִי"
+    variants: []
+    scope: [thinking-fast-and-slow]
+    seen: [0]
+    status: draft
+    why: "מונח בסיכום של כהנמן. אסף אישר את המונחים (q3, batch-03, 15.12.2026); טיוטה עד יישור מול התרגום העברי."

@@ -1,0 +1,404 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 4,
+      "quote": "cognitive ease"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 5,
+      "quote": "priming"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-03",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 7,
+      "quote": "anchoring"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-04",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 5,
+    "severity": "minor",
+    "location": {
+      "paragraph": 7,
+      "quote": "באו\"ם"
+    },
+    "problem": "ראשי תיבות שאינם ברשימת המוכרים; לכתוב במלואם",
+    "confidence": 1
+  },
+  {
+    "id": "lint-05",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 8,
+      "quote": "availability"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-06",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 9,
+      "quote": "affect heuristic"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-07",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 10,
+      "quote": "representativeness"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-08",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 11,
+      "quote": "base rates"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-09",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 15,
+      "quote": "hindsight bias"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-10",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 16,
+      "quote": "illusion of validity"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-11",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 18,
+      "quote": "planning fallacy"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-12",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 18,
+      "quote": "outside view"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-13",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 19,
+      "quote": "אופטימיות יתר היא המנוע של יזמות: רוב העסקים הקטנים נכשלים ב…"
+    },
+    "problem": "משפט של 36 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-14",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 20,
+      "quote": "prospect theory"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-15",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 21,
+      "quote": "loss aversion"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-16",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 21,
+      "quote": "זה מסביר תופעות יומיומיות: קשה למכור מניה מפסידה, כי מכירה ה…"
+    },
+    "problem": "משפט של 36 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-17",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 22,
+      "quote": "endowment effect"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-18",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 23,
+      "quote": "framing"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-19",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 24,
+      "quote": "fourfold pattern"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-20",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 26,
+      "quote": "broad framing"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-21",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 26,
+      "quote": "narrow framing"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-22",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 27,
+      "quote": "peak-end rule"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-23",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 27,
+      "quote": "duration neglect"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-24",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "major",
+    "location": {
+      "paragraph": 30,
+      "quote": "תחשבו על שרשרת ההחלטות של משקיע ממוצע: הוא קורא כותרת דרמטית…"
+    },
+    "problem": "משפט של 74 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-25",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 35,
+      "quote": "ת'יילר"
+    },
+    "problem": "\"ת'יילר\" במקום \"תיילר\" (Richard Thaler)",
+    "proposal": {
+      "old": "ת'יילר",
+      "new": "תיילר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-26",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 37,
+      "quote": "nudge"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-27",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 37,
+      "quote": "ת'יילר"
+    },
+    "problem": "\"ת'יילר\" במקום \"תיילר\" (Richard Thaler)",
+    "proposal": {
+      "old": "ת'יילר",
+      "new": "תיילר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-28",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 41,
+      "quote": "WYSIATI"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-29",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 46,
+      "quote": "ת'יילר"
+    },
+    "problem": "\"ת'יילר\" במקום \"תיילר\" (Richard Thaler)",
+    "proposal": {
+      "old": "ת'יילר",
+      "new": "תיילר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-30",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 47,
+      "quote": "IQ"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  }
+]

@@ -1,0 +1,159 @@
+{
+  "book": "one-up-on-wall-street",
+  "reviewer": "facts",
+  "scores": { "accuracy": 2 },
+  "gates": { "accuracy": "pass" },
+  "summary": "אין עותק של הספר, ובפרק המקורות של הסיכום אין מקורות, ולכן כל הבדיקה נעשתה מול מקורות משניים: ויקיפדיה, טיים, כריסצ'ן סיינס מוניטור מ-1987 ו-1989, פורצ'ן מ-1986, דזרט ניוז מ-1990, AAII, גורופוקוס, מגזין וורטון ו-PBS. נבדקו 46 טענות. 31 אומתו, ובהן הקדנציה 1977–1990, תשואה של 29.2 אחוזים, 1,000 דולר שהפכו ל-28,000, שנת 1989, הפרישה בגיל 46, 1,400 מניות, יותר ממיליון משקיעים, שש הקטגוריות, צמיחה של 20–25 אחוזים, ספי ה-PEG, diworseification, דאנקין וסובארו כעשרות מקפלים, הנפילה של 1987 והציטוט של באפט על 85/15. 9 טענות סותרות מקור: סיפור 'פרש ואז כתב' (פעמיים), גודל התיק (פעמיים), רשימת המשפטים המסוכנים, החשבון של 60 אחוז הצלחה, לֶגְס/היינס, סאבוויי כמניה, וטענת 'הספר הרביעי בספרייה'. במקרה של הפדיונות ב-1987 ושל גודל הקרן ההתחלתי, שני מקורות אמינים סותרים זה את זה. 4 טענות לא ניתנות לאימות וסומנו. עוד כ-10 טענות פרשניות או דוגמאות לא נבדקו בגלל מגבלת השאילתות: סוגי המפנים, הדוגמאות של רכבות וחברות חול, ארוחת הכלכלנים השנתית, רשימת הבדיקה של עשר דקות, שעתיים מחקר לרעיון, דוגמאות הקטגוריות המחזוריות, כלל המכפיל ההפוך במחזוריות, הפרשות לפנסיה, 'לגזום את הפרחים' ו'המניה לא יודעת'. השער עובר כי אין ממצא critical, אבל יש תשעה ממצאי major, כולם ניתנים לתיקון נקודתי.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 1, "quote": "בגיל ארבעים ושש, הוא פרש וכתב את הספר הזה" },
+      "problem": "הסיכום אומר שלינץ' פרש ואז כתב את הספר. בפועל הספר יצא ב-1989, כשעוד ניהל את מגלן, והוא פרש רק ב-31 במאי 1990 בגיל 46. הסיכום גם סותר את עצמו: באותה פסקה כתוב שניהל את הקרן עד 1990 ושהספר יצא ב-1989. הערה: הספר נכתב עם ג'ון רוטשילד, והסיכום לא מזכיר זאת.",
+      "evidence": { "url": "https://www.fool.com/investing/how-to-invest/famous-investors/peter-lynch", "excerpt": "He co-wrote the bestseller One Up on Wall Street with John Rothchild in 1989 while running the Fidelity Magellan Fund." },
+      "proposal": { "old": "ואז, בשיא הקריירה, בגיל ארבעים ושש, הוא פרש וכתב את הספר הזה כדי להסביר למשקיע הפרטי איך הוא עשה את זה.", "new": "ואז, בשיא הקריירה, כשעוד ניהל את הקרן, הוא כתב את הספר הזה כדי להסביר למשקיע הפרטי איך הוא עושה את זה. שנה אחרי צאת הספר, בגיל ארבעים ושש, הוא פרש מניהול הקרן." },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 44, "quote": "כשפרש הוא כתב את הספר כדי להוכיח שהשיטה פתוחה לכל אחד." },
+      "problem": "אותה טעות כמו ב-facts-01: הספר נכתב ויצא ב-1989, כשלינץ' עוד ניהל את מגלן. ביקורת בכריסצ'ן סיינס מוניטור מאפריל 1989 מתארת אותו בזמן הווה כמנהל הקרן, והוא פרש במאי 1990.",
+      "evidence": { "url": "https://csmonitor.com/1989/0428/dbwall.html", "excerpt": "He manages a mutual fund, Magellan, with $9.68 billion in assets as of March 31, the largest in the nation." },
+      "proposal": { "old": "כשפרש הוא כתב את הספר כדי להוכיח שהשיטה פתוחה לכל אחד.", "new": "עוד בזמן שניהל את הקרן הוא כתב את הספר כדי להוכיח שהשיטה פתוחה לכל אחד." },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 16, "quote": "הרביעי: אלה רק ניירות של אג\"ח, אין סיכון." },
+      "problem": "הפסקה מציגה שישה 'משפטים מסוכנים' כרשימה של לינץ' (פרק 18). ברשימה שלו יש שנים עשר משפטים, ושניים מהשישה שבסיכום אינם ביניהם: 'אלה רק אג\"ח, אין סיכון' ו'הפעם זה שונה'. גם הניסוח של החמישי, 'חברה מפורסמת לא יכולה לקרוס', רחוק מהמקור: 'What me worry? Conservative stocks don't fluctuate much'. ברשימה של לינץ' יש, בין השאר: 'Eventually they always come back', 'It's only $3 a share', 'I missed that one, I'll catch the next one', 'It's always darkest before the dawn'.",
+      "evidence": { "url": "https://www.gurufocus.com/news/718914/one-up-on-wall-street-a-dozen-investing-fallacies", "excerpt": "What me worry? Conservative stocks don’t fluctuate much" },
+      "proposal": { "old": "הרביעי: אלה רק ניירות של אג\"ח, אין סיכון. גם אג\"ח נופלים. החמישי: זו מניה שמרנית, חברה מפורסמת לא יכולה לקרוס. לינץ' מזכיר שמות של ענקיות שנמחקו. והמשפט השישי, הכי שכיח בכל בועה: הפעם זה שונה. הוא אף פעם לא שונה.", "new": "הרביעי: בסוף הן תמיד חוזרות. לא תמיד, ויש חברות שלא חזרו לעולם. החמישי: זו מניה שמרנית, היא לא זזה הרבה. גם מניות שמרניות יכולות לצנוח. והשישי: פספסתי את המניה הזאת, אתפוס את הבאה. המחקה בדרך כלל גרוע מהמקור." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 14, "quote": "תיק קטן של עשר עד עשרים מניות מספיק מפוזר" },
+      "problem": "לפי הספר, בתיק קטן לינץ' מרגיש בנוח עם שלוש עד עשר מניות, לא עשר עד עשרים. הוא גם לא שולל ריכוז: הוא מזהיר מפיזור לשם פיזור. הראיה היא הדגשה של קורא בגודרידס, ציטוט מילולי מהספר. AAII ומורנינגסטאר מתארים את אותה עמדה בלי מספר.",
+      "evidence": { "url": "https://www.goodreads.com/notes/18832742-one-up-on-wall-street/116987742-felix-blaquiere/4531d5af-b37d-4c5e-a5de-9f753a8aa00d", "excerpt": "In small portfolios I'd be comfortable owning between three and ten stocks." },
+      "proposal": { "old": "לינץ' אינו מאמין בתיק מרוכז למשקיע הפרטי. תיק קטן של עשר עד עשרים מניות מספיק מפוזר כדי לשרוד טעויות, ומספיק מרוכז כדי שהמציאות יזיזו.", "new": "לינץ' אינו מאמין בפיזור לשם פיזור. בתיק קטן, הוא כותב, הוא היה מרגיש בנוח עם שלוש עד עשר מניות, בתנאי שכל אחת מהן נבדקה לעומק." },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 38, "quote": "גודל התיק המומלץ למשקיע פרטי: עשר עד עשרים מניות." },
+      "problem": "אותה טעות כמו ב-facts-04, כאן ברשימת 'מספרי המפתח' של הספר. לפי לינץ': שלוש עד עשר מניות בתיק קטן.",
+      "evidence": { "url": "https://www.goodreads.com/notes/18832742-one-up-on-wall-street/116987742-felix-blaquiere/4531d5af-b37d-4c5e-a5de-9f753a8aa00d", "excerpt": "In small portfolios I'd be comfortable owning between three and ten stocks." },
+      "proposal": { "old": "גודל התיק המומלץ למשקיע פרטי: עשר עד עשרים מניות.", "new": "גודל התיק שלינץ' מרגיש איתו בנוח בתיק קטן: שלוש עד עשר מניות." },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "אפילו עם שישים אחוז הצלחה בלבד, שתי עשרות מקפלים מכסות על שמונה טעויות" },
+      "problem": "החשבון סותר את עצמו: שתי הצלחות ושמונה טעויות הן עשרים אחוז הצלחה, לא שישים. בספר לינץ' כותב שמספיק לצדוק שש פעמים מתוך עשר.",
+      "evidence": { "url": "https://csmonitor.com/1989/0428/dbwall.html", "excerpt": "Six out of ten is all it takes to produce an enviable record on Wall Street," },
+      "proposal": { "old": "הסיבה מתמטית: אפילו עם שישים אחוז הצלחה בלבד, שתי עשרות מקפלים מכסות על שמונה טעויות ועוד מותירות רווח יפה.", "new": "הסיבה מתמטית: לינץ' כותב שמספיק לצדוק בשש מתוך עשר כדי להשיג תוצאה מרשימה, כי מניה אחת שעולה פי עשרה מכסה על כמה טעויות ועוד מותירה רווח." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "חברת הגרביונים לEggs" },
+      "problem": "לֶגְס הוא מותג גרביונים של חברת היינס, לא חברה. לינץ' קנה את מניית היינס כי אשתו קנתה את גרביוני לגס ואהבה אותם. מגזין וורטון: 'in the 1970s because his wife bought and loved its new L'Eggs pantyhose line'.",
+      "evidence": { "url": "https://en.wikipedia.org/wiki/L%27eggs", "excerpt": "L'eggs is a brand of pantyhose, introduced in 1969 by Hanes." },
+      "proposal": { "old": "חברת הגרביונים לEggs", "new": "חברת היינס, יצרנית הגרביונים לֶגְס" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 36, "quote": "ומצא את הקרן נופחת מפדיונות." },
+      "problem": "שני מקורות אמינים סותרים זה את זה, ולכן איני מכריע. טיים (1988): הקרן לא החזיקה מספיק מזומן ונאלצה למכור הרבה מניות מול גל פדיונות. כריסצ'ן סיינס מוניטור (דצמבר 1987) מצטט את לינץ': רק סכום קטן יצא מהקרן, וכמעט כל הירידה בנכסים באה מירידת המחירים ('A relatively small amount of money went out of the fund'). על הטענה שקנה 'במחירי חיסול' לא מצאתי שום מקור. ב-PBS לינץ' מספר שחזר מאירלנד, ולא מספר על קניות.",
+      "evidence": { "url": "https://time.com/archive/6711236/up-up-then-doooown/", "excerpt": "Caught off guard with not enough cash on hand to meet the flood of redemptions, Fidelity was forced to sell shares heavily." },
+      "proposal": { "old": "ומצא את הקרן נופחת מפדיונות. מה עשה? מכר מה שנדרש כדי לכסות פדיונות, וקנה במחירי חיסול את המניות הכי טובות שהכיר.", "new": "ומצא את הקרן בירידה חדה, כמו השוק כולו." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 5, "quote": "לינץ' קונה איתנים כשהמחיר צונח שלושים עד חמישים אחוז מתחת לשווי ההוגן" },
+      "problem": "לא ניתן לאמת. לא מצאתי במקור כלשהו כלל קנייה של 'שלושים עד חמישים אחוז מתחת לשווי ההוגן' באיתנים. מה שמתועד הוא כלל מימוש: למכור איתן אחרי עלייה צנועה של כשלושים אחוז ולעבור לאחר. גם המקור לכך הוא ראיון של לינץ' מ-1985, לא הספר. הכלל מוצג בסיכום כחלק משיטת הספר.",
+      "evidence": { "url": "https://novelinvestor.com/peter-lynch-on-portfolio-construction/", "excerpt": "stocks that, after I make 30% or 35% in them, I want to sell and buy another that hasn't done much lately" },
+      "proposal": { "old": "לינץ' קונה איתנים כשהמחיר צונח שלושים עד חמישים אחוז מתחת לשווי ההוגן, ומוכר אחרי עלייה של שלושים עד חמישים אחוזים.", "new": "לפי לינץ', באיתנים אפשר לממש רווח אחרי עלייה של שלושים עד חמישים אחוזים ולעבור לאיתן אחר שעוד לא עלה." },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-10",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "טווח האחזקה באיתנים: קנייה בירידה של שלושים עד חמישים אחוז מהשווי" },
+      "problem": "חזרה על הטענה שלא אומתה ב-facts-09, כאן ברשימת מספרי המפתח.",
+      "evidence": { "url": "https://novelinvestor.com/peter-lynch-on-portfolio-construction/", "excerpt": "stocks that, after I make 30% or 35% in them, I want to sell and buy another that hasn't done much lately" },
+      "proposal": { "old": "טווח האחזקה באיתנים: קנייה בירידה של שלושים עד חמישים אחוז מהשווי, מכירה בעלייה דומה.", "new": "באיתנים, לפי לינץ': מימוש רווח אחרי עלייה של שלושים עד חמישים אחוזים." },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-11",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 26, "quote": "סאבוויי, רשת הסנדוויצ'ים: סיפור פשוט של זכיינות" },
+      "problem": "סאבוויי מוצגת כמניה ש'מי ששם לב מוקדם וקנה, נהנה משנים של צמיחה'. אבל החברה שמפעילה את הרשת, Doctor's Associates, הייתה חברה פרטית בבעלות המייסדים ולא נסחרה בבורסה, כך שמשקיע פרטי לא יכול היה לקנות אותה. לא מצאתי מקור שסאבוויי מופיעה בספר.",
+      "evidence": { "url": "https://www.encyclopedia.com/economics/economics-magazines/subway-restaurants", "excerpt": "a private corporation owned by Fred DeLuca and Peter Buck" },
+      "proposal": { "old": "סאבוויי, רשת הסנדוויצ'ים: סיפור פשוט של זכיינות, פתיחת סניפים במרכזים קטנים, עלויות נמוכות וצמיחה שראויה לעין בכל עיר. מי ששם לב מוקדם וקנה, נהנה משנים של צמיחה.", "new": "רשתות קמעונאות וזכיינות שצומחות עיר אחר עיר: סיפור פשוט, עלויות נמוכות וצמיחה שרואים בעין. מי ששם לב מוקדם לרשת ציבורית כזאת וקנה, נהנה משנים של צמיחה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-12",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 44, "quote": "פיטר לינץ' קיבל קרן של שמונה עשר מיליון דולר" },
+      "problem": "שני מקורות אמינים סותרים זה את זה, ולכן איני מכריע. ויקיפדיה: מ-18 מיליון דולר ל-14 מיליארד. טיים (1990): 'a $22 million operation'. גם בערך ויקיפדיה על קרן מגלן יש סתירה פנימית בין 20 מיליון בגוף הטקסט ל-18 מיליון בטבלה. ניסוח מעוגל פותר את הבעיה.",
+      "evidence": { "url": "https://en.wikipedia.org/wiki/Peter_Lynch", "excerpt": "increased from US$18 million to $14 billion" },
+      "proposal": { "old": "פיטר לינץ' קיבל קרן של שמונה עשר מיליון דולר", "new": "פיטר לינץ' קיבל קרן של כעשרים מיליון דולר" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-13",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "בעשרים אחוזים מהתיק, כששמונים האחוזים הנותרים בטוחים ומפוזרים" },
+      "problem": "לא ניתן לאמת. הסיכום מייחס לספר חלוקה של עשרים ושמונים, 'ליבה פסיבית ולוויין פעיל'. לא מצאתי לכך מקור בתיאורי הספר מ-1989, וזו נראית פרשנות של כותב הסיכום. כדאי לייחס אותה אליו.",
+      "evidence": { "url": "https://www.aaii.com/journal/article/10631-peter-lynch-and-investing-in-what-you-know", "excerpt": "" },
+      "proposal": { "old": "הוא קריאת זימון למי שרוצה לנסות לנצח אותן בעשרים אחוזים מהתיק, כששמונים האחוזים הנותרים בטוחים ומפוזרים.", "new": "הוא קריאת זימון למי שרוצה לנסות לנצח אותן. לדעת כותב הסיכום, אפשר לעשות זאת בחלק קטן מהתיק, כשהשאר מפוזר בקרן מדד." },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-14",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "אם לינץ' עם מאה עובדים ומשאבים אינסופיים מתקשה" },
+      "problem": "לא ניתן לאמת את הנתון של 'מאה עובדים'. שאר נתוני הפסקה אומתו: יותר מ-1,400 מניות ושישה ימי עבודה בשבוע, לפי דזרט ניוז מינואר 1990.",
+      "evidence": { "url": "https://www.deseret.com/1990/1/7/18841992/magellan-fund-manager-hopes-to-keep-the-edge-in-90s", "excerpt": "Magellan does hold more than 1,400 different stocks." },
+      "proposal": { "old": "אם לינץ' עם מאה עובדים ומשאבים אינסופיים מתקשה", "new": "אם לינץ', עם כל המשאבים של פידליטי, מתקשה" },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-15",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "הסיכום הזה סוגר את הספר הרביעי בספריית ההשקעות המוקלטת." },
+      "problem": "הטענה ש'זה הספר הרביעי בספרייה' לא נכונה כיום: בספרייה מאות סיכומים מוקלטים, ומזהה הספר הוא 38. הטענה לקוחה מהסדר המקורי של ההקלטות.",
+      "evidence": { "url": "qa/tts-rules.md", "excerpt": "מצב נוכחי (בדיקה של 4.12.2026 על 417 הסיכומים המוקלטים)" },
+      "proposal": { "old": "הסיכום הזה סוגר את הספר הרביעי בספריית ההשקעות המוקלטת. עד כה נסקרו", "new": "בספרייה נסקרו גם" },
+      "confidence": 0.8
+    }
+  ]
+}

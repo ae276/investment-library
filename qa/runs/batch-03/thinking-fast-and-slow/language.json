@@ -1,0 +1,380 @@
+{
+  "book": "thinking-fast-and-slow",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "gates": {},
+  "summary": "העברית זורמת ברובה ומתאימה להקראה, אבל יש ריכוז חריג של מילים משובשות או שנוצרו בטעות (למשל 'בני הישיבה', 'סיבורים', 'לבנט', 'לשרפ', 'שקוף', 'הכמות'), מונחים מקצועיים בתרגום לא מקובל ('עגמומית ההפסד', 'אשליית התקפות', 'הדוקרנים', 'הביטחוניות'), ותעתיק 'ת'יילר' שלא לפי המילון. פסקאות 41 עד 48 באות אחרי משפט הסיום והפרידה בפסקה 40, וזה עניין למבנה. נמצאו עוד בעיות קטנות שלא נכנסו לרשימה בגלל תקרת 40 הממצאים: 'מכות, כותרות דרמטיות' (פסקה 8, לא ברור), 'מבחני מדרגות' (פסקה 16), 'השניים קשורות' (פסקה 47, צריך 'השתיים'), 'בעליה' (פסקה 48, צריך 'בעלייה'), 'הבעיה שלי' (פסקה 22), 'נסחט אל הסיפור' (פסקה 10). המונח 'תורת התצפית' (prospect theory) כדאי לבדוק מול התרגום העברי שיצא לאור של הספר.",
+  "glossary_candidates": [
+    { "en": "Amos Tversky", "he": "טברסקי", "variants": [] },
+    { "en": "Nassim Taleb", "he": "טאלב", "variants": ["טלב"] },
+    { "en": "Paul Meehl", "he": "מיל", "variants": [] },
+    { "en": "Philip Tetlock", "he": "טטלוק", "variants": [] },
+    { "en": "Keith Stanovich", "he": "סטנוביץ'", "variants": [] },
+    { "en": "loss aversion", "he": "סלידה מהפסד", "variants": ["עגמומית ההפסד", "עגמומית הפסד"] },
+    { "en": "illusion of validity", "he": "אשליית התוקף", "variants": ["אשליית התקפות"] },
+    { "en": "hedgehog (Tetlock)", "he": "קיפוד", "variants": ["דוקרן", "הדוקרנים"] },
+    { "en": "The Black Swan", "he": "הברבור השחור", "variants": ["ברבור שחור"] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 21, "quote": "הממצא הגדול של תורת התצפית הוא עגמומית ההפסד" },
+      "problem": "'עגמומית' פירושה קדרות או עצבות, לא סלידה. המונח loss aversion מקובל בעברית 'סלידה מהפסד'. הצורה 'עגמומית ההפסד' חוזרת כעשר פעמים בסיכום ומטעה בהאזנה. אותו תיקון נדרש בכל המופעים (פסקאות 21, 22, 25, 31, 36 ועוד).",
+      "proposal": { "old": "הממצא הגדול של תורת התצפית הוא עגמומית ההפסד", "new": "הממצא הגדול של תורת התצפית הוא הסלידה מהפסד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 3, "quote": "בני הישיבה מורחבות" },
+      "problem": "מילה משובשת. בהקשר של מאמץ קוגניטיבי הכוונה לאישונים שמתרחבים. גם ההתאמה במין לא תקינה.",
+      "proposal": { "old": "בני הישיבה מורחבות", "new": "האישונים מתרחבים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 21, "quote": "רואים בוויתורים הפסדים ובסיבורים רווחים" },
+      "problem": "'סיבורים' אינה מילה. המשפט לא מובן, והכוונה הסבירה היא שכל צד רואה את הוויתורים שלו כהפסד ואת אלה של הצד שמולו כרווח.",
+      "proposal": { "old": "רואים בוויתורים הפסדים ובסיבורים רווחים", "new": "רואים בוויתורים שלהם הפסדים ובוויתורים של הצד השני רווחים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 31, "quote": "בספרו שהקלטנו כבר, הכמות עם נתוני עלויות" },
+      "problem": "הצירוף 'הכמות עם נתוני עלויות' לא מובן. כנראה הכוונה לפועל 'כימת'. שימו לב: המשפט שייך לכיסוי ולייחוס (הטענה על בוגל), ואם הניסוח הזה עלול לשנות טענה יש להעביר לבדיקת עובדות.",
+      "proposal": { "old": "בספרו שהקלטנו כבר, הכמות עם נתוני עלויות", "new": "בספרו שהקלטנו כבר, כימת בנתוני עלויות" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "פרק הקוגניטיבית הקלה" },
+      "problem": "סמיכות שגויה. צריך 'הקלות הקוגניטיבית'.",
+      "proposal": { "old": "פרק הקוגניטיבית הקלה", "new": "פרק הקלות הקוגניטיבית" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "המוח מפרש זכירות כאמת" },
+      "problem": "'זכירות' אינה מילה מקובלת. המונח familiarity מתועתק 'מוכרות'.",
+      "proposal": { "old": "המוח מפרש זכירות כאמת", "new": "המוח מפרש מוכרות כאמת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "חלק חלק, ברזל אחר ברזל" },
+      "problem": "'ברזל אחר ברזל' לא מצייר תמונה ברורה. הדימוי של מכונה מתאים יותר ל'בורג אחר בורג', וגם נשען על 'עוד בורג באותה מכונה' בפסקה 42.",
+      "proposal": { "old": "חלק חלק, ברזל אחר ברזל", "new": "חלק חלק, בורג אחר בורג" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "מכונת דפוסים שמונעת משאלת אחת" },
+      "problem": "'שאלת אחת' לא תקין (שאלה אחת), ו'מונעת' מתפרש כ'גורמת למניעה' ולא כ'נמנעת'.",
+      "proposal": { "old": "מכונת דפוסים שמונעת משאלת אחת", "new": "מכונת דפוסים שנמנעת משאלה אחת" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "וסיכונים שקטים ושכיחים מתעלמים" },
+      "problem": "הפועל חסר משלים והמשפט לא תקין. הכוונה שמתעלמים מהסיכונים האלה.",
+      "proposal": { "old": "וסיכונים שקטים ושכיחים מתעלמים", "new": "וסיכונים שקטים ושכיחים מוזנחים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "הם אומנים" },
+      "problem": "הכתיב המקובל לבעלי מקצוע האמנות הוא 'אמנים'. 'אומנים' משמעו בעלי מלאכה.",
+      "proposal": { "old": "הם אומנים", "new": "הם אמנים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "וממחירה אותה ככישרון" },
+      "problem": "'ממחירה' אינו פועל מקובל. הכוונה 'מתמחרת'.",
+      "proposal": { "old": "וממחירה אותה ככישרון", "new": "ומתמחרת אותה ככישרון" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 12, "quote": "הוא סיפר להם את ההפך מניסיונם" },
+      "problem": "הרצף מבלבל: נאמר לו ששבח עובד טוב יותר, והוא 'סיפר להם את ההפך מניסיונם', אבל בהמשך מתברר שהמדריכים הם שדיווחו מניסיונם על ירידה אחרי שבח. אי אפשר לתקן בלי לשנות טענה, ולכן מועבר כהערה. מומלץ שבודק העובדות יאשר את כיוון הסיפור לפני הניסוח.",
+      "proposal": { "old": "הוא סיפר להם את ההפך מניסיונם", "new": "הם השיבו שמניסיונם קורה ההפך" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "לעיתים רחוקות מפחיתה גם את כמות הרעש" },
+      "problem": "הנושא הוא שם פועל ('לבדוק'), ולכן הפועל בזכר. 'מפחיתה' לא מתאים.",
+      "proposal": { "old": "לעיתים רחוקות מפחיתה גם את כמות הרעש", "new": "לעיתים רחוקות מפחית גם את כמות הרעש" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "בספרו ברבור שחור" },
+      "problem": "שם הספר של טאלב יצא בעברית כ'הברבור השחור'. כדאי לאמת את השם מול המהדורה העברית. הכתיב 'טלב' בטקסט אינו במילון: מוצע 'טאלב' (מועמד למילון).",
+      "proposal": { "old": "בספרו ברבור שחור", "new": "בספרו הברבור השחור" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "זו בדיוק הביטחוניות שמכינה את הטעות הבאה" },
+      "problem": "'הביטחוניות' אינה מילה מקובלת. הכוונה לביטחון יתר.",
+      "proposal": { "old": "זו בדיוק הביטחוניות שמכינה את הטעות הבאה", "new": "זה בדיוק ביטחון היתר שמכין את הטעות הבאה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "בדיעבד כמתכון בלתי נמנע" },
+      "problem": "'מתכון בלתי נמנע' לא מובן. הכוונה שהמשבר הוצג כתוצאה שלא ניתן היה למנוע. בדקו שאין כאן כוונה אחרת לפני ההחלה.",
+      "proposal": { "old": "בדיעבד כמתכון בלתי נמנע", "new": "בדיעבד כתוצאה בלתי נמנעת" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "ואז באה אשליית התקפות, illusion of validity" },
+      "problem": "המונח המקובל הוא 'אשליית התוקף'. 'התקפות' ייקרא בהאזנה כ'התקפות' (attacks). הערה: אותו תיקון נדרש בפסקה 30.",
+      "proposal": { "old": "ואז באה אשליית התקפות, illusion of validity", "new": "ואז באה אשליית התוקף, illusion of validity" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "כי אשליית התקפות מבטיחה לו" },
+      "problem": "אותו מונח כמו בפסקה 16: 'אשליית התוקף'.",
+      "proposal": { "old": "כי אשליית התקפות מבטיחה לו", "new": "כי אשליית התוקף מבטיחה לו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "ממה שרווחים מאחדים" },
+      "problem": "'מאחדים' לא מתאים. ההשוואה היא בין עוצמת הכאב לעוצמת ההנאה.",
+      "proposal": { "old": "ממה שרווחים מאחדים", "new": "ממה שרווחים משמחים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "דרשו כדי למכור אותו כפול מאלה שלא קיבלו היו מוכנים לשלם כדי לקנות אותו" },
+      "problem": "משפט מגושם: חסרה מילת השוואה ('ממה ש'), וקשה להבין מי משווה למי.",
+      "proposal": { "old": "דרשו כדי למכור אותו כפול מאלה שלא קיבלו היו מוכנים לשלם כדי לקנות אותו", "new": "דרשו כדי למכור אותו כפול ממה שאלה שלא קיבלו היו מוכנים לשלם כדי לקנות אותו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "חיים שייווצלו" },
+      "problem": "שגיאת כתיב ובניין. צריך 'שיינצלו'.",
+      "proposal": { "old": "חיים שייווצלו", "new": "חיים שיינצלו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "עוד לבנט אחד לפני שעוזבים" },
+      "problem": "'לבנט' מילה משובשת. הכוונה 'נושא' או 'לבנה'.",
+      "proposal": { "old": "עוד לבנט אחד לפני שעוזבים", "new": "עוד נושא אחד לפני שעוזבים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "הרחבת הערכות, broad framing מול narrow framing" },
+      "problem": "המונח broad framing מול narrow framing הוא 'מסגור רחב מול מסגור צר' (בהתאם ל'מסגור' בפסקה 23). 'הרחבת הערכות' לא מתאים.",
+      "proposal": { "old": "הרחבת הערכות, broad framing מול narrow framing", "new": "מסגור רחב מול מסגור צר, broad framing מול narrow framing" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "בנוסף, חלוקת ההחלטות למסגרת רחבה" },
+      "problem": "הכוונה לאיחוד ההחלטות במסגרת אחת. 'חלוקה' הפוכה מהמשמעות.",
+      "proposal": { "old": "בנוסף, חלוקת ההחלטות למסגרת רחבה", "new": "בנוסף, שילוב ההחלטות במסגרת רחבה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "הזכרון שומר את רגע השיא" },
+      "problem": "שגיאת כתיב. 'הזיכרון', כמו בשאר הסיכום.",
+      "proposal": { "old": "הזכרון שומר את רגע השיא", "new": "הזיכרון שומר את רגע השיא" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "זמן עם אנשים אוהבים" },
+      "problem": "'אנשים אוהבים' פירושו שהם אוהבים. הכוונה לאנשים אהובים.",
+      "proposal": { "old": "זמן עם אנשים אוהבים", "new": "זמן עם אנשים אהובים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-27",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "התהליך הוא מערכת שתיים בהתאגדות" },
+      "problem": "'בהתאגדות' לא ברור, והצירוף חוזר בפסקה 36. הכוונה שמערכת שתיים פועלת מראש. הניסוח המוצע שומר על אותה טענה.",
+      "proposal": { "old": "התהליך הוא מערכת שתיים בהתאגדות", "new": "התהליך הוא מערכת שתיים שפועלת מראש" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-28",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "המדיניות היא שוב מערכת שתיים בהתאגדות" },
+      "problem": "אותו צירוף לא ברור כמו בפסקה 30.",
+      "proposal": { "old": "המדיניות היא שוב מערכת שתיים בהתאגדות", "new": "המדיניות היא שוב מערכת שתיים שפועלת מראש" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-29",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "בערך כמו שקוף מנצח בזריקת מטבע" },
+      "problem": "'שקוף' אינו מתאים כאן והמשפט לא מובן. ההשוואה היא לניצחון במזל בלבד.",
+      "proposal": { "old": "בערך כמו שקוף מנצח בזריקת מטבע", "new": "בערך כמו שמנצחים בזריקת מטבע" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-30",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "נראות כמו בורדום מנוקדת" },
+      "problem": "'בורדום' מילה זרה שיש לה מקבילה עברית, ו'מנוקדת' לא ברורה.",
+      "proposal": { "old": "נראות כמו בורדום מנוקדת", "new": "נראות כמו שעמום" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-31",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "הדוקרנים, שמחזיקים רעיון אחד גדול" },
+      "problem": "המונח hedgehog בתרגום המקובל לעברית (גם בהקשר של ברלין וטטלוק) הוא 'קיפוד'. 'דוקרנים' מתפרש כ'פוגעניים'. חוזר גם בהמשך הפסקה.",
+      "proposal": { "old": "הדוקרנים, שמחזיקים רעיון אחד גדול", "new": "הקיפודים, שמחזיקים רעיון אחד גדול" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-32",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "הם דוקרנים לרוב" },
+      "problem": "אותו מונח כמו בממצא הקודם.",
+      "proposal": { "old": "הם דוקרנים לרוב", "new": "הם קיפודים לרוב" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-33",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "אינו מתיימר לשרפ את האינטואיציה" },
+      "problem": "'לשרפ' שגיאת הקלדה או החלפה אוטומטית (ייתכן שנוצרה מכלל התעתיק של th). צריך 'לשרוף'.",
+      "proposal": { "old": "אינו מתיימר לשרפ את האינטואיציה", "new": "אינו מתיימר לשרוף את האינטואיציה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-34",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "ריצ'רד ת'יילר" },
+      "problem": "תעתיק לפי המילון (approved): 'תיילר' בלי גרש. הערה: אותו תיקון בפסקאות 37 ו-46.",
+      "proposal": { "old": "ריצ'רד ת'יילר", "new": "ריצ'רד תיילר" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-35",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "ת'יילר הכלכלן" },
+      "problem": "תעתיק לפי המילון: 'תיילר'.",
+      "proposal": { "old": "ת'יילר הכלכלן", "new": "תיילר הכלכלן" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-36",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "זוג מונחים של ת'יילר" },
+      "problem": "תעתיק לפי המילון: 'תיילר'.",
+      "proposal": { "old": "זוג מונחים של ת'יילר", "new": "זוג מונחים של תיילר" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-37",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "גורם לנו להערכים את התוכנית העסקית" },
+      "problem": "שגיאת הקלדה. צריך 'להעריך'.",
+      "proposal": { "old": "גורם לנו להערכים את התוכנית העסקית", "new": "גורם לנו להעריך את התוכנית העסקית" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-38",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "היא מדגם דלה של מה שאפשרי" },
+      "problem": "אי התאמה במין: 'מדגם' זכר, ולכן 'דל'.",
+      "proposal": { "old": "היא מדגם דלה של מה שאפשרי", "new": "היא מדגם דל של מה שאפשרי" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-39",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הם בני התמנון הרציונליים של הכלכלה הקלאסית" },
+      "problem": "'בני התמנון' משובש ולא מובן. ההקשר מתאר את האקונים כבני אדם רציונליים בלבד. בפסקה זו גם 'פשוט גויסו את התיק' (צריך 'גוונו', מילה מתחום ההשקעות).",
+      "proposal": { "old": "הם בני התמנון הרציונליים של הכלכלה הקלאסית", "new": "הם בני האדם הרציונליים של הכלכלה הקלאסית" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-40",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "פשוט גויסו את התיק ואזנו אותו מדי שנה" },
+      "problem": "'גויסו' (גיוס) לא מתאים. בהקשר של הפצת השקעות הפועל הנכון הוא 'גוונו'.",
+      "proposal": { "old": "פשוט גויסו את התיק ואזנו אותו מדי שנה", "new": "פשוט גוונו את התיק ואזנו אותו מדי שנה" },
+      "confidence": 0.65
+    }
+  ]
+}

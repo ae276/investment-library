@@ -1,0 +1,149 @@
+{
+  "book": "common-stocks-and-uncommon-profits",
+  "reviewer": "facts",
+  "scores": { "accuracy": 2 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו 34 טענות: 21 אומתו, 7 סותרות מקור ו-6 לא ניתנות לאימות. אין לספר עותק, ובפרק המקורות של הסיכום אין רשימת מקורות, ולכן הבדיקה נשענה על מקורות משניים: דף המו\"ל ותוכן העניינים של ווילי, דגימת הקריאה של ווילי עם המבוא של קן פישר, פורבס, ויקיפדיה, כתב העת של איגוד המשקיעים האמריקאי וסיכומי פרקים בגורופוקוס. הפרטים הביוגרפיים מאומתים: שנת הספר 1958, הציטוט של באפט על שמונים וחמישה אחוז גרהם וחמישה עשר אחוז פישר, הפגישה של באפט עם פישר, השנים 1907, 1928 ו-1931, ומבנה הספר. הטעויות המהותיות: סיפור הסיום על מוטורולה מתוארך ל-1974, אבל פישר קנה את המניה ב-1955. המכפיל 'פי כמה מאות' לא מבוסס. האיסור העשירי ברשימת עשרת האיסורים מומצא, והמספור של האיסורים שגוי. נתוני משפך החיפוש (מאתיים וחמישים, ארבעים-חמישים, חמש-עשר) לא נמצאו במקורות. כעשר טענות תוכן נוספות לא נבדקו בגלל מגבלת החיפושים: הפער של פי שניים ביעילות המחקר, תוכניות חירום, האבחנות על איגודים ושכר נמוך, מטפורת החיות בכלוב, גיוס בכירים מבחוץ, הדוגמאות לפי תעשייה בנקודה אחת עשרה, הגנת הדיבידנד בירידות ודחיית המס, רשימת הטעויות של פישר, הדוגמה של מפעל חדש בפרק על מתי לקנות, והדוגמה של מאה מול תשעים ותשע.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "באלף תשע מאות שבעים וארבע, אחרי שנים של מחקר שקט, פישר צפה במניה אחת במשך עשרות שנים: מוטורולה." },
+      "problem": "פישר קנה את מוטורולה ב-1955, כשהייתה יצרנית מקלטי רדיו, והחזיק בה עד מותו ב-2004. השנה 1974 שגויה, וסיפור הסיום בנוי עליה.",
+      "evidence": { "url": "https://en.wikipedia.org/wiki/Philip_Arthur_Fisher", "excerpt": "a company he bought in 1955 when it was a radio manufacturer, and held it until his death." },
+      "proposal": { "old": "באלף תשע מאות שבעים וארבע, אחרי שנים של מחקר שקט, פישר צפה במניה אחת במשך עשרות שנים: מוטורולה.", "new": "באלף תשע מאות חמישים וחמש קנה פישר את מניית מוטורולה, אז יצרנית של מקלטי רדיו, והחזיק בה עד מותו, כמעט חמישים שנה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "בסוף חייו, ההחזקה הזו לבדה הייתה שווה פי כמה מאות מההשקעה הראשונית." },
+      "problem": "לא ניתן לאמת. לא נמצא מקור שנותן מכפיל לתשואה של פישר על מוטורולה, לא 'פי כמה מאות' ולא 'פי עשרה ושוב פי עשרה' שבמשפט הקודם. המקורות מציינים רק רווח עצום. סיפור הסיום נשען על המספר הזה. כדאי לנסח בזהירות, וגם להשמיט את 'עלתה פי עשרה... פי עשרה שוב'.",
+      "evidence": { "url": "https://www.valuewalk.com/standing-on-the-shoulders-of-a-growth-giant-phil-fisher/", "excerpt": "bought Motorola (MOT) stock in 1955 and held it until his death in 2004 for a massive gain" },
+      "proposal": { "old": "בסוף חייו, ההחזקה הזו לבדה הייתה שווה פי כמה מאות מההשקעה הראשונית.", "new": "בסוף חייו, לפי התיאורים, ההחזקה הזו הניבה לו רווח עצום." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 30, "quote": "והאיסור העשירי: אל תמהרו להחזיר רווח קטן ולכו רווח גדול." },
+      "problem": "האיסור העשירי של פישר הוא 'אל תלכו אחרי ההמון'. 'אל תמהרו לממש רווח קטן' לא מופיע בשני פרקי האיסורים. האיסור שחסר בסיכום ומתאים למקום הזה הוא התשיעי: לשקול גם זמן ולא רק מחיר כשקונים מניית צמיחה. גם האיסור הרביעי (מכפיל גבוה אינו בהכרח סימן שהצמיחה כבר מתומחרת) והשביעי (פחד מלחמה) לא מוצגים.",
+      "evidence": { "url": "https://www.gurufocus.com/news/135225/philip-fishers-investment-series-the-ten-donts-for-investors", "excerpt": "Don't fail to consider time as well as price in buying a true growth stock. ... Don't follow the crowd." },
+      "proposal": { "old": "והאיסור העשירי: אל תמהרו להחזיר רווח קטן ולכו רווח גדול. הניצחון הגדול מגיע מהחזקה, לא מהפיקוח על כל תנודה.", "new": "ואיסור נוסף מאותה רשימה, התשיעי: אל תשכחו לשקול גם את הזמן ולא רק את המחיר כשקונים מניית צמיחה אמיתית." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "האיסור השמיני: אל תפזרו יתר על המידה." },
+      "problem": "'אל תגזימו בפיזור' הוא האיסור השישי, הראשון בפרק 'חמישה איסורים נוספים', ולא השמיני.",
+      "evidence": { "url": "https://www.gurufocus.com/news/135225/philip-fishers-investment-series-the-ten-donts-for-investors", "excerpt": "Don't overstress diversification" },
+      "proposal": { "old": "האיסור השמיני: אל תפזרו יתר על המידה.", "new": "האיסור השישי, הראשון בפרק ההמשך: אל תפזרו יתר על המידה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "האיסור התשיעי: אל תלכו אחרי ההמון." },
+      "problem": "'אל תלכו אחרי ההמון' הוא האיסור העשירי והאחרון ברשימה של פישר, לא התשיעי.",
+      "evidence": { "url": "https://www.gurufocus.com/news/135225/philip-fishers-investment-series-the-ten-donts-for-investors", "excerpt": "Don't follow the crowd." },
+      "proposal": { "old": "האיסור התשיעי: אל תלכו אחרי ההמון.", "new": "האיסור העשירי והאחרון: אל תלכו אחרי ההמון." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "פישר מקדיש פרק שלם לעשרה דברים שמשקיעים לא צריכים לעשות" },
+      "problem": "עשרת האיסורים מחולקים בספר לשני פרקים, 'חמישה איסורים למשקיעים' ו'חמישה איסורים נוספים', ולא לפרק אחד. גם האיסור הרביעי בפסקה ('אל תניחו שמה שקרה בעבר יקרה שוב') לא תואם את האיסור הרביעי של פישר, שעוסק במכפיל גבוה שאינו מעיד בהכרח שהצמיחה כבר מתומחרת.",
+      "evidence": { "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445509,descCd-tableOfContents.html", "excerpt": "8. Five Don'ts for Investors 9. Five More Don'ts for Investors" },
+      "proposal": { "old": "פישר מקדיש פרק שלם לעשרה דברים שמשקיעים לא צריכים לעשות", "new": "פישר מקדיש שני פרקים, חמישה איסורים בכל אחד, לדברים שמשקיעים לא צריכים לעשות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "מספר קטן של מניות, נאמר חמש עד עשר, שכל אחת נבדקה לעומק" },
+      "problem": "הטווח 'חמש עד עשר' לא נמצא במקורות. לפי סקירה באיגוד המשקיעים האמריקאי, פישר כתב שעשר עד שתים עשרה חברות גדולות מענפים שונים הן פיזור מספיק, ושיותר מעשרים זה כנראה יותר מדי. סקירה אחרת מדברת על עשר עד עשרים. מומלץ להשמיט את המספר.",
+      "evidence": { "url": "https://home.csulb.edu/~pammerma/fin382/screener/fisher.htm", "excerpt": "Sufficient diversification... would be an investment in 10 or 12 larger companies in a variety of industries" },
+      "proposal": { "old": "מספר קטן של מניות, נאמר חמש עד עשר, שכל אחת נבדקה לעומק", "new": "מספר קטן של מניות שכל אחת נבדקה לעומק" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "פיזור רחב מתאים למי שמודה שהוא לא בוחר, ואז קרן מדד עושה את זה טוב יותר וזול יותר." },
+      "problem": "אנכרוניזם. המשפט מופיע בתוך תיאור האיסורים של פישר, ונשמע כאילו הוא חלק מהם. הספר יצא ב-1958, וקרן המדד הראשונה לציבור הושקה רק ב-1976. אם המשפט נשאר, יש לייחס אותו לסוקר ולא לפישר.",
+      "evidence": { "url": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/who-we-are/pressroom/press-release-50th-anniversary-vanguard-500-index-fund-083126.html", "excerpt": "The fund launched on August 31, 1976" },
+      "proposal": { "old": "פיזור רחב מתאים למי שמודה שהוא לא בוחר, ואז קרן מדד עושה את זה טוב יותר וזול יותר.", "new": "ומכאן מסקנה של ימינו, לא של פישר: מי שלא בוחר מניות בעצמו, ייטב לו בפיזור רחב בקרן מדד." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 31, "quote": "מכל מאתיים וחמישים הרעיונות, פישר מצא לפעמים השקעה אחת או שתיים בשנה." },
+      "problem": "לא ניתן לאמת. הפסקה מציגה 'משפך עבודה מדויק' מהספר עם מספרים: מאתיים וחמישים שמות, ארבעים עד חמישים מועמדים, חמש עד עשר חברות, השקעה אחת או שתיים בשנה. סיכום של פרק עשר ('איך אני מוצא מניית צמיחה') לא מביא אף אחד מהמספרים האלה. לפי הסיכום, רוב הרעיונות הטובים של פישר הגיעו מאנשי השקעות מוכשרים, והוא פנה להנהלה רק אחרי שאסף מספיק מידע מבחוץ. מומלץ להסיר את המספרים מכל הפסקה: 'מתוך מאתיים וחמישים שמות או יותר', 'כאן נשארים אולי ארבעים או חמישים מועמדים', 'כאן נשארות אולי חמש עד עשר חברות', ואת המשפט הזה.",
+      "evidence": { "url": "https://www.gurufocus.com/news/785973/phil-fisher-how-the-guru-searched-for-stocks", "excerpt": "80% of his best ideas had been coming from what he called \"able investment men.\"" },
+      "proposal": { "old": "מכל מאתיים וחמישים הרעיונות, פישר מצא לפעמים השקעה אחת או שתיים בשנה.", "new": "מתוך כל הרעיונות האלה, רק מעטים מאוד הבשילו לקנייה." },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-10",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "אחרי בדיקה ראשונית של הדוחות, נשארים אולי ארבעים או חמישים מועמדים." },
+      "problem": "לא ניתן לאמת. המספר 'ארבעים או חמישים מועמדים' לא נמצא במקורות שמתארים את פרק עשר. זה אותו מספר כמו בפסקה שלושים ואחת.",
+      "evidence": { "url": "https://www.gurufocus.com/news/785973/phil-fisher-how-the-guru-searched-for-stocks", "excerpt": "80% of his best ideas had been coming from what he called \"able investment men.\"" },
+      "proposal": { "old": "אחרי בדיקה ראשונית של הדוחות, נשארים אולי ארבעים או חמישים מועמדים.", "new": "אחרי בדיקה ראשונית של הדוחות, נשאר מספר קטן בהרבה של מועמדים." },
+      "confidence": 0.55
+    },
+    {
+      "id": "facts-11",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "נושא שפישר מקדיש לו פרק מוקדם ומרתק" },
+      "problem": "בתוכן העניינים אין פרק על אינפלציה. פישר דן בשחיקת ערך הכסף בפרק הפותח, 'רמזים מן העבר', ומביא נתונים על ירידת ערך המטבע בשנים 1946 עד 1956. גם הטענות הספציפיות בפסקה לא אומתו: כוח תמחור כתנאי להגנה, ועיוות הרווחים בגלל עלות ההחלפה. הן יכולות להיות פרשנות של הסוקר.",
+      "evidence": { "url": "https://kailashconcepts.com/common-stocks-and-uncommon-profits/", "excerpt": "the value of money significantly declined" },
+      "proposal": { "old": "נושא שפישר מקדיש לו פרק מוקדם ומרתק", "new": "נושא שפישר נוגע בו כבר בפרק הפותח של הספר" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-12",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "היו סטארט-אפים צומחים של התקופה" },
+      "problem": "קן פישר מתאר את דאו כימיקל, מוטורולה וטקסס אינסטרומנטס כ'חברות גדולות של אז' שאביו החזיק בהיקפים גדולים. הן לא היו סטארט-אפים. דאו נוסדה בסוף המאה התשע עשרה, ומוטורולה בשנות העשרים.",
+      "evidence": { "url": "https://content.e-bookshelf.de/media/reading/L-629698-9f7ade61b1.pdf", "excerpt": "he owned among then-big firms in big amounts Dow Chemical, FMC Corporation, Motorola, and Texas Instruments." },
+      "proposal": { "old": "היו סטארט-אפים צומחים של התקופה", "new": "היו חברות הצמיחה הגדולות של התקופה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-13",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "פישר עצמו חזה את זה: הוא כתב שחמש עשרה הנקודות אינן רשימת קניות אלא דרך חשיבה" },
+      "problem": "לא ניתן לאמת. הטענה מיוחסת לפישר כמשהו שכתב, ולא נמצא לה מקור. מומלץ לנסח אותה כפרשנות.",
+      "evidence": { "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445509,descCd-tableOfContents.html", "excerpt": "What to Buy: The Fifteen Points to Look for in a Common Stock" },
+      "proposal": { "old": "פישר עצמו חזה את זה: הוא כתב שחמש עשרה הנקודות אינן רשימת קניות אלא דרך חשיבה, והן צריכות להיות מותאמות לכל תקופה ותעשייה.", "new": "זה גם ברוח הגישה של פישר: חמש עשרה הנקודות אינן רשימת קניות אלא דרך חשיבה, שצריך להתאים לכל תקופה ותעשייה." },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-14",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "ולמי שחי מהכנסה שוטפת, כמו פורשים, פישר מציע פתרון אחר" },
+      "problem": "לא ניתן לאמת. העצה למכור כל שנה נתח קטן ממניות הצמיחה במקום לקבל דיבידנדים לא מופיעה בסיכום פרק הדיבידנדים. היא מזוהה יותר עם קן פישר, הבן. לפי הסיכום, פישר מבקש שכל חברה תקבע מדיניות דיבידנד ותדבוק בה, כדי שמשקיעים יוכלו לבחור חברות שהמדיניות שלהן מתאימה להם. הוא גם קובע שהדיבידנד צריך לקבל את תשומת הלב המועטה ביותר.",
+      "evidence": { "url": "https://www.gurufocus.com/news/783731", "excerpt": "should receive the least attention of investors looking for outstanding stocks" },
+      "proposal": { "old": "ולמי שחי מהכנסה שוטפת, כמו פורשים, פישר מציע פתרון אחר: במקום לדרוש דיבידנדים, להחזיק מניות צמיחה ולמכור נתח קטן מהן מדי שנה. התשואה הכוללת גבוהה יותר וגם המס נמוך יותר.", "new": "ולמי שחי מהכנסה שוטפת, פישר מציע לבחור חברות שמדיניות הדיבידנד שלהן מתאימה לצרכיו, כי לדעתו כל חברה צריכה לקבוע מדיניות דיבידנד ולדבוק בה." },
+      "confidence": 0.55
+    }
+  ]
+}

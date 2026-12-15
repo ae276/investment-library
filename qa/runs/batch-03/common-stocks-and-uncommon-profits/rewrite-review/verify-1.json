@@ -1,0 +1,101 @@
+{
+  "book": "common-stocks-and-uncommon-profits",
+  "round": 1,
+  "phase": "rewrite-review",
+  "run": "batch-03",
+  "primary_source": "book-copy (Wiley Investment Classics, 2003; outside the repo, not linked)",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 5, "language": 4, "audio": 4 },
+  "weighted_average": 4.4,
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "new_issues": [],
+  "checks": {
+    "changes_vs_decisions": "השוואה ברמת המילה בין before.md לקובץ הנוכחי: 28 שורות השתנו, וכולן בגוף המוקרא. כל 37 ההחלפות שב-decisions.json הוחלו בדיוק (המחרוזת הישנה נעלמה, החדשה מופיעה פעם אחת), ואין אף שינוי שאין לו הכרעה. אין הכרעת accept או modify שלא הוחלה.",
+    "front_matter": "זהה לחלוטין ל-before.md. גם provenance לא שונה (fidelity-08 הועבר ל-q1).",
+    "sources_section": "לא השתנה.",
+    "lint": "node scripts/qa-lint.mjs common-stocks-and-uncommon-profits --json: [] (0 ממצאים, כמו lint.json).",
+    "word_count": "גוף מוקרא: 5,970 מילים (לפני העורך: 5,891), בטווח 3,000 עד 7,000."
+  },
+  "special_checks": [
+    {
+      "item": "facts-01, נקודה 15 (פסקה 24)",
+      "verdict": "נאמן",
+      "evidence": { "url": "book-copy", "excerpt": "ch. 3, p. 78: \"falls down in regard to almost any other one of the fifteen points ... but rates an unusually high score in regard to all the rest\"" },
+      "note": "הנוסח החדש ('נכשלת בנקודה אחרת אחת, כמעט כל נקודה שהיא, ובלבד שבכל השאר היא מצטיינת') תואם את הספר, וכבר לא סותר את פסקה 9."
+    },
+    {
+      "item": "פסקה 43, 'בפתח העשור השני של חצי מאה'",
+      "verdict": "נכון ומובן",
+      "evidence": { "url": "book-copy", "excerpt": "ch. 11, p. 172: \"We are starting the second decade of a half century that may well see the standard of living\"" },
+      "note": "התרגום מדויק, גם 'חמשת אלפים השנים שקדמו לה' (preceding five thousand years). הפסיק אחרי 'חצי מאה' ושינוי ההתאמה ל'שעשויה' ו'לה' מבהירים באוזן שהקפיצה שייכת לחצי המאה ולא לעשור."
+    },
+    {
+      "item": "language-08 (פסקה 19)",
+      "verdict": "העורך צדק",
+      "evidence": { "url": "book-copy", "excerpt": "ch. 3, p. 69: \"top brass personally interfere ... seldom turn out to be the most attractive type of investments\"" },
+      "note": "'אחרת' שהסוקר הציע היה הופך את הטענה. הנוסח החדש ('מתגלות רק לעיתים נדירות... כשחברה כזאת גדלה') נאמן, כולל התנאי 'once a corporation reaches a certain size'."
+    },
+    {
+      "item": "language-24 (פסקה 23)",
+      "verdict": "העורך צדק",
+      "evidence": { "url": "book-copy", "excerpt": "ch. 3, p. 77: \"exclude from investment any company that withholds or tries to hide bad news\"" },
+      "note": "'לצאת מההשקעה' היה משנה את המשמעות למכירת החזקה קיימת. 'לא להשקיע בשום חברה' נאמן."
+    },
+    {
+      "item": "audio-06 (פסקה 32, משל בני המחזור)",
+      "verdict": "העורך צדק, הנוסח נאמן",
+      "evidence": { "url": "book-copy", "excerpt": "ch. 6, p. 112: \"each of your male classmates had an urgent need of immediate cash. Each offered you the same deal\"" },
+      "note": "בספר מי שמקבל את ההצעות הוא בוגר מאותו מחזור, לא משקיע חיצוני. הנוסח החדש שומר על כך ומבהיר מי בוחר. הערת סגנון בלבד: 'כל אחד מבני המחזור צריך כסף, וכולם מציעים לאחד מהם' משאיר רפיון לוגי קטן, כי גם הבוחר הוא מבני המחזור. 'כל שאר בני המחזור' היה מדויק יותר. המשמעות לא נפגעת, ולכן זה לא ממצא."
+    },
+    {
+      "item": "פסקה 5, משל הבייסבול (facts-02, fidelity-03)",
+      "verdict": "נאמן",
+      "evidence": { "url": "book-copy", "excerpt": "ch. 1, p. 37: \"cannot expect to get a hit much more often than one out of every three times ... a sizable number of research projects\"" },
+      "note": "השחקן מחטיא ברוב החבטות, והמעבדה רק 'חלק ניכר' מהפרויקטים. ההחרפה הקודמת הוסרה."
+    },
+    {
+      "item": "פסקה 37, באפט (fidelity-04)",
+      "verdict": "נאמן",
+      "evidence": { "url": "book-copy", "excerpt": "Ken Fisher's preface, p. xxi: \"gets you quickly to a key cornerstone of Buffettism\"" },
+      "note": "'אבן יסוד מרכזית' תואם a key cornerstone, והייחוס לקן פישר נשמר."
+    },
+    {
+      "item": "פסקה 40, האנליסט ודאו כימיקל (fidelity-06)",
+      "verdict": "נאמן",
+      "evidence": { "url": "book-copy", "excerpt": "ch. 9, p. 156: \"these earnings did not make the stock attractive ... a temporary postwar boom that could not last\"" },
+      "note": "'לא הופך את המניה למושכת' ו'הגאות שאחרי המלחמה זמנית' תואמים. הערת סגנון: בספר מדובר בשתי מלחמות מסוימות (מלחמת האזרחים ומלחמת העולם הראשונה), ו'המלחמות הקודמות' כללי מעט יותר. זה כבר לא 'כל מלחמה', ולכן אין כאן ממצא."
+    }
+  ],
+  "other_content_changes_verified": [
+    "פסקה 1 (fidelity-05): הפרק העשירי נוסף אחרי ההוצאה הראשונה (ch. 10, p. 162), ולכן 'אחד עשר הפרקים שבנוסח המעודכן' נכון.",
+    "פסקה 10 (audio-01): 'מגדירות' תואם 'vary enormously in what they include or exclude as research' (פרק 3, נקודה 3).",
+    "פסקה 13 (language-01): הפסיקים מצמידים את 'כמעט חסר ערך' לנשק, והתוכן תואם את שלושת הפרויקטים בספר.",
+    "פסקה 14 (audio-02): 'שיכפלה' תואם את ה-'Chinese copy' שבספר.",
+    "פסקה 31 (language-20): 'גם כשהירידה אכן באה, פחות מפעם אחת מתוך עשר' תואם 'When a bear market has come, I have not seen one time in ten'.",
+    "פסקה 41 (language-27): 'הבנקאי של האנשים שהוא רוצה לפגוש' תואם 'the commercial bank of the people I want to meet'.",
+    "פסקה 44 (facts-04, fidelity-10, fidelity-02): שתי הדרכים להגן על צנצנת הדבש תואמות את הספר (Part Two, p. 200), והנתון על מוטורולה נמצא בהקדמה של קן פישר (p. xxii), לא במבוא.",
+    "פסקה 45 (fidelity-09): 'חוסר כשירות פיננסית' תואם 'financial incompetence' (p. 277).",
+    "תיקוני הלשון וההקראה האחרים (language-02, 04, 05, 06, 07, 09, 14, 16, 17, 19, 21, 22, 23, audio-03, 04, 07, fidelity-07) לא שינו אף טענה. language-19 ו-language-05 נבדקו גם מול הספר."
+  ],
+  "score_basis": {
+    "accuracy": "5: ארבעת ממצאי העובדות (major אחד, שלושה minor) תוקנו ואומתו מול הספר. לא נותר ממצא פתוח.",
+    "fidelity": "4: כל ממצאי הנאמנות בטקסט תוקנו. נשאר fidelity-08 (minor, provenance ב-front matter), שהועבר ל-q1 ועדיין מוריד.",
+    "coverage": "4: coverage-01 (minor, פרופורציה) נדחה ועדיין מוריד.",
+    "structure": "5: שלושת ממצאי המבנה היו style, ונדחו בנימוק. אורך 5,970 מילים, בטווח.",
+    "language": "4: הממצאים שהוחלו תוקנו. נשארו ממצאי minor שנדחו (language-11, 12, 13, 15, 18) ו-language-03, שנדחה בצדק כי הוא ציטוט מדויק.",
+    "audio": "4: שני ממצאי ה-major (כלל 11, 'סופרות' ו'העתיקה') תוקנו. נשארו audio-05 ו-audio-08 (minor), שנדחו. lint נקי."
+  },
+  "gates_basis": {
+    "accuracy": "pass: אין ממצא critical.",
+    "fidelity": "pass: אין ייחוס שגוי פתוח.",
+    "audio": "pass: אין מכשול הקראה, lint נקי.",
+    "risk": "pass: risk-01 (critical, הועבר ל-q3 בסבב הכתיבה מחדש) עסק בפסקת 'חמשת הצעדים' שהמליצה על קרן מדד. הפסקה הזאת לא קיימת עוד בטקסט (אין בו 'קרן מדד' או 'חמשת הצעדים'), וסוקר הסיכון של סבב rewrite-review קבע risk: pass. q3 נשארת פתוחה כשאלת אישור של אסף על הטיפול, לא כממצא critical פתוח בטקסט. אם אסף יבחר ב-q3 באפשרות ב' או ג', יידרש סבב עריכה נוסף."
+  },
+  "open_questions": "q1 (provenance), q2 (blurb) ו-q3 (סיכון ייעוץ) ב-qa/runs/batch-03/common-stocks-and-uncommon-profits/decisions.json עדיין פתוחות. אין שאלות חדשות. לכן הסטטוס המתאים הוא needs-decision עד שאסף יענה, גם שהבדיקה עברה.",
+  "notes": [
+    "שתי הערות סגנון, לא ממצאים: פסקה 32, 'כל שאר בני המחזור' היה מדויק יותר. פסקה 40, 'המלחמות הקודמות' כללי מעט יותר משתי המלחמות שבספר.",
+    "מספרי הפסקאות לפי גוף הקובץ (1 עד 46), כמו ב-decisions.json."
+  ],
+  "summary": "כל 37 ההחלפות תואמות הכרעות, ואין שינוי בלי הכרעה. כל שינוי תוכן אומת מול עותק הספר, כולל נקודה 15, חצי המאה בפסקה 43 ושלוש ההכרעות שבהן העורך סטה מהסוקר בצדק. ה-front matter לא השתנה, ו-lint נקי. הבדיקה עברה. q1 עד q3 נשארות פתוחות אצל אסף."
+}

@@ -1,0 +1,111 @@
+{
+  "book": "common-stocks-and-uncommon-profits",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "run": "batch-03",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של פישר: הרווח הגדול בא מאיתור החברות הנדירות שצומחות לאורך שנים בזכות הנהלה מוכשרת וישרה, מחקר ומכירות, בשיטת הסקאטלבאט ולפי חמש עשרה הנקודות, מקנייה כשקושי זמני מדכא את המחיר, ומהחזקה כמעט לעולם. הסיכום מציג אותה נאמנה ובפרופורציה נכונה. בדקתי אותו מול העותק המלא (fisher.txt), פסקה אחרי פסקה, בנקודות המרכזיות: הקדמת 1957, הפרקים אחד עד אחד עשרה, חמש עשרה הנקודות, עשרת האיסורים, שני החיבורים המאוחרים וכל הייחוסים לקן פישר. לא מצאתי תוכן מומצא ולא ייחוס הפוך. החומר החיצוני מהנוסח הקודם (באפט 85/15, מלכיאל, קרנות מחקות מדד, See's) הוסר כולו. ההבחנה בין 1958, העדכונים של המהדורה המתוקנת (כשנתיים אחר כך), 1975 ו-1980 ברורה, חוץ מפרט אחד בפסקה 1 (fidelity-05). דברי קן פישר מיוחסים לו בכל מקום, ופעם אחת למקום הלא נכון (fidelity-02). הממצאים הם תיקונים קטנים של ניסוח שמחריף או מרחיב את דברי פישר, וסימון provenance שכבר לא נכון. סיכון: שמונה ציטוטים מסומנים בדיוק ('בלשונו'), וכל אחד מהם מתחת לעשרים וחמש מילים במקור (נבדקו בשורות 1793-1795, 2377-2378, 3371-3373, 4836-4837, 5665-5667, 6082, 7161-7163, 9614-9616). אין פנייה בגוף שני. כל הנחיה מעשית (שיעורי פיזור, קנייה באיום מלחמה, פריסת קניות) מוצגת כעמדת פישר מתוך הנימוק שלו. חברות מופיעות רק כדוגמאות היסטוריות, וההסתייגות מייעוץ מופיעה בפתיחה, בסיום ובפרק המקורות. על אנשים חיים (קן פישר, באפט) אין טענה פוגענית. הערה שאינה ממצא: בפסקה 3, המשפט שאחרי הציטוט הראשון ('מה שכולם עושים ברגע נתון...') קרוב מאוד למשפט הבא במקור (שורות 1795-1798) ואינו מסומן כציטוט. שקלתי אותו כפרפרזה בתרגום ולא כציטוט תשיעי. העורך רשאי לרכך אותו עוד אם ירצה.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "פישר כותב בפתח עשור שעשוי לראות קפיצה ברמת החיים גדולה מזו של חמשת אלפים השנים שקדמו לו" },
+      "problem": "הסיכום מייחס לפישר טענה חזקה בהרבה מזו שכתב. לפי הסיכום, העשור יראה קפיצה גדולה יותר מזו של חמשת אלפים שנה. אצל פישר זו חצי מאה שהעשור הנוכחי הוא העשור השני שלה.",
+      "evidence": { "url": "book-copy", "excerpt": "ch11, lines 7133-7135 (p. 172): \"We are starting the second decade of a half century that may well see the standard of living of the human race advance more than\"" },
+      "proposal": { "old": "פישר כותב בפתח עשור שעשוי לראות קפיצה ברמת החיים גדולה מזו של חמשת אלפים השנים שקדמו לו.", "new": "פישר כותב בפתח העשור השני של חצי מאה, שעשויה לראות קפיצה ברמת החיים גדולה מזו של חמשת אלפים השנים שקדמו לה." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "קן פישר מוסיף במבוא שבעשרים וחמש השנים שאחרי הספר הזה" },
+      "problem": "קן פישר כותב על מוטורולה, פי שלושים והחזקה האישית הגדולה, בהקדמה שלו, לא במבוא. פסקה 1 מבחינה בין 'הקדמה' ל'מבוא', וגם פסקה 7 מייחסת נכון ל'הקדמה'. לכן כאן הייחוס מצביע על החיבור הלא נכון של קן.",
+      "evidence": { "url": "book-copy", "excerpt": "Ken Fisher's preface (lines 157-661), lines 615-616, p. xxii: \"In the next twenty-five years, the stock appreciated thirty-fold, that is, before dividends\"" },
+      "proposal": { "old": "קן פישר מוסיף במבוא שבעשרים", "new": "קן פישר מוסיף בהקדמה שבעשרים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "כמו שחקן בייסבול מצוין, גם מעבדה טובה מחטיאה ברוב הניסיונות" },
+      "problem": "הסיכום הופך את המשל לטענה שמעבדה טובה מחטיאה ברוב הניסיונות. אצל פישר, השחקן הטוב ביותר מצליח בערך פעם אחת משלוש, וממנו הוא מסיק רק ש'מספר ניכר' של פרויקטים לא יניב דבר. הניסוח בסיכום חזק יותר מזה של המחבר.",
+      "evidence": { "url": "book-copy", "excerpt": "ch1, lines 1985-1987 (p. 37): \"so a sizable number of research projects, governed merely by the law of averages, are bound to produce nothing profitable at all\"" },
+      "proposal": { "old": "כמו שחקן בייסבול מצוין, גם מעבדה טובה מחטיאה ברוב הניסיונות", "new": "כמו ששחקן בייסבול מצוין מחטיא ברוב החבטות, כך גם במעבדה טובה חלק ניכר מהפרויקטים לא יניב שום רווח" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "באיסור שקן פישר רואה בו את אבן היסוד של הגישה של וורן באפט" },
+      "problem": "קן פישר כותב שהאיסור מוביל ל'אבן יסוד מרכזית' של גישת באפט, אחת מכמה. הוא לא כותב שזו אבן היסוד היחידה. הה' הידיעה מחריפה את ייחוסו של קן, ומדובר באדם חי.",
+      "evidence": { "url": "book-copy", "excerpt": "Ken Fisher's preface, lines 594-596, p. xxi: \"'Don't overstress diversification'—gets you quickly to a key cornerstone of Buffettism\"" },
+      "proposal": { "old": "שקן פישר רואה בו את אבן היסוד של הגישה של וורן באפט", "new": "שקן פישר רואה בו אבן יסוד מרכזית בגישה של וורן באפט" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "עיקר הסיכום מוקדש לספר משנת אלף תשע מאות חמישים ושמונה, לפי סדר אחד עשר פרקיו" },
+      "problem": "לספר של 1958 לא היו אחד עשר פרקים. הפרק העשירי נכתב אחרי ההוצאה הראשונה, כפי שהסיכום עצמו אומר בפסקה 41 ובפרק המקורות. המשפט מערבב את המהדורה המקורית עם הנוסח המעודכן, וזו בדיוק ההבחנה שהסיכום מקפיד עליה בשאר המקומות.",
+      "evidence": { "url": "book-copy", "excerpt": "ch10, lines 6735-6736 (p. 162): \"After the publication of the original edition of Common Stocks and Uncommon Profits, I began receiving an amazing, to me, number of letters\"" },
+      "proposal": { "old": "לפי סדר אחד עשר פרקיו.", "new": "לפי סדר אחד עשר הפרקים שבנוסח המעודכן שלו." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "שהרווח של דאו כימיקל חסר משמעות, כי המשבר שבא אחרי כל מלחמה בטוח יגיע" },
+      "problem": "האנליסט לא אמר שהרווח 'חסר משמעות'. לדבריו, הרווח אינו הופך את המניה לאטרקטיבית כי הגאות שאחרי המלחמה זמנית, ואי אפשר להעריך את המניה לפני משבר כמו אלה שבאו אחרי מלחמת האזרחים ומלחמת העולם הראשונה, שתי מלחמות ולא 'כל מלחמה'. הניסוח בסיכום מחריף את העמדה שפישר מתאר.",
+      "evidence": { "url": "book-copy", "excerpt": "ch9, lines 6511-6516 (p. 156): \"these earnings did not make the stock attractive, since it was obvious that the company was enjoying a temporary postwar boom\"" },
+      "proposal": { "old": "שהרווח של דאו כימיקל חסר משמעות, כי המשבר שבא אחרי כל מלחמה בטוח יגיע", "new": "שהרווח של דאו כימיקל לא הופך את המניה לאטרקטיבית, כי הגאות שאחרי המלחמה זמנית, ומשבר כמו אלה שבאו אחרי המלחמות הקודמות בטוח יגיע" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "מי שכבר החליט לקנות צריך לקנות לאט כשיש רק איום, ולהגביר את הקצב אם המלחמה פורצת" },
+      "problem": "זו ההנחיה המעשית החדה ביותר בסיכום: מתי וכמה מהר לקנות. בשמיעה הייחוס נשען רק על 'לדעתו' במשפט הקודם. התוכן נאמן לספר ואינו ממצא סיכון, כי ההקשר מייחס אותו לפישר. בכל זאת עדיף ייחוס מפורש בתוך המשפט, כדי שלא יישמע כהנחיה של הסיכום למאזין.",
+      "evidence": { "url": "book-copy", "excerpt": "ch9, lines 6093-6095 (p. 146): \"the thing to do is to buy but buy slowly and at a scale-down on just a threat of war. If war occurs, then increase the tempo\"" },
+      "proposal": { "old": "מי שכבר החליט לקנות צריך לקנות לאט כשיש רק איום", "new": "לפי פישר, מי שכבר החליט לקנות צריך לקנות לאט כשיש רק איום" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 0, "quote": "provenance: unverified" },
+      "problem": "שדה front matter, לא טקסט מוקרא. הסימון unverified מיועד לסיכום שמבוסס על מקורות משניים, כשאין עותק. הנוסח הזה נכתב מעותק מלא, ופרק המקורות אומר זאת במפורש ('מתוך עותק מלא של הספר... לא נעשה שימוש במקורות משניים'). הסימון סותר את פרק המקורות. ההחלטה אם להסיר אותו היא של אסף (qa/README.md: 'אלא אם אסף החליט אחרת').",
+      "evidence": { "url": "qa/README.md", "excerpt": "line 24: 'הסיכום מסומן provenance: unverified אלא אם אסף החליט אחרת' (under 'כשאין עותק'); summary sources section: 'הסיכום נכתב בדצמבר 2026 מתוך עותק מלא של הספר'" },
+      "proposal": { "old": "provenance: unverified\n", "new": "" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 45, "quote": "מעיד על חוסר מקצועיות" },
+      "problem": "פישר כותב 'financial incompetence', כלומר חוסר כשירות. 'חוסר מקצועיות' רך יותר ומשנה מעט את הגוון.",
+      "evidence": { "url": "book-copy", "excerpt": "Part Three, conclusion, lines 10986-10988 (p. 277): \"any holding of over twenty different stocks is a sign of financial incompetence. Ten or twelve is usually a better number\"" },
+      "proposal": { "old": "מעיד על חוסר מקצועיות", "new": "מעיד על חוסר כשירות פיננסית" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 44, "quote": "ורק יעילות רבה מרחיקה אותם" },
+      "problem": "פישר מונה שתי דרכים להגן על צנצנת הדבש: מונופול, שלרוב אינו חוקי ואינו מתאים להשקעה בטוחה, ויעילות. 'רק יעילות' משמיט את הדרך הראשונה, ולכן נשמע מוחלט יותר מהמקור.",
+      "evidence": { "url": "book-copy", "excerpt": "Part Two, ch3, lines 8027-8029 (p. 200): \"there are but two ways a company can protect the contents of its honey jar... One is by monopoly, which is usually illegal\"" },
+      "proposal": { "old": "ורק יעילות רבה מרחיקה אותם", "new": "ומלבד מונופול, שלרוב אינו חוקי, רק יעילות רבה מרחיקה אותם" },
+      "confidence": 0.65
+    }
+  ]
+}

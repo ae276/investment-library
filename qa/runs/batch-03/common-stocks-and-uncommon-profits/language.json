@@ -1,0 +1,379 @@
+{
+  "book": "common-stocks-and-uncommon-profits",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "gates": {},
+  "summary": "עברית שוטפת ברובה, עם תעתיק עקבי (גרהם, מלכיאל, סקאטלבאט וכל שמות החברות בצורה אחת). הבעיות העיקריות הן טעויות בבחירת מילה, כנראה מתרגום או ניסוח אוטומטי: 'מרגמה' במקום שולי רווח (פעמיים), 'מנצח', 'משפחתון', 'מודהת', 'מסחטות', 'לנסתור'. יש גם כשלושים תיקונים קטנים של דקדוק ומשלב. יש עוד כשמונה הערות זניחות שלא נכנסו למכסת 40: מילים לועזיות כמו 'קונטרה-אינטואיטיבי', 'פופולריזציה', 'מנואל' וגם 'סימפטום', 'ראשון/שני' במקום 'ראשית/שנית', 'מסתברת' במקום 'מתבררת', ומעבר מ'אתם' ל'אתה' בפסקה 31. הערה מחוץ לטקסט המוקרא: ב-blurb הביטוי 'אל ההשקעה בצמיחה' לא ברור ('אב ההשקעה בצמיחה'?). בפסקה 35 הביטוי 'חמישים ושבעים שנה' נוגע גם לעובדות ולמספרים (qa-facts ו-qa-audio). בפסקאות 20 ו-31 מתואר אותו משפך הסינון פעמיים (עניין למבנה, לא ללשון).",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 16, "quote": "במחיר של מרגמה מיידית" },
+      "problem": "'מרגמה' היא כלי ירייה. כוונת המשפט היא שולי רווח (margin). מילה שגויה שמטעה בהאזנה.",
+      "proposal": { "old": "במחיר של מרגמה מיידית", "new": "במחיר של רווח מיידי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 36, "quote": "האם המרגמה הולכת ומשתפרת" },
+      "problem": "אותה טעות: 'המרגמה' במקום שולי הרווח. הנקודות החמישית והשישית באותו סיכום משתמשות ב'שולי רווח'.",
+      "proposal": { "old": "האם המרגמה הולכת ומשתפרת", "new": "האם שולי הרווח הולכים ומשתפרים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "פישר מנצח בצורה חיה" },
+      "problem": "'מנצח' (או 'מנצח על') אינו מתאים כאן. כנראה הכוונה ל'מתאר' או 'מנסח'.",
+      "proposal": { "old": "פישר מנצח בצורה חיה", "new": "פישר מתאר בצורה חיה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "פישר מציע משפחתון" },
+      "problem": "'משפחתון' הוא מעון יום ביתי. ההקשר דורש 'כלל אצבע'. סביר שזו טעות תרגום.",
+      "proposal": { "old": "פישר מציע משפחתון", "new": "פישר מציע כלל אצבע" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "יכול לנסתור על דעיכה" },
+      "problem": "'לנסתור' אינו פועל תקני. הכוונה להסתיר או לטשטש.",
+      "proposal": { "old": "יכול לנסתור על דעיכה", "new": "יכול להסתיר דעיכה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "מודהת בעקיפין" },
+      "problem": "צורת נקבה שגויה של 'מודה'. הצורה התקנית היא 'מודה'.",
+      "proposal": { "old": "מודהת בעקיפין", "new": "מודה בעקיפין" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "מסחטות ספקים" },
+      "problem": "הפועל הוא 'סוחט'. 'מסחטות' אינו צורת הפועל. בהאזנה זה נשמע כמו שם עצם (מסחטה).",
+      "proposal": { "old": "מסחטות ספקים", "new": "סוחטות ספקים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "קשובה ככל שתהיה" },
+      "problem": "'קשובה' (attentive) אינה מתאימה. נראה שהכוונה ל'קשה' (difficult).",
+      "proposal": { "old": "קשובה ככל שתהיה", "new": "קשה ככל שתהיה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "זו קצבת עבודה" },
+      "problem": "'קצבה' היא תשלום קבוע. הכוונה ל'קצב'.",
+      "proposal": { "old": "זו קצבת עבודה", "new": "זה קצב עבודה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "המחיר שלמדו אותם משקיעים" },
+      "problem": "'המחיר שלמדו' אינו תקין. הכוונה למחיר ששילמו.",
+      "proposal": { "old": "המחיר שלמדו אותם משקיעים", "new": "המחיר ששילמו אותם משקיעים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "מה החברה הכי חזקה בהם, ובמה היא חלשה" },
+      "problem": "המשפט שבור דקדוקית ('מה ... חזקה בהם'). חסרה מילת יחס.",
+      "proposal": { "old": "מה החברה הכי חזקה בהם, ובמה היא חלשה", "new": "במה החברה הכי חזקה, ובמה היא חלשה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "הבודדות שוות את ההון והזמן" },
+      "problem": "חסרה מילת הזיקה ש': 'הבודדות ששוות'. בלעדיה המשפט נשמע שבור.",
+      "proposal": { "old": "הבודדות שוות את ההון והזמן", "new": "הבודדות ששוות את ההון והזמן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "מחליפת פי עשרה" },
+      "problem": "'מחליפת פי עשרה' אינו ביטוי תקין. לפי ההקשר (מחיר מאה מול תשעים ותשע) הכוונה לחברה שמכפילה את ערכה פי עשרה.",
+      "proposal": { "old": "מחליפת פי עשרה", "new": "מכפילה את עצמה פי עשרה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "כי התשובה מסתברת שאי אפשר" },
+      "problem": "משפט לא דקדוקי. 'מסתבר' הוא פועל סתמי ולא תואר של 'תשובה'.",
+      "proposal": { "old": "כי התשובה מסתברת שאי אפשר", "new": "כי מסתבר שאי אפשר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "חמישים ושבעים שנה אחרי" },
+      "problem": "'חמישים ושבעים שנה' אינו ביטוי תקין. ספר משנת 1958 קיים כמעט שבעים שנה. הנושא נוגע גם לעובדות ולמספרים (qa-facts ו-qa-audio).",
+      "proposal": { "old": "חמישים ושבעים שנה אחרי", "new": "כמעט שבעים שנה אחרי" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "שבה שתי הרגליים חזקות יחד" },
+      "problem": "הפסקה הציגה שלוש רגליים (ייצור, מכירות, מחקר) ובסוף כתבה 'שתי הרגליים'. אי-עקביות שמבלבלת בהאזנה.",
+      "proposal": { "old": "שבה שתי הרגליים חזקות יחד", "new": "שבה כל הרגליים חזקות יחד" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "מי צוות המכירות הטוב בתעשייה ומי לא" },
+      "problem": "'מי' אינו מתאים ל'צוות'. הצורה התקנית 'איזה'.",
+      "proposal": { "old": "מי צוות המכירות הטוב בתעשייה ומי לא", "new": "איזה צוות מכירות הוא הטוב בתעשייה ואיזה לא" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "חברות עם שוליים דקיקות קורסות" },
+      "problem": "'שוליים' בלשון זכר ('שוליים רחבים' במשפט הקודם). התאמה: 'דקיקים'.",
+      "proposal": { "old": "שוליים דקיקות", "new": "שוליים דקיקים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "להימנע מחברות שוליים נמוכים" },
+      "problem": "סמיכות לא תקינה ('חברות שוליים'). נדרש 'בעלות'.",
+      "proposal": { "old": "מחברות שוליים נמוכים", "new": "מחברות בעלות שוליים נמוכים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "סיכסוכי פנים" },
+      "problem": "כתיב: הצורה התקנית 'סכסוכי'.",
+      "proposal": { "old": "סיכסוכי פנים", "new": "סכסוכי פנים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "לתפקידי זירוז, תפקידי התחלה" },
+      "problem": "'תפקידי זירוז' אינו ביטוי מקובל ואינו ברור. ההסבר שאחריו ('תפקידי התחלה') מראה שהכוונה לתפקידי כניסה. חשוב לאמת מול הספר שהכוונה אכן לכך.",
+      "proposal": { "old": "לתפקידי זירוז, תפקידי התחלה", "new": "לתפקידי כניסה, תפקידי התחלה" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "נורא קשה לזייף" },
+      "problem": "'נורא' הוא סלנג. משלב כתוב: 'קשה מאוד'.",
+      "proposal": { "old": "נורא קשה לזייף", "new": "קשה מאוד לזייף" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "החברה מטיסה עיוורת" },
+      "problem": "'מטיסה' פועל יוצא ומחייב מושא. כאן הכוונה שהחברה עצמה טסה בעיניים עצומות.",
+      "proposal": { "old": "החברה מטיסה עיוורת", "new": "החברה טסה עיוורת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "על חוסר מספיק" },
+      "problem": "'חוסר מספיק' אינו ביטוי ברור. ההמשך מדבר על כאוס ועל דגלים אדומים, לכן הכוונה כנראה לליקויים. מומלץ לוודא שהמשמעות נשמרת.",
+      "proposal": { "old": "על חוסר מספיק", "new": "על ליקויים" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "אי הבנות בין הדוחות" },
+      "problem": "'אי הבנות' הן אי-הבנה בין אנשים. בין דוחות נאמר 'אי התאמות'.",
+      "proposal": { "old": "אי הבנות בין הדוחות", "new": "אי התאמות בין הדוחות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "השאלה הופכת ל: מה יקרה" },
+      "problem": "ניסוח מגושם: נקודתיים אחרי מילת יחס. מפריע גם להקראה.",
+      "proposal": { "old": "השאלה הופכת ל: מה יקרה", "new": "השאלה היא: מה יקרה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-27",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "אל תמהרו להחזיר רווח קטן ולכו רווח גדול" },
+      "problem": "המשפט שבור ('להחזיר', 'ולכו'). ההמשך ('הניצחון הגדול מגיע מהחזקה') מראה את הכוונה. יש לוודא מול הספר שהתיקון לא משנה את הטענה.",
+      "proposal": { "old": "אל תמהרו להחזיר רווח קטן ולכו רווח גדול", "new": "אל תמהרו לממש רווח קטן ולוותר על רווח גדול" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-28",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "לא תזכור בעוד עשר שנים" },
+      "problem": "שגיאת מספר: המשפט פונה ברבים ('אל תחשבו שאתם יכולים'), ו'תזכור' ביחיד. כמו כן 'לא תזכור' אינו הפועל המתאים לניסוח.",
+      "proposal": { "old": "לא תזכור בעוד עשר שנים", "new": "לא תהיה חשובה בעוד עשר שנים" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-29",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "גיבוש אימפריה" },
+      "problem": "הצירוף המקובל הוא 'בניית אימפריה'. 'גיבוש' אינו מתאים כאן.",
+      "proposal": { "old": "גיבוש אימפריה", "new": "בניית אימפריה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-30",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "בחזרה בעסקן" },
+      "problem": "'בעסקן' ארכאי ובהאזנה נשמע כמו 'עסקן'. משלב: 'בעסק שלהן'.",
+      "proposal": { "old": "בחזרה בעסקן", "new": "בחזרה בעסק שלהן" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-31",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "למכור לנו סיפור יפה" },
+      "problem": "מעבר פתאומי לגוף ראשון רבים. בשאר הפסקה הפנייה היא למשקיע או ל'אתם'.",
+      "proposal": { "old": "למכור לנו סיפור יפה", "new": "למכור לכם סיפור יפה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-32",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "במבוכה זמנית" },
+      "problem": "'מבוכה' (embarrassment) אינה המילה. בפסקה 22 נאמר 'מצוקה זמנית', ויש לשמור על אותו מונח.",
+      "proposal": { "old": "במבוכה זמנית", "new": "במצוקה זמנית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-33",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "עדיפה על מחלקת" },
+      "problem": "'מחלקת' בלי מושא נקראת 'מחלקה' (department). נדרש ניסוח מלא.",
+      "proposal": { "old": "עדיפה על מחלקת", "new": "עדיפה על חברה שמחלקת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-34",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "לחצות מקורות" },
+      "problem": "הצירוף המקובל הוא 'לצלב מקורות'. 'לחצות' משמעותו אחרת.",
+      "proposal": { "old": "לחצות מקורות", "new": "לצלב מקורות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-35",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "הוחזקה בעשרות שנים" },
+      "problem": "מילת יחס שגויה. נאמר 'במשך עשרות שנים'.",
+      "proposal": { "old": "הוחזקה בעשרות שנים", "new": "הוחזקה במשך עשרות שנים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-36",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "חלקן תמיד יתאושש" },
+      "problem": "אי-התאמה: 'חלקן' ברבים נקבה ו'יתאושש' ביחיד זכר.",
+      "proposal": { "old": "חלקן תמיד יתאושש", "new": "חלקן תמיד יתאוששו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-37",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 16, "quote": "דוחות תחזוקה" },
+      "problem": "'דוחות' (מלשון דחייה) נשמע כמו 'דוחות' (reports). בהאזנה 'קוצצות במחקר, דוחות תחזוקה' אפשר להבין כרשימת דוחות. כדאי להבהיר.",
+      "proposal": { "old": "דוחות תחזוקה", "new": "דוחות את התחזוקה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-38",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "איגוד חברה פנימי" },
+      "problem": "'איגוד חברה' אינו מובן בקריאה ראשונה. הכוונה לאיגוד פנימי של החברה (ועד עובדים).",
+      "proposal": { "old": "איגוד חברה פנימי", "new": "איגוד פנימי של החברה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-39",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 6, "quote": "כמו אשכול עצים שמכל אחד גדלים ענפים חדשים" },
+      "problem": "הדימוי 'אשכול עצים' קשה להבנה. אפשר לפשט לעץ אחד שמכל ענף בו צומחים ענפים חדשים. אל תשנה אם הדימוי מגיע מהספר.",
+      "proposal": { "old": "כמו אשכול עצים שמכל אחד גדלים ענפים חדשים", "new": "כמו עץ שמכל ענף בו גדלים ענפים חדשים" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-40",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "אין פערים כל כך עצומים בין חברות בין מה שנכנס כהוצאה לבין מה שיוצא כתועלת" },
+      "problem": "משפט מגושם: שני 'בין' ברצף, ואחד מהם קשור ל'חברות' והאחר להוצאה ולתועלת.",
+      "proposal": {
+        "old": "אין פערים כל כך עצומים בין חברות בין מה שנכנס כהוצאה לבין מה שיוצא כתועלת",
+        "new": "אין חברות שנבדלות זו מזו כל כך ביחס שבין מה שנכנס כהוצאה לבין מה שיוצא כתועלת"
+      },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Scuttlebutt", "he": "סקאטלבאט", "variants": ["סקטלבאט", "סקאטלבט"] },
+    { "en": "Philip Fisher", "he": "פישר", "variants": [], "note": "כדאי להגדיר scope לספר הזה. ברשומה הקיימת (טיוטה) 'Irving Fisher' כבר מוגדר 'פישר' בספר אחר." },
+    { "en": "Motorola", "he": "מוטורולה", "variants": [] },
+    { "en": "See's Candies", "he": "סייז קנדי", "variants": ["סיז קנדי", "סיז קנדיז"] },
+    { "en": "Texas Instruments", "he": "טקסס אינסטרומנטס", "variants": [] }
+  ]
+}

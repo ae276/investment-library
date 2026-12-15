@@ -1,0 +1,199 @@
+{
+  "book": "common-stocks-and-uncommon-profits",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 2 },
+  "gates": { "fidelity": "pass", "risk": "fail" },
+  "summary": "התזה של הספר: מחקר איכותני מעמיק (סקאטלבאט וחמש עשרה הנקודות) מאתר מעט חברות צמיחה יוצאות דופן, ואותן מחזיקים לאורך זמן ומוכרים כמעט אף פעם. הסיכום מציג את התזה נכון, וגם את מבנה הפרקים (מה לקנות, מתי לקנות, מתי למכור, דיבידנדים, הדברים שלא עושים). אין בו ממצא critical בנאמנות, אבל יש בו הרבה ממצאי major. רשימת עשרת האיסורים ממוספרת לא נכון ויש בה איסור שאינו ברשימה של פישר. רעיון מכירת נתח קטן מהמניות במקום דיבידנד, שהוא של באפט במכתב של אלפיים ושתים עשרה, מיוחס לפישר. קרן מדד מיוחסת לפישר בשני מקומות, אף שקרנות מדד לא היו קיימות כשנכתב הספר. מוזכר 'פרק' על אינפלציה שאינו בתוכן העניינים. רשימת שלוש טעויות שפישר 'מודה' בהן לא נמצאה בשום מקור. סיפור הסיום על מוטורולה מתוארך לאלף תשע מאות שבעים וארבע, אבל פישר קנה את המניה באלף תשע מאות חמישים וחמש, והסיפור כולו מאוחר לספר. לסיכום אין פרק מקורות. בשער הסיכון יש ממצא critical אחד, גבולי: פסקת היישום (39) ממליצה למאזין בקול הסוקר ש'קרן מדד היא הבחירה הנכונה'. הממצא עובר לאסף.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 41, "quote": "לא ניתן לאמת מן התיעוד הזמין אילו מקורות שימשו בפועל לכתיבת התקציר ולהפקת ההקלטה." },
+      "problem": "הספר מסומן provenance: unverified ואין לו אף מקור, אבל הסיכום מציג הרבה פרטים שאפשר לדעת רק מקריאת הספר: מספרים במשפך הבחירה, 'פרק מוקדם' על אינפלציה, רשימת טעויות, תוכן מפורט של כל אחת מחמש עשרה הנקודות. חלק מהפרטים אימתתי במקורות משניים, וחלקם לא נמצאו (ראו הממצאים הבאים). המספור של הפסקה מתייחס לפרק המקורות שאחרי הטקסט המוקרא.",
+      "evidence": { "url": "https://content.e-bookshelf.de/media/reading/L-3504253-28b6b11c6c.pdf", "excerpt": "Table of contents (Wiley 2003 sample): 1 Clues from the Past ... 7 The Hullabaloo about Dividends; 8 Five Don'ts for Investors; 9 Five More Don'ts ... 10 How I Go about Finding a Growth Stock" },
+      "proposal": { "description": "להוסיף פרק מקורות עם מקורות שנבדקו בסבב הזה: תוכן העניינים ודגימת הקריאה של Wiley (https://content.e-bookshelf.de/media/reading/L-3504253-28b6b11c6c.pdf, https://content.e-bookshelf.de/media/reading/L-629697-c5ea326f7e.pdf), מאמר AAII Journal מספטמבר 1996 (https://home.csulb.edu/~pammerma/fin382/screener/fisher.htm), כתבת Forbes מ-1969 (https://www.forbes.com.au/news/billionaires/how-omaha-beats-wall-street-forbes-first-warren-buffett-story-from-1969/), Motley Fool 2003 ו-2006 (https://www.fool.com/investing/general/2003/10/23/5-investing-donts.aspx, https://www.fool.com/investing/high-growth/2006/08/16/2-things-i-learned-from-philip-fisher.aspx), ומכתב באפט לבעלי המניות לשנת 2012 מ-berkshirehathaway.com. לרכך או להסיר פרטים שאין להם מקור." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 30, "quote": "והאיסור העשירי: אל תמהרו להחזיר רווח קטן ולכו רווח גדול." },
+      "problem": "האיסור הזה אינו ברשימת עשרת האיסורים של פישר (פרקים שמונה ותשע), ובכל זאת הוא מוצג כ'האיסור העשירי' שלה. התוכן שלו, להחזיק במנצחים, קיים בספר בפרק על מכירה, ולכן אין כאן המצאה גמורה אלא שיבוץ שגוי ברשימה. בנוסף, שלושה איסורים אמיתיים חסרים: לא לפחד לקנות כשיש פחד ממלחמה, לא להניח שמכפיל גבוה כבר מגלם את הצמיחה, ולהביא בחשבון את הזמן ולא רק את המחיר. גם המשפט עצמו משובש ('ולכו רווח גדול').",
+      "evidence": { "url": "https://www.fool.com/investing/general/2003/10/23/5-investing-donts.aspx", "excerpt": "Jeff Fischer, Motley Fool, 2003: don't overstress diversification ... don't be afraid to buy during a war scare; high P/E doesn't mean growth already priced in" },
+      "proposal": { "old": "והאיסור העשירי: אל תמהרו להחזיר רווח קטן ולכו רווח גדול. הניצחון הגדול מגיע מהחזקה, לא מהפיקוח על כל תנודה.", "new": "שלושה איסורים נוספים ברשימה של פישר לא נזכרו עד כאן: אל תפחדו לקנות כשיש פחד ממלחמה, אל תניחו שמכפיל רווח גבוה כבר מגלם את כל הצמיחה העתידית, ואל תשכחו שבקניית מניית צמיחה אמיתית הזמן חשוב לא פחות מהמחיר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "עוד שלושה איסורים מעשרת הדברים שלא עושים. האיסור השמיני: אל תפזרו יתר על המידה." },
+      "problem": "המספור שגוי. 'אל תפזרו יתר על המידה' הוא הראשון ברשימה השנייה, כלומר השישי, ו'אל תלכו אחרי ההמון' הוא האחרון, כלומר העשירי ולא התשיעי. לפי המקור יש ברשימה עשרה איסורים, וחמישה מהם נזכרים בפסקה עשרים ותשע.",
+      "evidence": { "url": "https://www.safalniveshak.com/big-idea-super-investor-philip-fisher/", "excerpt": "Vishal Khandelwal lists: Don't Overstress Diversification; Don't be Afraid of Buying on a War Scare; ... Don't Follow The Crowd" },
+      "proposal": { "old": "עוד שלושה איסורים מעשרת הדברים שלא עושים. האיסור השמיני: אל תפזרו יתר על המידה.", "new": "ועוד כמה איסורים מתוך העשרה. אל תפזרו יתר על המידה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 30, "quote": "פיזור רחב מתאים למי שמודה שהוא לא בוחר, ואז קרן מדד עושה את זה טוב יותר וזול יותר." },
+      "problem": "המשפט שזור בתוך האיסור של פישר כאילו הוא חלק מהנימוק שלו. אבל הספר יצא ב-1958, לפני שהיו קרנות מדד, וההשוואה לקרן מדד היא תוספת של פרשנים מאוחרים, כמו הסוגריים במאמר של Motley Fool. מה שמיוחס לפישר במקורות הוא תקרה למספר המניות.",
+      "evidence": { "url": "https://home.csulb.edu/~pammerma/fin382/screener/fisher.htm", "excerpt": "AAII Journal, 1996: Fisher suggested 10 or 12 larger companies; \"any holding of over 20 companies is probably too much.\"" },
+      "proposal": { "old": "פיזור רחב מתאים למי שמודה שהוא לא בוחר, ואז קרן מדד עושה את זה טוב יותר וזול יותר.", "new": "לפי תיאור השיטה בכתב העת של איגוד המשקיעים האמריקאי, פישר סבר שאחזקה של יותר מעשרים חברות היא כנראה יותר מדי." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 38, "quote": "יעשה טוב יותר בקרן מדד פשוטה, כפי שפישר עצמו מרמז בעצתו לבחור יועץ שעובד בשיטה הזו." },
+      "problem": "הסיכום מייחס לפישר רמז להשקעה בקרן מדד. פישר המליץ למי שאין לו זמן לבחור יועץ שעובד בשיטה (פרק ארבע, 'Applying This to Your Own Needs', וגם פסקה ארבע בסיכום עצמו), וקרנות מדד עוד לא היו קיימות כשכתב. ההשוואה לקרן מדד היא של הסוקר.",
+      "evidence": { "url": "https://content.e-bookshelf.de/media/reading/L-3504253-28b6b11c6c.pdf", "excerpt": "4. What to Buy: Applying This to Your Own Needs" },
+      "proposal": { "old": "יעשה טוב יותר בקרן מדד פשוטה, כפי שפישר עצמו מרמז בעצתו לבחור יועץ שעובד בשיטה הזו.", "new": "צריך, לדברי פישר, לפחות לבחור יועץ שעובד בשיטה הזו." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 27, "quote": "ולמי שחי מהכנסה שוטפת, כמו פורשים, פישר מציע פתרון אחר" },
+      "problem": "ההצעה למכור מדי שנה נתח קטן מהמניות במקום לקבל דיבידנד, ולהרוויח מכך גם במס, היא של וורן באפט במכתב לבעלי המניות לשנת 2012. היא לא נמצאה באף תיאור של פרק הדיבידנדים של פישר. מה שבאפט מצטט מפישר באותו מכתב הוא דרישה שונה: מדיניות דיבידנד ברורה ועקבית, כדי שכל משקיע יוכל לבחור חברה שמתאימה לו. הנקודה הזו, שהיא אולי המרכזית בפרק, חסרה בסיכום.",
+      "evidence": { "url": "https://morningstar.co.uk/uk/news/106350/another-year-another-buffett-gem.aspx", "excerpt": "Tom Stevenson, 2013, on Buffett's letter: selling a proportion of shares each year beats a dividend; Buffett: dividend policy should be \"clear, consistent and rational\"" },
+      "proposal": { "old": "ולמי שחי מהכנסה שוטפת, כמו פורשים, פישר מציע פתרון אחר: במקום לדרוש דיבידנדים, להחזיק מניות צמיחה ולמכור נתח קטן מהן מדי שנה. התשואה הכוללת גבוהה יותר וגם המס נמוך יותר.", "new": "ופישר מוסיף דרישה שבאפט ציטט ממנו עשרות שנים אחר כך: מדיניות הדיבידנד צריכה להיות ברורה ועקבית, כדי שכל משקיע יוכל לבחור חברה שהמדיניות שלה מתאימה לו. את הרעיון למכור מדי שנה נתח קטן מהמניות במקום לקבל דיבידנד הציע דווקא באפט, במכתב לבעלי המניות של ברקשייר לשנת אלפיים ושתים עשרה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 34, "quote": "מילה על אינפלציה, נושא שפישר מקדיש לו פרק מוקדם ומרתק." },
+      "problem": "בתוכן העניינים של הספר ושל שני החיבורים הנלווים אין פרק על אינפלציה. ייתכן שהנושא עולה בפרק הראשון, 'Clues from the Past', אבל לא מצאתי לכך מקור. גם התוכן שמיוחס כאן לפישר, כוח תמחור ועיוות של הרווחים בגלל עלות החלפה, לא נמצא באף מקור, ופסקה שלמה מוצגת כ'תצפית מקורית' שלו.",
+      "evidence": { "url": "https://content.e-bookshelf.de/media/reading/L-3504253-28b6b11c6c.pdf", "excerpt": "Sample TOC lists eleven chapters of Part One plus Parts Two and Three; no inflation chapter." },
+      "proposal": { "old": "מילה על אינפלציה, נושא שפישר מקדיש לו פרק מוקדם ומרתק.", "new": "מילה על אינפלציה. אין לה פרק נפרד בספר, ומה שלהלן הוא בעיקר פרשנות של הסוקר ברוח הגישה של פישר." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 33, "quote": "פישר, שמציג את עצמו כמקפיד נוקשה, מודה בספר על טעויות יקרות ומפרט את הלקחים." },
+      "problem": "הפסקה מייחסת לספר רשימה מסודרת של שלוש טעויות: התאהבות במניה, אמונה בהבטחות, וסירוב למכור בגלל גאווה. היא גם מייחסת לפישר סיפורים על מכירה מוקדמת מדי. אף אחד מאלה לא נמצא במקורות. הטעות האישית שמתועדת היא הפסד במשבר של 1929 על מניות שנראו זולות (מאמר ללא שם מחבר, ולכן ראיה בינונית), והחיבור 'Developing an Investment Philosophy' כולל פרק בשם 'Learning from Experience'. כנראה שזו סינתזה של הסוקר, אבל היא מוצגת כעדות של פישר.",
+      "evidence": { "url": "https://web.csulb.edu/~pammerma/fin382/screener/fisher1.htm", "excerpt": "Even Fisher lost a significant amount of money in the 1929 crash by investing in a few stocks that still looked cheap." },
+      "proposal": { "old": "פישר, שמציג את עצמו כמקפיד נוקשה, מודה בספר על טעויות יקרות ומפרט את הלקחים.", "new": "בחיבור על פיתוח פילוסופיית השקעה פישר מספר איך למד מניסיונו, כולל הפסד במשבר של אלף תשע מאות עשרים ותשע על מניות שנראו זולות. הלקחים שלהלן הם סיכום של הסוקר ברוח הספר, לא רשימה של פישר עצמו." },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "באלף תשע מאות שבעים וארבע, אחרי שנים של מחקר שקט, פישר צפה במניה אחת במשך עשרות שנים: מוטורולה." },
+      "problem": "פישר קנה את מוטורולה ב-1955, שלוש שנים לפני שהספר יצא, ולא ב-1974. השנה כאן גם סותרת את פסקה אחת. הסיפור מוצג כ'סיפור שממחיש את כל הספר', אבל ההחזקה לאורך עשרות שנים מאוחרת לספר. חלק מהפרטים לא נמצאו באף מקור: 'עלתה פי עשרה ושוב פי עשרה', 'שווה פי כמה מאות', 'המחיר לא היה זול במונחי המדדים'.",
+      "evidence": { "url": "https://www.fool.com/investing/high-growth/2006/08/16/2-things-i-learned-from-philip-fisher.aspx", "excerpt": "Tim Beyers, 2006: Fisher bought Motorola in 1955, three years before the book; \"he never sold his shares.\"" },
+      "proposal": { "old": "באלף תשע מאות שבעים וארבע, אחרי שנים של מחקר שקט, פישר צפה במניה אחת במשך עשרות שנים: מוטורולה.", "new": "את הסיפור הזה לא תמצאו בספר עצמו, כי רובו קרה אחריו. באלף תשע מאות חמישים וחמש, שלוש שנים לפני שהספר יצא, קנה פישר מניות של מוטורולה, ולפי דיווחים מאוחרים לא מכר אותן מעולם." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 21, "quote": "כמה מילים נוספות על הסקאטלבאט עצמו, כי זו טכניקה שדורשת אומנות." },
+      "problem": "העצות בפסקה, שאלות פתוחות, הצלבה של שלושה מקורות בלתי תלויים והקשבה להיסוס, נשמעות כהמשך של שיטת פישר, אבל אין להן זכר בתיאורים של השיטה. נראה שזו הרחבה של הסוקר שמוצגת כחלק מהספר.",
+      "evidence": { "url": "https://home.csulb.edu/~pammerma/fin382/screener/fisher.htm", "excerpt": "AAII Journal 1996 describes scuttlebutt sources and management last; no open-question, three-source or hesitation rules." },
+      "proposal": { "old": "כמה מילים נוספות על הסקאטלבאט עצמו, כי זו טכניקה שדורשת אומנות.", "new": "כמה מילים נוספות על הסקאטלבאט עצמו. חלק מהעצות שלהלן הן הרחבה של הסוקר ברוח השיטה, ולא רשימה מתוך הספר." },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 35, "quote": "פישר עצמו חזה את זה: הוא כתב שחמש עשרה הנקודות אינן רשימת קניות אלא דרך חשיבה" },
+      "problem": "הסיכום מייחס לפישר ניסוח מפורש ('הוא כתב') שלא נמצא באף מקור, כולל ההתאמה 'לכל תקופה ותעשייה'. המקורות מתארים טענה אחרת: לפי פישר, חברה צריכה לעמוד ברוב הנקודות ולא בכולן.",
+      "evidence": { "url": "https://home.csulb.edu/~pammerma/fin382/screener/fisher.htm", "excerpt": "prospective companies \"should pass most of the following 15 points.\"" },
+      "proposal": { "old": "פישר עצמו חזה את זה: הוא כתב שחמש עשרה הנקודות אינן רשימת קניות אלא דרך חשיבה, והן צריכות להיות מותאמות לכל תקופה ותעשייה.", "new": "גם פישר עצמו לא דרש שחברה תעמוד בכל חמש עשרה הנקודות: לפי תיאור השיטה בכתב העת של איגוד המשקיעים האמריקאי, די שתעמוד ברובן." },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "גם מבקרי הספר מודים בזאת" },
+      "problem": "הטענה מיוחסת ל'מבקרי הספר' בלי לומר מי הם ובלי מקור. זו הערכה של הסוקר.",
+      "evidence": { "url": "book-summary", "excerpt": "אין בסיכום מקורות, ואין בפסקה שם של מבקר." },
+      "proposal": { "old": "גם מבקרי הספר מודים בזאת:", "new": "לדעת הסוקר," },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 31, "quote": "מתוך מאתיים וחמישים שמות או יותר, בדיקה מהירה של הדוחות והרקע מורידה את הרוב." },
+      "problem": "המשפך מוצג כפרטים מהספר: מאתיים וחמישים שמות, ארבעים או חמישים מועמדים, חמש עד עשר חברות, השקעה אחת או שתיים בשנה. לא מצאתי לאף אחד מהמספרים האלה מקור. גם פסקה עשרים אומרת 'מאות שמות', כך שהמשפך מופיע פעמיים. לפי AAII, את רוב הרעיונות קיבל פישר מ'key investment men', יועצי השקעות אחרים, ומקור זה לא נזכר בסיכום. ייתכן שהמספרים כן מופיעים בפרק עשר, ולכן רמת הביטחון נמוכה. צריך לאמת או לרכך.",
+      "evidence": { "url": "https://home.csulb.edu/~pammerma/fin382/screener/fisher.htm", "excerpt": "most of his original ideas came from 'key investment men' (other investment advisers) ... trade and financial periodicals" },
+      "proposal": { "old": "מתוך מאתיים וחמישים שמות או יותר, בדיקה מהירה של הדוחות והרקע מורידה את הרוב.", "new": "לפי תיאורים של השיטה, את רוב הרעיונות קיבל פישר מאנשי השקעות שהעריך, ובדיקה מהירה של הדוחות והרקע מורידה את רובם." },
+      "confidence": 0.5
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "פישר מראה את הטעות בחשבון פשוט:" },
+      "problem": "החישוב (צמיחה של עשרים אחוז בשנה, מכפיל ארבעים) נראה כהמחשה של הסוקר, אבל הוא מיוחס לפישר. האיסור של פישר הוא לא להניח שמכפיל גבוה כבר מגלם את הצמיחה, ובתיאורים של האיסור אין חישוב כזה. גם 'פישר מביא דוגמה מהתקופה שלו' באותה פסקה עמום ובלי מקור. המשפט 'מי שמכר במכפיל ארבעים וויתר...' משובש.",
+      "evidence": { "url": "https://www.fool.com/investing/general/2003/10/23/5-investing-donts.aspx", "excerpt": "Don't assume a high P/E means future growth is already priced in; no worked calculation described." },
+      "proposal": { "old": "פישר מראה את הטעות בחשבון פשוט:", "new": "אפשר להמחיש את הטעות בחשבון פשוט, בהמחשה שאינה מהספר:" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "הוא גם היה מזהיר מפני סוג חדש של טירות באוויר" },
+      "problem": "הפסקה פותחת ב'אי אפשר לדעת בוודאות', אבל אחר כך שמה בפי פישר אזהרות קונקרטיות על רשתות חברתיות, ו'טירות באוויר' הוא מונח של מלכיאל. זו ספקולציה שמנוסחת כעמדה שלו.",
+      "evidence": { "url": "book-summary", "excerpt": "הפסקה עצמה מציגה תרחיש היפותטי: 'איך פישר היה מתייחס לשוק של היום?'" },
+      "proposal": { "old": "הוא גם היה מזהיר מפני סוג חדש של טירות באוויר", "new": "ברוח דבריו, אפשר גם להזהיר מפני סוג חדש של טירות באוויר" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "פישר גם מפריך את המיתוס שהדיבידנד מגן על המשקיע בירידות" },
+      "problem": "הטענה מיוחסת לפישר, ולא נמצאה באף תיאור של פרק הדיבידנדים. לפי התיאורים, עיקר הפרק הוא מדיניות עקבית ועדיפות להשקעה חוזרת מוצלחת.",
+      "evidence": { "url": "https://www.gurufocus.com/news/783731", "excerpt": "Robert Abbott, 2018: Fisher says a company should set a dividend policy and not change it; no claim about dividends in declines." },
+      "proposal": { "old": "פישר גם מפריך את המיתוס שהדיבידנד מגן על המשקיע בירידות:", "new": "ואפשר להוסיף, בהערה של הסוקר:" },
+      "confidence": 0.5
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "היו סטארט-אפים צומחים של התקופה" },
+      "problem": "הניסוח סותר את הספר. האיסור הראשון של פישר הוא לא לקנות חברות בשלבי קידום וייסוד, ולכן לתאר את הדוגמאות שלו כ'סטארט-אפים' מעוות את עמדתו. מוטורולה ודאו כבר היו ותיקות בשנות החמישים. גם הופעתה של דאו כימיקל בין דוגמאות הספר לא אומתה. בהקדמה של קנת' פישר נזכרות מוטורולה וטקסס אינסטרומנטס.",
+      "evidence": { "url": "https://www.safalniveshak.com/big-idea-super-investor-philip-fisher/", "excerpt": "Don't Buy into Promotional Companies" },
+      "proposal": { "old": "היו סטארט-אפים צומחים של התקופה", "new": "היו חברות הצמיחה של התקופה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 41, "quote": "שלושה אנשים עיצבו את ההשקעה המודרנית" },
+      "problem": "קביעה של הסוקר שמנוסחת כעובדה. כדאי לסמן אותה כדעה.",
+      "evidence": { "url": "book-summary", "excerpt": "פסקת סיום בקול הסוקר." },
+      "proposal": { "old": "שלושה אנשים עיצבו את ההשקעה המודרנית", "new": "לדעת הסוקר, שלושה אנשים עיצבו את ההשקעה המודרנית" },
+      "confidence": 0.5
+    },
+    {
+      "id": "risk-01",
+      "dimension": "risk",
+      "severity": "critical",
+      "location": { "paragraph": 39, "quote": "אם אין לכם זמן לתהליך מלא, קרן מדד היא הבחירה הנכונה, ואין בזה שום פגם." },
+      "problem": "פסקת 'חמשת הצעדים' פונה ישירות למאזין, בקול הסוקר ולא כתיאור של עמדת פישר. היא קובעת שקרן מדד היא 'הבחירה הנכונה' ומנחה 'קונים מעט, מחזיקים הרבה'. מדובר בסוג מוצר ולא בנייר ערך מסוים, ולכן המקרה גבולי. אבל הניסוח נשמע כהמלצת השקעה אישית, ופישר לא המליץ על קרן מדד. ההכרעה לאסף. ההצעה מחזירה את הייחוס לפישר ומסירה את ההמלצה. מומלץ גם לפתוח את הפסקה כך: 'איך אפשר ליישם את הגישה של פישר היום? הנה הצעה של הסוקר, להמחשה בלבד:'.",
+      "evidence": { "url": "https://content.e-bookshelf.de/media/reading/L-3504253-28b6b11c6c.pdf", "excerpt": "4. What to Buy: Applying This to Your Own Needs" },
+      "proposal": { "old": "אם אין לכם זמן לתהליך מלא, קרן מדד היא הבחירה הנכונה, ואין בזה שום פגם.", "new": "לפי פישר, מי שאין לו זמן לתהליך מלא צריך לפחות לבחור יועץ שעובד בשיטה הזו." },
+      "confidence": 0.6
+    }
+  ]
+}

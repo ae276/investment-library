@@ -1,0 +1,89 @@
+{
+  "book": "one-up-on-wall-street",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "תזת הספר: משקיע חובב שמשתמש במה שהוא כבר רואה בעבודה ובחיי היומיום, ומוסיף לזה כמה שעות של מחקר (סיווג לשש קטגוריות, סיפור של שתי דקות, רווחים, מכפיל ביחס לצמיחה ומאזן), יכול לבחור מניות טוב לפחות כמו המקצוענים, שכבולים בכללים ובפחד, ובלי לחזות את השוק. הסיכום מציג את התזה נכון, כבר בפסקה הראשונה, וחוזר אליה בסיכום הסופי. בהקדמה למהדורת המילניום הוא מביא גם את התיקון של לינץ' עצמו: חיבה למוצר היא סיבה לחקור, לא לקנות. בדקתי את הסיכום מול העותק המלא (/home/claude/book-copies/lynch.txt). קראתי את ההקדמה, הפרולוג, המבוא ופרקים אחד עד עשרים והאפילוג, ובדקתי את כל חמישים ושתיים הפסקאות. לא מצאתי תוכן מומצא. כל דוגמה, מספר, סיפור וחברה שבדקתי נמצאים בעותק ומיוחסים נכון. ההקדמה של שנת אלפיים מסומנת כהקדמה, הדברים של לינץ' מיוחסים לו ('לדבריו', 'הוא כותב'), באפט וטמפלטון מיוחסים להם, והערת הכותב על השם פי אי ג'י מסומנת. כל הממצאים הם minor או style: כתבת קג'ון קלינזרס שתוארה בשיבוש, תרגום שגוי של מילה אחת בהגדרת ההשקעה בפרק השלישי, השמועה על המאפיה בווייסט מנג'מנט בלי ההסתייגות של לינץ', משפט אחד בפרק הרביעי שהייחוס בו נשען רק על ההקשר, ו-blurb שמדגיש את הידע היומיומי בלי המחקר. שער הסיכון עובר. יש בדיוק שמונה ציטוטים ישירים, וכל אחד מהם מסומן 'בלשונו'. בדקתי את כולם מול העותק, ואף אחד מהם אינו עולה על עשרים וחמש מילים במקור. הארוך ביותר, הכלל מהקדמת המילניום, הוא עשרים ושתיים מילים, אחרי שהושמט and so forth. יש כמה משפטים שקרובים לנוסח המקור אבל מנוסחים בדיבור עקיף וקצרים מאוד: הכלל על איי בי אם, 'כל טיפש יכול לנהל', הסכין הנופלת, 'החושך המוחלט' ודברי באפט על השוק. הם אינם משחזרים קטע. גם הרשימות של שלוש עשרה התכונות ושנים עשר המשפטים מנוסחות מחדש ואינן מועתקות. אין פנייה בגוף שני. חיפשתי צורות של גוף שני וצורות ציווי ולא מצאתי. גוף ראשון מופיע רק במשפטים שלינץ' מצטט מפי אחרים (מבחן המראה, המשפטים הטיפשיים), וכך הוא מוצג. אין ייעוץ השקעות. כל כלל מעשי, כמו בית לפני מניות, בלי כסף שיידרש בקרוב, שלוש עד עשר מניות, פקודות עצירה, או קרן נאמנות למי שלא מאמין שינצח, מוצג כעמדה של לינץ' ומסומן 'לדבריו', 'הכלל שלו' או 'הוא ממליץ'. החברות מוצגות כדוגמאות היסטוריות. הפתיחה והסיום אומרים במפורש שהסיכום אינו ייעוץ ואינו מבטיח תשואה, ושהמספרים נכונים לשנים אלף תשע מאות שמונים ותשע ואלפיים. אין טענה פוגענית על אדם חי. רוס פרו נזכר בהקשר נייטרלי ואינו בחיים. רוברט וילסון, ג'ים בילדנר ומילטון פטרי אינם נזכרים בשמם. ההערה על ווייסט מנג'מנט נוגעת לחברה, ולכן היא ממצא נאמנות ולא ממצא סיכון.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "חברה משעממת להסרת עובש מהביצות של לואיזיאנה" },
+      "problem": "החברה הדמיונית בסוף פרק שמונה מתוארת בשיבוש: 'להסרת עובש מהביצות' נשמע כאילו היא מנקה את הביצות. בספר היא מסירה כתמי עובש מרהיטים, מספרים נדירים ומווילונות, והמטה שלה יושב בביצות של לואיזיאנה.",
+      "evidence": { "url": "book-copy", "location": "chapter 8, 'The Greatest Company of All', lines 4026-4030", "excerpt": "the boring business of removing mildew stains from furniture, rare books, and draperies ... Its headquarters are located in the bayous of Louisiana" },
+      "proposal": { "old": "חברה משעממת להסרת עובש מהביצות של לואיזיאנה", "new": "חברה משעממת מהביצות של לואיזיאנה, שמסירה כתמי עובש מרהיטים ומווילונות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "ההבדל תלוי במיומנות, במסירות ובמשמעת של המשתתף" },
+      "problem": "הסיכום מייחס ללינץ' שלושה מבחנים שמבדילים בין השקעה להימור: מיומנות, מסירות ומשמעת. בספר המילה השלישית היא enterprise, כלומר יוזמה. המילה discipline מופיעה רק במשפט הבא, ושם היא תכונה של המהמר הוותיק על סוסים.",
+      "evidence": { "url": "book-copy", "location": "chapter 3, lines 2100-2103", "excerpt": "not by the type of activity ... but by the skill, dedication, and enterprise of the participant" },
+      "proposal": { "old": "במיומנות, במסירות ובמשמעת של המשתתף", "new": "במיומנות, במסירות וביוזמה של המשתתף" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "כמו ווייסט מנג'מנט, שעלתה בערך פי מאה." },
+      "problem": "התכונה השישית מוצגת כ'שמועות שהיא קשורה לפסולת רעילה או למאפיה', וווייסט מנג'מנט, חברה שעדיין פועלת, מובאת כדוגמה. בלי ההקשר מהספר אפשר להבין שלינץ' מאשר את השמועה. לינץ' מציג את הקשר למאפיה כפנטזיה של משקיעים. היא הרחיקה אותם מהמניה, ולכן הקונים הראשונים קיבלו אותה בזול. כדאי להוסיף את ההסתייגות שלו. זו לא טענה על אדם, ולכן אין כאן ממצא סיכון.",
+      "evidence": { "url": "book-copy", "location": "chapter 8, attribute 6, lines 3731-3735", "excerpt": "Everyone who fantasizes that the Mafia runs ... also probably thinks that the Mafia controls the garbage business. This fantastic assertion was a great advantage" },
+      "proposal": { "old": "כמו ווייסט מנג'מנט, שעלתה בערך פי מאה.", "new": "כמו ווייסט מנג'מנט. את הקשר למאפיה לינץ' מתאר כפנטזיה שהרחיקה משקיעים מהמניה, והיא עלתה בערך פי מאה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "השאלה השנייה: האם אזדקק לכסף? כסף שיידרש" },
+      "problem": "המשפט 'כסף שיידרש בעוד שנתיים או שלוש, למשל לשכר לימוד, אינו שייך למניות' הוא כלל אישי של לינץ', אבל בניגוד לשאר הפסקה הוא מנוסח בלי ייחוס. הייחוס עובר אליו רק מהמשפט שפותח את הפסקה ('כותב לינץ''). ההקשר מספיק כדי שזה לא ייחשב ייעוץ, אבל בהאזנה המשפט עלול להישמע כהוראה למאזין. מוסיפים 'לדבריו', כמו בכלל המקביל בפסקה החמישית.",
+      "evidence": { "url": "book-copy", "location": "chapter 4, lines 2287-2288", "excerpt": "if you're going to have to pay for a child's college education in two or three years, don't put that money into stocks" },
+      "proposal": { "old": "השאלה השנייה: האם אזדקק לכסף? כסף שיידרש", "new": "השאלה השנייה: האם אזדקק לכסף? לדבריו, כסף שיידרש" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "field": "blurb", "quote": "איך הידע היומיומי הופך ליתרון על וול סטריט" },
+      "problem": "ה-blurb מתאים לגוף הסיכום ולספר, אבל הוא מציג את היתרון כנובע מהידע היומיומי בלבד. זו בדיוק הקריאה שלינץ' מתקן בהקדמה למהדורת המילניום, והסיכום מדגיש את התיקון הזה בפסקאות ארבע, תשע ועשרים ואחת: הגילוי הוא רק התחלה, ואחריו בא המחקר. ה-blurb מוצג גם בריחוף מעל העטיפה, ולכן כדאי שיכלול את שני הצדדים. גם המונח שונה מגוף הסיכום: ב-blurb 'מניות שמכפילות פי עשר', ובגוף 'מניית פי עשרה'. שינוי ב-blurb עובר לאסף.",
+      "evidence": { "url": "book-copy", "location": "Introduction to the Millennium Edition, lines 387-389", "excerpt": "Liking a store, a product, or a restaurant is a good reason to get interested in a company ... but it's not enough of a reason to own the stock!" },
+      "proposal": { "old": "המדריך של פיטר לינץ', מנהל קרן מגלן האגדי, לבחירת מניות: איך הידע היומיומי הופך ליתרון על וול סטריט, שש קטגוריות החברות, ומציאת מניות שמכפילות פי עשר.", "new": "המדריך של פיטר לינץ', מנהל קרן מגלן האגדי, לבחירת מניות: איך ידע מהעבודה ומחיי היומיום, יחד עם מעט מחקר, נותן למשקיע הפרטי יתרון על וול סטריט, שש קטגוריות החברות, והחיפוש אחר מניות שעולות פי עשרה." },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 3, "quote": "חברות שמספקות לו את הכלים" },
+      "problem": "הדרך הראשונה מתוך שלוש ליהנות מהאינטרנט היא בספר אסטרטגיית 'מכושים ואתים'. היא כוללת גם חברות שאינן חברות אינטרנט ונהנות בעקיפין מהתנועה ברשת (הדוגמה שלו: משלוחי חבילות), ולא רק יצרני מתגים. הניסוח 'שמספקות לו את הכלים' מצמצם את הכוונה. הניסוח הקיים אינו שגוי, ולכן זו הערת סגנון.",
+      "evidence": { "url": "book-copy", "location": "Introduction to the Millennium Edition, lines 324-326", "excerpt": "non-Internet companies that indirectly benefit from Internet traffic (package delivery is an obvious example); or ... manufacturers of switches" },
+      "proposal": { "old": "חברות שמספקות לו את הכלים", "new": "חברות שמספקות לו את הכלים או נהנות מהתנועה בו, כמו חברות משלוחים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 24, "quote": "בעברית אפשר לקרוא לזה גיוון לרעה." },
+      "problem": "המשפט הוא הערה של כותב הסיכום על התרגום, והוא מנוסח ככזה, כך שאין בעיית ייחוס בטקסט המוקרא. אבל פרק המקורות אומר שיש בסיכום הערה אחת בלבד של הכותב, על פי אי ג'י. עדיף שפרק המקורות יזכיר גם את הבחירות בתרגום, כדי שלא תהיה סתירה. ההצעה משנה רק את פרק המקורות, שאינו מוקרא.",
+      "evidence": { "url": "book-copy", "location": "chapter 7, line 3329", "excerpt": "The earlier buying of these ill-fated subsidiaries ... is called diversification. I call it diworseification." },
+      "proposal": { "old": "הערה אחת, על השם המקובל היום ליחס בין המכפיל לצמיחה, היא של כותב הסיכום ומסומנת ככזו.", "new": "הערה אחת, על השם המקובל היום ליחס בין המכפיל לצמיחה, היא של כותב הסיכום ומסומנת ככזו. גם התרגום העברי של המונחים של לינץ', כמו גיוון לרעה ומניית פי עשרה, הוא של כותב הסיכום." },
+      "confidence": 0.6
+    }
+  ],
+  "checks": {
+    "source": "full book copy outside the repo (/home/claude/book-copies/lynch.txt), read from the Millennium introduction (line 132) through the epilogue (line 8101); every paragraph checked against the lines in rewrite-map.json and against the surrounding text",
+    "fabrication": "none found; all companies, figures, anecdotes and fictional figures (Houndstooth, Cajun Cleansers) traced to the copy",
+    "attribution": "Millennium introduction (paragraphs 2-5) marked as such; Lynch's views marked with לדבריו / הוא כותב / לפי לינץ'; Buffett (paragraphs 18, 38, 48) and Templeton (11) attributed to them; one writer's note (PEG, paragraph 36) marked; translation remark in paragraph 24 noted as fidelity-07",
+    "quotes": "8 direct quotes, all marked בלשונו (paragraphs 4, 7 x2, 14, 21, 36, 43, 51); originals 3-22 words, all at or under 25; no passage reproduced",
+    "second_person": "none; searched for second-person pronouns, suffixes and imperatives; first person only inside sayings Lynch quotes (paragraphs 15, 46, 47)",
+    "investment_advice": "none; every rule attributed to Lynch, companies presented as historical examples, explicit not-advice statements in paragraphs 1 and 52 and in the sources section",
+    "living_persons": "no damaging claim about a living person"
+  }
+}
