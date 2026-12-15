@@ -1,0 +1,136 @@
+{
+  "book": "common-stocks-and-uncommon-profits",
+  "reviewer": "coverage",
+  "scores": { "coverage": 3, "structure": 3 },
+  "gates": {},
+  "summary": "מקור מבנה הספר: תוכן העניינים של מהדורת Wiley Investment Classics בדף המו\"ל (11 פרקים בחלק הראשון, שישה פרקים בחלק השני 'Conservative Investors Sleep Well', ארבעה פרקים בחלק השלישי 'Developing an Investment Philosophy', ונספח), בתוספת רשימת הפרקים ורשימת עשרת ה-Don'ts בסיכום של The Investor's Podcast (מקור משני, ראיה בינונית). אין עותק של הספר. הרעיונות המרכזיים: (1) השקעה איכותית בצמיחה מול גרהם, מכוסה בפסקאות 2-3; (2) שיטת Scuttlebutt, מכוסה בפסקאות 4, 21, 20; (3) חמש עשרה הנקודות, מכוסות היטב בפסקאות 5-19; (4) מתי לקנות, כשחברה טובה בצרה זמנית, מכוסה בפסקאות 22-23; (5) מתי למכור, מכוסה בפסקאות 24-26; (6) דיבידנדים, מכוסים בפסקאות 27-28; (7) עשרת ה-Don'ts וריכוז מול פיזור, מכוסים בפסקאות 29-30, עם סטייה ברשימה; (8) ארבעת הממדים של השקעה שמרנית (חלק שני), מכוסים בפסקה 32; (9) יושרה כתנאי סף, מכוסה בפסקה 19 ובפסקה 37; (10) חלק שלישי: פילוסופיית ההשקעה של פישר, לקחי ניסיון והביקורת על שוק יעיל, מכוסה חלקית בלבד ובאופן שלא ניתן לאמת (פסקה 33). הכיסוי של הליבה חזק. החוסר העיקרי הוא החלק השלישי. מספר המילים בטקסט המוקרא, לפי המתזמר: 6,007 (בטווח 3,000-7,000, אין ממצא אורך). המבנה: חזרות מהותיות בין פסקאות 20 ו-31, וכמה חזרות קטנות. הסיכום ארוך מ-4,000 מילים, ולכן מוצעות כותרות פרקים.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "major",
+      "location": { "paragraph": 3, "quote": "וחיבור על פיתוח פילוסופיית השקעה, שבו פישר מספר על טעויותיו שלו" },
+      "problem": "הפתיחה מבטיחה לעבור על החלק השלישי של הספר (Developing an Investment Philosophy), אבל הוא כמעט לא מכוסה. פסקה 33 ('מה קורה כשמתרחשת טעות') מציגה לקחים כלליים בלי קשר לפרקי החלק השלישי, ולפי תוכן העניינים אין בהם 'התאהבות במניה' או 'גאווה'. כתוצאה מכך חסר רעיון מרכזי: הביקורת של פישר על תפיסת השוק היעיל (פרק 'Is the Market Efficient?', עם המקרה של Raychem), וגם ניסיונו האישי (Food Machinery, ניסוי בתזמון שוק, 'Do Few Things Well', 'In and Out May Be Out of the Money'). פסקה 41 מזכירה את מלכיאל בלי שהקשר לפישר הוסבר.",
+      "evidence": {
+        "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445509,descCd-tableOfContents.html",
+        "excerpt": "Part Three: Developing an Investment Philosophy: 1. Origins of a Philosophy; 2. Learning from Experience (Food Machinery...; An Experiment with Market Timing); 3. The Philosophy Matures; 4. Is the Market Efficient? (The Fallacy of the Efficient Market; The Raychem Corporation)"
+      },
+      "proposal": "להוסיף עד שתי פסקאות אחרי פסקה 33, ולבסס אותן על תוכן העניינים ועל מקור שמתאר את הפרקים (ביקורת או תמליל). פסקה אחת על 'Learning from Experience' ו-'The Philosophy Matures', כלומר איך פישר למד מטעויות ומניסוי בתזמון. פסקה שנייה על הפרק על שוק יעיל, מיוחסת במפורש ('לפי הפרק האחרון של הספר') ומנוסחת על פי מקור שנקרא במלואו. לבדוק מחדש את פסקה 33 מול המקור, ולהחליף או לקצר את הלקחים שאין להם עיגון. לא להוסיף טענות שלא אומתו.",
+      "confidence": 0.6
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "דורות של משקיעים למדו ממנו איך לזהות חברות" },
+      "problem": "פרק 1 של הספר, 'Clues from the Past' (בחינת חברות שהצטיינו בעבר כבסיס לזיהוי הבאות), והפרק 'What to Buy: Applying This to Your Own Needs' מוזכרים רק בעקיפין. הפרק השני בא לידי ביטוי חלקי בפסקה 39 (חמשת הצעדים), אבל הפרק על מה ללמוד מההיסטוריה חסר.",
+      "evidence": {
+        "url": "https://www.theinvestorspodcast.com/billionaire-book-club-executive-summary/common-stocks-and-uncommon-profits/",
+        "excerpt": "1. Clues from the Past; 4. What to Buy: Applying This to Your Own Needs"
+      },
+      "proposal": "משפט או שניים בפסקה 3 על פרק 'Clues from the Past', אחרי שיאומת תוכנו ממקור שמתאר אותו. אין צורך בפסקה חדשה.",
+      "confidence": 0.5
+    },
+    {
+      "id": "coverage-03",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "מילה על אינפלציה, נושא שפישר מקדיש לו פרק מוקדם ומרתק" },
+      "problem": "פרופורציה: שלוש פסקאות (34, 35, 36: אינפלציה, הקשר היסטורי, 'איך פישר היה מתייחס לשוק של היום') הן חומר שולי, בעוד החלק השלישי חסר. בתוכן העניינים אין פרק על אינפלציה, ולכן הטענה ש'פישר מקדיש לו פרק' לא נתמכת. גם הטענות על עמדתו של פישר בעניין האינפלציה וכוח התמחור אינן מאומתות. פסקה 36 היא ספקולציה על דעתו של פישר היום.",
+      "evidence": {
+        "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445509,descCd-tableOfContents.html",
+        "excerpt": "Part One chapters 1-11: Clues from the Past ... Summary and Conclusion (no chapter on inflation)"
+      },
+      "proposal": "להסיר את פסקה 34 או לקצר אותה למשפט מיוחס, ולהסיר את הניסוח 'פרק'. לקצר את פסקאות 35-36 בסך הכול לפסקה אחת, ולפנות מקום לחלק השלישי (coverage-01). אל תוסיפו טענה חדשה על אינפלציה בלי מקור.",
+      "confidence": 0.5
+    },
+    {
+      "id": "coverage-04",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "והאיסור העשירי: אל תמהרו להחזיר רווח קטן ולכו רווח גדול. הניצחון הגדול מגיע מהחזקה, לא מהפיקוח על כל תנודה." },
+      "problem": "רשימת עשרת ה-Don'ts מוצגת בפסקאות 29-30 בסטייה מהרשימה בספר. לפי המקור, פרק 8 כולל ארבעה Don'ts שהסיכום מכסה (חברות קידום, חברות מחוץ לבורסה, הטון של הדוח השנתי, מכפיל גבוה) וחמישי על 'שמיניות ורבעים'. פרק 9 כולל פיזור יתר, חשש מקנייה בזמן איום מלחמה, נתונים לא רלוונטיים כמו מחירי עבר, זמן הקנייה, והליכה אחרי ההמון. הסיכום משמיט את 'איום מלחמה' ואת 'תזמון קניית מניית צמיחה', ומוסיף 'אל תמהרו להחזיר רווח קטן', שלא מופיע ברשימה. הראיה היא מקור משני, ולכן הביטחון בינוני.",
+      "evidence": {
+        "url": "https://www.theinvestorspodcast.com/billionaire-book-club-executive-summary/common-stocks-and-uncommon-profits/",
+        "excerpt": "7. Don't avoid buying just because of a war scare. 8. Don't treat irrelevant data, like past prices and earnings per share, as a deciding factor. 10. Don't follow the crowd on the stock market's value."
+      },
+      "proposal": "להחליף את 'האיסור העשירי' ב-Don't של איום המלחמה (לא להימנע מקנייה בגלל חשש ממלחמה), לאחר אימות מול מקור שני שמצטט את הפרק. למחוק את המשפט על הרווח הקטן, או לייחס אותו לפרק על מכירה אם נמצא לו מקור.",
+      "confidence": 0.55
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "major",
+      "location": { "paragraph": 31, "quote": "עכשיו לתהליך המעשי המלא: איך פישר עצמו מצא את מניות הצמיחה שלו?" },
+      "problem": "פסקה 31 חוזרת כמעט במלואה על פסקה 20 ('איך בכלל מוצאים את החברות'): אותו משפך מאות שמות, ארבעים או חמישים מועמדים, סבב שיחות חיצוני, פגישה עם ההנהלה אחרונה, וקנייה. בספר זה פרק אחד (פרק 10, 'How I Go About Finding a Growth Stock'), והסיכום מסביר אותו פעמיים, יותר מפסקה.",
+      "evidence": {
+        "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445509,descCd-tableOfContents.html",
+        "excerpt": "10. How I Go about Finding a Growth Stock (p. 162)"
+      },
+      "proposal": "למחוק את פסקה 31 ולהעביר לפסקה 20 רק את הפרטים שחסרים בה (למשל כמה השקעות חדשות פישר מוצא בשנה, וקשר לריכוז), בתנאי שהם מאומתים. הפסקה 31 כוללת גם מספרים (מאתיים וחמישים שמות) שאין להם ראיה, ולכן עדיף לוותר עליהם.",
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "פישר מדגיש כלל ברזל: מקור שמספר לכם משהו חייב לדעת בוודאות שהזהות שלו לעולם לא תיחשף, אחרת המידע נסגר או מתעוות." },
+      "problem": "כלל האנונימיות של המקורות מוסבר בפסקה 4, ושוב כ'ראשית' בפסקה 21. זו חזרה על אותו רעיון.",
+      "evidence": {
+        "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445509,descCd-tableOfContents.html",
+        "excerpt": "2. What \"Scuttlebutt\" Can Do (p. 44)"
+      },
+      "proposal": { "old": "פישר מדגיש כלל ברזל: מקור שמספר לכם משהו חייב לדעת בוודאות שהזהות שלו לעולם לא תיחשף, אחרת המידע נסגר או מתעוות. ", "new": "" },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "טעות מכירה שנייה: לצאת מהשוק בגלל תחזית ירידות." },
+      "problem": "הרעיון 'לא קונים ולא מוכרים לפי תחזיות שוק ותזמון' מוסבר בפסקה 23 (מתי לא קונים), בפסקה 24 (תחזית ירידות אינה סיבה למכור) ושוב בפסקה 26, ובפסקה 30 חוזר עניין ההמון. הפסקה 26 מוסיפה מעט מעבר לפסקאות הקודמות.",
+      "evidence": {
+        "url": "https://www.theinvestorspodcast.com/billionaire-book-club-executive-summary/common-stocks-and-uncommon-profits/",
+        "excerpt": "He also rejects three common sell arguments: an expected market decline, a high P/E alone, and a big price surge."
+      },
+      "proposal": "לאחד את פסקה 26 לתוך פסקה 24, בשתיים-שלוש משפטים, או למחוק אותה. לשמור את הנימוק 'צריך שתי החלטות נכונות' אם הוא מאומת.",
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "נסכם את עשר התובנות הגדולות של הספר." },
+      "problem": "הסיכום מסתיים בכמה סיומות ברצף: סיכום עשר תובנות (37), 'מה הספר לא אומר' (38), חמישה צעדים (39), סיפור מוטורולה (40), 'מילה אחרונה' (41). הסיכום המפורש מופיע לפני שלוש פסקאות נוספות, ולכן הסיום מתפזר. התובנות חוזרות על הנקודות שכבר נאמרו.",
+      "evidence": {
+        "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445509,descCd-tableOfContents.html",
+        "excerpt": "11. Summary and Conclusion (p. 172)"
+      },
+      "proposal": "להעביר את 'עשר התובנות' (פסקה 37) לאחר פסקה 39 ולפני סיפור מוטורולה, או לקצר אותה לחמש תובנות. לשקול איחוד פסקאות 40 ו-41 לסיום אחד.",
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-05",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "ברוכים הבאים לסיכום של מניות רגילות ורווחים לא רגילים" },
+      "problem": "הסיכום ארוך מ-4,000 מילים (6,007). מוצעות כותרות פרקים (הצעה בלבד). פסקאות 1-3 פותחות ואומרות מה הספר, מי כתב ומתי, ולכן הפתיחה תקינה. הסיום קיים.",
+      "evidence": {
+        "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445509,descCd-tableOfContents.html",
+        "excerpt": "Part One: Common Stocks and Uncommon Profits, chapters 1-11"
+      },
+      "proposal": "ראו chapters.",
+      "chapters": [
+        { "title": "פישר, הספר והשוואה לגרהם", "starts_at_paragraph": 1 },
+        { "title": "שיטת הסקאטלבאט", "starts_at_paragraph": 4 },
+        { "title": "חמש עשרה הנקודות", "starts_at_paragraph": 5 },
+        { "title": "איך מוצאים חברה, ומתי לקנות", "starts_at_paragraph": 20 },
+        { "title": "מתי למכור, ודיבידנדים", "starts_at_paragraph": 24 },
+        { "title": "מה לא לעשות, ופיזור מול ריכוז", "starts_at_paragraph": 29 },
+        { "title": "השקעה שמרנית, לקחים והקשר", "starts_at_paragraph": 32 },
+        { "title": "סיכום ויישום", "starts_at_paragraph": 37 }
+      ],
+      "confidence": 0.7
+    }
+  ]
+}

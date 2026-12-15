@@ -1,0 +1,49 @@
+{
+  "book": "principles-of-corporate-finance",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "תזת הספר: מנהל פיננסי צריך לבחון כל החלטה, אם השקעה או מימון, לפי הערך שהיא מוסיפה ביחס לחלופה בסיכון דומה (ערך נוכחי נקי ומחיר הון כעלות הזדמנות). במהדורות של אדמנס (הארבע עשרה ושחרור 2025) נוספו לכך פרק על קפיטליזם של בעלי עניין ועסק אחראי, וגם שכתוב של פרקי הממשל התאגידי והמימון ההתנהגותי. הסיכום מציג את התזה נאמנה ובפרופורציה טובה. הנושאים שהוא מייחס לספר תואמים לתוכן העניינים של שחרור 2025 באתר McGraw Hill ובקובץ הפתיחה של המו״ל: ארבע המלכודות של שיעור התשואה הפנימי, בחירת פרויקטים במשאבים מוגבלים, ערך נוכחי של הזדמנויות צמיחה, ניתוח רגישות ותרחישים, מקור הערך הנוכחי הנקי החיובי בפרק אחת עשרה, חלופות למודל קאפ אם, מגבלות ארביטראז׳ בפרק המימון ההתנהגותי, ואק וערך נוכחי מתואם בפרק שמונה עשרה. הפרטים על המהדורה נכונים: אדמנס הצטרף ב-2022, ושחרור 2025 מכונה המהדורה החמש עשרה בריאיון שלו ב-Poets&Quants. רוב החומר ההמחשתי מסומן במפורש כדוגמה עצמאית של הסוקר, וזו נקודת חוזק. הבעיות: (א) פרק המקורות ריק ומצהיר שאין מקורות מאומתים, אף שהטקסט נשען על ריאיון עם אדמנס ועל ׳פרקים זמינים׳; (ב) הריאיון מוצג באופן חלקי: מוזכרות רק הפשרות, בלי הטענה המרכזית של אדמנס; (ג) ייחוס לשניים מתוך ארבעה מחברים. בשולי הדברים, לתשומת לב qa-language: ב-blurb ובגוף כתוב ׳ברילי׳, וב-author_he כתוב ׳בריילי׳. סיכון: אין ייעוץ השקעות (פסקה 40 שוללת במפורש ייעוץ והבטחת תשואה, וכל המספרים מסומנים כדוגמאות), אין ציטוט מילולי מהספר ואין טענה פוגענית על אדם חי.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 41, "quote": "לא ניתן לאמת מן התיעוד הזמין אילו מקורות שימשו בפועל לכתיבת התקציר ולהפקת ההקלטה." },
+      "problem": "פרק המקורות ריק ומצהיר שאין מקורות מאומתים. עם זאת, פסקה 1 אומרת שהסקירה ׳מבוססת על מקורות מקצועיים, חומרי לימוד ופרקים זמינים׳, ופסקה 37 נשענת במפורש על ריאיון עם אדמנס. לפי qa/README.md, כל טענה ממקור משני צריכה להופיע בפרק המקורות. בדקתי את הטענות שתלויות במקור: הפרטים על המהדורה (אדמנס הצטרף ב-2022, שחרור 2025 הוא המהדורה החמש עשרה), הפרק על עסק אחראי, השכתוב של פרק המימון ההתנהגותי והריאיון עצמו. כולן נמצאו במקורות רשמיים, ולכן מספיק להוסיף את המקורות ואין צורך למחוק טקסט. הפרק נמצא אחרי פסקה 40, מחוץ לטקסט המוקרא.",
+      "evidence": { "url": "https://info.mheducation.com/rs/128-SJW-347/images/brealey-principles-of-corporate-finance-evergreen-2025.pdf?version=1", "excerpt": "Every chapter has been rewritten, some significantly so ... we added a new chapter, Chapter 20, on responsible business (2025 Release front matter)" },
+      "proposal": { "old": "לא ניתן לאמת מן התיעוד הזמין אילו מקורות שימשו בפועל לכתיבת התקציר ולהפקת ההקלטה. לכן לא נוספה רשימת מקורות משוערת, ואין לראות בדף זה אישור שהתקציר מבוסס על ביקורות מקצועיות או מכסה את הספר במלואו. הטקסט וההקלטה המקוריים נשמרו ללא שינוי; הוספה זו היא גילוי על מגבלת התיעוד, לא בדיקת תוכן מחודשת.", "new": "התקציר מבוסס על מקורות משניים ועל חומרי המו״ל (תוכן העניינים והפתיחה של שחרור 2025), ולא על קריאה מלאה של הספר. הדוגמאות המספריות הן של הסוקר.\n\n<div class=\"sources\" dir=\"ltr\">\n\n- [McGraw Hill: Principles of Corporate Finance, 2025 Release (product page and table of contents)](https://www.mheducation.com/highered/product/Principles-of-Corporate-Finance-Brealey)\n- [McGraw Hill: Principles of Corporate Finance, 2025 Release, front matter and preface (PDF)](https://info.mheducation.com/rs/128-SJW-347/images/brealey-principles-of-corporate-finance-evergreen-2025.pdf?version=1)\n- [Poets&Quants, \"The P&Q Interview: LBS' Alex Edmans On Rewriting The 'Bible of Finance'\", May 2025](https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/)\n- [London Business School: Edmans joins Principles of Corporate Finance, June 2022](https://london.edu/news/edmans-joins-principles-of-corporate-finance-2046)\n\n</div>" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "בריאיון על העדכון לספר, אדמנס מדגיש את הצורך להתמודד גם עם פשרות" },
+      "problem": "הריאיון קיים (Poets&Quants, מאי 2025), והטענה על פשרות נמצאת בו. אבל הסיכום מביא רק את הסייג ומשמיט את הטענה המרכזית של אדמנס באותו ריאיון: חברה חייבת ליצור ערך לבעלי העניין כדי להיות רווחית, ודאגה לחברה הופכת חברות לרווחיות יותר. הוא גם אומר שהנושא שזור לאורך כל הספר ולא רק בפרק אחד. בנוסף, הרחבת הניסוח (׳סיפור נוח של רווח ותועלת חברתית שתמיד עולים יחד׳) היא ניסוח של הסוקר, לא של אדמנס. כך עמדת המחבר החדש מוצגת בעיקר כהסתייגות, בעוד שבריאיון ובהודעת LBS (׳this theme runs through the whole book׳) היא חלק מהמסגרת של הספר.",
+      "evidence": { "url": "https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/", "excerpt": "\"a company must create value for stakeholders\" ... \"ESG can improve long-term returns, but there are diminishing returns and trade-offs.\" \"We need to be clear about trade-offs.\"" },
+      "proposal": { "old": "בריאיון על העדכון לספר, אדמנס מדגיש את הצורך להתמודד גם עם פשרות ולא להסתפק בסיפור נוח של רווח ותועלת חברתית שתמיד עולים יחד.", "new": "בריאיון שפורסם עם צאת המהדורה החדשה, אדמנס אומר שחברה צריכה ליצור ערך לבעלי העניין כדי להיות רווחית לאורך זמן, ושהנושא שזור לאורך הספר כולו ולא רק בפרק אחד. באותו ריאיון הוא מדגיש גם שצריך להיות ברורים לגבי פשרות: לדבריו, להתנהלות אחראית יש תועלת פוחתת, והיא אינה מיטיבה תמיד עם כולם בו זמנית." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "ברילי ומאיירס אינם מבקשים למחוק כל כלי פשוט מן השולחן." },
+      "problem": "העמדה מיוחסת לשניים מתוך ארבעה מחברים, אף שהסיכום אומר שהוא מתייחס לנוסח 2025. לפי אדמנס, את הנוסח הזה כתב מחדש הוא עצמו, ואלן עבר על הכול. הניתוח של תקופת ההחזר והכללים האחרים מופיע בפרק חמש, שכל ארבעת המחברים חתומים עליו. ייחוס לחלק מהמחברים מטעה את המאזין לגבי מי אומר זאת.",
+      "evidence": { "url": "https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/", "excerpt": "For its 15th edition released this year, Edmans has rewritten the entire 1,000 page textbook ... \"While I rewrote the book, he reviewed everything.\"" },
+      "proposal": { "old": "ברילי ומאיירס אינם מבקשים למחוק כל כלי פשוט מן השולחן.", "new": "המחברים אינם מבקשים למחוק כל כלי פשוט מן השולחן." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 13, "quote": "הספר משקיע במלכודות האלה משום שהן פחות גלויות מן החסרונות של תקופת החזר." },
+      "problem": "הנושא נכון: ארבע המלכודות של שיעור התשואה הפנימי מופיעות בתוכן העניינים (הלוואה או השקעה, כמה שיעורים, פרויקטים חלופיים, יותר ממחיר הון אחד). אבל הנימוק ׳משום ש…׳ מייחס למחברים מניע שאין לו מקור. עדיף להציג אותו כהערה של הסוקר.",
+      "evidence": { "url": "https://toc.uni.li/FLMF057585.pdf", "excerpt": "5-3 The Internal Rate of Return Rule: Pitfall 1 Lending or Borrowing? ... Pitfall 4 What Happens When There Is More than One Opportunity Cost of Capital (14th ed. TOC)" },
+      "proposal": { "old": "הספר משקיע במלכודות האלה משום שהן פחות גלויות מן החסרונות של תקופת החזר.", "new": "הספר מקדיש מקום רב למלכודות האלה, והן פחות גלויות מן החסרונות של תקופת החזר." },
+      "confidence": 0.6
+    }
+  ]
+}

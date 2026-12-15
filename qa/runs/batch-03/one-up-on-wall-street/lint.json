@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 3,
+      "quote": "Eggs"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 6,
+      "quote": "PEG"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-03",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 8,
+      "quote": "turnaround"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-04",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 8,
+      "quote": "לינץ' מבדיל בין סוגים: מפנה של בעיה זמנית, כמו חברה איכותית …"
+    },
+    "problem": "משפט של 43 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-05",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 10,
+      "quote": "diworseification"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-06",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 12,
+      "quote": "PEG"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-07",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 12,
+      "quote": "PEG"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-08",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 27,
+      "quote": "PEG"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-09",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 29,
+      "quote": "PEG"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-10",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 30,
+      "quote": "PEG"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-11",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 38,
+      "quote": "PEG"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-12",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 45,
+      "quote": "PEG"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  }
+]

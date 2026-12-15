@@ -346,7 +346,9 @@
       "state": "pending"
     },
     "common-stocks-and-uncommon-profits": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-13",
+      "run": "batch-03"
     },
     "competition-demystified": {
       "state": "pending"
@@ -816,7 +818,9 @@
       "state": "pending"
     },
     "one-up-on-wall-street": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-13",
+      "run": "batch-03"
     },
     "only-the-paranoid-survive": {
       "state": "pending"
@@ -867,7 +871,9 @@
       "state": "pending"
     },
     "principles-of-corporate-finance": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-13",
+      "run": "batch-03"
     },
     "private-equity-at-work": {
       "state": "pending"
@@ -1262,7 +1268,9 @@
       "state": "pending"
     },
     "the-most-important-thing": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-13",
+      "run": "batch-03"
     },
     "the-myth-of-capitalism": {
       "state": "pending"
@@ -1376,7 +1384,9 @@
       "state": "pending"
     },
     "thinking-fast-and-slow": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-13",
+      "run": "batch-03"
     },
     "thinking-in-bets": {
       "state": "pending"

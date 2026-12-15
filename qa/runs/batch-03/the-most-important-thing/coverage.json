@@ -1,0 +1,137 @@
+{
+  "book": "the-most-important-thing",
+  "reviewer": "coverage",
+  "scores": { "coverage": 4, "structure": 3 },
+  "gates": {},
+  "summary": "מבנה הספר: תוכן העניינים של Columbia University Press (cupola.columbia.edu/cdn-1318348222532/978-0-231-15368-3/8.toc) ודף המו\"ל ב-Barnes & Noble (valsec.barnesandnoble.com/w/most-important-thing/howard-marks/1029246829): מבוא ועשרים פרקים ממוספרים, כל אחד 'The Most Important Thing Is...'. הערה למתזמר: אין עשרים ושניים פרקים. ברשימת B&N יש 22 שורות כי נוספו המבוא וכותרת הסדרה 'The Most Important Thing Is...' לצד 20 הפרקים, ובתוכן העניינים של המו\"ל יש 20 פרקים ממוספרים. בדקתי את כל העשרים: כולם מכוסים בפסקה משלהם, פסקאות 2 עד 21 לפי הסדר (חשיבה מדרגה שנייה, יעילות שוק, ערך, מחיר מול ערך, הבנת סיכון, זיהוי סיכון, שליטה בסיכון, מחזורים, מטוטלת, השפעות שליליות, קונטריאניות, מציאות, אופורטוניזם סבלני, ענווה אפיסטמית, חוש למיקום, מזל, השקעה הגנתית, מלכודות, הוספת ערך, איחוד הכול). אין רעיון מרכזי חסר. המבוא של הספר לא מכוסה בנפרד, וזה לא ממצא. מספר המילים לפי המתזמר: 5,996, בטווח 3,000 עד 7,000. הבעיה מבנית: 23 פסקאות (22 עד 44) נוספו אחרי פרק 20 וחוזרות בחלקן על רעיונות שכבר הוסברו, ובאמצען יש 'סוף דבר' מוקדם. יש גם משפט לא ברור אחד (פסקה 6). פרופורציה: פרקי היעילות והערך מקבלים פסקה כל אחד, בעוד סבלנות, הגנה וחיזוי מקבלים שלוש פסקאות כל אחד. לא נמצא עותק של הספר, ולכן הבדיקה נשענת על תוכן העניינים בלבד ולא על תוכן הפרקים. ממצאי הכיסוי מבוססים על התאמת הנושאים בלבד (confidence 0.5 ומעלה בהתאם).",
+  "chapter_coverage": [
+    { "chapter": 1, "title": "Second-Level Thinking", "covered": true, "paragraph": 2 },
+    { "chapter": 2, "title": "Understanding Market Efficiency (and Its Limitations)", "covered": true, "paragraph": 3 },
+    { "chapter": 3, "title": "Value", "covered": true, "paragraph": 4 },
+    { "chapter": 4, "title": "The Relationship Between Price and Value", "covered": true, "paragraph": 5 },
+    { "chapter": 5, "title": "Understanding Risk", "covered": true, "paragraph": 6 },
+    { "chapter": 6, "title": "Recognizing Risk", "covered": true, "paragraph": 7 },
+    { "chapter": 7, "title": "Controlling Risk", "covered": true, "paragraph": 8 },
+    { "chapter": 8, "title": "Being Attentive to Cycles", "covered": true, "paragraph": 9 },
+    { "chapter": 9, "title": "Awareness of the Pendulum", "covered": true, "paragraph": 10 },
+    { "chapter": 10, "title": "Combating Negative Influences", "covered": true, "paragraph": 11 },
+    { "chapter": 11, "title": "Contrarianism", "covered": true, "paragraph": 12 },
+    { "chapter": 12, "title": "Finding Bargains", "covered": true, "paragraph": 13 },
+    { "chapter": 13, "title": "Patient Opportunism", "covered": true, "paragraph": 14 },
+    { "chapter": 14, "title": "Knowing What You Don't Know", "covered": true, "paragraph": 15 },
+    { "chapter": 15, "title": "Having a Sense for Where We Stand", "covered": true, "paragraph": 16 },
+    { "chapter": 16, "title": "Appreciating the Role of Luck", "covered": true, "paragraph": 17 },
+    { "chapter": 17, "title": "Investing Defensively", "covered": true, "paragraph": 18 },
+    { "chapter": 18, "title": "Avoiding Pitfalls", "covered": true, "paragraph": 19 },
+    { "chapter": 19, "title": "Adding Value", "covered": true, "paragraph": 20 },
+    { "chapter": 20, "title": "Pulling It All Together", "covered": true, "paragraph": 21 }
+  ],
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "ג'ואל גרינבלט, סת' קלרמן, וכריסטופר דייויס" },
+      "problem": "הסיכום אומר שהמהדורה המוארת כוללת הערות של שלושה משקיעים. עמוד ההקדמה של המהדורה המוארת מונה ארבעה מבארים: דייויס, גרינבלט, פול ג'ונסון וקלרמן. בנוסף, ייחוס שיטה מסוימת לכל מבאר (נוסחה קסומה, הגנה נוקשה, תיק משפחתי) לא אומת בשום מקור שמצאתי. זה בעיקר ממצא עובדתי, והוא נרשם כאן כי הוא נוגע לתוכן שאין לו תימוכין. מומלץ שהסוקר העובדתי יאשר או ידחה.",
+      "evidence": {
+        "url": "https://www.degruyterbrill.com/document/doi/10.7312/mark16284-fm/pdf",
+        "excerpt": "front matter lists annotators: Christopher C. Davis, Joel Greenblatt, Paul Johnson, and Seth A. Klarman"
+      },
+      "proposal": "לרכך: לכתוב שההערות הן של כמה משקיעים בכירים, ולהסיר את הייחוס של שיטה לכל אחד מהם. לא להוסיף טענה חדשה.",
+      "confidence": 0.7
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "הנוסחה: אי-יעילות היא תנאי הכרחי להשקעה עילאית." },
+      "problem": "פרופורציה: פרקי היעילות (פסקה 3) והערך (פסקה 4) מקבלים פסקה כל אחד, בעוד סבלנות אופורטוניסטית מופיעה בשלוש פסקאות (14, 32, 35), הגנה בשלוש (18, 36, 40) וחיזוי מול היערכות בשלוש (15, 16, 28). הפתרון הוא קיצור הכפילויות, לא הרחבת פרקים 2 ו-3.",
+      "evidence": {
+        "url": "https://cupola.columbia.edu/cdn-1318348222532/978-0-231-15368-3/8.toc",
+        "excerpt": "20 chapters: 2 Understanding Market Efficiency (and Its Limitations); 3 Value; 13 Patient Opportunism"
+      },
+      "proposal": "ראו structure-02 עד structure-04. אין צורך להוסיף תוכן.",
+      "confidence": 0.5
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "major",
+      "location": { "paragraph": 30, "quote": "סוף דבר: מה המקום של הספר בספרייה שלנו?" },
+      "problem": "הפסקאות 2 עד 21 עוברות על עשרים הפרקים לפי הסדר, ופרק 20 (פסקה 21) הוא סיום טבעי. אחר כך באות 23 פסקאות נוספות (22 עד 44), לא מסודרות לפי נושא, ובאמצען 'סוף דבר' מוקדם (פסקה 30) שאחריו עוד 14 פסקאות של תוכן חדש, ואז סיום שני בפסקה 44. המאזין שומע שתי הצהרות סיום. ההוספות מערבבות מחזור אשראי, סיכון, משמעת, מכירה, ביקורת על הספר והמהדורה המוארת בלי קישור.",
+      "evidence": { "url": "internal", "excerpt": "פסקה 21 = פרק 20; פסקאות 22-44 = תוספות; פסקה 30 = 'סוף דבר'; פסקה 44 = 'לסיום'" },
+      "proposal": "להעביר את תוכן פסקה 30 (מקום הספר בספרייה) לפסקה 44 ולמחוק את 'סוף דבר' מהאמצע. לסדר את ההוספות לפי נושא: סיכון (24, 25, 38, 40), מחזורים וקונטריאניות (22, 26), משמעת ומכירה (27, 39, 37), הערכת עצמך וציפיות (31, 34, 36), הספר עצמו וביקורתו (33, 41). הדרך הפשוטה יותר: למחוק את הכפולות (structure-02 עד structure-04) ולקשר בין הקבוצות במשפט אחד.",
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "major",
+      "location": { "paragraph": 32, "quote": "מארקס מביא דוגמה ספורטיבית שהיא אחת הדימויים הטובים בספר: טד ויליאמס" },
+      "problem": "חזרה של יותר מפסקה: אופורטוניזם סבלני מוסבר שלוש פעמים. פסקה 14 (פרק 13) כבר מביאה את דימוי הבייסבול 'בלי חוק שני שיריות', את ההמתנה במזומן ואת 'לא לתפוס תחתית'. פסקה 32 חוזרת על אותו דימוי עם טד ויליאמס ואומרת שוב שאין שיריות. פסקה 35 (2008) חוזרת על הרעיון שההמתנה אינה פסיבית.",
+      "evidence": { "url": "internal", "excerpt": "פסקה 14: 'מגרש בייסבול בלי חוק שני שיריות'; פסקה 32: 'בהשקעות, מארקס מזכיר, אין שיריות'" },
+      "proposal": "למחוק את פסקה 32 ולהעביר לפסקה 14 רק את הפרט החדש (טד ויליאמס, 'לחץ הפעולה') במשפט או שניים. להשאיר את פסקה 35 (2008) כדוגמה, בלי משפט הסיכום החוזר. הערה לעורך: יש לוודא עם הסוקר העובדתי שדוגמאות 2008 וטד ויליאמס מיוחסות נכון לספר.",
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "עוד רעיון מרכזי: ההבדל בין חיזוי להיערכות." },
+      "problem": "אותו רעיון כבר בפסקאות 15 ו-16 (אי אפשר לחזות, אבל אפשר לדעת איפה אנחנו, תיק שחי עם טווח תרחישים). פסקה 28 חוזרת עליו כמעט כלשונו. הפרט החדש היחיד הוא השאלה 'האם התיק דורש שהשנה הבאה תהיה טובה'.",
+      "evidence": { "url": "internal", "excerpt": "פסקה 15: 'מה קורה אם אני טועה'; פסקה 16: 'לא תחזית'; פסקה 28: 'אנחנו לא יודעים לאן הולכים; אנחנו צריכים לדעת איפה אנחנו'" },
+      "proposal": "למחוק את פסקה 28, ולהעביר לפסקה 15 את שאלת הבדיקה 'האם התיק שלך דורש שהשנה הבאה תהיה טובה כדי שיהיה בטוח'.",
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "נקודה נוספת של מארקס ששווה שמירה: ההבדל בין סיכון נתפס לסיכון אמיתי." },
+      "problem": "חזרות על הגנה וסיכון: פסקה 38 (סיכון נתפס מול אמיתי) חוזרת על פסקה 7 (השוק מסוכן כשהוא נראה בטוח). פסקאות 36 (טעות החמצה מול טעות קריסה, הישרדות) ו-40 (גם הגנה אפשר להגזים) חוזרות בחלקן על פסקה 18 (הגנה, מי ששרד את המשבר מנצח). פסקה 25 (קשר סיכון-תשואה) חופפת חלקית לפסקה 6 (שני נכסים עם תוחלת שווה אינם שווי סיכון).",
+      "evidence": { "url": "internal", "excerpt": "פסקה 7: 'השוק מסוכן בדיוק כשהוא נראה בטוח'; פסקה 38: 'כשהשוק עולה, הסיכון הנתפס נעלם, אבל הסיכון האמיתי גדל'" },
+      "proposal": "לאחד את פסקה 38 לתוך פסקה 7 (משפט אחד), ואת פסקאות 36 ו-40 לפסקה אחת על הישרדות וגבולות ההגנה. פסקה 25 יכולה להישאר, כי היא מוסיפה את השאלה 'למה מציעים לי פיצוי כזה'.",
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-05",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "לסיכום הספר, כדאי לאסוף את עשרת הכללים המרכזיים של מארקס לרשימה אחת" },
+      "problem": "רשימת עשרת הכללים חוזרת על הספר כולו אחרי שפסקה 21 (פרק 20) כבר סיכמה אותו בשלוש נקודות ובשרשרת. כל כלל ברשימה כבר מופיע בפסקה משלו. היא מועילה למאזין, אבל יחד עם פסקה 30 ופסקה 44 נוצרים שלושה סיומים.",
+      "evidence": { "url": "internal", "excerpt": "פסקה 21: 'מארקס מסכם בשלוש נקודות'; פסקה 43: 'עשרת הכללים המרכזיים'" },
+      "proposal": "להשאיר את הרשימה כסיכום היחיד, מיד לפני פסקת הסיום, ולקצר את פסקה 21 כך שלא תחזור על אותם כללים.",
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-06",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "ורק בטלו שש." },
+      "problem": "משפט לא מובן ('ורק בטלו שש'), ככל הנראה שיבוש בכתיבה או בתעתוק. הוא מוקרא כמו שהוא ופוגע בבהירות המשפט המסביר שאי אפשר למדוד סיכון לפי התוצאה בלבד.",
+      "evidence": { "url": "internal", "excerpt": "'נכס שהניב תשואה יפה יכול היה להיות מסוכן מאוד אקס-אנטה, ורק בטלו שש.'" },
+      "proposal": "לתקן את המשפט או למחוק אותו. לא נקבע ניסוח מוצע כי כוונת הכותב אינה ברורה. הניסוח המוצע לעורך: 'והסיכון הזה אינו נראה בתוצאה.'",
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-07",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "שלום וברוכים הבאים לסיכום נוסף בספריית ההשקעות." },
+      "problem": "הסיכום ארוך מ-4,000 מילים (5,996 לפי המתזמר), ולכן מוצעת חלוקה לפרקים. זו הצעה בלבד. הפתיחה (פסקה 1) אומרת מה הספר, מי כתב ומתי, והסיום (פסקה 44) מסכם.",
+      "evidence": { "url": "internal", "excerpt": "5,996 מילים" },
+      "proposal": "חלוקה מוצעת לשמונה פרקים, ראו השדה chapters.",
+      "confidence": 0.7
+    }
+  ],
+  "chapters": [
+    { "title": "על הספר ועל מארקס", "start_paragraph": 1 },
+    { "title": "חשיבה, שוק וערך", "start_paragraph": 2 },
+    { "title": "סיכון: להבין, לזהות ולשלוט", "start_paragraph": 6 },
+    { "title": "מחזורים, מטוטלת ופסיכולוגיה", "start_paragraph": 9 },
+    { "title": "קונטריאניות, מציאות וסבלנות", "start_paragraph": 12 },
+    { "title": "ענווה, חוש למיקום ומזל", "start_paragraph": 15 },
+    { "title": "הגנה, מלכודות והוספת ערך", "start_paragraph": 18 },
+    { "title": "העמקות, ביקורת וסיכום", "start_paragraph": 22 }
+  ]
+}

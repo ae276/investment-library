@@ -1,0 +1,189 @@
+{
+  "book": "thinking-fast-and-slow",
+  "reviewer": "facts",
+  "scores": { "accuracy": 2 },
+  "gates": { "accuracy": "fail" },
+  "summary": "חולצו כחמישים ושלוש טענות שאפשר לבדוק. שלושים נבדקו מול מקורות: שתים עשרה אומתו (שנת הספר אלפיים ואחת עשרה, נובל אלפיים ושתיים, נתוני כשל התכנון, יועצי ההשקעות, ממצאי ברבר ואודין ועוד). חמש עשרה סותרות מקור או מחקר מאוחר יותר, ושלוש לא ניתנות לאימות. עשרים ושלוש טענות מוכרות לא נבדקו מול מקור חיצוני, למשל לינדה, המחלה האסייתית, הגלגל, הספלים, מיל, קליין וסטנוביץ'. נעשה שימוש בעשרים וארבע שאילתות. הסיכום מציג כעובדה מבוססת כמה ממצאים שלא שוחזרו או שהתהפכו: הליכה איטית אחרי התחלה, דלדול גלוקוז, גופן דהוי, יד חמה ותקרת ההכנסה. הוא גם טוען בטעות שכהנמן מודה בספר עצמו שמחקרי ההתחלה לא שוחזרו. יש ממצא אחד בחומרת critical: המשפט 'הזנב הרגשי מכשכש בכלב הרציונלי' מיוחס לכהנמן, והוא של ג'ונתן הייט. פרק המקורות ריק, כך שלא היה מקור של הסיכום לבדוק מולו. כל תיקון שמתבסס על מקור כאן צריך להוסיף את המקור לפרק.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "כהנמן הוא פסיכולוג ישראלי-אמריקאי, חתן פרס נובל" },
+      "problem": "כהנמן נפטר ב-27 במרץ 2024. הסיכום מתאר אותו בלשון הווה, כאילו הוא חי.",
+      "evidence": { "url": "https://www.princeton.edu/news/2024/03/28/daniel-kahneman-pioneering-behavioral-psychologist-nobel-laureate-and-giant-field", "excerpt": "died on March 27. He was 90." },
+      "proposal": { "old": "כהנמן הוא פסיכולוג ישראלי-אמריקאי, חתן פרס נובל", "new": "כהנמן, שנפטר בשנת אלפיים עשרים וארבע, היה פסיכולוג ישראלי-אמריקאי, חתן פרס נובל" },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 3, "quote": "דופק עולה, וסוכר בדם נאכל. לכן המוח, שמתוכנן לחסוך באנרגיה," },
+      "problem": "הסיכום מציג כעובדה שמאמץ שכלי 'אוכל' סוכר בדם, ומבסס על זה את הטענה שהמוח חוסך באנרגיה. זה ממחקרי דלדול האגו והגלוקוז של באומייסטר שכהנמן מביא. ניסוי שחזור שנרשם מראש ונערך בעשרים ושלוש מעבדות (Hagger et al., 2016, עם 2,141 נבדקים) מצא אפקט קרוב לאפס, d = 0.04. הממצא על התרחבות האישונים יציב, והחלק על הגלוקוז לא.",
+      "evidence": { "url": "https://research-portal.uu.nl/en/publications/a-multilab-preregistered-replication-of-the-ego-depletion-effect/", "excerpt": "the size of the ego-depletion effect was small" },
+      "proposal": { "old": "דופק עולה, וסוכר בדם נאכל. לכן המוח, שמתוכנן לחסוך באנרגיה,", "new": "ודופק עולה. כהנמן מביא גם מחקרים שלפיהם מאמץ שכלי צורך גלוקוז ומדלדל את כוח הרצון, אבל ניסוי גדול שנערך בעשרים ושלוש מעבדות לא מצא כמעט שום אפקט כזה, ולכן החלק הזה שנוי במחלוקת. כך או כך, לפי כהנמן המוח, שנוטה לחסוך במאמץ," },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "למשל גופן דהוי, אנחנו הופכים חשדנים ומדויקים יותר" },
+      "problem": "הטענה שגופן קשה לקריאה הופך אותנו למדויקים יותר, ממחקרם של אלטר ועמיתיו ב-2007 שכהנמן מביא, לא שוחזרה. ניתוח של הניסוי המקורי יחד עם שש עשרה ניסיונות שחזור (Meyer et al., 2015) לא מצא שום יתרון לגופן דהוי. הסיכום מציג את הממצא כעובדה.",
+      "evidence": { "url": "https://digitalcommons.georgiasouthern.edu/psych-facpubs/85", "excerpt": "we find no evidence of a disfluent font benefit under any conditions" },
+      "proposal": { "old": "ולהפך, כשמכניסים אותנו למצב של מאמץ קוגניטיבי, למשל גופן דהוי, אנחנו הופכים חשדנים ומדויקים יותר אבל פחות יצירתיים.", "new": "ולהפך, לפי כהנמן, מצב של מאמץ קוגניטיבי הופך אותנו לחשדנים יותר ופחות יצירתיים. אבל הממצא שגופן דהוי לבדו משפר את הדיוק בפתרון חידות לא שוחזר בניסויים מאוחרים." },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 5, "quote": "והיא מדהימה בעוצמתה: אנשים שנחשפו למילים הקשורות לזקנה הלכו לאט יותר במסדרון" },
+      "problem": "ניסוי ההליכה האיטית אחרי חשיפה למילים על זקנה (Bargh, 1996) מוצג כעובדה מבוססת, ונאמר שהתופעה 'מדהימה בעוצמתה'. ניסיון שחזור (Doyen et al., 2012), עם תזמון אוטומטי ומדגם גדול יותר, לא מצא את האפקט. זה בדיוק אחד ממחקרי ההתחלה שלא שוחזרו.",
+      "evidence": { "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3261136", "excerpt": "Despite the use of automated timing methods and a larger sample, our first experiment failed to show priming." },
+      "proposal": { "old": "והיא מדהימה בעוצמתה: אנשים שנחשפו למילים הקשורות לזקנה הלכו לאט יותר במסדרון בלי שום מודעות.", "new": "בספר כהנמן מציג אותה כתופעה חזקה, ומביא ניסוי שבו אנשים שנחשפו למילים הקשורות לזקנה הלכו לאט יותר במסדרון. ניסיון שחזור מאוחר יותר, עם מדידה אוטומטית ומדגם גדול יותר, לא מצא את האפקט." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 5, "quote": "כהנמן עצמו מודה בספר שחלק ממחקרי ההתחלה לא שוחזרו בהמשך, ובמהדורות המאוחרות הוא מתייחס לזה ביושרה" },
+      "problem": "הטענה הפוכה למה שכתוב בספר. בפרק על ההתחלה כהנמן כתב שאין ברירה אלא להאמין לממצאים. ההסתייגות באה רק אחרי צאת הספר: במכתב פתוח לחוקרי התחום ב-2012, שבו הזהיר מ'התנגשות רכבות' מתקרבת, ובתגובה בבלוג ב-2017, שבה כתב שנתן אמון רב מדי במחקרים בעלי עוצמה סטטיסטית נמוכה. לא מצאתי עדות למהדורה מתוקנת של הספר. באותה תגובה כהנמן כתב שהוא עדיין מאמין שאפשר להשפיע בהתחלה על פעולות, ושהאפקטים קטנים ממה שהפרק הציג.",
+      "evidence": { "url": "https://replicationindex.com/2017/02/02/reconstruction-of-a-train-wreck-how-priming-research-went-of-the-rails/comment-page-1/", "excerpt": "disbelief is not an option ... I placed too much faith in underpowered studies." },
+      "proposal": { "old": "כהנמן עצמו מודה בספר שחלק ממחקרי ההתחלה לא שוחזרו בהמשך, ובמהדורות המאוחרות הוא מתייחס לזה ביושרה, אבל העקרון הרחב", "new": "בספר עצמו כהנמן כתב שאין ברירה אלא לקבל את הממצאים האלה. רק אחרי צאת הספר, בשנת אלפיים ושתים עשרה, הזהיר את חוקרי התחום מפני משבר אמינות. בשנת אלפיים ושבע עשרה כתב שנתן אמון רב מדי במחקרים עם מדגמים קטנים, ושהאפקטים קטנים ממה שהציג. העקרון הרחב" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 6, "quote": "מחקרים שהקדישו לזה שנים מצאו שהיד החמה היא בעיקר מיתוס" },
+      "problem": "הקביעה שהיד החמה היא מיתוס ושרצפים מופיעים 'בדיוק' בתדירות המקרית היא ממחקרם של גילוביץ', ואלון וטברסקי (1985) שכהנמן מביא. מילר וסנחורחו (Econometrica, 2018) הראו שבניתוח המקורי הייתה הטיה סטטיסטית, ושאחרי תיקונה המסקנה מתהפכת. הסיכום מציג את הממצא הישן כעובדה עדכנית.",
+      "evidence": { "url": "https://www.econometricsociety.org/publications/econometrica/browse/2018/11/01/surprised-hot-hand-fallacy-truth-law-small-numbers", "excerpt": "Upon correcting for the bias, we find that the longstanding conclusions of the canonical study are reversed." },
+      "proposal": { "old": "מחקרים שהקדישו לזה שנים מצאו שהיד החמה היא בעיקר מיתוס, רצפים מופיעים בדיוק בתדירות שהמקריות מייצרת, אבל המוח מתעקש לראות דפוס.", "new": "המחקר שכהנמן מביא קבע שהיד החמה היא מיתוס, ושרצפים מופיעים בתדירות שהמקריות מייצרת. מחקר מאוחר יותר, משנת אלפיים ושמונה עשרה, מצא הטיה סטטיסטית בניתוח המקורי, ואחרי תיקונה המסקנה התהפכה. הלקח על דגימות קטנות נשאר, אבל הדוגמה עצמה שנויה היום במחלוקת." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "critical",
+      "location": { "paragraph": 9, "quote": "כהנמן מסכם במשפט הבוטה שלו: הזנב הרגשי מכשכש בכלב הרציונלי" },
+      "problem": "ציטוט שמיוחס לאדם הלא נכון. כהנמן מצטט כאן את הפסיכולוג ג'ונתן הייט, והמשפט אינו שלו. הדימוי לקוח ממאמרו של הייט 'The Emotional Dog and Its Rational Tail' ‏(Psychological Review, 2001). התיקון נקודתי.",
+      "evidence": { "url": "https://investingmotherlode.com/2024/12/22/a-daniel-kahneman-core-achievement-applied-to-investing/", "excerpt": "Kahneman quotes the psychologist Jonathan Haidt who said: “The emotional tail wags the rational dog.” (Kahneman, 2011) p140" },
+      "proposal": { "old": "כהנמן מסכם במשפט הבוטה שלו: הזנב הרגשי מכשכש בכלב הרציונלי.", "new": "כהנמן מביא את המשפט הבוטה של הפסיכולוג ג'ונתן הייט: הזנב הרגשי מכשכש בכלב הרציונלי." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 12, "quote": "נאמר לו ששבח עובד טוב יותר מנזיפה. הוא סיפר להם את ההפך מניסיונם" },
+      "problem": "הסיפור מוצג הפוך. כהנמן הוא שאמר למדריכי הטיסה שתגמול עובד טוב יותר מעונש. אחד המדריכים התנגד וסיפר מניסיונו שאחרי שבח הביצוע יורד ואחרי צעקה הוא משתפר. בניסוח הנוכחי לא ברור מי אמר מה, ונראה כאילו כהנמן לימד שעונש עובד.",
+      "evidence": { "url": "https://blog.une.edu.au/usingpsychology/2014/01/18/are-you-making-the-extreme-behavior-error-dont", "excerpt": "the evidence is abundant that reinforcement (e.g., praise), not punishment, is the best way to teach new behaviors." },
+      "proposal": { "old": "נאמר לו ששבח עובד טוב יותר מנזיפה. הוא סיפר להם את ההפך מניסיונם:", "new": "הוא הסביר להם שתגמול על הצלחה מלמד טוב יותר מעונש על כישלון. אחד המדריכים התנגד וסיפר את ההפך מניסיונו:" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "נבדקים שנשאלו להעריך הסתברויות לפני בחירות" },
+      "problem": "הניסוי של פישהוף שכהנמן מתאר לא עסק בבחירות. הנבדקים העריכו הסתברויות לאירועים לפני ביקורי הנשיא ניקסון בסין ובברית המועצות ב-1972.",
+      "evidence": { "url": "https://www.scientificamerican.com/blog/literally-psyched/the-perils-of-hindsight-judgment/", "excerpt": "Nixon's visits to China and the USSR" },
+      "proposal": { "old": "נבדקים שנשאלו להעריך הסתברויות לפני בחירות", "new": "נבדקים שנשאלו להעריך הסתברויות לפני ביקורי הנשיא ניקסון בסין ובברית המועצות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-10",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "כהנמן מציע כלי אחד נגד זה: יומן החלטות." },
+      "problem": "לא מצאתי מקור לכך שכהנמן מציע בספר יומן החלטות. ההמלצה המצוטטת מסוף הספר היא לזהות את הסימנים, להאט ולגייס את מערכת שתיים. הטענה לא ניתנת לאימות. מוצע לנסח אותה כמסקנה של הסיכום ולא כהמלצה של כהנמן.",
+      "evidence": { "url": "https://www.goodreads.com/quotes/7904813-recognize-the-signs-that-you-are-in-a-cognitive-minefield", "excerpt": "Recognize the signs that you are in a cognitive minefield, slow down, and ask for reinforcement of system 2." },
+      "proposal": { "old": "כהנמן מציע כלי אחד נגד זה: יומן החלטות.", "new": "כלי מעשי שנגזר מהרעיון הזה הוא יומן החלטות." },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-11",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "צוותי קצינים צפו במבחני מדרגות וניבאו בביטחון" },
+      "problem": "לפי תיאורו של כהנמן, את התרגיל (תרגיל קבוצתי ללא מנהיג, עם בול עץ וקיר) ליוו כהנמן ועמית, שניהם פסיכולוגים בצבא. לא היו אלה צוותי קצינים, וזה לא היה 'מבחן מדרגות'. הממצא שהדיוק היה זניח אומת.",
+      "evidence": { "url": "https://www3.nd.edu/~ghaeffel/The%20Hazards%20of%20Confidence%20copy.pdf", "excerpt": "As a colleague and I monitored the exercise" },
+      "proposal": { "old": "צוותי קצינים צפו במבחני מדרגות וניבאו בביטחון", "new": "כהנמן ועמית, פסיכולוגים בצבא, צפו בתרגיל קבוצתי וניבאו בביטחון" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-12",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "והעריכה שתסיים בשנה וחצי; כששאלו מומחה חיצוני" },
+      "problem": "לפי הקטע מהספר שפורסם ב-McKinsey Quarterly, הערכות הצוות התרכזו סביב שנתיים, בטווח של שנה וחצי עד שנתיים וחצי. שנה וחצי היא הקצה הנמוך. מי שנשאל, סימור פוקס, היה מומחה תוכניות הלימודים שבצוות עצמו, לא מומחה חיצוני. הנתונים על שבע עד עשר שנים, ארבעים אחוז ושמונה שנים אומתו.",
+      "evidence": { "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/daniel-kahneman-beware-the-inside-view", "excerpt": "They were narrowly centered around two years: the low end was one and a half, the high end two and a half years." },
+      "proposal": { "old": "והעריכה שתסיים בשנה וחצי; כששאלו מומחה חיצוני", "new": "והעריכה שתסיים בתוך כשנתיים; כששאלו את מומחה תוכניות הלימודים שבצוות עצמו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-13",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "חולי קולונוסקופיה בניסוי המפורסם העדיפו פרוצדורה ארוכה יותר" },
+      "problem": "שני ניסויים התערבבו. במחקר הקולונוסקופיה (Redelmeier and Kahneman, 1996) החולים דירגו את החוויה בדיעבד לפי השיא והסוף, ולא בחרו בין פרוצדורות. הבחירה לחזור על הניסיון הארוך יותר הייתה בניסוי היד במים קרים מ-1993.",
+      "evidence": { "url": "https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule", "excerpt": "Subjects were then offered the option of which trial to repeat." },
+      "proposal": { "old": "חולי קולונוסקופיה בניסוי המפורסם העדיפו פרוצדורה ארוכה יותר עם סיום עדין על פני פרוצדורה קצרה עם סיום כואב, כי הזיכרון נשלט על ידי שיא וסוף.", "new": "חולי קולונוסקופיה זכרו פרוצדורה ארוכה יותר שהסתיימה בעדינות כפחות קשה מפרוצדורה קצרה שהסתיימה בכאב. בניסוי אחר, עם יד במים קרים, רוב הנבדקים אף בחרו לחזור דווקא על הניסיון הארוך יותר. הסיבה: הזיכרון נשלט על ידי שיא וסוף." },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-14",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 28, "quote": "כסף קונה אושר חווייתי רק עד תקרה מסוימת" },
+      "problem": "הממצא על התקרה (כהנמן ודיטון, 2010) מוצג כעובדה עדכנית, וכל הפסקה נשענת עליו. ב-2023 פרסמו כהנמן, קילינגסוורת' ומלרס מחקר משותף בין חוקרים חלוקים, שלפיו אצל רוב האנשים האושר ממשיך לעלות עם ההכנסה. רק אצל מיעוט אומלל הוא נעצר, בסביבות מאה אלף דולר. כהנמן עצמו עדכן את הממצא.",
+      "evidence": { "url": "https://www.eurekalert.org/news-releases/981848", "excerpt": "on average, larger incomes are associated with ever-increasing levels of happiness." },
+      "proposal": { "old": "כסף קונה אושר חווייתי רק עד תקרה מסוימת, ומעליה הכנסה נוספת כבר לא מזיזה את ההרגשה היומיומית, אבל היא כן מעלה את דירוג שביעות הרצון מהחיים.", "new": "לפי המחקר שכהנמן מביא, כסף קונה אושר חווייתי רק עד תקרה מסוימת, ומעליה הכנסה נוספת כבר לא מזיזה את ההרגשה היומיומית, אבל היא כן מעלה את דירוג שביעות הרצון מהחיים. בשנת אלפיים עשרים ושלוש עדכן כהנמן עצמו את הממצא, יחד עם עמיתים: אצל רוב האנשים גם האושר היומיומי ממשיך לעלות עם ההכנסה, והתקרה נשמרת בעיקר אצל מיעוט אומלל." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-15",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "אחרי עמלות ומיסים" },
+      "problem": "תקציר המחקר של ברבר ואודין מתייחס לתשואות לפני עלויות עסקה ואחריהן, ואינו מזכיר מיסים. לא מצאתי מקור לכך שהחישוב כלל מיסים. הטענה לא ניתנת לאימות.",
+      "evidence": { "url": "https://faculty.haas.berkeley.edu/odean/papers/returns/Returns.html", "excerpt": "before accounting for transaction costs" },
+      "proposal": { "old": "אחרי עמלות ומיסים", "new": "אחרי עלויות המסחר" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-16",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 33, "quote": "כמאה אלף תחזיות בסך הכל" },
+      "problem": "שום מקור לא מאשר 'כמאה אלף'. המקורות גם סותרים זה את זה: מאמר של טטלוק ועמיתו מ-2014 מדבר על כעשרים ותשעה אלף תחזיות מ-284 מומחים. טים הרפורד מדבר על כעשרים ושבעה וחצי אלף. הספר של כהנמן מצוטט לעיתים כאומר 'יותר משמונים אלף', ולא אימתתי את זה במקור. לא הכרעתי. ההצעה מנסחת בזהירות.",
+      "evidence": { "url": "https://faculty.wharton.upenn.edu/wp-content/uploads/2015/07/2014---forecasting-tournaments-tools-for-increasing-transparency-and-improving-debate.pdf", "excerpt": "He elicited about 29,000 predictions from 284 subject-matter experts" },
+      "proposal": { "old": "כמאה אלף תחזיות בסך הכל", "new": "עשרות אלפי תחזיות בסך הכל" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-17",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 39, "quote": "ומה בכל זאת נשאר לעשות? כהנמן מסיים במתכון צנוע:" },
+      "problem": "המתכון בחמישה שלבים, שכולל יומן החלטות, מוצג כסיום הספר של כהנמן. לא מצאתי לו מקור. ההמלצה המצוטטת מסוף הספר היא לזהות את הסימנים לשדה מוקשים קוגניטיבי, להאט ולבקש תגבור ממערכת שתיים. המבנה בחמישה שלבים והפריט על היומן לא ניתנים לאימות. מוצע לעגן את הפסקה בהמלצה המצוטטת ולהציג את השאר כמסקנה של הסיכום.",
+      "evidence": { "url": "https://www.goodreads.com/quotes/7904813-recognize-the-signs-that-you-are-in-a-cognitive-minefield", "excerpt": "Recognize the signs that you are in a cognitive minefield, slow down, and ask for reinforcement of system 2." },
+      "proposal": { "old": "ומה בכל זאת נשאר לעשות? כהנמן מסיים במתכון צנוע:", "new": "ומה בכל זאת נשאר לעשות? בסוף הספר כהנמן ממליץ לזהות את הסימנים לכך שאנחנו בשדה מוקשים קוגניטיבי, להאט ולגייס את מערכת שתיים. מכאן אפשר לגזור מתכון צנוע:" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-18",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 43, "quote": "למשל שמונים אחוז מנהגי המוניות בעיר הם חרדים" },
+      "problem": "הדוגמה מומצאת ומסלפת את הניסוי. בבעיית המוניות של כהנמן וטברסקי, שיעור הבסיס הסטטיסטי הוא ששמונים וחמישה אחוז מהמוניות ירוקות, והמוח מזניח אותו. שיעור הבסיס הסיבתי הוא שמוניות ירוקות אחראיות לשמונים וחמישה אחוז מהתאונות, והוא משפיע על השיפוט. 'אחוז הנהגים החרדים' הוא בעצמו נתון על הרכב האוכלוסייה, כלומר שיעור בסיס סטטיסטי ולא סיבתי. הוא גם מכניס קבוצה אמיתית לדוגמה שלא קיימת בספר.",
+      "evidence": { "url": "https://blog.richmond.edu/physicsbunn/2012/06/22/kahneman-on-taxis/", "excerpt": "85% of the accidents are due to the green taxis, and 15% are due to the blue taxis." },
+      "proposal": { "old": "שיעור בסיס סיבתי, למשל שמונים אחוז מנהגי המוניות בעיר הם חרדים, משנה שיפוט, כי הוא מספק סיפור סיבתי. שיעור בסיס סטטיסטי טהור, כמו כמה מיליוני נוסעים נוסעים בשנה בלי קשר לזהות, מתעלם המוח כמעט לגמרי.", "new": "שיעור בסיס סיבתי, למשל שמוניות ירוקות מעורבות בשמונים וחמישה אחוז מהתאונות בעיר, משנה שיפוט, כי הוא מספק סיפור סיבתי על נהגים פזיזים. שיעור בסיס סטטיסטי טהור, למשל ששמונים וחמישה אחוז מהמוניות בעיר ירוקות, המוח מזניח כמעט לגמרי." },
+      "confidence": 0.8
+    }
+  ]
+}

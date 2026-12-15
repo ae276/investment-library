@@ -1,0 +1,196 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 1,
+      "quote": "memoranda"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 1,
+      "quote": "מארקס הוא מייסד שותף של קרן אוקטרי, אחת מקרנות החוב המצוקה ו…"
+    },
+    "problem": "משפט של 36 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-03",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 2,
+      "quote": "second-level thinking"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-04",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 10,
+      "quote": "ואז הוא נותן את הכלל המעשי: כדי לדעת איפה אנחנו, עוקבים אחרי…"
+    },
+    "problem": "משפט של 38 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-05",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 12,
+      "quote": "מארקס מתאר את ההיגיון בצורה של טבלת שתיים על שתיים: אם אתה צ…"
+    },
+    "problem": "משפט של 36 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-06",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 13,
+      "quote": "מארקס נותן רשימת מאפיינים של מקומות שבהם מציאות נולדות: נכסי…"
+    },
+    "problem": "משפט של 44 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-07",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 14,
+      "quote": "הוא גם מבחין בין קנייה אגרסיבית בשיא פסימיות לבין ניסיון לתפ…"
+    },
+    "problem": "משפט של 37 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-08",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 18,
+      "quote": "loser's game"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-09",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 21,
+      "quote": "חשיבה מדרגה שנייה בלי הבנת ערך היא גחמה; הבנת ערך בלי שליטה …"
+    },
+    "problem": "משפט של 36 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-10",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 21,
+      "quote": "מארקס מסכם בשלוש נקודות שחוזרות: אחת, המחיר שאתה משלם קובע י…"
+    },
+    "problem": "משפט של 36 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-11",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 30,
+      "quote": "בשני המקרים, הרשימה של מארקס לבחינת שיטה היא זהב: האם יש להם…"
+    },
+    "problem": "משפט של 38 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-12",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 33,
+      "quote": "קלרמן"
+    },
+    "problem": "\"קלרמן\" במקום \"קלארמן\" (Seth Klarman)",
+    "proposal": {
+      "old": "קלרמן",
+      "new": "קלארמן"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-13",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 33,
+      "quote": "קלרמן"
+    },
+    "problem": "\"קלרמן\" במקום \"קלארמן\" (Seth Klarman)",
+    "proposal": {
+      "old": "קלרמן",
+      "new": "קלארמן"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-14",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 35,
+      "quote": "להמן"
+    },
+    "problem": "\"להמן\" במקום \"ליהמן\" (Lehman Brothers)",
+    "proposal": {
+      "old": "להמן",
+      "new": "ליהמן"
+    },
+    "confidence": 1
+  }
+]

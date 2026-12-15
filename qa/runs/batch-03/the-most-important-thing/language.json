@@ -1,0 +1,394 @@
+{
+  "book": "the-most-important-thing",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "gates": {},
+  "summary": "העברית זורמת ברובה ומתאימה להקראה, אבל יש בה ריכוז חריג של מילים משובשות או שאינן קיימות (ערוגות, רעובים, בטלו שש, לוחץ, הסולם, ימוסס) ושלוש שגיאות תעתיק מול המילון המאושר (גלברייט, להמן, קלרמן). ארבעה ממצאים major הם משפטים שאי אפשר להבין או שהמשמעות שלהם לא ברורה, וכדאי לבדוק אותם מול העובדות ולא רק בלשון. ברוב היתר מדובר בתיקונים נקודתיים.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "קרנות החוב המצוקה" },
+      "problem": "סמיכות שגויה: 'החוב המצוקה'. הביטוי התקין הוא חוב במצוקה",
+      "proposal": { "old": "החוב המצוקה", "new": "החוב במצוקה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "שתי גישות אם של השקעה" },
+      "problem": "'אם' כאן אינו עברית תקנית (תרגום מילולי של 'mother'/'main'). הכוונה לשתי גישות עיקריות",
+      "proposal": { "old": "גישות אם של השקעה", "new": "גישות עיקריות של השקעה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 4, "quote": "הפוטנציאל לצדק על צמיחה דרמטי יותר, אבל הפוטנציאל לצדק על ערך עקבי יותר" },
+      "problem": "'לצדק' אינו פועל תקני בהקשר הזה ('להיות צודק'), והמשפט קשה להבנה בקריאה ראשונה. נראה שהכוונה: הפוטנציאל להצליח בצמיחה גדול יותר, אך ההצלחה בערך עקבית יותר. הניסוח המוצע שומר על אותה טענה. כדאי לבדוק מול הספר שזו אכן הטענה",
+      "proposal": {
+        "old": "הפוטנציאל לצדק על צמיחה דרמטי יותר, אבל הפוטנציאל לצדק על ערך עקבי יותר",
+        "new": "הפוטנציאל להיות צודק בהשקעת צמיחה גדול יותר, אבל העקביות בהשקעת ערך גבוהה יותר"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 6, "quote": "ורק בטלו שש" },
+      "problem": "צירוף שאינו קיים בעברית ואין לו משמעות. ההקשר (סיכון שאי אפשר למדוד אחורה, אקס-אנטה) מרמז על 'ורק בדיעבד'",
+      "proposal": { "old": "ורק בטלו שש", "new": "וזה מתברר רק בדיעבד" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 7, "quote": "כשיש בערוגות, היו אתם החקלאים" },
+      "problem": "המשפט חסר משמעות (ערוגות וחקלאים בלי קשר להקשר), ונראה כשיבוש של המשקל הנגדי 'כשיש פחד ברחוב'. מעבר ללשון, אם זה ציטוט, יש לבדוק את מקורו מול הספר (הפניה לסוקר העובדות והנאמנות)",
+      "proposal": { "old": "כשיש בערוגות, היו אתם החקלאים", "new": "כשיש פחד ברחוב, היו אתם האמיצים" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "חמד כשאחרים פחדים" },
+      "problem": "'פחדים' אינו צורה תקנית של הפועל. צריך 'פוחדים'",
+      "proposal": { "old": "חמד כשאחרים פחדים", "new": "חמד כשאחרים פוחדים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "בניית תיק ששרוד תרחישים גרועים" },
+      "problem": "שגיאת כתיב ובניין: 'ששרוד'. הצורה התקנית 'ששורד'",
+      "proposal": { "old": "ששרוד", "new": "ששורד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "חוק ראשון, דברים רבים נעים במחזור, וחוק שני" },
+      "problem": "חסר ידיעה: 'החוק הראשון', 'החוק השני'. בהקראה זה נשמע כמו תרגום מילולי",
+      "proposal": {
+        "old": "חוק ראשון, דברים רבים נעים במחזור, וחוק שני, כשאנשים שוכחים את חוק ראשון",
+        "new": "החוק הראשון, דברים רבים נעים במחזור, והחוק השני, כשאנשים שוכחים את החוק הראשון"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "זורעת את התאוששות" },
+      "problem": "חסרה ה' הידיעה: 'את ההתאוששות'",
+      "proposal": { "old": "זורעת את התאוששות", "new": "זורעת את ההתאוששות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "מארקס גם מונח את המטוטלות" },
+      "problem": "'מונח' אינו פועל מתאים כאן. הכוונה כנראה 'מונה'",
+      "proposal": { "old": "מארקס גם מונח את המטוטלות", "new": "מארקס גם מונה את המטוטלות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "ניפוקים חמים" },
+      "problem": "שגיאת כתיב ומילה לא קיימת: 'ניפוקים'. הצורה התקנית 'הנפקות חמות'",
+      "proposal": { "old": "ניפוקים חמים", "new": "הנפקות חמות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "קפיטולציה בפני הקהל" },
+      "problem": "מילה לועזית שיש לה מקבילה עברית מקובלת, והמשלב גבוה מדי להקראה",
+      "proposal": { "old": "קפיטולציה בפני הקהל", "new": "כניעה לקהל" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "אינו להבדיל מלהיות טועה" },
+      "problem": "'להבדיל' כאן שגוי. הכוונה 'אינו שונה מלהיות טועה'",
+      "proposal": { "old": "אינו להבדיל מלהיות טועה", "new": "אינו שונה מלהיות טועה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "צריך להיות מוכנים לעמוד מול הקהל" },
+      "problem": "אי התאמה במספר: 'צריך' ביחיד ו'מוכנים' ברבים",
+      "proposal": { "old": "צריך להיות מוכנים", "new": "צריכים להיות מוכנים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "לא הולמים לתיק מכובס" },
+      "problem": "'מכובס' פירושו שעבר כביסה (או הוּלבן במובן שלילי), לא 'מכובד'. כנראה שיבוש",
+      "proposal": { "old": "תיק מכובס", "new": "תיק מכובד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "שמשקיעים נמכרו מהם לאחרונה ולא נקנו אליהם" },
+      "problem": "ניסוח מגושם ושגוי דקדוקית: משקיעים אינם 'נמכרים'. הכוונה: נכסים שמשקיעים מכרו לאחרונה ולא קנו",
+      "proposal": {
+        "old": "שמשקיעים נמכרו מהם לאחרונה ולא נקנו אליהם",
+        "new": "שמשקיעים מכרו לאחרונה ולא קנו"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "נכס שהמוסדיים אסורים להחזיק" },
+      "problem": "מבנה לא תקני: 'המוסדיים אסורים'. צריך 'שאסור למוסדיים להחזיק'",
+      "proposal": { "old": "נכס שהמוסדיים אסורים להחזיק", "new": "נכס שאסור למוסדיים להחזיק" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 14, "quote": "בלי חוק שני שיריות: הסולם ממשיך לזרוק כדורים" },
+      "problem": "שני שיבושים באותו משפט: 'שני שיריות' סותר את 'שלוש שיריות' בפסקה 32, ו'הסולם' אינו מי שזורק כדורים בבייסבול (המגיש). המשפט לא מובן. 'שיריות' עצמה מילה לא מקובלת (המונח הרגיל סטרייק), אבל נשמרת לעקביות עם פסקה 32",
+      "proposal": {
+        "old": "בלי חוק שני שיריות: הסולם ממשיך",
+        "new": "בלי חוק שלוש השיריות: המגיש ממשיך"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "והוא הספר של מארקס על ענווה אפיסטמית" },
+      "problem": "הכוונה לפרק ולא לספר, וכך נוצרת מחשבה שמדובר בספר נפרד",
+      "proposal": { "old": "והוא הספר של מארקס על ענווה אפיסטמית", "new": "והוא הפרק של מארקס על ענווה אפיסטמית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "ג'ון קנת' גלברייט': יש שני סוגי מנבאים" },
+      "problem": "תעתיק: במילון המאושר הצורה הקנונית היא 'גלבריית' (th בסוף מילה נכתב ת). יש גם גרש מיותר בסוף השם",
+      "proposal": { "old": "גלברייט'", "new": "גלבריית" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "מארקס מודה שזו מטרה יוקרתית" },
+      "problem": "'יוקרתית' כאן תרגום מילולי של prestigious. הכוונה: שאפתנית, קשה להשגה",
+      "proposal": { "old": "מטרה יוקרתית", "new": "מטרה שאפתנית" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "התנאים נרפים" },
+      "problem": "'נרפים' אינה צורה תקנית. צריך 'רפויים'",
+      "proposal": { "old": "התנאים נרפים", "new": "התנאים רפויים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "מגיעה ההיפוך" },
+      "problem": "אי התאמה במין: 'ההיפוך' זכר, 'מגיעה' נקבה",
+      "proposal": { "old": "מגיעה ההיפוך", "new": "מגיע ההיפוך" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "חדלות פירעון עולות" },
+      "problem": "'חדלות פירעון' הוא מונח יחיד שאינו מקבל 'עולות' ברבים. הניסוח המוצע שומר על אותה טענה",
+      "proposal": { "old": "חדלות פירעון עולות", "new": "מקרי חדלות פירעון מתרבים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "בתנאים רעובים" },
+      "problem": "'רעובים' אינה מילה בעברית. ההקשר (אגח מסוכנות, תנאים קלים, חיתום רופף) מצביע על 'רפויים'",
+      "proposal": { "old": "בתנאים רעובים", "new": "בתנאים רפויים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "ימוסס בלחץ" },
+      "problem": "צורה לא תקנית של הפועל. צריך 'יתמוסס' (או 'יקרוס')",
+      "proposal": { "old": "ימוסס בלחץ", "new": "יתמוסס בלחץ" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-27",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "נועד את עצמו לכישלון כפול" },
+      "problem": "'נועד' אינו פועל מתאים. הכוונה: דן את עצמו, או מועד את עצמו",
+      "proposal": { "old": "נועד את עצמו לכישלון כפול", "new": "דן את עצמו לכישלון כפול" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-28",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "האקטיביזם הוא תחביב יקר" },
+      "problem": "'אקטיביזם' בעברית הוא פעילות חברתית או פוליטית. בהקשר של השקעות נכון 'השקעה אקטיבית' (וכך גם בהמשך הפסקה: 'הרווח הצפוי שלו מהאקטיביזם')",
+      "proposal": { "old": "האקטיביזם הוא תחביב יקר", "new": "ההשקעה האקטיבית היא תחביב יקר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-29",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "טד ויליאמס, הלוחץ הגדול של הבייסבול" },
+      "problem": "'לוחץ' אינו תפקיד בבייסבול. הכוונה לחובט. כנראה שיבוש. באותה פסקה גם 'אזור ההבעטה', שמקבילו הנכון הוא אזור החבטה, אבל ההקשר מבהיר אותו",
+      "proposal": { "old": "הלוחץ הגדול של הבייסבול", "new": "החובט הגדול של הבייסבול" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-30",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "גרינבלט לרשימת הנוסחה הקסומה" },
+      "problem": "ניסוח לא ברור: 'רשימת הנוסחה הקסומה'. הכוונה לנוסחה הקסומה של גרינבלט",
+      "proposal": { "old": "גרינבלט לרשימת הנוסחה הקסומה", "new": "גרינבלט לנוסחה הקסומה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-31",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "סת' קלרמן" },
+      "problem": "תעתיק: במילון המאושר הצורה היא 'קלארמן'",
+      "proposal": { "old": "סת' קלרמן", "new": "סת' קלארמן" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-32",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "קלרמן להגנה נוקשה" },
+      "problem": "תעתיק: במילון המאושר הצורה היא 'קלארמן'",
+      "proposal": { "old": "קלרמן להגנה", "new": "קלארמן להגנה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-33",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "בסופי השבוע של קריסת להמן" },
+      "problem": "תעתיק: במילון המאושר הצורה היא 'ליהמן'",
+      "proposal": { "old": "קריסת להמן", "new": "קריסת ליהמן" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-34",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "קנתה חוב במליארדים" },
+      "problem": "שגיאת כתיב: 'מיליארדים'",
+      "proposal": { "old": "חוב במליארדים", "new": "חוב במיליארדים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-35",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "מנהל שמתוגמל על שנה טובה ימר על כסף של אחרים" },
+      "problem": "צורה לא תקנית של הפועל. צריך 'יהמר'",
+      "proposal": { "old": "ימר על כסף של אחרים", "new": "יהמר בכסף של אחרים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-36",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "ולכן הסיכון נטל בחינם" },
+      "problem": "'נטל' הוא פועל פעיל ואינו מתאים לנושא 'הסיכון'. הכוונה: הסיכון נלקח בחינם",
+      "proposal": { "old": "הסיכון נטל בחינם", "new": "הסיכון נלקח בחינם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-37",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "הטזה המקורית התבדתה" },
+      "problem": "שגיאת כתיב: 'התזה'",
+      "proposal": { "old": "הטזה המקורית", "new": "התזה המקורית" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-38",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "להתגבר על עגמומית ההפסד" },
+      "problem": "'עגמומית' פירושה קדרות ולא הביטוי המקובל. המונח המוכר (loss aversion) הוא 'סלידה מהפסד'. אין שינוי משמעות, כי כהנמן מוזכר באותו משפט",
+      "proposal": { "old": "עגמומית ההפסד", "new": "סלידה מהפסד" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-39",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "רק היחס בין מחיר לערך היום, לא ביחס להיסטוריה שלך" },
+      "problem": "משפט חסר נשוא ומשולב: אין פועל, והמעבר ל'ביחס' שובר את הרצף",
+      "proposal": {
+        "old": "רק היחס בין מחיר לערך היום, לא ביחס להיסטוריה שלך",
+        "new": "רק היחס בין מחיר לערך היום קובע, ולא ההיסטוריה שלך"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-40",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "זו ההומיליות של האמת" },
+      "problem": "'הומיליה' פירושה דרשה, לא ענווה. נראה שהכוונה ל-humility. כנראה גם חיבור בין שתי מילים שונות",
+      "proposal": { "old": "זו ההומיליות של האמת", "new": "זו ענווה של אמת" },
+      "confidence": 0.65
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Oaktree", "he": "אוקטרי", "variants": ["אוֹקְטְרִי"] },
+    { "en": "Joel Greenblatt", "he": "גרינבלט", "variants": [] },
+    { "en": "Nassim Taleb", "he": "נסים טלב", "variants": ["נסים טאלב", "טאלב"] },
+    { "en": "Ted Williams", "he": "טד ויליאמס", "variants": [] }
+  ],
+  "notes": [
+    "ניקוד חד פעמי ב'אוֹקְטְרִי' בפסקה 1 לעומת 'אוקטרי' ללא ניקוד בכל שאר הספר. עקבי מבחינת הוראת הגייה אבל לא כתיב אחיד. להכרעת העורך.",
+    "מילים לועזיות נוספות שיש להן מקבילה עברית (פומו, אקס-אנטה, אגח זבל) לא נכללו בממצאים כי הן שייכות לבדיקת qa-audio."
+  ]
+}

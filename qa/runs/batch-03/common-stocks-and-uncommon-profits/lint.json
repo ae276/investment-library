@@ -1,0 +1,54 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 1,
+      "quote": "בנו של פישר, קנת', סיפר שאביו היה איש מופנם ומסוגר שכמעט לא …"
+    },
+    "problem": "משפט של 38 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 1,
+      "quote": "פישר נולד באלף תשע מאות ושבע, החל לעבוד בבנק בסן פרנסיסקו בש…"
+    },
+    "problem": "משפט של 40 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-03",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 13,
+    "severity": "minor",
+    "location": {
+      "paragraph": 1,
+      "quote": "ברוכים הבאים לסיכום של מניות רגילות ורווחים לא רגילים, מאת פ…"
+    },
+    "problem": "פסקה של 201 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-04",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 11,
+      "quote": "ופישר מוסיף שתי תצפיות מעניינות מזמנו: בעידן האיגודים המקצוע…"
+    },
+    "problem": "משפט של 36 מילים",
+    "confidence": 1
+  }
+]
