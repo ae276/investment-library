@@ -2,13 +2,13 @@
 import Icon from './Icon.astro';
 import BookCard from './BookCard.astro';
 import type { Book, Category } from '../lib/books';
-interface Props { title: string; books: Book[]; cats: Category[]; href?: string; count?: number; id?: string }
-const { title, books, cats, href, count, id } = Astro.props;
+interface Props { title: string; books: Book[]; cats: Category[]; href?: string; count?: number; id?: string; finalCount?: number }
+const { title, books, cats, href, count, id, finalCount } = Astro.props;
 ---
 <section class="shelf" data-shelf aria-labelledby={id}>
   <div class="shelf-head">
     <h2 id={id}>{title}</h2>
-    {count !== undefined && <span class="count">{count} ספרים</span>}
+    {count !== undefined && <span class="count" data-final-count data-all={`${count} ספרים`} data-final={`${finalCount ?? count} ספרים`}>{count} ספרים</span>}
     <span class="spacer"></span>
     {href && <a class="all" href={href}>הכל</a>}
     <button type="button" class="arrow glass" data-shelf-prev aria-label="הקודם"><Icon name="chev-right" size={14} /></button>

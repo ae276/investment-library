@@ -1,5 +1,6 @@
-# Topic shelves on the home page, in this order.
-# Each entry is a category id from content/categories.yml. Only recorded books are shown.
+# Topic shelves on the home page. Every category that has books gets a shelf;
+# the ids listed here come first, in this order, and the rest follow in the order of content/categories.yml.
+# Each entry is a category id from content/categories.yml. Only books with a summary are shown.
 shelves:
   - value-investing
   - financial-history
