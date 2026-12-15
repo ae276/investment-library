@@ -12,7 +12,7 @@ on:
       take:
         description: 'What to record. full-ear = the whole book from narration/<slug>.ear.md; trial = regular + ear version of the opening'
         type: choice
-        options: [full-ear, trial, source, ear, audition, full, final-pull, backup-pull, backup-delete-r2]
+        options: [full-ear, trial, source, ear, audition, full, final-pull, backup-pull, backup-delete-r2, backup-delete-branches]
         default: full-ear
       voice:
         description: Voice name (Iapetus was chosen on 12.12.2026)
@@ -94,7 +94,7 @@ jobs:
       - name: Move old recordings off R2
         if: startsWith(inputs.take, 'backup-')
         env:
-          MODE: ${{ inputs.take == 'backup-pull' && 'pull' || 'delete-r2' }}
+          MODE: ${{ inputs.take == 'backup-pull' && 'pull' || (inputs.take == 'backup-delete-branches' && 'delete-branches' || 'delete-r2') }}
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}

@@ -8,7 +8,14 @@
 # Run as the take backup-pull / backup-delete-r2 of .github/workflows/record.yml.
 # Needs R2_ACCOUNT_ID, R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY, R2_BUCKET; push access for GITHUB_TOKEN.
 set -Eeuo pipefail
-MODE="${MODE:?pull, delete-r2 or final}"
+MODE="${MODE:?pull, delete-r2, final or delete-branches}"
+if [ "$MODE" = delete-branches ]; then
+  # The transfer branches are temporary; this session cannot delete branches itself.
+  for b in audio-backup-transfer audio-final-transfer; do
+    if git ls-remote --exit-code --heads origin "$b" >/dev/null; then git push -q origin --delete "$b"; echo "deleted branch $b"; fi
+  done
+  exit 0
+fi
 BRANCH=audio-backup-transfer
 [ "$MODE" = final ] && BRANCH=audio-final-transfer
 WT=/tmp/backup-transfer
@@ -43,7 +50,7 @@ if [ "$MODE" = final ]; then
     GOT="$(echo "$ANSWER" | python3 -c 'import json,sys;d=json.load(sys.stdin);print(d.get("size") if d.get("ok") else "")' 2>/dev/null || true)"
     if [ "$GOT" = "$SIZE" ]; then
       echo "final: $KEY ($SIZE bytes) saved to Google Drive as $SLUG.mp3"
-      [ -n "${GITHUB_STEP_SUMMARY:-}" ] && echo "- Saved to Google Drive: $SLUG.mp3 ($SIZE bytes)" >> "$GITHUB_STEP_SUMMARY"
+      if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then echo "- Saved to Google Drive: $SLUG.mp3 ($SIZE bytes)" >> "$GITHUB_STEP_SUMMARY"; fi
       exit 0
     fi
     echo "::warning title=Drive upload failed::The Drive uploader answered: ${ANSWER:0:200}. Falling back to the transfer branch."

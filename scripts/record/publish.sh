@@ -65,6 +65,6 @@ if [ -n "${GITHUB_STEP_SUMMARY:-}" ]; then
   {
     echo "### Published"
     echo "- New recording: [$KEY]($URL) ($SIZE bytes)"
-    [ -n "$BACKUP" ] && echo "- Previous recording kept as \`$BACKUP\`"
+    if [ -n "$BACKUP" ]; then echo "- Previous recording kept as \`$BACKUP\`"; fi
   } >> "$GITHUB_STEP_SUMMARY"
 fi
