@@ -1,0 +1,41 @@
+{
+  "book": "one-up-on-wall-street",
+  "reviewer": "facts",
+  "round": "rewrite-review",
+  "run": "batch-03",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-240 טענות עובדתיות בכל 52 הפסקאות מול העותק המלא (מהדורת המילניום, Fireside / Simon & Schuster 2000), בלי שאילתות רשת. 237 אומתו, 1 סותרת את הספר (minor), 2 לא ניתנות לאימות בספר (minor). כל הנקודות שהמתזמר ביקש לבדוק מאומתות: נתוני מגלן (מאי 1977, 20 מיליון דולר ו-40 מניות; 1,400 מניות ו-9 מיליארד בזמן הכתיבה; 'over twentyfold per share' ב-12 שנים; עזיבה במאי 1990), שש הקטגוריות ושיעורי הצמיחה שלהן (3%, 10–12%, 20–25%), שנים עשר המשפטים בסדר הספר ובדוגמאותיהם, נוסחת הצמיחה ועוד הדיבידנד חלקי המכפיל (מתחת ל-1 גרוע, 1.5 סביר, 2 ומעלה), אוקטובר 1987 (508 נקודות, 18% ו-2 מיליארד ממגלן, פחות מ-3% עברו לקרן כספית, חזרה ב-20 באוקטובר), גיל המחבר ומועד הכתיבה (נולד 19.1.1944; 'forty-five and still running Fidelity Magellan'). הערת הכותב על השם PEG נכונה: המונח אינו מופיע בעותק. אין טענות שנותרו לא בדוקות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "חברה משעממת להסרת עובש מהביצות של לואיזיאנה" },
+      "problem": "החברה הדמיונית קייג'ן קלינזרס מסירה כתמי עובש מרהיטים, מספרים ומווילונות. הביצות של לואיזיאנה הן מקום המטה שלה, לא מה שהיא מנקה. הניסוח הנוכחי משתמע כאילו היא מסירה עובש מהביצות.",
+      "evidence": { "url": "book-copy", "location": "chapter 8, 'The Greatest Company of All' (lines 4026-4030)", "excerpt": "Cajun Cleansers is engaged in the boring business of removing mildew stains from furniture, rare books, and draperies that are victims of subtropical humidity." },
+      "proposal": { "old": "חברה משעממת להסרת עובש מהביצות של לואיזיאנה", "new": "חברה משעממת מהביצות של לואיזיאנה שמסירה כתמי עובש מרהיטים ומווילונות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "מנגד הוא מתאר משקיע בדיוני, הארי האונדסטות" },
+      "problem": "הספר אינו מציג את האונדסטות כדמות בדיונית. לינץ' כותב שזה 'ידידו', ששמו שונה כדי להגן עליו, ומוסיף שיש קצת האונדסטות בכל אחד. הדמות משמשת כטיפוס, אבל המילה 'בדיוני' היא פרשנות שהספר אינו אומר.",
+      "evidence": { "url": "book-copy", "location": "Introduction (lines 1024-1025)", "excerpt": "Consider my friend Harry Houndstooth—whose name I’ve changed to protect the unfortunate. Actually there’s a little bit of Houndstooth in all of us." },
+      "proposal": { "old": "מתאר משקיע בדיוני, הארי האונדסטות", "new": "מתאר משקיע שהוא מכנה הארי האונדסטות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "בלי רווחים ולפעמים בלי הכנסות" },
+      "problem": "בפרק התשיעי, בקטע על מניות הלחישה, הספר אומר שבדרך כלל אין להן רווחים. לא מצאתי שם אמירה על הכנסות. היעדר הכנסות מופיע רק בהקדמה למהדורת המילניום, ושם הוא נאמר על מניות הדוט קום. ההרחבה הזו לא נתמכת בקטע עצמו.",
+      "evidence": { "url": "book-copy", "location": "chapter 9, 'Beware the Whisper Stock' (lines 4359-4360)", "excerpt": "The stockpicker is relieved of the burden of checking earnings and so forth because usually there are no earnings." },
+      "proposal": { "old": "בלי רווחים ולפעמים בלי הכנסות", "new": "בדרך כלל בלי רווחים" },
+      "confidence": 0.6
+    }
+  ]
+}

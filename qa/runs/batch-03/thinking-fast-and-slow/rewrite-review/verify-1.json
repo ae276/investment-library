@@ -1,0 +1,43 @@
+{
+  "book": "thinking-fast-and-slow",
+  "round": 1,
+  "scope": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 3, "coverage": 5, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "ב-diff יש עשרים ושניים שינויים בעשרים פסקאות (בשורה 75 שניים: language-02 ו-language-13, ובשורה 79 שניים: language-25 ו-structure-02), ועוד השורה הריקה של lint-31. כל אחד מהם תואם הכרעה. כל שבע עשרה הכרעות ה-accept ושש הכרעות ה-modify הוחלו. אין בקובץ שינוי בלי הכרעה.",
+    "front_matter": "זהה לגמרי ל-before.md. ה-blurb וה-provenance לא שונו, ושניהם הועברו לאסף ב-q2 וב-q1.",
+    "sources_section": "לא שונה. כל תיקוני התוכן נשענים על הספר עצמו.",
+    "book_copy_verification": [
+      { "finding": "facts-01", "result": "ok", "evidence": { "url": "book-copy", "location": "ch. 19, line 6852", "excerpt": "a year after founding Google, they were willing to sell" } },
+      { "finding": "fidelity-03", "result": "ok", "note": "'לעיתים קרובות' = often. גם החלק השני נאמן לספר ואינו פרשנות: הספר אומר שהדירקטורים לא בהכרח מאמינים שהמחליף מוכשר יותר, אבל יודעים שאין לו אותם חשבונות מנטליים.", "evidence": { "url": "book-copy", "location": "ch. 32, lines 12078-12083", "excerpt": "do not necessarily believe that the new CEO is more competent... does not carry the same mental accounts" } },
+      { "finding": "fidelity-04", "result": "ok", "note": "ארוחה של כהנמן ותיילר עם המנהלים, ו-'Our message'. תיילר כבר הוצג בפסקה הקודמת.", "evidence": { "url": "book-copy", "location": "ch. 20, lines 7431, 7438-7439", "excerpt": "Richard Thaler and I had dinner... Our message to the executives" } },
+      { "finding": "fidelity-05", "result": "ok", "note": "המצבים שבהם סוג אחד של טעות גרוע בהרבה, ההצדקה המסוימת לניסוח קיצוני, משקיע ההון סיכון והבנקאי עם הלקוחות שהיו עומדים בהתחייבויותיהם, כולם בספר. 'לתחזית ולניסוח קיצוניים' הוא הרחבה קלה של 'extreme language', אבל היא נתמכת ב-'call the extreme cases correctly' שבאותו קטע. אין כאן בעיה חדשה.", "evidence": { "url": "book-copy", "location": "ch. 18, lines 6722-6735", "excerpt": "situations in which one type of error is much worse than another" } },
+      { "finding": "fidelity-06", "result": "ok", "note": "'Perhaps the most useful' תומך ב'בעיקר'. 'very thorough or completely casual' היא המדיניות האישית שלו נגד הטיית הבדיעבד.", "evidence": { "url": "book-copy", "location": "ch. 32, lines 12311-12318", "excerpt": "My personal hindsight-avoiding policy is to be either very thorough or completely casual" } },
+      { "finding": "structure-01", "result": "ok", "note": "הדוגמה מופיעה בפרק שבע, באותה רשימה של תוצאות WYSIATI תחת 'Framing effects', מיד אחרי דוגמת הניתוח ועם אותה מסקנה, שבדרך כלל רואים רק ניסוח אחד. ההקשר תואם.", "evidence": { "url": "book-copy", "location": "ch. 7, lines 3059-3063", "excerpt": "cold cuts described as \"90% fat-free\" are more attractive than when they are described as \"10% fat.\"" } },
+      { "finding": "structure-02", "result": "ok", "note": "התוכן שנמחק, מכירת מניות שעלו והחזקת מניות שירדו, מופיע במלואו בפסקה על ניהול החשבון (שורה 109), עם השם אפקט הנטייה ושיקול המס. לא אבד תוכן. פסקת אודין (שורה 79) ופסקת 'גם אנשי מקצוע' (שורה 81) נפרדות בשורה ריקה (lint-31).", "evidence": { "url": "book-copy", "location": "ch. 20, lines 7368-7370; ch. 32, lines 12018-12019", "excerpt": "lock in their gains by selling \"winners\"... the disposition effect" } },
+      { "finding": "language-07", "result": "ok", "note": "כהנמן וטברסקי לא הסכימו על הפסיכולוגיה של העיגון, ושניהם צדקו: יש שני מנגנונים. 'המנגנון' מדויק.", "evidence": { "url": "book-copy", "location": "ch. 11, lines 4085-4090", "excerpt": "Amos and I were both right. Two different mechanisms" } },
+      { "finding": "language-25", "result": "ok", "note": "'ועל ההפסד הזה נוספו עלויות המסחר' נאמן ל-above and beyond. 'ההפסד' מתאר את הפער היחסי מול המניות שנמכרו, וזה מובן מההקשר.", "evidence": { "url": "book-copy", "location": "ch. 20, lines 7349-7351", "excerpt": "3.2 percentage points per year, above and beyond the significant costs" } },
+      { "finding": "language-13", "result": "ok", "evidence": { "url": "book-copy", "location": "ch. 19, lines 7121-7123", "excerpt": "a comparison between firms that have been more or less lucky" } },
+      { "finding": "language-14", "result": "ok", "evidence": { "url": "book-copy", "location": "ch. 15, lines 5532-5550", "excerpt": "Set A contains all the dishes of Set B" } },
+      { "finding": "language-18", "result": "ok", "evidence": { "url": "book-copy", "location": "ch. 23, line 8580", "excerpt": "the text was delivered and it was never used" } }
+    ],
+    "meaning_preserved": "תיקוני הלשון וההקראה (language-02, 04, 05, 06, 08, 10, 15, 17, 20, audio-01/language-01) לא שינו אף טענה.",
+    "lint": "qa-lint --json מחזיר [] (exit 0), כמו lint.json. אין ממצא חדש. הפסקה הארוכה ביותר מכילה 155 מילים (שורה 71).",
+    "quotes": "שמונה סימוני 'בלשונו' לפני העורך ואחריו. לא נוסף ולא נמחק ציטוט.",
+    "paragraph_9_background": "לא השתנה. הסימון בקול 'מידע מחוץ לספר, כרקע בלבד' נשאר.",
+    "word_count": "בגוף המוקרא 5,659 מילים לפני העורך ו-5,731 אחריו, בתוך הטווח.",
+    "open_questions": "q1 עד q5 בקובץ decisions.json ברמת השכתוב פתוחות. q2 עודכנה לפי fidelity-01, ונוספה לה אפשרות ג'. אין שאלות חדשות."
+  },
+  "score_notes": {
+    "accuracy": "facts-01, הממצא היחיד, תוקן.",
+    "fidelity": "fidelity-03 עד 06 תוקנו. נשאר פתוח fidelity-01, שהוא major (ה-blurb אינו תואם את הגוף), ועבר לאסף ב-q2. נשאר פתוח גם fidelity-02, שהוא minor (provenance), ועבר לאסף ב-q1. לפי המחוון, ממצא major פתוח משאיר את הציון על 3. השער עובר כי אין ממצא critical.",
+    "coverage": "נשארו רק הערות סגנון (coverage-01 ו-02).",
+    "structure": "שתי החזרות (structure-01 ו-02) תוקנו. נשארו רק הערות סגנון (03 עד 05).",
+    "language": "כל ממצאי ה-minor הנכונים תוקנו. שני ממצאי minor נדחו, ובדקתי שהדחייה נכונה: 'לצדוק' תקני, ו'מיל' משקף את ההגייה של Meehl. השאר הערות סגנון.",
+    "audio": "audio-01 (major) תוקן. audio-02 הוא minor שהסוקר עצמו קבע שלא דורש תיקון. ה-lint נקי."
+  },
+  "summary": "כל עשרים ושניים השינויים תואמים הכרעות, וכל תיקוני התוכן אומתו מול עותק הספר, כולל החלק השני של המשפט על הדירקטוריון והקשר דוגמת הנקניק. ה-front matter ומספר הציטוטים, שמונה, לא השתנו, וה-lint נקי. הנאמנות נשארת על 3 רק בגלל ה-blurb, שממתין להחלטת אסף ב-q2."
+}

@@ -1,0 +1,65 @@
+{
+  "book": "common-stocks-and-uncommon-profits",
+  "reviewer": "facts",
+  "round": "rewrite-review",
+  "run": "batch-03",
+  "primary_source": "book-copy (Wiley Investment Classics, 2003; outside the repo, not linked)",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "Checked about 190 claims in all 46 paragraphs against the book copy: years, numbers, names, roles, the fifteen points, the ten don'ts, the stories (Motorola, Corning, American Cyanamid, Food Machinery, Texas Instruments, Ampex, Rohm & Haas, 1929, the classmates, the eighths) and the 8 translated quotes. 186 verified, 4 contradict the book (1 major, 3 minor), 0 unverifiable. The major one, in paragraph 24, is point 15: the summary says a company can still be interesting if it fails on almost every other point. The book says it can fail on almost any one other point if it scores high on all the rest. All 8 quotes match the book in meaning and speaker. No web searches were needed; every claim was checked in the copy.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 24, "quote": "חברה עדיין יכולה לעניין אם היא נכשלת כמעט בכל נקודה אחרת." },
+      "problem": "Wrong meaning. Fisher says a company may still be interesting if it falls down on almost any ONE of the other points, while scoring unusually high on all the rest. The Hebrew reads as 'fails on almost every other point'. That also contradicts paragraph 9, where the summary correctly says a company that fails on many points does not qualify.",
+      "evidence": { "url": "book-copy", "excerpt": "ch. 3, point 15, p. 78: \"may still be considered interesting if it falls down in regard to almost any other one of the fifteen points ... but rates an unusually high score in regard to all the rest\"" },
+      "proposal": { "old": "חברה עדיין יכולה לעניין אם היא נכשלת כמעט בכל נקודה אחרת.", "new": "חברה עדיין יכולה לעניין אם היא נכשלת בנקודה אחרת אחת, כמעט כל נקודה שהיא, ובלבד שבכל השאר היא מצטיינת." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "גם מעבדה טובה מחטיאה ברוב הניסיונות" },
+      "problem": "Overstated. The book makes the baseball comparison (a top hitter gets a hit about one time in three) and says a sizable number of research projects are bound to produce nothing profitable. It does not say a good lab misses on most of its attempts.",
+      "evidence": { "url": "book-copy", "excerpt": "ch. 1, pp. 37-38: \"so a sizable number of research projects, governed merely by the law of averages, are bound to produce nothing profitable at all\"" },
+      "proposal": { "old": "גם מעבדה טובה מחטיאה ברוב הניסיונות", "new": "גם מעבדה טובה תחטיא בחלק ניכר מהפרויקטים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "פישר כותב בפתח עשור שעשוי לראות קפיצה ברמת החיים גדולה מזו של חמשת אלפים השנים שקדמו לו." },
+      "problem": "Fisher gives the leap in living standards to a half century, not a decade. He writes at the start of that half century's second decade.",
+      "evidence": { "url": "book-copy", "excerpt": "ch. 11, p. 172: \"We are starting the second decade of a half century that may well see the standard of living of the human race advance more\"" },
+      "proposal": { "old": "פישר כותב בפתח עשור שעשוי לראות קפיצה ברמת החיים גדולה מזו של חמשת אלפים השנים שקדמו לו.", "new": "פישר כותב בפתח העשור השני של חצי מאה שעשויה לראות קפיצה ברמת החיים גדולה מזו של חמשת אלפים השנים שקדמו לה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "ורק יעילות רבה מרחיקה אותם" },
+      "problem": "Simplified too far. In Conservative Investors Sleep Well Fisher names two ways to protect the 'honey jar': monopoly, which is usually illegal and not suited to the safest investing, and operating much more efficiently than competitors. 'Only efficiency' leaves out what he actually said.",
+      "evidence": { "url": "book-copy", "excerpt": "Part Two, ch. 3, p. 200: \"there are but two ways a company can protect the contents of its honey jar ... One is by monopoly, which is usually illegal\"" },
+      "proposal": { "old": "ורק יעילות רבה מרחיקה אותם", "new": "והדרך הבטוחה להרחיק אותם, לדבריו, היא לפעול ביעילות רבה בהרבה מהמתחרים" },
+      "confidence": 0.7
+    }
+  ],
+  "verified_highlights": [
+    "Born 8 September 1907 (Ken, introduction); Stanford one year; bank from May 1928; head of the statistical department after 20 months; Fisher & Co. on 1 March 1931; 3.5 years of desk jobs in the Army Air Force; over 11 years with no more than a dozen clients; preface dated September 1957",
+    "Ch. 1: $10,000 grew to $250,000 or more over 25-50 years; $7.3bn in R&D, almost double in four years (spring 1957 survey); 7-11 years from a research project to profit; 1932 policy change; First National City Bank, 1946-1956, 16 nations, US money lost 29% while bonds paid 2.19%",
+    "Ch. 2: five companies, nine times out of ten; Ken says the chapter is three pages and among the most important",
+    "Ch. 3: 90% of wired homes have TV; Alcoa and Du Pont; Motorola's two-way radio and semiconductors; Corning in 1947, about 20 rising to the equivalent of 250 ten years later; two-to-one return per research dollar; TI up nearly 500% in four years after its 1953 NYSE listing; IBM salesmen spend a third of their time training; aluminum in fall 1956; Motorola in Chicago, TI in Dallas; management depth needed at $15-40m in sales",
+    "Ch. 4-6: Dow, Du Pont and IBM up about fivefold 1946-1956; Ampex up over sevenfold in four years; summer 1929, 25 years later; alchemy; about one year in ten; pilot plant at 10 mph vs 100 mph; American Cyanamid 1954, Fortier in Louisiana, sold at about 110% profit; Food Machinery 25 1/4 to 51 (+102%); 1928-1929; 20% loss vs 5% profit; 12% vs 20% growth; not one time in ten; 35x vs 25x earnings, may quadruple; classmates: 10x first-year pay for a quarter of earnings, three classmates, 600%",
+    "Ch. 7-9: over 80% left to reinvest after tax and commission; Rohm & Haas 1949, more than tenfold; two or three years of operations and one year of operating profit; XYZ company at twice the Dow Jones P/E for 30 years, earnings doubling in five; 100 shares at 35 1/2 vs 35, $50 saved, at least $46,500 missed; 5 rifles as good as 50; 20% / 40% / 8-10% / 5%; one exception in the 20th century; at least ten crises in 22 years; 'war is always bearish on money'; TI summer 1956 at 20x earnings, then more than 1000% in under 3.5 years; 32 vs 20; 1948 Dow conversation; Columbus",
+    "Ch. 10-11: added after the first edition in answer to readers' letters; leads: one-fifth of investigations and one-sixth of purchases from executives and scientists, almost four-fifths of investigations from investment men; 50% rule; 1 in 2-2.5, 1 in 40-50, 1 in 250; $10,000 to $40,000-150,000; 'nervous system' quote; Shakespeare",
+    "Part Two (1975, Ken: sixteen years later): average stock down 70% from 1968 peak to mid-1974; conservative vs conventional; four dimensions; honey jar; Ken: Motorola up thirtyfold in 25 years, his father's largest personal holding",
+    "Part Three (1980): three 'cheap' stocks in 1929, a tiny fraction left by 1932; Food Machinery 1932-1934; zig/zag quote; three-year rule; California Packing trades; competence limits; efficient market; eight points, over twenty stocks a 'sign of financial incompetence', ten or twelve better"
+  ],
+  "unchecked_claims": 0,
+  "web_queries_used": 0
+}

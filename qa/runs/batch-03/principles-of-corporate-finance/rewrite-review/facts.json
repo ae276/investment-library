@@ -1,0 +1,89 @@
+{
+  "book": "principles-of-corporate-finance",
+  "reviewer": "facts",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-250 טענות בגוף המוקרא (40 פסקאות): כ-244 אומתו, 4 הן אי-דיוקים קלים או ייחוס לא מדויק (minor), 0 לא ניתנות לאימות, ועוד 2 ממצאי minor מחוץ לטקסט המוקרא (ה-blurb ופרק המקורות). פסקאות 1-36 נבדקו מול עותק המהדורה השביעית, שורה מול שורה: כל הדוגמאות המספריות (מחסן ובניין המשרדים, פלדג'לינג, פרויקטים A/B/C ו-E/F, 15/10/4.5, איבוטסון, אוטובאי, פוליזון, ההלוואה המסובסדת, הנאסדק, מארווין, מקבת, סירקולר פייל, סנגריה, בליצן, משחק הבוטסטרפ, המיזוג 200/50/25/65, אר ג'יי אר נביסקו) והחישובים תואמים לספר, וגם שמונת הציטוטים. פסקאות 37-39 אומתו מול הודעת LBS (1.6.2022), הריאיון ב-Poets&Quants (8.5.2025) ועמוד המוצר וההקדמה של מקגרו היל. ההבחנה בין המהדורות נכונה במהותה: בגוף הספר אין שום חומר מהמהדורות המאוחרות, והטענות על המהדורה ה-15 מיוחסות למקורותיהן. נשארת רק אי-בהירות אחת: מה ש-LBS מתארת נוגע למהדורה ה-14 (facts-05). אין ממצא critical ואין major. שתי הערות שאינן ממצאים: (1) עמוד המוצר של מקגרו היל כותב 'Every chapter has been revised—some extensively', ואילו ההקדמה ב-PDF כותבת 'Every chapter has been rewritten, some significantly so'. הסיכום ('כל פרק נכתב מחדש') נשען על ההקדמה ולכן הוא תקין. (2) Poets&Quants כותב שהספר יצא לראשונה ב-1980, ואילו ב-front matter כתוב year: 1981. השנה הזאת לא מוקראת ולא נבדקה מעבר לכך. בסבב נעשו 0 חיפושים ו-5 שליפות של דפים. לא נשארו טענות לא בדוקות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "ובהן ההצלחה החריגה של ארצות הברית במאה העשרים." },
+      "problem": "הסיבה השנייה בספר היא רק אפשרות: ייתכן שארצות הברית הייתה בת מזל. אבל הספר עצמו מביא מיד את מחקר דימסון, מארש וסטונטון על 1900 עד 2000, ולפיו הפרמיה האמריקאית הייתה ממוצעת בדיוק ואין ראיה למזל חריג. בניסוח הנוכחי 'ההצלחה החריגה' מוצגת כעובדה שהמחברים מקבלים, וזה הפוך ממסקנתם. גם 'במאה העשרים' לא מדויק: הטיעון בספר מדבר על התקופה מאז 1926.",
+      "evidence": { "url": "book-copy", "location": "ch7, lines 9592-9597, 9664-9666", "excerpt": "There is no evidence here that U.S. investors have been particularly fortunate; the USA was exactly average in terms of the risk premium." },
+      "proposal": { "old": "ובהן ההצלחה החריגה של ארצות הברית במאה העשרים.", "new": "ובהן החשש שארצות הברית הייתה בת מזל. אבל לפי נתונים על חמש עשרה מדינות שהם מביאים, הפרמיה האמריקאית הייתה ממוצעת בדיוק." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ומבקריה טענו שאין טעם להמשיך פרויקט שלא יחזיר את המיליארד" },
+      "problem": "לפי הספר, המבקרים טענו שלפרויקט אין סיכוי לתשואה מספקת על המיליארד, ולא שהוא לא יחזיר את המיליארד. ההבדל קטן, אבל בפרק עשר מראה הספר שהטעות של לוקהיד הייתה בדיוק ההתעלמות מעלות ההון על המיליארד.",
+      "evidence": { "url": "book-copy", "location": "ch6, lines 7433-7435", "excerpt": "it would be equally foolish to continue with a project that offered no prospect of a satisfactory return on that $1 billion" },
+      "proposal": { "old": "ומבקריה טענו שאין טעם להמשיך פרויקט שלא יחזיר את המיליארד", "new": "ומבקריה טענו שאין טעם להמשיך פרויקט שלא צפויה לו תשואה מספקת על המיליארד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "מחסום אמיתי מול שוק ההון שמערער את יסודות השיטה" },
+      "problem": "בספר זה תנאי: מגבלה קשה תמיד משקפת פגם בשוק, אבל יסודות שיטת הערך הנוכחי הנקי קורסים רק אם המחסום גם מונע מבעלי המניות גישה חופשית לשוק הון תקין. הספר מוסיף שמגבלה קשה נדירה בחברות אמריקאיות. הסיכום הופך את התנאי לקביעה כללית.",
+      "evidence": { "url": "book-copy", "location": "ch5 summary, lines 6759-6762", "excerpt": "If that barrier also implies that the firm's shareholders lack free access to a well-functioning capital market, the very foundations of net present value crumble." },
+      "proposal": { "old": "מחסום אמיתי מול שוק ההון שמערער את יסודות השיטה", "new": "מחסום אמיתי מול שוק ההון שעלול לערער את יסודות השיטה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "לדבריו, הוא שילב את הקיימות לאורך הספר כולו, ולא בפרק אחד בלבד." },
+      "problem": "ייחוס. המשפט על שילוב הקיימות לאורך הספר, ולא בפרק אחד, הוא תיאור של הכותבת ב-Poets&Quants ולא ציטוט של אדמנס. שאר הטענות בפסקה הן אכן דבריו בציטוט ישיר: ליצור ערך לבעלי העניין, קיימות כהשקעה ארוכת טווח, ושיקולי סביבה, חברה וממשל הם פשוט השקעה. התוכן נכון, רק הייחוס לא.",
+      "evidence": { "url": "https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/", "excerpt": "integrates ESG, sustainability, and responsible business concepts throughout, rather than throwing them into a single chapter" },
+      "proposal": { "old": "לדבריו, הוא שילב את הקיימות לאורך הספר כולו, ולא בפרק אחד בלבד.", "new": "לפי הכתבה, המהדורה משלבת את הקיימות לאורך הספר כולו, ולא בפרק אחד בלבד." },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "הפסקאות הבאות מתארות את המהדורה החמש עשרה משנת אלפיים עשרים וחמש, לפי מקורות שמתארים אותה, ולא לפי קריאה בה." },
+      "problem": "ההבחנה בין המהדורות: לפי המשפט הפותח, הפסקאות הבאות מתארות את המהדורה ה-15. אבל כל מה ש-LBS מתארת בהמשך הפסקה נוגע למהדורה ה-14 (2022): העדכון המקיף ביותר מזה עשור, הפרק החדש על עסק אחראי, העיקרון שנוסח מחדש ופרקי הממשל והשוק היעיל. בגוף הפסקה הייחוס נכון ('אותה' מתייחס למהדורה ה-14), אבל המשפט הפותח, וגם המשפט המקביל בפסקה 1 ('פסקאות נפרדות על המהדורה החמש עשרה'), עלולים לגרום למאזין לייחס את השינויים האלה למהדורת 2025.",
+      "evidence": { "url": "https://london.edu/news/edmans-joins-principles-of-corporate-finance-2046", "excerpt": "co-author of the 14th edition ... The release marks the most substantial revision the book has undergone in more than a decade." },
+      "proposal": { "old": "הפסקאות הבאות מתארות את המהדורה החמש עשרה משנת אלפיים עשרים וחמש, לפי מקורות שמתארים אותה, ולא לפי קריאה בה.", "new": "הפסקאות הבאות מתארות את השינויים במהדורה הארבע עשרה ובמהדורה החמש עשרה, משנת אלפיים עשרים וחמש, לפי מקורות שמתארים אותן, ולא לפי קריאה בהן." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "section": "מקורות והיקף הסקירה (לא מוקרא)", "quote": "ארבע הפסקאות שאחרי הפרק האחרון" },
+      "problem": "המהדורה ה-15 מתוארת בשלוש פסקאות, 37 עד 39. פסקה 40 היא הסיכום הכללי, והיא מתחילה במהדורה השביעית. כך נכתב גם במפת הכתיבה מחדש, וגם בפסקה 1 ('פסקאות נפרדות') ובפסקה 37 ('הפסקאות הבאות').",
+      "evidence": { "url": "qa/runs/batch-03/principles-of-corporate-finance/rewrite-map.json", "excerpt": "\"fifteenth_edition_secondary\": \"paragraphs 37-39, separate and attributed\"" },
+      "proposal": { "old": "ארבע הפסקאות שאחרי הפרק האחרון", "new": "שלוש הפסקאות שאחרי הפרק האחרון" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "section": "front matter: blurb (לא מוקרא, אבל מוצג בכרטיס ובריחוף)", "quote": "סקירה מקורית הכוללת את עדכון 2025: ערך נוכחי נקי, מחיר הון, מינוף, חלוקת מזומן ואופציות ריאליות, עם דוגמאות עצמאיות ודיון במגבלות המודלים." },
+      "problem": "ה-blurb נשאר מהנוסח הקודם וכבר לא נכון לגבי הסיכום הנוכחי. הוא מציג סקירה שמבוססת על עדכון 2025 עם 'דוגמאות עצמאיות', אבל הגוף נכתב מהמהדורה השביעית (2003), וכל הדוגמאות העצמאיות הוחלפו בדוגמאות של הספר. גם רשימת המחברים בפתיחת ה-blurb ('ברילי, מאיירס, אלן ואדמנס') ושדה author ('Brealey, Myers & Allen') לא מתאימים למהדורה שסוכמה, שעליה חתומים שניים בלבד. אסף צריך להחליט מה מוצג בשדות האלה, ולכן ההצעה מתקנת רק את המשפט השני.",
+      "evidence": { "url": "qa/runs/batch-03/principles-of-corporate-finance/rewrite-map.json", "excerpt": "all independent examples removed and replaced with the book's" },
+      "proposal": { "old": "סקירה מקורית הכוללת את עדכון 2025: ערך נוכחי נקי, מחיר הון, מינוף, חלוקת מזומן ואופציות ריאליות, עם דוגמאות עצמאיות ודיון במגבלות המודלים.", "new": "הסיכום עובר על המהדורה השביעית (2003) עם הדוגמאות של הספר עצמו, ומסתיים במה שהשתנה במהדורת 2025 לפי מקורות שמתארים אותה." },
+      "confidence": 0.8
+    }
+  ],
+  "checked_against": {
+    "book_copy": "/home/claude/book-copies/brealey-7e.txt (Seventh Edition, McGraw-Hill/Irwin 2003; not linked, excerpts under 25 words)",
+    "secondary": [
+      "https://london.edu/news/edmans-joins-principles-of-corporate-finance-2046",
+      "https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/",
+      "https://www.mheducation.com/highered/product/Principles-of-Corporate-Finance-Brealey",
+      "https://info.mheducation.com/rs/128-SJW-347/images/brealey-principles-of-corporate-finance-evergreen-2025.pdf?version=1"
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "book": "the-most-important-thing",
+  "run": "batch-03",
+  "round": 1,
+  "stage": "rewrite-review",
+  "primary_source": "book-copy (The Most Important Thing Illuminated, Columbia University Press, 2013)",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 5, "language": 4, "audio": 5 },
+  "weighted_average": 4.5,
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "יש 63 ממצאים ו-54 הכרעות, וכל ממצא מכוסה בהכרעה. ה-diff כולל 61 פסקאות לפני ואחרי. כל שינוי בטקסט נמצא בהכרעה, ואין שינוי בלי הכרעה. כל הכרעות ה-accept וה-modify הוחלו: בכל אחת ה-old היה ב-before.md, וה-new נמצא בקובץ הנוכחי.",
+    "front_matter": "לא השתנה. ה-blurb ו-provenance: unverified נשארו, כפי שקבעו הכרעות ה-escalate.",
+    "lint": "node scripts/qa-lint.mjs the-most-important-thing --json מחזיר [], בדיוק כמו lint.json.",
+    "quotes": "יש 8 ציטוטים מסומנים 'בלשונו', כמו לפני העורך. אין ציטוט חדש.",
+    "word_count": "6,124 מילים לפני העורך, 6,211 אחרי (ספירה מכנית של הטקסט המוקרא). זה בתוך הטווח.",
+    "open_questions": "q1 עד q5 עדיין פתוחות. לא נפתחה שאלה חדשה. ההכרעות fidelity-01, coverage-01 ו-fidelity-06 הופנו ל-q2 ול-q4, ו-fidelity-04 הופנתה ל-q1."
+  },
+  "special_checks": {
+    "adage_vs_rule": {
+      "result": "ok",
+      "evidence": [
+        { "url": "book-copy", "page": "פרק 21, שורה 10673", "excerpt": "my number one investment adage" },
+        { "url": "book-copy", "page": "פרק 21, שורה 10702", "excerpt": "my second key adage" },
+        { "url": "book-copy", "page": "פרק 21, שורה 10776", "excerpt": "My third favorite adage" },
+        { "url": "book-copy", "page": "פרק 8, שורות 4352-4354", "excerpt": "Rule number one: most things will prove to be cyclical." }
+      ],
+      "note": "'הכלל הראשון' נשאר רק בכללי המחזורים (פסקה 23). שאר המופעים של 'כלל' אינם במובן הזה: 'אין כלל שעובד תמיד', 'הכלל העתיק לקנות בזול', 'בדרך כלל' ו'כללית'. בפרק 9 הפתגם נקרא בספר old adage. לכן מתאים שבפסקה 26 כתוב 'יכנה בהמשך'."
+    },
+    "about_right": {
+      "result": "ok",
+      "evidence": { "url": "book-copy", "page": "פרק 21, שורות 10829-10830", "excerpt": "get things \"about right\" most of the time" },
+      "note": "'צודקים בקירוב' נאמן למקור ואין בו דו-משמעות בהקראה. 'פחות או יותר' היה טבעי מעט יותר באוזן, אבל זו הערת סגנון בלבד."
+    },
+    "davis_philip_morris": {
+      "result": "ok",
+      "evidence": { "url": "book-copy", "page": "פרק 3, הערת דייוויס, שורות 1618-1621", "excerpt": "took decades to get out of the hole and succeeded only because of the tremendous outperformance of Philip Morris" }
+    },
+    "offense_defense_45_46": {
+      "result": "ok",
+      "evidence": [
+        { "url": "book-copy", "page": "פרק 17, שורות 8918-8920", "excerpt": "has to balance offense and defense. The key is that word balance." },
+        { "url": "book-copy", "page": "פרק 17, שורות 8935-8936", "excerpt": "Oaktree's activities are based on defense. (But not to the exclusion of offense." },
+        { "url": "book-copy", "page": "פרק 17, שורות 9123-9124", "excerpt": "For me, defense is the way to go." }
+      ],
+      "note": "המשפט 'For me, defense is the way to go' שייך לטקסט הראשי ולא להערת מבאר. בספר הוא בא אחרי המוטו (שורה 9019) ולפני Invest scared! (שורה 9140), ובסיכום הוא מופיע באותו סדר."
+    },
+    "swensen_31": {
+      "result": "ok",
+      "evidence": { "url": "book-copy", "page": "פרק 11, עמ' 116", "excerpt": "These actions are lonely and, as Swensen says, uncomfortable." },
+      "note": "'נגד הזרם' ו'בודדות' מיוחסים כעת למארקס, ו'לא נוחות' לסוונסן, כמו בספר."
+    },
+    "newberg_16": {
+      "result": "ok",
+      "evidence": { "url": "book-copy", "page": "פרק 5, שורות 2921-2922", "excerpt": "Bruce has put it admirably into words" }
+    },
+    "ending": {
+      "result": "ok",
+      "note": "'הספר נחתם' שונה ל'הפרק נחתם', ולכן פסקה 54 נשמעת כסוף פרק 21. פסקה 55 נפתחת ב'לפני הסיכום, עוד מילה על המהדורה המוארת', ונשמעת כהערת אגב. פסקה 56, 'ולסיכום', היא הסיום היחיד. רשימת הלבנים הוחלפה בהד לדימוי מהמבוא."
+    },
+    "niqqud_and_replacements": {
+      "result": "ok",
+      "note": "הניקוד נכון ומוגבל למילה בודדת בכל מקום: שֵׂכֶל, בְּנוֹ, חֲזָקָה, מְצִיאוֹת (שלוש פעמים, במובן של bargains), קוֹטְל ורֵמוֹ. 'הזדמנויות קנייה' בפסקה 53 קרוב עוד יותר למקור (Outstanding buying opportunities exist primarily because perception understates reality, שורות 10593-10594), ו'מהמציאות' שבהמשך המשפט נשאר חד-משמעי. 'אמרו אז' שומר על המשמעות של המשפט המקורי ופותר את הקריאה 'סוֹפֵר'."
+    }
+  },
+  "other_content_changes_verified": [
+    { "finding": "language-37", "evidence": { "url": "book-copy", "page": "פרק 18", "excerpt": "take greater advantage of the rebound ... This is the greatest error in investing" } },
+    { "finding": "language-26", "evidence": { "url": "book-copy", "page": "פרק 5, שורות 2950-2955", "excerpt": "In the years leading up to the crisis, financial engineers" }, "note": "בספר: the recent credit crisis, כשל משכנתאות. זה המשבר של 2007 ו-2008." },
+    { "finding": "structure-03", "evidence": { "url": "book-copy", "page": "פרק 4, שורה 1889", "excerpt": "Remember the Nifty Fifty investing I described in the last chapter?" } },
+    { "finding": "audio-05", "evidence": { "url": "book-copy", "page": "פרק 15, The Poor Man's Guide", "excerpt": "most of your checkmarks are in the left-hand column" }, "note": "הטור השמאלי הוא הצד הלוהט." },
+    { "finding": "language-10", "evidence": { "url": "book-copy", "page": "פרק 18, שורה 9343", "excerpt": "do well in a rerun of 2008" } },
+    { "finding": "language-02", "evidence": { "url": "book-copy", "page": "פרק 8", "excerpt": "only to the most qualified of borrowers" } },
+    { "finding": "language-17, language-18, language-21, language-29, coverage-02", "note": "אומתו מול העותק: decades of consistency, record as forecasters, losing investments, rebuttable presumption, ו-20 Reasonable Expectations בתוכן העניינים." }
+  ],
+  "score_basis": {
+    "accuracy": "facts-01 עד facts-04 תוקנו ואומתו. לא נשאר ממצא פתוח.",
+    "fidelity": "fidelity-02, -03 ו-05 תוקנו. נשארו פתוחים fidelity-01 ו-fidelity-04 (minor, הועברו לאסף, ב-blurb וב-provenance), ו-fidelity-06 (style).",
+    "coverage": "coverage-02 תוקן. coverage-01 (minor, ב-blurb) הועבר לאסף ונשאר פתוח.",
+    "structure": "structure-01 עד 06 תוקנו. structure-07 ו-08 נדחו, ושניהם style.",
+    "language": "language-01 (major) תוקן, וכך גם כל ממצאי ה-minor. language-27 (minor) נדחה, וזה מוריד לציון 4.",
+    "audio": "audio-01 ו-02 (major) תוקנו, וכך גם audio-03 עד 06. ה-lint נקי."
+  },
+  "notes": [
+    "לשלב המילון: הניקוד רֵמוֹ (Simon Ramo) יישמע 'רֶמו', ולא 'רֵיימוֹ' כפי שהציע audio-04. ההכרעה סבירה ותואמת את המועמד 'סיימון רמו'. את ההגייה יש לקבוע כשמאשרים את המועמדים במילון.",
+    "סגנון, לא חוסם: בפסקה 45 המשפט 'גם אוקטרי מבוססת על הגנה' בא אחרי 'אוקטרי בוחרת בהגנה' באותה פסקה. 'אוקטרי אמנם מבוססת על הגנה, אבל...' היה נשמע חלק יותר. בפסקה 49 'לדבריו' מופיע פעמיים ברצף קצר."
+  ],
+  "summary": "כל 54 ההכרעות הוחלו, ואין שינוי בלי הכרעה. כל שינוי תוכן אומת מול עותק המהדורה המוארת: הפתגמים (adage) מול כללי המחזורים, about right, only because אצל דייוויס, האיזון בין התקפה להגנה ו-For me, defense is the way to go, סוונסן וניוברג. ה-front matter לא השתנה, ה-lint נקי, ויש 8 ציטוטים. הבדיקה עברה. q1 עד q5 נשארות פתוחות אצל אסף."
+}

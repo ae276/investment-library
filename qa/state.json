@@ -346,9 +346,18 @@
       "state": "pending"
     },
     "common-stocks-and-uncommon-profits": {
-      "state": "in-review",
-      "date": "2026-12-13",
-      "run": "batch-03"
+      "state": "needs-decision",
+      "date": "2026-12-15",
+      "run": "batch-03",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.4
     },
     "competition-demystified": {
       "state": "pending"
@@ -818,9 +827,18 @@
       "state": "pending"
     },
     "one-up-on-wall-street": {
-      "state": "in-review",
-      "date": "2026-12-13",
-      "run": "batch-03"
+      "state": "needs-decision",
+      "date": "2026-12-15",
+      "run": "batch-03",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.6
     },
     "only-the-paranoid-survive": {
       "state": "pending"
@@ -875,14 +893,14 @@
       "date": "2026-12-15",
       "run": "batch-03",
       "scores": {
-        "accuracy": 3,
-        "fidelity": 5,
+        "accuracy": 4,
+        "fidelity": 3,
         "coverage": 4,
-        "structure": 4,
+        "structure": 3,
         "language": 4,
-        "audio": 5
+        "audio": 4
       },
-      "weighted": 4
+      "weighted": 3.7
     },
     "private-equity-at-work": {
       "state": "pending"
@@ -1277,9 +1295,18 @@
       "state": "pending"
     },
     "the-most-important-thing": {
-      "state": "in-review",
-      "date": "2026-12-13",
-      "run": "batch-03"
+      "state": "needs-decision",
+      "date": "2026-12-15",
+      "run": "batch-03",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.5
     },
     "the-myth-of-capitalism": {
       "state": "pending"
@@ -1393,9 +1420,18 @@
       "state": "pending"
     },
     "thinking-fast-and-slow": {
-      "state": "in-review",
-      "date": "2026-12-13",
-      "run": "batch-03"
+      "state": "needs-decision",
+      "date": "2026-12-15",
+      "run": "batch-03",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 3,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.6
     },
     "thinking-in-bets": {
       "state": "pending"

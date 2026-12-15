@@ -1,0 +1,51 @@
+{
+  "book": "the-most-important-thing",
+  "reviewer": "facts",
+  "run": "batch-03",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-220 טענות עובדתיות בגוף הסיכום (56 פסקאות) מול העותק המלא של המהדורה המוארת (Columbia University Press, 2013), שנקרא כולו: הקדמה, מבוא, 21 הפרקים ודף התורמים. כ-216 אומתו, 4 סותרות את הספר (כולן minor), ואין טענות שלא ניתנות לאימות. לא נדרשו חיפושי רשת (0 מתוך 40). הנקודות שהמתזמר ביקש לבדוק אומתו כולן: שני כללי המחזורים (נובמבר 2001, עמ' 81), טבלת שתיים על שתיים (Dare to Be Great, ספטמבר 2006, פרק 1) וטבלת המיומנות (פרק 19), טד ויליאמס כדוגמה של באפט (הדוח השנתי של ברקשייר לשנת 1997, שבעים ושבעה תאים, פורבס מ-1 בנובמבר 1974, עמ' 133), החשבון של גרינבלט (ארבעים אחוז הפסד מחייבים שישים ושבעה אחוז רווח, עמ' 80, והחשבון נכון) וייחוס הערות המבארים (קלארמן, דייוויס וג'ונסון לבעליהן, וארבעת הנושאים של מארקס). הממצאים: שלוש פעמים הסיכום קורא 'כלל' לפתגמים שמארקס מכנה adage. זה מתנגש עם 'הכלל הראשון' של המחזורים בפסקה עשרים ושלוש. בנוסף, ההערה של דייוויס על פיליפ מוריס מרוככת. גם חשבונות אחרים נבדקו ונמצאו נכונים: מטבעות באפט (225 מיליון חלקי 2 בחזקת 20 הם בערך 215), בטא 1.2 (תשואה של שמונה עשר), סוחרי היום (שלושה דולר מול שלושים) ו-100/90/70.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "מכאן הפתגם שמארקס מכנה בהמשך הכלל הראשון שלו" },
+      "problem": "בפרק האחרון מארקס מכנה את הפתגם על החכם והשוטה my number one investment adage, כלומר פתגם ולא כלל. בספר 'Rule number one' הוא הכלל הראשון של המחזורים, שרוב הדברים מחזוריים (עמ' 81), והסיכום מביא אותו בפסקה עשרים ושלוש. מאזין ששומע 'הכלל הראשון שלו' עלול לבלבל בין השניים.",
+      "evidence": { "url": "book-copy", "page": "218, chapter 21", "excerpt": "That’s the reasoning behind my number one investment adage: “What the wise man does in the beginning, the fool does in the end.”" },
+      "proposal": { "old": "מכאן הפתגם שמארקס מכנה בהמשך הכלל הראשון שלו", "new": "מכאן הפתגם שמארקס מכנה בהמשך פתגם ההשקעות מספר אחת שלו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "כאן מארקס מכנה את שני הפתגמים שהובאו קודם הכלל הראשון והשני שלו" },
+      "problem": "בספר שני הפתגמים נקראים my number one investment adage ו-my second key adage, כלומר פתגמים ולא כללים. 'הכלל הראשון והשני' הם בספר ובסיכום (פסקה עשרים ושלוש) שני כללי המחזורים. זה אותו עניין כמו facts-01.",
+      "evidence": { "url": "book-copy", "page": "218, chapter 21", "excerpt": "Thus the importance of my second key adage: “Being too far ahead of your time is indistinguishable from being wrong.”" },
+      "proposal": { "old": "כאן מארקס מכנה את שני הפתגמים שהובאו קודם הכלל הראשון והשני שלו", "new": "כאן מארקס מכנה את שני הפתגמים שהובאו קודם פתגם מספר אחת ופתגם מספר שתיים שלו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "את הכלל השלישי שלו מארקס מנסח כאזהרה" },
+      "problem": "בספר זה my third favorite adage, הפתגם השלישי האהוב עליו, ולא כלל. זה אותו עניין כמו facts-01 ו-facts-02.",
+      "evidence": { "url": "book-copy", "page": "220, chapter 21", "excerpt": "My third favorite adage is “Never forget the six-foot-tall man who drowned crossing the stream that was five feet deep on average.”" },
+      "proposal": { "old": "את הכלל השלישי שלו מארקס מנסח כאזהרה", "new": "את הפתגם השלישי האהוב עליו מארקס מנסח כאזהרה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "ניצח בסוף את השוק, בעיקר בזכות פיליפ מוריס" },
+      "problem": "דייוויס כותב שהתיק הצליח רק בזכות הביצועים החריגים של פיליפ מוריס (only because), ולא 'בעיקר' בזכותה. הניסוח מרכך את הערתו ומייחס לו טענה חלשה ממה שכתב.",
+      "evidence": { "url": "book-copy", "page": "24, chapter 3 (Davis annotation)", "excerpt": "eventually beat the market, but it took decades to get out of the hole and succeeded only because of the tremendous outperformance of Philip Morris." },
+      "proposal": { "old": "בעיקר בזכות פיליפ מוריס", "new": "רק בזכות הביצועים החריגים של פיליפ מוריס" },
+      "confidence": 0.8
+    }
+  ]
+}

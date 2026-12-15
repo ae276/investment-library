@@ -1,0 +1,26 @@
+{
+  "book": "one-up-on-wall-street",
+  "round": 1,
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "ה-diff בין rewrite-review/before.md לקובץ הנוכחי נוגע ב-27 פסקאות (26 מוקראות ופרק המקורות). כל 37 ההחלפות של 31 הכרעות accept/modify הוחלו, כל אחת פעם אחת, והמחרוזת הישנה לא נשארה בטקסט, חוץ מארבעה מקרים שבהם היא חלק מהמחרוזת החדשה. ב-diff ברמת המילה אין שינוי שאינו מגובה בהכרעה. ממצאי reject ו-escalate לא נגעו בטקסט. לכל 39 הממצאים של חמשת הסוקרים יש הכרעה.",
+    "book_check": "כל שינוי תוכן נבדק מול העותק בשורות שצוינו בהכרעות ובסביבתן: 320-330 (שלוש הדרכים), 681 (דל פי 889), 841-846 (שלוש הסיבות), 1024-1041 ו-1104-1106 (האונדסטות והנרייטה), 1613-1617 (הפסד קטן ובטוח), 2100-2102 (enterprise), 2287-2288, 2601-2604 (אל טי וי ונוקור), 3147-3149, 3234 (most misunderstood), 3266-3268 (least related to the general market), 3300-3304 (תרי מייל איילנד, nuclear unit), 3728-3738 (המאפיה), 4024-4030 (קג'ון קלינזרס), 4068-4069, 4303/4389/4403 ו-4359-4383 (שלוש אזהרות, הנפקות, שלוש מתוך ארבע), 5484-5521 (פורד: 16.30 מזומן, 16.60 חברות מימון, 5.10 לעסק הרכב), 6638-6648 (מספר המניות, שלוש עד עשר), 8011-8012, תוכן העניינים 96-131 (פרקים 1, 6, 16 פותחים את החלקים). הניסוח החדש תואם לספר בכל המקרים.",
+    "special_language_08": { "result": "ok", "evidence": { "url": "book-copy", "location": "Introduction, lines 1038-1041, 1104-1106", "excerpt": "Houndstooth's wife, Henrietta ... has just returned from the shopping mall where she's discovered ... The Limited" }, "note": "ההצעה של הסוקר ('קרוליין') הייתה הופכת עובדה. 'אשתו של האונדסטות' נכון ומכריע את הכינוי. השם הנרייטה לא נוסף, וזה בסדר: הוא אינו נחוץ." },
+    "special_language_09": { "result": "ok", "evidence": { "url": "book-copy", "location": "Introduction, lines 841-842", "excerpt": "three good reasons to ignore what Peter Lynch is buying: (1) he might be wrong!" }, "note": "'לינץ' עצמו עלול לטעות' נאמן. ההצעה 'המקצוען' הייתה משנה את המשמעות. הערה בלי חומרה: 'גם כשהוא צודק' בא אחרי 'הכסף החכם', אבל זו דו-משמעות שהייתה כבר לפני העריכה, והעריכה צמצמה אותה." },
+    "special_language_17": { "result": "ok", "evidence": { "url": "book-copy", "location": "chapter 2, lines 1614-1616", "excerpt": "the assurance of losing only a small amount on an established company" }, "note": "'הפסד קטן ובטוח בחברה מבוססת' משמר את 'קטן' ואת assurance, ומבטל את רצף ה'על'. 'הפסד בטוח' הוא צירוף מוכר במובן 'ודאי'." },
+    "special_paragraph_50": { "result": "ok", "evidence": { "url": "book-copy", "location": "chapter 20, Part III pointers, lines 8011-8012", "excerpt": "Sometime in the next month, year, or three years, the market will decline sharply." }, "note": "הספר אכן אומר זאת בוודאות. 'שמתישהו ... השוק יירד בחדות' נאמן, ודחיית 'עלול לרדת' (audio-05) נכונה." },
+    "pronunciation": "נוּקוֹר: ההגייה האמריקאית המקובלת היא 'נוּ-קור', כך שהניקוד החלקי מתאים. לה קינטה: שם ספרדי, qu נהגה k, והרשת נהגית 'לה קינטה'. ההצעה 'קווינטה' הייתה שגויה, ודחייתה נכונה. אין לי מקור חיצוני: ניסיון לפתוח דף מקור נחסם (אין חיפוש רשת בסשן). שני השמות לא נמצאים ב-qa/glossary.yml. ההכרעה נשענת על ידיעה כללית בלבד, ולכן מומלץ לאמת אותה בשלב ההקלטה, עם שמיעה של המנוע.",
+    "quotes": "8 ציטוטים מסומנים ב'בלשונו', כמו לפני העריכה (פסקאות 4, 7 פעמיים, 14, 21, 36, 43, 51). לא נוסף ציטוט ישיר.",
+    "front_matter": "לא השתנה: אין hunk בשורות ה-front matter מול before.md, ואין שינוי בשדות מול HEAD.",
+    "lint": "node scripts/qa-lint.mjs one-up-on-wall-street --json: []. נקי, כמו lint.json.",
+    "audio_readiness": "מוכן להקראה. התיקונים פותרים את המכשולים (דל, בכור, מפנה, מוכרים, מתחתן, נוקור). המשפט הארוך ביותר שהשתנה (פסקה 37, כשלושים ואחת מילים) מתחת לשלושים וחמש.",
+    "observations_no_action": "שתי הערות דקות, לא בעיות: (1) פסקה 26, 'שהרחיקה אותם מהמניה': בספר ההרחקה נאמרת ב-Maybe (שורה 3736), אבל היתרון לקונים הראשונים והמחיר הנמוך נאמרים בוודאות (3733-3734), כך שהטענה בכללה נאמנה. (2) פסקה 42, 'צריך להיות' מול In my view it's best: הניסוח מיוחס ללינץ' ('לפי לינץ''), ולכן אין סיכון ייעוץ.",
+    "score_basis": "accuracy 5: שלושת ממצאי facts תוקנו. fidelity 4: fidelity-05 (blurb, minor) הועבר ל-q2 ועדיין פתוח. coverage 5: נשאר רק coverage-01 (style). structure 4: חלק מ-structure-02 נדחה (שש מתוך עשר בפסקאות 2 ו-14), ונשארה חזרה קלה. structure-04 הוא style. language 4: language-14 (minor) נדחה. language-19 הוא style. audio 5: כל ממצאי audio טופלו. החלק שנדחה ב-audio-04 (קווינטה) היה מכניס שגיאה. ממוצע משוקלל 4.6.",
+    "open_questions": "q1 עד q5 (provenance, blurb, שם עברי, author/year, טיפול בסיכון הייעוץ) עדיין לא נענו. אף אחת מהן אינה ממצא critical, ולכן אינן מכשילות שער. עד שאסף יענה, הסטטוס הוא needs-decision, ולא approved-after-fixes."
+  },
+  "summary": "כל 37 ההחלפות תואמות הכרעות. אין שינוי בלי הכרעה, ואין הכרעה שלא הוחלה. כל שינוי תוכן אומת מול העותק, כולל language-08, language-09, language-17 ופסקה 50 (בספר זו ודאות). ה-lint נקי, יש 8 ציטוטים, וה-front matter לא השתנה. השערים עוברים. השאלות q1 עד q5 עדיין פתוחות."
+}

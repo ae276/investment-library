@@ -1,0 +1,270 @@
+{
+  "book": "one-up-on-wall-street",
+  "round": 1,
+  "run": "batch-03",
+  "scope": "rewrite-review",
+  "source": "book-copy (Millennium edition, Fireside / Simon & Schuster 2000), checked line by line for every finding that touches content",
+  "decisions": [
+    {
+      "findings": ["facts-01", "fidelity-01"],
+      "decision": "accept",
+      "reason": "שני סוקרים על אותו מקום. בספר קג'ון קלינזרס מסירה כתמי עובש מרהיטים, מספרים ומווילונות, והביצות של לואיזיאנה הן מקום המטה. הוחל הנוסח של fidelity-01, עם הפסיק.",
+      "evidence": { "url": "book-copy", "location": "chapter 8, The Greatest Company of All, lines 4026-4030", "excerpt": "removing mildew stains from furniture, rare books, and draperies ... Its headquarters are located in the bayous of Louisiana" },
+      "change": { "old": "חברה משעממת להסרת עובש מהביצות של לואיזיאנה", "new": "חברה משעממת מהביצות של לואיזיאנה, שמסירה כתמי עובש מרהיטים ומווילונות" }
+    },
+    {
+      "findings": ["facts-02"],
+      "decision": "accept",
+      "reason": "לינץ' מציג את האונדסטות כ'ידידי' ששמו שונה, ומוסיף שיש קצת האונדסטות בכל אחד. המילה 'בדיוני' היא פרשנות שהספר אינו אומר. 'שהוא מכנה' נאמן לספר בלי להכריע אם הדמות אמיתית.",
+      "evidence": { "url": "book-copy", "location": "Introduction, lines 1024-1025", "excerpt": "Consider my friend Harry Houndstooth—whose name I've changed to protect the unfortunate. Actually there's a little bit of Houndstooth in all of us." },
+      "change": { "old": "מתאר משקיע בדיוני, הארי האונדסטות", "new": "מתאר משקיע שהוא מכנה הארי האונדסטות" }
+    },
+    {
+      "findings": ["facts-03"],
+      "decision": "accept",
+      "reason": "בקטע על מניות הלחישה הספר אומר שבדרך כלל אין להן רווחים. היעדר הכנסות לא נאמר שם.",
+      "evidence": { "url": "book-copy", "location": "chapter 9, Beware the Whisper Stock, lines 4359-4360", "excerpt": "relieved of the burden of checking earnings and so forth because usually there are no earnings" },
+      "change": { "old": "בלי רווחים ולפעמים בלי הכנסות", "new": "בדרך כלל בלי רווחים" }
+    },
+    {
+      "findings": ["fidelity-02"],
+      "decision": "accept",
+      "reason": "המילה השלישית בספר היא enterprise, כלומר יוזמה. discipline מופיעה רק במשפט הבא, כתכונה של המהמר הוותיק על סוסים.",
+      "evidence": { "url": "book-copy", "location": "chapter 3, lines 2100-2102", "excerpt": "but by the skill, dedication, and enterprise of the participant" },
+      "change": { "old": "במיומנות, במסירות ובמשמעת של המשתתף", "new": "במיומנות, במסירות וביוזמה של המשתתף" }
+    },
+    {
+      "findings": ["fidelity-03"],
+      "decision": "modify",
+      "reason": "בספר הקשר למאפיה הוא פנטזיה של משקיעים, שהרחיקה אותם מהמניה ונתנה לקונים הראשונים מחיר נמוך. ההסתייגות נוספה. העלייה פי מאה נשארה צמודה לשם החברה, כדי ש'היא' לא תתפרש כמאפיה. ההסתייגות עברה למשפט נפרד, עם הסיבה שבספר.",
+      "evidence": { "url": "book-copy", "location": "chapter 8, attribute 6, lines 3728-3735", "excerpt": "Everyone who fantasizes that the Mafia runs ... This fantastic assertion was a great advantage to the earliest buyers" },
+      "change": { "old": "כמו ווייסט מנג'מנט, שעלתה בערך פי מאה.", "new": "כמו ווייסט מנג'מנט, שעלתה בערך פי מאה. את הקשר למאפיה לינץ' מתאר כפנטזיה של משקיעים, שהרחיקה אותם מהמניה, ולכן הקונים הראשונים קיבלו אותה בזול." }
+    },
+    {
+      "findings": ["fidelity-04"],
+      "decision": "accept",
+      "reason": "הכלל על כסף לשכר לימוד הוא של לינץ'. 'לדבריו' מונע מהמשפט להישמע כהוראה למאזין, כמו הכלל המקביל בפסקה החמישית.",
+      "evidence": { "url": "book-copy", "location": "chapter 4, lines 2287-2288", "excerpt": "if you're going to have to pay for a child's college education in two or three years, don't put that money into stocks" },
+      "change": { "old": "השאלה השנייה: האם אזדקק לכסף? כסף שיידרש", "new": "השאלה השנייה: האם אזדקק לכסף? לדבריו, כסף שיידרש" }
+    },
+    {
+      "findings": ["fidelity-05"],
+      "decision": "escalate",
+      "question": "q2",
+      "reason": "שינוי ב-blurb שייך לאסף, והוא כבר פתוח בשאלה q2 מסבב הכתיבה מחדש. לא נפתחה שאלה חדשה. הממצא תומך באפשרות ב' או ג' שם: בהקדמת המילניום לינץ' מתקן בעצמו את הקריאה 'ידע יומיומי בלבד' (שורות 387-389). הנוסח שהסוקר הציע יכול לשמש את אסף כאפשרות ג'. ה-blurb לא שונה.",
+      "applied": false
+    },
+    {
+      "findings": ["fidelity-06"],
+      "decision": "modify",
+      "reason": "בספר הדרך הראשונה כוללת חברות שאינן חברות אינטרנט ונהנות מהתנועה בו, ולא רק יצרני ציוד. ההצעה הוסיפה 'כמו חברות משלוחים', ובאמצע רשימה של שלוש דרכים המאזין עלול לשמוע את זה כפריט נוסף. לכן הוחל רק התוכן, בלי הדוגמה.",
+      "evidence": { "url": "book-copy", "location": "Millennium introduction, lines 324-326", "excerpt": "non-Internet companies that indirectly benefit from Internet traffic (package delivery is an obvious example); or ... manufacturers of switches" },
+      "change": { "old": "חברות שמספקות לו את הכלים,", "new": "חברות שנהנות מהתנועה בו או מספקות לו את הכלים," }
+    },
+    {
+      "findings": ["fidelity-07"],
+      "decision": "accept",
+      "reason": "פרק המקורות אמר שיש הערה אחת בלבד של כותב הסיכום, אבל גם התרגום 'גיוון לרעה' (פסקה 24) הוא בחירה של הכותב. התיקון מסיר את הסתירה. הוא נוגע רק בפרק המקורות, שאינו מוקרא.",
+      "evidence": { "url": "book-copy", "location": "chapter 7, line 3329", "excerpt": "is called diversification. I call it diworseification." },
+      "change": { "old": "הערה אחת, על השם המקובל היום ליחס בין המכפיל לצמיחה, היא של כותב הסיכום ומסומנת ככזו.", "new": "הערה אחת, על השם המקובל היום ליחס בין המכפיל לצמיחה, היא של כותב הסיכום ומסומנת ככזו. גם התרגום העברי של המונחים של לינץ', כמו גיוון לרעה ומניית פי עשרה, הוא של כותב הסיכום." }
+    },
+    {
+      "findings": ["structure-01"],
+      "decision": "modify",
+      "reason": "גם הספר מפנה לנתון מהפרק הקודם ('as mentioned in the previous chapter'), ולכן שני המקומות נשארו. בפסקה 37 נוספה הפניה, כדי שהמאזין ישמע שזה אותו מזומן ולא חזרה. ההצעה לקצר את פסקה 35 נדחתה: היא תשמיט את הנתון שהספר מביא בפרק השנים עשר.",
+      "evidence": { "url": "book-copy", "location": "chapter 13, The Cash Position, lines 5485 and 5494-5495", "excerpt": "We just went over Ford's $8.35 billion in cash net of long-term debt ... as mentioned in the previous chapter" },
+      "change": { "old": "הוא הבחין בכשישה עשר דולר של מזומן נטו למניה, ובשווי של", "new": "הוא חזר לאותם כשישה עשר דולר של מזומן נטו למניה, והוסיף להם את השווי של" }
+    },
+    {
+      "findings": ["structure-02"],
+      "decision": "modify",
+      "reason": "הוחל רק החלק שמשפר בבירור: בפסקה 28 גיוון לרעה מוצג עכשיו כמונח שכבר הוסבר. שאר ההצעות נדחו. 'שש מתוך עשר' בפסקה 14 הוא ציטוט מהפרק השלישי, ופסקה 14 אינה כוללת את ההסבר על ההפסד המוגבל שההצעה רצתה להסיר. 'כרטיס הגרלה' וקרן הנאמנות חוזרים גם בספר, בפרקים שונים.",
+      "change": { "old": "בתחומים שאינן מבינות, מה שהוא מכנה גיוון לרעה.", "new": "בתחומים שאינן מבינות, אותו גיוון לרעה שכבר הוזכר." }
+    },
+    {
+      "findings": ["structure-03"],
+      "decision": "accept",
+      "reason": "לפי תוכן העניינים, פרקים 1, 6 ו-16 פותחים את החלקים. המאזין שומע את מספרי הפרקים ברצף, ובלי המספרים האלה נראה שחסר פרק.",
+      "evidence": { "url": "book-copy", "location": "Contents, lines 96-131", "excerpt": "6: Stalking the Tenbagger; 16: Designing a Portfolio" },
+      "changes": [
+        { "old": "החלק הראשון, ההכנה להשקעה, נפתח בסיפור חייו.", "new": "החלק הראשון, ההכנה להשקעה, נפתח בפרק הראשון, בסיפור חייו." },
+        { "old": "החלק השני, בחירת מנצחות, נפתח בציד מניית פי עשרה.", "new": "החלק השני, בחירת מנצחות, נפתח בפרק השישי, ציד מניית פי עשרה." },
+        { "old": "החלק השלישי, המבט לטווח ארוך, נפתח בבניית תיק.", "new": "החלק השלישי, המבט לטווח ארוך, נפתח בפרק השישה עשר, בניית תיק." }
+      ]
+    },
+    {
+      "findings": ["structure-04"],
+      "decision": "reject",
+      "reason": "chapters הוא שדה ב-front matter, ואסור לי לגעת בו. הוא גם דורש זמנים בשניות מתוך הקלטה שעדיין לא קיימת. אפשר לחזור להצעה בשלב ההקלטה, כמו structure-05 בסבב הכתיבה מחדש."
+    },
+    {
+      "findings": ["coverage-01"],
+      "decision": "reject",
+      "reason": "זו הערת פרופורציה בלבד, והסוקר עצמו כותב שאין חובה לשנות. כ-8% להקדמה, מול כ-7% בספר, זה בתוך הסביר."
+    },
+    {
+      "findings": ["language-01", "language-02", "audio-05"],
+      "decision": "modify",
+      "reason": "language-01 ו-audio-05 מצביעים על אותו משפט בפסקה 50, ו-language-02 ו-audio-05 על אותו משפט בפסקה 42. בדקתי מול הספר. בפסקה 50 לינץ' כותב בוודאות שהשוק יירד ('will decline'), ולא שהוא עלול לרדת. לכן ההצעה של audio-05 ('עלול לרדת') נדחתה, והוחל העתיד של language-01. נוספה גם המילה 'מתישהו', לפי Sometime שבספר. בפסקה 42 הספר מונה שני תנאים: יתרון, והזדמנות שעברה את כל בדיקות המחקר. הנוסח החדש מנסח את שניהם, עם נושא ופועל.",
+      "evidence": [
+        { "url": "book-copy", "location": "chapter 20, Part III pointers, lines 8011-8012", "excerpt": "Sometime in the next month, year, or three years, the market will decline sharply." },
+        { "url": "book-copy", "location": "chapter 16, lines 6638-6640", "excerpt": "own as many stocks as there are situations in which: (a) you've got an edge; and (b) you've uncovered an exciting prospect that passes all the tests of research" }
+      ],
+      "changes": [
+        { "old": "הוא מונה, בין השאר, שבחודש, בשנה או בשלוש השנים הבאות השוק ירד בחדות", "new": "הוא מונה, בין השאר, שמתישהו בחודש, בשנה או בשלוש השנים הבאות השוק יירד בחדות" },
+        { "old": "לפי לינץ', כמה שיש מצבים שבהם יש למשקיע יתרון ושעברו את כל בדיקות המחקר.", "new": "לפי לינץ', מספר המניות צריך להיות כמספר המצבים שבהם יש למשקיע יתרון והוא מצא הזדמנות שעברה את כל בדיקות המחקר." }
+      ]
+    },
+    {
+      "findings": ["language-03"],
+      "decision": "accept",
+      "reason": "בנוסח הקודם לפועל 'היה מרגיש' לא היה נושא. הנוסח החדש נאמן לספר: In small portfolios I'd be comfortable owning between three and ten stocks (שורות 6647-6648).",
+      "change": { "old": "בתיק קטן, הוא כותב, היה מרגיש בנוח", "new": "בתיק קטן, כותב לינץ', הוא היה מרגיש בנוח" }
+    },
+    {
+      "findings": ["language-04"],
+      "decision": "accept",
+      "reason": "'לפזר למניות' אינו תקין. מפזרים את התיק בין מניות, וזה גם המובן של diversifying into בשורה 6643.",
+      "change": { "old": "אין טעם לפזר למניות לא מוכרות", "new": "אין טעם לפזר את התיק בין מניות לא מוכרות" }
+    },
+    {
+      "findings": ["language-05"],
+      "decision": "accept",
+      "reason": "'צריך להיות אפשר' הוא צירוף מגושם ולא תקין. התיקון לא משנה את המשמעות.",
+      "change": { "old": "את הסיפור צריך להיות אפשר לספר למשפחה", "new": "צריך שיהיה אפשר לספר את הסיפור למשפחה" }
+    },
+    {
+      "findings": ["language-06"],
+      "decision": "accept",
+      "reason": "אחרי 'לחכות עד ש' בא עתיד.",
+      "change": { "old": "עד שהחברה מוכיחה שהיא יודעת לשכפל", "new": "עד שהחברה תוכיח שהיא יודעת לשכפל" }
+    },
+    {
+      "findings": ["language-07"],
+      "decision": "accept",
+      "reason": "בלי ניקוד, 'מתחתן' עלול להיקרא כפועל של חתונה, וזה מכשול הקראה. 'מאחוריהן' שומר על המשמעות של nothing but hope ... to support them (שורה 4069).",
+      "change": { "old": "אין מתחתן דבר", "new": "אין מאחוריהן דבר" }
+    },
+    {
+      "findings": ["language-08"],
+      "decision": "modify",
+      "reason": "ההצעה להחליף ב'קרוליין' שגויה עובדתית. בספר זו הנרייטה, אשתו של האונדסטות, שמגלה את הלימיטד. לינץ' רק מוסיף שגם אשתו שלו ראתה את ההמונים בקניון. הסוקר הבין את 'אשתו' כאשתו של לינץ', וזה מראה שהכינוי דו-משמעי באוזן. לכן נוסף השם 'האונדסטות'. הזמן ההווה נשאר, כי כל הסיפור על האונדסטות מסופר בהווה.",
+      "evidence": { "url": "book-copy", "location": "Introduction, lines 1038-1041 and 1104-1106", "excerpt": "Houndstooth's wife, Henrietta ... has just returned from the shopping mall where she's discovered ... The Limited" },
+      "change": { "old": "בינתיים אשתו מתלהבת", "new": "בינתיים אשתו של האונדסטות מתלהבת" }
+    },
+    {
+      "findings": ["language-09"],
+      "decision": "modify",
+      "reason": "הבעיה נכונה, אבל ההצעה הופכת את המשמעות. בספר 'he might be wrong' מתייחס לפיטר לינץ' עצמו, ולא למקצוען כלשהו. לכן מי שעלול לטעות הוא 'לינץ' עצמו'. ה'יש' שחסר נוסף.",
+      "evidence": { "url": "book-copy", "location": "Introduction, lines 841-842", "excerpt": "There are at least three good reasons to ignore what Peter Lynch is buying: (1) he might be wrong!" },
+      "change": { "old": "לכך שלוש סיבות. הוא עלול לטעות", "new": "לכך יש שלוש סיבות. לינץ' עצמו עלול לטעות" }
+    },
+    {
+      "findings": ["language-10"],
+      "decision": "accept",
+      "reason": "בנוסח הקודם 'אותה' יכלה להתייחס גם ל'התאוששות'. בספר מדובר במניה של אל טי וי, שירדה מעשרים ושישה וחצי דולר לדולר ושמינית (שורות 2602-2603).",
+      "change": { "old": "ראה אותה יורדת", "new": "ראה את המניה יורדת" }
+    },
+    {
+      "findings": ["language-11"],
+      "decision": "accept",
+      "reason": "התיקון מקביל את המשפט למשפט הבא ('ובעל חנות צמיגים'), ומונע קריאה של 'עובד' כפועל.",
+      "change": { "old": "עובד בתעשייה הכימית יבחין", "new": "מי שעובד בתעשייה הכימית יבחין" }
+    },
+    {
+      "findings": ["language-12"],
+      "decision": "accept",
+      "reason": "'קונה לרווח של' הוא תרגום מילולי מגושם. התיקון נאמן ל-buy for a 30 to 50 percent gain (שורות 3147-3149).",
+      "change": { "old": "קונה אותן בדרך כלל לרווח של שלושים עד חמישים אחוז", "new": "קונה אותן בדרך כלל כדי להרוויח שלושים עד חמישים אחוז" }
+    },
+    {
+      "findings": ["language-13"],
+      "decision": "accept",
+      "reason": "'עמידות בכאב' הוא הצירוף הטבעי בעברית ל-tolerance for pain. 'סבילות' נשמעת רפואית.",
+      "change": { "old": "סבילות לכאב", "new": "עמידות בכאב" }
+    },
+    {
+      "findings": ["language-14"],
+      "decision": "reject",
+      "reason": "'נדמה היה' היא עברית תקינה, במשלב שמתאים לשאר הסיכום. זו העדפת סגנון שאין מאחוריה כלל."
+    },
+    {
+      "findings": ["language-15"],
+      "decision": "accept",
+      "reason": "ה' הידיעה אחרי מספר, בלי צורת סמיכות מיודעת, אינה תקינה.",
+      "change": { "old": "חמישים אלף מנהלי ההשקעות", "new": "חמישים אלף מנהלי השקעות" }
+    },
+    {
+      "findings": ["language-16"],
+      "decision": "modify",
+      "reason": "'הכי' שייך למשלב המדובר, ושאר הסיכום כתוב במשלב אחר. הסוקר ציין שתי הופעות, בפסקאות 23 ו-24, והציע ניסוח רק לראשונה. תוקנו שתיהן, כדי שהמשלב יהיה אחיד. 'הכי חשוך' בפסקה 46 נשאר, כי הוא חלק מאמירה שלינץ' מצטט.",
+      "changes": [
+        { "old": "אלה המניות שהכי פחות מבינים", "new": "אלה המניות שמבינים בהן פחות מכול" },
+        { "old": "והן הכי פחות קשורות לשוק הכללי", "new": "והן קשורות לשוק הכללי פחות מכל האחרות" }
+      ]
+    },
+    {
+      "findings": ["language-17"],
+      "decision": "modify",
+      "reason": "בדקתי מול הספר. 'קטן' מופיע בו, וההשוואה היא בין הבטחה להפסד קטן בחברה מבוססת לבין סיכוי לרווח גדול. ההצעה לפצל את המשפט השמיטה את 'קטן', ולכן נדחתה. במקומה הוחלפה מילת היחס, כדי לבטל את רצף ה'על', ונוספה המילה 'ובטוח' (assurance).",
+      "evidence": { "url": "book-copy", "location": "chapter 2, lines 1614-1617", "excerpt": "between the chance of making an unusually large profit on an unknown company and the assurance of losing only a small amount on an established company" },
+      "change": { "old": "מעדיף הפסד קטן על חברה מבוססת", "new": "מעדיף הפסד קטן ובטוח בחברה מבוססת" }
+    },
+    {
+      "findings": ["language-18"],
+      "decision": "modify",
+      "reason": "לפי הספר, בסוף הפרק התשיעי יש שלוש אזהרות: מניות הלחישה, המתווך והשם הנוצץ. ההנפקות הן חלק מהקטע על מניות הלחישה ואינן אזהרה נפרדת. לכן המספר 'שלוש' נכון, והתיקון הוא בניסוח: ההנפקות מוצגות כחלק מאותו קטע, וכך המאזין סופר שלוש.",
+      "evidence": { "url": "book-copy", "location": "chapter 9, headings at lines 4303, 4389, 4403; IPOs at 4368-4383", "excerpt": "BEWARE THE WHISPER STOCK ... BEWARE THE MIDDLEMAN ... BEWARE THE STOCK WITH THE EXCITING NAME" },
+      "change": { "old": "גם הנפקות של חברות חדשות מסוכנות, ושלוש מתוך ארבע שקנה אכזבו.", "new": "באותו קטע הוא מזהיר גם מהנפקות של חברות חדשות, ושלוש מתוך ארבע שקנה אכזבו." }
+    },
+    {
+      "findings": ["language-19"],
+      "decision": "reject",
+      "reason": "זו העדפת סגנון שאין מאחוריה כלל. 'נותן תחושה של המקום' הוא ניסוח תקין וברור."
+    },
+    {
+      "findings": ["audio-01"],
+      "decision": "accept",
+      "reason": "לפי כלל 11, 'דל' בלי ניקוד עלול להיקרא כמילה העברית. המילה 'חברת' והניקוד החלקי מכריעים. בספר: Dell Computer was the biggest winner of all, 889-bagger (שורות 678-681).",
+      "change": { "old": "ובראשן דל, שעלתה", "new": "ובראשן חברת דֶל, שעלתה" }
+    },
+    {
+      "findings": ["audio-02"],
+      "decision": "accept",
+      "reason": "לפי כלל 11, 'בכור' עלול להיקרא כמו 'הבן הבכור'. המילה 'הגרעיני' מכריעה את הקריאה, ואינה מוסיפה עובדה שאינה בספר.",
+      "change": { "old": "התאונה בכור תרי מייל איילנד", "new": "התאונה בכור הגרעיני בתרי מייל איילנד" }
+    },
+    {
+      "findings": ["audio-03"],
+      "decision": "accept",
+      "reason": "כלל 11. בלי ניקוד, 'מפנה' עלול להיקרא 'מְפַנֶּה', ו'מוכרים' עלול להיקרא 'מוּכָּרים'. בכל אחד משלושת המקומות התיקון מכריע את הקריאה, והמשמעות לא משתנה.",
+      "changes": [
+        { "old": "ובזיהוי מפנה, לפעמים", "new": "ובזיהוי נקודת מפנה, לפעמים" },
+        { "old": "חברת מפנה מוכרים, לדבריו, אחרי", "new": "את חברת המִפְנֶה מוכרים, לדבריו, אחרי" },
+        { "old": "מחזורית, לדבריו, מוכרים", "new": "מניה מחזורית, לדבריו, מוכרים" }
+      ]
+    },
+    {
+      "findings": ["audio-04"],
+      "decision": "modify",
+      "reason": "Nucor נהגית באמריקה 'נוּ-קור', כמו nuclear, שממנה נגזר השם. לכן 'ניוקור' אינה מדויקת יותר, אבל 'נוקור' בלי ניקוד עלולה להיקרא 'נוֹקוֹר'. הוחל ניקוד חלקי, לפי כלל 10. ההצעה לגבי לה קינטה נדחתה: La Quinta היא שם ספרדי, qu נהגה בו k, והרשת עצמה נהגית 'לה קינטה'. 'קווינטה' הייתה מכניסה הגייה שגויה. ההגייה נקבעה לפי ידיעה כללית, בלי מקור רשת, ושני השמות לא נמצאים במילון.",
+      "change": { "old": "בזמן שנוקור", "new": "בזמן שנוּקוֹר" }
+    }
+  ],
+  "questions": [],
+  "open_questions_referenced": ["q2"],
+  "glossary_candidates": [
+    { "en": "Dell", "he": "דֶל", "note": "with 'חברת' at the only mention; replaces the rewrite-map candidate 'דל'" },
+    { "en": "Nucor", "he": "נוּקוֹר", "note": "replaces the rewrite-map candidate 'נוקור'" },
+    { "en": "La Quinta", "he": "לה קינטה", "note": "kept; not 'קווינטה' (Spanish qu = k)" },
+    { "en": "Harry Houndstooth", "he": "הארי האונדסטות", "note": "the rewrite-map note 'fictional' should read: a friend whose name Lynch changed (lines 1024-1025)" }
+  ],
+  "checks_after_edits": {
+    "front_matter": "not touched (blurb remains open in q2)",
+    "quotes": "still 8 direct quotes, none added; all at or under 25 words in the original",
+    "longest_new_sentence": "paragraph 37, about 31 words; all others under 30",
+    "paragraph_length": "largest changed paragraph (42) about 140 words, under 180",
+    "lint": "not re-run (no shell in this session): run node scripts/qa-lint.mjs one-up-on-wall-street"
+  },
+  "summary": "39 ממצאים (lint ריק): facts 3, fidelity-risk 7, coverage 5, language 19, audio 5. אוחדו לשלושים ושש הכרעות: 20 accept, 11 modify, 4 reject, 1 escalate. מולן הוחלו שלושים ושבע החלפות מחרוזת: שלושים ושש בטקסט המוקרא ואחת בפרק המקורות. כל ממצא תוכן נבדק מול העותק של הספר. שלוש הצעות של סוקרים היו הופכות את המשמעות, ולכן תוקנו בנוסח אחר: language-08 (אשתו של האונדסטות, לא קרוליין), language-09 (מי שעלול לטעות הוא לינץ' עצמו) ו-audio-05 (בספר השוק יירד בוודאות, לא 'עלול לרדת'). ב-language-18 נמצא שבספר יש באמת שלוש אזהרות, ולכן תוקן הניסוח של ההנפקות ולא המספר. ההכרעה היחידה מסוג escalate היא fidelity-05 (ה-blurb), והיא מופנית לשאלה q2 הקיימת. אין שאלות חדשות לאסף. ה-front matter לא שונה."
+}

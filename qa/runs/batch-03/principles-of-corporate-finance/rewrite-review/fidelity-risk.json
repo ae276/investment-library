@@ -1,0 +1,126 @@
+{
+  "book": "principles-of-corporate-finance",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של המהדורה השביעית: החלטה פיננסית טובה היא החלטה שמוסיפה ערך, כשהערך נמדד בערך נוכחי נקי מול עלות ההזדמנות של ההון, כלומר מול מה שמשקיעים משיגים בשוק בסיכון דומה. ממנה נגזרים ההפרדה בין החלטת ההשקעה להחלטת המימון, החשדנות כלפי קסמי מימון וכלפי ערך נוכחי נקי חיובי בלי יתרון תחרותי, והעיסוק בבעיות נציג ובפערי מידע. הסיכום מציג אותה נכון ובפירוט. בדקתי מול העותק את כל שמונת הציטוטים ועשרות דוגמאות ומספרים: המחסן שנשרף, ההלוואה בשמונה אחוזים, סלומון ברדרס, מכונת הכסף, פלדג'לינג, פרויקטים A עד C ו-E ו-F, לוקהיד, איבוטסון, אוטובאי, הקדילק, פוליזון, החוק השני והשלישי, ההלוואה המסובסדת, נאסדק, מארווין, שלוש המפלגות בוויכוח על הדיבידנד, מסיר הכתמים, סירקולר פייל, סנגריה, ג'ין וטוניק, בליצן, פישר, אר ג'יי אר נביסקו וקיי קיי אר, הבוטסטרפ, המיזוג מאתיים, חמישים, עשרים וחמש ושישים וחמש, ושבעת הרעיונות. כולם תואמים לעותק ומיוחסים נכון למחברים. לא מצאתי תוכן מומצא. כל הטענות על מהדורות 2022 ו-2025 מגובות במקור משני: הודעת לונדון ביזנס סקול, הריאיון ב-Poets&Quants, וקובץ הפתיחה של המו\"ל לשחרור 2025, שהצלחתי לפתוח בסבב הזה, בניגוד למה שכתוב ב-rewrite-map. גם בדקתי שמה שמיוחס בגוף לאדמנס הוא דבריו ולא של הכתבת. ההערה שמשווה בין המהדורות מסומנת כהערה של הסיכום. הממצאים: שני major ועוד minor. (1) בפרק שבע הסיכום מביא כסיבה של המחברים דווקא את הסיבה שהספר עצמו מפריך בנתונים. (2) ה-blurb כבר לא מתאר את הסיכום (q5). השאר נוגע למסגור של הפסקאות על המהדורות המאוחרות ולשדות ב-front matter. סיכון: שמונה ציטוטים מסומנים 'בלשונם', כולם מאומתים בעותק ובאורך של אחת עשרה עד עשרים ושתיים מילים במקור. יש גם כמה תרגומים צמודים קצרים שאינם מסומנים כציטוט (אקסיומות החוק השלישי, תפקיד מנהל האשראי, משפט הסיכום על גבירתנו של התקווה). כולם מיוחסים, קצרים ואינם משחזרים קטע. אין ייעוץ השקעות: כל המלצה מיוחסת למחברים, וגם טווח הפרמיה של שישה עד שמונה וחצי אחוזים. על אנשים חיים אין טענה פוגענית: הסוחר של סלומון לא נזכר בשמו, ומה שנאמר על רוס ג'ונסון ועל אדמנס ניטרלי ולקוח מהמקורות.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 11, "quote": "ובהן ההצלחה החריגה של ארצות הברית במאה העשרים" },
+      "problem": "הסיכום כותב שהמחברים מביאים שלוש סיבות לחשוב שההיסטוריה מגזימה בפרמיה, ובוחר כדוגמה בהצלחה החריגה של ארצות הברית. בספר, הסיבה הזאת היא אפשרות שהמחברים בודקים, והם מפריכים אותה מיד: לפי נתוני דימסון, מארש וסטנטון על חמש עשרה מדינות, אין עדות שהמשקיעים האמריקאים היו ברי מזל במיוחד, והפרמיה האמריקאית הייתה ממוצעת בדיוק. השלוש מוצגות גם כטיעונים של מי שמאמין שהפרמיה נמוכה ('If you believe...'), ולא כעמדה של המחברים. בנוסח הנוכחי המאזין שומע שהמחברים סבורים שמזלה של ארצות הברית מנפח את הפרמיה, וזה ההפך ממה שהנתונים שלהם מראים. הסיבה הראשונה, הירידה בתשואת הדיבידנד, מוצגת בספר בלי הסתייגות כזאת.",
+      "evidence": [
+        { "url": "book-copy", "location": "ch7, lines 9576-9580", "excerpt": "If you believe that the expected market risk premium is a lot less ... Here are three reasons why history may overstate the risk premium" },
+        { "url": "book-copy", "location": "ch7, lines 9664-9666", "excerpt": "There is no evidence here that U.S. investors have been particularly fortunate; the USA was exactly average in terms of the risk premium." },
+        { "url": "book-copy", "location": "ch7, lines 9583-9586", "excerpt": "Between 1926 and 2000 this decline in yield added about 2 percent a year to the return on common stocks." }
+      ],
+      "proposal": {
+        "old": "ובהן ההצלחה החריגה של ארצות הברית במאה העשרים",
+        "new": "ובהן ירידה ארוכת טווח בתשואת הדיבידנד, שלדבריהם הוסיפה כשני אחוזים בשנה לתשואת המניות",
+        "alternative": "אם רוצים להשאיר את הדוגמה האמריקאית, אפשר להוסיף אחרי המשפט: 'לגבי החשש שארצות הברית פשוט הייתה בת מזל, הם מראים שבהשוואה בין חמש עשרה מדינות הפרמיה האמריקאית הייתה ממוצעת.'"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": null, "field": "blurb", "quote": "סקירה מקורית הכוללת את עדכון 2025" },
+      "problem": "ה-blurb לא מתאים לגוף הסיכום אחרי הכתיבה מחדש. הוא מייחס את התוכן לארבעה מחברים ול'עדכון 2025', אבל הגוף מסכם את המהדורה השביעית (2003), שחתומים עליה ברילי ומאיירס בלבד, ומהדורת 2025 מופיעה רק בשלוש פסקאות שנשענות על מקורות משניים. הוא גם כותב 'עם דוגמאות עצמאיות', וזה כבר לא נכון: כל הדוגמאות בגוף הן של הספר. כך דוגמאות הספר מוצגות כאילו הן של הסוקר. העורך כבר העביר את זה לאסף (q5). אני מדווח כי ה-blurb הוא חלק מבדיקת הנאמנות, ותומך בנוסח שהוצע שם. הנוסח מגובה: חתימת ההקדמה בעותק, ו-Poets&Quants על כך שאדמנס כתב מחדש את הספר.",
+      "evidence": [
+        { "url": "book-copy", "location": "preface, lines 239-241", "excerpt": "Richard A. Brealey / Stewart C. Myers" },
+        { "url": "https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/", "excerpt": "Edmans has rewritten the entire 1,000 page textbook." }
+      ],
+      "proposal": {
+        "old": "ברילי, מאיירס, אלן ואדמנס על ההיגיון שמחבר השקעות, סיכון ומימון. סקירה מקורית הכוללת את עדכון 2025: ערך נוכחי נקי, מחיר הון, מינוף, חלוקת מזומן ואופציות ריאליות, עם דוגמאות עצמאיות ודיון במגבלות המודלים.",
+        "new": "ספר הלימוד של ברילי ומאיירס על ההיגיון שמחבר השקעות, סיכון ומימון: ערך נוכחי נקי, מחיר הון, מבנה הון, דיבידנדים, אופציות ומיזוגים. הסיכום נכתב מתוך המהדורה השביעית (2003), ובסופו תיאור של מהדורת 2025, שבה כתב אלכס אדמנס את הספר מחדש.",
+        "note": "שדה front matter: ההחלטה של אסף (q5, אפשרות א). אם q3 יוכרע ל'בריילי', צריך לעדכן גם כאן."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "הפסקאות הבאות מתארות את המהדורה החמש עשרה משנת אלפיים עשרים וחמש, לפי מקורות שמתארים אותה, ולא לפי קריאה בה." },
+      "problem": "משפט המסגרת אומר שהפסקאות הבאות מתארות את מהדורת 2025, אבל כל פסקה שלושים ושבע נשענת על הודעת לונדון ביזנס סקול מיוני 2022, שמתארת את המהדורה הארבע עשרה. משם באים הפרק החדש על עסק אחראי, העיקרון שנוסח מחדש, והעדכון של פרקי הממשל והשוק היעיל. הייחוס להודעה תקין, וגם כתוב שאדמנס הצטרף 'למהדורה הארבע עשרה'. אבל מי ששמע 'הפסקאות הבאות מתארות את המהדורה החמש עשרה' יבין שהשינויים האלה הוכנסו ב-2025. התוכן עצמו נשמר במהדורת 2025 (פרק עשרים בתוכן העניינים של המו\"ל), ולכן אין כאן טעות עובדתית, אלא מסגור לא מדויק. אפשר לשקול תיקון דומה בפסקה הראשונה ('פסקאות נפרדות על המהדורה החמש עשרה').",
+      "evidence": [
+        { "url": "https://london.edu/news/edmans-joins-principles-of-corporate-finance-2046", "excerpt": "Alex Edmans ... is co-author of the 14th edition of the seminal textbook" },
+        { "url": "https://london.edu/news/edmans-joins-principles-of-corporate-finance-2046", "excerpt": "the addition of a new chapter on 'responsible business', stressing a company's impact on wider society" }
+      ],
+      "proposal": {
+        "old": "הפסקאות הבאות מתארות את המהדורה החמש עשרה משנת אלפיים עשרים וחמש, לפי מקורות שמתארים אותה, ולא לפי קריאה בה.",
+        "new": "הפסקאות הבאות מתארות את שתי המהדורות האחרונות, הארבע עשרה והחמש עשרה, לפי מקורות שמתארים אותן, ולא לפי קריאה בהן."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "במהדורה השביעית שאלת בעלי העניין תופסת סעיף קצר בפרק השני, שבו המחברים כותבים שאין כמעט סתירה" },
+      "problem": "בהערה של הסיכום, הניסוח מחמיר את עמדת המחברים. בספר כתוב 'In most instances there is little conflict', כלומר ברוב המקרים. 'שאין כמעט סתירה', בלי הסייג, הופך את העמדה לגורפת יותר, ומגדיל את הפער מול אדמנס שההערה מצביעה עליו. 'תופסת סעיף קצר בפרק השני' נכון לגבי הדיון הנורמטיבי, אבל המהדורה השביעית נוגעת בבעלי עניין גם בפרק שלושים וארבע: מבנה הממשל הגרמני משקף אמונה שהחברה צריכה לפעול לטובת כל בעלי העניין, ובפרק נמצא גם סעיף 'Other Stakeholders' ברכישות ממונפות. ההערה מסומנת כהערה של הסיכום, ולכן החומרה נמוכה.",
+      "evidence": [
+        { "url": "book-copy", "location": "ch2, lines 1506-1508", "excerpt": "In most instances there is little conflict between doing well (maximizing value) and doing good." },
+        { "url": "book-copy", "location": "ch34, lines 59618-59620", "excerpt": "a belief, widespread in Europe, that the firm should act in the interests of all its stakeholders" }
+      ],
+      "proposal": {
+        "old": "במהדורה השביעית שאלת בעלי העניין תופסת סעיף קצר בפרק השני, שבו המחברים כותבים שאין כמעט סתירה",
+        "new": "במהדורה השביעית שאלת בעלי העניין נדונה בעיקר בסעיף קצר בפרק השני, שבו המחברים כותבים שברוב המקרים כמעט אין סתירה"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "field": "sources section", "quote": "ארבע הפסקאות שאחרי הפרק האחרון מתארות את המהדורה החמש עשרה" },
+      "problem": "פרק המקורות אומר שארבע פסקאות מתארות את המהדורה החמש עשרה. בגוף יש שלוש (שלושים ושבע עד שלושים ותשע, כמו ב-rewrite-map וב-decisions), ובפסקת הסיום (ארבעים) יש רק משפט אחד על המהדורה. בנוסף, פסקה שלושים ושבע מתארת בעיקר את המהדורה הארבע עשרה (ראו fidelity-03). פרק המקורות לא מוקרא, אבל הוא הגילוי על היקף הסקירה.",
+      "evidence": [
+        { "url": "qa/runs/batch-03/principles-of-corporate-finance/rewrite-map.json", "excerpt": "fifteenth_edition_secondary: paragraphs 37-39, separate and attributed" }
+      ],
+      "proposal": {
+        "old": "ארבע הפסקאות שאחרי הפרק האחרון מתארות את המהדורה החמש עשרה",
+        "new": "שלוש הפסקאות שאחרי הפרק האחרון, ומשפט אחד בפסקת הסיום, מתארים את המהדורה החמש עשרה ואת השינויים שהוכנסו במהדורה הארבע עשרה"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "field": "author, author_he, provenance", "quote": "author: Brealey, Myers & Allen" },
+      "problem": "שני שדות ב-front matter לא מתאימים לגוף. author ו-author_he מונים שלושה מחברים (ברילי, מאיירס ואלן), וזה לא תואם אף מהדורה שהסיכום מתאר: על השביעית חתומים שניים, ועל מהדורת 2025 ארבעה. provenance: unverified סותר את פרק המקורות, שמכריז על עותק מלא של המהדורה השביעית כמקור הראשי. בדקתי את הגוף לפי סעיף 6 בהנחיות: כל פרט שאפשר לדעת רק מקריאה, כמו מספרי שורות, סדר פרקים או ציטוטים, אכן נמצא בעותק. שני הנושאים כבר עברו לאסף (q2 ו-q4), ואני מדווח רק כדי שהתמונה תהיה שלמה.",
+      "evidence": [
+        { "url": "book-copy", "location": "preface, lines 239-241", "excerpt": "Richard A. Brealey / Stewart C. Myers" },
+        { "url": "https://info.mheducation.com/rs/128-SJW-347/images/brealey-principles-of-corporate-finance-evergreen-2025.pdf?version=1", "excerpt": "Richard Brealey, Stewart Myers, Franklin Allen and Alex Edmans" }
+      ],
+      "proposal": {
+        "description": "בלי שינוי בגוף. ההחלטה של אסף ב-q2 (המחברים) וב-q4 (provenance). מבחינת נאמנות, האפשרויות שעקביות עם הגוף הן q2 א או ג, ו-q4 א או ב."
+      },
+      "confidence": 0.9
+    }
+  ],
+  "checks": {
+    "quotes_verified_in_book_copy": [
+      { "n": 1, "location": "ch1, line 272", "en_words": 11, "ok": true },
+      { "n": 2, "location": "ch2, line 1419", "en_words": 13, "ok": true },
+      { "n": 3, "location": "ch2, lines 1506-1508", "en_words": 15, "ok": true },
+      { "n": 4, "location": "ch7, lines 9702-9703", "en_words": 12, "ok": true },
+      { "n": 5, "location": "ch11, lines 17342-17343", "en_words": 11, "ok": true },
+      { "n": 6, "location": "ch12, lines 19106-19107", "en_words": 21, "ok": true },
+      { "n": 7, "location": "ch17, lines 29252-29253", "en_words": 22, "ok": true },
+      { "n": 8, "location": "ch35, lines 60500-60501", "en_words": 14, "ok": true, "note": "המקור הוא 'The point of risk management', והתרגום 'מטרת' סביר" }
+    ],
+    "quote_count_marked": 8,
+    "secondary_sources_verified_this_session": [
+      "https://london.edu/news/edmans-joins-principles-of-corporate-finance-2046",
+      "https://poetsandquants.com/2025/05/08/the-pq-interview-lbs-alex-edmans-on-rewriting-the-bible-of-finance/",
+      "https://info.mheducation.com/rs/128-SJW-347/images/brealey-principles-of-corporate-finance-evergreen-2025.pdf?version=1"
+    ],
+    "edmans_attribution": "מה שמיוחס לאדמנס בגוף נבדק מול הכתבה: 'I've integrated sustainability throughout the book', הטענה על ערך לבעלי העניין, הפשרות, ה-win-win, התועלת השולית הפוחתת, הגישה הבינלאומית, היגיון על פני מתמטיקה, והתאמת מודלים כמו CAPM. כל אלה דבריו, ולא הנרציה של הכתבת. גם המשפט 'Considering ESG ... It's just investing' מופיע בתשובה שלו בריאיון."
+  }
+}
