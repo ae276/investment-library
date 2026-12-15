@@ -7,14 +7,13 @@ author_he: פיליפ פישר
 year: 1958
 category: value-investing
 status: recorded
-blurb: "פיליפ פישר, אל ההשקעה בצמיחה: שיטת חקר השטח המפורסמת שלו, חמש עשרה נקודות הבדיקה, ולמה למכור מניה מצוינת זו כמעט תמיד טעות."
+blurb: "פיליפ פישר, מחלוצי ההשקעה בצמיחה: שיטת חקר השטח המפורסמת שלו, חמש עשרה נקודות הבדיקה, ולמה למכור מניה מצוינת זו כמעט תמיד טעות."
 note: השקעה באיכות ובצמיחה
-provenance: unverified
 audio:
   file: common-stocks-and-uncommon-profits.mp3
 cover: https://covers.openlibrary.org/b/id/304860-L.jpg
 added: 2026-11-14
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-15
 ---
 

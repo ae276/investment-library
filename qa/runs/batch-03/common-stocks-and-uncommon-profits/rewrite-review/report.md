@@ -1,6 +1,6 @@
 # דוח בקרת איכות: Common Stocks and Uncommon Profits
 
-סבב `batch-03` · **סטטוס: ממתין להחלטתך** (`needs-decision`) · ממוצע משוקלל 4.4
+סבב `batch-03` · **סטטוס: מאושר אחרי תיקונים** (`approved-after-fixes`) · ממוצע משוקלל 4.4
 
 ## ציונים ושערים
 

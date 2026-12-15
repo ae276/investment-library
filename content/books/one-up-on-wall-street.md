@@ -9,11 +9,10 @@ category: value-investing
 status: recorded
 blurb: "המדריך של פיטר לינץ', מנהל קרן מגלן האגדי, לבחירת מניות: איך הידע היומיומי הופך ליתרון על וול סטריט, שש קטגוריות החברות, ומציאת מניות שמכפילות פי עשר."
 note: איתור מניות למשקיע הפרטי
-provenance: unverified
 audio:
   file: one-up-on-wall-street.mp3
 added: 2026-11-14
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-15
 ---
 

@@ -1,0 +1,56 @@
+{
+  "book": "thinking-fast-and-slow",
+  "round": "answers",
+  "scope": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "ההשוואה היא מול HEAD (7c5cfb0, הנוסח שאושר ב-verify-1). יש בדיוק ארבעה שינויים, וכל אחד מהם תואם תשובה של אסף מ-15.12.2026 ('מאשר הכל'). (1) הסרת provenance: unverified תואמת את q1, אפשרות א'. (2) ה-blurb החדש זהה מילה במילה לאפשרות ג' ב-q2, שהיא ההצעה של fidelity-01. (3) משפט הרקע בפסקה של שורה 122 זהה ל-change.new בהכרעה על q4 (round answers). (4) הפריט שנוסף לרשימת המקורות והפסקה המילולית בפרק המקורות זהים ל-sources_change ול-sources_prose_change באותה הכרעה. אין שינוי בלי הכרעה, ואין הכרעה שלא הוחלה.",
+    "front_matter": "השתנו שני שדות בלבד, provenance ו-blurb, ושניהם באישור אסף (q1 ו-q2). שאר השדות, כולל qa_status, qa_date, audio ו-cover, לא השתנו.",
+    "blurb_fidelity": {
+      "result": "ok",
+      "note": "ה-blurb נאמן לספר ולגוף. שלוש ההבחנות מופיעות בספר בפרק המסקנות ובפסקת הפתיחה של הגוף. 'אינו מבטיח' ו'שפה לזהות' תואמים את הספר ואת המשפט בגוף 'כהנמן אינו מבטיח שאפשר להיפטר מההטיות, ומציע בעיקר אוצר מילים'. 'ארגונים... טוב יותר מיחידים' תואם את הספר ואת פסקת המסקנות בגוף ('ארגונים, לדבריו, מצליחים בזה יותר מיחידים'). פרס הנובל בכלכלה מופיע בספר. 'רובן עם אמוס טברסקי' הוא סיכום סביר, כי הספר מייחס את הרעיונות המרכזיים לשיתוף הפעולה שהתחיל ב-1969. ה-blurb כבר לא מזכיר כסף, מדריך או תהליך מגן, ולכן הבעיה של fidelity-01 נסגרה. אורכו שלושה משפטים, בתוך הגבול של AGENTS.md. המילה 'מאמצת' תקינה כתואר (effortful), והגוף משתמש ב'פעולות מאומצות'. ה-blurb אינו חלק מהגוף המוקרא.",
+      "evidence": [
+        { "url": "book-copy", "location": "Conclusions, lines 14270-14276", "excerpt": "I began this book by introducing two fictitious characters, spent some time discussing two species, and ended with two selves." },
+        { "url": "book-copy", "location": "Conclusions, lines 14619-14625", "excerpt": "little can be achieved without a considerable investment of effort... System 1 is not readily educable" },
+        { "url": "book-copy", "location": "Conclusions, lines 14647-14649", "excerpt": "Organizations are better than individuals when it comes to avoiding errors, because they naturally think more slowly" },
+        { "url": "book-copy", "location": "Introduction, line 388", "excerpt": "the Nobel Prize that I received in 2002, which Amos would have shared" }
+      ]
+    },
+    "income_finding_in_book": {
+      "result": "ok",
+      "note": "בדקתי בעותק שהמשפט הקיים בסיכום, שאינו חדש, מציג את הממצא כמו הספר. 'יותר מארבע מאות וחמישים אלף תשובות' מופיע בספר כ-more than 450,000 responses. 'עוני גרם לסבל' מופיע כ-being poor makes one miserable. הסכום בספר הוא הכנסה של משק בית של כשבעים וחמישה אלף דולר באזורים יקרים, ובאזורים זולים הוא יכול להיות נמוך יותר. מה שנעצר בספר הוא experienced well-being, הרווחה הרגשית, והעלייה הממוצעת מעבר לסף היא precisely zero. שביעות הרצון מהחיים ממשיכה לעלות הרבה מעבר לנקודה הזאת. הסיכום מציג את הסכום ואת מה שנעצר בדיוק כמו הספר.",
+      "evidence": [
+        { "url": "book-copy", "location": "ch. 37, lines 13856-13860", "excerpt": "satiation level beyond which experienced well-being no longer increases was a household income of about $75,000 in high-cost areas" },
+        { "url": "book-copy", "location": "ch. 37, lines 13870-13871", "excerpt": "Higher income brings with it higher satisfaction, well beyond the point at which it ceases to have any positive effect on experience." }
+      ]
+    },
+    "new_background_sentence": {
+      "result": "ok",
+      "note": "פתחתי את שלושת המקורות. 'פרסם כהנמן עם מתיו קילינגסוורת'' נתמך ב-ScienceDaily: המחברים הם Killingsworth, Kahneman ו-Mellers, ב-PNAS 2023, כרך 120(10). מלרס הושמטה מהגוף ומופיעה בפריט המקור, ו'עם' אינו טוען שהיו רק שניים. 'שחלק עליו' נתמך ב-EurekAlert וב-ScienceDaily: adversarial collaboration, והמחקר של כהנמן מ-2010 הראה התמתנות שהמחקר של קילינגסוורת' מ-2021 לא הראה. 'אצל רוב האנשים... ממשיכה לעלות' נתמך ב-EurekAlert: for most people larger incomes are associated with greater happiness. 'נעצרת בעיקר אצל המיעוט האומלל ביותר' נתמך בתקציר ב-PNAS: the flattening pattern exists but is restricted to the least happy 20%. 'בעיקר' חלש מ-restricted to, כלומר זו הסתייגות ולא הגזמה. אין במשפט מספר שאינו במקורות: הסכום של מאה אלף דולר ושיעור העשרים אחוז לא נכנסו, והשנה מופיעה במקורות. המסגור זהה למשפט הרקע הקיים בפסקת ההטרמה ('מידע מחוץ לספר, כרקע בלבד:'), והטענה מיוחסת למחקר ולא לספר. במשפט 35 מילים, והפסקה גדלה ל-146 מילים.",
+      "evidence": [
+        { "url": "https://ui.adsabs.harvard.edu/abs/2023PNAS..12008661K", "excerpt": "the flattening pattern exists but is restricted to the least happy 20% of the population" },
+        { "url": "https://www.eurekalert.org/news-releases/981848", "excerpt": "for most people larger incomes are associated with greater happiness" },
+        { "url": "https://sciencedaily.com/releases/2023/03/230306163006.htm", "excerpt": "Killingsworth, Kahneman, Mellers... PNAS, 2023; 120 (10). DOI: 10.1073/pnas.2208661120 ... adversarial collaboration" }
+      ]
+    },
+    "sources_section": "פריט PNAS נוסף מיד אחרי הספר, והפרטים הביבליוגרפיים תואמים את ScienceDaily. 'שני המקורות האחרונים ברשימה' עדיין מפנה לשני המקורות של משפט ההטרמה (Replicability-Index ו-Hagger). הפסקה המילולית אומרת עכשיו 'שני משפטים', ובגוף יש בדיוק שני משפטים שמתחילים ב'מידע מחוץ לספר' (שורות 36 ו-122).",
+    "meaning_preserved": "בגוף לא שונתה אף מילה מעבר להוספת המשפט. המשפט הקיים על ממצא ההכנסה נשאר כמו שהיה.",
+    "lint": "qa-lint --json מחזיר [] (exit 0), כמו lint.json. אין ממצא חדש.",
+    "non_blocking_notes": [
+      "תעתיק: 'קילינגסוורת'' נכתב עם גרש. השם לא מופיע ב-qa/glossary.yml, ולכן אין כאן הפרה של כלל 9. אבל ב-glossary יש ערכים מאושרים (Galbraith → גלבריית, Thorp → תורפ) שלפיהם th נכתב ת בלי גרש, כי 'ת'' לא נקרא באופן צפוי. מועמד לגלוסרי (draft): en: Matthew Killingsworth, he: קילינגסוורת, variants: [\"קילינגסוורת'\"]. כדאי להחליט על זה לפני ההקלטה. זו לא בעיה חדשה מסעיפים 1–5.",
+      "ניואנס: לפי המקורות, גם אצל המיעוט האומלל הרווחה עולה עד כמאה אלף דולר ורק אז נעצרת, כלומר מעל שבעים וחמישה אלף. המשפט לא נוקב בנקודה הזאת, ולכן הוא לא שגוי. אבל מאזין עלול להבין שאצל המיעוט היא נעצרת בסכום שהוזכר. ההשמטה של המספר הייתה מכוונת, לפי הכלל שלא מכניסים מספרים שאינם בספר."
+    ]
+  },
+  "score_notes": {
+    "accuracy": "המשפט החדש אומת מול שלושת המקורות, והמשפט הקיים אומת מול עותק הספר. facts-01 תוקן בסבב 1.",
+    "fidelity": "fidelity-01 (major, ה-blurb) נסגר באישור אסף ל-q2, אפשרות ג'. fidelity-02 (minor, provenance) נסגר באישור אסף ל-q1, אפשרות א'. fidelity-03 עד 06 תוקנו בסבב 1. משפט הרקע החדש מסומן בקול כמידע מחוץ לספר, ולא מיוחס לספר. אין ממצא פתוח.",
+    "coverage": "לא השתנה מ-verify-1. נשארו רק הערות סגנון.",
+    "structure": "לא השתנה. הפסקה המורחבת קצרה מהגבול, והגוף נשאר בטווח המילים.",
+    "language": "המשפט החדש תקין. ה-blurb תקין.",
+    "audio": "ה-lint נקי. המספרים במשפט החדש כתובים במילים. התעתיק של קילינגסוורת' מופיע ב-non_blocking_notes כמועמד לגלוסרי."
+  },
+  "summary": "ארבעת השינויים מאז HEAD תואמים בדיוק את התשובות של אסף ל-q1, q2 ו-q4. ה-blurb החדש נאמן לספר ולגוף. משפט הרקע על המחקר מ-2023 אומת מול שלושת המקורות: אין בו הגזמה, אין בו מספר חדש, והמסגור שלו זהה למשפט הרקע הקיים. בדקתי גם בעותק שהספר מציג את ממצא ההכנסה כמו הסיכום: כשבעים וחמישה אלף דולר, הרווחה הרגשית נעצרת ושביעות הרצון ממשיכה לעלות. ה-lint נקי, ו-fidelity-01 נסגר."
+}

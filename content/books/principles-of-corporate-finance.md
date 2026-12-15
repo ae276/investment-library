@@ -2,19 +2,18 @@
 id: 75
 title: Principles of Corporate Finance
 title_he: עקרונות המימון התאגידי
-author: Brealey, Myers & Allen
-author_he: ריצ'רד בריילי, סטיוארט מאיירס ופרנקלין אלן
+author: Brealey, Myers, Allen & Edmans
+author_he: ריצ'רד ברילי, סטיוארט מאיירס, פרנקלין אלן ואלכס אדמנס
 year: 1981
 category: valuation-accounting
 status: recorded
-blurb: "ברילי, מאיירס, אלן ואדמנס על ההיגיון שמחבר השקעות, סיכון ומימון. סקירה מקורית הכוללת את עדכון 2025: ערך נוכחי נקי, מחיר הון, מינוף, חלוקת מזומן ואופציות ריאליות, עם דוגמאות עצמאיות ודיון במגבלות המודלים."
+blurb: "ספר הלימוד של ברילי ומאיירס על ההיגיון שמחבר השקעות, סיכון ומימון: ערך נוכחי נקי, מחיר הון, מבנה הון, דיבידנדים, אופציות ומיזוגים. הסיכום נכתב מתוך המהדורה השביעית (2003), ובסופו תיאור של המהדורות המאוחרות, שבהן הצטרף אלכס אדמנס כמחבר והספר עודכן באופן מקיף."
 note: ספר הלימוד הקלאסי
-provenance: unverified
 audio:
   file: principles-of-corporate-finance.mp3
 cover: principles-of-corporate-finance.jpg
 added: 2026-11-15
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-15
 ---
 

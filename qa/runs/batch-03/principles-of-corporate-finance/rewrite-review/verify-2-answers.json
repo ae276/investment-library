@@ -1,0 +1,19 @@
+{
+  "book": "principles-of-corporate-finance",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 4, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "resolved_problems": [
+    {
+      "severity": "major",
+      "check": "1",
+      "location": "qa/glossary.yml, people",
+      "problem": "ב-q3 א נדרשה גם רשומה במילון ל-Brealey, והיא לא נוספה.",
+      "resolution": "המתזמר הוסיף אותה תחת people, בקטע 'שם המחבר באתר שונה משמו בגוף הסיכום': en: Richard Brealey, he: ברילי, variants: [בריילי], status: approved. בדקתי: ה-YAML תקין, יש רשומה אחת בלבד ל-Brealey, והיא תואמת את הנוסח של q3 א. ה-lint על הספר מחזיר []. הרצתי lint על כל 417 הספרים: אף ממצא לא מזכיר ברילי, בריילי או Brealey. 'בריילי' לא מופיע באף קובץ תחת content/ או narration/."
+    }
+  ],
+  "summary": "ה-front matter תואם בדיוק את האפשרויות שאושרו: q1 א (year 1981), q2 א ו-q3 א (author ו-author_he עם ארבעה מחברים ו'ברילי'), q4 א (provenance הוסר), ו-q5 א (ה-blurb זהה מילה במילה לנוסח שאושר). הגוף לא השתנה, ו-lint מחזיר []. רשומת המילון שחסרה ב-q3 נוספה ותקינה, ולא יצרה ממצאי lint חדשים בספרייה. ה-blurb נאמן לגוף ולספר, ואין סתירה בין ה-front matter לגוף.",
+  "notes": "ה-blurb מול העותק: המהדורה השביעית היא של 2003 (בכותרת הרצה כתוב '© The McGraw-Hill Companies, 2003'), וההקדמה חתומה בידי Richard A. Brealey ו-Stewart C. Myers בלבד. הנושאים שה-blurb מונה מכוסים בגוף: ערך נוכחי נקי ומחיר הון בחלקים הראשון עד השלישי, מבנה הון ודיבידנדים בחלק החמישי, אופציות בחלק השישי ומיזוגים בחלק העשירי. 'המהדורות המאוחרות' תואם את הפסקאות על המהדורה הארבע עשרה ועל החמש עשרה. הצטרפותו של אדמנס והעדכון המקיף מאומתים ב-LBS ('the most substantial revision the book has undergone in more than a decade'). author_he תואם את הגוף ואת פרק המקורות. ארבעה מחברים לצד year: 1981 מוסברים בפסקה הראשונה, וזו ההכרעה שאושרה ב-q1 וב-q2. ציונים: fidelity ו-structure עלו מ-3 ל-4, כי ה-blurb תוקן. הציונים שנשארו 4 נשארו כך בגלל facts-04 ו-facts-07 (minor), הממצאים שנדחו (coverage-01, structure-03, language-07/13/18) ו-audio-04, שהוחל רק בחלקו. אין ממצא critical פתוח. הערות למתזמר, ושתיהן לא חוסמות: (1) ברשומה החדשה במילון כתוב seen: [0, 0], אבל 'ברילי' מופיע ארבע פעמים בגוף הסיכום. צריך להריץ node scripts/qa-lint.mjs --glossary כדי לעדכן את המונה. לפי הכותרת של קובץ המילון, 0 פירושו 'מופיע רק ב-author_he', ולכן הערך הנוכחי מטעה. (2) qa_status עדיין needs-decision, ובדיקת השם הארוך של המחברים בכרטיס במובייל, שהומלצה ב-q2, לא נעשתה."
+}

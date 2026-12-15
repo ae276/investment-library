@@ -5,16 +5,16 @@ title_he: הדבר החשוב ביותר
 author: Howard Marks
 author_he: הווארד מארקס
 year: 2011
+subtitle: "המהדורה המוארת, 2013, עם הערות של כריסטופר דייוויס, ג'ואל גרינבלט, פול ג'ונסון וסת' קלארמן"
 category: value-investing
 status: recorded
-blurb: "הווארד מארקס, מייסד אוקטרי, בעשרים פרקים של פילוסופיית השקעה: חשיבה מדרגה שנייה, מחיר מול ערך, מהו סיכון באמת, מחזורים ומטוטלת הפסיכולוגיה, ולמה הגנה מנצחת התקפה לאורך זמן."
+blurb: "הווארד מארקס, ממייסדי אוקטרי, בעשרים פרקים של פילוסופיית השקעה: חשיבה מדרגה שנייה, מחיר מול ערך, מהו סיכון באמת, מחזורים ומטוטלת הפסיכולוגיה, ולמה הוא מעדיף הגנה."
 note: חשיבה, מחזורים, סיכון מדרגה שנייה
-provenance: unverified
 audio:
   file: the-most-important-thing.mp3
 cover: https://covers.openlibrary.org/b/id/10001222-L.jpg
 added: 2026-11-14
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-15
 ---
 
