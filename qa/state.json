@@ -871,9 +871,18 @@
       "state": "pending"
     },
     "principles-of-corporate-finance": {
-      "state": "in-review",
-      "date": "2026-12-13",
-      "run": "batch-03"
+      "state": "needs-decision",
+      "date": "2026-12-15",
+      "run": "batch-03",
+      "scores": {
+        "accuracy": 3,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4
     },
     "private-equity-at-work": {
       "state": "pending"

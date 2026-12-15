@@ -1,0 +1,9 @@
+{
+  "book": "principles-of-corporate-finance",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 3, "fidelity": 5, "coverage": 4, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל השינויים תואמים בדיוק את ההכרעות: החלת כל ה-old/new מ-decisions.json על before.md נותנת קובץ זהה לנוכחי. ה-front matter לא השתנה, ו-lint מחזיר [] כמו קודם. בדקתי בעצמי את Poets&Quants (Kristy Bleizeffer, 8 במאי 2025) ואת LBS (1 ביוני 2022). כל אחת משלוש הטענות של אדמנס בפסקה שלושים ושבע מופיעה בריאיון כציטוט ישיר שלו, ולא כתיאור של הכתבת: 'a company must create value for stakeholders', 'I've integrated sustainability throughout the book' יחד עם 'pigeonhole it into one chapter ... you've lost the battle', וגם 'ESG can improve long-term returns, but there are diminishing returns and trade-offs'. גם 'המהדורה החמש עשרה' ופרטי הפריטים ברשימת המקורות מאומתים. את דף המו\"ל ואת שני קובצי ה-PDF של המו\"ל לא אימתתי בעצמי, כי הגישה אליהם נחסמה. זה לא משנה את התוצאה: הם מאמתים רק את שני משפטי תוכן העניינים ואת רשימת המחברים, ואלה אומתו בנפרד על ידי העורך ועל ידי שני סוקרים (fidelity-risk ו-coverage). שלוש שאלות עדיין פתוחות אצל אסף ומורידות ציון: q1 (שנה, major, ולכן accuracy 3), q2 (אדמנס כמחבר) ו-q3 (בריילי/ברילי). גם ממצאי ה-minor שנדחו מורידים ציון: coverage-03, structure-02, structure-03 ו-language-17. אין ממצא critical פתוח."
+}
