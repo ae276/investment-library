@@ -2,6 +2,7 @@
 // field (title > author > category/blurb), keeps the query in the URL (?q=).
 import { normalize } from './normalize';
 import { card, loadIndex, type Entry } from './cards';
+import { finalOnly } from './final-filter';
 
 function score(e: Entry, tokens: string[]): number {
   let total = 0;
@@ -17,7 +18,7 @@ function score(e: Entry, tokens: string[]): number {
     if (!s) return 0; // every word must match somewhere
     total += s;
   }
-  return total + (e.recorded ? 6 : 0);
+  return total + (e.draft ? 0 : 6); // final versions first
 }
 
 export function search(entries: Entry[], q: string): Entry[] {
@@ -58,13 +59,15 @@ function bind() {
       count.textContent = '';
       return;
     }
-    const hits = search(await loadIndex(src), q);
+    const only = finalOnly();
+    const hits = search(await loadIndex(src), q).filter((e) => !only || !e.draft);
     if (input.value.trim() !== q) return; // a newer keystroke is in flight
-    count.textContent = hits.length ? `${hits.length} תוצאות` : 'לא נמצאו ספרים. נסו שם מחבר, נושא או שם הספר באנגלית.';
+    count.textContent = hits.length ? `${hits.length} תוצאות` : (only ? 'לא נמצאו ספרים בגרסה סופית. אפשר לבטל את הסינון.' : 'לא נמצאו ספרים. נסו שם מחבר, נושא או שם הספר באנגלית.');
     grid.innerHTML = hits.slice(0, 120).map(card).join('');
     document.dispatchEvent(new CustomEvent('library:state'));
   };
 
+  (window as any).__searchRun = run; // re-run when the final-only filter is toggled
   let timer: number | undefined;
   input.addEventListener('input', () => {
     clearTimeout(timer);
@@ -77,3 +80,4 @@ function bind() {
 }
 
 document.addEventListener('astro:page-load', bind);
+document.addEventListener('final-filter:change', () => (window as any).__searchRun?.());

@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { allBooks, allCategories, bookAudio, bookCover, bookUrl, coverColor, coverLabel, minutesLabel, stats } from '../lib/books';
+import { allBooks, allCategories, bookAudio, bookCover, bookUrl, coverColor, coverLabel, isDraft, minutesLabel, stats } from '../lib/books';
 import { normalize } from '../scripts/normalize';
 
 export const GET: APIRoute = async () => {
@@ -12,7 +12,7 @@ export const GET: APIRoute = async () => {
       slug: b.id, id: d.id, url: bookUrl(b), src: bookAudio(b) ?? null,
       title: d.title_he, author: d.author_he,
       cover: bookCover(b) ?? null, color: coverColor(b, cats), label: coverLabel(b),
-      minutes: minutesLabel(s.listenMin, s.listenExact), recorded: d.status === 'recorded',
+      minutes: minutesLabel(s.listenMin, s.listenExact), draft: isDraft(b),
       blurb: d.blurb ?? null,
       nTitle: normalize(`${d.title_he} ${d.title}`),
       nAuthor: normalize(`${d.author_he} ${d.author}`),

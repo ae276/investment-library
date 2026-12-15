@@ -2,7 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import BookCard from '../../components/BookCard.astro';
 import Icon from '../../components/Icon.astro';
-import { allBooks, allCategories, bookUrl, url, type Category } from '../../lib/books';
+import FinalFilter from '../../components/FinalFilter.astro';
+import { allBooks, allCategories, isFinal, url, type Category } from '../../lib/books';
 
 export async function getStaticPaths() {
   const cats = await allCategories();
@@ -11,8 +12,8 @@ export async function getStaticPaths() {
 const { cat } = Astro.props as { cat: Category };
 const [books, cats] = await Promise.all([allBooks(), allCategories()]);
 const inCat = books.filter((b) => b.data.category.id === cat.id);
-const recorded = inCat.filter((b) => b.data.status === 'recorded');
-const planned = inCat.filter((b) => b.data.status === 'planned');
+const recorded = inCat; // books without a summary are not shown
+const finalCount = recorded.filter(isFinal).length;
 ---
 <Base title={cat.data.name} description={`${recorded.length} סיכומים מוקלטים בעברית בנושא ${cat.data.name}.`} nav="topics">
   <div class="wrap page-head">
@@ -20,25 +21,16 @@ const planned = inCat.filter((b) => b.data.status === 'planned');
     <h1 class="page-title">{cat.data.name}</h1>
     {cat.data.description && <p class="page-lead">{cat.data.description}</p>}
     {recorded.length > 0 && (
-      <section data-filterable>
+      <section data-filterable data-final-scope>
         <div class="toolbar">
-          <span class="count">{recorded.length} ספרים מוקלטים</span>
-          <button type="button" class="chip-btn" data-hide-done aria-pressed="false">הסתירו מה ששמעתי</button>
+          <span class="count" data-final-count data-all={`${recorded.length} ספרים מוקלטים`} data-final={`${finalCount} בגרסה סופית`}>{recorded.length} ספרים מוקלטים</span>
+          <span class="toolbar-btns">
+            <FinalFilter count={finalCount} />
+            <button type="button" class="chip-btn" data-hide-done aria-pressed="false">הסתירו מה ששמעתי</button>
+          </span>
         </div>
         <div class="grid">{recorded.map((b) => <BookCard book={b} cats={cats} />)}</div>
-      </section>
-    )}
-    {planned.length > 0 && (
-      <section class="shelf">
-        <div class="shelf-head"><h2>בהפקה</h2><span class="count">{planned.length}</span></div>
-        <div class="panel glass rows">
-          {planned.map((b) => (
-            <a href={bookUrl(b)}>
-              <span class="title"><b>{b.data.title_he}</b><span>{b.data.author_he}</span></span>
-              <small><Icon name="chev-left" size={12} /></small>
-            </a>
-          ))}
-        </div>
+        <p class="empty" data-final-empty hidden>עוד אין בנושא הזה ספרים בגרסה סופית.</p>
       </section>
     )}
   </div>

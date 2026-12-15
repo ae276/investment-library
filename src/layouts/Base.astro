@@ -58,6 +58,9 @@ const ogImage = image ?? new URL(url('og-default.png'), SITE.url).href;
           try { t = localStorage.getItem('il_theme'); } catch (e) {}
           if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
           document.documentElement.dataset.theme = t;
+          var f = false;
+          try { f = localStorage.getItem('il_final_only') === '1'; } catch (e) {}
+          document.documentElement.toggleAttribute('data-final-only', f);
         }
         apply();
         if (!window.__themeBound) {
@@ -72,6 +75,7 @@ const ogImage = image ?? new URL(url('og-default.png'), SITE.url).href;
       import '../scripts/theme';
       import '../scripts/search';
       import '../scripts/shelves';
+      import '../scripts/final-filter';
     </script>
   </head>
   <body>

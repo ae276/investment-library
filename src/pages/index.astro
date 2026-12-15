@@ -4,18 +4,20 @@ import { SITE } from '../../site.config.mjs';
 import Base from '../layouts/Base.astro';
 import Shelf from '../components/Shelf.astro';
 import Icon from '../components/Icon.astro';
-import { allBooks, allCategories, categoryUrl, url } from '../lib/books';
+import FinalFilter from '../components/FinalFilter.astro';
+import { allBooks, allCategories, categoryUrl, isFinal, url } from '../lib/books';
 import { homeShelves } from '../lib/home';
 
 const [books, cats, paths] = await Promise.all([allBooks(), allCategories(), getCollection('paths')]);
-const recorded = books.filter((b) => b.data.status === 'recorded');
-const byCat = (id: string) => recorded.filter((b) => b.data.category.id === id);
+// allBooks() already leaves out books without a summary
+const finalCount = books.filter(isFinal).length;
+const byCat = (id: string) => books.filter((b) => b.data.category.id === id);
 const shelves = homeShelves(cats).map((c) => ({ c, list: byCat(c.id) })).filter((s) => s.list.length > 0);
 const shelfIds = new Set(shelves.map((s) => s.c.id));
 const otherTopics = cats.map((c) => ({ c, n: byCat(c.id).length })).filter((t) => t.n > 0 && !shelfIds.has(t.c.id));
 ---
 <Base nav="home">
-  <div class="wrap" data-home data-search-url={url('search/')}>
+  <div class="wrap" data-home data-final-scope data-search-url={url('search/')}>
     <h1 class="sr-only">{SITE.name}: {SITE.tagline}</h1>
 
     <section class="hero">
@@ -27,7 +29,8 @@ const otherTopics = cats.map((c) => ({ c, n: byCat(c.id).length })).filter((t) =
           <a class="btn primary" href={url('paths/')}>מאיפה להתחיל</a>
           <a class="btn ghost" href={url('search/')}><Icon name="search" size={16} /> חיפוש ספר</a>
         </div>
-        <div class="stats">{recorded.length} סיכומים מוקלטים · {cats.length} נושאים</div>
+        <div class="filter-row"><FinalFilter count={finalCount} /></div>
+        <div class="stats">{books.length} סיכומים מוקלטים{finalCount > 0 ? ` · ${finalCount} בגרסה סופית` : ''} · {cats.length} נושאים</div>
       </div>
       <!-- Filled from this browser's listening history -->
       <div class="hero-resume" data-resume hidden>
@@ -48,6 +51,8 @@ const otherTopics = cats.map((c) => ({ c, n: byCat(c.id).length })).filter((t) =
       <Shelf id={`shelf-${c.id}`} title={c.data.name} books={list} cats={cats} href={categoryUrl(c.id)} count={list.length} />
     ))}
 
+    <p class="empty" data-final-empty hidden>עוד אין ספרים בגרסה סופית. הספרים עוברים עריכה והקלטה מחדש, ויופיעו כאן כשיסיימו.</p>
+
     <section class="shelf">
       <div class="shelf-head"><h2>מסלולי למידה</h2><span class="spacer"></span><a class="all" href={url('paths/')}>הכל</a></div>
       <div class="tiles">
@@ -65,7 +70,6 @@ const otherTopics = cats.map((c) => ({ c, n: byCat(c.id).length })).filter((t) =
       <div class="shelf-head"><h2>כל הנושאים</h2></div>
       <div class="chips">
         {otherTopics.map(({ c, n }) => <a class="chip" href={categoryUrl(c.id)}>{c.data.name}<small>{n}</small></a>)}
-        <a class="chip" href={url('upcoming/')}>בהפקה<small>{books.length - recorded.length}</small></a>
       </div>
     </section>
   </div>
