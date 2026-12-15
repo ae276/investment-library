@@ -73,7 +73,19 @@ To mark a planned book as recorded: add `audio.file`, change `status` to `record
 - Every UI change is checked on mobile and desktop, light and dark (screenshots in the PR).
 - Keep `listened_v1` (localStorage key) as is: users' "listened" marks depend on it.
 - **Only books with a summary appear on the site.** A file in `content/books/` with `status: planned` (no summary) is hidden everywhere (cards, shelves, categories, paths, search, no page). It stays in the work list. **Never delete a book file, or remove a book from the list, without Asaf's explicit approval.**
-- **Draft vs final.** A book with a summary is shown with a "טיוטה" label until it is final: `qa_status` is `approved` / `approved-after-fixes` **and** the front-matter field `rerecorded: <date>` is set. Set `rerecorded` only in the PR that publishes the new final recording (the re-recording step); the label disappears by itself.
+- **Draft vs final.** A book with a summary is shown with a "טיוטה" label until it is final: `qa_status` is `approved` / `approved-after-fixes` **and** the front-matter field `rerecorded: <date>` is set. Set `rerecorded` only in the PR that publishes the new final recording; the label disappears by itself. See "Publishing a final recording".
+
+## Publishing a final recording
+
+This is the last step of re-recording a book, and it belongs to whoever (person or agent) finishes uploading the final recording. A recording that is on R2 but not marked here still shows as a draft on the site, and the "גרסאות סופיות בלבד" filter does not count it.
+
+1. **Before publishing:** the book's `qa_status` must be `approved` or `approved-after-fixes`. If it is not, do not publish; tell Asaf.
+2. **Upload** the final MP3 to R2 as `audio/<slug>.mp3` (the same name replaces the old recording). Confirm the new file is really there.
+3. **Then, in the same task, mark the book as final:** in `content/books/<slug>.md` add `rerecorded: <today, YYYY-MM-DD>`. If the file has `audio.duration` or `chapters`, update them to the new recording (remove `chapters` if they no longer match).
+4. **Open a content-only PR** that changes only that book's file (one book or one batch of books, no code). When it is merged and deployed, the "טיוטה" label disappears and the filter counter goes up.
+5. **Check after deploy:** the book page has no draft note, and the counter on the home page includes it. Report the result to Asaf.
+
+Do not set `rerecorded` before the new file is on R2 (the site would call the old audio final), and never for a book that is not QA-approved. Do not remove `rerecorded` unless Asaf asks.
 
 ## Quality control
 
