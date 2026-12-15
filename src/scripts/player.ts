@@ -1,6 +1,6 @@
 // The persistent player. This module runs once per visit; the player element
 // is kept across page navigations, so playback never stops when moving pages.
-import { fmt, last, listened, minutesLeft, progress, speed, type Track } from './store';
+import { fmt, last, listened, minutesLeft, progress, hero, speed, type Track } from './store';
 
 const SPEEDS = [1, 1.25, 1.5, 1.75, 2, 0.75];
 const DONE_AT = 0.95;
@@ -186,9 +186,16 @@ function renderResume() {
   const box = document.querySelector<HTMLElement>('[data-resume]');
   if (!box) return;
   const p = progress.latest();
-  box.hidden = !p;
+  // With a book in progress the home page shows "continue listening", unless the visitor chose the start view
+  const showResume = Boolean(p) && hero.get() !== 'start';
+  box.hidden = !showResume;
   const fallback = document.querySelector<HTMLElement>('[data-hero-static]');
-  if (fallback) fallback.hidden = Boolean(p);
+  if (fallback) fallback.hidden = showResume;
+  const back = document.querySelector<HTMLElement>('[data-hero-back]');
+  if (back) {
+    back.hidden = !(p && !showResume);
+    back.querySelectorAll<HTMLElement>('[data-hero-back-title]').forEach((el) => (el.textContent = p?.track.title ?? ''));
+  }
   if (!p) return;
   const t = p.track;
   const set = (sel: string, fn: (el: HTMLElement) => void) => box.querySelectorAll<HTMLElement>(sel).forEach(fn);
@@ -208,6 +215,14 @@ function renderResume() {
     el.dataset.slug = t.slug;
   });
 }
+
+// Home page: switch between the start view and "continue listening"
+document.addEventListener('click', (e) => {
+  const sw = (e.target as HTMLElement).closest<HTMLElement>('[data-hero-switch]');
+  if (!sw) return;
+  hero.set(sw.dataset.heroSwitch === 'start' ? 'start' : 'resume');
+  renderResume();
+});
 
 // Delegated clicks: any [data-play] button on any page drives the one player.
 document.addEventListener('click', (e) => {

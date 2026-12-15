@@ -18,6 +18,7 @@ const LISTENED = 'listened_v1'; // same key as the legacy site, so existing mark
 const PROGRESS = 'il_progress_v1';
 const SPEED = 'il_speed_v1';
 const LAST = 'il_last_v1';
+const HERO = 'il_hero_v1';
 
 const read = <T>(k: string, fallback: T): T => {
   try {
@@ -63,6 +64,12 @@ export const progress = {
       .filter((p) => p.t > 20 && (!p.d || p.t / p.d < 0.95))
       .sort((a, b) => b.at - a.at)[0];
   },
+};
+
+/** Which top section the home page shows when a book is in progress: 'resume' (default) or 'start'. */
+export const hero = {
+  get: () => (read<string>(HERO, 'resume') === 'start' ? 'start' : 'resume') as 'start' | 'resume',
+  set: (v: 'start' | 'resume') => write(HERO, v),
 };
 
 export const speed = {
