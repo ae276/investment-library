@@ -28,6 +28,7 @@ const otherTopics = cats.map((c) => ({ c, n: byCat(c.id).length })).filter((t) =
         <div class="actions">
           <a class="btn primary" href={url('paths/')}>מאיפה להתחיל</a>
           <a class="btn ghost" href={url('search/')}><Icon name="search" size={16} /> חיפוש ספר</a>
+          <FinalFilter count={finalCount} variant="btn" />
           <button type="button" class="btn ghost" data-hero-switch="resume" data-hero-back hidden>המשך האזנה: <span data-hero-back-title></span></button>
         </div>
         <div class="stats">{books.length} סיכומים מוקלטים{finalCount > 0 ? ` · ${finalCount} בגרסה סופית` : ''} · {cats.length} נושאים</div>
@@ -42,14 +43,13 @@ const otherTopics = cats.map((c) => ({ c, n: byCat(c.id).length })).filter((t) =
           <div class="actions">
             <button type="button" class="btn primary" data-r-play><Icon name="play" class="i-play" /><Icon name="pause" class="i-pause" /> המשך · <span data-r-left></span></button>
             <a class="btn ghost" data-r-link>לעמוד הספר</a>
+            <FinalFilter count={finalCount} variant="btn" />
           </div>
           <button type="button" class="link-btn" data-hero-switch="start">לתצוגת הפתיחה</button>
         </div>
       </div>
     </section>
 
-    <!-- Outside the hero so it shows in both hero variants (static and "continue listening") -->
-    <div class="filter-row"><FinalFilter count={finalCount} /></div>
     <p class="empty" data-final-empty hidden>עוד אין ספרים בגרסה סופית. הספרים עוברים עריכה והקלטה מחדש, ויופיעו כאן כשיסיימו.</p>
 
     {shelves.map(({ c, list }) => (
