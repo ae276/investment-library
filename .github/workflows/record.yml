@@ -23,6 +23,11 @@ on:
       voices:
         description: 'audition only: comma-separated voices to compare on the first paragraph'
         default: 'Charon,Sulafat,Sadaltager,Achird,Kore'
+      batch:
+        description: 'full / full-ear only: none = one request at a time; submit = send to the Batch API (half price, own limits); collect = fetch the batch answers, assemble and (with publish) publish'
+        type: choice
+        options: [none, submit, collect]
+        default: none
       publish:
         description: 'full / full-ear only: replace the audio on R2 with this take, and save it to Google Drive (the old file is not kept)'
         type: boolean
@@ -54,6 +59,7 @@ jobs:
           key: recordings-${{ inputs.slug }}-${{ github.run_id }}
           restore-keys: recordings-${{ inputs.slug }}-
       - name: Record
+        id: record
         if: ${{ !startsWith(inputs.take, 'backup-') && inputs.take != 'final-pull' }}
         timeout-minutes: 130
         env:
@@ -64,9 +70,10 @@ jobs:
           VOICE: ${{ inputs.voice }}
           STYLE: ${{ inputs.style }}
           VOICES: ${{ inputs.voices }}
+          BATCH: ${{ inputs.batch }}
         run: bash scripts/record/run-take.sh
       - name: Publish to R2
-        if: inputs.publish && (inputs.take == 'full' || inputs.take == 'full-ear')
+        if: inputs.publish && (inputs.take == 'full' || inputs.take == 'full-ear') && steps.record.outputs.ready != 'false'
         env:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
@@ -78,7 +85,7 @@ jobs:
       # The published recording goes to the branch audio-final-transfer, from where it is saved to Google Drive.
       # final-pull does this alone for a book that is already published.
       - name: Hand the final recording over for Google Drive
-        if: (inputs.publish && (inputs.take == 'full' || inputs.take == 'full-ear')) || inputs.take == 'final-pull'
+        if: (inputs.publish && (inputs.take == 'full' || inputs.take == 'full-ear') && steps.record.outputs.ready != 'false') || inputs.take == 'final-pull'
         env:
           MODE: final
           SLUG: ${{ inputs.slug }}
