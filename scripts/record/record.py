@@ -220,6 +220,110 @@ class QuotaStop(Exception):
     pass
 
 
+# ---- Batch mode -------------------------------------------------------------------------------
+# The same model and request, sent as Batch API jobs: half the price, separate limits from the
+# daily request quota, but the answer comes later (usually within hours, at most ~24 h).
+# "submit" sends every chunk that is not in the cache and writes batch.json next to the take;
+# "collect" fetches the answers into the chunk cache and the normal run then assembles the take
+# (a chunk that came back faulty or empty is recorded again through the regular endpoint).
+
+BATCH_GROUP = 10  # chunks per job, so one job's inline answer stays a manageable size (~30 MB)
+BATCH_PENDING = {"JOB_STATE_QUEUED", "JOB_STATE_PENDING", "JOB_STATE_RUNNING", "JOB_STATE_UPDATING",
+                 "JOB_STATE_PAUSED", "JOB_STATE_CANCELLING", "JOB_STATE_UNSPECIFIED"}
+BATCH_DONE = {"JOB_STATE_SUCCEEDED", "JOB_STATE_PARTIALLY_SUCCEEDED"}
+
+
+def chunk_file(args, voice: str, c: dict, chunk_dir: Path) -> Path:
+    key = hashlib.sha1("|".join(["mock" if args.mock else args.model, voice, args.style, c["text"]]).encode()).hexdigest()[:10]
+    return chunk_dir / f"{c['i']:03d}.{voice.lower()}.{key}.wav"
+
+
+def state_name(job) -> str:
+    s = getattr(job, "state", None)
+    return getattr(s, "name", None) or str(s)
+
+
+def batch_submit(client, args, voice: str, chunks: list[dict], chunk_dir: Path, state_path: Path) -> None:
+    if state_path.exists():
+        jobs = json.loads(state_path.read_text())["jobs"]
+        print(f"a batch is already waiting for this take ({len(jobs)} job(s)); collect it first, "
+              f"or delete {state_path.name} to send again")
+        return
+    todo = [c for c in chunks if not chunk_file(args, voice, c, chunk_dir).exists()]
+    if not todo:
+        print("every chunk is already recorded; nothing to send (run the take normally to assemble it)")
+        return
+    part = lambda text: {"text": text, **({"speech_metadata": {"style": args.style}} if args.style else {})}
+    jobs = []
+    for g in range(0, len(todo), BATCH_GROUP):
+        group = todo[g:g + BATCH_GROUP]
+        requests = [{
+            "contents": [{"role": "user", "parts": [part(c["text"])]}],
+            "config": {"response_modalities": ["AUDIO"], "speech_config": {"voice_config": {"voice": voice}}},
+            "metadata": {"chunk": str(c["i"])},
+        } for c in group]
+        job = client.batches.create(model=args.model, src=requests,
+                                    config={"display_name": f"{args.slug}-{voice.lower()}-{g // BATCH_GROUP + 1}"})
+        jobs.append({"name": job.name, "chunks": [c["i"] for c in group]})
+        print(f"  batch job {job.name}: chunks {group[0]['i']}-{group[-1]['i']} ({len(group)}), {state_name(job)}", flush=True)
+    state_path.write_text(json.dumps({"model": args.model, "voice": voice, "style": args.style,
+                                      "submitted": time.strftime("%Y-%m-%dT%H:%M:%S%z"), "jobs": jobs}, indent=2))
+    print(f"sent {len(todo)} of {len(chunks)} chunks in {len(jobs)} batch job(s); collect them later")
+
+
+def batch_collect(client, args, voice: str, chunks: list[dict], chunk_dir: Path, state_path: Path) -> str:
+    """Returns 'none' (nothing was sent), 'pending' (a job still runs) or 'done' (all answers are in;
+    chunks of a failed job, and faulty answers, are left for the normal run to record)."""
+    if not state_path.exists():
+        print("no batch is waiting for this take")
+        return "none"
+    state = json.loads(state_path.read_text())
+    by_number = {c["i"]: c for c in chunks}
+    pending, failed, saved, rejected = [], [], 0, []
+    for j in state["jobs"]:
+        job = client.batches.get(name=j["name"])
+        s = state_name(job)
+        print(f"  batch job {j['name']}: {s}", flush=True)
+        if s in BATCH_PENDING:
+            pending.append(j)
+            continue
+        if s not in BATCH_DONE:
+            failed.append({**j, "state": s, "error": str(getattr(job, "error", "") or "")[:300]})
+            continue
+        answers = (job.dest.inlined_responses if job.dest else None) or []
+        for n, answer in zip(j["chunks"], answers):
+            meta = getattr(answer, "metadata", None) or {}
+            n = int(meta.get("chunk", n))
+            c = by_number.get(n)
+            if c is None or getattr(answer, "error", None) or not answer.response:
+                rejected.append(n)
+                continue
+            try:
+                pcm, sr = decode_audio(answer.response.candidates[0].content.parts[0].inline_data.data)
+            except Exception as e:  # noqa: BLE001 - an empty or odd answer is recorded again normally
+                print(f"  {n:>3}  batch answer unusable ({type(e).__name__}); it will be recorded normally")
+                rejected.append(n)
+                continue
+            check = check_chunk(pcm, sr, c["words"])
+            fault = hard_fail(check, args)
+            if fault:
+                print(f"  {n:>3}  batch answer faulty ({fault}); it will be recorded normally")
+                rejected.append(n)
+                continue
+            write_wav(chunk_file(args, voice, c, chunk_dir), pcm, sr)
+            saved += 1
+    print(f"batch: {saved} chunk(s) saved, {len(rejected)} to record normally {rejected if rejected else ''}, "
+          f"{len(pending)} job(s) still running, {len(failed)} failed")
+    for f in failed:
+        print(f"  failed job {f['name']} ({f['state']}): chunks {f['chunks']} will be recorded normally. {f['error']}")
+    if pending:
+        state["jobs"] = pending
+        state_path.write_text(json.dumps(state, indent=2))
+        return "pending"
+    state_path.unlink()
+    return "done"
+
+
 def synthesize_with_retry(client, args, text: str) -> tuple[np.ndarray, int]:
     # An unanswered request (one in four on the afternoon of 12.12.2026, nearly all that evening)
     # turned out to be the Interactions endpoint going silent once the quota was used up. An answered
@@ -399,6 +503,9 @@ def main() -> None:
     ap.add_argument("--price", type=float, default=9.0, help="USD per 1M audio output tokens, for the cost line")
     ap.add_argument("--dry-run", action="store_true", help="show the chunks and stop; no API call")
     ap.add_argument("--mock", action="store_true", help="test the pipeline with tones instead of the API")
+    ap.add_argument("--batch", choices=["submit", "collect"],
+                    help="Batch API (half price, separate limits, answer within hours): submit the missing chunks, "
+                         "or collect the answers and then assemble the take as usual")
     args = ap.parse_args()
 
     source = Path(args.text_file) if args.text_file else BOOKS / f"{args.slug}.md"
@@ -442,6 +549,28 @@ def main() -> None:
         print(f"requests needed: {len(chunks)} (before retakes)")
         return
 
+    if args.batch:
+        if args.audition or args.mock:
+            raise SystemExit("--batch works with one voice and the real API (no --audition, no --mock)")
+        out_dir = OUT / args.slug / (args.name or args.voice.lower())
+        chunk_dir = out_dir / "chunks"
+        chunk_dir.mkdir(parents=True, exist_ok=True)
+        state_path = out_dir / "batch.json"
+        if args.batch == "submit":
+            batch_submit(client, args, args.voice, chunks, chunk_dir, state_path)
+            return
+        status = batch_collect(client, args, args.voice, chunks, chunk_dir, state_path)
+        if status == "pending":
+            print("NOT READY: the batch is still running; collect again later.")
+            sys.exit(4)
+        missing = [c["i"] for c in chunks if not chunk_file(args, args.voice, c, chunk_dir).exists()]
+        if status == "none" and missing:
+            # Never turn a collect into a full normal recording (that would spend the daily quota).
+            raise SystemExit(f"no batch was sent for this take and {len(missing)} chunk(s) are missing; "
+                             f"run it with --batch submit first")
+        # The normal run below uses the cached chunks, records again only the few that came back
+        # faulty or empty, and assembles the take.
+
     voices = [v.strip() for v in args.audition.split(",")] if args.audition else [args.voice]
     if args.audition:
         chunks = chunks[:1]
@@ -460,8 +589,7 @@ def main() -> None:
         unanswered = []  # chunks the API never answered; the run goes on and they are retried next time
 
         for c in chunks:
-            key = hashlib.sha1("|".join(["mock" if args.mock else args.model, voice, args.style, c["text"]]).encode()).hexdigest()[:10]
-            path = chunk_dir / f"{c['i']:03d}.{voice.lower()}.{key}.wav"
+            path = chunk_file(args, voice, c, chunk_dir)
             if c["i"] in redo and path.exists():
                 path.unlink()
             takes, fault = 0, None
