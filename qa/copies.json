@@ -122,6 +122,9 @@
   "extraordinary-popular-delusions": [
    {"file": "extraordinary-popular-delusions.pdf", "edition": "2001 printing", "text": "text", "pages": 499, "primary": true, "checked": "2026-12-18"}
   ],
+  "fixed-income-securities-and-derivatives-handbook": [
+   {"file": "fixed-income-securities-and-derivatives-handbook.pdf", "edition": "1st edition, 2005", "text": "text", "pages": 376, "primary": true, "checked": "2026-12-18"}
+  ],
   "flash-boys-michael-lewis": [
    {"file": "flash-boys-michael-lewis.epub", "edition": "2015", "text": "ebook", "primary": true, "checked": "2026-12-18"}
   ],
