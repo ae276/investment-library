@@ -1,6 +1,6 @@
 ---
 id: 535
-title: מכתבים לבעלי המניות של JPMorgan
+title: "JPMorgan Chase Shareholder Letters"
 title_he: מכתבים לבעלי המניות של ג'יי.פי. מורגן
 author: Jamie Dimon
 author_he: ג'יימי דיימון

@@ -1,6 +1,6 @@
 ---
 id: 76
-title: "Investment Banking: Valuation, LBOs, M&A"
+title: "Investment Banking: Valuation, LBOs, M&A, and IPOs"
 title_he: "בנקאות השקעות: הערכת שווי, רכישות ממונפות ומיזוגים"
 author: Rosenbaum & Pearl
 author_he: ג'ושוע רוזנבאום וג'ושוע פרל

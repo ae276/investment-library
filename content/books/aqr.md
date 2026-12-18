@@ -1,6 +1,6 @@
 ---
 id: 538
-title: מחקרי AQR
+title: "AQR Research Papers"
 title_he: מחקרי AQR
 author: Cliff Asness et al.
 author_he: קליף אסנס ואחרים

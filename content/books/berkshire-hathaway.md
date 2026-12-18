@@ -1,6 +1,6 @@
 ---
 id: 530
-title: מכתבים לבעלי המניות של Berkshire Hathaway
+title: "Berkshire Hathaway Shareholder Letters"
 title_he: מכתבים לבעלי המניות של ברקשייר האת'וויי
 author: Warren Buffett
 author_he: וורן באפט
