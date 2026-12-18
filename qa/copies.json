@@ -1,0 +1,425 @@
+{
+ "version": 1,
+ "updated": "2026-12-18",
+ "folder": "ספריית ההשקעות - עותקי ספרים",
+ "about": "Copies of books that Asaf supplied. The files live in his Google Drive folder named in \"folder\", never in this repository. See qa/README.md, section \"מקורות\". text: text = PDF with a text layer, ebook = epub/mobi/azw, scan = page images that need OCR. primary = the copy to summarize from. checked = the date the copy was checked against the book's title, author and publisher page; null = saved before that check was recorded.",
+ "copies": {
+  "100-baggers": [
+   {"file": "100-baggers.pdf", "primary": true, "checked": null}
+  ],
+  "100-to-1-in-the-stock-market": [
+   {"file": "100-to-1-in-the-stock-market.pdf", "primary": true, "checked": null}
+  ],
+  "17-proven-currency-trading-strategies": [
+   {"file": "17-proven-currency-trading-strategies.pdf", "edition": "2013", "text": "text", "pages": 274, "primary": true, "checked": "2026-12-18"}
+  ],
+  "7-powers": [
+   {"file": "7-powers.pdf", "primary": true, "checked": null}
+  ],
+  "a-complete-guide-to-technical-trading-tactics": [
+   {"file": "a-complete-guide-to-technical-trading-tactics.pdf", "edition": "2004", "text": "text", "pages": 287, "primary": true, "checked": "2026-12-18"}
+  ],
+  "a-complete-guide-to-volume-price-analysis": [
+   {"file": "a-complete-guide-to-volume-price-analysis.epub", "edition": "2013", "text": "ebook", "primary": true, "checked": "2026-12-18"},
+   {"file": "a-complete-guide-to-volume-price-analysis.pdf", "edition": "2013", "text": "text", "pages": 157, "checked": "2026-12-18"}
+  ],
+  "a-random-walk-down-wall-street": [
+   {"file": "a-random-walk-down-wall-street.part1.pdf", "primary": true, "checked": null},
+   {"file": "a-random-walk-down-wall-street.part2.pdf", "primary": true, "checked": null},
+   {"file": "a-random-walk-down-wall-street.part3.pdf", "primary": true, "checked": null},
+   {"file": "a-random-walk-down-wall-street.part4.pdf", "primary": true, "checked": null},
+   {"file": "a-random-walk-down-wall-street-10e.epub", "edition": "10th edition, 2012", "text": "ebook", "checked": "2026-12-18"},
+   {"file": "a-random-walk-down-wall-street-11e.epub", "edition": "11th edition, 2015", "text": "ebook", "checked": "2026-12-18"},
+   {"file": "a-random-walk-down-wall-street-10e.mobi", "edition": "10th edition, 2012", "text": "ebook", "checked": "2026-12-18"}
+  ],
+  "adventures-of-a-currency-trader": [
+   {"file": "adventures-of-a-currency-trader.pdf", "edition": "2007", "text": "text", "pages": 241, "primary": true, "checked": "2026-12-18"}
+  ],
+  "algorithmic-trading": [
+   {"file": "algorithmic-trading.pdf", "edition": "2013", "text": "text", "pages": 225, "primary": true, "checked": "2026-12-18"},
+   {"file": "algorithmic-trading-annotated.pdf", "edition": "2013, with highlights", "text": "text", "pages": 225, "checked": "2026-12-18"}
+  ],
+  "attacking-currency-trends": [
+   {"file": "attacking-currency-trends.pdf", "edition": "2011", "text": "text", "pages": 303, "primary": true, "checked": "2026-12-18"}
+  ],
+  "bad-blood": [
+   {"file": "bad-blood.pdf", "primary": true, "checked": null}
+  ],
+  "beyond-candlesticks": [
+   {"file": "beyond-candlesticks-scan-annotated.pdf", "edition": "1994, second copy with highlights", "text": "text", "pages": 276, "checked": "2026-12-18"},
+   {"file": "beyond-candlesticks-scan.pdf", "edition": "1994, second copy", "text": "text", "pages": 276, "checked": "2026-12-18"},
+   {"file": "beyond-candlesticks.pdf", "edition": "1994", "text": "text", "pages": 277, "primary": true, "checked": "2026-12-18"}
+  ],
+  "boomerang-michael-lewis": [
+   {"file": "boomerang-michael-lewis.pdf", "edition": "2012", "text": "text", "pages": 396, "primary": true, "checked": "2026-12-18"}
+  ],
+  "buffett-the-making-of-an-american-capitalist": [
+   {"file": "buffett-the-making-of-an-american-capitalist.epub", "edition": "2008 printing", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "building-reliable-trading-systems": [
+   {"file": "building-reliable-trading-systems.pdf", "edition": "2013", "text": "text", "pages": 290, "primary": true, "checked": "2026-12-18"}
+  ],
+  "candlestick-and-pivot-point-trading-triggers": [
+   {"file": "candlestick-and-pivot-point-trading-triggers.pdf", "edition": "2006", "text": "text", "pages": 369, "primary": true, "checked": "2026-12-18"}
+  ],
+  "candlestick-charting-explained": [
+   {"file": "candlestick-charting-explained.pdf", "edition": "3rd edition, 2006", "text": "text", "pages": 552, "primary": true, "checked": "2026-12-18"}
+  ],
+  "candlestick-charting-for-dummies": [
+   {"file": "candlestick-charting-for-dummies.pdf", "edition": "2008", "text": "text", "pages": 365, "primary": true, "checked": "2026-12-18"}
+  ],
+  "capital-allocators": [
+   {"file": "capital-allocators.pdf", "primary": true, "checked": null}
+  ],
+  "chart-your-way-to-profits": [
+   {"file": "chart-your-way-to-profits.pdf", "edition": "2nd edition, 2010", "text": "text", "pages": 530, "primary": true, "checked": "2026-12-18"}
+  ],
+  "come-into-my-trading-room": [
+   {"file": "come-into-my-trading-room-study-guide.pdf", "edition": "Study Guide, 2002", "text": "text", "pages": 210, "checked": "2026-12-18"},
+   {"file": "come-into-my-trading-room.pdf", "edition": "2002", "text": "text", "pages": 322, "primary": true, "checked": "2026-12-18"}
+  ],
+  "common-stocks-and-uncommon-profits": [
+   {"file": "common-stocks-and-uncommon-profits.pdf", "primary": true, "checked": null},
+   {"file": "common-stocks-and-uncommon-profits-2003.pdf", "edition": "2nd edition, 2003", "text": "scan", "pages": 317, "checked": "2026-12-18"},
+   {"file": "common-stocks-and-uncommon-profits-2003.azw", "edition": "2nd edition, 2003", "text": "ebook", "checked": "2026-12-18"}
+  ],
+  "cryptoassets": [
+   {"file": "cryptoassets.pdf", "edition": "2017", "text": "text", "pages": 368, "primary": true, "checked": "2026-12-18"}
+  ],
+  "currency-strategy": [
+   {"file": "currency-strategy.pdf", "edition": "2002", "text": "text", "pages": 235, "primary": true, "checked": "2026-12-18"}
+  ],
+  "currency-trading-and-intermarket-analysis": [
+   {"file": "currency-trading-and-intermarket-analysis.pdf", "edition": "2008", "text": "text", "pages": 305, "primary": true, "checked": "2026-12-18"}
+  ],
+  "currency-trading-for-dummies": [
+   {"file": "currency-trading-for-dummies.pdf", "edition": "2nd edition, 2011", "text": "text", "pages": 332, "primary": true, "checked": "2026-12-18"}
+  ],
+  "dave-landry-on-swing-trading": [
+   {"file": "dave-landry-on-swing-trading.pdf", "edition": "2001", "text": "scan", "pages": 250, "primary": true, "checked": "2026-12-18"}
+  ],
+  "day-trading-and-swing-trading-the-currency-market": [
+   {"file": "day-trading-and-swing-trading-the-currency-market-1e.pdf", "edition": "1st edition, 2005 (Day Trading the Currency Market)", "text": "text", "pages": 120, "checked": "2026-12-18"},
+   {"file": "day-trading-and-swing-trading-the-currency-market-2e.pdf", "edition": "2nd edition, 2008", "text": "text", "pages": 307, "primary": true, "checked": "2026-12-18"}
+  ],
+  "day-trading-for-dummies": [
+   {"file": "day-trading-for-dummies-3e.epub", "edition": "3rd edition, 2014", "text": "ebook", "primary": true, "checked": "2026-12-18"},
+   {"file": "day-trading-for-dummies-3e.pdf", "edition": "3rd edition, 2014", "text": "text", "pages": 363, "checked": "2026-12-18"},
+   {"file": "day-trading-for-dummies-1e.pdf", "edition": "1st edition, 2008", "text": "text", "pages": 363, "checked": "2026-12-18"}
+  ],
+  "dual-momentum-investing": [
+   {"file": "dual-momentum-investing.epub", "edition": "2015", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "encyclopedia-of-chart-patterns": [
+   {"file": "encyclopedia-of-chart-patterns.pdf", "edition": "2nd edition, 2005", "text": "text", "pages": 1035, "primary": true, "checked": "2026-12-18"}
+  ],
+  "essentials-of-foreign-exchange-trading": [
+   {"file": "essentials-of-foreign-exchange-trading.pdf", "edition": "2009", "text": "text", "pages": 240, "primary": true, "checked": "2026-12-18"}
+  ],
+  "evidence-based-technical-analysis-david-aronson": [
+   {"file": "evidence-based-technical-analysis-david-aronson.pdf", "edition": "2007", "text": "text", "pages": 544, "primary": true, "checked": "2026-12-18"}
+  ],
+  "extraordinary-popular-delusions": [
+   {"file": "extraordinary-popular-delusions.pdf", "edition": "2001 printing", "text": "text", "pages": 499, "primary": true, "checked": "2026-12-18"}
+  ],
+  "flash-boys-michael-lewis": [
+   {"file": "flash-boys-michael-lewis.epub", "edition": "2015", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "fooled-by-randomness-nassim-taleb": [
+   {"file": "fooled-by-randomness-nassim-taleb.pdf", "edition": "2nd edition, 2005", "text": "text", "pages": 219, "checked": "2026-12-18"},
+   {"file": "fooled-by-randomness-nassim-taleb.epub", "edition": "2nd edition, 2005", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "forex-for-beginners": [
+   {"file": "forex-for-beginners.pdf", "edition": "2012", "text": "text", "pages": 255, "primary": true, "checked": "2026-12-18"}
+  ],
+  "forex-patterns-and-probabilities": [
+   {"file": "forex-patterns-and-probabilities.pdf", "edition": "2007", "text": "text", "pages": 271, "primary": true, "checked": "2026-12-18"}
+  ],
+  "forex-trading-secrets": [
+   {"file": "forex-trading-secrets.pdf", "edition": "2010", "text": "text", "pages": 337, "primary": true, "checked": "2026-12-18"}
+  ],
+  "fundamental-analysis-for-dummies": [
+   {"file": "fundamental-analysis-for-dummies.pdf", "edition": "2009", "text": "text", "pages": 387, "primary": true, "checked": "2026-12-18"}
+  ],
+  "getting-started-in-candlestick-charting": [
+   {"file": "getting-started-in-candlestick-charting.pdf", "edition": "2008", "text": "text", "pages": 276, "primary": true, "checked": "2026-12-18"}
+  ],
+  "harmonic-trading-volume-one": [
+   {"file": "harmonic-trading-volume-one.pdf", "edition": "2010", "text": "text", "pages": 273, "primary": true, "checked": "2026-12-18"}
+  ],
+  "harmonic-trading-volume-two": [
+   {"file": "harmonic-trading-volume-two.pdf", "edition": "2010", "text": "text", "pages": 289, "primary": true, "checked": "2026-12-18"}
+  ],
+  "high-probability-trading-strategies": [
+   {"file": "high-probability-trading-strategies.pdf", "edition": "2008", "text": "text", "pages": 290, "primary": true, "checked": "2026-12-18"}
+  ],
+  "how-to-day-trade-for-a-living": [
+   {"file": "how-to-day-trade-for-a-living.epub", "edition": "3rd edition", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "how-to-make-a-living-trading-foreign-exchange": [
+   {"file": "how-to-make-a-living-trading-foreign-exchange.pdf", "edition": "2010", "text": "text", "pages": 208, "primary": true, "checked": "2026-12-18"}
+  ],
+  "how-to-make-money-in-stocks-william-oneil": [
+   {"file": "how-to-make-money-in-stocks-william-oneil.mobi", "edition": "4th edition, 2009", "text": "ebook", "checked": "2026-12-18"},
+   {"file": "how-to-make-money-in-stocks-william-oneil.pdf", "edition": "4th edition, 2009", "text": "text", "pages": 465, "checked": "2026-12-18"},
+   {"file": "how-to-make-money-in-stocks-william-oneil.epub", "edition": "4th edition, 2009", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "inside-the-currency-market": [
+   {"file": "inside-the-currency-market.pdf", "edition": "2011", "text": "text", "pages": 328, "primary": true, "checked": "2026-12-18"}
+  ],
+  "intermarket-trading-strategies": [
+   {"file": "intermarket-trading-strategies.pdf", "edition": "2009", "text": "text", "pages": 429, "primary": true, "checked": "2026-12-18"}
+  ],
+  "irrational-exuberance": [
+   {"file": "irrational-exuberance-3e.pdf", "edition": "3rd edition, 2016", "text": "text", "pages": 393, "primary": true, "checked": "2026-12-18"},
+   {"file": "irrational-exuberance-1e.pdf", "edition": "1st edition, 2000", "text": "text", "pages": 319, "checked": "2026-12-18"},
+   {"file": "irrational-exuberance-2e.epub", "edition": "2nd edition, 2006", "text": "ebook", "checked": "2026-12-18"}
+  ],
+  "japanese-candlestick-charting-techniques": [
+   {"file": "japanese-candlestick-charting-techniques-2e.pdf", "edition": "2nd edition, 2001", "text": "text", "pages": 298, "primary": true, "checked": "2026-12-18"},
+   {"file": "japanese-candlestick-charting-techniques-1e.pdf", "edition": "1st edition, 1991", "text": "text", "pages": 331, "checked": "2026-12-18"}
+  ],
+  "jesse-livermore-worlds-greatest-stock-trader": [
+   {"file": "jesse-livermore-worlds-greatest-stock-trader.pdf", "edition": "2001", "text": "text", "pages": 334, "primary": true, "checked": "2026-12-18"}
+  ],
+  "liars-poker-michael-lewis": [
+   {"file": "liars-poker-michael-lewis.pdf", "text": "text", "pages": 236, "primary": true, "checked": "2026-12-18"}
+  ],
+  "long-term-secrets-to-short-term-trading": [
+   {"file": "long-term-secrets-to-short-term-trading.pdf", "edition": "1999", "text": "text", "pages": 255, "primary": true, "checked": "2026-12-18"}
+  ],
+  "margin-of-safety": [
+   {"file": "margin-of-safety.pdf", "primary": true, "checked": null}
+  ],
+  "market-wizards-jack-schwager": [
+   {"file": "market-wizards-jack-schwager.pdf", "edition": "2012", "text": "text", "pages": 215, "primary": true, "checked": "2026-12-18"}
+  ],
+  "mastering-the-trade": [
+   {"file": "mastering-the-trade-2e.pdf", "edition": "2nd edition, 2012", "text": "text", "pages": 525, "primary": true, "checked": "2026-12-18"},
+   {"file": "mastering-the-trade-2e-annotated.pdf", "edition": "2nd edition, 2012, with highlights", "text": "text", "pages": 525, "checked": "2026-12-18"},
+   {"file": "mastering-the-trade-1e.pdf", "edition": "1st edition, 2006", "text": "scan", "pages": 213, "checked": "2026-12-18"}
+  ],
+  "millionaire-traders": [
+   {"file": "millionaire-traders.pdf", "edition": "2007", "text": "scan", "pages": 415, "primary": true, "checked": "2026-12-18"}
+  ],
+  "money-men": [
+   {"file": "money-men.pdf", "primary": true, "checked": null}
+  ],
+  "moneyball": [
+   {"file": "moneyball.mobi", "edition": "2004", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "naked-forex": [
+   {"file": "naked-forex.pdf", "edition": "2012", "text": "text", "pages": 290, "primary": true, "checked": "2026-12-18"}
+  ],
+  "new-frontiers-in-technical-analysis": [
+   {"file": "new-frontiers-in-technical-analysis.pdf", "edition": "2011", "text": "text", "pages": 345, "primary": true, "checked": "2026-12-18"}
+  ],
+  "one-up-on-wall-street": [
+   {"file": "one-up-on-wall-street.part1.pdf", "primary": true, "checked": null},
+   {"file": "one-up-on-wall-street.part2.pdf", "primary": true, "checked": null},
+   {"file": "one-up-on-wall-street.part3.pdf", "primary": true, "checked": null},
+   {"file": "one-up-on-wall-street.epub", "edition": "2000", "text": "ebook", "checked": "2026-12-18"}
+  ],
+  "option-spread-strategies": [
+   {"file": "option-spread-strategies.pdf", "edition": "2009", "text": "text", "pages": 282, "primary": true, "checked": "2026-12-18"}
+  ],
+  "option-volatility-and-pricing": [
+   {"file": "option-volatility-and-pricing.pdf", "edition": "2nd edition, 1994", "text": "scan", "pages": 475, "primary": true, "checked": "2026-12-18"}
+  ],
+  "principles-life-and-work": [
+   {"file": "principles-life-and-work.epub", "edition": "2017", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "principles-of-corporate-finance": [
+   {"file": "principles-of-corporate-finance-7e.part1.pdf", "primary": true, "checked": null},
+   {"file": "principles-of-corporate-finance-7e.part2.pdf", "primary": true, "checked": null},
+   {"file": "principles-of-corporate-finance-7e.part3.pdf", "primary": true, "checked": null}
+  ],
+  "reminiscences-of-a-stock-operator-edwin-lefevre": [
+   {"file": "reminiscences-of-a-stock-operator-edwin-lefevre-2005.epub", "edition": "Wiley, 2005", "text": "ebook", "checked": "2026-12-18"},
+   {"file": "reminiscences-of-a-stock-operator-edwin-lefevre-2008.pdf", "edition": "2008", "text": "text", "pages": 348, "restricted": true, "checked": "2026-12-18"},
+   {"file": "reminiscences-of-a-stock-operator-edwin-lefevre-2006.pdf", "edition": "2006", "text": "text", "pages": 181, "checked": "2026-12-18"},
+   {"file": "reminiscences-of-a-stock-operator-edwin-lefevre-2008.epub", "edition": "2008", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "sentiment-in-the-forex-market": [
+   {"file": "sentiment-in-the-forex-market.pdf", "edition": "2008", "text": "text", "pages": 211, "primary": true, "checked": "2026-12-18"}
+  ],
+  "stock-market-wizards-jack-schwager": [
+   {"file": "stock-market-wizards-jack-schwager.pdf", "edition": "2001", "text": "text", "pages": 177, "primary": true, "checked": "2026-12-18"}
+  ],
+  "swing-trading-for-dummies": [
+   {"file": "swing-trading-for-dummies.pdf", "edition": "2008", "text": "text", "pages": 363, "primary": true, "checked": "2026-12-18"}
+  ],
+  "technical-analysis-and-stock-market-profits": [
+   {"file": "technical-analysis-and-stock-market-profits.pdf", "edition": "2005 edition", "text": "text", "pages": 473, "primary": true, "checked": "2026-12-18"}
+  ],
+  "technical-analysis-explained": [
+   {"file": "technical-analysis-explained.pdf", "edition": "4th edition, 2002", "text": "scan", "pages": 329, "primary": true, "checked": "2026-12-18"}
+  ],
+  "technical-analysis-for-dummies": [
+   {"file": "technical-analysis-for-dummies.pdf", "edition": "2nd edition, 2011", "text": "text", "pages": 364, "primary": true, "checked": "2026-12-18"}
+  ],
+  "technical-analysis-for-the-trading-professional": [
+   {"file": "technical-analysis-for-the-trading-professional.pdf", "edition": "2nd edition, 2012", "text": "text", "pages": 221, "primary": true, "checked": "2026-12-18"}
+  ],
+  "technical-analysis-of-stock-trends": [
+   {"file": "technical-analysis-of-stock-trends.pdf", "edition": "9th edition, 2007", "text": "text", "pages": 835, "primary": true, "checked": "2026-12-18"}
+  ],
+  "technical-analysis-of-stock-trends-explained": [
+   {"file": "technical-analysis-of-stock-trends-explained.mobi", "edition": "2013", "text": "ebook", "checked": "2026-12-18"},
+   {"file": "technical-analysis-of-stock-trends-explained.epub", "edition": "2013", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "technical-analysis-of-the-financial-markets-john-murphy": [
+   {"file": "technical-analysis-of-the-financial-markets-john-murphy.pdf", "edition": "1999", "text": "scan", "pages": 585, "primary": true, "checked": "2026-12-18"}
+  ],
+  "technical-analysis-the-complete-resource": [
+   {"file": "technical-analysis-the-complete-resource-1e.pdf", "edition": "1st edition, 2006", "text": "text", "pages": 656, "checked": "2026-12-18"},
+   {"file": "technical-analysis-the-complete-resource-2e.pdf", "edition": "2nd edition, 2010", "text": "text", "pages": 700, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-10-essentials-of-forex-trading": [
+   {"file": "the-10-essentials-of-forex-trading.pdf", "edition": "2007", "text": "text", "pages": 236, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-alchemy-of-finance": [
+   {"file": "the-alchemy-of-finance.pdf", "edition": "2nd edition, 1994", "text": "text", "pages": 389, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-art-and-science-of-technical-analysis-adam-grimes": [
+   {"file": "the-art-and-science-of-technical-analysis-adam-grimes-annotated.pdf", "edition": "2012, with highlights", "text": "text", "pages": 481, "checked": "2026-12-18"},
+   {"file": "the-art-and-science-of-technical-analysis-adam-grimes.pdf", "edition": "2012", "text": "text", "pages": 481, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-big-short-michael-lewis": [
+   {"file": "the-big-short-michael-lewis.epub", "edition": "2011", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-candlestick-course": [
+   {"file": "the-candlestick-course.pdf", "edition": "2003", "text": "scan", "pages": 225, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-commitments-of-traders-bible": [
+   {"file": "the-commitments-of-traders-bible.pdf", "edition": "2008", "text": "text", "pages": 310, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-complete-trading-course": [
+   {"file": "the-complete-trading-course.pdf", "edition": "2011", "text": "text", "pages": 273, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-complete-turtletrader-michael-covel": [
+   {"file": "the-complete-turtletrader-michael-covel.pdf", "edition": "2007", "text": "text", "pages": 269, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-disciplined-trader": [
+   {"file": "the-disciplined-trader.pdf", "edition": "1990", "text": "text", "pages": 185, "primary": true, "checked": "2026-12-18"},
+   {"file": "the-disciplined-trader-annotated.pdf", "edition": "1990, with highlights", "text": "text", "pages": 185, "checked": "2026-12-18"}
+  ],
+  "the-encyclopedia-of-trading-strategies": [
+   {"file": "the-encyclopedia-of-trading-strategies.pdf", "edition": "2000", "text": "text", "pages": 387, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-essays-of-warren-buffett": [
+   {"file": "the-essays-of-warren-buffett-1998.pdf", "primary": true, "checked": null}
+  ],
+  "the-five-rules-for-successful-stock-investing": [
+   {"file": "the-five-rules-for-successful-stock-investing.pdf", "edition": "2004", "text": "scan", "pages": 387, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-intelligent-investor": [
+   {"file": "the-intelligent-investor.mobi", "edition": "revised edition with Zweig commentary, 2003", "text": "ebook", "checked": "2026-12-18"},
+   {"file": "the-intelligent-investor.pdf", "edition": "revised edition with Zweig commentary, 2003", "text": "text", "pages": 643, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-little-book-of-common-sense-investing": [
+   {"file": "the-little-book-of-common-sense-investing.pdf", "edition": "2007", "text": "text", "pages": 243, "checked": "2026-12-18"},
+   {"file": "the-little-book-of-common-sense-investing.epub", "edition": "2007", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-little-book-of-currency-trading": [
+   {"file": "the-little-book-of-currency-trading.pdf", "edition": "2010", "text": "text", "pages": 58, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-little-book-that-still-beats-the-market": [
+   {"file": "the-little-book-that-still-beats-the-market-1e-2006.pdf", "edition": "1st edition, 2006 (The Little Book That Beats the Market)", "text": "text", "pages": 178, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-market-guys-five-points-for-trading-success": [
+   {"file": "the-market-guys-five-points-for-trading-success.pdf", "edition": "2007", "text": "text", "pages": 337, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-master-swing-trader": [
+   {"file": "the-master-swing-trader.pdf", "edition": "2001", "text": "text", "pages": 377, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-master-swing-trader-toolkit": [
+   {"file": "the-master-swing-trader-toolkit.pdf", "edition": "2010", "text": "text", "pages": 353, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-most-important-thing": [
+   {"file": "the-most-important-thing-illuminated.pdf", "primary": true, "checked": null}
+  ],
+  "the-new-market-wizards-jack-schwager": [
+   {"file": "the-new-market-wizards-jack-schwager.pdf", "edition": "1992", "text": "text", "pages": 191, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-new-new-thing": [
+   {"file": "the-new-new-thing.epub", "edition": "2014 printing", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-new-trading-for-a-living": [
+   {"file": "the-new-trading-for-a-living-1993-trading-for-a-living.pdf", "edition": "Trading for a Living, 1993 (the original book)", "text": "text", "pages": 312, "checked": "2026-12-18"},
+   {"file": "the-new-trading-for-a-living-study-guide.pdf", "edition": "Study Guide, 2014", "text": "text", "pages": 162, "checked": "2026-12-18"},
+   {"file": "the-new-trading-for-a-living.pdf", "edition": "2014", "text": "text", "pages": 303, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-sensible-guide-to-forex": [
+   {"file": "the-sensible-guide-to-forex.pdf", "edition": "2012", "text": "text", "pages": 367, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-snowball": [
+   {"file": "the-snowball.pdf", "edition": "2009", "text": "text", "pages": 641, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-trend-following-bible": [
+   {"file": "the-trend-following-bible.pdf", "edition": "2012", "text": "text", "pages": 210, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-visual-investor": [
+   {"file": "the-visual-investor.pdf", "edition": "2nd edition, 2009", "text": "text", "pages": 337, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-warren-buffett-way": [
+   {"file": "the-warren-buffett-way-2e.pdf", "edition": "2nd edition, 2005", "text": "text", "pages": 267, "primary": true, "checked": "2026-12-18"}
+  ],
+  "thinking-fast-and-slow": [
+   {"file": "thinking-fast-and-slow.pdf", "primary": true, "checked": null}
+  ],
+  "timing-solutions-for-swing-traders": [
+   {"file": "timing-solutions-for-swing-traders.pdf", "edition": "2012", "text": "text", "pages": 242, "primary": true, "checked": "2026-12-18"}
+  ],
+  "trade-like-a-pro": [
+   {"file": "trade-like-a-pro.pdf", "edition": "2009", "text": "text", "pages": 288, "primary": true, "checked": "2026-12-18"}
+  ],
+  "trade-what-you-see": [
+   {"file": "trade-what-you-see.pdf", "edition": "2007", "text": "text", "pages": 225, "primary": true, "checked": "2026-12-18"}
+  ],
+  "trade-your-way-to-financial-freedom": [
+   {"file": "trade-your-way-to-financial-freedom.pdf", "edition": "2nd edition, 2006", "text": "text", "pages": 181, "primary": true, "checked": "2026-12-18"}
+  ],
+  "trading-binary-options": [
+   {"file": "trading-binary-options.pdf", "edition": "2nd edition, 2016", "text": "text", "pages": 226, "primary": true, "checked": "2026-12-18"}
+  ],
+  "trading-etfs": [
+   {"file": "trading-etfs.pdf", "edition": "2nd edition, 2012", "text": "text", "pages": 204, "primary": true, "checked": "2026-12-18"}
+  ],
+  "trading-for-dummies": [
+   {"file": "trading-for-dummies.pdf", "edition": "2nd edition, 2009", "text": "text", "pages": 387, "primary": true, "checked": "2026-12-18"}
+  ],
+  "trading-in-the-zone-mark-douglas": [
+   {"file": "trading-in-the-zone-mark-douglas.pdf", "edition": "2000", "text": "text", "pages": 144, "primary": true, "checked": "2026-12-18"}
+  ],
+  "trading-price-action-trends": [
+   {"file": "trading-price-action-trends.pdf", "edition": "2011", "text": "text", "pages": 479, "primary": true, "checked": "2026-12-18"}
+  ],
+  "trading-with-ichimoku-clouds": [
+   {"file": "trading-with-ichimoku-clouds.pdf", "edition": "2010", "text": "text", "pages": 237, "primary": true, "checked": "2026-12-18"}
+  ],
+  "trend-following-michael-covel": [
+   {"file": "trend-following-michael-covel.pdf", "edition": "2009 edition", "text": "text", "pages": 467, "primary": true, "checked": "2026-12-18"}
+  ],
+  "trend-trading-for-a-living": [
+   {"file": "trend-trading-for-a-living.pdf", "edition": "2007", "text": "text", "pages": 360, "primary": true, "checked": "2026-12-18"}
+  ],
+  "understanding-price-action": [
+   {"file": "understanding-price-action.pdf", "edition": "2014", "text": "text", "pages": 438, "primary": true, "checked": "2026-12-18"}
+  ],
+  "university-of-berkshire-hathaway": [
+   {"file": "university-of-berkshire-hathaway.mobi", "edition": "2017", "text": "ebook", "checked": "2026-12-18"},
+   {"file": "university-of-berkshire-hathaway.epub", "edition": "2017", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "visual-guide-to-chart-patterns": [
+   {"file": "visual-guide-to-chart-patterns.pdf", "edition": "2012", "text": "text", "pages": 344, "primary": true, "checked": "2026-12-18"}
+  ],
+  "way-of-the-turtle-curtis-faith": [
+   {"file": "way-of-the-turtle-curtis-faith.pdf", "edition": "2007", "text": "text", "pages": 313, "primary": true, "checked": "2026-12-18"}
+  ],
+  "when-genius-failed-roger-lowenstein": [
+   {"file": "when-genius-failed-roger-lowenstein.epub", "edition": "2001", "text": "ebook", "primary": true, "checked": "2026-12-18"},
+   {"file": "when-genius-failed-roger-lowenstein.pdf", "edition": "2001", "text": "text", "pages": 246, "checked": "2026-12-18"}
+  ]
+ }
+}

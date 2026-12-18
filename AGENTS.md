@@ -14,6 +14,7 @@ Built with Astro, deployed to GitHub Pages by GitHub Actions. Audio and covers l
 | `site.config.mjs` | **All addresses**: site URL, base path, R2 media URL, analytics token. Change a domain here only. |
 | `src/content.config.ts` | The schema. The build fails if a book file doesn't match it. |
 | `src/` | Layouts, components, pages, player and search scripts, styles. |
+| `qa/copies.json` | Which books have a copy that Asaf supplied, and which file to summarize from. The files are in his Google Drive, never here. See "Book copies". |
 | `qa/`, `.claude/agents/qa-*.md`, `.claude/commands/qa-run.md` | Quality control of the summaries before high-quality recording. Start with `qa/README.md`. |
 | `scripts/record/` | Recording a summary with Gemini TTS (trial, one book). Start with `scripts/record/README.md`. Output goes to `recordings/`, which is not in git. |
 | `narration/` | Derived read-aloud scripts. Not published, never a replacement for `content/books/`. |
@@ -62,6 +63,15 @@ Summary paragraphs, separated by a blank line.
 Optional fields: `subtitle` (edition note), `tags`, `level` (`מבוא` / `בינוני` / `מתקדם`), `takeaways` (list, shown instead of the blurb at the top of the book page), `chapters` (`[{title, start}]`, seconds, shown as a clickable table of contents), `updated`, `provenance: unverified`, `qa_status` and `qa_date` (written only by the quality-control run), `rerecorded` (date of the final re-recording; see Rules).
 
 To mark a planned book as recorded: add `audio.file`, change `status` to `recorded`, add the summary body.
+
+## Book copies
+
+Asaf supplies copies of books (PDF, EPUB, MOBI). A copy is the primary source for that book's summary: when a book has one, the summary is written from it, not from reviews.
+
+- The files live in Asaf's Google Drive, in the folder named in `qa/copies.json` (`folder`), as `<slug>[-<edition>].<ext>`. They are never committed to this repository and never linked from it (the repository is public).
+- `qa/copies.json` lists the books that have a copy, the file to summarize from (`primary`), and whether it has a text layer (`scan` needs OCR). **Before writing or reviewing a summary, look the book up there.** If it is listed, get the copy first. If you cannot get it, stop and ask Asaf; do not fall back to secondary sources.
+- When Asaf uploads a new copy: check that it really is that book (title page, copyright page, page count), save it to the Drive folder under the book's slug, and add it to `qa/copies.json` in a PR. If the book is not in the list yet, add `content/books/<slug>.md` with `status: planned` in the same PR.
+- The quotation limits in `qa/README.md` apply: at most 25 words per quote and 8 quotes per summary.
 
 ## Rules
 
