@@ -93,18 +93,18 @@ Every recorded summary goes through `/qa-run` (five reviewer agents, a chief edi
 
 ## Status Sheet
 
-Asaf follows the state of every book in one Claude Sheet: **"ספריית ההשקעות: מצב כל הספרים"**, https://claude.ai/artifact/Kv8QQVgmzhozAUf3HYcwNB, sheet `כל הספרים`, one row per book, found by its slug in column L.
+Asaf follows the state of every book in one Claude Sheet: **"ספריית ההשקעות: מצב כל הספרים"**, https://claude.ai/artifact/Kv8QQVgmzhozAUf3HYcwNB, sheet `מצב הספרים`, one row per book, found by its slug in column L (the table starts under a summary block; its header is the row that starts with `דירוג`).
 
 **Every conversation and every agent that finishes an action that changes a book's status updates that book's row in the same task**, before reporting to Asaf:
 
 | When | Column | Write |
 |---|---|---|
-| A copy of the book was uploaded, verified and saved in Drive (`ספריית ההשקעות - עותקי ספרים`) | D `עותק מקור` | `יש (pdf)` (the formats saved) |
+| A copy of the book was uploaded, verified and saved in Drive (`ספריית ההשקעות - עותקי ספרים`) | D `עותק מקור` | `יש` |
 | A QA run set `qa_status` to `approved` / `approved-after-fixes` and the PR was merged | E `כתיבה מחדש / עריכה` | `כן, נכתב מחדש מעותק הספר` or `כן, נערך ונבדק` |
-| A final recording was uploaded and `rerecorded` merged | F `הקלטה מחדש`, G `גרסה סופית`, K `באתר` | `כן (DD.MM.YYYY)`, `כן`, `מוקלט, גרסה סופית` |
-| A new book file was added | a new row | all columns, as the rows above it |
+| A final recording was uploaded and `rerecorded` merged | F `הקלטה מחדש`, G `גרסה סופית`, K `באתר` | the upload date, `כן`, `גרסה סופית` |
+| A new book file was added, or `qa/priority.json` changed | a new row, or column A `דירוג` | all columns, as the rows above it |
 
-Rows whose G is `כן` turn green by themselves. Write the cells through the Claude Docs connector (its `guide` with `topic.sheets` first). If the connector is not available in the session, say so to Asaf in the report instead of skipping silently.
+Columns D, E, G and K are dropdowns: write one of their options. Rows whose G is `כן` turn green by themselves. Write the cells through the Claude Docs connector (its `guide` with `topic.sheets` first). If the connector is not available in the session, say so to Asaf in the report instead of skipping silently.
 
 ## Run locally
 
