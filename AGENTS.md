@@ -83,13 +83,28 @@ This is the last step of re-recording a book, and it belongs to whoever (person 
 2. **Upload** the final MP3 to R2 as `audio/<slug>.mp3` (the same name replaces the old recording). Confirm the new file is really there.
 3. **Then, in the same task, mark the book as final:** in `content/books/<slug>.md` add `rerecorded: <today, YYYY-MM-DD>`. If the file has `audio.duration` or `chapters`, update them to the new recording (remove `chapters` if they no longer match).
 4. **Open a content-only PR** that changes only that book's file (one book or one batch of books, no code). When it is merged and deployed, the "טיוטה" label disappears and the filter counter goes up.
-5. **Check after deploy:** the book page has no draft note, and the counter on the home page includes it. Report the result to Asaf.
+5. **Check after deploy:** the book page has no draft note, and the counter on the home page includes it. Update the status Sheet (see "Status Sheet"). Report the result to Asaf.
 
 Do not set `rerecorded` before the new file is on R2 (the site would call the old audio final), and never for a book that is not QA-approved. Do not remove `rerecorded` unless Asaf asks.
 
 ## Quality control
 
 Every recorded summary goes through `/qa-run` (five reviewer agents, a chief editor, a verifier) before it is re-recorded. Only books with `qa_status: approved` or `approved-after-fixes` go to recording. Pilot: one book per run; afterwards batches of 5. Spelling of names follows `qa/glossary.yml`; read-aloud rules are in `qa/tts-rules.md`. Check a summary mechanically with `node scripts/qa-lint.mjs <slug>`.
+
+## Status Sheet
+
+Asaf follows the state of every book in one Claude Sheet: **"ספריית ההשקעות: מצב כל הספרים"**, https://claude.ai/artifact/Kv8QQVgmzhozAUf3HYcwNB, sheet `כל הספרים`, one row per book, found by its slug in column L.
+
+**Every conversation and every agent that finishes an action that changes a book's status updates that book's row in the same task**, before reporting to Asaf:
+
+| When | Column | Write |
+|---|---|---|
+| A copy of the book was uploaded, verified and saved in Drive (`ספריית ההשקעות - עותקי ספרים`) | D `עותק מקור` | `יש (pdf)` (the formats saved) |
+| A QA run set `qa_status` to `approved` / `approved-after-fixes` and the PR was merged | E `כתיבה מחדש / עריכה` | `כן, נכתב מחדש מעותק הספר` or `כן, נערך ונבדק` |
+| A final recording was uploaded and `rerecorded` merged | F `הקלטה מחדש`, G `גרסה סופית`, K `באתר` | `כן (DD.MM.YYYY)`, `כן`, `מוקלט, גרסה סופית` |
+| A new book file was added | a new row | all columns, as the rows above it |
+
+Rows whose G is `כן` turn green by themselves. Write the cells through the Claude Docs connector (its `guide` with `topic.sheets` first). If the connector is not available in the session, say so to Asaf in the report instead of skipping silently.
 
 ## Run locally
 
