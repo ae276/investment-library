@@ -1,0 +1,296 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 2,
+      "quote": "owner-related business principles"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 2,
+      "quote": "העקרונות מדברים בשפה פשוטה: אנחנו מנהלים את החברה כבעלים, לא…"
+    },
+    "problem": "משפט של 48 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-03",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 2,
+      "quote": "באפט מבהיר כבר בפתיחה שהסטנדרט שלו למנהל הוא זה של בעל בית פ…"
+    },
+    "problem": "משפט של 38 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-04",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 4,
+      "quote": "מנגר"
+    },
+    "problem": "\"מנגר\" במקום \"מאנגר\" (Charlie Munger)",
+    "proposal": {
+      "old": "מנגר",
+      "new": "מאנגר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-05",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 5,
+      "quote": "intrinsic value"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-06",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 7,
+      "quote": "capital allocation"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-07",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 8,
+      "quote": "buybacks"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-08",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 11,
+      "quote": "circle of competence"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-09",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 14,
+      "quote": "ההיסטוריה מלמדת שרוב המיזוגים הגדולים מחסלים ערך לקונה, ובאפ…"
+    },
+    "problem": "משפט של 36 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-10",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 16,
+      "quote": "owner earnings"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-11",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 17,
+      "quote": "EBITDA"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-12",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 17,
+      "quote": "EBITDA"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-13",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 17,
+      "quote": "adjusted"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-14",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 17,
+      "quote": "באפט גם מזהיר מפני סדרת תיקונים מותאמים אישית, adjusted: הוצ…"
+    },
+    "problem": "משפט של 37 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-15",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 21,
+      "quote": "institutional imperative"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-16",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 24,
+      "quote": "fat pitch"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-17",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 30,
+      "quote": "IQ"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-18",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 31,
+      "quote": "franchise"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-19",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 31,
+      "quote": "commodity"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-20",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 41,
+      "quote": "מנגר"
+    },
+    "problem": "\"מנגר\" במקום \"מאנגר\" (Charlie Munger)",
+    "proposal": {
+      "old": "מנגר",
+      "new": "מאנגר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-21",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 43,
+      "quote": "ovarian lottery"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-22",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "major",
+    "location": {
+      "paragraph": 44,
+      "quote": "המסרים המרכזיים: ערך פנימי ומרווח ביטחון הם היסוד; הקצאת הון…"
+    },
+    "problem": "משפט של 67 מילים",
+    "confidence": 1
+  }
+]

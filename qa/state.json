@@ -366,7 +366,9 @@
       "state": "pending"
     },
     "competitive-strategy": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-18",
+      "run": "batch-04"
     },
     "concentrated-investing": {
       "state": "pending"
@@ -533,7 +535,9 @@
       "state": "pending"
     },
     "fooled-by-randomness-nassim-taleb": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-18",
+      "run": "batch-04"
     },
     "fooling-some-of-the-people": {
       "state": "pending"
@@ -638,7 +642,9 @@
       "state": "pending"
     },
     "inside-the-yield-book": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-18",
+      "run": "batch-04"
     },
     "intelligent-asset-allocator": {
       "state": "pending"
@@ -880,7 +886,9 @@
       "state": "pending"
     },
     "poor-charlies-almanack": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-18",
+      "run": "batch-04"
     },
     "positional-option-trading-euan-sinclair": {
       "state": "pending"
@@ -933,7 +941,9 @@
       "state": "pending"
     },
     "reminiscences-of-a-stock-operator-edwin-lefevre": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-18",
+      "run": "batch-04"
     },
     "richer-wiser-happier": {
       "state": "pending"
@@ -1079,7 +1089,9 @@
       "state": "pending"
     },
     "the-black-swan": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-18",
+      "run": "batch-04"
     },
     "the-bond-king": {
       "state": "pending"
@@ -1141,7 +1153,9 @@
       "state": "pending"
     },
     "the-essays-of-warren-buffett": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-18",
+      "run": "batch-04"
     },
     "the-everything-store": {
       "state": "pending"
@@ -1150,7 +1164,9 @@
       "state": "pending"
     },
     "the-five-rules-for-successful-stock-investing": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-18",
+      "run": "batch-04"
     },
     "the-flaw-of-averages-sam-savage": {
       "state": "pending"
@@ -1262,7 +1278,9 @@
       "state": "pending"
     },
     "the-little-book-that-builds-wealth": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-18",
+      "run": "batch-04"
     },
     "the-little-book-that-still-beats-the-market": {
       "state": "pending"
@@ -1496,7 +1514,9 @@
       "state": "pending"
     },
     "valuation-mckinsey": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-18",
+      "run": "batch-04"
     },
     "value-investing-tools-and-techniques": {
       "state": "pending"
