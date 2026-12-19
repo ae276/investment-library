@@ -366,9 +366,18 @@
       "state": "pending"
     },
     "competitive-strategy": {
-      "state": "in-review",
-      "date": "2026-12-18",
-      "run": "batch-04"
+      "state": "needs-decision",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.7
     },
     "concentrated-investing": {
       "state": "pending"
@@ -535,9 +544,18 @@
       "state": "pending"
     },
     "fooled-by-randomness-nassim-taleb": {
-      "state": "in-review",
-      "date": "2026-12-18",
-      "run": "batch-04"
+      "state": "needs-decision",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.7
     },
     "fooling-some-of-the-people": {
       "state": "pending"
@@ -642,9 +660,18 @@
       "state": "pending"
     },
     "inside-the-yield-book": {
-      "state": "in-review",
-      "date": "2026-12-18",
-      "run": "batch-04"
+      "state": "needs-decision",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 3,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 3.9
     },
     "intelligent-asset-allocator": {
       "state": "pending"
@@ -886,9 +913,18 @@
       "state": "pending"
     },
     "poor-charlies-almanack": {
-      "state": "in-review",
-      "date": "2026-12-18",
-      "run": "batch-04"
+      "state": "needs-decision",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.3
     },
     "positional-option-trading-euan-sinclair": {
       "state": "pending"
@@ -941,9 +977,18 @@
       "state": "pending"
     },
     "reminiscences-of-a-stock-operator-edwin-lefevre": {
-      "state": "in-review",
-      "date": "2026-12-18",
-      "run": "batch-04"
+      "state": "needs-decision",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.4
     },
     "richer-wiser-happier": {
       "state": "pending"
@@ -1089,9 +1134,18 @@
       "state": "pending"
     },
     "the-black-swan": {
-      "state": "in-review",
-      "date": "2026-12-18",
-      "run": "batch-04"
+      "state": "needs-decision",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.3
     },
     "the-bond-king": {
       "state": "pending"
@@ -1153,9 +1207,18 @@
       "state": "pending"
     },
     "the-essays-of-warren-buffett": {
-      "state": "in-review",
-      "date": "2026-12-18",
-      "run": "batch-04"
+      "state": "needs-decision",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.5
     },
     "the-everything-store": {
       "state": "pending"
@@ -1164,9 +1227,18 @@
       "state": "pending"
     },
     "the-five-rules-for-successful-stock-investing": {
-      "state": "in-review",
-      "date": "2026-12-18",
-      "run": "batch-04"
+      "state": "needs-decision",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.3
     },
     "the-flaw-of-averages-sam-savage": {
       "state": "pending"
@@ -1278,9 +1350,18 @@
       "state": "pending"
     },
     "the-little-book-that-builds-wealth": {
-      "state": "in-review",
-      "date": "2026-12-18",
-      "run": "batch-04"
+      "state": "needs-decision",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.6
     },
     "the-little-book-that-still-beats-the-market": {
       "state": "pending"
@@ -1514,9 +1595,18 @@
       "state": "pending"
     },
     "valuation-mckinsey": {
-      "state": "in-review",
-      "date": "2026-12-18",
-      "run": "batch-04"
+      "state": "needs-decision",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 3,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.4
     },
     "value-investing-tools-and-techniques": {
       "state": "pending"

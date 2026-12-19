@@ -1,0 +1,300 @@
+{
+  "book": "the-five-rules-for-successful-stock-investing",
+  "reviewer": "language",
+  "round": "rewrite-review",
+  "scores": { "language": 4 },
+  "summary": "עברית כתובה, בהירה ברובה ונוחה להקראה. אין שגיאה שמשנה משמעות ואין הפרה של רשומה approved במילון: שמות החברות והאנשים עקביים לאורך הסיכום (וול מארט, מורנינגסטאר, ברקשייר, גרהם, הפדרל ריזרב ועוד), בלי צורות כפולות. הבעיות הן נקודתיות: כמה משפטים אליפטיים או מגושמים שנגרמו מדחיסה (סם וולטון, מנהלי הנכסים, מחשב בשנת אלפיים ושתיים), שגיאת התאמה אחת במין (שש עשרה אחוז), משפט אחד שבור (לגרום לומר), ושתי מילים שעלולות להישמע אחרת ממה שנכתב (מיקרה, מעלה). לא נבדקו מול מקורות מחוץ לספר שמות התרגום העברי של שני ספרים ברשימת הקריאה (פיליפ פישר, שילית): ללא כלי חיפוש ברשת בסבב הזה, ולכן אין ממצא עליהם. 30 ממצאים, כולם minor או style.",
+  "glossary_candidates": [
+    { "en": "Morningstar", "he": "מורנינגסטאר", "variants": ["מורנינגסטר"] },
+    { "en": "Pat Dorsey", "he": "דורסי", "variants": [] },
+    { "en": "Joe Mansueto", "he": "מנסואטו", "variants": ["מנסוטו"] },
+    { "en": "Wal-Mart", "he": "וול מארט", "variants": ["ולמארט", "וולמארט"] },
+    { "en": "Biomet", "he": "ביומט", "variants": [] },
+    { "en": "Advanced Micro Devices (AMD)", "he": "אי אם די", "variants": [] },
+    { "en": "Hewlett-Packard", "he": "היולט פקארד", "variants": ["הולט פקארד"] },
+    { "en": "Clorox", "he": "קלורוקס", "variants": [] },
+    { "en": "Dell", "he": "דל", "variants": [] },
+    { "en": "Cisco", "he": "סיסקו", "variants": [] },
+    { "en": "Anheuser-Busch", "he": "אנהייזר בוש", "variants": ["אנהויזר בוש"] },
+    { "en": "Kenneth French", "he": "קנת' פרנץ'", "variants": [], "note": "הרשומה הקיימת (draft, scope של a-random-walk) כוללת רק את שם המשפחה. לפי כלל th בסוף מילה (גלבריית, תורפ) כדאי להכריע אם השם הפרטי נכתב קנת או קנת'" }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "התהליך הבסיסי לפיו הוא לנתח" },
+      "problem": "\"לפיו\" אחרי \"התהליך הבסיסי\" נקרא כמו \"התהליך שלפיו\", ולא כמו \"לדבריו\". קשה להבין בקריאה ראשונה.",
+      "proposal": { "old": "התהליך הבסיסי לפיו הוא לנתח", "new": "התהליך הבסיסי, לדבריו, הוא לנתח" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "בעיניו זו בדיוק הנקודה בפילוסופיית השקעה" },
+      "problem": "\"בעיניו\" יכול להתייחס למשתתף באסיפה ולא לדורסי, ו\"הנקודה בפילוסופיית השקעה\" חסר ידיעה או סמיכות מתאימה.",
+      "proposal": { "old": "בעיניו זו בדיוק הנקודה בפילוסופיית השקעה", "new": "בעיני דורסי זו בדיוק הנקודה של פילוסופיית השקעה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 7, "quote": "דרך פשוטה לתחושת מחיר" },
+      "problem": "\"תחושת מחיר\" אינו ביטוי מקובל ואינו ברור באוזן.",
+      "proposal": { "old": "דרך פשוטה לתחושת מחיר", "new": "דרך פשוטה לקבל תחושה אם המחיר גבוה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "יש וולוורת'" },
+      "problem": "תעתיק עקבי: לפי הכלל במילון (th בסוף מילה נכתב ת בלי גרש, כמו גלבריית ותורפ) השם Woolworth נכתב בלי גרש. אין רשומה approved לשם הזה, לכן ביטחון בינוני.",
+      "proposal": { "old": "יש וולוורת'", "new": "יש וולוורת" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "והאם היה כדאי לקנות את כל החברה" },
+      "problem": "\"אם זה עסק מושך, והאם היה כדאי\": שני סוגי שאלה במשפט אחד. אחידות: \"ואם\".",
+      "proposal": { "old": "והאם היה כדאי לקנות את כל החברה", "new": "ואם היה כדאי לקנות את כל החברה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "נכסים זולים דווקא כשכולם מתרחקים מהם" },
+      "problem": "משפט בלי פועל או כינוי עזר: \"נכסים זולים\" נקרא כצירוף שם ולא כטענה. הבעיה בולטת בהקראה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1460: assets are cheap when everyone else is avoiding them" },
+      "proposal": { "old": "נכסים זולים דווקא כשכולם מתרחקים מהם", "new": "נכסים הם זולים דווקא כשכולם מתרחקים מהם" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "רווח חשבונאי אפשר לגרום לומר כמעט כל דבר" },
+      "problem": "משפט שבור דקדוקית: חסר \"לו\" או סדר מילים תקין, \"לגרום לומר\" נשמע כשגיאה.",
+      "proposal": { "old": "רווח חשבונאי אפשר לגרום לומר כמעט כל דבר", "new": "אפשר לגרום לרווח חשבונאי לומר כמעט כל דבר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "הקצר מכולם" },
+      "problem": "\"הקצר מכולם\" בלי שם עצם: לא ברור מה קצר. מההקשר, היתרון.",
+      "proposal": { "old": "בידול אמיתי הוא לרוב הקצר מכולם", "new": "בידול אמיתי הוא לרוב היתרון הקצר ביותר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 19, "quote": "ולווסטרן יוניון היו יותר ממאה ושבעים אלף נקודות" },
+      "problem": "\"נקודות\" בלי הסבר: לא ברור מה נספר. בספר מדובר במיקומים ברחבי העולם.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2178: With more than 170,000 locations worldwide" },
+      "proposal": { "old": "ולווסטרן יוניון היו יותר ממאה ושבעים אלף נקודות", "new": "ולווסטרן יוניון היו יותר ממאה ושבעים אלף מקומות פעילות ברחבי העולם" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "ובמאזן חוב של לקוח" },
+      "problem": "משפט משנה בלי פועל. אפשר להבין, אבל בהקראה נשמע קטוע.",
+      "proposal": { "old": "ובמאזן חוב של לקוח", "new": "ובמאזן נרשם חוב של לקוח" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 22, "quote": "שבעים הולכים על הדוכן והמלקחיים, ועשרים על נקניקיות" },
+      "problem": "משלב דיבורי (\"הולכים על\") בטקסט שכתוב בעברית כתובה.",
+      "proposal": { "old": "שבעים הולכים על הדוכן והמלקחיים, ועשרים על נקניקיות", "new": "שבעים מוקצים לדוכן ולמלקחיים, ועשרים לנקניקיות" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "אצל דל, שמוכרת סחורה" },
+      "problem": "\"שמוכרת סחורה\" נקרא כ\"שמוכרת מוצרים\" ומאבד את הרעיון של מוצר אחיד. בספר: commodity products.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3374: because it sells commodity products" },
+      "proposal": { "old": "אצל דל, שמוכרת סחורה", "new": "אצל דל, שמוכרת מוצרים אחידים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "סם וולטון ראה בהיפרמרקטים באירופה את המזון כשוק הבא" },
+      "problem": "משפט שקשה להבין בקריאה ראשונה: \"ראה בהיפרמרקטים את המזון כשוק הבא\". בספר, וולטון חזר מביקור באירופה, שם הרשתות בנו היפרמרקטים, והסיק שמזון יהיה השוק הגדול הבא של וול מארט. הניסוח המוצע שומר על אותה משמעות.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 4270-4272: After a trip to Europe... Walton figured that groceries could be Wal-Mart's next big market" },
+      "proposal": { "old": "סם וולטון ראה בהיפרמרקטים באירופה את המזון כשוק הבא", "new": "סם וולטון הסיק מביקור בהיפרמרקטים באירופה שהמזון יהיה השוק הגדול הבא של וול מארט" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "גם קיצוץ עלויות הוא מעלה, אבל" },
+      "problem": "\"הוא מעלה\" עלול להישמע \"מַעֲלֶה\" (raises) ולא \"מַעֲלָה\" (יתרון). משלב גבוה ובעייתי בהקראה.",
+      "proposal": { "old": "גם קיצוץ עלויות הוא מעלה, אבל", "new": "גם קיצוץ עלויות הוא דבר חיובי, אבל" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 30, "quote": "כרף, חברה לא פיננסית" },
+      "problem": "\"כרף,\" תלוי באוויר ומנותק מהמשפט. קריאה ראשונה מבלבלת.",
+      "proposal": { "old": "כרף, חברה לא פיננסית", "new": "לפי הרף שלו, חברה לא פיננסית" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "כשהמכירות זזות בעשרים אחוז, הרווח של הגרסה הממונפת זז בחמישים אחוז" },
+      "problem": "משלב דיבורי: \"זזות\" ו\"זז\" לתנודה בהכנסות וברווח. עברית כתובה מקבלת \"משתנות\".",
+      "proposal": { "old": "כשהמכירות זזות בעשרים אחוז, הרווח של הגרסה הממונפת זז בחמישים אחוז", "new": "כשהמכירות משתנות בעשרים אחוז, הרווח של הגרסה הממונפת משתנה בחמישים אחוז" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "ששת הסימנים תופסים כשני שלישים מהפיצוצים החשבונאיים" },
+      "problem": "\"תופסים\" אינו משמעות ברורה כאן. בספר: מי שמתבונן בששת הסימנים ימנע אולי כשני שלישים מהפיצוצים. הניסוח הקיים גם מוותר על \"אולי\", שהוא הסתייגות של המחבר. לבדיקת qa-fidelity.",
+      "evidence": { "url": "book-copy", "excerpt": "line 5769: will help you avoid maybe two-thirds of potential accounting-related blowups" },
+      "proposal": { "old": "ששת הסימנים תופסים כשני שלישים מהפיצוצים החשבונאיים", "new": "תשומת לב לששת הסימנים תמנע אולי כשני שלישים מהפיצוצים החשבונאיים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "מניה זולה לרוב מסוכנת פחות מיקרה" },
+      "problem": "\"מיקרה\" (מן + יקרה) נקרא בקלות \"מִקְרֶה\". בהקראה הרעיון הולך לאיבוד. חפיפה עם כלל 11 של qa-audio.",
+      "proposal": { "old": "מניה זולה לרוב מסוכנת פחות מיקרה", "new": "מניה זולה היא לרוב מסוכנת פחות ממניה יקרה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "והחלישה את כוח המיקוח שלה" },
+      "problem": "\"שלה\" דו-משמעי: וול מארט או קלורוקס. הכוונה לקלורוקס.",
+      "proposal": { "old": "והחלישה את כוח המיקוח שלה", "new": "והחלישה את כוח המיקוח של קלורוקס" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "היה מחייב לחכות למחיר של ארבעים ושלושה, ומקטין את הנזק" },
+      "problem": "ערבוב זמנים: \"היה מחייב\" (תנאי) ו\"מקטין\" (הווה).",
+      "proposal": { "old": "ומקטין את הנזק", "new": "והיה מקטין את הנזק" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "עם תשלומים של יותר מתשע מאות וחמישים מיליון דולר" },
+      "problem": "\"תשלומים\" בלי הקשר: לא ברור על מה. בספר מדובר בהלוואות ובהתחייבויות חוזיות שהחברה תצטרך לשלם.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 7572-7573: AMD will need to pay out more than $950 million to various parties between 2004 and 2006" },
+      "proposal": { "old": "עם תשלומים של יותר מתשע מאות וחמישים מיליון דולר", "new": "עם התחייבויות לתשלום של יותר מתשע מאות וחמישים מיליון דולר" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "דורסי היה מתעניין סביב עשרים וארבעה" },
+      "problem": "\"מתעניין\" אינו \"מעוניין לקנות\". המשמעות כאן היא נכונות לקנות במחיר מסוים.",
+      "proposal": { "old": "דורסי היה מתעניין סביב עשרים וארבעה", "new": "דורסי היה מעוניין לקנות סביב עשרים וארבעה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 57, "quote": "יחד עם שמו" },
+      "problem": "\"שמו\" דו-משמעי: שם הפרק או שם דורסי.",
+      "proposal": { "old": "וכל פרק נושא את שמות כותביו יחד עם שמו", "new": "וכל פרק נושא את שמות כותביו ואת שמו של דורסי" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 58, "quote": "עלתה הוצאת הבריאות" },
+      "problem": "\"הוצאת\" נקרא \"הוֹצָאַת\" (הוצאה לאור), ולא הוצאה כספית. בספר: health care spending.",
+      "evidence": { "url": "book-copy", "excerpt": "line 8654: total health care spending increased from 9 percent" },
+      "proposal": { "old": "עלתה הוצאת הבריאות", "new": "עלתה ההוצאה על בריאות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 60, "quote": "רוב הקונספטים נכשלים" },
+      "problem": "\"קונספט\" מילה לועזית שיש לה מקבילה עברית. מופיעה גם בהמשך הפסקה (\"אם הקונספט ניתן לשכפול\"). הצורה נפוצה בעברית מדוברת של מסעדנות, לכן רק הערת סגנון.",
+      "proposal": { "old": "רוב הקונספטים נכשלים", "new": "רוב הרעיונות נכשלים" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 63, "quote": "מרקורד שלוקח שנים לבנות" },
+      "problem": "\"מרקורד\" ביטוי לועזי עם מקבילה עברית מקובלת, ובהקראה נשמע כשיבוש.",
+      "proposal": { "old": "מרקורד שלוקח שנים לבנות", "new": "מהיסטוריית ביצועים שלוקחת שנים לבנות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-27",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 64, "quote": "הכלכלה כמעט אין שנייה לה" },
+      "problem": "משפט לא דקדוקי: \"הכלכלה כמעט אין שנייה לה\" חסר \"ש\" מקשרת.",
+      "proposal": { "old": "הכלכלה כמעט אין שנייה לה", "new": "יש כלכלה שכמעט אין שנייה לה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-28",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 65, "quote": "במחשב חזק ממנו בפחות מאלף" },
+      "problem": "\"חזק ממנו בפחות מאלף\" נקרא כהשוואה (חזק בפחות מאלף) ולא כמחיר. חסרה היחידה.",
+      "proposal": { "old": "במחשב חזק ממנו בפחות מאלף", "new": "במחשב חזק ממנו שעלה פחות מאלף דולר" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-29",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 66, "quote": "כשש עשרה אחוז" },
+      "problem": "אי התאמה במין: \"אחוז\" זכר, ולכן \"שישה עשר\". בשאר הטקסט הצורה הזכרית נשמרת (חמישה עשר אחוז, שמונה עשר אחוז).",
+      "proposal": { "old": "כשש עשרה אחוז", "new": "כשישה עשר אחוז" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-30",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 69, "quote": "ענפים מרוכזים כמו ביטחון" },
+      "problem": "\"ביטחון\" לבדו דו-משמעי (security או defense). מכוון לתעשיית הביטחון.",
+      "proposal": { "old": "ענפים מרוכזים כמו ביטחון", "new": "ענפים מרוכזים כמו תעשיית הביטחון" },
+      "confidence": 0.6
+    }
+  ]
+}

@@ -1696,6 +1696,12 @@ people:
     seen: [0, 0]
     status: draft
     why: "Meehl נהגה מִיל. נוסף מסבב batch-03 (15.12.2026)."
+  - en: Myron Scholes
+    he: שולס
+    variants: [שולז, שולטס]
+    seen: [14, 0, 0]
+    status: draft
+    why: "הצורה שבשימוש בכל הספרייה (עשרה סיכומים). 'שולז' הוצע והוחזר ב-batch-04 (the-black-swan), כדי לשמור על עקביות."
 terms:
   - en: hedge fund
     he: קרן גידור

@@ -1,0 +1,123 @@
+{
+  "book": "the-essays-of-warren-buffett",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "תזת הספר, לפי המבוא של קנינגהם (book-copy שורות 120-128): עקרונות הערכת השווי של גרהם ודוד צריכים להנחות את ההשקעה, והמנהלים הם נאמנים על ההון של בעלי המניות. הסיכום מציג אותה נכון ובמפורש כדברי קנינגהם. ההבחנה בין באפט, קנינגהם (המבוא והערות השוליים בסוגריים מרובעים) ומאנגר (שני הקטעים ממכתבי וסקו) נשמרת לאורך כל הטקסט. כל ממצא שנבדק מול העותק נמצא תקין, ולא נמצא תוכן מומצא שמיוחס לספר. נמצאו שמונה ממצאי minor: שנת הכנס בפתיחה לקוחה ממקור חיצוני, אינה מסומנת ככזו, ומקורות של קנינגהם עצמו סותרים אותה; פרט אחד שאינו בעותק ('ניסה פעמיים למכור'); וכמה הכללות קלות וניסוחים דו-משמעיים. בממד הסיכון אין ממצאים: כל עצה מיוחסת לבאפט או לקנינגהם עם שנת המכתב, יש הסתייגות בפתיחה ובסיום, שמונה ציטוטים מסומנים וכל אחד מהם קצר מ-25 מילים, ואין טענה פוגענית על אדם חי (הקטע של מאנגר על מילקן מתואר רק כביקורת על מודל, ומיוחס לו). ה-blurb, שדה ה-provenance וה-subtitle כבר הועברו לאסף ב-decisions.json (q1-q3), ולכן לא נפתחו עליהם ממצאים כפולים. ספירת המילים המכנית, 6,109, בתוך הטווח.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "קנינגהם הכין את האוסף לכנס שנערך בשנת אלף תשע מאות תשעים ושבע" },
+      "problem": "שנת הכנס אינה מופיעה בעותק. בפסקת הפתיחה, שמוצגת כתיאור הספר, היא באה מהתקציר של המבוא למהדורה החמישית (GWU), בלי סימון שזה מידע מחוץ לספר. מקורות מאוחרים של קנינגהם עצמו סותרים אותה: דף הספר לציון עשרים שנה לכנס, שיצא ב-2016, ורשומת LARC של קרדוזו, קובעים שהכנס התקיים ב-1996. גם דברי התודה בעותק מתאימים לכך: את הכנס תכננו עורכי שנת הלימודים 1996-97, ואת כרך הכנס כינסו עורכי 1997-98. מכיוון שהשנה לא בטוחה, עדיף להשמיט אותה. מומלץ שגם סוקר העובדות יבדוק זאת.",
+      "evidence": {
+        "url": "book-copy",
+        "lines": "8991-8997",
+        "excerpt": "two editors of the Cardozo Law Review during 1996-97 were essential to the planning and coordination of the symposium",
+        "additional": [
+          { "url": "https://larc.cardozo.yu.edu/alums-books/35", "excerpt": "a 1996 symposium held in New York at Cardozo Law School" },
+          { "url": "https://corpgov.law.harvard.edu/2016/06/01/the-buffett-essays-symposium-annotated-20th-anniversary-transcript/", "excerpt": "The occasion was a 1996 symposium I hosted with Warren." },
+          { "url": "https://scholarship.law.gwu.edu/faculty_publications/1470", "excerpt": "originally prepared for a symposium held in New York City in 1997" }
+        ]
+      },
+      "proposal": {
+        "old": "קנינגהם הכין את האוסף לכנס שנערך בשנת אלף תשע מאות תשעים ושבע, והוא פורסם באותה שנה בכתב העת המשפטי של בית הספר",
+        "new": "קנינגהם הכין את האוסף לכנס שערך בבית הספר, והוא פורסם בשנת אלף תשע מאות תשעים ושבע בכתב העת המשפטי של בית הספר"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "העצה שקנינגהם מביא ממנו היא להשקיע לטווח ארוך בקרן מדד" },
+      "problem": "קנינגהם כותב שקרן מדד היא הדרך הטובה ביותר 'לאנשים רבים', ולא עצה כללית. הסיכום משמיט את ההגבלה, וכך העצה נשמעת גורפת יותר משהיא בספר. היא אמנם מיוחסת, אבל ההגבלה חשובה גם כדי להרחיק את הטקסט מייעוץ.",
+      "evidence": { "url": "book-copy", "lines": "486-487", "excerpt": "That can best be done for many people through long-term investment in an index fund." },
+      "proposal": {
+        "old": "העצה שקנינגהם מביא ממנו היא להשקיע לטווח ארוך בקרן מדד",
+        "new": "העצה שקנינגהם מביא ממנו היא שלאנשים רבים מוטב להשקיע לטווח ארוך בקרן מדד"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "לפי באפט, רוב האסיפות הן בזבוז זמן" },
+      "problem": "באפט כותב 'אסיפות שנתיות רבות', לא 'רוב האסיפות'. זו הכללה שמחריפה את דבריו.",
+      "evidence": { "url": "book-copy", "lines": "1150", "excerpt": "Many annual meetings are a waste of time, both for shareholders and for management." },
+      "proposal": {
+        "old": "לפי באפט, רוב האסיפות הן בזבוז זמן",
+        "new": "לפי באפט, אסיפות שנתיות רבות הן בזבוז זמן"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "כתב שהיא נגרמה בעיקר בידי מנהלי כסף, שמכרו אוטומטית בכל ירידה בשיטה שנקראה ביטוח תיקים" },
+      "problem": "באפט זוקף את רוב הטלטלה ל'משקיעים מקצועיים', ומביא את ביטוח התיקים כ'דוגמה קיצונית' לגישה שלהם. הסיכום מציג את כל מנהלי הכסף כמי שמכרו אוטומטית בשיטה הזאת, ובכך מחבר את הטענה הכללית עם הדוגמה.",
+      "evidence": { "url": "book-copy", "lines": "3417-3424", "excerpt": "We have \"professional\" investors ... to thank for most of this turmoil. ... An extreme example ... is \"portfolio insurance,\"" },
+      "proposal": {
+        "old": "כתב שהיא נגרמה בעיקר בידי מנהלי כסף, שמכרו אוטומטית בכל ירידה בשיטה שנקראה ביטוח תיקים",
+        "new": "כתב שאת רוב הטלטלה יש לזקוף למנהלי כסף מקצועיים, ושהדוגמה הקיצונית לגישתם היא שיטה שנקראה ביטוח תיקים, שמוכרת אוטומטית בכל ירידה"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "אחר כך ניסה פעמיים למכור, ולמזלו נכשל" },
+      "problem": "'פעמיים' לא מופיע בעותק. בספר יש ניסיון מכירה אחד: במשך רוב 1995 הציע באפט למכור בחצי מהערך הנקוב. זה פרט שאין לו עקבות בספר. ייתכן שהוא בא ממכתב מאוחר יותר, שאינו במהדורה הזאת.",
+      "evidence": { "url": "book-copy", "lines": "4835-4837", "excerpt": "Thereafter, during much of 1995, I offered to sell our shares at 50% of face value. Fortunately, I was unsuccessful." },
+      "proposal": {
+        "old": "אחר כך ניסה פעמיים למכור, ולמזלו נכשל",
+        "new": "אחר כך, במשך רוב שנת אלף תשע מאות תשעים וחמש, הציע למכור אותן בחצי מערכן הנקוב, ולמזלו נכשל"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "רק שני סוגים של רוכשים הצליחו באמת" },
+      "problem": "באפט כותב שלרוכשים אחדים היה רקורד מסנוור, וששני סוגים בולטים ביניהם. 'רק שני סוגים הצליחו באמת' חד יותר מדבריו.",
+      "evidence": { "url": "book-copy", "lines": "5897-5898", "excerpt": "In fairness, we should acknowledge that some acquisition records have been dazzling. Two major categories stand out." },
+      "proposal": {
+        "old": "רק שני סוגים של רוכשים הצליחו באמת",
+        "new": "בהגינות הוא מודה שלרוכשים אחדים היה רקורד מרשים, ושבולטים ביניהם שני סוגים"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "ובשנת אלף תשע מאות תשעים ושש הוא הקטין אותו בהרבה" },
+      "problem": "המשמעות בספר היא שב-1996 הערך בספרים היה נמוך בהרבה מהערך הפנימי. בהקראה, 'הוא הקטין אותו' יכול להישמע כאילו באפט הקטין משהו. ניסוח דו-משמעי כזה עלול לשנות את המשמעות.",
+      "evidence": { "url": "book-copy", "lines": "7975-7977", "excerpt": "Our March 31, 1996 book value of $15,180 far understates Berkshire's intrinsic value" },
+      "proposal": {
+        "old": "ובשנת אלף תשע מאות תשעים ושש הוא הקטין אותו בהרבה",
+        "new": "ובשנת אלף תשע מאות תשעים ושש הוא היה נמוך בהרבה מהערך הפנימי"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "ועוד אחוז מהרווח אחרי חיוב על ההון" },
+      "problem": "בספר כתוב 'שיעור מוגדר מהרווח'. בהקראה, 'אחוז מהרווח' יישמע כ'אחוז אחד', וזה פרט שאינו בספר.",
+      "evidence": { "url": "book-copy", "lines": "2584-2587", "excerpt": "paid an annual salary of $7,800, to which is added a designated percentage of the profits" },
+      "proposal": {
+        "old": "ועוד אחוז מהרווח אחרי חיוב על ההון",
+        "new": "ועוד שיעור קבוע מהרווח אחרי חיוב על ההון"
+      },
+      "confidence": 0.75
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "book": "inside-the-yield-book",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 3, "coverage": 4, "structure": 5, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "כשמחילים את 24 ההחלפות של 23 ההכרעות (accept/modify) על before.md, התוצאה זהה בדיוק לקובץ הנוכחי. אין שינוי בלי הכרעה, ואין הכרעת accept/modify שלא הוחלה.",
+    "new_errors": "השינויים העובדתיים נבדקו מול העותק. facts-01: הציטוט בשורה 354 עוסק בספר. facts-02: ההסבר לשם הספר בשורה 322. audio-01: שורות 312-313 (He had hired me a year later). facts-03: שורה 617 (A week later... He had already put together a draft). language-01: שורה 705 (We learned from all these individuals). language-03: שורות 420-422 (my wife's uncle... my wife, Sarah). fidelity-05: שורות 2231 ו-3267 (הערת שוליים 25). language-02: שורה 6540 (approximately inversely proportional). language-16: שורה 6882 (minus 4.14% or 914 basis). fidelity-03: שורות 5391-5397. fidelity-04: שורות 9102-9105, והתשואה המצטברת משמשת בפרק 4 ובפרקים 6-7. structure-01: סיכום פרק 7 בשורות 7404-7500. אין השלמת תוכן חדשה ואין מקור חדש.",
+    "meaning": "תיקוני הלשון וההקראה לא שינו אף טענה. הערה בלי השלכה על התוצאה: הפתיחה החדשה בפסקת סיכום החלק הראשון, 'מוסיפים כמה הבחנות', מתארת את הפסקה מעט פחות מדויק מ'חוזרים על ארבעת הסוגים', כי בשורות 7404-7500 המחברים גם חוזרים על הסוגים. זה לא יוצר טענה שגויה.",
+    "front_matter": "לא השתנה (בהשוואה מילה במילה).",
+    "lint": "node scripts/qa-lint.mjs --json החזיר [], בדיוק כמו lint.json. אין ממצא lint חדש. הניקוד החלקי 'הוֹמֶר' ו'מִרְוָח' תואם את כללים 10 ו-11."
+  },
+  "open_items": [
+    "fidelity-01 (major): ה-blurb מתאר תוכן ממהדורת 2013 ו'חוב בסיכון גבוה', ואין לו בסיס בגוף. הממצא הועבר לשאלה q2, שעדיין פתוחה, ולכן ציון fidelity נשאר 3.",
+    "q3 / facts-05, fidelity-06, coverage-01 (minor): ה-subtitle מזכיר הרחבות משנת 2013 שאינן בגוף.",
+    "q1: provenance: unverified עדיין מופיע. q4: תעתיק השמות עוד לא נכנס למילון.",
+    "facts-04 (נדחה, minor), coverage-02 (נדחה, minor), language-12 ו-language-15 (נדחו, minor), audio-03 (נדחה, minor)."
+  ],
+  "summary": "כל 24 ההחלפות תואמות בדיוק את ההכרעות, וכל התיקונים העובדתיים אומתו מול העותק של מהדורת 2004. ה-front matter לא השתנה ואין ממצא lint חדש. הממוצע המשוקלל הוא 3.9 בגלל ה-blurb (q2), שעדיין פתוח, והספר ממתין להחלטות של אסף בשאלות q1 עד q4."
+}

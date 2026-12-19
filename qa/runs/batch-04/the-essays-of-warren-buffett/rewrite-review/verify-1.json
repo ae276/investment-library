@@ -1,0 +1,9 @@
+{
+  "book": "the-essays-of-warren-buffett",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 5, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל 95 השינויים בגוף ממופים להכרעות (37 accept/modify, כולן הוחלו), ה-front matter זהה, ה-lint נקי כמו לפני העורך. כל השינויים העובדתיים אומתו מול העותק: 'for many people' (486), 'Many annual meetings' (1150), 'professional investors' ו-portfolio insurance כדוגמה קיצונית (3417-3424), ניסיון מכירה אחד ב-1995 בחצי מהערך הנקוב (4835), 'some acquisition records have been dazzling' (5897), ערך בספרים 1996 נמוך מהערך הפנימי (7976), 'designated percentage' (2585), take-out chicken (1129), 1989/1990 בוולס פארגו (4107), הסלמת וייטנאם (8840), טווח המכתבים 1979-1996 לפי הערות השוליים, approximately 7,500 (1186), חברה O בארבעים מיליון ראשונה (7675). 'לדבריו' ירד מ-74 ל-41, ובכל 33 המקומות שבהם הוסר או הוחלף הייחוס נשאר ברור: באותה פסקה יש 'באפט כותב', 'לפי באפט', 'הוא מוסיף' וכדומה, ובשני קטעי מאנגר ובמבוא של קנינגהם המעברים לא נגעו. שתי הערות minor, שאינן חוסמות: בפסקה על הנאמן, 'הוא מעיר שאיש לא היה נותן...' בא אחרי 'הוא ירוויח' של הנאמן ההיפותטי, אבל ההקשר מכריע שזה באפט. בפסקת התרומות, 'לדעתו' בא מיד אחרי 'באפט מייחס את הרעיון למאנגר'. זו אותה עמימות שהייתה ב'לדבריו', ובעותק כתוב 'At Berkshire, we believe', כך שהתוכן נכון בכל מקרה. הציונים: fidelity 4 בגלל ה-blurb (q2 פתוחה, 'המשקיע הגדול בדורו'). coverage 4 בגלל q5 הפתוחה. language 4 בגלל language-09 ו-language-13 שנדחו."
+}

@@ -1,0 +1,19 @@
+{
+  "book": "the-black-swan",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_since_round_1": "שחזרתי את הקובץ כפי שהיה בסבב 1: החלתי על before.md את כל הכרעות accept/modify בלי הכרעת round 2. ההבדל היחיד בינו לבין הקובץ הנוכחי הוא שורה 113 (פסקה 48), בשתי מילים בלבד: 'למיירון שולז' -> 'למיירון שולס', ו'שולז ומרטון היו' -> 'שולס ומרטון היו'. זה בדיוק השינוי של הכרעת verify-01 (round 2, accept). כשמחילים גם אותה מתקבל קובץ זהה לקובץ הנוכחי. לא השתנה שום דבר נוסף.",
+    "decisions_applied": "הכרעת round 2 היחידה (verify-01) הוחלה במלואה. שאר החלקים של language-01 ו-audio-03 נשארו במקומם: 'זוכי הפרס', 'בַּשְׁלְיֶה', 'אפֶּלֶס', 'בֶּרִי', 'שאנטו'. האזהרות על old שלא נמצא (audio-03: 'שולס ומרטון היו', 'לואי בשלייה') צפויות, כי שתי ההחלפות האלה נעשו בתוך language-01, כמו שכבר נבדק בסבב 1.",
+    "new_errors": "אין שינוי עובדתי חדש. הייחוס עצמו לא השתנה. העותק, Chapter 17, שורה 11022: 'Scholes and Merton made the formula dependent on the Gaussian'.",
+    "meaning_preserved": "השתנה רק הכתיב של השם, והטענה לא השתנתה.",
+    "spelling_consistency": "עכשיו מופיע 'שולס' 15 פעמים בכל content/books/, ו'שולז' לא מופיע באף ספר. qa/glossary.yml עדיין לא כולל רשומה ל-Myron Scholes, ולכן ההוספה נשארת משימה של המתזמר (שולס, עם הגרסאות שולז ושולטס). זו לא בעיה בסיכום.",
+    "front_matter": "לא השתנה (שורות 1-17 זהות ל-before.md).",
+    "lint": "node scripts/qa-lint.mjs the-black-swan --json מחזיר [], כמו lint.json. אין ממצא חדש."
+  },
+  "score_notes": "הציונים זהים לסבב 1. verify-01 תוקן, אבל language נשאר 4 בגלל ממצאי minor פתוחים ב-front matter שתלויים בשאלות לאסף: 'נאסים' ב-blurb מול 'נסים' ב-author_he, ורווח חסר ב-note ('המקורית2007'). accuracy, fidelity ו-structure נשארים 4 בגלל השאלות הפתוחות q1-q3 על ה-blurb ועל הערת המהדורה, כמו בסבב 1. coverage 5. audio 5: lint נקי וכל ממצאי ההקראה תוקנו. risk: q4 ו-q5 פתוחות, אבל אין ממצא critical.",
+  "summary": "בסבב 2 השתנה רק הכתיב של שולס בשתי ההופעות בפסקה 48, כמו בהכרעת verify-01. השינוי עקבי עם שאר הספרייה, ה-front matter לא השתנה וה-lint נקי. כל השערים עוברים."
+}

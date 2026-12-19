@@ -1,0 +1,45 @@
+{
+  "book": "the-five-rules-for-successful-stock-investing",
+  "round": 1,
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 5, "structure": 5, "language": 4, "audio": 4 },
+  "weighted_average": 4.3,
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "בדיקה מכנית: החלה של כל זוגות old/new מ-decisions.json על before.md יוצרת בדיוק את הקובץ הנוכחי. כל old מופיע פעם אחת בדיוק ב-before.md, וכל new נמצא בקובץ. אין שינוי בלי הכרעה, ואין הכרעת accept או modify שלא הוחלה (43 שינויים ב-40 הכרעות accept/modify).",
+    "front_matter": "זהה (אותו md5 לפני ואחרי).",
+    "lint": "node scripts/qa-lint.mjs --json מחזיר [], כמו lint.json. אין ממצא חדש.",
+    "length": "6,844 מילים בספירה מכנית של המתזמר, בתוך התקרה של 7,000.",
+    "facts_verified_in_copy": [
+      { "change": "facts-01 'לפי אמרה שדורסי מביא'", "evidence": { "url": "book-copy", "location": "line 1400", "excerpt": "The four most expensive words on Wall Street are \"It's different this time.\"" }, "ok": true },
+      { "change": "facts-02/fidelity-06 מבחן הדולר", "evidence": { "url": "book-copy", "location": "lines 4123-4126", "excerpt": "something's amiss. Either the company's business model is too confusing or you need to do more digging" }, "ok": true },
+      { "change": "facts-03 מונופול או אוליגופול", "evidence": { "url": "book-copy", "location": "lines 8605-8606", "excerpt": "natural oligopolies or monopolies" }, "ok": true },
+      { "change": "facts-04 קונקורד", "evidence": { "url": "book-copy", "location": "lines 10038-10040", "excerpt": "lost Bank of America's electronic funds transfer switching business" }, "ok": true },
+      { "change": "fidelity-02 סאות'ווסט, fidelity-03 שכר מנכ\"לים", "evidence": { "url": "book-copy", "location": "lines 1956, 5218-5219", "excerpt": "currently earns about 500 times as much ... Twenty years ago, this multiple was just 40." }, "ok": true },
+      { "change": "fidelity-04 קלורוקס", "evidence": { "url": "book-copy", "location": "line 6570", "excerpt": "Clorox's free cash flow is likely to grow over time" }, "ok": true },
+      { "change": "fidelity-05 ביומט", "evidence": { "url": "book-copy", "location": "lines 7752-7754", "excerpt": "makes artificial joints—mainly hips and knees ... has been around for about 25 years" }, "ok": true },
+      { "change": "fidelity-07 ג'נרל אלקטריק", "evidence": { "url": "book-copy", "location": "line 5865", "excerpt": "is a perfectly legal practice that pumped up earnings at General Electric" }, "ok": true },
+      { "change": "fidelity-09 איי בי אם", "evidence": { "url": "book-copy", "location": "line 1881", "excerpt": "IBM began regaining market share" }, "ok": true },
+      { "change": "fidelity-11 נטישת לקוחות בבנקים", "evidence": { "url": "book-copy", "location": "lines 10840-10842", "excerpt": "large retail banks estimate that attrition runs at about 15 percent per year" }, "ok": true },
+      { "change": "coverage-01 ספר עיון", "evidence": { "url": "book-copy", "location": "lines 8624-8625", "excerpt": "you might want to use them as a reference guide" }, "ok": true },
+      { "change": "structure-01 רף סינון מול 15 אחוז", "evidence": { "url": "book-copy", "location": "lines 8332, 1761-1763", "excerpt": "Use 10 percent as a minimum hurdle ... ROEs above 15 percent ... likely to have economic moats" }, "ok": true },
+      { "change": "structure-02 סטארבקס והום דיפו", "evidence": { "url": "book-copy", "location": "lines 8389-8392", "excerpt": "plowing every cent they earned right back" }, "ok": true },
+      { "change": "structure-03 'לפי הכותבים' בתוכנה ובתקשורת", "evidence": { "url": "book-copy", "location": "lines 11858, 12672", "excerpt": "Michael Trigg with Pat Dorsey. / Jonathan Schrader and T. K. MacKay with Pat Dorsey." }, "ok": true },
+      { "change": "language-13 וולטון", "evidence": { "url": "book-copy", "location": "lines 4270-4272", "excerpt": "Walton figured that groceries could be Wal-Mart's next big market" }, "ok": true },
+      { "change": "language-17 'תמנע אולי'", "evidence": { "url": "book-copy", "location": "line 5769", "excerpt": "will help you avoid maybe two-thirds of potential accounting-related blowups" }, "ok": true },
+      { "change": "language-21 אי אם די", "evidence": { "url": "book-copy", "location": "lines 7572-7573", "excerpt": "AMD will need to pay out more than $950 million to various parties between 2004 and 2006" }, "ok": true },
+      { "change": "language-02 'בעיני דורסי', language-06, language-30", "evidence": { "url": "book-copy", "location": "lines 899-900, 1460, 14455", "excerpt": "To me, that's the whole point of having an investment philosophy" }, "ok": true }
+    ],
+    "meaning_preserved": "תיקוני הלשון וההקראה (language-01, 03, 07, 08, 14, 15/audio-01, 18, 19, 24, 26/audio-03, 28, 29/audio-09, audio-02, audio-05, audio-07, audio-08, audio-10) לא שינו טענה. הקיצורים (structure-02, structure-04, language-21) השמיטו פרטים ולא שינו אף טענה. הערה: ב-language-21 'בשלוש השנים הבאות' מחליף שנים מפורשות. זה תקין בתוך המסגור של פרק אחת עשרה ('כפי שהיו בשנת אלפיים ושלוש') ועם השנים שמופיעות במשפט הבא, ולכן לא נפתח ממצא."
+  },
+  "open_items": [
+    "facts-05 (minor, accuracy): הועבר לאסף כמידע נוסף ל-q2 (השנה). עדיין מוריד את accuracy.",
+    "q1 (provenance) ו-q2 (year) ברמת הכתיבה מחדש: עדיין פתוחות.",
+    "fidelity-08 (minor) נדחה: האמרה של באפט מוצגת בלשונו של דורסי, כמו בספר. עדיין מוריד את fidelity.",
+    "language-04, 05, 12, 16, 20, 22 (minor) נדחו. עדיין מורידים את language.",
+    "audio-04 (minor, 'מנתחים') נדחה. עדיין מוריד את audio."
+  ],
+  "summary": "כל 43 השינויים תואמים בדיוק להכרעות, ה-front matter לא השתנה, ה-lint נקי, וכל שינוי עובדתי אומת מול העותק. ממצא ה-major היחיד ('כרף') תוקן. נשארו פתוחים ממצאי minor שנדחו, facts-05 שהועבר לאסף, והשאלות q1 ו-q2. אין ממצא critical, כל השערים עוברים, והממוצע המשוקלל הוא 4.3. הסטטוס תלוי בתשובת אסף ל-q1 ול-q2."
+}

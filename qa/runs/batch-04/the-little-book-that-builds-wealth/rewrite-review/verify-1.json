@@ -1,0 +1,22 @@
+{
+  "book": "the-little-book-that-builds-wealth",
+  "round": 1,
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "mapping": "כל 23 שורות השינוי ב-diff ממופות להכרעה ב-decisions.json של העורך, ואין שינוי בלי הכרעה. כל הכרעות ה-accept וה-modify (29 החלות) הוחלו כלשונן. שתי הכרעות reject (language-15, language-16) לא נגעו בטקסט, וה-escalate (fidelity-04) לא נגע ב-front matter.",
+    "facts_vs_copy": "אומת מול העותק (Wiley 2008): קיינס כמיוחס על ידי דורסי (שורות 6393-6397 בערך) ו-Quote Investigator נפתח ומאשר שההופעה המתועדת הראשונה היא אצל סמואלסון ב-1970; סאות'ווסט העתיקה את מושבי העור; מכפיל עשרים מול כשמונה עשר באמצע 2007 ואייבון כ-'say' עם ארבעים אחוז תשואה על ההון; הארלי 'as of this writing'; קובידיאן תשעה נקודה שש אחוז ונוסחת תשואת המזומנים; הבנק 'had already agreed to be taken over at a higher price'; 'recent issues' של פורצ'ן ובארונ'ס; נאסר, פרסלר ווונדט 'wasn't for lack of trying or failure of managerial intelligence'; ציטוט באפט 'it is the reputation of the business that remains intact'; טבלה 9.1 (תוכנה 58, חומרה 31, מדיה 83 הגבוה ביותר, חומרי תעשייה 34, תשתיות 81 כמעט כולו צר) והטקסט על שירותים לעסקים ועל מסעדות וקמעונאות; 'stay profitable for a longer stretch of time'; 18 מנהלי השקעות 'all of which have economic moats'; 'stumbling'; 'classic no-moat business... commodity industry'; זון, אם אס אן, אם אס אן בי סי, אקטימייטס ויותר משלושה מיליארד דולר בחברות כבלים אירופיות; 'Of networks, there will be few'; 'buggy whips'; שש מאות וחמישים מסעדות בדיוק; מנסואטו 'the concept is the foundation for our company and for our stock analysis'; קולינס מוזכר פעמיים בספר (שורות 1243-1244 ו-4616-4618), ולכן 'גם כאן הוא חוזר' נכון. הערה בלבד: חלק ממספרי השורות שהעורך ציטט סטו מעט (למשל 4442 במקום 4540 בערך), התוכן עצמו נכון.",
+    "meaning": "תיקוני הלשון וההקראה (מדומים, כושלים, עזה, שוטים של עגלונים, דֶּל, זוּן, הסרת הפסיק בציטוט ארתור, פיצול ציטוט באפט) לא שינו טענה. הקיצור בפסקת המגזרים השמיט תקשורת, בריאות, פיננסים, מוצרי צריכה ואנרגיה בלי להוסיף טענה חדשה, ופרק המקורות כבר מציין שרוב מספרי הטבלאות הושמטו. ספירת הציטוטים המסומנים 'בלשונו' ירדה לשבע, בתוך המגבלה.",
+    "front_matter": "זהה לחלוטין ל-before.md.",
+    "lint": "node scripts/qa-lint.mjs the-little-book-that-builds-wealth --json החזיר [], כמו lint.json. אין ממצא lint חדש."
+  },
+  "open_items": [
+    "q1 (provenance: unverified), כולל fidelity-04: פתוח אצל אסף. ממצא minor, ולכן fidelity 4.",
+    "q2 (הכתיב 'מורנינגסטאר' במילון, בתחולה של ספר אחר בלבד): פתוח אצל אסף. כתיב שעדיין אינו מאושר במילון לספר הזה, ולכן language 4.",
+    "structure-01 טופל רק בפסקה שלושים ושבע. העורך נימק למה לא קיצר את פסקאות עשרים ועשרים וארבע, והאורך עדיין קרוב לתקרה עם צפיפות שמות בפרקים שלוש עד שמונה. נשאר minor, ולכן structure 4."
+  ],
+  "summary": "כל השינויים של העורך ממופים להכרעות, הוחלו במלואם ואומתו מול העותק, ה-front matter לא השתנה ו-lint נקי. נשארו פתוחות שתי השאלות לאסף (provenance וכתיב מורנינגסטאר), שמורידות נקודה בנאמנות ובעברית, ואין ממצא critical פתוח."
+}

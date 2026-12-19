@@ -1,0 +1,82 @@
+{
+  "book": "fooled-by-randomness-nassim-taleb",
+  "reviewer": "facts",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-230 טענות ב-43 הפסקאות המוקראות, כולן מול העותק (Texere, 2001), וגם הטענות שבפרק המקורות. כ-228 אומתו. אין טענה שסותרת את הספר באופן מהותי. נמצאו שתי אי-דיוקות קלות בגוף: בפסקה 20, המספרים אחוז אחד ועשרה אחוזים הם דוגמה היפותטית שטאלב מציע לקורא, ולא ההסבר שנתן בישיבה. בפסקה 25, 'שומע רע' יכול להישמע כליקוי שמיעה, ובספר כתוב 'terrible listener'. בפרק המקורות (לא מוקרא) יש אי-דיוק קל אחד: לפי תוכן העניינים המפתח מתחיל בעמוד 198, ועמוד 204 הוא דף ההוצאה. ממצא style אחד מוסיף מידע חדש לשאלה q4: רשומת Open Library של Texere 2001 מציגה ISBN 1587990717, כמו בדף. אין טענות שלא ניתן לאמת, ולא נשארו טענות שלא נבדקו. כל המספרים המרכזיים תואמים לספר, ובהם: 99.9%, הגילים 39 ו-14 של נירו, הסכומים 70/60 ו-80/90 אלף, ספטמבר 1998, הטבלה 93/77/67/54/50.02, הספירות 241/239, 8/4 ו-19 ל-1, קרלוס (52, 43, 80 ו-300 מיליון), ג'ון (10%, 5.5%, 20%, 16/14/50 מיליון, יותר מ-600 מיליון), גולד (כשמונה חודשים), ההימור 999/1000, בוש (55 שנה, 16,000), מארק (99.5/90/60), 313 ו-184 מנהלים, 23 איש בחדר, 72/28, או ג'יי סימפסון (10% ו-50%), הבדיקה הרפואית (95% ו-2%), 68/73, הדאו ב-11,000, סקינר 1948 ו-LTCM. נעשו חיפוש אחד ושליפה אחת. הערה שאינה בתחום הדיוק: ב-decisions.json כתוב 'כ-5,750 מילים', והספירה המכנית היא 5,341.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "ההסבר: אם השוק יעלה, יעלה בכאחוז אחד, ואם ירד, עלול לרדת בעשרה אחוזים." },
+      "problem": "בישיבה טאלב הסביר רק ש'אם ירד, הוא עלול לרדת הרבה'. את המספרים, אחוז אחד בממוצע מול עשרה אחוזים בממוצע, הוא מציע אחר כך כהנחה לקורא (טבלה 6.2), ולא כמה שאמר בישיבה. גם 'ובאותה נשימה' לא מדויק: עמית הוא שהזכיר לו שהוא מחזיק פוזיציית שורט. המשמעות לא משתנה, ולכן הממצא minor.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3889-3892: \"let us say that it would go up by 1% on average, while it could go down by an average of 10%\"" },
+      "proposal": { "old": "ההסבר: אם השוק יעלה, יעלה בכאחוז אחד", "new": "ההסבר, בדוגמה מספרית שהוא מציע לקורא: אם השוק יעלה, יעלה בכאחוז אחד בממוצע" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "פופר היה מתנשא, שומע רע ונחוש לנצח בכל ויכוח" },
+      "problem": "בעדות שהספר מביא כתוב 'terrible listener', כלומר מי שאינו יודע להקשיב. 'שומע רע' יכול להישמע כליקוי שמיעה, וזו טענה על פופר שאין בספר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4783-4784: \"He was a terrible listener and bent on winning arguments at all costs.\"" },
+      "proposal": { "old": "שומע רע", "new": "מקשיב גרוע" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "section": "מקורות והיקף הסקירה (לא מוקרא)", "quote": "המפתח מסתיים בעמוד 204" },
+      "problem": "לפי תוכן העניינים, המפתח מתחיל בעמוד 198, ועמוד 204 הוא דף 'About TEXERE'. הסריקה נגמרת באמצע המפתח, בלי מספר עמוד אחרון. Open Library רושמת 203 עמודים. לכן לא נכון לומר שהמפתח מסתיים בעמוד 204. זו רק ראיה למהדורה, והמסקנה (מהדורה ראשונה, 2001) לא משתנה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 271-273, תוכן העניינים: \"Index 198\" / \"About TEXERE 204\"" },
+      "proposal": { "old": "המפתח מסתיים בעמוד 204", "new": "המפתח מתחיל בעמוד 198, ובעמוד 204 יש דף על ההוצאה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": null, "section": "רשימת המקורות (לא מוקרא)", "quote": "ISBN 1-58799-071-7 (as listed in the previous version of this page; the scanned copy has no copyright page)" },
+      "problem": "מידע חדש לשאלה q4 ב-decisions.json, ולא ממצא כפול. רשומת Open Library של המהדורה, Texere, 2001, xix ו-203 עמודים, מציגה ISBN-10 1587990717. גם הכתובת של דף Publishers Weekly על הספר בנויה על 9781587990717. ה-ISBN שבדף תואם להוצאה ולשנה של העותק. עדיין אי אפשר לאמת אותו מתוך העותק עצמו, כי חסר בו דף זכויות היוצרים. ההחלטה נשארת אצל אסף.",
+      "evidence": { "url": "https://openlibrary.org/books/OL3597262M?v=10", "excerpt": "שדות הרשומה: Publisher Texere; Publish date 2001; ISBN 10: 1587990717; 203 p." },
+      "proposal": { "old": "(as listed in the previous version of this page; the scanned copy has no copyright page)", "new": "(as listed in the previous version of this page and in the Open Library record for the Texere 2001 edition; the scanned copy has no copyright page)" },
+      "confidence": 0.8
+    }
+  ],
+  "verified_highlights": [
+    { "paragraph": 1, "claim": "מייסד Empirica, קרן גידור שצדה משברים; דוקטורט; 2001", "evidence": "book-copy lines 4-12" },
+    { "paragraph": 2, "claim": "השוטה בר המזל; טבלת הבלבול; רמבו ומסגדים בעננים", "evidence": "book-copy lines 507-512, 575-611, 545-546" },
+    { "paragraph": 3, "claim": "99.9%; להגן על המדע ולתקוף את המדען; שלושת החלקים", "evidence": "book-copy lines 651, 672-689" },
+    { "paragraph": 4, "claim": "קרויסוס, סולון וכורש; בלתי אפשרי מבחינה כרונולוגית; ברבור שחור ואסימטריה", "evidence": "book-copy lines 701-757" },
+    { "paragraph": 5, "claim": "בורסת שיקגו; קיימברידג'; דוקטורט בשיקגו; גיל 39 ו-14 שנה; כמיליון דולר; אגרות חוב של ממשלת ארה\"ב", "evidence": "book-copy lines 777-998" },
+    { "paragraph": 6, "claim": "ג'ון צעיר בכחמש שנים ומרוויח פי עשרה לפחות; כהנמן וטברסקי 70/60 מול 80/90; תנומה על פסי רכבת", "evidence": "book-copy lines 1111-1113, 1157-1161, 1183" },
+    { "paragraph": 7, "claim": "ספטמבר 1998; סרוטונין; השרת מול רופא השיניים, 35 שנה", "evidence": "book-copy lines 1207-1212, 1248-1273, 1331-1351" },
+    { "paragraph": 8, "claim": "רולטה רוסית על 10 מיליון דולר; חבר שנהרג במלחמת לבנון; 10 מיליון מרולטה מול רפואת שיניים", "evidence": "book-copy lines 1405-1449" },
+    { "paragraph": 10, "claim": "ג'ורג' וויל ושילר, השוק יותר מהוכפל; מנהלי סיכונים; הפרדוקס של הקריירה", "evidence": "book-copy lines 1773-1812, 1891-1936" },
+    { "paragraph": 12, "claim": "1987, יפן 1990, 1994, רוסיה 1998, נאסד\"ק 2000; הסבא סגן ראש ממשלה באתונה; השרת שיחיה אלף שנה", "evidence": "book-copy lines 2322-2334, 2377-2380, 2403-2404" },
+    { "paragraph": 13, "claim": "מאמר שילר מ-1981; מרטון והקרן שהתפוצצה; ותק במקום רווח", "evidence": "book-copy lines 2519-2559, 2592-2607" },
+    { "paragraph": 14, "claim": "15% ו-10%; טבלה 3.1; 241/239; 8 ו-4; 19 ל-1", "evidence": "book-copy lines 2650-2719" },
+    { "paragraph": 15, "claim": "פי 2.5; האקונומיסט מול הוול סטריט ג'ורנל; 'I am not rational'", "evidence": "book-copy lines 2759-2776" },
+    { "paragraph": 17, "claim": "קרלוס: 1995; 52, 43, שנות ה-30 וה-20, מתחת ל-10; 80 מול 300 מיליון; 'stop losses are for schmucks'", "evidence": "book-copy lines 3194-3307" },
+    { "paragraph": 18, "claim": "ג'ון: 10% מול 5.5%; 20%; 16/14/50 מיליון; שבע שנים ושבעה ימים; כמיליון; יותר מ-600 מיליון", "evidence": "book-copy lines 3355-3504" },
+    { "paragraph": 20, "claim": "גולד, חציון של שמונה חודשים; 999/1000, הפסד של כתשעה דולרים; 70%", "evidence": "book-copy lines 3745-3806, 3866-3912" },
+    { "paragraph": 21, "claim": "ג'ים רוג'רס, 90%; 1987; בעיית הפזו; אביב 1998, הרובל; ציידי משברים", "evidence": "book-copy lines 3985-4011, 4132-4235" },
+    { "paragraph": 23, "claim": "יוּם בניסוח של מיל; נידרהופר 1996; 20% בשלושה חודשים; בוש 55 שנה ו-16,000", "evidence": "book-copy lines 4383-4498" },
+    { "paragraph": 24, "claim": "סורוס ופופר; ניו יורק 1987, 50 עמודים; שני סוגי תיאוריות; 'exceedingly naive falsificationist'", "evidence": "book-copy lines 4540-4734" },
+    { "paragraph": 27, "claim": "מארק: 500 אלף דולר; הרווארד וייל; 99.5/90/60; 'an hour or so of solace'", "evidence": "book-copy lines 4976-5108" },
+    { "paragraph": 28, "claim": "המיליונר השכן; כמעט פי עשרים מאז 1982; 1935; הסבא והלירות הלבנוניות; מחקר רובין הוד", "evidence": "book-copy lines 5119-5278" },
+    { "paragraph": 29, "claim": "10,000 מנהלים; 313; 45%, ו-184", "evidence": "book-copy lines 5410-5455" },
+    { "paragraph": 30, "claim": "המכתב המסתורי ל-10,000; פרסומות בטניס; 23 איש ו-50%; ה-backtester", "evidence": "book-copy lines 5568-5612, 5708-5727" },
+    { "paragraph": 33, "claim": "פריז או הבהאמה; נירו בן 35; 72% ו-28%", "evidence": "book-copy lines 6303-6394" },
+    { "paragraph": 34, "claim": "או ג'יי סימפסון 10% ו-50%; פקידת בנק פמיניסטית; כהנמן וטברסקי הכלכלנים המשפיעים ביותר", "evidence": "book-copy lines 6542-6548, 6575-6580, 6632-6643" },
+    { "paragraph": 35, "claim": "5% חיוביים שגויים, 1/1000, 95% מול כ-2%; 90/10 ודולר אחד; 'other people's money'", "evidence": "book-copy lines 6725-6749, 6778-6816" },
+    { "paragraph": 36, "claim": "68 ו-73; הדאו עולה 1.03 כשהוא ב-11,000; טווח הטמפרטורות; 'born to be fooled'", "evidence": "book-copy lines 6911-6913, 6967-6972, 7088-7117" },
+    { "paragraph": 38, "claim": "המונית, העניבה, סקינר 1948, סף לדוח הביצועים, השוקולד", "evidence": "book-copy lines 7293-7316, 7418-7428, 7488-7494" },
+    { "paragraph": 40, "claim": "מרקוביץ ופרס הזיכרון; LTCM קיץ 1998, מרטון ושולס; Empirica; מהלוויה להלוויה", "evidence": "book-copy lines 7790-7842, 7862" },
+    { "paragraph": 42, "claim": "28%; פקקי יום שישי בלונדון; רישיון טיס למסוק; התרסקות ליד פארק באטרסי, לבדו", "evidence": "book-copy lines 8049-8071" }
+  ]
+}

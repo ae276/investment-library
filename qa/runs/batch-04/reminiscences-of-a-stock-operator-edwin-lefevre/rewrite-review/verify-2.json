@@ -1,0 +1,29 @@
+{
+  "book": "reminiscences-of-a-stock-operator-edwin-lefevre",
+  "round": 2,
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 5, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "only_change_since_round1": "שחזרתי את מצב סבב 1 על ידי החלת כל הכרעות accept/modify של סבב 1 מ-decisions.json על before.md. ה-diff בינו לבין הקובץ הנוכחי הוא שורה אחת בלבד (שורה 51, פסקת פרק שבע): 'שהָבְמאייר' הפך ל-'שהַבְמאייר'. החלת ההכרעה היחידה של סבב 2 (round: 2, source: verifier) על מצב סבב 1 נותנת קובץ זהה לחלוטין לנוכחי. ה-old שלה הופיע פעם אחת בדיוק.",
+    "niqqud_havemeyer": "רצף התווים: ש ה U+05B7 (פתח) ב U+05B0 (שווא) מ א י י ר. פתח ואחריו שווא נח נקרא 'הַבְ', כלומר Hav-, בלי העמימות של קמץ קטן. ב' בלי דגש נקראת v, כמו בהגייה של Havemeyer. אין יותר קמץ בקובץ, ויש מופע אחד בלבד של השם בגוף.",
+    "facts_vs_copy": "השם מאומת בעותק: 'H. O. Havemeyer, president of the company' (שורה 3228). זה תיקון ניקוד בלבד, בלי שינוי עובדתי.",
+    "front_matter": "לא השתנה (diff ריק מול before.md).",
+    "sources_section": "לא השתנה.",
+    "lint": "node scripts/qa-lint.mjs --json מחזיר [], כמו lint.json. אין ממצא חדש."
+  },
+  "open_items": [
+    "fidelity-02: הועבר לשאלות q1 ו-q2 (blurb ומשפט רקע על ליוורמור). הן עדיין פתוחות ומורידות את fidelity.",
+    "q3: הכתיב ליברמור ב-note מול ליוורמור ב-blurb ובגוף. השאלה פתוחה ומורידה את language.",
+    "coverage-01 (minor, נדחה): הפרופורציה בפרשות האנקדוטליות.",
+    "language-18 (minor, נדחה בנימוק סביר). language-11 ו-language-22 (style, נדחו). structure-03 (style, נדחה)."
+  ],
+  "notes": [
+    "ההערה מסבב 1 על 'הָבְמאייר' טופלה.",
+    "audio נשאר 4: המופעים הלא מנוקדים של 'המספר', אחרי המופע הראשון בפסקה, הם עדיין סיכון הקראה שיורי. כדאי לבדוק אותם בהקלטת הניסיון.",
+    "לא חוסם, ולא בקובץ התוכן: ב-decisions.json, ב-summary וב-glossary_candidates_noted, עדיין כתוב 'הָבְמאייר' בקמץ. כשמוסיפים את השם למילון, יש לרשום 'הַבְמאייר'."
+  ],
+  "summary": "השינוי היחיד מאז סבב 1 הוא הכרעת סבב 2: הקמץ ב'הָבְמאייר' הוחלף בפתח, והניקוד נכון. ה-front matter ופרק המקורות לא השתנו, וה-lint נקי. לא נמצאה בעיה חדשה. השאלות q1 עד q3 עדיין פתוחות."
+}

@@ -1,0 +1,152 @@
+{
+  "book": "fooled-by-randomness-nassim-taleb",
+  "round": "rewrite",
+  "primary_source": {
+    "copy": "/home/claude/book-copies/fooled-by-randomness-nassim-taleb.txt",
+    "title": "Fooled by Randomness: The Hidden Role of Chance in the Markets and in Life",
+    "author": "Nassim Nicholas Taleb (OCR reads 'TALEE' at line 21)",
+    "publisher": "Texere, New York and London",
+    "edition": "First edition, 2001",
+    "edition_evidence": [
+      "About the author (lines 4-12): mentions induction into the Derivatives Strategy Hall of Fame in February 2001 and lists Dynamic Hedging (1997) as his only other book.",
+      "Contents (lines 31-273): Preface, Chapter Summaries, Prologue 'Mosques in the Clouds', Parts I-III with fourteen chapters, Epilogue 'Solon Told You So', Notes p.197, Index p.198, About TEXERE p.204. About 200 pages.",
+      "Time-of-writing markers: Julian Robertson 'closing shop in 2000' (lines 3556-3559); 'still at the time of writing ... the greatest bull market in history' (lines 5203-5205); Dow 'at 11,000' (line 6972); forward-looking '2002' (line 5479).",
+      "No preface or other text referring to a later edition anywhere in the copy; latest cited publication is 2001 (note 7, line 8084)."
+    ],
+    "limits": "The scan has no copyright page, so the printing and the ISBN could not be verified from the copy. The ISBN in the sources list (1-58799-071-7) is carried over from the previous version's source list and is marked as such on the page."
+  },
+  "reading_scope": "Read in full: lines 1-8098 (about the author, contents, preface and acknowledgments, chapter summaries, prologue, Parts I-III, all fourteen chapters, epilogue, notes). Index read partially (lines 8099-8195); the rest of the index was not read. Nothing in the body was skipped.",
+  "paragraphs": [
+    {"n": 1, "topic": "Opening: book, author, first edition 2001, central claim, not investment advice", "lines": "1-30, 274-299, 497-528"},
+    {"n": 2, "topic": "Prologue: luck disguised as skill, the lucky fool, Table of Confusion, Rimbaud", "lines": "504-617"},
+    {"n": 3, "topic": "Prologue: the opposite error, why trading, 99.9%, defend science/attack scientist, three parts", "lines": "617-689"},
+    {"n": 4, "topic": "Part I opening: Solon and Croesus, black swan and skewness named", "lines": "690-757"},
+    {"n": 5, "topic": "Ch.1: Nero Tulip, background, conservative method, Treasury bonds", "lines": "758-1042"},
+    {"n": 6, "topic": "Ch.1: John the high-yield trader, envy, Kahneman-Tversky relative income, blow-up risk", "lines": "1043-1199"},
+    {"n": 7, "topic": "Ch.1: September 1998, serotonin, dentist vs lottery-winning janitor", "lines": "1204-1359"},
+    {"n": 8, "topic": "Ch.2: alternative histories, Russian roulette, $10 million vs dentistry", "lines": "1360-1459"},
+    {"n": 9, "topic": "Ch.2: more vicious roulette, the generator, bosses Kenny and Jean-Patrice", "lines": "1463-1724"},
+    {"n": 10, "topic": "Ch.2: George Will vs Shiller, correctness vs intelligibility, risk managers, career paradox", "lines": "1729-1936"},
+    {"n": 11, "topic": "Ch.3: Monte Carlo tools, sample paths, attic simulations, option buyers survive", "lines": "1937-2256"},
+    {"n": 12, "topic": "Ch.3: denigration of history, the stove, blow-up list, family history, ergodicity", "lines": "2260-2408"},
+    {"n": 13, "topic": "Ch.3: journalism vs history, information as toxic, Shiller and Merton, gerontocracy", "lines": "2413-2624"},
+    {"n": 14, "topic": "Ch.3: dentist example, Table 3.1 probabilities by time scale, pain/pleasure counts", "lines": "2629-2719"},
+    {"n": 15, "topic": "Ch.3: conclusions, 2.5x pain estimate, Economist vs WSJ, Taleb's admission", "lines": "2720-2779"},
+    {"n": 16, "topic": "Ch.4: Vienna Circle, reverse Turing test, CEO speech, Hegel, Exquisite Cadavers", "lines": "2780-3075"},
+    {"n": 17, "topic": "Ch.5: Carlos the emerging markets trader, summer 1998", "lines": "3076-3347"},
+    {"n": 18, "topic": "Ch.5: John's leverage, 20% profit share, blow-up, $16M to $1M, employer's loss", "lines": "3352-3504"},
+    {"n": 19, "topic": "Ch.5: traits of randomness fools, dip buyers, naive Darwinism, rare event vulnerability", "lines": "3508-3724"},
+    {"n": 20, "topic": "Ch.6: Gould's median, probability vs expectation (Table 6.1), bullish/bearish (Table 6.2)", "lines": "3725-3923"},
+    {"n": 21, "topic": "Ch.6: skewed bets, Jim Rogers, 1987, Nero vs Taleb, peso problem, ruble, crisis hunters", "lines": "3965-4011, 4125-4235"},
+    {"n": 22, "topic": "Ch.6: why statistics misses rare events, mischievous child, econometrics, Lucas critique", "lines": "4239-4347"},
+    {"n": 23, "topic": "Ch.7: Hume/Mill black swan, Niederhoffer, testing vs proving, Bush example", "lines": "4348-4524"},
+    {"n": 24, "topic": "Ch.7: Soros and Popper, falsification, open society, naive falsificationist", "lines": "4529-4757"},
+    {"n": 25, "topic": "Ch.7: Popper the man, Pascal's wager, statistics for bets not risk, stop loss, Thank You Solon", "lines": "4761-4851"},
+    {"n": 26, "topic": "Part II opening: monkeys on typewriters, number of monkeys, section outline", "lines": "4852-4962"},
+    {"n": 27, "topic": "Ch.8: Marc and Janet on Park Avenue, wrong distribution", "lines": "4963-5108"},
+    {"n": 28, "topic": "Ch.8: The Millionaire Next Door double survivorship bias, guru's Robin Hood study", "lines": "5113-5284"},
+    {"n": 29, "topic": "Ch.9: dentist/pianist vs fund manager, 10,000 simulated managers, 313 and 184", "lines": "5285-5480"},
+    {"n": 30, "topic": "Ch.9: initial population, mysterious letter, tennis ads, birthday paradox, backtester", "lines": "5484-5771"},
+    {"n": 31, "topic": "Ch.9: earnings, 1900 markets, cancer cures, cancer clusters, publication bias, no conclusion", "lines": "5774-6000"},
+    {"n": 32, "topic": "Ch.10: nonlinearity, sandpile, actors, keyboard, Microsoft, Brian Arthur, raising money", "lines": "6001-6284"},
+    {"n": 33, "topic": "Ch.11: Paris or the Bahamas, Nero's cancer, 72% vs 28%", "lines": "6285-6394"},
+    {"n": 34, "topic": "Ch.11: natural habitat, O.J. Simpson trial, conditional and joint probability, Kahneman and Tversky", "lines": "6400-6712"},
+    {"n": 35, "topic": "Ch.11: medical test quiz, option blindness, premium sellers", "lines": "6716-6835"},
+    {"n": 36, "topic": "Ch.11: media errors, life expectancy, Bloomberg explanations, confidence levels, admission", "lines": "6840-7118"},
+    {"n": 37, "topic": "Part III opening: Odysseus and the wax, not intelligent enough, muted television", "lines": "7119-7252"},
+    {"n": 38, "topic": "Ch.12: taxi-cab superstition, Skinner's pigeons, Pyrrho, performance reports, chocolate", "lines": "7253-7520"},
+    {"n": 39, "topic": "Ch.13: Carneades, probability and skepticism, Norpois, Soros, painting test, loyalty to ideas", "lines": "7521-7767"},
+    {"n": 40, "topic": "Ch.13: computing instead of thinking, Markowitz, LTCM, Merton and Scholes, funeral to funeral", "lines": "7772-7866"},
+    {"n": 41, "topic": "Ch.14: stoicism, Cavafy's poem, dignity, Taleb's rules of conduct", "lines": "7867-8040"},
+    {"n": 42, "topic": "Epilogue: Nero's recovery, London, helicopter crash", "lines": "8041-8071"},
+    {"n": 43, "topic": "Closing synthesis and disclaimer", "lines": "synthesis of 507-528, 5994-6000, 7155-7170"}
+  ],
+  "quotes": [
+    {"he": "בלשונו של טאלב, הספר עוסק במזל שמוסווה ונתפס כמשהו שאינו מזל, כלומר ככישרון.", "source": "Prologue, lines 507-508", "en_words": 12},
+    {"he": "בלשונו: לא משנה באיזו תדירות משהו מצליח, אם הכישלון יקר מכדי לשאת אותו.", "source": "Part I opening, lines 748-749", "en_words": 15},
+    {"he": "בלשונו: עשרה מיליון דולר שהורווחו ברולטה רוסית אינם שווים כמו עשרה מיליון שהורווחו בעבודה שקדנית ומיומנת של רפואת שיניים.", "source": "Ch.2, lines 1445-1447", "en_words": 24},
+    {"he": "בלשונו: לא משנה עד כמה סביר שאירוע יקרה, משנה כמה מרוויחים כשהוא קורה.", "source": "Ch.6, lines 3911-3912", "en_words": 21},
+    {"he": "בלשונו: אני יכול להשתמש בנתונים כדי להפריך טענה, לעולם לא כדי להוכיח אותה.", "source": "Ch.7, lines 4452-4453", "en_words": 12},
+    {"he": "בלשונו: מעולם לא אמרתי שכל עשיר הוא אידיוט וכל מי שלא הצליח הוא חסר מזל.", "source": "Ch.9, lines 5998-5999", "en_words": 15},
+    {"he": "בלשונו: אם המוח שלי יודע להבחין בין רעש לאות, הלב שלי אינו יודע.", "source": "Part III opening, lines 7169-7170", "en_words": 14},
+    {"he": "בלשונו: הדבר היחיד שאין לגברת המזל שליטה עליו הוא ההתנהגות שלך.", "source": "Ch.14, lines 8039-8040", "en_words": 12}
+  ],
+  "proportions": {
+    "book_pages": "Prologue and Part I pp.1-110 (about 55%), Part II pp.111-168 (about 29%), Part III and epilogue pp.169-196 (about 14%)",
+    "summary_paragraphs": "Opening 1; prologue and Part I 24 (about 56%); Part II 11 (about 26%); Part III and epilogue 6 (about 14%); closing 1"
+  },
+  "background_sources": [],
+  "advice_risk_handling": "Every rule, recommendation or opinion is attributed to Taleb ('לפי טאלב', 'לדבריו', 'כותב טאלב') or to the person he cites. No second-person address to the listener on investment matters; the painting test and the dentist example were rewritten in the third person, and Taleb's conduct advice in ch.14 was rewritten impersonally (the only 'you' left is inside the marked quote and the chapter titles). Taleb's trading positions (option buying, crisis hunting, statistics for bets but not for risk, predetermined exits) are described as his own practice, not as recommendations. The Taleb-in-the-first-person parts are presented as his account. Living people named critically by Taleb (Merton, Scholes, Rogers, Gates, Will) appear only with attribution and in milder wording than the book. The opening and closing both state that the summary is not investment advice.",
+  "conflicts_with_previous_summary": [
+    {
+      "previous": "Paragraph with a numeric illustration of 90% chance to gain 10% vs 10% chance to lose 90%, presented as a 'חשבוני' explanation of the book's concept.",
+      "book": "The book's own examples are a bet winning $1 with probability 999/1000 and losing $10,000 with 1/1000, expectation a loss of about $9 (lines 3783-3806), and the market 70% likely to rise 1% vs 30% to fall 10% (lines 3889-3905). The 90/10 example does not appear in the book.",
+      "resolution": "Replaced with the book's two examples."
+    },
+    {
+      "previous": "The question of who takes the profit and who bears the loss was presented as the reviewer's extension, 'not copying a theory from a later book into the early book'.",
+      "book": "The early book already has it: John was paid 20% of his profits each year (lines 3360-3361), kept about $1M while his last employer lost more than $600M (lines 3497-3504), and option sellers who blow up do so 'generally [with] other people's money' (lines 6815-6816).",
+      "resolution": "Described from the book in paragraphs 18 and 35, attributed to Taleb."
+    },
+    {
+      "previous": "Practical tricks (reducing exposure to comparison, setting limits in advance) were called 'general applications of the spirit described in the reviews, not a ... system that appears here in detail'.",
+      "book": "The book describes Taleb's own tricks explicitly: predetermined stop loss (lines 4824-4829), not reading critics and reviews (lines 7203-7207), the muted television in his trading room (lines 7215-7249), denying himself access to performance reports below a threshold (lines 7488-7494).",
+      "resolution": "Described as Taleb's practice in paragraphs 25, 37 and 38."
+    },
+    {
+      "previous": "On noise vs information: 'אין להפוך זאת להוראה להתעלם מהעולם. יש מידע שמצריך תגובה מהירה...', presented as the book's balanced message.",
+      "book": "Taleb calls information 'toxic' and implies 'a minimal exposure to the media as a guiding principle' (lines 2476-2484), prefers not to read newspapers (lines 2753-2761) and has 'no access to information, except in rare circumstances' (lines 2744-2752).",
+      "resolution": "His position is reported as he wrote it, attributed, without counterweights the book does not contain."
+    },
+    {
+      "previous": "The relative-income preference was credited to reviewer John Schuyler as 'the possible preference to be slightly richer than one's surroundings'.",
+      "book": "The book attributes it to Kahneman and Tversky with specific figures: $70,000 when others make $60,000 preferred to $80,000 when others make $90,000 (lines 1157-1161).",
+      "resolution": "Attributed to Kahneman and Tversky as the book does (via Taleb), with the book's numbers."
+    }
+  ],
+  "confirmed_from_previous_summary": [
+    "First published in 2001 (lines 4-12).",
+    "Nero Tulip is a character used to explore money, status and envy, distinct from the author (lines 763-766, 887-889, 4006-4011).",
+    "Russian roulette and the $10 million comparison (lines 1404-1459).",
+    "Alternative histories and Monte Carlo as a way of thinking, not a forecasting tool (lines 1454-1459, 1992-1994).",
+    "Survivorship bias as a central mechanism (Part II, lines 4852-5284).",
+    "Five years of coin-flip success at 1 in 32 is consistent with the book's 313 out of 10,000 managers (lines 5423-5430).",
+    "Frequency of checking changes the emotional experience (lines 2676-2719).",
+    "John's $1 million reached from $16 million feels different from $1 million reached from zero (lines 3485-3491).",
+    "Positive feedback and path dependence: actors, keyboard, Microsoft (lines 6083-6168).",
+    "The black swan already appears in this early book (lines 746, 1470, 4380-4486).",
+    "Taleb admits the biases act on him too (lines 7113-7118, 7155-7170).",
+    "Part III deals with living with limits that cannot be removed (lines 7119-7252)."
+  ],
+  "book_internal_notes": [
+    "OCR: 'TALEE' (line 21) is TALEB; scattered OCR noise in headings (e.g. 'nlfcderhoffer', 'ranbomitis') read by context.",
+    "Table 6.1 total reads '-$9,001' in the OCR, while the text says 'a loss of close to $9' (line 3796); the arithmetic (0.999 - 10) supports the text. The summary uses 'כתשעה דולרים'.",
+    "The book says Dos Passos received the Nobel Prize in literature (lines 5702-5703); he did not. Not used in the summary.",
+    "Karl Pearson is called 'of Neyman-Pearson fame' (lines 5910-5911); that test is by Egon Pearson. Not used.",
+    "Hume's work is given as 'Treatise on Human Nature' (line 4383); the title is not used.",
+    "Gould is spelled 'Steven Jay Gould' in the book (lines 3653, 3745); the summary uses the correct Hebrew transliteration of Stephen.",
+    "Chapter 7 refers to 'The Stove is Hot section in Chapter 2' (lines 4538-4539); the section is in Chapter 3.",
+    "Mysterious letter arithmetic jumps from 2,500 to 500 names and 200 victims (lines 5568-5576); the summary says only 'מאות אנשים' and 'רבים מהם'.",
+    "The O.J. Simpson 50% figure is given by Taleb without a source (lines 6546-6548); attributed to him.",
+    "The Croesus-Solon meeting is flagged by the author as chronologically impossible (lines 732-735); the summary says so.",
+    "The book's own price, $27.95, is mentioned in passing (line 5097); not used."
+  ],
+  "glossary_candidates": [
+    {"en": "Nassim Nicholas Taleb", "he": "טאלב", "note": "As in author_he."},
+    {"en": "Nero Tulip", "he": "נירו טוליפ", "note": "The previous version wrote 'נרו', which can be read 'נֵרוֹ' (his candle). 'נירו' as in De Niro."},
+    {"en": "George Soros", "he": "סורוס"},
+    {"en": "Karl Popper", "he": "פופר"},
+    {"en": "Victor Niederhoffer", "he": "נידרהופר"},
+    {"en": "David Hume", "he": "דייוויד יוּם", "note": "Partial pointing on the vav, because bare 'יום' reads 'yom' (day)."},
+    {"en": "Amos Tversky", "he": "טברסקי"},
+    {"en": "Robert Shiller", "he": "שילר"},
+    {"en": "Robert C. Merton", "he": "מרטון"},
+    {"en": "Carneades", "he": "קרנאדס"},
+    {"en": "C. P. Cavafy", "he": "קוואפיס"},
+    {"en": "Croesus / Solon", "he": "קרויסוס / סולון"},
+    {"en": "Empirica", "he": "אמפיריקה"},
+    {"en": "Long-Term Capital Management", "he": "לונג טרם קפיטל מנג'מנט"}
+  ],
+  "word_count_estimate": 5750,
+  "web_sources": "No URLs were provided for this run, so no web source was fetched. The secondary sources of the previous version (UPI, Plus, Schuyler, Kay, Stepney, Publishers Weekly, Gelman, Gladwell) are no longer used or listed."
+}
