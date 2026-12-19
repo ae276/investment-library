@@ -1,0 +1,88 @@
+{
+  "book": "extraordinary-popular-delusions",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "Mackay's thesis: whole communities fix on one idea and go mad in herds, recovering their senses only slowly and one by one (book-copy lines 102-128). The rewritten summary presents this faithfully, follows the copy's chapter order, and attributes almost every interpretation to Mackay ('לפי מקאי', 'לדבריו', 'בלשונו'). The 8 quotes are marked and each is under 25 words. Mackay's broad generalizations about groups are left out: Italians as poisoners (line 14241), 'female influence' in duels (6036), alchemy 'in the East' (20093), gipsies in the Baldarroch story (15440). There is no investment advice (disclaimers in paragraphs 1 and 56; the South Sea lesson is in Mackay's own words) and no living persons. One major problem: in paragraph 41 the summary misreads the Jim Crow passage (it names the actor 'Jim Crow') and lists a blackface song among 'harmless follies' without Mackay's own condemnation and satire. Three minor problems and one style note. The blurb, year and subtitle contradict the body, but they are already open as q1 and q2 in decisions.json, so there is no duplicate finding. 5,674 words, within range.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 41, "quote": "ושיר ומחול של שחקן אמריקאי שנקרא ג'ים קרואו" },
+      "problem": "Two problems with the request's historical-framing check. (1) Misreading: in the book, an American actor introduced a song called 'Jim Crow'. The actor is not named Jim Crow. (2) Framing: the summary puts the song among 'שטויות לא מזיקות' with nothing else said. In the book Mackay calls it a 'vile song', says street-singers blackened their faces to perform it, and adds a satirical passage: the English, who paid to abolish the slave trade, made 'Jim Crow' the idol of the populace (lines 6621-6635). Without this, a racist blackface act is presented in the summary's voice as a harmless street fad, and Mackay's own critical stance is lost.",
+      "evidence": [
+        { "url": "book-copy", "line": 6598, "excerpt": "until an American actor introduced a vile song called \"Jim Crow.\"" },
+        { "url": "book-copy", "line": 6606, "excerpt": "Street-minstrels blackened their faces in order to give proper effect to the verses" },
+        { "url": "book-copy", "line": "6630-6634", "excerpt": "Jim Crow is the representative of that injured race, and as such is the idol of your populace!" }
+      ],
+      "proposal": {
+        "old": "ושיר ומחול של שחקן אמריקאי שנקרא ג'ים קרואו.",
+        "new": "ושיר בשם ג'ים קרואו, שהביא ללונדון שחקן אמריקאי. זמרי רחוב השחירו את פניהם כדי לבצע אותו, ומקאי עצמו מכנה אותו שיר שפל. באירוניה חריפה הוא מעיר שהאנגלים, ששילמו כדי לבטל את סחר העבדים, הפכו את הדמות הזאת לאליל ההמון.",
+        "alternative": "Remove the Jim Crow item from the list, ending the sentence at 'שירים שכל הרחוב שר.'"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "הכרך הראשון נחתם בפרק על התאגים, כנופיות של רוצחים בהודו." },
+      "problem": "Most of the Thugs paragraph is attributed ('לפי תיאורו', the sources Sherwood and Sleeman are named, and the closing line about religion is Mackay's). But the opening sentence states 'כנופיות של רוצחים בהודו' in the summary's own voice, and the paragraph never says that this is the British colonial view of Mackay's time. Mackay's sources were British: a Captain Sleeman who interrogated captured Thugs (lines 7710-7713, 7739). Modern historians dispute this picture (see the outside sources). Inside the book, the fix is to attribute the definition to Mackay and name the sources as British. A background sentence from outside the book is up to Asaf, through the same mechanism as q4 (tulips). If he wants one, the sources below are verified.",
+      "evidence": [
+        { "url": "book-copy", "line": "7220-7224", "excerpt": "derived principally from Dr. Sherwood's treatise ... and the still more valuable and more recent work of Mr. Sleeman" },
+        { "url": "book-copy", "line": "7712", "excerpt": "He was brought before Captain Sleeman, at Sangir" },
+        { "url": "https://www.lrb.co.uk/v31/n23/sanjay-subrahmanyam/who-were-they", "excerpt": "what thuggee precisely was 'remains a contentious question' (Sanjay Subrahmanyam, LRB; the rest of the review is behind a paywall)" },
+        { "url": "https://www.powells.com/book/thuggee-9780230547179", "excerpt": "Publisher's synopsis of Kim A. Wagner, Thuggee (Palgrave, 2007): the British 'usually described the thugs as fanatic assassins and Kali-worshippers'; thuggee is 'often described merely as a colonial construction'" }
+      ],
+      "proposal": {
+        "old": "הכרך הראשון נחתם בפרק על התאגים, כנופיות של רוצחים בהודו. מקאי מציין שהוא נשען בעיקר על חיבורים של שני בריטים, הרופא שרווד והקצין סלימן.",
+        "new": "הכרך הראשון נחתם בפרק על התאגים, שמקאי מתאר ככנופיות של רוצחים בהודו. הוא מציין שהוא נשען בעיקר על חיבורים של שני בריטים, הרופא שרווד והקצין סלימן, שחקר תאגים עצורים. זהו אפוא התיאור הבריטי של התאגים בזמנו של מקאי."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "ברומא סיפקו נשים כמו לה ספרה ולה טופניה" },
+      "problem": "In the book only La Spara is in Rome. Tophania lived in Palermo and then in Naples. The summary places both in Rome.",
+      "evidence": [
+        { "url": "book-copy", "line": "14332-14335", "excerpt": "a hag, named Tophania ... resided first at Palermo and then at Naples" },
+        { "url": "book-copy", "line": "14303", "excerpt": "so much vaunted by the ladies of Rome. La Spara fell into the" }
+      ],
+      "proposal": { "old": "ברומא סיפקו נשים כמו לה ספרה ולה טופניה", "new": "באיטליה סיפקו נשים כמו לה ספרה ברומא ולה טופניה בנאפולי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "ובאנגליה פעלו בזמנו רופאי אליל שגבו שכר על הסרת כשפים" },
+      "problem": "'רופאי אליל' (witch doctors) suggests indigenous or tribal healers, and Mackay's term is not that. He describes English impostors, for example a man near Tunbridge Wells around 1830 who claimed to be the seventh son of a seventh son and charged enormous fees for curing witchcraft. The Hebrew term brings in a colonial connotation that is not in the text.",
+      "evidence": [
+        { "url": "book-copy", "line": "13812-13816", "excerpt": "An impostor carried on a similar trade in the neighbourhood of Tunbridge Wells, about the year 1830 ... charged enormous fees" }
+      ],
+      "proposal": { "old": "ובאנגליה פעלו בזמנו רופאי אליל שגבו שכר על הסרת כשפים", "new": "ובאנגליה פעלו בזמנו מתחזים שגבו שכר גבוה על ריפוי מכישוף" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 4, "quote": "מקאי עצמו מכריע שלא היה זה ולא זה" },
+      "problem": "In the book the verdict is presented as that of posterity, which Mackay adopts ('Posterity, however, has found reason ... to confess'). It is not a ruling of his own. The difference is small, but this is the quote marked 'בלשונו'.",
+      "evidence": [
+        { "url": "book-copy", "line": "162-164", "excerpt": "Posterity, however, has found reason to doubt the justice of the accusation, and to confess that John Law was neither knave nor madman" }
+      ],
+      "proposal": { "old": "מקאי עצמו מכריע שלא היה זה ולא זה", "new": "הדורות הבאים, כותב מקאי, הכירו בכך שלא היה זה ולא זה" },
+      "confidence": 0.6
+    }
+  ],
+  "notes": {
+    "blurb": "Not a separate finding. The blurb contradicts the body and the book: three reviews, 1852, railways, the Harriman cover, the spelling מקיי, and 'פרטים היסטוריים שתוקנו במחקר' although the body says it did not check later research. All of this is already in q2 (and q1 for year and subtitle) in decisions.json. Additional information for q2: the phrase 'פרטים היסטוריים שתוקנו במחקר' contradicts the opening of the summary itself (paragraph 1), so keeping the current blurb (option B) leaves a contradiction inside the page.",
+    "risk_checked": "Investment advice: none. No second-person address and no recommendation; disclaimers in paragraphs 1 and 56 and in the sources section. Long quotes: 8 marked quotes, all under 25 words (the longest is 22 English words, line 168-170). No unmarked passage reconstructs a section, since the paraphrases are compressed. Living persons: none.",
+    "group_generalizations_checked": "Thugs (fidelity-02), witches ('old woman', attributed to Mackay; line 10896-10897 'neighbouring hag'), crusades (the 'superior civilization' line is faithful to 10843-10844, with no description of Muslims), poisoners (Mackay's generalization about Italians, line 14241, was not carried over), duels (the 'female influence' line, 6036, was not carried over), alchemy (the 'East' line, 20093-20095, was not carried over), haunted houses (the gipsies suspicion, 15440, was not carried over), Jim Crow (fidelity-01)."
+  }
+}

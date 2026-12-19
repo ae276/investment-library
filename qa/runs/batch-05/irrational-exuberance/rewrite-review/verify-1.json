@@ -1,0 +1,17 @@
+{
+  "book": "irrational-exuberance",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 3, "coverage": 5, "structure": 5, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "notes": [
+    "כל 83 השינויים בהשוואה ברמת המילה תואמים הכרעה ב-decisions.json, וכל 33 הכרעות ה-accept/modify הוחלו (הטקסט החדש נמצא בקובץ והישן הוסר). ה-front matter זהה לחלוטין. qa-lint: [] כמו ב-lint.json.",
+    "פסקה 35 (36 אחרי ההוספה), 'כביכול': אומתה מול העותק (book-copy, עמ' 222): \"to unlearn the 'fact' that stocks are the 'best investment.' As high valuations reappear in subsequent peaks, they will relearn this 'fact' again.\" המשמעות נשמרה, והמשפט כבר לא נשמע כאילו שילר מאשר את ה'עובדה'. הערת לשון (minor, לא חוסמת): בפסקה יש עכשיו ארבע הופעות של 'כביכול'. כדאי לשקול בהזדמנות הבאה לגוון אחת מהן.",
+    "תיארוכי 2014 אומתו מול העותק: ההקדמה נכתבה 'in October 2014' (עמ' xii). הערך 26 של קייפ הוא 'As of this writing' (עמ' xvi). הנתונים בתרשים 1.1 מגיעים עד June 2014, ויש סדרות עד July-August 2014, ולכן 'עד אמצע 2014 או מעט אחריה' מדויק. החשש מסיום מגמת הירידה בריבית מופיע בהקשר 'at the time of this writing in 2014'. לא נשאר בגוף 'סוף 2014'.",
+    "שאר השינויים העובדתיים אומתו בעותק: רוזוולט וחוק שרמן במרץ 1902, אחרי מאמר המערכת מאפריל 1901 (עמ' 128). המובהקות: 'moderately strong' ו-'We believe, however, that the relation should be regarded as statistically significant' (עמ' 204-205). ההסתייגות בהקדמת 2000 ('could possibly maintain or even substantially increase'). העוגנים (פתיחת החלק השלישי בהקדמה). פרטי המהדורות בפסקה החדשה 5. Kobe, Dow 40,000, השלט בקונטיקט, The Power of Yes, 'occurs in pulses', ותחזיות השוק בפרק 13.",
+    "הפסקה הקודמת על המהדורות (41) הוסרה. כל מה שהיה בה ולא נכנס לפסקה 5 מופיע במקום אחר: פרק הדירות במהדורה השנייה בפסקה 11, פרק האג\"ח בפסקה 9, שמות תקופות הגאות בפסקה 8, קייפ בפסקה 7 והרצאת הנובל בפסקה 41.",
+    "נימוק הציונים: fidelity 3, כי ה-blurb וה-note עדיין מתארים סקירה של המהדורה הראשונה, על מניות בלבד ועם 'ביקורת מקצועית', וזה סותר את הגוף. העניין תלוי בשאלה q2 הפתוחה ונספר כ-major פתוח. language 4, כי language-08, language-15 ו-language-18 נדחו (minor), ונוספה ההערה על 'כביכול'. audio 4, כי ההצעה השלישית של audio-06 נדחתה (minor). השאלות q1 עד q6 של הכתיבה מחדש עדיין פתוחות. q6 (מקור עותק ה-PDF) היא שאלה לאסף ולא ממצא critical, ולכן שער ה-risk עובר."
+  ],
+  "summary": "כל שינויי העורך תואמים הכרעות, ואף אחד מהם לא הכניס טעות. 'כביכול' בפסקה 35 ותיארוכי אוקטובר ואמצע 2014 אומתו מול העותק (מהדורה שלישית, Princeton 2015). ה-front matter לא השתנה, וה-lint נקי. נשארו פתוחים: ה-blurb וה-note שסותרים את הגוף (q2) ושאלות q1 עד q6."
+}

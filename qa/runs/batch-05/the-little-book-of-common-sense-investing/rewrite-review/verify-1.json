@@ -1,0 +1,26 @@
+{
+  "book": "the-little-book-of-common-sense-investing",
+  "round": 1,
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 5, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "decisions_match": "בדיקה מכנית: החלת 28 שינויי ה-old/new של ההכרעות accept ו-modify על before.md נותנת קובץ זהה בדיוק לקובץ הנוכחי. כל old הופיע פעם אחת בדיוק, כל new קיים בקובץ, ואין שינוי בלי הכרעה. 24 קטעי ה-diff מוסברים כולם.",
+    "facts_vs_copy": "כל שינוי עובדתי נבדק מול העותק (ויילי, 2007): האורקל (שורה 225); croupiers (243, 263); כותרת המשנה של פרק 4 מברנדייס (562, 590); 'the mother of safety' (590); קרן הסל ב-1992, מיוחסת לבוגל (1553); 'a later edition' וקרנות אמצע שנות השישים (1643); 'Finally, we know what we don't know... never be certain' (1879); ניפטי פיפטי כ-'proven growth stocks' של שנות השבעים (1765); Hint (682); commodities (1413); Cast Your Lot (37, 482); A Trader to the Cause (1527, 1595); שבע הגישות וקרנות הסל כגישה 4 (1815, 1823); עד 20 אחוז בינלאומי, 'By far the soundest way' (1847); לינץ' ניהל את מגלן (652, 920); יחס ההוצאות של ואנגארד, 0.28 (1287); הכללים 4 ו-5 ו-QED 3 (1731-1773). כולם תואמים. לא נוספו מקורות חיצוניים לטקסט.",
+    "meaning": "תיקוני הלשון וההקראה (ואם/אמו, ברבעון היקר/הזול, כי קל יותר, בשם, למען ההגינות, מר מרקט, עמוק מכולן, לטווח ארוך/קצר) לא שינו אף טענה. בקיצור של פסקת הכללים (structure-02) נשמר התוכן של כלל 4, כלל 5 ו-QED 3, כולל המסים המיותרים.",
+    "front_matter": "זהה ל-before.md.",
+    "lint": "node scripts/qa-lint.mjs --json מחזיר []. ממצא lint-01 (מר שוק) נסגר, ואין ממצא חדש."
+  },
+  "score_notes": {
+    "accuracy": "חמשת ממצאי ה-minor (facts-01 עד 05) תוקנו ואומתו מול העותק. לא נשאר ממצא פתוח בגוף.",
+    "fidelity": "fidelity-01 (major) ו-02 עד 04 תוקנו. נשאר פתוח: fidelity-05 ('מוכיח במספרים' ב-blurb, הועבר ל-q2), וסימון provenance: unverified שסותר את פרק המקורות (q1).",
+    "coverage": "ללא שינוי. coverage-01 היה style.",
+    "structure": "structure-02 תוקן. structure-01 ו-03 הם style.",
+    "language": "language-01 ושאר הממצאים שהתקבלו תוקנו. נשארו פתוחים: language-04, 08 ו-14 שנדחו (minor), ושגיאת הכתיב 'ולתן' והגרש העברי ב-blurb (q2).",
+    "audio": "audio-02, 03 ו-04 (major) ו-01, 05, 06 ו-07 תוקנו. audio-08 היה style. ה-lint נקי."
+  },
+  "open_questions": ["q1", "q2", "q3", "q4"],
+  "summary": "כל 28 השינויים תואמים בדיוק להכרעות. השינויים העובדתיים אומתו מול העותק, ה-front matter לא השתנה וה-lint נקי. אין בעיה חדשה. שאלות q1 עד q4 לאסף עדיין פתוחות (provenance, ה-blurb, המהדורה המאוחרת והמילון), ולכן הספר ממתין להחלטה שלו."
+}

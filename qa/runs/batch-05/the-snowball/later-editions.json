@@ -1,0 +1,55 @@
+{
+  "slug": "the-snowball",
+  "copy_edition": "The Snowball: Warren Buffett and the Business of Life, Bantam, September 2008 (first edition, eISBN 978-0-553-90549-6)",
+  "later_editions": [
+    {
+      "edition": "Trade paperback, described by CNBC as 'updated and condensed', with a new 31-page chapter",
+      "year": 2009,
+      "publisher": "Bantam",
+      "isbn": "9780553384611",
+      "source_url": "https://www.penguinrandomhouse.com/books/162310/the-snowball-by-alice-schroeder/9780553384611/"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "מהדורת הכריכה הרכה של בנטם יצאה ב-27 באוקטובר 2009, 832 עמודים, לעומת 976 עמודים בכריכה הקשה ובספר האלקטרוני מ-29 בספטמבר 2008.",
+      "source_url": "https://www.penguinrandomhouse.com/books/162310/the-snowball-by-alice-schroeder/9780553384611/",
+      "evidence": "Format list on the publisher page: Paperback, Oct 27, 2009, 832 pages, ISBN 9780553384611; Hardcover and Ebook, Sep 29, 2008, 976 pages. The publisher page itself does not label the paperback as updated."
+    },
+    {
+      "fact_he": "לפי CNBC, הכריכה הרכה היא גרסה מעודכנת ומקוצרת של הספר.",
+      "source_url": "https://www.cnbc.com/id/33797214",
+      "evidence": "In an \"updated and condensed\" version of The Snowball: Warren Buffett and the Business of Life"
+    },
+    {
+      "fact_he": "שרודר הוסיפה פרק חדש של 31 עמודים על האירועים שאחרי צאת הכריכה הקשה.",
+      "source_url": "https://www.cnbc.com/id/33797214",
+      "evidence": "adds a new 31-page chapter covering events after the hardcover's publication last year."
+    },
+    {
+      "fact_he": "הפרק מתאר את תגובת באפט למשבר האשראי בשיאו בסתיו 2008, את בחירת אובמה, ואת אובדן דירוג AAA של ברקשייר.",
+      "source_url": "https://www.cnbc.com/id/33797214",
+      "evidence": "She details Buffett's reaction to the credit crisis as it peaked in the fall of 2008 ... Barack Obama's election as President, and Berkshire Hathaway's loss of its coveted triple-A credit rating."
+    },
+    {
+      "fact_he": "CNBC מתאר את התמונה בפרק כמהלכים מבריקים שביניהם טעויות מפתיעות.",
+      "source_url": "https://www.cnbc.com/id/33797214",
+      "evidence": "series of characteristic brilliant moves interspersed with some surprising errors."
+    },
+    {
+      "fact_he": "לפי הקטע שפרסם CNBC, הערך בספרים של ברקשייר ירד ב-2008 ב-9.6 אחוזים, הירידה השנייה בתולדותיה והגדולה שבהן.",
+      "source_url": "https://www.cnbc.com/id/33797214",
+      "evidence": "its book value was down by 9.6 percent—only the second decrease in its history (and the largest)."
+    },
+    {
+      "fact_he": "לפי הקטע, פיץ' ואחריה מודי'ס הורידו את דירוג האשראי של ברקשייר.",
+      "source_url": "https://www.cnbc.com/id/33797214",
+      "evidence": "first Fitch Ratings, then Moody's, downgraded the credit ratings of Berkshire"
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "במהדורה המעודכנת בכריכה רכה, שיצאה באוקטובר אלפיים ותשע לפי דף ההוצאה, יש חומר שאינו בעותק שממנו נכתב הסיכום. לפי אתר הערוץ הכלכלי CNBC, שפרסם קטע ממנה, זו גרסה מעודכנת ומקוצרת של הספר, ושרודר הוסיפה בה פרק חדש באורך שלושים ואחד עמודים על מה שקרה אחרי צאת המהדורה הראשונה. הפרק מתאר את תגובתו של באפט למשבר האשראי בשיאו, בסתיו אלפיים ושמונה, את בחירתו של ברק אובמה לנשיא, ואת אובדן דירוג האשראי הגבוה ביותר, טריפל איי, של ברקשייר.\n\nלפי הקטע שפורסם, בשנת אלפיים ושמונה ירד הערך בספרים של ברקשייר בתשעה נקודה שישה אחוזים. זו הייתה רק הירידה השנייה בתולדות החברה, והגדולה שבהן. אחר כך הורידו חברות הדירוג פיץ' ומודי'ס את דירוג האשראי שלה. CNBC מתאר את התמונה ששרודר מציירת כרצף של מהלכים מבריקים, האופייניים לבאפט, ושביניהם כמה טעויות מפתיעות. הסיכום הזה לא נכתב מהמהדורה המעודכנת, ולכן אינו מפרט את הפרק החדש.",
+  "placement": "פסקה חדשה (שתי פסקאות) אחרי הפסקה שנפתחת ב'לקראת הסוף שרודר כותבת מה היא רואה כאמת על באפט' ולפני הפסקה שנפתחת ב'ולסיכום. כדור השלג הוא ביוגרפיה ולא ספר הדרכה'. כך המשפט בפסקת הסיכום, 'הספר מסתיים בשנת אלפיים ושמונה', נשאר נכון לעותק. מומלץ להוסיף לו בעורך את המילים 'במהדורה הראשונה' אם התוספת מתקבלת.",
+  "sources_md": "- [The Snowball, paperback (Bantam, Oct 27, 2009), Penguin Random House](https://www.penguinrandomhouse.com/books/162310/the-snowball-by-alice-schroeder/9780553384611/)\n- [Warren Buffett and the Crisis: 'Brilliant Moves Interspersed with Some Surprising Errors', CNBC](https://www.cnbc.com/id/33797214)",
+  "notes": "1) דף ההוצאה (Penguin Random House) מאשר רק את קיום הכריכה הרכה (27.10.2009, 832 עמודים, ISBN 9780553384611); הוא אינו אומר 'מעודכנת' ואינו מזכיר פרק חדש. כל המידע על התוכן החדש בא מעמוד CNBC, שאינו נושא תאריך פרסום גלוי (הקטע עצמו נושא Copyright 2009, ולשון העמוד 'the hardcover's publication last year' מתאימה ל-2009). לא נמצא מקור מותר נוסף (רשומת קטלוג עם תוכן עניינים) שמאשר את הפרק; Open Library חסום בסשן הזה, וקטלוג פרינסטון חסם גישה. מקורות כמו gurufocus ו-fs.blog דנו בפרק החדש, אך הם בלוגים ולא נעשה בהם שימוש.\n2) 'מקוצרת': הכריכה הרכה קצרה יותר (832 מול 976 עמודים), כלומר העותק של 2008 שלם יותר בגוף הביוגרפיה. לא בדקתי מה קוצר, ולא ניסיתי להשיג את הטקסט.\n3) לא נמצאה מהדורה מאוחרת יותר מ-2009. דף ההוצאה מונה ארבעה פורמטים בלבד: כריכה קשה, ספר אלקטרוני ושמע מ-29.9.2008, וכריכה רכה מ-2009. מהדורה בריטית (Bloomsbury) קיימת, אך מצאתי עליה רק דפי חנויות, שאינם מקור מותר; לא נבדקה.\n4) העובדות מהקטע (9.6 אחוזים, הורדת הדירוג) הן ציטוט מהטקסט של המהדורה כפי ש-CNBC פרסם אותו בהרשאה; אם העורך מעדיף להסתמך רק על תיאור CNBC ולא על הקטע, אפשר להשמיט את הפסקה השנייה עד המשפט על 'מהלכים מבריקים'. בעמוד CNBC יש גם הערת עורך שבאפט הכחיש טענה בקטע שקנה מניות אמריקן אקספרס; הנושא לא נכלל בהצעה.\n5) פרטים אישיים: ההצעה אינה מוסיפה שום פרט על משפחת באפט.\n6) לידיעת אסף והעורך, מחוץ לשאלת המהדורות: עמוד הספר באתר ההוצאה מתאר כעת את באפט כ'the late' investing legend, ולפי ABC News (abc7.com, 1.12.2026, בהסתמך על הודעת ברקשייר) באפט מת ב-1 בדצמבר 2026 בגיל 96. בפסקת המקורות של הסיכום כתוב 'כיוון שזו ביוגרפיה של אדם חי ושל בני משפחתו'. כדאי לעדכן את הנימוק (לא להוסיף פרטים), ולשקול אם המשפט 'הסיכום מתאר את הספר' צריך הערה. מקור: https://abc7.com/story/warren-buffett-legendary-investor-philanthropist-dies-age-96/20108246/\n7) qa/copies.json רושם את העותק כמהדורת 2009, אבל עמוד זכויות היוצרים בעותק הוא Bantam, September 2008 (ראו decisions.json של הסבב). אם העותק היה הכריכה הרכה מ-2009 היה בו הפרק על סתיו 2008, אובמה והדירוג; הסיכום אינו מזכיר אותם, וזה מחזק שהעותק הוא מ-2008 ושכדאי לתקן את copies.json."
+}

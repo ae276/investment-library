@@ -1,0 +1,70 @@
+{
+  "book": "principles-life-and-work",
+  "reviewer": "facts",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כמאתיים וחמישים טענות בכל חמישים הפסקאות: שנים, מספרים, שמות, תפקידים, אירועים, ציטוטים ופרטי המהדורה. כולן נבדקו מול עותק הספר (Simon & Schuster, ספטמבר 2017, ISBN 978-1-5011-2402-0, שורות 6661-6681), כולל קטעי הספר שהכותב קרא רק בחלקם. בערך 244 אומתו, ובהן כל הטענות המרכזיות: 1949 ולונג איילנד, נורת'איסט איירליינס, 15 באוגוסט 1971, 1975, ההפסד של 100 אלף דולר, תחזית 1981-82 עם 75 האחוזים, ההלוואה של 4,000 דולר מאביו, אוצ'ואה וחמשת המיליונים, 22 אחוזים ב-1987, קודאק, 15 עד 20 זרמי תשואה, 19 מתוך 20 חודשים, 23 מתוך יותר מ-26 שנים, תזכיר 1993, 42 עובדים ו-4.1 מיליארד, כ-80 מיליארד ב-All Weather, 32 מיליארד ב-2000, יותר מ-14 אחוזים ב-2008, גייתנר ובר סטרנס, 2011, 2012, 2016, אפריל 2017, בארט ב-2013, פי שבעה עשר, פי מאה אלף, 301 אחוזים, שמונה עשר חודשים ושני שלישים. כל שמונת הציטוטים נמצאו בעותק והם נאמנים למקור. נמצאו שש אי-דיוקים קטנים שאינם משנים את המשמעות (minor), ואין טענות סותרות מהותיות. אין טענות שאי אפשר לאמת, כי בגוף אין מידע מחוץ לספר. לא נעשו חיפושים ברשת (0 מתוך 40). אין ממצא שחוזר על השאלות q1 עד q4 שב-decisions.json.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "תלמיד שעלה מציונים של שלושים לחמישים משתפר" },
+      "problem": "בדוגמה שבספר מדובר בתלמיד שקיבל ציונים בטווח השלושים והארבעים, ולא רק שלושים, ועלה לציונים בטווח החמישים. הסיכום מצמצם את נקודת המוצא לשלושים.",
+      "evidence": { "url": "book-copy", "location": "line 2097 (Life Principles 5.3a)", "excerpt": "someone who has been getting grades of 30s and 40s on their tests raised their scores to 50s" },
+      "proposal": { "old": "מציונים של שלושים לחמישים", "new": "מציונים של שלושים וארבעים לחמישים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "בסליקה ובהנהלת חשבונות, לבנק אחר" },
+      "problem": "המילה \"אחר\" מרמזת שברידג'ווטר היא בנק. בספר כתוב שהצוות פוצל מהחברה ושולב בקבוצה ייעודית בתוך בנק אוף ניו יורק מלון.",
+      "evidence": { "url": "book-copy", "location": "line 3653 (Work Principles ch.1)", "excerpt": "spinning off this team and having them incorporated into a tailor-made group within the Bank of New York/Mellon" },
+      "proposal": { "old": "לבנק אחר", "new": "לבנק חיצוני" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "לדבריו, השמועות היו גרועות יותר מהאמת." },
+      "problem": "בספר זו טענה על מה שהיה קורה: אילו ההנהלה הייתה שותקת, השמועות היו מחמירות את המצב. הסיכום מציג זאת כאילו היו שמועות בפועל, והן היו גרועות מהאמת.",
+      "evidence": { "url": "book-copy", "location": "line 3655 (Work Principles ch.1)", "excerpt": "had she followed the more traditional approach of being less open, the inevitable rumors and speculation would've made things much worse" },
+      "proposal": { "old": "השמועות היו גרועות יותר מהאמת", "new": "שתיקה הייתה מולידה שמועות שהיו מחמירות את המצב" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "דליו מספר שמצא ערימות של מחקרים ישנים וכמעט עשרת אלפים גיליונות של התצפיות היומיות" },
+      "problem": "את ערימות המחקר הוא מצא כשסידר חומרים משנות השמונים והתשעים. את העותקים של כמעט עשרת אלפים גיליונות של התצפיות היומיות הוא לא מצא, אלא קיבל במסיבת יום השנה הארבעים של החברה.",
+      "evidence": { "url": "book-copy", "location": "line 5185 (Work Principles ch.14)", "excerpt": "At our fortieth-year celebration I was given copies of the almost ten thousand Bridgewater Daily Observations that we'd published." },
+      "proposal": { "old": "וכמעט עשרת אלפים גיליונות של התצפיות היומיות", "new": "ושבחגיגות הארבעים לחברה קיבל עותקים של כמעט עשרת אלפים גיליונות של התצפיות היומיות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "דליו מודה שניהל את החברה כמעין רודן נאור" },
+      "problem": "דליו אינו \"מודה\" ברודנות. הוא כותב שיש מי שיאמר שהיה רודן נאור, ומיד מסייג שהפעיל את כוחו בדרך של מריטוקרטיה רעיונית ושנזקק לבקרה.",
+      "evidence": { "url": "book-copy", "location": "line 5261 (Work Principles ch.16)", "excerpt": "Some might say that I was a benevolent despot because while I had all the power (the complete voting rights)" },
+      "proposal": { "old": "דליו מודה שניהל את החברה כמעין רודן נאור", "new": "דליו כותב שיש מי שיאמר שניהל את החברה כרודן נאור" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "ועדכון יומי שכל עובד כותב לממונה עליו" },
+      "problem": "בנספח מתואר נוהג שבו כל מי שכפוף ישירות לדליו כותב לו עדכון יומי, ושהפך אחר כך לאפליקציה. הספר אינו אומר שכל עובד בחברה כותב עדכון לממונה עליו.",
+      "evidence": { "url": "book-copy", "location": "line 5423 (Appendix, Daily Update Tool)", "excerpt": "For years, I have asked each person who reports to me to take about ten to fifteen minutes to write a brief email" },
+      "proposal": { "old": "ועדכון יומי שכל עובד כותב לממונה עליו", "new": "ועדכון יומי שכל מי שכפוף ישירות לדליו כותב לו" },
+      "confidence": 0.8
+    }
+  ]
+}

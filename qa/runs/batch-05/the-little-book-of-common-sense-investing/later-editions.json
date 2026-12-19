@@ -1,0 +1,79 @@
+{
+  "slug": "the-little-book-of-common-sense-investing",
+  "copy_edition": "The Little Book of Common Sense Investing: The Only Way to Guarantee Your Fair Share of Stock Market Returns, John Wiley & Sons, 2007 (first edition), ISBN 978-0-470-10210-7",
+  "later_editions": [
+    {
+      "edition": "10th Anniversary Edition, Updated and Revised (hardcover)",
+      "year": 2017,
+      "publisher": "John Wiley & Sons (Hoboken, NJ)",
+      "isbn": "978-1-119-40450-7",
+      "source_url": "https://openlibrary.org/isbn/9781119404507"
+    },
+    {
+      "edition": "10th Anniversary Edition, Updated and Revised (e-book)",
+      "year": 2017,
+      "publisher": "John Wiley & Sons",
+      "isbn": "978-1-119-40451-4",
+      "source_url": "https://books.apple.com/us/book/id1399930451"
+    },
+    {
+      "edition": "10th Edition, audiobook on CD (same updated text, audio format)",
+      "year": 2018,
+      "publisher": "Brilliance Publishing",
+      "isbn": "978-1-5436-9794-0",
+      "source_url": "https://www.angusrobertson.com.au/books/the-little-book-of-common-sense-investing-john-c-bogle/p/9781543697940"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "בשנת 2017 יצאה אצל Wiley מהדורת יום השנה העשירי, מעודכנת ומתוקנת, בכריכה קשה, xxxi ועוד 270 עמודים.",
+      "source_url": "https://catalog.spokanelibrary.org/catalog/Record/1336e6fb-52f7-5408-8b4e-36de631f47b8",
+      "evidence": "Catalog record: publisher Wiley, Hoboken NJ, ©2017; edition statement '10th anniversary edition, updated and revised'; ISBN 9781119404507; xxxi, 270 pages. Same edition statement and ISBN on https://openlibrary.org/isbn/9781119404507 and on https://libcat.library.tamu.edu/Record/in00003907829."
+    },
+    {
+      "fact_he": "לפי תיאור ההוצאה, המהדורה כוללת נתונים מעודכנים ומידע חדש, אבל שומרת על אותה פרספקטיבה ארוכת טווח של המהדורה הראשונה.",
+      "source_url": "https://mitpressbookstore.mit.edu/book/9781119404507",
+      "evidence": "Publisher description: \"This tenth anniversary edition includes updated data and new information\" ... \"but maintains the same long-term perspective as in its predecessor.\" Same text on Apple Books (seller John Wiley & Sons) and O'Reilly."
+    },
+    {
+      "fact_he": "לפי תיאור ההוצאה, בוגל הוסיף שני פרקים חדשים: אחד על הקצאת נכסים ואחד על השקעה לקראת פרישה.",
+      "source_url": "https://books.apple.com/us/book/id1399930451",
+      "evidence": "\"Bogle has also added two new chapters designed to provide further guidance to investors\" ... \"one on asset allocation, the other on retirement investing.\" Seller listed as John Wiley & Sons, Inc."
+    },
+    {
+      "fact_he": "גרסה נוספת של תיאור ההוצאה מונה את העדכון בשלוש נקודות: עדכון הנתונים לאורך כל הספר, פרק על הקצאת נכסים ופרק על פרישה.",
+      "source_url": "https://www.powells.com/book/little-book-of-common-sense-investing-the-only-way-to-guarantee-your-fair-share-of-stock-market-returns-9781119404507",
+      "evidence": "Synopsis: \"This updated edition will include: - Updates to the data throughout - A chapter on asset allocation - A chapter on retirement\""
+    },
+    {
+      "fact_he": "במהדורה החדשה עשרים פרקים ומבוא חדש למהדורת יום השנה העשירי, לעומת שמונה עשר פרקים במהדורה הראשונה.",
+      "source_url": "https://www.oreilly.com/library/view/-/9781119404507/",
+      "evidence": "TOC on O'Reilly (Wiley content): 'Introduction to the 10th Anniversary Edition' followed by 20 chapters, from 'A Parable' to 'Investment Advice That Meets the Test of Time'. Same 20 chapter titles on https://openlibrary.org/isbn/9781119404507. First-edition TOC with 18 chapters: https://search.centrecountylibrary.org/Record/335309/TOC"
+    },
+    {
+      "fact_he": "כותרות פרקים שמופיעות רק במהדורה החדשה: דיבידנדים הם החבר הטוב ביותר של המשקיע, חזרה לממוצע, הקצאת נכסים א: מניות ואג\"ח, הקצאת נכסים ב, ועצת השקעות שעומדת במבחן הזמן.",
+      "source_url": "https://openlibrary.org/isbn/9781119404507",
+      "evidence": "2017 TOC chapters 6 'Dividends are the investor's (best?) friend', 11 '\"Reversion to the mean\"', 18 'Asset allocation I: stocks and bonds', 19 'Asset allocation II', 20 'Investment advice that meets the test of time'. None of these titles is in the 2007 TOC (centrecountylibrary)."
+    },
+    {
+      "fact_he": "כותרות מהמהדורה הראשונה שאינן מופיעות בתוכן העניינים של המהדורה החדשה: המנצחים של אתמול, המפסידים של מחר; החזרה על הכללים הבלתי מרפים של החשבון הצנוע; ומה עליי לעשות עכשיו.",
+      "source_url": "https://search.centrecountylibrary.org/Record/335309/TOC",
+      "evidence": "2007 TOC chapters 9 'Yesterday's winners, tomorrow's losers', 17 '\"The relentless rules of humble arithmetic\": reprise', 18 'What should I do now? Funny money, serious money...'. Not present in the 2017 TOC on openlibrary.org/isbn/9781119404507. Comparison of the two TOCs is my own."
+    },
+    {
+      "fact_he": "בתוכן העניינים החדש פרק העלויות הזולות הוקדם מפרק אחד עשר לפרק חמישי, פרק האג\"ח נקרא רק קרנות אג\"ח, בלי קרנות כספיות בכותרת, ופרק קרן הסל בא לפני פרק קרנות המדד שמבטיחות לנצח את השוק.",
+      "source_url": "https://openlibrary.org/isbn/9781119404507",
+      "evidence": "2017 TOC: 5 'Focus on the lowest-cost funds', 14 'Bond funds', 15 'The exchange-traded fund (ETF)', 16 'Index funds that promise to beat the market'. 2007 TOC: 11 lowest-cost funds, 13 'Bond funds and money market funds', 14 index funds that promise, 15 ETF."
+    },
+    {
+      "fact_he": "ראיון במגזין MoneySense מינואר 2018 חוזר על שני הפרקים החדשים ומביא נתון על שווי שוק המניות האמריקאי בתחילת 2017, כלומר הנתונים עודכנו לפחות עד תחילת 2017.",
+      "source_url": "https://www.moneysense.ca/?p=203655",
+      "evidence": "Julie Cazzin, 21 Jan 2018: \"Bogle has added two new chapters in the latest edition—one on asset allocation and one on retirement investing.\" Mentions $26 trillion capitalization \"in early 2017\"."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "ועוד הערה על המהדורות. הסיכום נכתב מתוך המהדורה הראשונה, משנת אלפיים ושבע. בשנת אלפיים ושבע עשרה הוציאה Wiley מהדורה מעודכנת לציון עשר שנים לספר. לפי תיאור ההוצאה, המהדורה הזאת מעדכנת את הנתונים ומוסיפה מידע חדש, אבל שומרת על אותה השקפה ארוכת טווח. בוגל הוסיף בה שני פרקים חדשים, אחד על הקצאת נכסים בין מניות לאג\"ח, ואחד על השקעה לקראת פרישה.\n\nלפי תוכן העניינים של המהדורה המעודכנת, יש בה מבוא חדש ועשרים פרקים במקום שמונה עשר. מופיעים בה גם פרקים בשמות חדשים, על דיבידנדים ועל חזרה לממוצע, והיא נחתמת בפרק בשם עצת השקעות שעומדת במבחן הזמן, במקום הפרק מה עליי לעשות עכשיו. המספרים בסיכום הזה הם אפוא אלה של המהדורה הראשונה, נכונים לשנים אלפיים וחמש ואלפיים ושש, ובמהדורה החדשה הם עודכנו.",
+  "placement": "Immediately before the final paragraph that opens 'את הספר חותם בוגל בדברים של פול סמואלסון', or, if the editor prefers to keep Bogle's ending last, as the last paragraph before '## מקורות והיקף הסקירה'. In the latter case, the sentence 'הנתונים בספר נכונים לשנים אלפיים וחמש ואלפיים ושש' in the final paragraph can stay, and the last sentence of the proposed text can be shortened to avoid repeating it.",
+  "sources_md": "- [The Little Book of Common Sense Investing, 10th Anniversary Edition: publisher description (Apple Books, seller John Wiley & Sons)](https://books.apple.com/us/book/id1399930451)\n- [The Little Book of Common Sense Investing, Updated and Revised: table of contents (O'Reilly, Wiley)](https://www.oreilly.com/library/view/-/9781119404507/)\n- [Open Library: 10th anniversary edition, Wiley 2017, ISBN 9781119404507, with table of contents](https://openlibrary.org/isbn/9781119404507)\n- [First edition table of contents, Wiley 2007 (Centre County Library catalog)](https://search.centrecountylibrary.org/Record/335309/TOC)",
+  "notes": "1) Wiley's own product pages (wiley.com) could not be fetched in this session (the host is blocked by the session's network settings, and WebFetch failed at the site). The publisher description was verified through pages that carry Wiley's description verbatim: Apple Books (seller John Wiley & Sons), MIT Press Bookstore, O'Reilly (Wiley's e-book platform) and Powell's. If Asaf requires the wiley.com page itself, it should be checked once the host is allowed.\n2) The task mentioned possible additions on retirement income, ETFs and smart beta. The publisher's description mentions only updated data, new information, and two new chapters, on asset allocation and on retirement investing. It says nothing about ETFs or smart beta. Both topics already have chapters in the first edition (chapter 14, index funds that promise to beat the market, which covers fundamental indexing, and chapter 15 on ETFs), and they remain in the 2017 TOC as chapters 15 and 16. Whether their content was rewritten could not be verified, so the proposed text does not claim it. 'Retirement income' as a phrase is not in the publisher text; it says 'retirement investing'.\n3) The publisher says 'two new chapters', but the TOC comparison shows five 2017 chapter titles that do not exist in 2007 (dividends, reversion to the mean, asset allocation I and II, investment advice that meets the test of time) and three 2007 titles that are gone (yesterday's winners, the arithmetic reprise, what should I do now). Most likely some chapters were renamed or merged, but that is an inference from titles only; the proposed text only says there are chapters 'בשמות חדשים'. Which of the two asset-allocation chapters is the 'retirement' chapter is not stated on any page I saw.\n4) Data cutoff of the updated edition: no publisher page states the year. MoneySense cites a market-cap figure from early 2017, so the data run at least to early 2017; not stated in the proposed text.\n5) Release date varies by listing: Apple Books 20 Sep 2017 (e-book), O'Reilly October 2017, MIT Press Bookstore 16 Oct 2017. Page count: catalog xxxi + 270; retailers say 304.\n6) No edition after 2017 was found. Bogle died in January 2019. The 2018 Brilliance audiobook is the same edition in audio, not a new edition (source is a retailer listing, used only for this note).\n7) Per the rules, I did not open the 'Introduction to the 10th Anniversary Edition' page on O'Reilly, because it is text of the later edition. It is the place where Bogle himself describes what changed, if Asaf wants a deeper check with a copy of the 2017 edition.\n8) Advisor Perspectives interview (Jan 2018) mentions the 10th anniversary edition only in passing, with no detail on changes; not used."
+}

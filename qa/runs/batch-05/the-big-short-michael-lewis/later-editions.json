@@ -1,0 +1,24 @@
+{
+  "slug": "the-big-short-michael-lewis",
+  "copy_edition": "The Big Short: Inside the Doomsday Machine, W. W. Norton, 2010, המהדורה האלקטרונית של המהדורה הראשונה",
+  "later_editions": [
+    {"edition": "Paperback (Norton)", "year": 2011, "publisher": "W. W. Norton", "isbn": "9780393338829", "source_url": "https://openlibrary.org/books/OL24600548M/The_Big_Short"},
+    {"edition": "Paperback (UK)", "year": 2011, "publisher": "Penguin", "isbn": "9780141043531", "source_url": "https://www.penguin.co.uk/books/175294/the-big-short"},
+    {"edition": "Movie Tie-in Edition, eBook (Norton)", "year": 2015, "publisher": "W. W. Norton", "isbn": "9780393353167", "source_url": "https://wwnorton.co.uk/books/9780393353167-the-big-short-764dea23-62d1-47d4-8b49-926de015a658"},
+    {"edition": "Film tie-in paperback (UK)", "year": 2015, "publisher": "Penguin Books", "isbn": "9780141982946", "source_url": "https://openlibrary.org/isbn/9780141982946"},
+    {"edition": "Audio download read by the author", "year": 2025, "publisher": "Penguin Audio", "isbn": "9781837313303", "source_url": "https://www.penguin.co.uk/books/175294/the-big-short-by-lewis-michael/9781837313303"},
+    {"edition": "Brazilian Portuguese reissue, A jogada do século", "year": 2026, "publisher": "Best Business (Grupo Editorial Record)", "isbn": "", "source_url": "https://neofeed.com.br/finde/subprime-ganancia-e-caos-a-volta-do-classico-que-decifrou-a-crise-financeira-de-2008/en/"}
+  ],
+  "findings": [
+    {"fact_he": "דפי ההוצאות של הכריכה הרכה משנת 2011, של נורטון ושל פינגווין, אינם מזכירים אחרית דבר, הקדמה או חומר חדש.", "source_url": "https://www.penguin.co.uk/books/175294/the-big-short", "evidence": "Penguin UK: paperback 27/01/2011, 288 pages; no mention of new introduction/afterword. Open Library record for Norton 2011 paperback (9780393338829, 291 pages) likewise mentions none."},
+    {"fact_he": "מהדורת הסרט של נורטון (2015) מסומנת כ-Movie Tie-in Edition בלבד, בלי תיאור של חומר נוסף.", "source_url": "https://wwnorton.co.uk/books/9780393353167-the-big-short-764dea23-62d1-47d4-8b49-926de015a658", "evidence": "Page shows eBook, ISBN 9780393353167, 'Movie Tie-in Edition', 16 November 2015; nothing about added content."},
+    {"fact_he": "מהדורת הסרט של פינגווין (2015) רשומה בקטלוג עם xviii ועוד 270 עמודים, כפרסום מחדש של מהדורת 2010, בלי אזכור לחומר חדש.", "source_url": "https://openlibrary.org/isbn/9780141982946", "evidence": "Edition note: film tie-in; originally published by Allen Lane 2010; no TOC on page."},
+    {"fact_he": "הספר המוקלט של פינגווין משנת 2025, בקריאת המחבר, נושא זכויות יוצרים של 2010 על הטקסט, בלי אזכור לחומר חדש.", "source_url": "https://www.penguin.co.uk/books/175294/the-big-short-by-lewis-michael/9781837313303", "evidence": "Copyright line: '© Michael Lewis 2010 (P) Penguin Audio 2025.'"},
+    {"fact_he": "לפי כתבה באתר החדשות הברזילאי NeoFeed מפברואר 2026, ההוצאה המחודשת בפורטוגזית כוללת אחרית דבר חדשה של לואיס על העיבוד הקולנועי: שלא ראה בספר חומר לסרט, שעיבודים קורים בזכות מקרה מוצלח, שסופרים לא צריכים להתערב, ושבח לבמאי על הפישוט של נושאים פיננסיים.", "source_url": "https://neofeed.com.br/finde/subprime-ganancia-e-caos-a-volta-do-classico-que-decifrou-a-crise-financeira-de-2008/en/", "evidence": "Subtitle: 'With a new afterword about its film adaptation'; body: 'a previously unpublished afterword by the author about its' film adaptation. Article dated 08/02/26."}
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "לא נמצאה מהדורה אנגלית מאוחרת עם חומר חדש. דפי ההוצאות ורשומות Open Library של הכריכה הרכה (2011), של מהדורות הסרט (2015) ושל הספר המוקלט (2025) אינם מזכירים אחרית דבר, הקדמה או נתונים מעודכנים. שתי מגבלות: דף נורטון בארה\"ב (wwnorton.com/books/9780393338829) נטען ריק בכלי ההבאה ולא ניתן היה לבדוק בו תוכן עניינים, ולא נמצאה רשומת קטלוג עם תוכן עניינים של מהדורת הסרט האמריקאית בכריכה רכה (9780393353150). הממצא היחיד של חומר חדש הוא אחרית דבר על העיבוד הקולנועי בהוצאה הברזילאית המחודשת (Best Business, 2026), לפי כתבה ב-NeoFeed. המקור הזה אינו ברשימת המקורות המאושרים, ודף ההוצאה Record שנבדק מציג רק את המהדורה של 2011 (ISBN 978-857-684-505-8) בלי אזכור לאחרית דבר. לא ברור אם הטקסט הופיע קודם באנגלית; ייתכן שהוא מבוסס על מאמר של לואיס ב-Vanity Fair מינואר 2016 על הסרט, אבל זה לא אומת. בכל מקרה התוכן עוסק בהוליווד ולא בטיעון הפיננסי, ואינו משנה, מעדכן או משלים אף טענה בסיכום, ולכן אין המלצה להוסיף. שום דבר בסיכום אינו מתיישן בגלל מהדורה מאוחרת. מנהל ה-CDO לא מוזכר בקובץ."
+}

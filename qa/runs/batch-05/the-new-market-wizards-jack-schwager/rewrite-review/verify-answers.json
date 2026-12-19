@@ -1,0 +1,34 @@
+{
+  "book": "the-new-market-wizards-jack-schwager",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "decisions_match_diff": "git diff HEAD מראה שלושה שינויים בלבד: ה-blurb ושני מקומות שבהם 'האל' הפך ל-'הַאל' (פסקת טראוט ופסקת בלייר האל). שני שינויי הגוף תואמים בדיוק את ההכרעה audio-04 (round: answers, q3, accept). להכרעות q2 ו-later-editions (reject) אין שינוי בגוף או בפרק המקורות, כמצופה. אין שינוי בלי הכרעה.",
+    "answers_match": "q1: answer_option 0. ה-blurb החדש זהה תו בתו לנוסח באפשרות 0 (נבדק בהשוואת מחרוזות). q3: answer_option 0 עם update_19_12 שמבקש 'הַאל' בשני המקומות, והוחל. q2: לפי התשובה וההנחיות ב-ans, המאמר מ-2016 חוזר רק אם later-editions.json ממליץ על כך; ההמלצה שם none, ולא נוסף דבר.",
+    "front_matter": "השדה היחיד ששונה הוא blurb, לפי q1. שאר השדות (כולל year: 1992, qa_status, qa_date) ללא שינוי.",
+    "facts_vs_copy": [
+      { "claim": "blurb: ספר ההמשך משנת 1992", "evidence": { "url": "book-copy", "line": 26, "excerpt": "THE NEW MARKET WIZARDS. Copyright © 1992 by Jack D. Schwager." } },
+      { "claim": "blurb: ליפשוץ במטבעות, מקיי ואקהרט בחוזים עתידיים, דרוקנמילר במנהלי קרנות, סוחרי אופציות בחלק השישי", "evidence": { "url": "book-copy", "line": "62-90", "excerpt": "PART II The World's Biggest Market ... Bill Lipschutz: The Sultan of Currencies ... PART IV Fund Managers and Timers" } },
+      { "claim": "blurb: שני אנשים שעובדים עם סוחרים על הצד הנפשי (פוקנר, מאמן NLP; קראוס, מהפנט)", "evidence": { "url": "book-copy", "line": "9698-9699, 10323", "excerpt": "becoming a certified NLP trainer in 1987 ... Robert Krausz, a member of the British Hypnotist Examiners" } },
+      { "claim": "blurb: ארבעים ושתיים תובנות", "evidence": { "url": "book-copy", "line": 10805, "excerpt": "I have come down to the following list of forty-two observations regarding success in" } },
+      { "claim": "הַאל = Blair Hull, שינוי הקראה בלבד", "evidence": { "url": "book-copy", "line": "8554-8555", "excerpt": "Blair Hull: Getting the Edge. Blair Hull came to trading by way of the blackjack tables." } }
+    ],
+    "later_editions": "לא נוסף דבר מ-later-editions.json (recommendation: none). ההדפסות של 1995, 2007 ו-2008 מתוארות שם כהדפסות חוזרות, והתיקון מ-2016 לכלל האחוז עד שני האחוזים נמצא רק ברשומת אורח בבלוג פרטי, שאינו מקור מותר. הגוף כבר מתארך את הכלל ('כפי שניסח אותו אז'). אין טענה חדשה לאמת ב-WebFetch.",
+    "lint": "node scripts/qa-lint.mjs: 0 findings, exit 0; --json מחזיר [], כמו lint.json.",
+    "tts": "הניקוד החלקי 'הַאל' עומד בכלל עשר (מילה בודדת, שם לועזי שעלול להיקרא 'הָאֵל'). רשומת המילון (Blair Hull, he: 'האל', approved, ב-scope של הספר) לא השתנתה. לא נוספו ציטוטים, ולכן מגבלות הציטוט נשמרות כמו בסבב 1.",
+    "risk": "ה-blurb תיאורי בלבד ('בסופו שוואגר מרכז...'), בלי ציווי ובלי עצת השקעה. הוא תואם את הגוף: החלקים, המרואיינים, החלק הפסיכולוגי וארבעים ושתיים התובנות מופיעים בו.",
+    "resolved_since_verify_1": [
+      "fidelity-03 (major, blurb): נפתר ב-q1. fidelity עולה מ-3 ל-5, כי כל שאר ממצאי fidelity תוקנו בסבב הכתיבה מחדש.",
+      "audio-04 (minor, 'האל'): נפתר ב-q3. audio עולה מ-4 ל-5.",
+      "q2 ו-q3 נענו, ואינן מורידות עוד."
+    ]
+  },
+  "notes_for_orchestrator": [
+    "audio-04: כדאי לוודא בהקלטת הניסיון ש-'הַאל' נקרא Hull ולא 'הָאֵל'.",
+    "מסבב 1, עדיין רלוונטי: qa/copies.json רושם edition: \"1992\", אבל עמוד הזכויות בעותק מצביע על הדפסת הכריכה הרכה הראשונה מ-1994. כדאי לתקן ב-PR נפרד."
+  ],
+  "summary": "שלושת השינויים (blurb לפי q1, ו-'הַאל' בשני מקומות לפי q3) תואמים את התשובות ואת ההכרעות של סבב התשובות. ה-blurb אומת מול העותק, ואין בו ציווי. מ-later-editions לא נוסף דבר, בהתאם להמלצה none. lint נקי. כל הממצאים הפתוחים נסגרו, וכל השערים עוברים."
+}

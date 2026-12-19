@@ -1,0 +1,177 @@
+{
+  "book": "the-big-short-michael-lewis",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "gates": {},
+  "summary": "עברית כתובה, זורמת וטבעית להקראה, עם ייחוס עקבי ומשלב אחיד לאורך 55 הפסקאות. אין שגיאת דקדוק שמשנה משמעות, והתעתיק של השמות עקבי (ליהמן, ג'יי פי מורגן, דויטשה בנק וכל שאר השמות מופיעים בצורה אחת). נמצאו ניסוחים מגושמים בודדים, מקרה אחד של מילה שנקראת שגוי (\"מערכה\" במקום \"ערכה\"), כתיב לא אחיד של \"לאס וגאס\" וכמה פרטים קטנים. אין שאלה חדשה לאסף. לגבי q2 (שם הספר בגוף): אין בידי מקור חדש על תרגום עברי שיצא לאור, ולכן נשארת ההמלצה הקיימת. הערה מחוץ לגוף: ה-blurb כותב \"סאב-פריים\" ובגוף \"סאבפריים\", וזה יתיישר אם q1 יאושר.",
+  "glossary_candidates": [
+    { "en": "Steve Eisman", "he": "אייזמן", "variants": ["אייסמן", "אייזמאן"] },
+    { "en": "Michael Burry", "he": "ברי", "variants": ["בארי", "בורי"] },
+    { "en": "Greg Lippmann", "he": "ליפמן", "variants": ["ליפמאן", "ליפמן'"] },
+    { "en": "Charlie Ledley", "he": "לדלי", "variants": ["לדליי", "לדלי'"] },
+    { "en": "Jamie Mai", "he": "מאי", "variants": ["מיי"] },
+    { "en": "Ben Hockett", "he": "הוקט", "variants": ["הוקאט", "הוקיט"] },
+    { "en": "Danny Moses", "he": "מוזס", "variants": ["מוזיס", "מוסס"] },
+    { "en": "Howie Hubler", "he": "הובלר", "variants": ["הובלר'", "האבלר"] },
+    { "en": "Cornwall Capital", "he": "קורנוול", "variants": ["קורנוואל", "קורנוול'"] },
+    { "en": "Bear Stearns", "he": "בר סטרנס", "variants": ["בר סטירנס", "ברסטרנס"] },
+    { "en": "FrontPoint Partners", "he": "פרונטפוינט", "variants": ["פרונט פוינט"] },
+    { "en": "Las Vegas", "he": "לאס וגאס", "variants": ["וגאס", "ווגאס"] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 33, "quote": "נסחרה בכחצי מערכה" },
+      "problem": "\"מערכה\" נקראת כמו \"מערכה\" (פעולה צבאית או מערכה בהצגה), לא כ\"ערך\". כנראה מ מיותרת: הכוונה לשכבה שאיבדה יותר ממחצית ערכה (בעותק: closed at 49.25, lost more than half its value). המשפט לא מובן בשמיעה.",
+      "evidence": { "url": "book-copy", "excerpt": "closed at 49.25: It had lost more than half its value", "locator": "שורה 899, פרק 7" },
+      "proposal": { "old": "נסחרה בכחצי מערכה", "new": "נסחרה בכמחצית ערכה הנקוב" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "עברו מכשני אחוזים הלוואות סאבפריים לתשעים וחמישה אחוזים" },
+      "problem": "חסרה מילת קישור: \"אחוזים הלוואות סאבפריים\" נקרא כרצף שבור, וקשה להבין בשמיעה ששיעור הסאבפריים בערימות עלה מ-2% ל-95%.",
+      "proposal": { "old": "עברו מכשני אחוזים הלוואות סאבפריים לתשעים וחמישה אחוזים", "new": "עברו מכשני אחוזים של הלוואות סאבפריים לתשעים וחמישה אחוזים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "ציפו לעשרים אחוזים הלוואות בלי תיעוד" },
+      "problem": "אותה בעיה: חסרה \"של\" אחרי \"אחוזים\", והצירוף נשמע שבור.",
+      "proposal": { "old": "ציפו לעשרים אחוזים הלוואות בלי תיעוד", "new": "ציפו לעשרים אחוזים של הלוואות בלי תיעוד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "ובשנת אלפיים וחמש שש מאות עשרים וחמישה מיליארד" },
+      "problem": "שני מספרים רצופים בלי מילה ביניהם (\"אלפיים וחמש שש מאות\"). בהקראה אין גבול ברור בין השנה לסכום, וקשה לעקוב אחרי הנתון. הפועל מופיע במשפט הקודם, ולכן אפשר להחזיר אותו.",
+      "proposal": { "old": "ובשנת אלפיים וחמש שש מאות עשרים וחמישה מיליארד", "new": "ובשנת אלפיים וחמש ניתנו שש מאות עשרים וחמישה מיליארד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "אלא לא לשמור את ההלוואות במאזן" },
+      "problem": "\"לא ... אלא לא\" הוא ניסוח מגושם: שתי שלילות רצופות מקשות על ההבנה בקריאה ראשונה. אותה משמעות בדיוק בניסוח קצר יותר.",
+      "proposal": { "old": "אלא לא לשמור את ההלוואות במאזן", "new": "אלא להימנע מלשמור את ההלוואות במאזן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "ניהלה את עסקיה כה גרוע" },
+      "problem": "\"כה\" מצטרף לתואר, לא לתואר הפועל. \"גרוע\" כתואר פועל הוא דיבורי, ובצירוף עם \"כה\" נשמע שגוי.",
+      "proposal": { "old": "ניהלה את עסקיה כה גרוע", "new": "ניהלה את עסקיה בצורה כה גרועה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "הרוויחו מהימור של כמיליון דולר יותר משמונים מיליון" },
+      "problem": "המשפט נקרא כאילו ההימור הוא מקור הרווח בלי הבחנה בין ההשקעה לרווח. שני הסכומים צמודים וקשה להבין מה מהם עלה ומה הניב. הפסיקים מפרידים את שני הסכומים.",
+      "proposal": { "old": "הרוויחו מהימור של כמיליון דולר יותר משמונים מיליון", "new": "הרוויחו, על הימור של כמיליון דולר, יותר משמונים מיליון" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "הגיעו לווגאס בלי הזמנה" },
+      "problem": "השם נכתב בשתי צורות בסיכום: \"לאס וגאס\" (פסקה 30) ו\"וגאס\" (פסקה 31, פעמיים). השם אינו במילון. מומלצת צורה אחת: \"לאס וגאס\".",
+      "proposal": { "old": "הגיעו לווגאס בלי הזמנה", "new": "הגיעו ללאס וגאס בלי הזמנה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "בווגאס הקריסה כבר נראתה להם סבירה" },
+      "problem": "המשך ל-language-08: המופע השני של הכתיב \"וגאס\".",
+      "proposal": { "old": "בווגאס הקריסה כבר נראתה להם סבירה", "new": "בלאס וגאס הקריסה כבר נראתה להם סבירה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "שהחזיק מניות בר סטרנס" },
+      "problem": "חסרה \"של\": \"מניות בר סטרנס\" נקרא כסמיכות שבורה.",
+      "proposal": { "old": "שהחזיק מניות בר סטרנס", "new": "שהחזיק מניות של בר סטרנס" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "החל לחשוש מאיך יראו אותו" },
+      "problem": "\"מאיך\" הוא דיבורי ולא טבעי בעברית כתובה.",
+      "proposal": { "old": "החל לחשוש מאיך יראו אותו", "new": "החל לחשוש מהאופן שבו יראו אותו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "כי כבר לא היה האנדרדוג" },
+      "problem": "מילה זרה וסלנגית. יש מקבילה עברית מקובלת: \"הצד החלש\".",
+      "proposal": { "old": "כי כבר לא היה האנדרדוג", "new": "כי כבר לא היה הצד החלש" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "מהימור נגד החברה שלהם" },
+      "problem": "\"החברה שלהם\" עלולה להיקרא כחברה עסקית (בנק, מעסיק). בעותק הכוונה לחברה במובן של הציבור והמדינה שבהם הם חיים (their own society). הניסוח המוצע מבהיר בלי לשנות את הטענה.",
+      "evidence": { "url": "book-copy", "excerpt": "betting against their own society--was Vincent Daniel", "locator": "שורה 1371, פרק 10" },
+      "proposal": { "old": "מהימור נגד החברה שלהם", "new": "מהימור נגד החברה שבה הם חיים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 16, "quote": "שימשה גוף בדירוג הגבוה ביותר" },
+      "problem": "\"שימשה גוף\" בלי \"כ\" נשמע שבור. אפשרי: \"שימשה כגוף\".",
+      "proposal": { "old": "ושימשה גוף בדירוג הגבוה ביותר", "new": "ושימשה כגוף בדירוג הגבוה ביותר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 10, "quote": "כי אי אפשר היה לשאול אותן" },
+      "problem": "\"לשאול\" במובן של ללוות מובן מההקשר, אבל בהקראה הוא נקרא תחילה כ\"לשאול שאלה\". \"ללוות\" ברור יותר, אך הוא מתנגש עם \"הלוואות\" באותו משפט. העורך יכול להשאיר.",
+      "proposal": { "old": "כי אי אפשר היה לשאול אותן", "new": "כי אי אפשר היה ללוות אותן" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 34, "quote": "שבעים אחוזים מההגנה שלה" },
+      "problem": "\"שלה\" אינו חד-משמעי: בר סטרנס או קורנוול. בעותק הניסוח עצמו דו-משמעי (its credit default swaps), ולכן אין להציע שכתוב שעלול לקבע קריאה אחת. הערה לעורך ולבודק העובדות, לא תיקון.",
+      "evidence": { "url": "book-copy", "excerpt": "Bear Stearns had sold Cornwall 70 percent of its credit default swaps", "locator": "שורה 919, פרק 7" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "לאסון הפיננסי הטהור ביותר בהיסטוריה" },
+      "problem": "\"הטהור ביותר\" נשמע מוזר בעברית. אם זו תרגום של purest, הוא נקרא כמעט כשבח. אפשר: \"הנקי ביותר\" או לשקול ניסוח אחר. לא נוגעים בטענה, ולכן style בלבד.",
+      "confidence": 0.5
+    }
+  ]
+}

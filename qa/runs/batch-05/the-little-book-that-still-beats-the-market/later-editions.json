@@ -1,0 +1,67 @@
+{
+  "slug": "the-little-book-that-still-beats-the-market",
+  "copy_edition": "המהדורה הראשונה, The Little Book That Beats the Market, John Wiley & Sons, עמוד זכויות יוצרים 2006 (ההוצאה מתארת אותה כספר משנת 2005), ISBN 978-0-471-73306-5, עם הקדמה של אנדרו טוביאס",
+  "later_editions": [
+    {
+      "edition": "The Little Book That Still Beats the Market, מהדורה מעודכנת עם מבוא ואחרית דבר חדשים (המהדורה שמוצגת באתר)",
+      "year": 2010,
+      "publisher": "John Wiley & Sons",
+      "isbn": "978-0-470-62415-9",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470624159.html"
+    },
+    {
+      "edition": "The Little Book That Still Beats the Market, 3rd edition, כריכה קשה, 224 עמודים (מופיעה רק בחנויות ספרים, תאריכי יציאה סותרים, לא אומתה בדף של ויילי, ונראה שטרם יצאה)",
+      "year": 0,
+      "publisher": "Wiley (לפי חנות הספרים)",
+      "isbn": "978-1-119-98613-3",
+      "source_url": "https://mitpressbookstore.mit.edu/book/9781119986133"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה המעודכנת יצאה בהוצאת ויילי בספטמבר 2010, 208 עמודים, ISBN 978-0-470-62415-9.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470624159.html",
+      "evidence": "דף המוצר של ויילי: Publication date September 2010, 208 pages, ISBN 978-0-470-62415-9. אותם פרטים גם בהודעה לעיתונות ובדף Wiley-VCH."
+    },
+    {
+      "fact_he": "לפי ההודעה לעיתונות, זו גרסה מעודכנת של הספר משנת 2005, עם מבוא ואחרית דבר חדשים, ועם נתונים וניתוח מעודכנים ומורחבים לחמש השנים שחלפו מאז, כולל המשבר הפיננסי.",
+      "source_url": "https://gov.wiley.com/WileyCDA/PressRelease/pressReleaseId-81297.html",
+      "evidence": "ההודעה לעיתונות מתארת עדכון של ספר 2005 עם new introduction and afterword ועם נתונים מורחבים ל-five-year period, including the financial crisis."
+    },
+    {
+      "fact_he": "לפי דף הספר של ויילי, המהדורה החדשה מביאה את ביצועי המודל עד סוף 2009 ועוסקת במשבר הפיננסי האחרון.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470624159.html",
+      "evidence": "תיאור הספר בדף המוצר: the recent financial crisis and the model's performance through the end of 2009. גם בדף Wiley-VCH (https://www.wiley-vch.de/en/areas-interest/finance-economics-law/the-little-book-that-still-beats-the-market-978-0-470-62415-9)."
+    },
+    {
+      "fact_he": "תוכן העניינים: תודות, הקדמת טוביאס, מבוא למהדורת 2010 (עמוד xvii), מבוא למהדורה המקורית (עמוד xxi), שלושה עשר פרקים, הוראות צעד אחר צעד (עמוד 137), אחרית דבר למהדורת 2010 (עמוד 145) ונספח (עמוד 165). כלומר, אחרית הדבר החדשה היא כעשרים עמודים, והמבוא החדש כארבעה.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470624159,descCd-tableOfContents.html",
+      "evidence": "דף תוכן העניינים של ויילי עם מספרי עמודים: Introduction to the 2010 Edition xvii; Introduction to the Original Edition xxi; Afterword to the 2010 Edition 145; Appendix 165."
+    },
+    {
+      "fact_he": "שלושה עשר הפרקים, ההוראות צעד אחר צעד והנספח נשמרו במבנה, כך שגוף הספר נשאר במבנה של המהדורה הראשונה, והתוספות הן מבוא ואחרית דבר. אם נוסח הפרקים עצמם שונה, למשל עדכון מספרים בתוך הפרקים, לא ניתן לאמת ממקורות מותרים.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470624159,descCd-tableOfContents.html",
+      "evidence": "תוכן העניינים מונה Chapter One עד Chapter Thirteen, Step-by-Step Instructions ו-Appendix, כמו במהדורה הראשונה; ההודעה לעיתונות מזכירה כתוספות רק new introduction and afterword."
+    },
+    {
+      "fact_he": "ההודעה לעיתונות מציינת שהספר המקורי היה רב מכר של הניו יורק טיימס, עם יותר משלוש מאות אלף עותקים בדפוס ותרגומים לשש עשרה שפות.",
+      "source_url": "https://gov.wiley.com/WileyCDA/PressRelease/pressReleaseId-81297.html",
+      "evidence": "ההודעה לעיתונות: New York Times bestseller, over 300,000 copies in print, translated into 16 languages."
+    },
+    {
+      "fact_he": "האתר החינמי שנבנה לספר, magicformulainvesting.com, מציין היום שהוא בבעלות גוף שנשלט בחלקו בידי גרינבלט, ושהוא יפנה את המבקרים לאתר FormulaInvesting.com, שמופעל בידי גותהאם אסט מנג'מנט. זו עובדה על מצב האתר היום, לא על המהדורה.",
+      "source_url": "https://magicformulainvesting.com/Home/Faqs",
+      "evidence": "דף השאלות הנפוצות: owned by an entity controlled in part by Joel Greenblatt; הודעה על הפניה ל-FormulaInvesting.com, operated by Gotham Asset Management, LLC."
+    },
+    {
+      "fact_he": "מהדורה שלישית רשומה בחנויות ספרים כספר עתידי: ISBN 978-1-119-98613-3. בבוקטופיה תאריך היציאה הוא 30 במאי 2028, והחנות כותבת שאין באפשרותה להשיג את הספר כרגע. לפי התיאור בחנויות, המהדורה תעדכן את המחקר והנתונים, כולל המשברים הפיננסיים האחרונים. זו אינה מהדורה שיצאה, ולכן אין להכניס אותה לסיכום.",
+      "source_url": "https://booktopia.com.au/the-little-book-that-still-beats-the-market-joel-greenblatt/book/9781119986133.html",
+      "evidence": "Booktopia: 3rd Edition, Hardcover, publication date 30 May 2028, הספר מסומן כמי שלא ניתן להשיגו כרגע. גם MIT Press Bookstore: 30 במאי 2028, 224 עמודים, third edition. מקור לא מהרשימה המותרת, ולכן רק לידיעה."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "אין תוספת. הפסקה הקיימת לפני הסיום, שנפתחת במילים 'מידע מחוץ לספר, כרקע בלבד: לפי הודעה לעיתונות של ויילי משנת אלפיים ועשר', כבר מכסה את כל מה שאפשר לאמת: מבוא ואחרית דבר חדשים, נתונים לחמש השנים שחלפו כולל המשבר, ביצועי המודל עד סוף אלפיים ותשע, ושהמספרים בסיכום הם של המהדורה הראשונה עד סוף אלפיים וארבע.",
+  "sources_md": "",
+  "notes": "1) מה גרינבלט כתב על ביצועי הנוסחה ב-2007 עד 2009: לא נמצא מקור מותר שמדווח על כך. דפי ויילי וההודעה לעיתונות אומרים רק שהמהדורה מביאה את הביצועים עד סוף 2009 וכוללת את המשבר, בלי מספרים. מקורות שכן מביאים מספרים הם בלוגים ואתרים אסורים (GuruFocus, Seeking Alpha, Alpha Architect, ויקיפדיה) או טקסט הספר עצמו בפלטפורמת O'Reilly, שלא נפתח בהתאם להנחיה לא להשיג את טקסט המהדורה המאוחרת. כתבה של קיפלינגר מפברואר 2008 (https://www.kiplinger.com/article/investing/t038-c000-s002-hands-off-this-simple-strategy.html) מספרת שהמחצית השנייה של 2007 הייתה קשה למניות שנקנו לפי הנוסחה, אבל על סמך דיווחים של משתמשים בפורום יאהו ולא מפי גרינבלט, ולכן לא מתאים לסיכום. גם ראיון של גרינבלט עם סטיב פורבס ב-Forbes ביולי 2011 (https://www.forbes.com/sites/steveforbes/2011/07/05/joel-greenblatt-interview-transcript/) נבדק, ואין בו דבר על ביצועי הנוסחה ב-2007 עד 2009 או על מהדורת 2010. לכן אין להוסיף מספרים לתקופה 2005 עד 2009. 2) מהדורה שלישית: חנויות ספרים מציגות מהדורה שלישית, ISBN 978-1-119-98613-3, 224 עמודים. התאריכים סותרים: אצל MIT Press Bookstore ו-Booktopia יום היציאה הוא 30 במאי 2028 (Booktopia גם כותבת שאינה יכולה להשיג את הספר כרגע), אצל Akademika יום היציאה הוא 4 במאי 2026, ואצל Readings הקישור נושא את השנה 2023. לפי התיאור בחנויות, המחקר, הנתונים והניתוח עודכנו והורחבו, ונוסף חומר על משברים והתפתחויות בשוק בשנים האחרונות. נראה שהמהדורה נדחתה שוב ושוב ולא יצאה עד היום (19.12.2026). דף Wiley-VCH עם ה-ISBN הזה נטען בלי תוכן, ולא נמצא דף של ויילי שמאשר אותה. כדאי לבדוק שוב כשתצא; אם תצא, ייתכן שכדאי להציג אותה באתר במקום מהדורת 2010. 3) טענות בסיכום שתלויות בזמן ונכונות למהדורה הראשונה: המספרים לשנים 1988 עד 2004 (פסקת 'והתוצאות?', פסקת הסיכום ופרק המקורות, כולם כבר מסויגים כראוי); הריבית על אג\"ח לעשר שנים שהייתה מתחת לשישה אחוזים 'כשכתב את הספר' (2005); החבר שהחברה שלו מנהלת 'יותר מעשרה מיליארד דולר'; 'בשווקים של היום' בפרק על גרהם; טווחי המחירים של ג'נרל אלקטריק, ג'נרל מוטורס ואחרות בפרק הרביעי. אין דרך לדעת ממקורות מותרים אם הם עודכנו בגוף מהדורת 2010; לפי תוכן העניינים וההודעה לעיתונות, העדכון נמצא במבוא ובאחרית הדבר. הפסקה הקיימת והסיכום כבר אומרים שהכול הוא של המהדורה הראשונה, וזה מספיק. 4) הצעה אופציונלית לעורך, בלי לשנות את הנימוק: בפסקה הקיימת אפשר להוסיף שהמהדורה יצאה בספטמבר אלפיים ועשר, ושאחרית הדבר החדשה היא כעשרים עמודים, הפרק הארוך ביותר מבין התוספות (לפי מספרי העמודים בתוכן העניינים של ויילי). ובפסקה על ההוראות צעד אחר צעד אפשר לציין, כמידע מחוץ לספר, שהאתר שנבנה לספר מפנה היום לאתר FormulaInvesting.com של גותהאם אסט מנג'מנט. 5) דף ההודעה לעיתונות ודף המוצר של ויילי נקראו מעותק שמור בלי תאריך שליפה; דף Wiley-VCH של מהדורת 2010 מעותק מ-21.10.2026."
+}

@@ -1,0 +1,29 @@
+{
+  "book": "the-little-book-that-still-beats-the-market",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "Rewrite review against the full first-edition copy (Wiley, copyright 2006, lines 1-4821, read in full). Read-aloud word count 5,517, from the mechanical count. I checked about 250 claims: every number, year, name, example, quote and attribution in paragraphs 1-49 and 51 against the copy, and paragraph 50 plus the sources section against the two Wiley pages. 248 verified. 2 are minor findings: in paragraph 37 the hedge-fund fee is a floor in the book (at least 1 percent), not a typical fee; in paragraph 49 the Twain 'good walk spoiled' line is presented as something Twain said, but the attribution is considered doubtful (Greenblatt's claim, so it should be attributed to him). No contradictions on a central fact, and none that cannot be verified. All 8 quotes match the copy and are attributed to the right person. The 2010 edition facts (September 2010 release, new introduction and afterword, five-year update including the financial crisis, table of contents, data through end of 2009, original described as a 2005 volume) are confirmed in both Wiley sources. The 2005 vs 2006 year gap is already question q2 in decisions.json; no new information, so no duplicate finding. Searches used: 1 search and 5 fetches out of 40. No unchecked claims left.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "קרנות גידור, הפתוחות בעיקר לעשירים, גובות בדרך כלל אחוז אחד מהנכסים ועשרים אחוז מהרווח" },
+      "problem": "In the book the hedge-fund fee is a floor: most funds charge at least 1 percent of assets plus 20 percent of profits. 'בדרך כלל אחוז אחד' turns a minimum into a typical figure and slightly understates Greenblatt's point that the fees are huge.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 3640-3642 (ch. 12): \"most hedge funds charge huge fees—at least 1 percent of assets under management plus a 20 percent share of the profits.\"" },
+      "proposal": { "old": "גובות בדרך כלל אחוז אחד מהנכסים ועשרים אחוז מהרווח", "new": "גובות ברובן לפחות אחוז אחד מהנכסים ועוד עשרים אחוז מהרווח" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "מרק טוויין, הוא מזכיר, כינה את הגולף הליכה טובה שנהרסה" },
+      "problem": "The book does attribute the line to Twain (copy lines 4804-4805), but the wording 'הוא מזכיר' presents it as an established fact. Quote Investigator and the Center for Mark Twain Studies both say Twain probably did not say it; the first link to Twain is from 1948. The summary already handles the Artemus Ward quote correctly ('שגרינבלט מייחס'); Twain should get the same treatment so the summary does not present a doubtful attribution as fact.",
+      "evidence": { "url": "https://quoteinvestigator.com/2010/05/28/golf-good-walk/", "excerpt": "Mark Twain was probably not responsible for this barb." },
+      "proposal": { "old": "מרק טוויין, הוא מזכיר, כינה את הגולף הליכה טובה שנהרסה, והוא מקווה", "new": "הוא מביא אמרה שהוא מייחס למרק טוויין, שהגולף הוא הליכה טובה שנהרסה, ומקווה" },
+      "confidence": 0.8
+    }
+  ]
+}

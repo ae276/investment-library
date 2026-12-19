@@ -1,0 +1,285 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 5,
+      "quote": "מר שוק"
+    },
+    "problem": "\"מר שוק\" במקום \"מר מרקט\" (Mr. Market)",
+    "proposal": {
+      "old": "מר שוק",
+      "new": "מר מרקט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 5,
+      "quote": "מר שוק"
+    },
+    "problem": "\"מר שוק\" במקום \"מר מרקט\" (Mr. Market)",
+    "proposal": {
+      "old": "מר שוק",
+      "new": "מר מרקט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-03",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 5,
+      "quote": "מר שוק"
+    },
+    "problem": "\"מר שוק\" במקום \"מר מרקט\" (Mr. Market)",
+    "proposal": {
+      "old": "מר שוק",
+      "new": "מר מרקט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-04",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 6,
+      "quote": "מר שוק"
+    },
+    "problem": "\"מר שוק\" במקום \"מר מרקט\" (Mr. Market)",
+    "proposal": {
+      "old": "מר שוק",
+      "new": "מר מרקט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-05",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 6,
+      "quote": "מר שוק"
+    },
+    "problem": "\"מר שוק\" במקום \"מר מרקט\" (Mr. Market)",
+    "proposal": {
+      "old": "מר שוק",
+      "new": "מר מרקט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-06",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 7,
+      "quote": "מר שוק"
+    },
+    "problem": "\"מר שוק\" במקום \"מר מרקט\" (Mr. Market)",
+    "proposal": {
+      "old": "מר שוק",
+      "new": "מר מרקט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-07",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 9,
+      "quote": "earnings yield"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-08",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 9,
+      "quote": "EBIT"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-09",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 9,
+      "quote": "enterprise value"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-10",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 10,
+      "quote": "תשואת הרווח של גרינבלט רואה את האמת: בחברה א משלמים שמונה מא…"
+    },
+    "problem": "משפט של 40 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-11",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 12,
+      "quote": "return on capital"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-12",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 20,
+      "quote": "backtest"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-13",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 24,
+      "quote": "שמר שוק"
+    },
+    "problem": "\"מר שוק\" במקום \"מר מרקט\" (Mr. Market)",
+    "proposal": {
+      "old": "שמר שוק",
+      "new": "שמר מרקט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-14",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 25,
+      "quote": "utilities"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-15",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 25,
+      "quote": "ADR"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-16",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 26,
+      "quote": "magicformulainvesting.com"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-17",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 29,
+      "quote": "לצעד המכירה יש עיטוף מס חכם, והספר מפרט אותו עבור המשקיע האמ…"
+    },
+    "problem": "משפט של 39 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-18",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 39,
+      "quote": "ומר שוק"
+    },
+    "problem": "\"מר שוק\" במקום \"מר מרקט\" (Mr. Market)",
+    "proposal": {
+      "old": "ומר שוק",
+      "new": "ומר מרקט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-19",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 41,
+      "quote": "מר שוק"
+    },
+    "problem": "\"מר שוק\" במקום \"מר מרקט\" (Mr. Market)",
+    "proposal": {
+      "old": "מר שוק",
+      "new": "מר מרקט"
+    },
+    "confidence": 1
+  }
+]

@@ -1,0 +1,344 @@
+{
+  "book": "the-snowball",
+  "reviewer": "language",
+  "round": "rewrite-review",
+  "word_count_mechanical": 4623,
+  "scores": { "language": 3 },
+  "summary": "עברית כתובה, זורמת ברובה ומתאימה להקראה, ותעתיק השמות עקבי ותואם למילון המאושר (ברקשייר, מאנגר, שרודר, גרהם, בלי וריאנטים אסורים). הבעיות: ממצא major אחד (אמביגואיות שמייחסת את אמו של שותפו לחדר לבאפט עצמו), וכ-25 ממצאי minor ו-style: כמה ניסוחים מגושמים או מילוליים מהאנגלית, שברי משפט אחרי נקודה, מילים עם קריאה כפולה (אלה, אל, הוצאה, מבקר, מתווך) ושם החלק הרביעי שנשמע כשם פרטי. אחרי תיקון הממצא ה-major הציון היה 4.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 12, "quote": "ואת אמו, וחבר ילדות שהיה עורך הדין שלו" },
+      "problem": "בעותק, האם שהשקיעה היא אמו של צ'אק פיטרסון, שותפו של באפט לחדר, ולא אמו של באפט. בנוסח הנוכחי 'אמו' נקרא כאמו של באפט, כי הוא נושא המשפט. בנוסף הרשימה לא אחידה: 'את' חסר לפני 'חבר ילדות'. (הצלבה עם qa-facts: זו שגיאת ייחוס שנובעת מניסוח.)",
+      "evidence": { "url": "book-copy", "excerpt": "Warren's fifth partner was Peterson's mother, Elizabeth, who invested $25,000 of the money she had inherited when her husband died", "location": "שורות 6416-6423" },
+      "proposal": { "old": "ואת אמו, וחבר ילדות שהיה עורך הדין שלו", "new": "ואת אמו של אותו שותף, וגם את חבר הילדות שהיה עורך הדין שלו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "כמו אלה של איש מערות" },
+      "problem": "'אלה' (אֵלָה, מקל) נקראת בקלות 'אֵלֶּה' (these), ובהקראה המשפט הופך לבלתי מובן. בעותק: הדימוי הוא אלת איש מערות שמכה בראש.",
+      "evidence": { "url": "book-copy", "excerpt": "if the answer didn't hit him over the head like a caveman's club, in his view, the investment", "location": "שורה 18024" },
+      "proposal": { "old": "כמו אלה של איש מערות", "new": "כמו אלת איש מערות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "החלק הרביעי נקרא סוזי שרה, על שם אשתו, שאהבה לשיר" },
+      "problem": "שם החלק בעותק הוא Susie Sings, פועל. 'סוזי שרה' נשמע בהקראה כשם פרטי (שרה), והמאזין לא יבין שזה פועל עד סוף המשפט, ואולי גם אז לא.",
+      "evidence": { "url": "book-copy", "excerpt": "PART FOUR / Susie Sings", "location": "שורות 10995-10997" },
+      "proposal": { "old": "החלק הרביעי נקרא סוזי שרה, על שם אשתו, שאהבה לשיר", "new": "החלק הרביעי נקרא סוזי שרה, בפועל, על שם אשתו, שאהבה לשיר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "שזה היה כאילו מצא אל" },
+      "problem": "'אל' נקרא 'אֶל' (מילת יחס) ולא 'אֵל', והמשפט נקטע. בעותק גם יש 'כמעט': 'almost like he found a god'.",
+      "evidence": { "url": "book-copy", "excerpt": "It was almost like he found a god", "location": "שורה 4088" },
+      "proposal": { "old": "שזה היה כאילו מצא אל", "new": "שזה היה כמעט כאילו מצא אלוהים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "עבד כמתווך בחברה של אביו" },
+      "problem": "'מתווך' בלי הקשר הוא בעברית מתווך נדל\"ן. בעותק אביו היה ברוקר ניירות ערך, והחברה היא חברת ברוקראז'.",
+      "evidence": { "url": "book-copy", "excerpt": "stockbrokerage firm, Buffett, Sklenicka & Co.", "location": "שורה 1314" },
+      "proposal": { "old": "עבד כמתווך בחברה של אביו", "new": "עבד כמתווך ניירות ערך בחברה של אביו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "אף שהציע לעבוד בחינם" },
+      "problem": "הנושא של 'דחה' הוא גרהם, ולכן 'אף שהציע' נקרא כאילו גרהם הציע לעבוד בחינם. המשמעות הנכונה: באפט הציע.",
+      "proposal": { "old": "אף שהציע לעבוד בחינם", "new": "אף שבאפט הציע לעבוד בחינם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "כפי שהבטיח הספר" },
+      "problem": "בסיכום על ספר, 'הספר' הוא כדור השלג. כאן הכוונה לספר שמצא בספרייה (אלף דרכים להרוויח אלף דולר), והמאזין עלול לא להבין.",
+      "proposal": { "old": "כפי שהבטיח הספר", "new": "כפי שהבטיח הספר מהספרייה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "ישקר, יצרנית ישראלית של כלי חיתוך ממתכת" },
+      "problem": "השם העברי של Iscar הוא, למיטב ידיעתי, 'איסקר'. 'ישקר' הוא תעתיק שישראלי ישמע כשגיאה. לא אומת במקור מחוץ לספר: כדאי לאמת בדף החברה בעברית לפני התיקון.",
+      "evidence": { "url": "book-copy", "excerpt": "Berkshire had bought a number of other new businesses. The most significant included Iscar, a highly", "location": "שורה 27597" },
+      "proposal": { "old": "ישקר", "new": "איסקר" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "ספרו של דייל קרנגי על רכישת חברים והשפעה על אנשים" },
+      "problem": "שם ספר זר נאמר בתיאור חופשי. בעברית יצא לאור הספר של קרנגי בשם דומה ל'איך לרכוש חברים ולהשפיע על אנשים' (לא אומת כאן, אין גישה לחיפוש). כדאי לאמת את הכותר העברי ולנסח לפיו, בקביעות.",
+      "proposal": { "old": "ספרו של דייל קרנגי על רכישת חברים והשפעה על אנשים", "new": "ספרו של דייל קרנגי איך לרכוש חברים ולהשפיע על אנשים" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "מה קורה כשהוא מבקר, ומה קורה" },
+      "problem": "'מבקר' נקרא גם 'מְבַקֵּר' (מבקר במקום) וגם 'מבקר' בעל תפקיד. בהקשר של קרנגי הכוונה לביקורת.",
+      "proposal": { "old": "מה קורה כשהוא מבקר, ומה קורה", "new": "מה קורה כשהוא מותח ביקורת, ומה קורה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "דף טיפים משלו" },
+      "problem": "'טיפים' הוא ז'רגון. בעברית כתובה: גיליון המלצות או תחזיות. בעותק: tip sheet.",
+      "evidence": { "url": "book-copy", "excerpt": "put out their own tip sheet, the cannily named Stable-Boy", "location": "שורה 3385" },
+      "proposal": { "old": "דף טיפים משלו", "new": "גיליון המלצות משלו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "שאריס עיבד תמורת חלק ברווחים" },
+      "problem": "'אריס' מילה נדירה, ועם הקידומת 'ש' היא נקראת כשם פרטי ('שאריס'). בעותק: tenant farmer שחלק את הרווחים.",
+      "evidence": { "url": "book-copy", "excerpt": "A tenant farmer worked the farm and they shared the profits", "location": "שורה 3050" },
+      "proposal": { "old": "שאריס עיבד תמורת חלק ברווחים", "new": "שחקלאי חוכר עיבד תמורת חלק ברווחים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "הוצאה של מפות לחברות ביטוח" },
+      "problem": "'הוצאה' נקראת 'הוֹצָאָה' (expense) ולא 'הוצאה לאור'. 'הוצאה של מפות' מעורפל.",
+      "proposal": { "old": "הוצאה של מפות לחברות ביטוח", "new": "חברה שהוציאה מפות לחברות ביטוח" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "רינגוולט רצה למכור פעם בשנה, לחמש עשרה דקות" },
+      "problem": "המשפט נקרא כסתירה: רצה למכור פעם בשנה? בעותק זו אמירה של חברו היידר: פעם בשנה, לחמש עשרה דקות, ג'ק היה רוצה למכור, כשמשהו הרגיז אותו.",
+      "evidence": { "url": "book-copy", "excerpt": "For fifteen minutes every year, Jack would want to sell National Indemnity. Something would make him mad.", "location": "שורות 9780-9781" },
+      "proposal": { "old": "רינגוולט רצה למכור פעם בשנה, לחמש עשרה דקות", "new": "לדברי חברו, פעם בשנה, למשך חמש עשרה דקות, רינגוולט היה רוצה למכור" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "לקלקל רקורד הגון" },
+      "problem": "'רקורד' משלב דיבורי וזר. יש מקבילה עברית.",
+      "proposal": { "old": "לקלקל רקורד הגון", "new": "לקלקל היסטוריית הישגים הגונה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "כמי שעמד תמיד באותו צד עם שותפיו" },
+      "problem": "תרגום מילולי מ'on the same side'. בעברית: לצד שותפיו.",
+      "proposal": { "old": "כמי שעמד תמיד באותו צד עם שותפיו", "new": "כמי שעמד תמיד לצד שותפיו" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "טען שהם שקועים בחובות" },
+      "problem": "'הם' מתייחס בקריאה אל 'הנערים', המילה הרבה יותר קרובה. הכוונה: המוסד.",
+      "proposal": { "old": "טען שהם שקועים בחובות", "new": "טען שהמוסד שקוע בחובות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "שבו כתב שהוא מכיר בכך שהחברה בשליטת משפחת גרהם ובניהולה" },
+      "problem": "חזרה על 'כתב' פעמיים, ובמשפט המשנה חסר פועל ('החברה בשליטת... ובניהולה').",
+      "proposal": { "old": "שבו כתב שהוא מכיר בכך שהחברה בשליטת משפחת גרהם ובניהולה", "new": "שבו הבהיר שהוא מכיר בכך שהחברה נשלטת ומנוהלת בידי משפחת גרהם" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "בשנים אלף תשע מאות שבעים ושלוש וארבע" },
+      "problem": "בהקראה נשמע כשתי שנים 'שבעים ושלוש' ו'ארבע', והמאזין מתקשה להבין שזו שנת שבעים וארבע. (נושא שמות ומספרים: להצלבה עם qa-audio.)",
+      "proposal": { "old": "בשנים אלף תשע מאות שבעים ושלוש וארבע", "new": "בשנים אלף תשע מאות שבעים ושלוש עד אלף תשע מאות שבעים וארבע" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "השיטה כפי שהתגבשה. להעריך" },
+      "problem": "שבר משפט: רשימת מקורות הפועל באה אחרי נקודה, בלי נשוא. בהקראה זה נשמע כמשפט שנקטע.",
+      "proposal": { "old": "השיטה כפי שהתגבשה. להעריך", "new": "השיטה כפי שהתגבשה: להעריך" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "בלי מחשבים ובלי גיליונות. כמה מזומן" },
+      "problem": "אותה בעיה: רשימת מרכיבי החשבון נפתחת אחרי נקודה ונקראת כמשפט שחסר בו נשוא.",
+      "proposal": { "old": "בלי מחשבים ובלי גיליונות. כמה מזומן", "new": "בלי מחשבים ובלי גיליונות: כמה מזומן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "הוא חגג באותו יום חמישים ושלוש" },
+      "problem": "חסר 'יום הולדת': 'חגג חמישים ושלוש' נשמע כמו חגג את המספר.",
+      "proposal": { "old": "הוא חגג באותו יום חמישים ושלוש", "new": "הוא חגג באותו יום את יום הולדתו החמישים ושלוש" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "משם המשפט המפורסם" },
+      "problem": "'משם' נקרא כ'משם' (ממקום) ולא 'מכאן'. נשמע כמו שגיאה.",
+      "proposal": { "old": "משם המשפט המפורסם", "new": "ומכאן המשפט המפורסם" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "ולא שום בניין הנצחה" },
+      "problem": "שלילה כפולה לא תקינה: 'לא הקים קרן... ולא שום בניין'. בלי פועל נוסף המשפט תקוע.",
+      "proposal": { "old": "ולא שום בניין הנצחה", "new": "ולא בניין הנצחה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "ושל עבודה בכיף" },
+      "problem": "'בכיף' סלנג, חורג ממשלב עברית כתובה.",
+      "proposal": { "old": "ושל עבודה בכיף", "new": "ושל עבודה מתוך הנאה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "לא היה איכפת לו" },
+      "problem": "הכתיב התקני הוא 'אכפת'.",
+      "proposal": { "old": "לא היה איכפת לו", "new": "לא היה אכפת לו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-27",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "לא היו סיבות רבות לבחור בגרסה כזו, וכשבחרה בה, הסיבה הייתה" },
+      "problem": "תרגום מילולי מ'there won't be too many reasons to choose the less flattering version'. הניסוח 'סיבות לבחור' לא ברור, והנושא של 'בחרה' מתחלף בלי הכנה.",
+      "evidence": { "url": "book-copy", "excerpt": "In the end, there won't be too many reasons to choose the less flattering version—but when I do, human", "location": "שורה 97" },
+      "proposal": { "old": "לא היו סיבות רבות לבחור בגרסה כזו, וכשבחרה בה, הסיבה הייתה", "new": "היו מעט מקרים שבהם היה טעם לבחור בגרסה כזו, ובמקרים שבהם בחרה בה, הסיבה הייתה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-28",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 3, "quote": "הוא הציג את מדד הדאו ג'ונס, שעמד בסוף אלף תשע מאות שישים וארבע ובסוף אלף תשע מאות שמונים ואחת כמעט באותה רמה" },
+      "problem": "משפט כבד: שתי שנים ופועל 'עמד' רחוק מהנושא. בהקראה קשה לעקוב.",
+      "proposal": { "old": "שעמד בסוף אלף תשע מאות שישים וארבע ובסוף אלף תשע מאות שמונים ואחת כמעט באותה רמה", "new": "שבסוף אלף תשע מאות שמונים ואחת עמד כמעט באותה רמה שבה עמד בסוף אלף תשע מאות שישים וארבע" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-29",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 8, "quote": "פעם אחת הפסיד ביום אחד במסלול" },
+      "problem": "'פעם אחת' ו'ביום אחד' באותו משפט, כפילות.",
+      "proposal": { "old": "פעם אחת הפסיד ביום אחד במסלול", "new": "פעם הפסיד במסלול, ביום אחד," },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-30",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 10, "quote": "שגרהם היה יושב הראש שלה" },
+      "problem": "'שגרהם... שלה': קישור כפול. עדיף 'שגרהם כיהן כיושב ראשה'.",
+      "proposal": { "old": "שגרהם היה יושב הראש שלה", "new": "שגרהם כיהן כיושב ראשה" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-31",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 14, "quote": "והן היו שוות חמישה עשר מיליון יותר" },
+      "problem": "'יותר' בסוף בלי השוואה מפורשת. מגושם בקריאה ראשונה.",
+      "proposal": { "old": "והן היו שוות חמישה עשר מיליון יותר", "new": "והן היו שוות חמישה עשר מיליון דולר יותר מעלותן" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-32",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 17, "quote": "במשך תריסר שנים" },
+      "problem": "'תריסר' משלב גבוה ולא נפוץ בהקראה. 'שתים עשרה שנים' ברור יותר.",
+      "proposal": { "old": "במשך תריסר שנים", "new": "במשך שתים עשרה שנים" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-33",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 17, "quote": "והקטנים לביל רואן" },
+      "problem": "'הקטנים' בלי שם עצם: אפשר להבין כ'הילדים הקטנים'.",
+      "proposal": { "old": "והקטנים לביל רואן", "new": "והמשקיעים הקטנים יותר לביל רואן" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-34",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "בסוף הסכימה בלו צ'יפ לממצא שבו לא הודתה ולא הכחישה שתמכה באופן מלאכותי במחיר המניה" },
+      "problem": "ניסוח כבד: 'ממצא שבו לא הודתה ולא הכחישה'. הצעה: להסדר בלי הודאה ובלי הכחשה. דווח כ-style בלבד, כי ייתכן שהתאור המשפטי (consent decree) מחייב דיוק, ולא נבדק כאן.",
+      "proposal": { "old": "לממצא שבו לא הודתה ולא הכחישה שתמכה", "new": "להסדר, בלי להודות ובלי להכחיש שתמכה" },
+      "confidence": 0.4
+    },
+    {
+      "id": "language-35",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 29, "quote": "פול מוזר, ראש מחלקת אגרות החוב הממשלתיות" },
+      "problem": "Mozer בתעתיק 'מוזר' זהה למילה 'מוזר' (strange), והמשפט שמזכיר אותו לראשונה נשמע כתיאור. השם מופיע פעמיים בסיכום (פסקאות 29 ו-30). לא נמצאה צורה עברית אחרת מקובלת, ולכן ממצא style ולא הצעה. אפשר להוסיף למילון עם הנחיית הגייה למנוע הקול, או לכתוב בהזכרה הראשונה 'פול מוזר, שם משפחתו'. ההחלטה לאסף.",
+      "confidence": 0.5
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Warren Buffett", "he": "באפט", "variants": ["בפט", "בופט"] },
+    { "en": "Salomon Brothers", "he": "סלומון", "variants": ["סולומון"] },
+    { "en": "John Gutfreund", "he": "גוטפרוינד", "variants": ["גוטפריינד"] },
+    { "en": "Paul Mozer", "he": "מוזר", "variants": [] },
+    { "en": "Coca-Cola", "he": "קוקה קולה", "variants": ["קוקה-קולה"] },
+    { "en": "Iscar", "he": "איסקר", "variants": ["ישקר"] },
+    { "en": "GEICO", "he": "גייקו", "variants": [] },
+    { "en": "Blue Chip Stamps", "he": "בלו צ'יפ", "variants": ["בלו צ'יפ סטמפס"] }
+  ]
+}

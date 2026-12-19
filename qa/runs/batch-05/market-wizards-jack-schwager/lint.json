@@ -1,0 +1,202 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 1,
+      "quote": "שווגר"
+    },
+    "problem": "\"שווגר\" במקום \"שוואגר\" (Jack Schwager)",
+    "proposal": {
+      "old": "שווגר",
+      "new": "שוואגר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 2,
+      "quote": "שווגר"
+    },
+    "problem": "\"שווגר\" במקום \"שוואגר\" (Jack Schwager)",
+    "proposal": {
+      "old": "שווגר",
+      "new": "שוואגר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-03",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 3,
+      "quote": "שווגר"
+    },
+    "problem": "\"שווגר\" במקום \"שוואגר\" (Jack Schwager)",
+    "proposal": {
+      "old": "שווגר",
+      "new": "שוואגר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-04",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 5,
+      "quote": "שווגר"
+    },
+    "problem": "\"שווגר\" במקום \"שוואגר\" (Jack Schwager)",
+    "proposal": {
+      "old": "שווגר",
+      "new": "שוואגר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-05",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 6,
+      "quote": "שווגר"
+    },
+    "problem": "\"שווגר\" במקום \"שוואגר\" (Jack Schwager)",
+    "proposal": {
+      "old": "שווגר",
+      "new": "שוואגר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-06",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 19,
+      "quote": "שווגר"
+    },
+    "problem": "\"שווגר\" במקום \"שוואגר\" (Jack Schwager)",
+    "proposal": {
+      "old": "שווגר",
+      "new": "שוואגר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-07",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 20,
+      "quote": "שווגר"
+    },
+    "problem": "\"שווגר\" במקום \"שוואגר\" (Jack Schwager)",
+    "proposal": {
+      "old": "שווגר",
+      "new": "שוואגר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-08",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 24,
+      "quote": "לשווגר"
+    },
+    "problem": "\"שווגר\" במקום \"שוואגר\" (Jack Schwager)",
+    "proposal": {
+      "old": "לשווגר",
+      "new": "לשוואגר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-09",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 27,
+      "quote": "Brian Gelber"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-10",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 31,
+      "quote": "שווגר"
+    },
+    "problem": "\"שווגר\" במקום \"שוואגר\" (Jack Schwager)",
+    "proposal": {
+      "old": "שווגר",
+      "new": "שוואגר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-11",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 35,
+      "quote": "שווגר"
+    },
+    "problem": "\"שווגר\" במקום \"שוואגר\" (Jack Schwager)",
+    "proposal": {
+      "old": "שווגר",
+      "new": "שוואגר"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-12",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 38,
+      "quote": "שווגר"
+    },
+    "problem": "\"שווגר\" במקום \"שוואגר\" (Jack Schwager)",
+    "proposal": {
+      "old": "שווגר",
+      "new": "שוואגר"
+    },
+    "confidence": 1
+  }
+]

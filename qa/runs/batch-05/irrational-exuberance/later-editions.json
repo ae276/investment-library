@@ -1,0 +1,45 @@
+{
+  "slug": "irrational-exuberance",
+  "copy_edition": "Irrational Exuberance, Revised and Expanded Third Edition, Princeton University Press, 2015, עם הרצאת הנובל (2013) כנספח. ISBN 978-0-691-16626-1",
+  "later_editions": [
+    {
+      "edition": "Revised and Expanded Third Edition, paperback (הדפסה בכריכה רכה של אותה מהדורה שלישית, לא מהדורה חדשה)",
+      "year": 2016,
+      "publisher": "Princeton University Press",
+      "isbn": "9780691173122",
+      "source_url": "https://mitpressbookstore.mit.edu/book/9780691173122"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "דף ההוצאה מציג את המהדורה השלישית המתוקנת והמורחבת בלבד, בכריכה רכה ובספר אלקטרוני, עם זכויות יוצרים 2016, ואינו מזכיר מהדורה רביעית או הקדמה חדשה.",
+      "source_url": "https://press.princeton.edu/node/57162",
+      "evidence": "כותרת הדף: Irrational Exuberance: Revised and Expanded Third Edition. פורמטים: Paperback, ebook (EPUB), ebook (PDF); Published Jan 25, 2015; Copyright 2016. החידושים המתוארים: שוק האג\"ח, נתונים מעודכנים, הרצאת הנובל 2013. אין אזכור למהדורה מאוחרת יותר."
+    },
+    {
+      "fact_he": "הכריכה הרכה מאוגוסט 2016 היא אותה מהדורה, מתוקנת ומורחבת, 392 עמודים.",
+      "source_url": "https://mitpressbookstore.mit.edu/book/9780691173122",
+      "evidence": "Publication date: August 16, 2016; Paperback; ISBN 9780691173122; 392 pages; Revised, updated, and expanded edition."
+    },
+    {
+      "fact_he": "רשומת EconPapers של ההוצאה מציינת מהדורה 3 משנת 2015, ואינה מציינת מהדורה מאוחרת יותר.",
+      "source_url": "https://econpapers.repec.org/RePEc:pup:pbooks:10421",
+      "evidence": "Edition: 3; Princeton University Press, 2015; התיאור: אג\"ח, נתונים מעודכנים, הרצאת הנובל. אין מהדורה מאוחרת."
+    },
+    {
+      "fact_he": "הודעת אוניברסיטת ייל ממרץ 2015 מתארת את המהדורה המתוקנת והמורחבת באותם חידושים, בלי אזכור למהדורה נוספת.",
+      "source_url": "https://news.yale.edu/2015/03/10/book-irrational-exuberance",
+      "evidence": "ידיעה מ-10 במרץ 2015: הרחבה לשוק האג\"ח, נתונים מעודכנים לאורך הספר, הרצאת הנובל 2013."
+    },
+    {
+      "fact_he": "רשימת הפרסומים של קרן קאולס בייל מציגה את המהדורה השלישית מפברואר 2015 כמהדורה האחרונה.",
+      "source_url": "https://cowles.yale.edu/node/138862",
+      "evidence": "3rd edition, Revised & Expanded, publication date February 2015; revision date November 2018 (תאריך עדכון של הרשומה); אין אזכור למהדורה מאוחרת."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "לא נמצאה מהדורה מאוחרת מהמהדורה השלישית (2015): לא מהדורה רביעית, לא הדפסה מחודשת עם חומר חדש ולא הקדמה חדשה. הכריכה הרכה מאוגוסט 2016 (ISBN 9780691173122) היא אותה מהדורה שלישית, ודף ההוצאה מתאר לה בדיוק את אותם חידושים כמו בעותק, כך שאין בה מידע שאפשר להוסיף לסיכום. העותק נושא ISBN 978-0-691-16626-1 (הכריכה הקשה 2015). דף ההוצאה לא מציין חלוקת ISBN עקבית בין הפורמטים (בקישור מופיע 9780691173122 ובגוף הדף 9781400865536, של הספר האלקטרוני). ברשומת קאולס מופיע 'revision date November 2018', וככל הנראה זה תאריך עדכון של הרשומה ולא מהדורה חדשה: אף מקור אחר לא מזכיר שינוי בתוכן ב-2018. חיפוש מהדורה משנים 2024 עד 2026 לא העלה דבר. המשפט בסיכום שהנתונים הם עד אמצע 2014 נשאר נכון: זו המהדורה העדכנית."
+}

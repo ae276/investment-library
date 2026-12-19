@@ -1,0 +1,28 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 13,
+    "severity": "minor",
+    "location": {
+      "paragraph": 9,
+      "quote": "מרקוס ניסה להיות סוחר ברצפת בורסת הכותנה בניו יורק, אבל היה …"
+    },
+    "problem": "פסקה של 194 מילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 13,
+    "severity": "minor",
+    "location": {
+      "paragraph": 37,
+      "quote": "את הלקח על שווקים יורדים למד רוג'רס בשנת אלף תשע מאות ושבעים…"
+    },
+    "problem": "פסקה של 305 מילים",
+    "confidence": 1
+  }
+]

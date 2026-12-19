@@ -1,0 +1,22 @@
+{
+  "book": "the-snowball",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 4, "structure": 5, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checked": {
+    "round2_change": "The single round-2 decision (verify-1, accept) is applied. There is a true empty line (no whitespace, no CR) between 'ושביטולו יגלגל את הנטל לכל השאר.' and 'שני מאבקים נוספים מאפיינים את השנים האלה.'. The body has 42 paragraphs again, as in before.md. The terror/estate-tax paragraph is 82 words and the derivatives paragraph is 90.",
+    "nothing_else_changed": "All 46 accept/modify decisions in decisions.json (round 1 and round 2) were replayed by script on before.md, each change once. The result is byte-for-byte identical to content/books/the-snowball.md. So the file contains no change that lacks a decision. Compared with the round-1 state described in verify-1.json (every decision applied, blank line missing), the only difference is the restored blank line. The 'old' of the round-2 change and of the second change in language-35 does not appear in before.md as written, as expected: the first is the merged state, and the second was already replaced as part of facts-04.",
+    "facts_vs_copy": "The round-2 change is mechanical, with no new factual claim, so no new check against the copy (/home/claude/book-copies/the-snowball.txt) was needed. The factual changes from round 1 were already checked against the copy in verify-1 and did not change.",
+    "meaning": "No word changed. Only the paragraph break was restored.",
+    "front_matter": "Identical to before.md. The sources section is identical too.",
+    "lint": "node scripts/qa-lint.mjs the-snowball --json returns [] (exit 0). lint-01 and lint-02 from lint.json are fixed, and there is no new finding."
+  },
+  "scoring_notes": "structure goes up from 4 to 5. The merge (verify-01) is fixed, structure-01 is fixed, the open structure findings (structure-02 and 03, rejected) are style only, and the length is 4,684 words, within the range. Every other score stays as in verify-1. accuracy and fidelity go down one step because of the open blurb (q1). fidelity also because of the escalation fidelity-04 ('דיכאון עמוק', minor, waiting for q3). language because of the rejection of language-08 (minor, the rejection is correct but by the rule it still counts). audio because of the rejection of audio-08 (minor). coverage stays at 4 until Asaf decides on q3. No critical finding is open, so all gates pass.",
+  "open_items": [
+    "q1 (blurb): the blurb still says the summary is based on three reviews, which contradicts the body and the sources section. Waiting for Asaf.",
+    "q3 (personal details): fidelity-04 ('אחרי כחודשיים של דיכאון עמוק', proposal: 'אבל כבד') and the additional details listed in verify-1 (Leila, the children and the daughter, the funeral of Kay Graham, the father's illness, the rumour of hospitalization) are waiting for Asaf's decision, along with the matching update to the list in the sources section."
+  ],
+  "summary": "The editor restored only the deleted blank line. Replaying all decisions on before.md gives a file identical to the current one, the front matter is unchanged, and lint is clean. No new problem. Structure goes up to 5, and the open items (q1, q3/fidelity-04) are still waiting for Asaf."
+}

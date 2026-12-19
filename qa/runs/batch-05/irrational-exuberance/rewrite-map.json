@@ -1,0 +1,213 @@
+{
+  "book": "irrational-exuberance",
+  "run": "batch-05",
+  "round": "rewrite",
+  "primary_source": {
+    "copy": "/home/claude/book-copies/irrational-exuberance.txt",
+    "drive_file": "irrational-exuberance-3e.pdf (qa/copies.json, primary)",
+    "edition": "Irrational Exuberance, Revised and Expanded Third Edition, Princeton University Press. Copyright page: Copyright 2015 Robert J. Shiller; Nobel lecture copyright 2013 The Nobel Foundation; ISBN 978-0-691-16626-1 (hardcover); LCCN 2014036705",
+    "year": 2015,
+    "first_edition_year": 2000,
+    "site_year": 2000,
+    "note": "qa/copies.json lists this file as '3rd edition, 2016'. The copyright page of the copy says 2015 (preface written October 2014). See question q5."
+  },
+  "reading_scope": {
+    "read_in_full": [
+      "Title and copyright pages, contents, list of figures (lines 1-200)",
+      "Preface to the Third Edition (lines 203-520)",
+      "Preface to the Second Edition, 2005 (lines 525-731)",
+      "Preface to the First Edition, 2000 (lines 736-925)",
+      "Chapter 1, The Stock Market in Historical Perspective (lines 1050-1537)",
+      "Chapter 2, The Bond Market in Historical Perspective (lines 1540-1881)",
+      "Chapter 3, The Real Estate Market in Historical Perspective (lines 1884-2816)",
+      "Chapter 13, Speculative Volatility in a Free Society (lines 11117-11705)"
+    ],
+    "read_in_part": [
+      "Acknowledgments (lines 930-1045, skimmed)",
+      "Chapter 4: opening, the twelve factors (Internet, triumphalism, culture, Congress, Baby Boom, media, analysts, pension plans, mutual funds, inflation, trading volume, gambling), Ownership-Society and New-Normal factors, summing up (lines 2827-3300, 3310-3370, 3423-3462, 3531-3570, 3600-4281)",
+      "Chapter 5: opening, investor confidence, reflections on confidence, feedback theories, Ponzi schemes, fraud, naturally occurring Ponzi processes, cross feedback, argument so far (lines 4284-4400, 4544-4613, 4999-5158, 5260-5646)",
+      "Chapter 6: opening, media setting the stage, cultivation of debate, absence of news on big days, attention cascades and Kobe, crash of 1987, global media culture, role of media (lines 5659-5792, 5949-6078, 6296-6355, 6500-6669)",
+      "Chapter 7: opening, 1901, 1920s, real estate new eras, ends of new eras (lines 6672-6829, 6850-7049, 7412-7531, 7650-7759)",
+      "Chapter 8: opening, largest events, stories (Philippines, Taiwan), ends of new eras and financial crises, reversals (lines 7954-7997, 8168-8257, 8369-8516)",
+      "Chapter 9: quantitative and moral anchors, overconfidence (lines 8527-8830)",
+      "Chapter 10: social influence, information cascades, word of mouth, epidemic models, attention, story so far (lines 8984-9192, 9336-9405, 9637-9676, 9767-9800)",
+      "Chapter 11: opening, short-sales constraints, statistical evidence, CAPE and ten-year returns, excess volatility (lines 9812-9866, 10064-10193, 10236-10399, 10464-10707)",
+      "Chapter 12: opening, learning about risk, investing culture surveys, learning and unlearning (lines 10710-10943, 11062-11106)",
+      "Appendix, Nobel lecture: opening, real estate prices, behavioral finance, financial innovation, conclusion (lines 11710-11770, 12689-12748, 12863-12922, 13043-13122, 13290-13353)"
+    ],
+    "not_read": [
+      "Chapter 4 sections on the Republican Congress beyond the tax-cut paragraph, the media section beyond its opening, and the remaining pages of the pension and mutual-fund sections",
+      "Chapter 5 survey details on expectations and emotions (lines 4700-4998) and perceptions of bubbles among investors (lines 5152-5260)",
+      "Chapter 6 sections on reporting on the market outlook, record overload, and the 1929 crash news (lines 5786-5948, 6078-6296)",
+      "Chapter 7 middle sections on the 1950s-60s and other periods (lines 7050-7411, 7531-7649, 7760-7953)",
+      "Chapter 8 tables 8.1-8.4 and most country stories (lines 7997-8167, 8257-8368)",
+      "Chapter 9 section on the fragility of anchors (lines 8830-8983)",
+      "Chapter 10 middle sections on conversation, conflicting ideas (lines 9192-9335, 9405-9636)",
+      "Chapter 11 sections on earnings and price changes, interest rates, dividends (lines 10193-10236, 10399-10463)",
+      "Chapter 12 section on mutual funds and diversification (lines 10941-11061)",
+      "Nobel lecture technical middle sections on present value models, return predictability, individual stocks (lines 11770-12688, 12749-12862, 12922-13042, 13122-13290)",
+      "Notes, references, index (lines 13355 onward)"
+    ]
+  },
+  "paragraphs": [
+    {"n": 1, "topic": "Opening: title, author, first edition March 2000, third edition 2015, what it adds, central claim, not advice", "lines": "4-74, 203-231, 455-520, 547-549"},
+    {"n": 2, "topic": "The phrase: Greenspan speech Dec 1996, market reactions, Shiller's testimony two days earlier", "lines": "1059-1079, 1505-1508, 10254-10260"},
+    {"n": 3, "topic": "The three prefaces: 2000 bubble warning, 2005 broader subject and housing chapter, 2014 bubbles after the crisis, IMF warning incl. Israel", "lines": "203-231, 530-552, 635-643, 741-802"},
+    {"n": 4, "topic": "Third preface: Fama, definition of bubble, speculative epidemics, homebuyer risk survey 2004", "lines": "309-373, 403-412"},
+    {"n": 5, "topic": "Ch.1: definition of a speculative bubble; the Dow 1994-2000; GDP and profits", "lines": "1107-1121, 1214-1220"},
+    {"n": 6, "topic": "Ch.1: CAPE, Graham and Dodd, 2000 and 1929 values, peaks 1901/1929/1966, 2014 value", "lines": "424-439, 1319-1334, 1431-1492"},
+    {"n": 7, "topic": "Ch.1: earnings vs price; three named booms; 7.7-fold upswing; animal spirits", "lines": "1192-1213, 1335-1356, 1531-1534"},
+    {"n": 8, "topic": "Ch.2 (new): short vs long rates, Fed Model rejected, inflation and yields, real interest rate concept", "lines": "1549-1623, 1652-1668, 1728-1749"},
+    {"n": 9, "topic": "Ch.2: record-low yields 2012, negative real yields, not a classic bubble, Bill Gross, risk of end of downtrend", "lines": "1635-1649, 1764-1780, 1850-1878"},
+    {"n": 10, "topic": "Ch.3: home price index since 1890, 1997-2006 boom, crisis, glib explanations rejected, world cities", "lines": "1894-1949, 1952-2033, 2095-2113, 2335-2351"},
+    {"n": 11, "topic": "Ch.3: no long-run real uptrend, Herengracht, 1948-2004 house example", "lines": "2378-2419, 2452-2467, 2511-2513, 2523-2549"},
+    {"n": 12, "topic": "Ch.3: implicit dividend, buy vs rent, lenders (WaMu, Countrywide)", "lines": "2597-2646, 2750-2806"},
+    {"n": 13, "topic": "Ch.4: precipitating factors, avalanche analogy, the twelve factors, Internet and earnings", "lines": "2836-3000"},
+    {"n": 14, "topic": "Ch.4: analysts' sell ratings, mutual fund growth, gambling billboard", "lines": "3310-3315, 3531-3548, 3740-3815"},
+    {"n": 15, "topic": "Ch.4: factors of the Ownership-Society and New-Normal booms", "lines": "3818-4060, 4071-4125, 4149-4229"},
+    {"n": 16, "topic": "Ch.4: life preservers on the Titanic; summing up", "lines": "4126-4139, 4244-4281"},
+    {"n": 17, "topic": "Ch.5: feedback loop, microphone analogy, kinds of feedback, negative bubbles", "lines": "4294-4311, 4999-5138"},
+    {"n": 18, "topic": "Ch.5: confidence surveys, crash rebound belief, Nikkei, Dow 40,000 story", "lines": "4314-4382, 4544-4606"},
+    {"n": 19, "topic": "Ch.5: Ponzi schemes (Ponzi 1920, Albania), naturally occurring Ponzi processes", "lines": "5269-5375, 5473-5498"},
+    {"n": 20, "topic": "Ch.5: cross feedback stocks to housing, Case-Shiller survey; fraud and disingenuity", "lines": "5378-5470, 5509-5617"},
+    {"n": 21, "topic": "Ch.6: media as part of events, debate, fifty largest moves without news, attention cascades", "lines": "5668-5783, 5949-5993"},
+    {"n": 22, "topic": "Ch.6: Kobe earthquake; 1987 crash survey, WSJ chart, 22.6% vs 23.1%", "lines": "5996-6051, 6301-6354, 6500-6546"},
+    {"n": 23, "topic": "Ch.6: global media culture, story copying, cosmopolitan cities", "lines": "6567-6639"},
+    {"n": 24, "topic": "Ch.7: new era thinking in pulses, Business Week 1997, market creates theories, Internet vs earlier networks", "lines": "6681-6826"},
+    {"n": 25, "topic": "Ch.7: 1901, 1920s, California 1880s, Florida 1920s, ends of new eras", "lines": "6850-7043, 7412-7469, 7650-7670"},
+    {"n": 26, "topic": "Ch.8: largest moves in 36 countries, Philippines, Taiwan, Mexico and Asia crises, reversals", "lines": "7963-7985, 8168-8257, 8369-8474"},
+    {"n": 27, "topic": "Ch.9: quantitative anchors (wheel of fortune), moral anchors, stories", "lines": "8536-8704"},
+    {"n": 28, "topic": "Ch.9: overconfidence, hindsight, The Millionaire Next Door", "lines": "8768-8827"},
+    {"n": 29, "topic": "Ch.10: Asch, Deutsch and Gerard, Milgram, information cascades (restaurants)", "lines": "8993-9155"},
+    {"n": 30, "topic": "Ch.10: word of mouth, epidemic models, attention; the story so far", "lines": "9170-9192, 9336-9389, 9637-9676, 9767-9795"},
+    {"n": 31, "topic": "Ch.11: efficient markets, short-sales constraints, Palm/3Com, value evidence", "lines": "9821-9842, 10064-10153"},
+    {"n": 32, "topic": "Ch.11: CAPE as predictor of ten-year returns, the 1996 testimony chart, author's view on exposure", "lines": "10238-10358"},
+    {"n": 33, "topic": "Ch.11: excess volatility 1981, Merton, Campbell-Shiller 27%", "lines": "10464-10698"},
+    {"n": 34, "topic": "Ch.12: 'new learning' about stocks vs bonds, Smith 1924, Fisher, Siegel, 39 countries", "lines": "10719-10861"},
+    {"n": 35, "topic": "Ch.12: stocks are residual claims; learning and unlearning", "lines": "10878-10886, 11062-11103"},
+    {"n": 36, "topic": "Ch.13: no good reasons for high valuations, silence of public figures, doctor analogy", "lines": "11126-11143, 11230-11277"},
+    {"n": 37, "topic": "Ch.13: monetary policy, opinion leaders, circuit breakers, foreign investors (Japan 1989), Case-Shiller futures", "lines": "11280-11374, 11377-11477"},
+    {"n": 38, "topic": "Ch.13: hedging, continuous workout mortgage, saving rate, pensions, lesson for 2014", "lines": "11512-11660"},
+    {"n": 39, "topic": "Ch.13: free society analogy, closing quote", "lines": "11663-11705"},
+    {"n": 40, "topic": "Appendix: Nobel lecture: behavioral finance, repeat-sales index, financial innovation, half-truth", "lines": "11710-11757, 12695-12748, 12863-12868, 13043-13112, 13343-13347"},
+    {"n": 41, "topic": "What each edition added, per the book's own prefaces", "lines": "228-231, 264-280, 326-330, 455-520, 538, 635-643"},
+    {"n": 42, "topic": "Closing; not advice", "lines": "11126-11198, 226-249"}
+  ],
+  "quotes": [
+    {"he": "זו אינה ההגדרה שלו לבועה, כי שווקים ספקולטיביים פשוט אינם צפויים עד כדי כך", "source": "Preface to the Third Edition, p. xiii, lines 324-325", "en_words": 17},
+    {"he": "מצב שבו חדשות על עליות מחירים מלבות התלהבות של משקיעים, שמתפשטת בהדבקה פסיכולוגית מאדם לאדם", "source": "Ch.1, p. 2, lines 1108-1110", "en_words": 15},
+    {"he": "רוב הראיות מצביעות על שיעורים ממוצעים נמוכים ומאכזבים של עליית ערך ריאלית ברוב הבתים", "source": "Ch.3, p. 30, lines 2512-2513", "en_words": 16},
+    {"he": "העובדה שאחרים הרוויחו הרבה כסף נראית לאנשים רבים הראיה המשכנעת ביותר בעד סיפור ההשקעה", "source": "Ch.5, p. 91, lines 5372-5374", "en_words": 23},
+    {"he": "נראה ששוק המניות לעתים קרובות יוצר את תאוריות העידן החדש, כשעיתונאים ממהרים להצדיק את תנועות המחיר", "source": "Ch.7, p. 126, lines 6824-6826", "en_words": 20},
+    {"he": "כשהעובדות שגויות, אי אפשר לקרוא לזה למידה", "source": "Ch.12, p. 221, line 11079", "en_words": 10},
+    {"he": "בחברה חופשית הממשלה אינה יכולה להגן על אנשים מכל ההשלכות של הטעויות שלהם", "source": "Ch.13, p. 236, lines 11678-11679", "en_words": 17},
+    {"he": "שווקים יעילים צריכים להיחשב מטרה, ולא עובדה מבוססת", "source": "Appendix, Nobel lecture, p. 265, lines 13050-13051", "en_words": 11}
+  ],
+  "proportions": {
+    "method": "Paragraphs per part of the book, compared with page counts from the table of contents.",
+    "prefaces_and_title": {"paragraphs": "1-4, 41", "count": 5, "pages": "xi-xxxiii (about 20)"},
+    "historical_chapters_1_3": {"paragraphs": "5-12", "count": 8, "pages": "1-36"},
+    "part_one_ch4_5": {"paragraphs": "13-20", "count": 8, "pages": "39-97"},
+    "part_two_ch6_8": {"paragraphs": "21-26", "count": 6, "pages": "101-162"},
+    "part_three_ch9_10": {"paragraphs": "27-30", "count": 4, "pages": "165-192"},
+    "part_four_ch11_12": {"paragraphs": "31-35", "count": 5, "pages": "195-222"},
+    "part_five_ch13": {"paragraphs": "36-39", "count": 4, "pages": "225-237"},
+    "appendix_nobel": {"paragraphs": "40", "count": 1, "pages": "239-280"},
+    "closing": {"paragraphs": "42", "count": 1},
+    "notes": "The Nobel lecture gets one paragraph for about forty pages: most of it is a technical survey of present-value models and return predictability that restates the book's argument in academic form. Its non-technical framing and conclusion are covered. The three historical chapters get relatively more space because two of them (bonds, housing) are what distinguishes this edition from the one the site names."
+  },
+  "background_sources": [],
+  "background_sources_note": "No secondary sources were used and the body contains no information from outside the book. The account of what each edition added comes from the book's own three prefaces. The previous summary's sources (NYT, NYRB and Forbes reviews of the 2000 edition, Yale and author pages) were removed from the sources section, because nothing in the new text relies on them.",
+  "advice_risk_handling": [
+    "Opening and closing paragraphs state that the summary describes the author's views and is not investment advice.",
+    "Every position, recommendation and forecast is attributed to Shiller ('לפי שילר', 'לדבריו', 'הוא כותב'). No second-person address on investing.",
+    "Ch.11 recommendation (long-term investors lower exposure when CAPE is high, other things equal) is attributed, and is given together with Shiller's own 2014 caveat that other things were not equal and that he declined to use the chart as a forecast in 2000.",
+    "Ch.13 'lesson for individuals' in 2014 is attributed and dated.",
+    "Ch.3 'most people do well to buy their home' is attributed and given with Shiller's statement that one cannot say authoritatively whether homes or stocks were the better investment.",
+    "CAPE values and returns are given as historical statements with their dates; no current value and no threshold for action.",
+    "Companies (Palm, 3Com, Washington Mutual, Countrywide) appear only as historical examples from the book with their years. The lender paragraph states that the suits ended in settlements and that Shiller does not rule on legal culpability."
+  ],
+  "conflicts_with_previous_summary": [
+    {
+      "previous": "The review covers only the first edition (Princeton, March 2000), stocks only, and explicitly excludes the later housing and other extensions.",
+      "book": "The copy Asaf supplied and qa/copies.json marks as primary is the revised and expanded third edition (2015), which adds Ch.2 (bonds, new in this edition), Ch.3 (real estate, added in 2005), housing throughout, factors for the 2003-7 and 2009-14 booms, and the Nobel lecture (Preface to the Third Edition, lines 455-517).",
+      "resolution": "Rewritten from the third edition, as instructed. The opening states the first-edition year and that the copy is the third edition; paragraph 41 sets out what each edition added, from the book's own prefaces. Blurb and note, which still describe a first-edition, stocks-only review, are raised as question q2."
+    },
+    {
+      "previous": "Body named the book 'התלהבות לא רציונלית', while title_he on the site is 'שפע לא רציונלי'.",
+      "book": "The title phrase is Greenspan's 'irrational exuberance'; Shiller uses it as the name of the psychological basis of a bubble (lines 1059-1107).",
+      "resolution": "The opening uses the site title once, then explains that the phrase can also be rendered 'התלהבות לא רציונלית' and uses that for the concept. Whether to change title_he is question q3."
+    },
+    {
+      "previous": "'The book begins with the conditions that ignite the rise, then the amplification mechanisms ... and ends with proposals.'",
+      "book": "In the third edition the book begins with three historical chapters (stocks, bonds, real estate) before Part One, and ends with the Nobel lecture as an appendix (contents, lines 82-144).",
+      "resolution": "The new summary follows the book's actual order."
+    },
+    {
+      "previous": "'גם אין כאן טענה שהספר המקורי חזה את משבר המשכנתאות.'",
+      "book": "True of the first edition, but the third-edition preface says the second edition (2005) 'issued a warning about the overpriced and vulnerable housing market' (lines 228-231) and Ch.3 says the 2005 warning was of a housing bubble of unprecedented proportions (lines 2355-2357).",
+      "resolution": "The new text says the second edition warned about the housing bubble, as the book says, and makes no claim that any edition predicted the timing of the crisis."
+    },
+    {
+      "previous": "Large parts of the previous text summarized reviewers' opinions (Uchitelle in the NYT that the last chapters and the solutions are weaker; Sosnoff in Forbes that the ten-year earnings average inflates the P/E and that dividend comparisons mislead; Madrick in the NYRB).",
+      "book": "These are not in the book. The book itself addresses a related criticism of CAPE (Bill Gross on low interest rates, lines 1635-1649) and its own statistical caveats (lines 10277-10358, 10665-10667).",
+      "resolution": "Reviewers' opinions removed; the book's own caveats and the criticism it reports are included and attributed."
+    },
+    {
+      "previous": "About half of the previous paragraphs were 'original examples written for the review' (hypothetical investors, three lists exercise, etc.).",
+      "book": "Not in the book.",
+      "resolution": "Removed. The summary now contains only the book's content and examples."
+    }
+  ],
+  "confirmed_from_previous_summary": [
+    "First edition published by Princeton University Press in March 2000 (lines 547-549).",
+    "Feedback between price and belief, described as a naturally occurring Ponzi process (lines 4301-4306, 5473-5498).",
+    "New era thinking compared with earlier periods of rapid change (Ch.7).",
+    "The news media as part of the social mechanism, not a neutral channel (lines 5673-5678).",
+    "Envy of others' success as part of bubble dynamics (bubble definition, lines 1108-1114).",
+    "Growth of mutual funds and defined contribution plans that made people choose investments themselves (Ch.4, lines 3423-3570).",
+    "Optimistic analysts (Ch.4, lines 3310-3363).",
+    "Price relative to a long average of earnings as a central tool (CAPE, lines 1319-1327).",
+    "Shiller doubted market levels already in the mid-1990s (testimony of December 3, 1996, lines 1505-1507, 10257-10259).",
+    "Efficient markets debate (Ch.11) and the distinction between a price looking unreasonable and the ability to profit from it (short-sales constraints, lines 10064-10121)."
+  ],
+  "book_internal_notes": [
+    "PROVENANCE OF THE COPY: the text file carries uploader watermarks on the copyright page ('Proudly sourced and uploaded by [StormRG]' and a list of torrent sites, lines 47-48 and 64-65). This suggests the PDF came from a file-sharing site rather than a licensed seller. Nothing from these lines is used. Raised as question q6.",
+    "qa/copies.json says '3rd edition, 2016'; the copyright page says 2015, CIP data 2014, preface dated October 2014 (lines 41, 64, 243). Question q5.",
+    "Ch.1 says CAPE hit 47.2 intraday on March 24, 2000 (line 1332), while Ch.11 says 'over 40' at the 2000 peak (line 10345). Both are consistent (January vs intraday peak); the summary uses 'ארבעים ושבע' for March 2000.",
+    "Ch.1 says the real Dow first returned to its 2000 level only in 2014 (lines 1122-1124).",
+    "The bond chapter calls the 2014 situation 'not a classic bubble as defined in this book' (lines 1854-1858); the summary keeps this nuance.",
+    "Preface 3rd edition lists Israel among countries with overheated housing per the IMF (line 224); included as a fact from the book.",
+    "The Fama Nobel lecture is described as 'his 2014 Nobel lecture' (line 319), while the prize itself was 2013 (line 9860). The summary mentions only the 2013 prize.",
+    "Acknowledgments in this edition still contain second-edition text (e.g. 'Dow has just surpassed 17,000', 2014; references to the second edition grant), a mix of edition layers. Not used."
+  ],
+  "glossary_candidates": [
+    {"en": "Robert Shiller", "he": "שילר", "note": "existing draft entry scoped to a-random-walk-down-wall-street; extend scope to irrational-exuberance"},
+    {"en": "Alan Greenspan", "he": "גרינספן"},
+    {"en": "John Campbell", "he": "ג'ון קמפבל"},
+    {"en": "Karl Case", "he": "קרל קייס", "note": "also in 'מדדי קייס שילר'"},
+    {"en": "Eugene Fama", "he": "יוג'ין פאמה", "note": "existing draft entry; extend scope"},
+    {"en": "CAPE", "he": "קייפ", "note": "first mention explained as 'מכפיל רווח מתואם מחזור'"},
+    {"en": "Charles Ponzi / Ponzi scheme", "he": "צ'רלס פונזי / תוכנית פונזי"},
+    {"en": "George Akerlof", "he": "ג'ורג' אקרלוף"},
+    {"en": "Bill Gross", "he": "ביל גרוס"},
+    {"en": "David Dodd", "he": "דייוויד דוד", "note": "as in author_he of security-analysis; 'דוד' may be read as David by TTS, qa-audio should check"},
+    {"en": "Herengracht", "he": "הרנגרכט"},
+    {"en": "Washington Mutual", "he": "וושינגטון מיוצ'ואל"},
+    {"en": "Countrywide", "he": "קאנטריווייד"},
+    {"en": "Kerry Killinger", "he": "קרי קילינגר"},
+    {"en": "Angelo Mozilo", "he": "אנג'לו מוזילו"},
+    {"en": "John Bates Clark", "he": "ג'ון בייטס קלארק"},
+    {"en": "Solomon Asch", "he": "סולומון אש", "note": "existing draft entry; extend scope"},
+    {"en": "Stanley Milgram", "he": "סטנלי מילגרם"},
+    {"en": "Amos Tversky", "he": "עמוס טברסקי", "note": "existing draft entry; extend scope"},
+    {"en": "Edgar Lawrence Smith", "he": "אדגר לורנס סמית'"},
+    {"en": "Nikkei", "he": "ניקיי", "note": "existing draft entry; extend scope"},
+    {"en": "Palm / 3Com", "he": "פאלם / תרי קום"},
+    {"en": "Business Week", "he": "ביזנס וויק"},
+    {"en": "Wall Street Journal", "he": "הוול סטריט ג'ורנל"},
+    {"en": "Robert E. Lucas", "he": "רוברט לוקאס"},
+    {"en": "Irrational Exuberance (concept)", "he": "התלהבות לא רציונלית", "note": "depends on q3"}
+  ],
+  "word_count_estimate": 5300
+}

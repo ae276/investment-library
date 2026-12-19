@@ -1,0 +1,77 @@
+{
+  "slug": "the-warren-buffett-way",
+  "copy_edition": "The Warren Buffett Way, Second Edition, John Wiley & Sons, 2005 (הקדמת המחבר חתומה בספטמבר 2004), ISBN 0-471-64811-6. הקדמה של ביל מילר, ההקדמה של פיטר לינץ' למהדורה הראשונה, מבוא של קנת פישר, שנים עשר פרקים ואחרית דבר.",
+  "later_editions": [
+    {
+      "edition": "Third Edition (+ Website), עם הקדמה חדשה של הווארד מארקס",
+      "year": 2013,
+      "publisher": "John Wiley & Sons",
+      "isbn": "9781118503256 (כריכה קשה); 9781118793992 (מהדורה עם אתר, הרשומה ב-O'Reilly)",
+      "source_url": "https://oreilly.com/library/view/the-warren-buffett/9781118793992"
+    },
+    {
+      "edition": "30th Anniversary Edition, מסומנת כמהדורה הרביעית (Wiley Investment Classics)",
+      "year": 2024,
+      "publisher": "John Wiley & Sons",
+      "isbn": "9781394239849 (כריכה קשה); 9781394239856 (ספר אלקטרוני)",
+      "source_url": "https://wiley-vch.de/en/areas-interest/finance-economics-law/the-warren-buffett-way-30th-anniversary-edition-978-1-394-23984-9"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה השלישית יצאה בהוצאת ויילי בספטמבר 2013, 320 עמודים.",
+      "source_url": "https://www.oreilly.com/library/view/-/9781118793992/",
+      "evidence": "דף הקטלוג: Publisher: Wiley; Release date: September 2013; 320 pages."
+    },
+    {
+      "fact_he": "לפי תיאור ההוצאה, המהדורה השלישית מוסיפה חומר מתחום המימון ההתנהגותי: חשיבה לטווח ארוך, רתיעה מהפסד, והתנהגות רציונלית בזמן תנודות בשוק, וגם ניתוח של קניית היינץ ושל ההשקעה ב-IBM.",
+      "source_url": "https://oreilly.com/library/view/the-warren-buffett/9781118793992",
+      "evidence": "תיאור הספר ברשימת New material: long-term investor, loss aversion, rational behavior during market swings, the H.J. Heinz acquisition and IBM investment."
+    },
+    {
+      "fact_he": "לפי התיאור, האתגר הגדול של המשקיע אינו בחירת המניות, אלא היכולת להחזיק בהשקעות טובות בזמנים של אי ודאות.",
+      "source_url": "https://www.oreilly.com/library/view/-/9781118793992/",
+      "evidence": "ציטוט מן התיאור: \"having the fortitude to stick with sound investments\""
+    },
+    {
+      "fact_he": "המהדורה השלישית בנויה משמונה פרקים, לעומת שנים עשר בעותק. שנים עשר העקרונות מרוכזים בה בפרק אחד, Buying a Business, והקבוצה הרביעית נקראת בו Market Tenets. נוספו פרקים חדשים: A Five-Sigma Event, The Value of Patience (עם סעיפים System 1 and System 2 ו-The Mindware Gap), ו-The World's Greatest Investor. מקרי הבוחן בפרק הרביעי כוללים גם את IBM ואת היינץ.",
+      "source_url": "https://www.oreilly.com/library/view/the-warren-buffett/9781118793992/xhtml/contents.html",
+      "evidence": "תוכן העניינים המפורט: Chapter 1: A Five-Sigma Event ... Chapter 3: Buying a Business (Business/Management/Financial/Market Tenets) ... Chapter 4: ... International Business Machines; H.J. Heinz Company ... Chapter 7: The Value of Patience ... Chapter 8: The World's Greatest Investor."
+    },
+    {
+      "fact_he": "ההקדמה החדשה במהדורה השלישית, The Exception, היא של הווארד מארקס. נשמרו ההקדמות של ביל מילר ושל פיטר לינץ' והמבוא של קנת פישר.",
+      "source_url": "https://find.mtsu.edu/vufind/Record/in00006053706/Details",
+      "evidence": "שדה 505 ברשומת הקטלוג: Foreword: \"The exception,\" by Howard Marks; Foreword to the second edition, by Bill Miller; Foreword to the first edition, by Peter S. Lynch; Introduction, by Kenneth L. Fisher."
+    },
+    {
+      "fact_he": "לפי רשומת הקטלוג, המהדורה השלישית מתוקנת כולה, מוסיפה פרקים על ההבדל בין השקעה למסחר ועל התלמידים המצליחים של באפט, ויש לה אתר נלווה עם מחשבוני שווי.",
+      "source_url": "https://find.mtsu.edu/vufind/Record/in00006053706/Details",
+      "evidence": "שדה 520 (תקציר ההוצאה): פרקים על investing versus trading ועל Buffett's most successful disciples; אתר נלווה עם \"Buffett Investment Calculators\". שדה 264: Wiley, [2014]; LCCN 2013024661."
+    },
+    {
+      "fact_he": "מהדורת יובל השלושים יצאה בהוצאת ויילי באפריל 2024, ודף ההוצאה מסמן אותה כמהדורה הרביעית. 352 עמודים, כריכה קשה.",
+      "source_url": "https://wiley-vch.de/en/areas-interest/finance-economics-law/the-warren-buffett-way-30th-anniversary-edition-978-1-394-23984-9",
+      "evidence": "דף Wiley-VCH: April 2024, 4th edition, ISBN 978-1-394-23984-9, 352 pages, hardcover."
+    },
+    {
+      "fact_he": "לפי דף ההוצאה נוספו במהדורת 2024 ארבעה דברים: הקדמה חדשה של המחבר לצד ההקדמות של לינץ', מילר ומארקס; תובנות על חוכמת העולם של צ'רלי מאנגר; הערות והפניות למחקר אקדמי שתומך בגישת באפט ובניהול התיק שלו; וכל תיקי המניות של ברקשייר מ-1977 עד 2021.",
+      "source_url": "https://wiley-vch.de/en/areas-interest/finance-economics-law/the-warren-buffett-way-30th-anniversary-edition-978-1-394-23984-9",
+      "evidence": "ציטוט: \"A new author preface to complement the existing forewords from Peter Lynch, Bill Miller, and Howard Marks.\" ועוד שלוש נקודות ברשימת החידושים."
+    },
+    {
+      "fact_he": "במהדורת 2024 שבעה פרקים. בפרק על מי שעיצבו את באפט נוסף סעיף על אביו, הווארד הומן באפט. הקבוצה הרביעית של העקרונות נקראת שוב Value Tenets. מקרי הבוחן: וושינגטון פוסט, גייקו, קפיטל סיטיז/ABC, קוקה קולה ואפל. נוספו פרק על תורת השוק היעיל ועל ההבדל בין השקעה לספקולציה, ופרק Money Mind. נספח א משווה את ברקשייר למדד S&P 500 בשנים 1965 עד 2022.",
+      "source_url": "https://wiley-vch.de/en/areas-interest/finance-economics-law/the-warren-buffett-way-30th-anniversary-edition-978-1-394-23984-9",
+      "evidence": "תוכן העניינים בדף: Ch. 2 ... Howard Homan Buffett: Earliest Influence; Ch. 3 ... Value Tenets; Ch. 4 ... Apple, Inc.; Ch. 6 It's Not That Active Management Doesn't Work (Efficient Market Hypothesis; Investment and Speculation); Ch. 7 Money Mind; Appendix A (1965-2022); Appendix B (1977-2021)."
+    },
+    {
+      "fact_he": "רשומת ספרייה של מהדורת 2024 מאשרת: Wiley, ‏2024, ‏xxx ועוד 316 עמודים, הקדמה חדשה של המחבר לציון שלושים שנה, ונתוני תיקים לשנים 2013 עד 2021 וטבלאות חדשות.",
+      "source_url": "https://bayside.spydus.com/cgi-bin/spydus.exe/FULL/WPAC/BIBENQ/274001026/30214821,1011",
+      "evidence": "Edition: 30th anniversary edition; Wiley, Hoboken, [2024], ©2024; ISBN 9781394239849; xxx, 316 pages; התקציר מזכיר 2013-2021 portfolio data, new tables, new author preface."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "מידע מחוץ לספר, כרקע בלבד, לפי דפי ההוצאה וקטלוגים של ספריות: אחרי המהדורה שהסיכום נכתב ממנה יצאו בהוצאת ויילי עוד שתי מהדורות. המהדורה השלישית יצאה בספטמבר אלפיים ושלוש עשרה, עם הקדמה חדשה של הווארד מארקס, שנקראת החריג. היא בנויה משמונה פרקים במקום שנים עשר, ושנים עשר העקרונות מרוכזים בה בפרק אחד. לפי תיאור ההוצאה, עיקר החידוש בה הוא הפסיכולוגיה של ההשקעה: איך לחשוב לטווח ארוך, הרתיעה מהפסד, והתנהגות רציונלית כשהשוק עולה ויורד. האתגר הגדול של המשקיע, לפי התיאור, אינו לבחור את המניות הנכונות, אלא להחזיק בהשקעות טובות בזמנים של אי ודאות. נוספו בה גם ניתוח של קניית היינץ ושל ההשקעה באיי בי אם, ואתר נלווה עם מחשבונים להערכת שווי.\n\nבאפריל אלפיים עשרים וארבע יצאה מהדורת יובל השלושים, שההוצאה מסמנת כמהדורה הרביעית. לפי דף ההוצאה נוספו בה הקדמה חדשה של המחבר, תובנות על מה שמאנגר כינה חוכמת עולם, הערות והפניות למחקר אקדמי שתומך בגישה של באפט, וכל תיקי המניות של ברקשייר משנת אלף תשע מאות שבעים ושבע ועד אלפיים עשרים ואחת. לפי תוכן העניינים, בין האנשים שעיצבו את באפט מופיע בה גם אביו, הווארד באפט, בין מקרי הבוחן נוספה אפל, ונספח משווה את תוצאות ברקשייר למדד עד אלפיים עשרים ושתיים. הסיכום הזה אינו מתאר את המהדורות ההן, והמספרים שבו נכונים לשנת אלפיים וארבע, כפי שהספר מציג אותם.",
+  "placement": "במקום הפסקה הקיימת שמתחילה ב'מידע מחוץ לספר, כרקע בלבד: בספטמבר אלפיים ושלוש עשרה יצאה בהוצאת ויילי מהדורה שלישית', באותו מקום: אחרי הפסקה שמתחילה ב'המסקנה שלו היא שטעה כשהניח' ולפני הפסקה שמתחילה ב'לסיכום, הגסטרום מציג את באפט'. אם העורך יקבל את ההצעה החלופית של structure-04, אפשר להעביר את שתי הפסקאות מיד אחרי הפסקה הראשונה, כדי שהסיום 'לסיכום' יבוא מיד אחרי אחרית הדבר.",
+  "sources_md": "- [The Warren Buffett Way, Third Edition. Wiley, September 2013. ISBN 9781118793992. O'Reilly Learning catalog page (description)](https://oreilly.com/library/view/the-warren-buffett/9781118793992)\n- [The Warren Buffett Way, Third Edition: table of contents. O'Reilly Learning](https://www.oreilly.com/library/view/the-warren-buffett/9781118793992/xhtml/contents.html)\n- [The Warren Buffett Way, Third edition. Library catalog record (contents, forewords), Middle Tennessee State University](https://find.mtsu.edu/vufind/Record/in00006053706/Details)\n- [The Warren Buffett Way, 30th Anniversary Edition. Wiley, April 2024. ISBN 9781394239849. Wiley-VCH publisher page (what's new and table of contents)](https://wiley-vch.de/en/areas-interest/finance-economics-law/the-warren-buffett-way-30th-anniversary-edition-978-1-394-23984-9)",
+  "notes": "1. הפסקה הקיימת מדויקת אבל חלקית: היא מציגה את המהדורה השלישית כעדכון של ההשקעות (היינץ ו-IBM), ואילו לפי דף O'Reilly ורשומת הקטלוג עיקר החידוש הוא פסיכולוגי (טווח ארוך, רתיעה מהפסד, סבלנות, System 1/System 2), יחד עם הקדמה חדשה של הווארד מארקס ומבנה מקוצר של שמונה פרקים. היא גם אינה מזכירה את מהדורת 2024. ההצעה מחליפה אותה בשתי פסקאות. 2. אין שינוי עמדה מהותי של המחבר שאפשר לאמת ממקור מותר: בכל המקורות הגישה נשארת שנים עשר העקרונות. מה שאפשר לומר הוא שינוי דגש לפסיכולוגיה ולסבלנות. 3. שם הקבוצה הרביעית של העקרונות: בעותק ובמהדורת 2024 Value Tenets, במהדורה השלישית Market Tenets (לפי תוכן העניינים ב-O'Reilly). לא הוכנס לנוסח המוקרא. 4. מהמהדורה השלישית: מקרי הבוחן בפרק 4 כוללים תשע חברות, ובהן ג'נרל דיינמיקס, וולס פארגו, אמריקן אקספרס, IBM והיינץ. בתוכן העניינים של מהדורת 2024 מופיעות רק וושינגטון פוסט, גייקו, קפיטל סיטיז/ABC, קוקה קולה ואפל. זו השוואה של כותרות בלבד; לא ידוע אם היינץ ו-IBM נדונות בה במקום אחר, ולכן ההצעה לא אומרת שהוצאו. 5. ג'ון בר ויליאמס אינו מופיע כסעיף בפרק 2 לא במהדורה השלישית ולא ברביעית (בעותק הוא אחד מארבעה). מבוא קנת פישר אינו מופיע בתוכן העניינים של מהדורת 2024 בדף Wiley-VCH (שם רק ההקדמות למהדורות 1-3 ו-Preface); לא אומת אם הושמט. שני הפרטים לא הוכנסו להצעה. 6. תאריכים: O'Reilly נותן ספטמבר 2013; רשומת הספרייה נותנת [2014] בשדה הפרסום, LCCN 2013024661. ההודעה לעיתונות של ויילי מ-8 באוקטובר 2013 (investors.wiley.com) לא נפתחה: הכתובת ארוכה מדי לכלי. חוברת עבודה וקורס וידאו נלווים מופיעים רק בתקצירי חיפוש של חנויות ולא אומתו, ולכן לא הוזכרו. 7. דף Wiley-VCH הוא של ויילי (חטיבה גרמנית), עם אותם חידושים כמו דף MIT Press Bookstore (חנות) והמפיץ Lavoisier. דף wiley.com עצמו לא היה נגיש בסשן. מספר העמודים: 352 (ויילי) לעומת xxx+316 (הספרייה), מתיישב. MIT Press Bookstore מציין גם כריכה רכה מאפריל 2026, לא אומת במקור מותר. 8. ברשומת הספרייה של מהדורת 2024 מופיעות לסירוגין שנות חיים 1956- ו-1956-2024 לשם המחבר. לא אומת ממקור נוסף, ולא הוכנס. 9. בפרק המקורות (המשפט 'פסקה אחת מחוץ לספר... מציינת את המהדורה השלישית (2013), לפי דף הספר באתר O'Reilly') צריך לעדכן ל'שתי פסקאות מחוץ לספר... את המהדורה השלישית (2013) ואת מהדורת יובל השלושים (2024), לפי דפי ההוצאה וקטלוגים של ספריות'. 10. לא נפתח טקסט של המהדורות המאוחרות (כולל קובצי דוגמה ב-e-bookshelf ועותקים ב-archive.org)."
+}

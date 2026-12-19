@@ -1,0 +1,61 @@
+{
+  "book": "market-wizards-jack-schwager",
+  "reviewer": "facts",
+  "run": "batch-05",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-290 טענות שאפשר לבדוק בטקסט המוקרא (שנים, סכומים, אחוזים, שמות, תפקידים, אירועים ושמונת הציטוטים המסומנים). כולן נבדקו מול עותק הספר, לפי פסקה ומספר שורה. 285 אומתו. 3 סותרות את הספר בפרט קטן שאינו משנה את המשמעות (כולן minor): השיא שבתחזית הכותנה של שוואגר, 'ננעל' בעסקת הסויה של קובנר, ו'תנודות של יום אחד' במקום תנודות בתוך היום אצל ויינשטיין. 2 אינן נתמכות בספר, וגם הן minor: בפסקת הסיום, ההכללה 'לא יכול היה לאמת כל טענה' (בספר זה נאמר רק על ויינשטיין), והקביעה שרוב השיחות נערכו 'זמן קצר' אחרי המפולת (בספר מתוארכות השיחות לאמצע 1988). אין ממצא critical או major. כל המספרים שהטיעון נשען עליהם, ושמונת הציטוטים עם הדוברים שלהם, תואמים את העותק. בגוף אין מידע מחוץ לספר, ולכן לא נעשה חיפוש ברשת (0 שאילתות), ולא נשארו טענות שלא נבדקו. מספור הפסקאות כאן הוא לפי qa-lint, כלומר 51 פסקאות. ב-rewrite-map יש 54, כי בשלושה מקומות חסרה שורה ריקה (לפני 'העצות של מרקוס', לפני 'שוואגר מסכם את גישת רוג'רס' ולפני 'מארק ויינשטיין'). לגבי שאלה q2 על המהדורה: העותק אכן מציין HarperBusiness בעמוד 2, ואין בו דף זכויות. לכן אין לי מידע חדש, ולא פתחתי ממצא כפול. ספירת המילים המכנית היא 6,086, כפי שנמסרה.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "והסיק מהן שהמחיר יגיע לשיא של שלושים ושלושה סנט לליברה" },
+      "problem": "בספר שוואגר צופה שיא 'בסביבות 32-33 סנט', ולא 33 סנט בדיוק. הוא מכר בחסר ב-31 סנט, כי זה היה 'קרוב מספיק' לשיא שצפה. הטווח המקורי מסביר את המכירה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 208-209: I inferred that cotton prices, which were then trading at 25 cents per pound, would move higher, but peak around 32-33 cents." },
+      "proposal": { "old": "שהמחיר יגיע לשיא של שלושים ושלושה סנט לליברה", "new": "שהמחיר יגיע לשיא של כשלושים ושניים עד שלושים ושלושה סנט לליברה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "בתוך רבע שעה ננעל השוק בירידה" },
+      "problem": "השוק ירד לגבול הירידה המותר, אבל לא ננעל. 'ננעל' פירושו שהמסחר נעצר. השוק זז מעט מעל הגבול, וקובנר יצא בין הגבול לבין מחיר קצת גבוה ממנו (שורות 1496-1500).",
+      "evidence": { "url": "book-copy", "excerpt": "lines 1497-1498: The market moved off of limit-down by a little bit and I got out." },
+      "proposal": { "old": "בתוך רבע שעה ננעל השוק בירידה", "new": "בתוך רבע שעה צנח השוק עד הירידה המרבית המותרת ביום" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "ושגם אמונתו שתנודות של יום אחד הן אקראיות התערערה" },
+      "problem": "שוואגר מתכוון לתנודות קצרות בתוך יום המסחר (intraday), ולא לתנודות של יום שלם. 'תנודות של יום אחד' נשמע כמו שינוי המחיר מיום ליום.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 8131-8136: I have long believed that very short-term market fluctuations (i.e., intraday price movements) were largely random. Weinstein has shaken this belief." },
+      "proposal": { "old": "שתנודות של יום אחד הן אקראיות", "new": "שתנודות קצרות בתוך יום המסחר הן אקראיות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "ומודה שלא יכול היה לאמת כל טענה" },
+      "problem": "בספר אין הודאה כללית כזאת. שוואגר כותב רק שלא יכול היה לאמת את טענותיו של ויינשטיין בדוחות חשבון. את שאר המספרים הוא מביא כנתונים, ואת חלקם (תחרויות, קרנות) הוא מציג כרשומים. ההכללה אינה נתמכת בספר.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 7976-7977: I could not verify his claims by examining account statements because his partners are vigorous in maintaining the confidentiality" },
+      "proposal": { "old": "ומודה שלא יכול היה לאמת כל טענה", "new": "ומודה שאת טענותיו של ויינשטיין לא יכול היה לאמת בדוחות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "רוב השיחות נערכו זמן קצר אחרי מפולת אוקטובר" },
+      "problem": "בספר לא נאמר שהשיחות נערכו 'זמן קצר' אחרי המפולת. התאריכים שבספר מציבים אותן ב-1988, רובן באביב ובקיץ, כלומר כחצי שנה עד שנה אחרי המפולת. דוגמאות: דניס באמצע 1988 (שורה 2774), ראיין במאי 1988 (שורה 5790), שטיינהרדט ביוני 1988 (שורה 4730), וגם סייקוטה והייט באמצע 1988 (שורות 3673, 4265).",
+      "evidence": { "url": "book-copy", "excerpt": "line 2773-2774: I bet we will be at record levels of inflation by the end of 1990. [This interview was conducted in mid-1988.]" },
+      "proposal": { "old": "רוב השיחות נערכו זמן קצר אחרי מפולת", "new": "רוב השיחות נערכו בשנת אלף תשע מאות שמונים ושמונה, אחרי מפולת" },
+      "confidence": 0.8
+    }
+  ]
+}
