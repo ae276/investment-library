@@ -441,7 +441,7 @@
    {"file": "way-of-the-turtle-curtis-faith.pdf", "edition": "2007", "text": "text", "pages": 313, "primary": true, "checked": "2026-12-18"}
   ],
   "when-genius-failed-roger-lowenstein": [
-   {"file": "when-genius-failed-roger-lowenstein.epub", "edition": "2001", "text": "ebook", "primary": true, "checked": "2026-12-18"},
+   {"file": "when-genius-failed-roger-lowenstein.epub", "edition": "2000 text + 2010 afterword (e-book)", "text": "ebook", "primary": true, "checked": "2026-12-18"},
    {"file": "when-genius-failed-roger-lowenstein.pdf", "edition": "2001", "text": "text", "pages": 246, "checked": "2026-12-18"}
   ]
  }
