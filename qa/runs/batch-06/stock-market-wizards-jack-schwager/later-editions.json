@@ -1,0 +1,71 @@
+{
+  "slug": "stock-market-wizards-jack-schwager",
+  "copy_edition": "Stock Market Wizards: Interviews with America's Top Stock Traders, HarperBusiness, FIRST EDITION, Copyright 2001, ISBN 0-06-662058-9 (לפי עמוד הזכויות בעותק). תוכן העניינים בעותק: פרולוג, ארבעה עשר מרואיינים כולל Michael Lauer (עמ' 30) ו-Claudio Guazzoni (עמ' 239), ארי קייב, Wizard Lessons, נספח אופציות. אין בעותק Author's Note.",
+  "later_editions": [
+    {
+      "edition": "Revised and updated edition, paperback (1st HarperBusiness paperback ed.)",
+      "year": 2003,
+      "publisher": "HarperBusiness / Collins (HarperCollins)",
+      "isbn": "9780066620596",
+      "source_url": "https://openlibrary.org/works/OL1900674W"
+    },
+    {
+      "edition": "Revised edition, e-book (HarperCollins e-books), related ISBN 9780066620596",
+      "year": 2009,
+      "publisher": "HarperCollins e-books",
+      "isbn": "9780061857188",
+      "source_url": "https://eld.bl.uk/catalog/018680310"
+    },
+    {
+      "edition": "Marketplace Books / Wiley edition (print 9781592803361, 416 pp.; e-book 9781118538791). Content changes unknown; the description is the 2001 one",
+      "year": 2008,
+      "publisher": "Marketplace Books / John Wiley & Sons",
+      "isbn": "9781592803361",
+      "source_url": "https://www.ellibs.com/book/9781118538791/stock-market-wizards-interviews-with-americas-top-stock-traders"
+    },
+    {
+      "edition": "Wiley e-book release (same 2001 description)",
+      "year": 2012,
+      "publisher": "Wiley",
+      "isbn": "",
+      "source_url": "https://www.overdrive.com/media/1130176/stock-market-wizards"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "ב-Open Library רשומה מהדורת כריכה רכה של Collins מ-15 באפריל 2003 עם ציון 'revised and updated edition', וגם מהדורת כריכה רכה ראשונה של HarperBusiness משנת 2003.",
+      "source_url": "https://openlibrary.org/works/OL1900674W",
+      "evidence": "רשימת המהדורות בדף היצירה: 'April 15, 2003, Collins, paperback, revised and updated edition'; '2003, HarperBusiness, 1st HarperBusiness paperback ed.'"
+    },
+    {
+      "fact_he": "רשומת הספרייה הבריטית מתעדת מהדורה מתוקנת, ספר אלקטרוני של HarperCollins משנת 2009, 352 עמודים, הקשורה ל-ISBN של הכריכה הרכה 9780066620596.",
+      "source_url": "https://eld.bl.uk/catalog/018680310",
+      "evidence": "Edition: Revised edition; New York: HarperCollins e-books, 2009; ISBN 9780061857188; related ISBN 9780066620596; 1 online resource (352 pages)."
+    },
+    {
+      "fact_he": "בתוכן העניינים של המהדורה המתוקנת בקטלוג הספרייה הבריטית אין את הפרקים על מייקל לאואר ועל קלאודיו גואצוני; נשארו שנים עשר מרואיינים, ארי קייב, Wizard Lessons ונספח האופציות.",
+      "source_url": "https://eld.bl.uk/catalog/018680310",
+      "evidence": "שדה Contents: Prologue, Walton, Watson, Galante, Cook, Fletcher, Okumus, Minervini, Lescarbeau, Masters, Bender, Shaw, Cohen, Kiev, Wizard Lessons, Options appendix. אין Lauer ואין Guazzoni."
+    },
+    {
+      "fact_he": "במהדורה של 2001 (דף Wiley-VCH, ינואר 2001, מהדורה ראשונה) תוכן העניינים כולל גם את Lauer וגם את Guazzoni, כמו בעותק. זו מהדורה מקבילה מאותה שנה, לא מאוחרת.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/stock-market-wizards-978-0-471-48555-1",
+      "evidence": "Michael Lauer: The Wisdom of Value, the Folly of Fad ... Claudio Guazzoni: Eliminating the Downside; Edition 1st, January 2001, ISBN 978-0-471-48555-1."
+    },
+    {
+      "fact_he": "דף ההוצאה (HarperCollins, דרך Open Road) מתאר את הספר האלקטרוני מ-2009 כ'כרך מעודכן' ומזכיר בתיאור גם את התפוצצות בועת האינטרנט, המיתון וההתאוששות, אבל אינו מפרט מה עודכן.",
+      "source_url": "https://openroadmedia.com/ebook/stock-market-wizards/9780061857188",
+      "evidence": "ISBN 9780061857188, release October 13, 2009; התיאור קורא לו 'updated volume' בלי פירוט של הקדמה חדשה או עדכונים על מרואיינים."
+    },
+    {
+      "fact_he": "מהדורות Wiley מאוחרות (Marketplace Books 2008, ספר אלקטרוני 2012) מציגות את תיאור 2001 כמות שהוא, כולל אזכור מנהלי הקרנות 'Michael Lancer' (שיבוש של Lauer) ו-Michael Masters; אין עדות לשינוי תוכן בהן, ותוכן העניינים שלהן לא נמצא.",
+      "source_url": "https://bookshare.org/browse/book/851155",
+      "evidence": "Publisher: Wiley; copyright 2008; ISBN 9781118538791, related 9781592803361; התקציר מזכיר hedge-fund managers Michael Lancer and Michael Masters. גם OverDrive (Wiley, 10 October 2012) מציג אותו תיאור."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "לפי רשומת הקטלוג של הספרייה הבריטית, במהדורה המתוקנת של הספר השתנה גם המבנה. מהדורת הכריכה הרכה המתוקנת והמעודכנת יצאה בשנת אלפיים ושלוש, ובתוכן העניינים של הגרסה האלקטרונית שלה, משנת אלפיים ותשע, אין עוד את הריאיון עם מייקל לאואר ואת הריאיון עם קלאודיו גואצוני. שני הפרקים האלה מופיעים במהדורה הראשונה, שעליה מבוססת הסקירה הזאת.\n\nהקטלוג אינו מסביר מדוע הפרקים הושמטו, ולא נמצא מקור מוסמך שמפרט מה עוד השתנה במהדורה המתוקנת, למשל הקדמה חדשה או עדכונים על המרואיינים. לכן אין לייחס את ההשמטה להליכים המשפטיים נגד לאואר בלי מקור. המשמעות המעשית פשוטה: מי שיקרא היום את הספר במהדורה מאוחרת עשוי שלא למצוא בו את הפרק על לאואר שנדון כאן.",
+  "placement": "מיד אחרי הפסקה על המידע ההיסטורי המאוחר על לאואר, שנפתחת ב'לסיפור של מייקל לָאוּאֶר צריך להוסיף מידע היסטורי מאוחר.' (שם הקשר הטבעי). חלופה: משפט אחד בפסקת המבנה שנפתחת ב'המבנה המקורי כולל פרולוג', שמזכיר שבמהדורה המתוקנת יש פחות ראיונות.",
+  "sources_md": "- [British Library catalogue, revised edition (HarperCollins e-books, 2009), contents](https://eld.bl.uk/catalog/018680310)\n- [Open Library, editions of Stock Market Wizards (incl. 2003 revised and updated paperback)](https://openlibrary.org/works/OL1900674W)\n- [Open Road Media / HarperCollins, 2009 e-book page](https://openroadmedia.com/ebook/stock-market-wizards/9780061857188)",
+  "notes": "1. מה שאומת: קיימת מהדורה מתוקנת (כריכה רכה 2003, 'revised and updated', ISBN 9780066620596; ספר אלקטרוני 2009, ISBN 9780061857188), ובתוכן העניינים שלה בקטלוג הספרייה הבריטית אין את Lauer ואת Guazzoni. העותק (מהדורה ראשונה 2001) כולל את שניהם ואין בו Author's Note. 2. מה שלא אומת: לא נמצא מקור מותר שמתאר הקדמה חדשה, אחרית דבר או עדכונים על המרואיינים, ולא את הסיבה להשמטה. אין להוסיף טענות כאלה. 3. Perlego (פלטפורמת ספרים אלקטרוניים, לא ברשימת המקורות המותרים) מציג תוכן עניינים זהה לרשומת הספרייה הבריטית (12 מרואיינים, בלי Lauer ו-Guazzoni) ובנוסף פריט 'Author's Note' לפני ה-Acknowledgments. ייתכן שזו התוספת החדשה, אך תוכנה לא נבדק; לא נכלל בהמלצה. https://www.perlego.com/book/587741/stock-market-wizards-pdf 4. Powell's (מוכר ספרים, לא מקור מותר) בדף ה-ISBN של הכריכה הרכה מזכיר 'כשלושה עשר' מרואיינים ו-64 לקחים, לעומת 65 במהדורה הראשונה. לא אומת ממקור מותר; אם אכן כך, ייתכן שאחד הלקחים הוסר יחד עם פרק. אין לשנות את 'שישים וחמש' בסקירה, שמבוססת על העותק. 5. מהדורות Wiley/Marketplace Books (2008, 416 עמ'; ספר אלקטרוני 2012) מציגות את תיאור 2001 ללא שינוי; לא ידוע אם הן נשענות על המהדורה הראשונה או על המתוקנת. 6. פסקת המקורות בסקירה כותבת 'אין טענה שכל המהדורות זהות'; אפשר לחדד אותה בהתאם. 7. הגוף הנוכחי של הסקירה עדיין אומר שהיא מבוססת על ביקורות ושספר המקור לא נקרא; זה לא בתחום המשימה הזו, אבל העורך צריך לדעת שהעותק קיים ונבדק כאן לצורך השוואת תוכן העניינים. 8. בגלוסרי אין איות ל-Lauer ול-Guazzoni; הסקירה כותבת 'לָאוּאֶר' / 'לאואר'. האיות 'גואצוני' הוא הצעה."
+}

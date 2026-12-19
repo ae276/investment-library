@@ -1,0 +1,141 @@
+{
+  "book": "the-alchemy-of-finance",
+  "round": "rewrite",
+  "primary_source": {
+    "copy": "/home/claude/book-copies/the-alchemy-of-finance.txt",
+    "description": "OCR text of George Soros, The Alchemy of Finance: Reading the Mind of the Market, John Wiley & Sons, with a new preface by the author and a foreword by Paul Tudor Jones II. Pages marked '=== page N ===' (PDF pages, 389).",
+    "edition": "Second edition, 1994 (per qa/copies.json). The copy has no copyright page; internal evidence: the preface says seven years have passed since first publication in 1987, Jones gives Soros's age as 62, and the appendix is a lecture of 29 September 1993.",
+    "first_published": 1987
+  },
+  "reading_scope": {
+    "read_in_full": "Title page, acknowledgements, contents (lines 1-112); foreword (120-208); preface (211-476); introduction (479-1027); ch.1 (1040-1853); ch.2 (1856-2777); ch.3 (2780-3266); ch.4 (3269-3599); ch.5 (3607-4114); ch.6 (4122-4387); ch.7 (4390-4694); ch.9 (5120-5494); Part III starting point (5509-5938); Phase 1 Plaza entry (6240-6360); end of Phase 1 and its conclusions (6936-7464); end of control period (8936-9047); start of Phase 2 (9309-9418); Phase 2 Japan entry (10560-10620); The Conclusion (11343-11724); ch.15 (11731-12132); ch.16 (12135-12374); ch.17 (12382-12670); ch.18 opening, exchange rates, international debt, oil-based currency (12673-12950, 13088-13167, 13300-13419); ch.19 (13422-13561); ch.20 opening and close (13564-13818, 14100-14231); epilogue (14234-14428); appendix opening (14501-14610).",
+    "read_partially": "ch.8 (4700-4725, 4760-4919); ch.20 middle on the Japanese system (13819-14100) skimmed via its conclusion.",
+    "not_read": "Most individual diary entries of Phase 1, the control period and Phase 2 (about lines 5938-11340, apart from the entries listed above); the fund posture tables and charts; the detailed numerical oil buffer-stock and debt sections of ch.18 (13167-13300, 12950-13088); the rest of the appendix (14610-end); notes (14432-14500).",
+    "method": "Chapter openings and conclusions, all theory chapters in full, the experiment's framing entries, turning-point entries and conclusions, and all of Parts IV-V. Every number, name and date in the summary was checked against the lines listed in 'paragraphs'."
+  },
+  "paragraphs": [
+    {"n": 1, "topic": "Opening: book, author, first edition 1987, Wiley edition with new preface, foreword and crash chapter, thesis, not advice", "lines": "1-19, 216-225, 296-303, 13564-13575"},
+    {"n": 2, "topic": "1994 preface: Quantum since 1987, ~36% average annual gain, Druckenmiller, foundations, sterling 1992, guru status", "lines": "216-295"},
+    {"n": 3, "topic": "Preface: near- vs far-from-equilibrium, only first half of the argument registered, admits exaggerated claims (quote 1)", "lines": "304-443"},
+    {"n": 4, "topic": "Preface: fallow periods, appendix lecture Sept 1993; Jones foreword: 473 million to one, path of big moves, crash 'predicted'", "lines": "120-208, 444-476, 14501-14517"},
+    {"n": 5, "topic": "Introduction: life's work, Popper, 'The Burden of Consciousness', survival, arbitrage trader, fund from 1969, ~$4m to ~$2bn, 300-fold", "lines": "484-603"},
+    {"n": 6, "topic": "Introduction: markets always wrong (quote 2), reflexivity, investing as hypothesis testing, 'successful investing is a kind of alchemy' (quote 3)", "lines": "604-655"},
+    {"n": 7, "topic": "Introduction: two discoveries (credit-collateral, regulators), credit not money, equilibrium irrelevant, not a finished theory, five parts, not a guide to riches", "lines": "752-1027"},
+    {"n": 8, "topic": "Ch.1: critique of equilibrium, perfect competition, given supply/demand curves, trends the rule, exceptions", "lines": "1045-1241"},
+    {"n": 9, "topic": "Ch.1: participant vs natural scientist, dual role of thinking, Heisenberg analogy rejected, Popper unity of method, explanation easier than prediction", "lines": "1244-1496, 1609-1629"},
+    {"n": 10, "topic": "Ch.1: alchemy image, theories effective without being valid, Marxism/psychoanalysis/laissez-faire, social science a false metaphor, real-time experiment", "lines": "1460-1629"},
+    {"n": 11, "topic": "Ch.1: cognitive and participating functions, French grammar, shoelace theory, fertile fallacies, humdrum vs historical events (and preface self-correction)", "lines": "1681-1853, 323-329"},
+    {"n": 12, "topic": "Ch.2: fundamentalist one-way assumption, channels from price to company, random walk rejected (12 years), two assertions (quote 4), markets help precipitate recessions", "lines": "1907-2012"},
+    {"n": 13, "topic": "Ch.2: prevailing bias, underlying trend, stages of boom/bust, two generalizations, complements fundamental analysis", "lines": "2013-2262"},
+    {"n": 14, "topic": "Ch.2: conglomerate boom, Textron/Teledyne, 2x multiple doubling size = +50% EPS, Steinberg/Chemical Bank climax, bust", "lines": "2294-2367"},
+    {"n": 15, "topic": "Ch.2: REITs 1969, February 1970 report, $10 book/12% ROE/$20 issue -> $13.33 and $1.20 -> $1.60, four acts, Cleveland bank, near doubling and flood of issues", "lines": "2404-2580"},
+    {"n": 16, "topic": "Ch.2: REIT short >100%, defense stocks early 1970s, small computer companies, tech new-issue peak Q2 1983, mergermania", "lines": "2581-2774"},
+    {"n": 17, "topic": "Ch.3 (April/May 1985): continuous reflexivity, floating rates unstable, since 1973 rates affect fundamentals, three flows, speculative capital", "lines": "2786-3018"},
+    {"n": 18, "topic": "Ch.3: Carter's vicious circle, German benign circle, Reagan's benign circle on interest differential and trade deficit, three generalizations", "lines": "3039-3166"},
+    {"n": 19, "topic": "Ch.3: eventual breakdown without intervention, Plaza surprise, his own currency record (profits to 1980, losses 1981-85), turning points", "lines": "3167-3266"},
+    {"n": 20, "topic": "Ch.4 (Aug 1985): credit and reflexivity, broad collateral, lending raises collateral, asymmetric boom and bust", "lines": "3269-3398"},
+    {"n": 21, "topic": "Ch.4: regulators as participants, regulate the last mishap, wavelike regulatory cycle, min regulation ~ max credit, P.S. Dec 1986 cycle stuck in 1982, brink", "lines": "3423-3599"},
+    {"n": 22, "topic": "Ch.5: 1972 growth banks (~50%), petrodollar recycling left to banks, LDC and Eastern Europe lending, reflexive debt ratios, second oil shock, Mexico 1982", "lines": "3657-3956"},
+    {"n": 23, "topic": "Ch.5: ability vs willingness to pay, Wriston quote, participants cannot stop booms, need for supervision, Eurodollar market, monetarism as false ideology", "lines": "3973-4114"},
+    {"n": 24, "topic": "Ch.6: the Collective, Mexico >500 banks, cooperative system, integrity of debt, 'born of emergency' (quote 5), two mistakes, Brazil >$12bn vs $9bn target", "lines": "4127-4387"},
+    {"n": 25, "topic": "Ch.7 (Aug 1985): tax cuts + defense, supply-side vs monetarism, Aug 1982 easing, Imperial Circle components, benign at center/vicious at periphery", "lines": "4390-4505"},
+    {"n": 26, "topic": "Ch.7: instability, debt service, budget deficit and interest rates, stock vs flow of speculative capital, disaster scenario, Volcker aware", "lines": "4590-4694"},
+    {"n": 27, "topic": "Ch.8: 1982 not a turning point for banks, hidden bad debt, LBO lending, S&L deregulation, FCA/Knapp $4.9bn->$20.3bn, Continental Illinois, summer 1984", "lines": "4716-4885"},
+    {"n": 28, "topic": "Ch.9 (June 1985): mergermania with cash, undervaluation, tax deductibility, cash cows, oligopolarization, junk bonds, Boesky P.S.", "lines": "5120-5494"},
+    {"n": 29, "topic": "Part III: August 1985 starting point, soft landing vs disaster scenario, experiment, how Quantum operates, 100% per market, existential currency choice", "lines": "5513-5720"},
+    {"n": 30, "topic": "Phase 1: DM and yen positions, Plaza meeting, bought more yen, 'killing of a lifetime' (quote 6), maximum exposure, NAV 4,379 -> 5,841", "lines": "5746, 6258-6331, 6936-7027, 7247-7260"},
+    {"n": 31, "topic": "End of Phase 1: changed vision, monetary instead of fiscal stimulus, managed dollar decline, deliberate vs unintended, Golden Age of Capitalism, self-warning", "lines": "7116-7270, 875-886"},
+    {"n": 32, "topic": "Control period: diary as control, 'bull market of a lifetime', Japanese real estate and railroad shares, Europe in May-June, +126% vs S&P +27%", "lines": "8936-9047, 11748-11753"},
+    {"n": 33, "topic": "Phase 2: oil collapse, deflationary spiral thesis, two contradictory theses and technique, Japan bust caught, -25 to -40%, -2% to year end", "lines": "9309-9418, 10560-10587, 11766-11786"},
+    {"n": 34, "topic": "Conclusion Nov 1986: 'brink' model, authorities pull together/apart, excesses contained, less predictive power, P.P.S. Feb 1987, 1929 comparison, Japan to watch", "lines": "11348-11680"},
+    {"n": 35, "topic": "Ch.15: profit vs prediction, 1985 +121.1%, dismal record as forecaster, did not anticipate Plaza, 'correct false predictions' (quote 7)", "lines": "11736-11847"},
+    {"n": 36, "topic": "Ch.15: not a scientific experiment, 1981-82 bond market, markets test hypotheses, efficient-market belief (quote 8), self-defeating prophecies, anti-contrarian", "lines": "11848-12132"},
+    {"n": 37, "topic": "Ch.16: success does not validate, truth vs operational success, Marxism and his own bull-market call, proposed convention, amateur effort", "lines": "12139-12374"},
+    {"n": 38, "topic": "Ch.17: no optimum, market as biased objective criterion, central planning worse, Churchill, backache, profit overvalued, instability, balance between extremes", "lines": "12386-12670"},
+    {"n": 39, "topic": "Ch.18: international central bank, three problem areas plus capital markets, target zones invite speculation, oil buffer stock, oil-based international currency, US discipline", "lines": "12677-12905, 13088-13131, 13300-13419"},
+    {"n": 40, "topic": "Ch.19: paradox of systemic reform spurious, permanence and perfection as death, aversion to bureaucracy, central banks flexible, Fed 1979/1982, Volcker", "lines": "13426-13561"},
+    {"n": 41, "topic": "Ch.20: written after the crash, 1929 comparison, caught expecting Japan first, Louvre Accord, Japanese bonds, Treasury vs Germany, Oct 19 -508 points/22%, portfolio insurance", "lines": "13568-13737"},
+    {"n": 42, "topic": "Ch.20: no second climax in NY, Tokyo rescued by MoF, power shift to Japan, dollar unfit as reserve currency, international currency, 1930s alternative", "lines": "13754-13814, 14143-14231"},
+    {"n": 43, "topic": "Epilogue: reflexive values, exaggerated self-image (Keynes, Einstein), markets remind him of limits, life as fertile fallacy, open society", "lines": "14239-14428"},
+    {"n": 44, "topic": "Closing: summary of the idea, admitted limits, historical examples, not advice", "lines": "summary of the above"}
+  ],
+  "quotes": [
+    {"n": 1, "he": "טענתי שהתאוריה הכלכלית שגויה ושמדעי החברה הם מטפורה כוזבת. אלה טענות מוגזמות.", "source": "Preface, page 14 of copy, lines 437-438", "en_words": 18},
+    {"n": 2, "he": "אני מאמין שמחירי השוק תמיד שגויים, במובן שהם מציגים תמונה מוטה של העתיד.", "source": "Introduction, page 19, lines 612-613", "en_words": 20},
+    {"n": 3, "he": "האמת היא שהשקעה מוצלחת היא סוג של אלכימיה.", "source": "Introduction, page 19, lines 635-636", "en_words": 10},
+    {"n": 4, "he": "השווקים תמיד מוטים לכיוון זה או אחר. השווקים יכולים להשפיע על האירועים שהם צופים.", "source": "Ch.2, page 54, lines 2007-2008", "en_words": 17},
+    {"n": 5, "he": "זו מערכת שנולדה מתוך חירום. היא זקוקה לתנאי חירום כדי לשרוד.", "source": "Ch.6, page 112, lines 4298-4300", "en_words": 11},
+    {"n": 6, "he": "עשיתי את המכה של חיי.", "source": "Phase 1, entry of 28 Sept 1985, page 163, line 6267", "en_words": 6},
+    {"n": 7, "he": "הגישה שלי עובדת לא בזכות תחזיות נכונות, אלא בכך שהיא מאפשרת לי לתקן תחזיות שגויות.", "source": "Ch.15, page 312, lines 11830-11831", "en_words": 16},
+    {"n": 8, "he": "ככל שמאמינים יותר בתאוריית השווקים היעילים, השווקים נעשים פחות יעילים.", "source": "Ch.15, page 317, lines 12048-12049", "en_words": 15}
+  ],
+  "proportions": {
+    "opening_and_closing": "2 paragraphs",
+    "preface_foreword_introduction": "6 paragraphs (2-7), ~14%",
+    "part_I_theory_ch1_4": "14 paragraphs (8-21), ~32%",
+    "part_II_history_ch5_9": "7 paragraphs (22-28), ~16%",
+    "part_III_real_time_experiment_ch10_14": "6 paragraphs (29-34), ~14%",
+    "part_IV_evaluation_ch15_16": "3 paragraphs (35-37), ~7%",
+    "part_V_prescription_ch17_20": "5 paragraphs (38-42), ~11%",
+    "epilogue": "1 paragraph (43)",
+    "note": "Part III is about a third of the book's pages, but most of it is diary entries, position tables and charts; the summary keeps its framing, turning points and results. Theory chapters get more weight because they carry the book's argument."
+  },
+  "background_sources": [],
+  "background_note": "No information from outside the book is used in the body. The 19.12.2026 instruction about Warren Buffett does not apply: Buffett is not mentioned in the book or in the summary.",
+  "advice_risk_handling": "No second-person address on investing anywhere. Every rule, practice and view (leverage, short selling, position limits, 'better to do nothing', 'Japan is the market to watch', the international currency proposal) is attributed to Soros ('לדבריו', 'הוא כותב') or to Jones. Fund results are presented as the book's figures for named dates. Opening and closing sentences state the summary describes the book and is not investment advice, and the closing adds that it does not promise returns.",
+  "conflicts_with_previous_summary": [
+    {
+      "previous": "The previous summary declared that it discusses only 'the original 1987 book, without later additions', was built mainly on Jagdish Bhagwati's 1987 review, and presented the criticism that reflexivity is overstated and not new as the reviewers' critique of the book.",
+      "book": "The copy (1994 edition) contains a new preface in which Soros himself narrows reflexivity to far-from-equilibrium conditions and calls his claims that economic theory is false and social science a false metaphor 'exaggerated claims' (lines 304-443); it also adds the Jones foreword, the chapter on the 1987 crash and a 1993 appendix.",
+      "resolution": "The summary is now written from the copy, says which parts post-date the first edition, and presents Soros's own 1994 self-correction. Reviewer criticism is no longer in the body."
+    },
+    {
+      "previous": "'בביקורתו מציין בגוואטי שמחיר מניה גבוה יכול לשפר את יכולתה של חברה לגייס מימון' (the price-to-fundamentals channel attributed to Bhagwati).",
+      "book": "Soros makes this argument himself in ch.2: stock valuations influence underlying values through issue and repurchase of shares, mergers, acquisitions, going public or private, credit rating, consumer acceptance and management credibility (lines 1955-1964).",
+      "resolution": "Attributed to Soros in paragraph 12."
+    },
+    {
+      "previous": "Currency paragraph: the exchange rate changes 'את הנטל של חוב במטבע אחר', among other channels.",
+      "book": "Ch.3 describes the exchange rate affecting fundamentals through domestic inflation, wages and import prices (lines 2802-2823); foreign-currency debt burden is not a channel he describes there.",
+      "resolution": "Dropped; paragraph 17 follows the book's channels."
+    }
+  ],
+  "confirmed_from_previous_summary": [
+    "The book combines a theory of reflexivity, a discussion of the economics of its time and a real-time investment diary covering 1985-1986.",
+    "After the Plaza meeting in September 1985 Soros added to his yen position and profited (lines 6258-6271); he notes he did not anticipate the meeting itself (lines 11845-11847).",
+    "The 'Imperial Circle' of Reagan as a concept linking policy, currency, deficits and capital flows (ch.7).",
+    "Soros sees a need for regulation without giving up the market (ch.17) and proposes new international institutions (ch.18).",
+    "The book is not a guide to getting rich (lines 1009-1015), and is dense and hard to read, which Soros himself says (lines 946-954)."
+  ],
+  "book_internal_notes": [
+    "No copyright page or ISBN in the copy; edition and year come from qa/copies.json and internal evidence (preface: 'Seven eventful years', appendix lecture 29 Sept 1993).",
+    "Ch.20 (line 14145) dates the Plaza Agreement to 'October 1985', while ch.3 (line 3236) and the diary entry of 28 Sept 1985 (lines 6258-6261) place it in September. The summary uses September.",
+    "OCR error at line 2751: 'in 1963' should read 1983 (venture capital fund profit). Not used in the summary.",
+    "Phase 1 gain of 33% is computed from the book's own NAV figures (4,379 on 16 Aug 1985, line 5746; 5,841 on 6 Dec 1985, line 7026); the book does not state the percentage for Phase 1 as such.",
+    "The preface's 'average annual gains of 35.8% in the last seven years' (lines 218-219) is rendered 'כשלושים ושישה אחוזים'; ch.15's table gives 35.4% compounded for 1969-1986 (line 11805), not used.",
+    "The REIT example: 'mortgage trusts' in the February 1970 report; the chapter calls the sector REITs founded mostly in 1969 (lines 2404-2433).",
+    "Soros's partner who shorted institutional favorites with him (line 662) is not named in the book; the summary does not name him."
+  ],
+  "glossary_candidates": [
+    {"en": "George Soros", "he": "סורוס", "note": "exists as draft scoped to other books; add this slug"},
+    {"en": "Karl Popper", "he": "פופר", "note": "exists as draft scoped to fooled-by-randomness; add this slug"},
+    {"en": "Quantum Fund", "he": "קוונטום", "note": "exists as draft scoped to market-wizards; add this slug"},
+    {"en": "Paul Tudor Jones", "he": "פול טודור ג'ונס", "note": "exists as draft scoped to market-wizards; add this slug"},
+    {"en": "Stanley Druckenmiller", "he": "דרוקנמילר", "note": "approved, scoped to the-new-market-wizards; add this slug"},
+    {"en": "Paul Volcker", "he": "פול וולקר", "note": "draft scoped to principles-life-and-work; add this slug"},
+    {"en": "Ronald Reagan", "he": "רייגן", "note": "new"},
+    {"en": "Walter Wriston", "he": "וולטר ריסטון", "note": "new"},
+    {"en": "Citicorp", "he": "סיטיקורפ", "note": "new"},
+    {"en": "Heisenberg", "he": "הייזנברג", "note": "new"},
+    {"en": "Textron / Teledyne", "he": "טקסטרון / טלדיין", "note": "new"},
+    {"en": "Saul Steinberg", "he": "סול סטיינברג", "note": "new"},
+    {"en": "Chemical Bank", "he": "כימיקל בנק", "note": "new"},
+    {"en": "Financial Corporation of America", "he": "פייננשל קורפוריישן אוף אמריקה", "note": "new"},
+    {"en": "Charles Knapp", "he": "צ'רלס נאפ", "note": "new; follows approved צ'רלס"},
+    {"en": "Continental Illinois", "he": "קונטיננטל אילינוי", "note": "new"},
+    {"en": "Ivan Boesky", "he": "איוון בוסקי", "note": "new"},
+    {"en": "Louvre Accord", "he": "הסכם הלובר", "note": "new"},
+    {"en": "Dow Jones", "he": "דאו ג'ונס", "note": "new"}
+  ],
+  "word_count_estimate": 5900
+}

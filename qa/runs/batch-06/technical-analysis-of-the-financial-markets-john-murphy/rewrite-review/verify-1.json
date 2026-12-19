@@ -1,0 +1,30 @@
+{
+  "book": "technical-analysis-of-the-financial-markets-john-murphy",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 3, "coverage": 5, "structure": 4, "language": 5, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "כל ההבדלים בין before.md לקובץ הנוכחי (פסקאות 23-99, 111-115, פרק המקורות שורות 119, 124-125) תואמים הכרעת accept/modify, וכל הכרעות ה-accept/modify הוחלו. אין שינוי בלי הכרעה.",
+    "facts_against_copy": [
+      { "decision": "facts-01/fidelity-04", "evidence": { "url": "book-copy", "location": "פרק 19, עמ' 453, שורה 18617", "excerpt": "As this book has demonstrated, technical analysis is a blend of many approaches." }, "note": "המשפט פותח את פרק 19 (Pulling It All Together), והפרק מסתיים ב-CONCLUSION על חיקוי ועל דאו (שורות 18937-18956). 'בפתיחת הפרק האחרון' נכון." },
+      { "decision": "facts-02/fidelity-03", "evidence": { "url": "book-copy", "location": "פרק 16, שורות 16747-16816", "excerpt": "20. Keep it simple; more complicated isn't always better. APPLICATION TO STOCKS" }, "note": "אחרי הרשימה באים היישום למניות ופרופיל השוק. כללים 17, 18 ו-20 (מוסכמות, מיעוט, פשטות) ו-'Never add to a losing position' ברשימה." },
+      { "decision": "fidelity-02", "evidence": { "url": "book-copy", "location": "פרק 10, שורה 10254", "excerpt": "In my own personal experience with the RSI oscillator, its greatest value lies in failure swings or divergences" } },
+      { "decision": "language-06", "evidence": { "url": "book-copy", "location": "פרק 4, שורה 4146", "excerpt": "I prefer to combine both approaches for a minimum retracement zone of 33-38%" } },
+      { "decision": "language-07", "evidence": { "url": "book-copy", "location": "פרק 4, שורה 4531", "excerpt": "completes the island reversal pattern" } },
+      { "decision": "language-09", "evidence": { "url": "book-copy", "location": "פרק 5, שורה 4983", "excerpt": "the neckline in Figure 5.1a is at 82 when broken, a downside objective would be projected to the 62 level" } },
+      { "decision": "language-10", "evidence": { "url": "book-copy", "location": "פרק 5, שורות 5578-5586", "excerpt": "there's not much more we can say about them except that we hope you don't run into too many of them" }, "note": "נאמר על תבניות החוד (spikes)." },
+      { "decision": "language-18/audio-02", "evidence": { "url": "book-copy", "location": "פרק 11, שורות 11055-11060", "excerpt": "This was the name Charles Dow gave it in a July 20, 1901 editorial ... had been used for about 15 years" } },
+      { "decision": "audio-04", "evidence": { "url": "book-copy", "location": "פרק 9, שורה 8500", "excerpt": "the 5 and 20 day averages and the 10 and 50 day averages" } },
+      { "decision": "language-20", "evidence": { "url": "book-copy", "location": "שורה 2357", "excerpt": "If the close is higher than the open, the real body is white" } },
+      { "decision": "language-05", "evidence": { "url": "book-copy", "location": "פרק 4, שורה 2882", "excerpt": "each trend is part of the next larger trend" } },
+      { "decision": "fidelity-05", "evidence": { "url": "https://www.penguinrandomhouse.com/books/350647/technical-analysis-of-the-financial-markets-by-john-j-murphy/", "excerpt": "Hardcover Jan 01, 1999, 576 pages; Ebook Jan 01, 1999; Audiobook Download Dec 29, 2020" }, "note": "נבדק גם דף Penguin India: Special Indian Edition, Oct 2020, 576 pages, עם תיאור המהדורה של 1999 (העדכון של Futures Markets). הנוסח החדש ושני הקישורים תואמים." }
+    ],
+    "meaning": "תיקוני הלשון וההקראה (language-01..25, audio-03/04/05) לא שינו טענה. language-22, 23, 25 ושינוי הסדר של structure-02 שומרים על התוכן.",
+    "front_matter": "זהה ל-before.md.",
+    "lint": "node scripts/qa-lint.mjs --json מחזיר רק את lint-01 ('ולטון' בתוך 'בולטון', המילטון בולטון), שהיה כבר ב-lint.json והוא תוצאה שגויה. אין ממצא lint חדש.",
+    "scores_basis": "accuracy 5: facts-01 ו-facts-02 תוקנו. fidelity 3: fidelity-01 (major, ה-blurb) הועבר לאסף ב-q1 ועדיין פתוח; fidelity-02..05 תוקנו. coverage 5: coverage-01 הוא style. structure 4: structure-01 (minor) נדחה ועדיין פתוח; structure-02 תוקן; structure-03 style. language 5: נשארו רק language-02 ו-language-17, שניהם style. audio 4: audio-06 (minor) נדחה ועדיין פתוח; audio-02 (major) ו-audio-03..05 תוקנו; audio-01 תוצאה שגויה של lint. שאלות q2 ו-q3 של סבב הכתיבה מחדש פתוחות ואינן ממצאים שמורידים ציון, ואין ממצא critical פתוח באף שער."
+  },
+  "summary": "כל השינויים תואמים הכרעות, כל השינויים העובדתיים אומתו מול העותק ומול דפי ההוצאה, ה-front matter לא השתנה ואין ממצא lint חדש. הציון של fidelity נשאר 3 עד שאסף יכריע ב-q1 (ה-blurb)."
+}

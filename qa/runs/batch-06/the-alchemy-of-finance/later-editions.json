@@ -1,0 +1,70 @@
+{
+  "slug": "the-alchemy-of-finance",
+  "copy_edition": "John Wiley & Sons, 1994 edition (qa/copies.json: '2nd edition, 1994', 389 pages), with a new preface by Soros and a foreword by Paul Tudor Jones II. Wiley lists the 1994 printing as ISBN 978-0-471-04313-3, 367 pages, May 1994.",
+  "later_editions": [
+    {
+      "edition": "New edition (Wiley Investment Classics; Wiley's page calls it the 2nd Edition), with a new foreword by Paul Volcker, a new preface, an expanded and revised new introduction, and an appendix",
+      "year": 2003,
+      "publisher": "John Wiley & Sons (Hoboken, NJ)",
+      "isbn": "978-0-471-44549-4 (0-471-44549-5)",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/the-alchemy-of-finance-978-0-471-44549-4"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "ויילי הוציאה מהדורה חדשה של הספר באוגוסט אלפיים ושלוש, בכריכה רכה, בארבע מאות ושש עשרה עמודים, ISBN 978-0-471-44549-4.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/the-alchemy-of-finance-978-0-471-44549-4",
+      "evidence": "Product page: '2nd edition', August 2003, 416 pages, softcover, ISBN 978-0-471-44549-4."
+    },
+    {
+      "fact_he": "רשומת הספרייה מתארת את הספר כ'מהדורה חדשה' של ויילי, הובוקן, אלפיים ושלוש: עשרים עמודי פתיחה ועוד שלוש מאות תשעים ואחד עמודים.",
+      "source_url": "https://search.icpl.org/Record/1472392",
+      "evidence": "Catalog record: 'Hoboken, N.J. : J. Wiley [2003]'; edition statement 'New edition'; 'xx, 391 pages ; 23 cm'; ISBN 9780471445494."
+    },
+    {
+      "fact_he": "לפי ההוצאה, במהדורה החדשה נוספו הקדמה חדשה מאת פול וולקר, יו\"ר הפדרל ריזרב לשעבר, הקדמת מחבר חדשה ומבוא חדש.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445495.html",
+      "evidence": "'New chapter by Soros on the secrets to his success along with a new Preface and Introduction.' and 'New Foreword by renowned economist Paul Volcker'"
+    },
+    {
+      "fact_he": "ההוצאה מתארת את המבוא של המהדורה החדשה כמורחב ומתוקן, ככזה שמפרט את דרכי ההשקעה של סורוס ומציג ניסוח חדש לתורת הרפלקסיביות.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445495.html",
+      "evidence": "'This edition's expanded and revised Introduction details Soros's innovative investment practices' and 'He also describes a new paradigm for the \"theory of reflexivity\"'"
+    },
+    {
+      "fact_he": "הקדמתו של פול טודור ג'ונס נשארה במהדורת אלפיים ושלוש, תחת הכותרת הקדמה למהדורה הראשונה, לצד ההקדמה החדשה של וולקר.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445495,descCd-tableOfContents.html",
+      "evidence": "TOC opens: 'Foreword to the New Edition by Paul A. Volcker.' 'Foreword to the First Edition by Paul Tudor Jones II.' 'New Preface.' 'New Introduction.'"
+    },
+    {
+      "fact_he": "גוף הספר לא השתנה לפי תוכן העניינים: אותם חמישה חלקים, אותם תשעה עשר פרקים מרפלקסיביות בשוק המניות ועד המפולת של שמונים ושבע, ואחריהם אפילוג. מה שנוסף בסוף הוא נספח.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445495,descCd-tableOfContents.html",
+      "evidence": "2003 TOC: Parts One-Five, chapters 1-19 ('19. The Crash of '87.'), 'Epilogue.', 'Notes.', 'Appendix.' The 1994 TOC (productCd-0471043133, descCd-tableOfContents) has the same chapters, Epilogue and Notes, but no Appendix."
+    },
+    {
+      "fact_he": "בתוכן העניינים של מהדורת אלף תשע מאות תשעים וארבע הפריט הראשון הוא 'תורת הרפלקסיביות', ובמהדורת אלפיים ושלוש מופיעים במקומו הקדמה חדשה ומבוא חדש.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471043133,descCd-tableOfContents.html",
+      "evidence": "1994 TOC begins 'The Theory of Reflexivity.' then 'Reflexivity in the Stock Market.'; no Preface/Foreword lines are listed on that page."
+    },
+    {
+      "fact_he": "לפי סקירה בעיתונות המקצועית, סורוס כותב במבוא החדש שהוא רואה חולשות בהצגה הקודמת של רעיונותיו ומבקש לנסח בקצרה את חשיבתו העדכנית.",
+      "source_url": "https://www.thinkadvisor.com/2004/02/23/lesson-from-soros-stands-the-test-of-time/",
+      "evidence": "'he sees weaknesses in his previous exposition and will try to provide a succinct statement of his current thinking'; also 'Now there is an updated edition, with a substantial new introduction.'"
+    },
+    {
+      "fact_he": "לפי אותה סקירה, במבוא החדש סורוס מציג עיקרון שהוא מכנה עקרון אי הוודאות האנושי: ההבנה שלנו לעיתים קרובות אינה עקבית ותמיד אינה שלמה.",
+      "source_url": "https://www.thinkadvisor.com/2004/02/23/lesson-from-soros-stands-the-test-of-time/",
+      "evidence": "'he proclaims a human uncertainty principle that suggests our understanding is often incoherent and always incomplete.'"
+    },
+    {
+      "fact_he": "לפי הסקירה, מטרתו המוצהרת של סורוס במבוא החדש היא להניח יסוד לפרדיגמה שחלה לא רק על שווקים פיננסיים אלא על כל התופעות החברתיות.",
+      "source_url": "https://www.thinkadvisor.com/2004/02/23/lesson-from-soros-stands-the-test-of-time/",
+      "evidence": "'lay the groundwork for a new paradigm that is applicable not only to financial markets but to all social phenomena.'"
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "מהדורה זו אינה האחרונה. במהדורה החדשה של ויילי משנת אלפיים ושלוש, לפי דף ההוצאה, נוספה הקדמה מאת פול וולקר, לשעבר יושב ראש הפדרל ריזרב, ולצידה נשמרה ההקדמה של פול טודור ג'ונס. סורוס כתב לה הקדמה חדשה ומבוא חדש, מורחב ומתוקן, שמתאר את דרכי ההשקעה שלו ומציג ניסוח חדש לתורת הרפלקסיביות. לפי תוכן העניינים, תשעה עשר הפרקים של הספר נשארו כפי שהיו, כולל היומן מן השנים אלף תשע מאות שמונים וחמש ושמונים ושש והפרק על המפולת של שמונים ושבע, ובסוף נוסף נספח.\n\nלפי סקירה שפורסמה בעיתונות המקצועית עם צאת המהדורה, סורוס כותב במבוא החדש שהוא רואה חולשות בהצגה הקודמת של רעיונותיו ומבקש לנסח בקצרה את חשיבתו העדכנית. הוא מציג שם עיקרון שהוא מכנה עקרון אי הוודאות האנושי: ההבנה שלנו לעיתים קרובות אינה עקבית, ותמיד אינה שלמה. לפי אותה סקירה, הוא מבקש להחיל את המסגרת לא רק על שווקים פיננסיים אלא על כל התופעות החברתיות. הדברים האלה אינם חלק מן העותק שעליו נשענת הסקירה, אבל הם מראים שסורוס עצמו המשיך לעדכן ולחדד את הרעיון המרכזי של הספר.",
+  "placement": "The last paragraph before the sources section. If the rewritten summary keeps a closing paragraph about keeping the original context and later editions (in the current text it opens 'בסיום, כדאי לשמור על ההקשר של שנת'), put it right after that paragraph and adjust that paragraph so it does not say later material is excluded without saying what it is.",
+  "sources_md": "- [Wiley: The Alchemy of Finance, 2nd edition, 2003, ISBN 978-0-471-44549-4: description of the new edition](https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445495.html)\n- [Wiley: table of contents of the 2003 edition](https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445495,descCd-tableOfContents.html)\n- [Wiley: table of contents of the 1994 edition, ISBN 978-0-471-04313-3](https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471043133,descCd-tableOfContents.html)\n- [Library catalog record: Wiley, Hoboken, 2003, 'New edition', xx + 391 pages](https://search.icpl.org/Record/1472392)\n- [HedgeWorld review of the 2003 edition, via ThinkAdvisor (2004)](https://www.thinkadvisor.com/2004/02/23/lesson-from-soros-stands-the-test-of-time/)",
+  "notes": "1) Only one later edition was found: Wiley 2003 (ISBN 978-0-471-44549-4), sold as Wiley Investment Classics. Wiley's gov.wiley.com page shows 'June 2015' for the same ISBN; this looks like a reprint/listing date, not a new edition (same ISBN, same 416 pages, same TOC). No edition after 2003 was found on publisher or catalog pages. 2) Contradiction to flag: Wiley's description speaks of a 'new chapter by Soros on the secrets to his success', but both the Wiley TOC and the library contents note show the same 19 chapters as 1994, plus New Preface, New Introduction and an Appendix. The 'new chapter' is most likely the new introduction itself; the proposed text therefore does not mention a new chapter. 3) What the Appendix contains could not be verified from any allowed source; the proposed text says only that one was added. 4) The 1994 Wiley TOC page starts with 'The Theory of Reflexivity' (probably the 1994 introduction) and lists no preface/foreword; the editor should check against the copy what the 1994 introduction is called, and whether the 2003 'New Introduction' replaces it. 5) The ThinkAdvisor piece is a HedgeWorld book review (trade press, no byline or date on the page; URL dated 2004-02-23). It is less authoritative than the publisher; if the editor prefers publisher-only sources, drop the second proposed paragraph and keep the first. 6) The Volcker foreword: Wiley confirms it exists but its content was not found in any allowed source; nothing about its content is proposed. 7) Out of scope but related: Soros later published 'Fallibility, reflexivity, and the human uncertainty principle' (Journal of Economic Methodology, 2013/2014); it is a separate article, not an edition of this book, and was not used. 8) The current published summary (before.md) is built on reviews of the 1987 original and says later material is excluded; once rewritten from the 1994 copy, the 1994 preface and Tudor Jones foreword become part of the copy, and only the 2003 material above is 'later'."
+}

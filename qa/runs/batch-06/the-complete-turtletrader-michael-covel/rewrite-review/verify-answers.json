@@ -1,0 +1,27 @@
+{
+  "book": "the-complete-turtletrader-michael-covel",
+  "round": "answers-2",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "since_previous_check": "לעומת הבדיקה הקודמת (/tmp/tt-va1.json) השתנה בגוף רק המשפט בפסקת הפרק השנים עשר: 'קרן גידור שהקים שנים אחר כך הפסידה ונסגרה' הוחלף ב'קרן גידור שהקים אחרי הפסקה של חמש עשרה שנה ממסחר הפסידה ונסגרה'. לשינוי יש הכרעה, round answers-2, והוא התיקון שהוצע ב-answers-verify-01. ה-front matter זהה לבדיקה הקודמת. ב-decisions.json הוסר answer_option, והתשובה ל-q3 היא ההמלצה (האפשרות השנייה), כמו שהוחל.",
+    "decisions_applied": "כל השינויים בגוף מכוסים בהכרעות answers ו-answers-2, ותואמים להמלצה של q3 שאסף קיבל: הקרן הפסידה ונסגרה, בלי הסכום, השותף, המעילה וקביעת הרגולטור. ההקצאות, המזכר, סאנדס והמשפט המיוחס לאתר המחבר נשארו. פרק המקורות לא מזכיר את הודעת ה-CFTC. q2: בגוף אין 'ריצרד' בלי גרש.",
+    "front_matter": "שני שינויים, ושניהם תואמים תשובות: author_he 'מייקל קובל' (q2), ו-blurb חדש (q1 לפי update_19_12).",
+    "blurb_risk": "שני משפטים, תואמים לגוף, בלי ציווי ובלי ייעוץ השקעות. אומת בעותק, שורה 198: 'during 1983 and 1984 for two trading \"classes\"'; שורות 2094-2095: 'only one week of training the second year'.",
+    "copy_spot_checks": [
+      { "finding": "q3", "url": "book-copy", "location": "עמ' 170, שורות 7055-7057", "quote": "The fund traded for a short period, accrued significant losses, and was shut down." },
+      { "finding": "answers-verify-01", "url": "book-copy", "location": "עמ' 169, שורות 7031-7032, 7036-7037", "quote": "Faith launched his first trading effort since leaving Dennis in 1988 ... Faith had taken a fifteen-year break from the trading business" }
+    ],
+    "later_editions": "בסבב הזה לא נוסף מידע ממהדורות מאוחרות.",
+    "glossary": "במילון: Michael Covel → קובל, Curtis Faith → פיית. הגוף תואם.",
+    "lint": "node scripts/qa-lint.mjs --json מחזיר [] וקוד יציאה 0. ה-blurb לא מוקרא, לפי qa/tts-rules.md.",
+    "quotes": "לא נוספו ציטוטים."
+  },
+  "open_items_still_scoring": [
+    "coverage-01, structure-01, language-08: נדחו, minor.",
+    "הערה מסבב 1 שלא חוסמת: גרסאות מקור השם צמודות ל'עדויות שקיבל אחרי צאת הספר' (fidelity, minor)."
+  ],
+  "summary": "התיקון של answers-2 הוחל כמו שהוצע, ומלבדו לא השתנה דבר. הנוסח החדש תואם את העותק (הפסקה של חמש עשרה שנה). כל השינויים תואמים את תשובות אסף, ה-lint נקי וה-blurb תקין. כל השערים עוברים."
+}

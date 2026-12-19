@@ -1,0 +1,56 @@
+{
+  "book": "how-to-make-money-in-stocks-william-oneil",
+  "round": 1,
+  "phase": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 3, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "החלה מחדש של כל ה-change וה-changes שב-decisions.json של העורך על before.md נותנת קובץ זהה בדיוק לקובץ הנוכחי: כל 32 קטעי ה-diff מוסברים בהכרעה, כל old הופיע פעם אחת בדיוק, וכל הכרעות accept/modify הוחלו. fidelity-01 הועבר לאסף (q1) ולא הוחל, כנדרש. חמש הדחיות (coverage-01, structure-01, structure-03, language-15, language-26) לא שינו דבר.",
+    "copy_checks": [
+      { "finding": "facts-01", "evidence": { "url": "book-copy", "location": "שורה 1315", "excerpt": "Northern Pacific was chartered as the first transcontinental railroad." }, "ok": true },
+      { "finding": "facts-02", "evidence": { "url": "book-copy", "location": "שורה 1377", "excerpt": "I have found that a number of them are also “bottom buyers.”" }, "ok": true },
+      { "finding": "facts-03, fidelity-02", "evidence": { "url": "book-copy", "location": "שורה 2751", "excerpt": "Stocks that show a 20% profit in less than eight weeks should be held through the eight weeks" }, "ok": true, "note": "גם 'In many cases ... one to four weeks are the most powerful stocks of all' מתאים לנוסח החדש." },
+      { "finding": "facts-04", "evidence": { "url": "book-copy", "location": "שורה 2797", "excerpt": "normally between a few weeks and three months" }, "ok": true },
+      { "finding": "fidelity-03", "evidence": { "url": "book-copy", "location": "שורות 4146, 4154", "excerpt": "When you see activity that impresses you, always refer to a weekly chart" }, "ok": true },
+      { "finding": "fidelity-04", "evidence": { "url": "book-copy", "location": "שורות 888, 914", "excerpt": "my mind was slow to change when the stock suddenly altered its behavior" }, "ok": true, "note": "ההסבר ניתן על יוסטון אויל בלבד." },
+      { "finding": "fidelity-05", "evidence": { "url": "book-copy", "location": "שורה 166", "excerpt": "It now analyzes more than 1,000 of the biggest winning companies" }, "ok": true },
+      { "finding": "language-03", "evidence": { "url": "book-copy", "location": "שורה 122", "excerpt": "just the same today as they were 50 years ago or 100 years ago" }, "ok": true },
+      { "finding": "language-07", "evidence": { "url": "book-copy", "location": "שורה 656", "excerpt": "varies from around the 12% to 15% range to upwards of 33%" }, "ok": true },
+      { "finding": "language-08", "evidence": { "url": "book-copy", "location": "שורה 686", "excerpt": "The handle should also be above the stock’s 10-week moving average price line." }, "ok": true },
+      { "finding": "language-10", "evidence": { "url": "book-copy", "location": "שורה 688", "excerpt": "handles that consistently wedge up (drift upward along their price lows" }, "ok": true },
+      { "finding": "language-14", "evidence": { "url": "book-copy", "location": "שורה 1187", "excerpt": "We show them in many of our institutional products" }, "ok": true },
+      { "finding": "language-17", "evidence": { "url": "book-copy", "location": "שורה 1255", "excerpt": "watched in disbelief as the stock declined to a P/E ratio of 2" }, "ok": true },
+      { "finding": "language-18", "evidence": { "url": "book-copy", "location": "שורה 1381", "excerpt": "What seems too high in price and risky to the majority usually goes higher eventually" }, "ok": true },
+      { "finding": "language-22", "evidence": { "url": "book-copy", "location": "שורה 1769", "excerpt": "interpret daily price and volume charts of the key general market averages" }, "ok": true },
+      { "finding": "language-25", "evidence": { "url": "book-copy", "location": "שורה 2339", "excerpt": "“I would hope,” he replied, “to be out long before they ever reach 10%.”" }, "ok": true },
+      { "finding": "language-28", "evidence": { "url": "book-copy", "location": "שורה 2779", "excerpt": "by putting your eggs in a few baskets that you know well" }, "ok": true },
+      { "finding": "language-29", "evidence": { "url": "book-copy", "location": "שורה 3089", "excerpt": "Knute Rockne, the famous winning Notre Dame football coach" }, "ok": true },
+      { "finding": "language-30", "evidence": { "url": "book-copy", "location": "שורה 3181", "excerpt": "Dome offers an extremely valuable lesson on why most stocks sooner or later have to be sold." }, "ok": true },
+      { "finding": "language-31", "evidence": { "url": "book-copy", "location": "שורה 4696", "excerpt": "positive selections have outperformed avoids more than 307 to 1" }, "ok": true },
+      { "finding": "orchestrator-oneil-time-anchor", "evidence": { "url": "book-copy", "location": "שורות 2257, 3319", "excerpt": "We are not investment advisors. ... Why does IBD divide securities into 197 industry groups" }, "ok": true, "note": "שני העוגנים (פסקאות 47 ו-79 בגוף) מוסיפים רק מסגור זמן ואינם משנים טענה." }
+    ],
+    "smu_source": {
+      "url": "https://www.smu.edu/News/Featured/SMU-remembers-William-J-ONeil",
+      "fetched": true,
+      "says": "passed away on May 28, 2023, at the age of 90",
+      "claims_ok": true,
+      "in_sources_list": "המקור נוסף לרשימה בתוך div.sources. המשפט על הפטירה נמצא רק בפרק המקורות, שאינו מוקרא, ולכן הספרות בו (28, 2023, 2009) אינן מפרות את כללי ההקראה. המשפט 'ולא נעשה בו שימוש במקורות משניים' צומצם לגוף, ועקבי עם המקור המשני היחיד שנוסף לפרק המקורות.",
+      "book_date": "2009 תואם את דף הזכויות בעותק (שורה 18: Copyright © 2009, 2002)."
+    },
+    "meaning_preserved": "תיקוני הלשון וההקראה (language-01 עד 32 שהוחלו, audio-01 עד 03) לא שינו טענה. כמה מהם (language-03, 07, 10, 17, 18, 22, 30, 31) אף קירבו את הנוסח לעותק. structure-02 פיצל פסקה בלי לשנות מילה.",
+    "style_notes": [
+      "פסקה 47 בגוף: 'החברה שלו, כשנכתב הספר, אינה יועצת השקעות' משלב עוגן עבר עם הווה. זה תקין בדיבור עקיף (הוא מדגיש ש...), אבל מעט מסורבל. הערת סגנון בלבד, לא בעיה חדשה.",
+      "language-07: 'בין טווח של שנים עשר עד חמישה עשר אחוזים לבין שליש' נכון לעותק אבל מסורבל מעט באוזן. הערת סגנון בלבד."
+    ],
+    "front_matter": "לא השתנה (20 השורות הראשונות זהות, ה-diff מתחיל בשורה 21).",
+    "lint": "node scripts/qa-lint.mjs --json החזיר [], כמו lint.json. אין ממצא חדש."
+  },
+  "remaining_open": [
+    "fidelity-01 / q1 (major, הועבר לאסף): ה-blurb עדיין מתאר את הנוסח הקודם (ביקורות AAII ו-Investing by the Books, שלוש הבחנות ביקורתיות שאינן בגוף, 'הסקירות מתייחסות גם למהדורות מאוחרות'), והוא ארוך מהכלל. ה-note 'צמיחה ומומנטום' סותר את דחיית הכינוי מומנטום בספר. מוריד fidelity ל-3.",
+    "q2 (subtitle למהדורה הרביעית), q3 (משקל העמדות הפוליטיות) ו-q4 (כתיב 'קאן סלים', 'ג'רלד לוֹבּ' ו'אינבסטורס ביזנס דיילי' במילון) פתוחות אצל אסף, בלי ממצא critical. q4 מוריד את language.",
+    "ממצאי minor ו-style שנדחו: structure-01 ו-structure-03 מורידים את structure. coverage-01 מנומק כ'לא חובה' ולא מוריד."
+  ],
+  "summary": "כל 32 השינויים תואמים בדיוק להכרעות העורך, כל תיקון עובדתי אומת מול העותק, ועוגני הזמן והמשפט על הפטירה ב-28.5.2023 אומתו מול דף SMU, שנוסף לפרק המקורות. ה-lint נקי וה-front matter לא השתנה. fidelity נשאר 3 בגלל ה-blurb הפתוח ב-q1."
+}

@@ -1,0 +1,8 @@
+{
+  "slug": "market-wizards-jack-schwager",
+  "round": "answers",
+  "source": "asaf q4 batch-06",
+  "reason": "אסף אישר בשאלה q4 (qa/runs/batch-06/how-to-make-money-in-stocks-william-oneil/decisions.json) את אפשרות א: \"את CAN SLIM לכתוב 'קאן סלים' בשני הספרים\". תשובתו: \"מקבל את הכל\".",
+  "before": "את מאפייני המנצחות הוא מסכם בראשי התיבות באנגלית קאנסלים.",
+  "after": "את מאפייני המנצחות הוא מסכם בראשי התיבות באנגלית קאן סלים."
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "the-complete-turtletrader-michael-covel",
+  "copy_edition": "HarperCollins (Collins Business / HarperBusiness), 2007, hardcover, subtitle 'The Legend, the Lessons, the Results', ISBN 9780061241703 (qa/copies.json: edition 2007, 269 pages)",
+  "later_editions": [
+    {
+      "edition": "Paperback, new subtitle 'How 23 Novice Investors Became Overnight Millionaires'; the jacket announces new interviews and an afterword by the author",
+      "year": 2009,
+      "publisher": "Collins Business / HarperCollins",
+      "isbn": "9780061241710",
+      "source_url": "https://en.wikipedia.org/wiki/The_Complete_TurtleTrader"
+    },
+    {
+      "edition": "Ebook of the 2009 paperback text, 288 pages, same new subtitle",
+      "year": 2009,
+      "publisher": "Harper Business (HarperCollins)",
+      "isbn": "",
+      "source_url": "https://books.apple.com/si/book/the-complete-turtletrader/id360607755"
+    },
+    {
+      "edition": "Unabridged audiobook, narrated by Joel Richards, 10 h 8 min; the author's site says it includes a special interview with original Turtle Jerry Parker",
+      "year": 2016,
+      "publisher": "(P)2016 Michael Covel; text (c)2007 HarperBusiness",
+      "isbn": "",
+      "source_url": "https://www.audible.com/pd/The-Complete-TurtleTrader-Audiobook/B01L7IX8XY"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "יש שתי מהדורות באנגלית בלבד: כריכה קשה מאוקטובר 2007 וכריכה רכה מפברואר 2009 עם כותרת משנה חדשה. אין מהדורה מעודכנת מאוחרת יותר באנגלית.",
+      "source_url": "https://en.wikipedia.org/wiki/The_Complete_TurtleTrader",
+      "evidence": "Editions: 2007 hardcover, Collins Business, October 9, 2007, ISBN 9780061241703; 2009 paperback 'How 23 Novice Investors Became Overnight Millionaires', February 24, 2009, ISBN 9780061241710. No later edition listed."
+    },
+    {
+      "fact_he": "רשימת המהדורות הרשמית באתר המחבר מונה באנגלית רק את 2007 ואת 2009; שאר המהדורות הן תרגומים, האחרונים ביפנית ובקוריאנית משנת 2019. אף מהדורה אינה מתוארת כמעודכנת.",
+      "source_url": "https://www.trendfollowing.com/books",
+      "evidence": "English: 2007 HarperBusiness/Collins Business 'The Legend, the Lessons, the Results'; 2009 'How 23 Novice Investors Became Overnight Millionaires'. Translations incl. Japanese FPO 2019, Korean 2019."
+    },
+    {
+      "fact_he": "עטיפת הכריכה הרכה, המתפרסמת באתר המחבר, מכריזה על ראיונות חדשים ועל אחרית דבר של המחבר.",
+      "source_url": "https://www.TrendFollowing.com/pdfs/michael_covel_turtletrader_english_paper.pdf",
+      "evidence": "Paperback jacket, ISBN 978-0-06-124171-0, front cover: OCR-garbled line reconstructed as 'WITH New Interviews and Afterword from the author'; confirmed in two separate fetches that the cover mentions new interviews and an afterword."
+    },
+    {
+      "fact_he": "המחבר כותב באתרו שאחרית דבר נדרשה למהדורת הכריכה הרכה.",
+      "source_url": "https://www.turtletrader.com/myths",
+      "evidence": "\"it was clear that an Afterword was needed for the paperback version\" (article by Michael Covel)"
+    },
+    {
+      "fact_he": "לפי פרק הפודקאסט של המחבר, אחרית הדבר הושמטה מן המהדורה הראשונה ונוספה במהדורת הכריכה הרכה; היא עוסקת בכך שחלק מן הצבים הצליחו מאוד ואחרים פחות.",
+      "source_url": "https://www.everand.com/podcast/417771429/Ep-135-The-Complete-TurtleTrader-Audiobook-Afterword-with-Michael-Covel-on-Trend-Following-Radio-Michael-Covel-just-released-the-first-chapter-and",
+      "evidence": "Episode description of Trend Following Radio Ep. 135 (July 2, 2013): the afterword was left out of the first edition and added in the paperback release."
+    },
+    {
+      "fact_he": "באתרו מספר קובל על ראיונות משנת 2008, אחרי צאת הספר: ראיון עם לוסי וויאט מטינן ב-12 באפריל 2008, ועדות של טים ארנולד באביב 2008.",
+      "source_url": "https://www.turtletrader.com/myths",
+      "evidence": "\"in-person interview on April 12, 2008\" (Lucy Wyatt Mattinen); Tim Arnold \"spoke up\" in \"the spring of 2008\"."
+    },
+    {
+      "fact_he": "לפי אתר המחבר, מייק שאנון סתר את האגדה שהשם נולד מחוות צבים בסינגפור ואמר שבשנה הראשונה נקראה הקבוצה 'התלמידים'; וויאט מטינן קשרה את השם לחיבתו של דניס ללהקת הפופ The Turtles משנות השישים.",
+      "source_url": "https://www.turtletrader.com/myths",
+      "evidence": "\"contradicted the legend that Dennis named his students after seeing a turtle-breeding farm in Singapore\"; Shannon: \"Our original name, in the first year of our existence, was the Disciples.\""
+    },
+    {
+      "fact_he": "באותה רשימה קובל חולק על טענתו של קרטיס פיית' שהיה הצב המצליח ביותר, ומציין שתוצאת השנה הראשונה של ליז שוואל, 1984, חסרה ברקורד שהיא מציגה היום.",
+      "source_url": "https://www.turtletrader.com/myths",
+      "evidence": "\"Faith had long positioned himself as the most successful TurtleTrader.\" ... \"The evidence said otherwise.\"; Cheval's \"first-year 1984 TurtleTrader performance of -20.98% is missing\""
+    },
+    {
+      "fact_he": "ספר השמע הלא מקוצר יצא ב-2016, ולפי אתר המחבר כולל ראיון מיוחד עם הצב המקורי ג'רי פרקר.",
+      "source_url": "https://www.turtletrader.com/2017/10/24/michael-covel-turtletrader-audiobook/",
+      "evidence": "the audiobook \"includes a special interview with original Turtle Jerry Parker\"; Audible: release 08-31-16, (c)2007 HarperBusiness (P)2016 Michael Covel."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "במהדורת הכריכה הרכה משנת אלפיים ותשע, לפי עטיפת הספר שמתפרסמת באתר המחבר, נוספו ראיונות חדשים ואחרית דבר של קובל, וכותרת המשנה הוחלפה בכותרת שיווקית יותר. הסקירה הזאת מבוססת על המהדורה הראשונה משנת אלפיים ושבע, ולכן התוספות האלה אינן חלק ממנה. בפודקאסט שלו מסביר קובל שאחרית הדבר נשארה מחוץ למהדורה הראשונה ונוספה רק בכריכה הרכה.\n\nבאתר שלו, ברשימה שבה הוא כותב שנדרשה אחרית דבר למהדורה הזאת, מספר קובל על ראיונות שקיים בשנת אלפיים ושמונה, אחרי צאת הספר. לפי הרשימה, אחד המשתתפים המקוריים סתר את האגדה על חוות הצבים בסינגפור ואמר שבשנה הראשונה נקראה הקבוצה בשם התלמידים. משתתפת מקורית אחרת קשרה את השם לחיבתו של ריצ'רד דניס ללהקת פופ משנות השישים בשם דה טרטלס. כלומר, גם הסיפור על מקור השם, שהסקירה מביאה קודם, אינו מוסכם על כל המעורבים.\n\nבאותה רשימה קובל גם חולק על טענתו של קרטיס פיית', מחבר הספר דרכו של הצב, שהיה המצליח שבצבים. אלה עמדות של המחבר ושל מרואייניו, בתוך מחלוקת אישית בין שני כותבים, ולא ממצאים שנבדקו באופן עצמאי.",
+  "placement": "The first two paragraphs: as the last paragraph before the sources section, or right after the paragraph that discusses the editions and structure (opens 'לפי הביקורת העצמאית, הספר מתחיל בניסוי ובסיפורו של דניס'). The name-origin sentence can alternatively be folded into the paragraph that opens 'השם של הקבוצה קשור בסיפור עם ביקור של דניס בסינגפור' (in the rewritten summary: wherever the Singapore turtle-farm story is told). The Faith paragraph is optional; keep it only if the rewritten summary mentions Faith or the dispute.",
+  "sources_md": "- [Michael Covel official site, paperback jacket (2009, ISBN 9780061241710): new interviews and afterword](https://www.TrendFollowing.com/pdfs/michael_covel_turtletrader_english_paper.pdf)\n- [Michael Covel, TurtleTrader.com: the story behind the story, afterword for the paperback, 2008 interviews](https://www.turtletrader.com/myths)\n- [Trend Following Radio Ep. 135, July 2 2013: the afterword was added in the paperback](https://www.everand.com/podcast/417771429/Ep-135-The-Complete-TurtleTrader-Audiobook-Afterword-with-Michael-Covel-on-Trend-Following-Radio-Michael-Covel-just-released-the-first-chapter-and)\n- [Michael Covel official books page: editions and translations](https://www.trendfollowing.com/books)\n- [Wikipedia: The Complete TurtleTrader, editions 2007 and 2009](https://en.wikipedia.org/wiki/The_Complete_TurtleTrader)\n- [TurtleTrader.com: audiobook with Jerry Parker interview](https://www.turtletrader.com/2017/10/24/michael-covel-turtletrader-audiobook/)",
+  "notes": "1) No later English edition after the 2009 paperback; nothing is described anywhere as revised or updated. Later items are translations (latest 2019) and a 2016 audiobook. 2) The jacket PDF is OCR-garbled: 'New Interviews and Afterword' is a reconstruction, consistent across two fetches and with the author's own statement and the podcast. 3) The turtletrader.com/myths article is by Covel and says an afterword was needed for the paperback, but it never says it IS the afterword text, and it was updated in Nov 2026. So the name-origin accounts and the Faith dispute are attributed to the author's site, not to the afterword. 4) The Everand page is a host for the author's own podcast description; used only for the fact that the afterword was added in the paperback. 5) Paperback date: Wikipedia Feb 24 2009, Waterstones (UK) 15/03/2009, Apple ebook 13 Oct 2009. 6) The Faith material is one side of a personal dispute (Covel calls Faith a self-promoter; Faith called Covel an idiot); do not present Covel's performance claims (Parker 'most successful', Svoboda 'best returns since 1988', Cheval's missing 1984 year) as verified fact. I left the performance claims out of proposed_he on purpose. 7) Relevant to batch-06 sibling way-of-the-turtle-curtis-faith. 8) A Bloomberg (James Pressley) blurb appears on the paperback back cover; not used. 9) Open Library lists two undated HarperCollins ISBNs (9780062657442, 9780062657459) that I could not open; probably later format reissues (likely audio or ebook), not verified."
+}

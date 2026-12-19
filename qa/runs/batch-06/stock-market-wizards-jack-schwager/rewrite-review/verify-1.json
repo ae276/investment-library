@@ -1,0 +1,48 @@
+{
+  "book": "stock-market-wizards-jack-schwager",
+  "round": 1,
+  "phase": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 5, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "כל 28 השינויים בגוף, בהערת ההיקף ובמקורות תואמים הכרעה ב-decisions.json של העורך. כל הכרעות accept/modify הוחלו בנוסח המדויק שב-change.new.",
+    "copy_checks": [
+      { "finding": "facts-01", "evidence": { "url": "book-copy", "location": "שורה 2251, עמ' 103", "excerpt": "$100,000 apiece in accounts I had for my mother, father, and aunt" }, "ok": true },
+      { "finding": "facts-02", "evidence": { "url": "book-copy", "location": "שורות 2318-2320, עמ' 105", "excerpt": "Stock Exchange stocks whose last trade was an uptick minus the" }, "ok": true },
+      { "finding": "facts-03", "evidence": { "url": "book-copy", "location": "שורות 3182-3205, עמ' 148-149", "excerpt": "What happened after you went short? ... I didn't actually go short. I sold out-of-the-money call options." }, "ok": true, "note": "את שוואב מכר בחסר; על אמזון מכר אופציות רכש. שתיהן עלו." },
+      { "finding": "facts-04", "evidence": { "url": "book-copy", "location": "שורות 3223-3224, עמ' 150", "excerpt": "Was this your worst emotional experience in the market? Absolutely." }, "ok": true },
+      { "finding": "facts-05", "evidence": { "url": "book-copy", "location": "שורות 1138-1140, עמ' 46", "excerpt": "Although I could have borrowed the money to cover my margin call, I thought doing so would be unwise." }, "ok": true },
+      { "finding": "facts-06", "evidence": { "url": "book-copy", "location": "שורות 2597-2618, עמ' 111", "excerpt": "Four out of five of your big losing trades were done on an expiration Friday. ... Oh, I knew that" }, "ok": true },
+      { "finding": "facts-07", "evidence": { "url": "book-copy", "location": "שורות 4194-4203, עמ' 201", "excerpt": "Split equally! I think I used the headache I was getting from the funds as the excuse" }, "ok": true },
+      { "finding": "fidelity-01", "evidence": { "url": "book-copy", "location": "שורות 1875-1876", "excerpt": "Looking back, it seemed that he tried to hide these losses by marking up the prices on privately held stock" }, "ok": true },
+      { "finding": "fidelity-04", "evidence": { "url": "book-copy", "location": "עמ' 109, The Universal Trait", "excerpt": "One trait that was shared by all the traders is discipline." }, "ok": true },
+      { "finding": "fidelity-08", "evidence": { "url": "book-copy", "location": "שורה 1227", "excerpt": "4. There must be either insider buying or a company repurchase" }, "ok": true },
+      { "finding": "fidelity-09", "evidence": { "url": "book-copy", "location": "שורה 5897", "excerpt": "I'm not a lone wolf." }, "ok": true },
+      { "finding": "language-25", "evidence": { "url": "book-copy", "location": "שורה 6736, לקח 65", "excerpt": "the same traits that lead to success in trading are also instrumental to success in any field" }, "ok": true }
+    ],
+    "later_editions_paragraph": {
+      "sources_fetched": [
+        { "url": "https://eld.bl.uk/catalog/018680310", "result": "[Revised edition], HarperCollins e-books, ניו יורק, 2009, 352 עמ', ISBN 9780061857188, related ISBN 9780066620596. בשדה Contents שלושה עשר שמות (וולטון עד ארי קייב), בלי Lauer ובלי Guazzoni. אין הסבר להשמטה." },
+        { "url": "https://openlibrary.org/works/OL1900674W", "result": "רשומה: April 15, 2003, Collins, Paperback, 'Rev Upd edition'; וגם 2003, HarperBusiness, '1st HarperBusiness paperback ed.'" },
+        { "url": "https://openroadmedia.com/ebook/stock-market-wizards/9780061857188", "result": "HarperCollins, 13.10.2009, מתואר כ-'updated volume', בלי תוכן עניינים ובלי פירוט השינויים." }
+      ],
+      "copy_check": "בעותק (מהדורה ראשונה, FIRST EDITION, שורה 38) שני הראיונות קיימים: Michael Lauer (שורה 66 בתוכן העניינים) ו-Claudio Guazzoni (שורה 97). שניהם מסוכמים בגוף (לאואר בפסקאות 33-39, גואצוני בפסקאות 97-99).",
+      "claims_ok": true,
+      "sources_in_list": "שלושת המקורות נוספו לפרק המקורות, ומשפט נוסף להערת ההיקף.",
+      "no_link_to_legal_proceedings": "אין קשר. הפסקה החדשה (שורה 21) אינה מזכירה הליכים, כתוב בה במפורש שהקטלוג אינו מסביר את ההשמטה, והיא רחוקה מפסקת הרקע על ההליכים (שורה 41) ומוצבת אחרי הפתיחה. גם השמטת גואצוני, שאין לו קשר להליכים, מוצגת באותו משפט. בהערת ההיקף המשפט על המהדורה בא אחרי המשפט על ההליכים, אבל הוא משפט נפרד שאומר במפורש שהסיבה לא ידועה; אין שם טענה סיבתית. המשפט ב-proposed_he שהזכיר את ההליכים הושמט."
+    },
+    "meaning_preserved": "תיקוני הלשון וההקראה (language-01, 02, 08, 09, 13, 16, 17, 19, 20, 22, 24, 25; audio-02, 03, 04) לא שינו טענה. language-16 ו-language-24 השמיטו ייחוס כפול, והייחוס לשוואגר עדיין ברור מהמשפט הקודם.",
+    "front_matter": "לא השתנה (ה-diff מתחיל בשורה 20 של הגוף).",
+    "lint": "node scripts/qa-lint.mjs --json החזיר [], כמו lint.json. אין ממצא חדש."
+  },
+  "remaining_open": [
+    "q1: ה-blurb עדיין מתאר את הנוסח הקודם ('סקירה ביקורתית', 'סינון המנצחים'). מוריד fidelity.",
+    "q3: קישור Lexology בפרק המקורות לא אומת. מוריד accuracy.",
+    "q5 / audio-01: הגיית 'קייב' (עלול להיקרא כשם העיר). מוריד audio.",
+    "q2, q4: פתוחות אצל אסף, בלי ממצא critical.",
+    "ממצאי minor שנדחו: structure-01, structure-02, language-04 עד 07, 12, 14. מורידים structure ו-language."
+  ],
+  "summary": "כל השינויים תואמים הכרעות, כל תיקון עובדתי אומת מול העותק, הפסקה על מהדורת 2003 אומתה מול קטלוג הספרייה הבריטית, Open Library ודף ההוצאה, ואין בה קשר להליכים נגד לאואר. ה-lint נקי וה-front matter לא השתנה. הציונים מושפעים מהשאלות הפתוחות q1, q3 ו-q5 ומממצאי minor שנדחו."
+}

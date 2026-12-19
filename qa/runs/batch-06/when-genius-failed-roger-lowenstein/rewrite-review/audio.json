@@ -1,0 +1,69 @@
+{
+  "book": "when-genius-failed-roger-lowenstein",
+  "reviewer": "audio",
+  "run": "batch-06",
+  "round": "rewrite-review",
+  "scores": { "audio": 4 },
+  "gates": { "audio": "pass" },
+  "summary": "ממצא lint אחד (קינס בפסקה 7), והוא שגוי: זה השם הוקינס. נוספו ארבעה ממצאים: זוג חברות הנפט רויאל דאץ' ושל טרנספורט נשמע כמו 'ושל' רגיל (major, כלל 11, לא מכשיל את השער), תאריך 'בשני בספטמבר' שנשמע כיום שני, כותרת פרק שהיא פנייה ('יקרים המשקיעים') בלי סימון, ו'זנב שמן' בלי ניקוד. אין ספרות, סימנים, אותיות לטיניות (פרט לשם הספר בפתיחה), משפטים ארוכים או פסקאות ארוכות. הציטוטים מסומנים 'בלשונו'. הפנייה למאזין אינה קיימת, ולכן אין אי-אחידות.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 9,
+      "lint_false_positive": true,
+      "location": { "paragraph": 7, "quote": "גרגורי הוקינס" },
+      "problem": "ה-lint סימן 'קינס' במקום 'קיינס', אבל המחרוזת היא חלק מהשם הוקינס (Gregory Hawkins). אין בעיה."
+    },
+    {
+      "id": "audio-02",
+      "dimension": "audio",
+      "severity": "major",
+      "rule": 11,
+      "location": { "paragraph": 27, "quote": "היה רויאל דאץ' ההולנדית ושל טרנספורט הבריטית" },
+      "problem": "שם החברה הבריטית (שֶׁל, Shell) זהה למילת היחס 'של'. באוזן 'ושל טרנספורט' נשמע כמו 'ושל' רגילה, והמאזין לא מבין שמדובר בשתי חברות. הספר מדבר על שני צדדים של זוג אחד (Royal Dutch/Shell).",
+      "evidence": { "url": "book-copy", "excerpt": "Royal Dutch/Shell" },
+      "proposal": {
+        "old": "היה רויאל דאץ' ההולנדית ושל טרנספורט הבריטית",
+        "new": "היה הצמד רויאל דאץ' ההולנדית וחברת שֶׁל טרנספורט הבריטית"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "audio-03",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 11,
+      "location": { "paragraph": 39, "quote": "בשני בספטמבר" },
+      "problem": "המכתב נשלח ב-2 בספטמבר 1998 (בעותק: 'September 2'). 'בשני בספטמבר' נשמע כמו 'ביום שני בספטמבר', ובטקסט יש בהמשך ימי שני אמיתיים (העשרים ואחד והעשרים ושמונה בספטמבר).",
+      "evidence": { "url": "book-copy", "excerpt": "Long-Term faxed the confidential letter on September 2" },
+      "proposal": { "old": "בשני בספטמבר", "new": "בתאריך השני בספטמבר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "audio-04",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 14,
+      "location": { "paragraph": 19, "quote": "הפרק הרביעי, יקרים המשקיעים, נפתח בתוצאות" },
+      "problem": "כותרת הפרק (Dear Investors) היא פנייה, ובלי סימון באוזן היא נשמעת כפנייה של הקריין למאזינים באמצע הסיכום. כותרות הפרקים האחרות (למשל 'הנפילה', 'פרס נובל') אינן סובלות מכך, ולכן מספיק לסמן כאן.",
+      "evidence": { "url": "book-copy", "excerpt": "DEAR INVESTORS" },
+      "proposal": {
+        "old": "הפרק הרביעי, יקרים המשקיעים, נפתח בתוצאות",
+        "new": "הפרק הרביעי, שכותרתו יקרים המשקיעים, כמו במכתב למשקיעים, נפתח בתוצאות"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "audio-05",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 11,
+      "location": { "paragraph": 21, "quote": "לחיים תמיד יש זנב שמן" },
+      "problem": "'זנב שמן' בלי ניקוד: מנוע עלול לקרוא שֶׁמֶן (נוזל) במקום שָׁמֵן (עבה). הצורה הרבים 'זנבות שמנים' אינה בעייתית.",
+      "proposal": { "old": "זנב שמן", "new": "זנב שָׁמֵן" },
+      "confidence": 0.6
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "book": "stock-market-wizards-jack-schwager",
+  "round": "answers",
+  "phase": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "git diff HEAD מראה ארבעה שינויים: ה-blurb, משפט רקע בסוף הפסקה האחרונה של פלטשר, משפט רקע בסוף הפסקה השנייה של כהן, והחלפה ותוספות בהערת ההיקף ובמקורות. כל שינוי בגוף ובמקורות תואם הכרעה עם round: answers ב-decisions.json, בנוסח המדויק של change.new, ואת ההוראות ב-ans/<slug>.md (q2, q3). ה-blurb תואם מילה במילה לאפשרות הראשונה של q1, שאסף אישר ('מקבל את הכל').",
+    "web_checks": [
+      {
+        "finding": "q2 / fidelity-11 (כהן)",
+        "evidence": { "url": "https://www.sec.gov/news/press-release/2016-3", "excerpt": "failing to supervise a former portfolio manager who engaged in insider trading while employed at his firm ... Cohen neither admits nor denies the SEC's finding" },
+        "ok": true,
+        "note": "ההודעה מיום 8.1.2016. כל רכיב במשפט נתמך: שנת 2016, הרשות לניירות ערך, כשל בפיקוח, מנהל תיקים בחברתו (CR Intrinsic, חברה בת של S.A.C. שכהן שלט בה), מסחר במידע פנים, ללא הודאה וללא הכחשה. המשפט אינו טוען דבר מעבר להודעה, והמילה fraud אינה מופיעה בה."
+      },
+      {
+        "finding": "q2 / fidelity-11 (פלטשר)",
+        "evidence": { "url": "https://www.nysb.uscourts.gov/sites/default/files/opinions/261351_216_opinion.pdf", "excerpt": "Fletcher breached his duty of loyalty and candor ... Dated: New York, New York, November 6, 2018 s/ Mary Kay Vyskocil" },
+        "ok": true,
+        "note": "בית המשפט לפשיטות רגל במחוז הדרומי של ניו יורק, Ball v. Soundview, 6.11.2018. נקבע שפלטשר הפר את חובת האמונים (loyalty and candor) כלפי קרנות Richcourt שניהל. אין בהחלטה ממצא של הונאה. היא משמשת כ-proposed findings of fact and conclusions of law לבית המשפט המחוזי, ולכן הניסוח 'מצא... שהפר' זהיר ומדויק, והסכום לא נכתב. אין חריגה מהמקור."
+      },
+      {
+        "finding": "q3 / fidelity-10 (לאואר, מקורות)",
+        "evidence": { "url": "https://law360.com/amp/articles/241775", "excerpt": "Ex-Lancer Chief Acquitted In $200M Fraud Case ... Lancer Group founder Michael Lauer was acquitted Wednesday in Florida" },
+        "ok": true,
+        "note": "קישור Lexology הוסר ובמקומו Law360, כפי שהוחלט. LR-22355 כבר נמצא ברשימה ולא נוסף פעמיים. שני המשפטים על לאואר בגוף לא השתנו."
+      }
+    ],
+    "fraud_word": "המילה 'הונאה' מופיעה בגוף פעם אחת בלבד, בשורה 43, במשפט הרקע הקודם על לאואר (פסק הדין האזרחי, שאומת ב-LR-22355), ולא השתנתה. היא אינה מופיעה במשפטים על כהן או על פלטשר.",
+    "copy_checks": "השינויים בגוף הם מידע מחוץ לספר בלבד, ומסומנים בקול ('מידע מחוץ לספר, כרקע בלבד'). חיפוש בעותק (Richcourt, Soundview, fiduciary) לא מצא דבר, ולכן אין טענה שמוצגת כאילו היא מהעותק. ה-blurb נבדק מול הגוף: הספר השלישי בסדרה, ארבעה עשר סוחרים ופסיכיאטר, שישים וחמישה לקחים, משמעת בראשם. כל אלה מופיעים בגוף (שורות 21, 113, 123), וכבר אומתו מול העותק ב-verify-1.",
+    "later_editions": "לא נוסף בסבב הזה מידע ממהדורות מאוחרות. הפסקה על המהדורה המתוקנת לא השתנתה.",
+    "sources_section": "נוספו להערת ההיקף ולרשימה ההחלטה של בית המשפט לפשיטות רגל (2018) והודעת הרשות לניירות ערך 2016-3, שתיהן מסומנות later history, background only. Lexology הוחלף ב-Law360.",
+    "lint": "node scripts/qa-lint.mjs: 0 findings, exit 0; --json מחזיר [], כמו lint.json. המספרים במשפטים החדשים כתובים במילים, והמשפטים עד שלושים וחמש מילים. אין ציטוטים חדשים.",
+    "risk": "ה-blurb תיאורי, בלי ציווי ובלי ייעוץ השקעות. שני משפטי הרקע מצמצמים את הסיכון שהמאזין יבין שהספר מציג את פלטשר ואת כהן כהוכחה לשיטה."
+  },
+  "remaining_open": [
+    "ממצאי minor שנדחו בסבב 1 (structure-01, structure-02, language-04 עד 07, 12, 14) עדיין מורידים את structure ואת language.",
+    "q4 (בדיקת הכריכה ב-R2) מחוץ לגוף ואינה משפיעה על הציונים.",
+    "הערה, לא בעיה: התעתיק 'ריצ'קורט' (Richcourt) נוסף לגוף ואינו ב-qa/glossary.yml. מומלץ להוסיף אותו כ-draft עם scope לספר."
+  ],
+  "summary": "כל השינויים בסבב התשובות תואמים להכרעות ולתשובות של אסף. שני משפטי הרקע על כהן ועל פלטשר אומתו מול המקורות הרשמיים, אינם חורגים מהם ואין בהם 'הונאה'. Lexology הוחלף ב-Law360, שאומת, וה-blurb החדש תואם לגוף. ה-lint נקי. q1, q3 ו-q5 נסגרו, ולכן accuracy, fidelity ו-audio עלו לחמש."
+}

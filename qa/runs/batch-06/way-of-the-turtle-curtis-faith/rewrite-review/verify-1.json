@@ -1,0 +1,31 @@
+{
+  "book": "way-of-the-turtle-curtis-faith",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 3, "coverage": 5, "structure": 4, "language": 4, "audio": 3 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "27 פסקאות שונו, ונמצאו בהן 41 שינויים ברמת המילה. כל אחד מהם תואם הכרעת accept/modify ב-decisions.json: facts-01, facts-02, facts-03, fidelity-02, structure-01, language-01/02/03/05/06/07/09/11/12/13/14/16/17/18, audio-01/02/03/05, editor-01/02/03. כל הכרעות accept/modify הוחלו. אין שינוי בלי הכרעה. בהכרעות reject ו-escalate לא נעשה שינוי.",
+    "facts_vs_copy": [
+      {"id": "facts-01", "url": "book-copy", "location": "ch. 6, line 3876", "excerpt": "The support at $2.10 per gallon held the first time it was tested", "ok": true},
+      {"id": "facts-02", "url": "book-copy", "location": "ch. 13, lines 11841-11842", "excerpt": "the enormous 1978 trend (when gold went to $900 an ounce", "ok": true, "note": "התיאור מיוחס עכשיו לפיית"},
+      {"id": "facts-03", "url": "book-copy", "location": "ch. 4, lines 2446-2447, 2470", "excerpt": "a very sizable winning trade that started in November 1998", "ok": true},
+      {"id": "fidelity-02", "url": "book-copy", "location": "ch. 10, table 10-1 and lines 7930, 8082", "excerpt": "Donchian Time 57.2% ... Dual MA 57.8% ... Donchian Trend 29.4%", "ok": true, "note": "רק מערכת מגמת דונצ'יאן יוצאת בפריצה נגדית. שתי מערכות הערוצים יוצאות בחציית הממוצע (שורות 7632, 7790), ולכן הנוסח החדש מדויק"},
+      {"id": "editor-01", "url": "book-copy", "location": "ch. 10, lines 7607-7610", "excerpt": "Instead of equating 1 ATR to 1 percent of our trading equity, we equated it to 0.5 percent.", "ok": true},
+      {"id": "editor-02", "url": "book-copy", "location": "ch. 4, lines 2982-2984", "excerpt": "convinced that Rich had given me and a few of the others secret rules", "ok": true},
+      {"id": "editor-03", "url": "book-copy", "location": "bonus ch., lines 13387-13394", "excerpt": "This generally meant that all the stops for the entire position would be placed at 2N from the most recently added unit.", "ok": true},
+      {"id": "language/audio wording", "url": "book-copy", "location": "lines 221, 259, 519-521, 1378-1380, 2018, 2379, 3050-3051, 5079-5082, 5691-5692, 6882-6883, 9956, 13551-13552", "excerpt": "The term edge is borrowed from gambling theory", "ok": true, "note": "כל תיקוני הלשון וההקראה שומרים על הטענה שבעותק. ב-language-07 וב-audio-02 התיקון מקרב את הנוסח לעותק"}
+    ],
+    "front_matter": "ללא שינוי (השוואה של כל הבלוק)",
+    "lint": "[] לפני העריכה, [] אחריה. node scripts/qa-lint.mjs --json",
+    "niqqud": "ניקוד חלקי במילים בודדות (המְגַדְּרִים, העֵדֶר, חֲלָקוּת), לפי כללים 10 ו-11"
+  },
+  "open_items_affecting_scores": [
+    "fidelity-01 (major, escalate ל-q1): ה-blurb עדיין אומר שהסקירה מבוססת על ביקורות ושהספר לא נקרא במלואו, וזה סותר את הגוף. fidelity: 3",
+    "audio-04 (major, escalate ל-q2): ההגייה של 'פיית' במנוע ההקראה עדיין לא הוכרעה. audio: 3",
+    "q2/q3: כתיב השמות (author_he מול הגוף, ריצ'רד דניס, ואן תארפ) פתוח. minor בממד language",
+    "נדחו ונשארים: structure-02 (minor), language-04/08/10/15 (minor), audio-06/08/09 (minor)"
+  ],
+  "summary": "כל 41 השינויים תואמים הכרעות, ושבעת התיקונים העובדתיים אומתו מול העותק. ה-front matter לא השתנה ו-lint נקי. מה שעדיין מוריד ציון הוא שני הממצאים שהועברו לאסף: ה-blurb שסותר את הגוף (q1) והגיית שם המחבר (q2). אין בהם ממצא critical, ולכן כל השערים עוברים."
+}

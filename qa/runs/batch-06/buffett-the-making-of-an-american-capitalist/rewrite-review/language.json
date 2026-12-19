@@ -1,0 +1,338 @@
+{
+  "book": "buffett-the-making-of-an-american-capitalist",
+  "reviewer": "language",
+  "round": "rewrite-review",
+  "scores": { "language": 4 },
+  "summary": "עברית כתובה, זורמת ובהירה ברובה, והתעתיק עקבי: כל שם מופיע בצורה אחת בכל הגוף, ושמות המילון המאושרים (וורן באפט, גרהם, מאנגר, ברקשייר האת'וויי) נכתבים בצורה הקנונית. אין שגיאה שמשנה משמעות. יש כשלושים ממצאים קטנים: משפטים מגושמים או דו-משמעיים (כמו איש מוסר, פושטים, ווורן, מניות שהחברה דחתה), שגיאת כתיב אחת (ממצאה), ביטוי ארכאי אחד (הבונוסים שבו לזנק) וחזרתיות סגנונית ב\"אבל\" וב\"בלשונו\". הכתיב \"לוונסטין\" בגוף מול \"לואנשטיין\" ב-author_he הוא שאלה q3 שכבר הועברה לאסף ולא נפתח עליה ממצא כפול. לא בדקתי אם יצא תרגום עברי לשם הספר: הכותרת \"עיצובו של קפיטליסט אמריקאי\" נראית כתרגום חופשי של הסוקר הקודם או של הכתיבה, ושווה בדיקה לפני פרסום.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "איש מוסר שמרן מאוד" },
+      "problem": "\"איש מוסר\" דו-משמעי בהקראה: \"מוסר\" הוא גם מלשין, וגם נושא מוסרי. בספר הווארד מתואר כ-moralist שמרן.",
+      "evidence": { "url": "book-copy", "line": 472, "excerpt": "a moralist disfigured by parochial, and extremist, claims" },
+      "proposal": { "old": "איש מוסר שמרן מאוד", "new": "אדם שמרן מאוד ובעל עקרונות מוסריים נוקשים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "נער הגיוני מדי מכדי לאמץ" },
+      "problem": "\"הגיוני מדי מכדי\" מגושם (שני \"מדי/מכדי\" רצופים ותואר בלי פועל).",
+      "proposal": { "old": "נער הגיוני מדי מכדי לאמץ", "new": "נער שהיה רציונלי מדי מכדי לאמץ" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "חצי חצי עם הספרים" },
+      "problem": "\"הספרים\" (בעלי מספרות) נקרא בקל \"סְפָרִים\" כספרי קריאה, והכתיב בלי ניקוד לא עוזר למנוע הקראה.",
+      "proposal": { "old": "חצי חצי עם הספרים", "new": "חצי חצי עם בעלי המספרות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "ווורן הלך" },
+      "problem": "וו' החיבור לפני \"וורן\" יוצרת רצף של שלוש וו' שנראה כשגיאת הקלדה ומקשה על ההקראה. כל שאר ההופעות כתובות \"וורן\".",
+      "proposal": { "old": "ווורן הלך", "new": "והוא הלך" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "נדחה בבית הספר למנהל עסקים של הרווארד" },
+      "problem": "מילת יחס: נדחים \"מ\" מוסד או \"על ידי\" מוסד, לא \"ב\".",
+      "proposal": { "old": "נדחה בבית הספר למנהל עסקים של הרווארד", "new": "נדחה מבית הספר למנהל עסקים של הרווארד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "המראיין התרשם מנער בן תשע עשרה שאינו מלוטש מספיק" },
+      "problem": "\"התרשם מ\" משמעותו בדרך כלל רושם חיובי, ולכן המשפט נשמע סותר. בספר המראיין ראה בו נער שאינו בדיוק מתאים להרווארד.",
+      "evidence": { "url": "book-copy", "line": 554, "excerpt": "Scrawny and unpolished, and merely nineteen, he struck his interviewer as not quite Harvard." },
+      "proposal": { "old": "המראיין התרשם מנער בן תשע עשרה שאינו מלוטש מספיק", "new": "המראיין ראה נער בן תשע עשרה שאינו מלוטש מספיק" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "איבד חשבון ההשקעות שלו שבעים אחוז" },
+      "problem": "דקדוק: \"איבד\" דורש מושא של מה שאבד. כאן החשבון הוא המושא והשיעור נתלה אחריו.",
+      "proposal": { "old": "איבד חשבון ההשקעות שלו שבעים אחוז", "new": "איבד שבעים אחוז מחשבון ההשקעות שלו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 8, "quote": "הספר ניתוח ניירות ערך, שכתב" },
+      "problem": "שם ספר בלי מילת הצגה נקרא כמו צירוף עברי (\"הספר ניתוח ניירות ערך\") ועלול להתערבב עם התיאור.",
+      "proposal": { "old": "הספר ניתוח ניירות ערך, שכתב", "new": "הספר שנקרא ניתוח ניירות ערך, שכתב" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "וקנה לחשבונו מניות שהחברה דחתה" },
+      "problem": "\"החברה\" נקראת כרוקווד, שהוזכרה במשפט הקודם. בספר מי שדחה את ההצעות הוא הצד הגרהמי (ג'רי ניומן), כלומר גרהם ניומן.",
+      "evidence": { "url": "book-copy", "line": 797, "excerpt": "However, Jerry Newman rejected it. So Buffett and Knapp bought it for their own accounts." },
+      "proposal": { "old": "וקנה לחשבונו מניות שהחברה דחתה", "new": "וקנה לחשבונו מניות שגרהם ניומן דחתה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "כדי לקנות את מניות בעליה" },
+      "problem": "\"מניות בעליה\" מגושם ולא ברור: מדובר בבעלי מניות מתנגדים שלחצו על החברה, ואחד מהם באפט.",
+      "evidence": { "url": "book-copy", "line": 968, "excerpt": "he and other dissident shareholders continued to put the heat on. In 1960, Sanborn capitulated, and agreed to use its portfolio to buy" },
+      "proposal": { "old": "כדי לקנות את מניות בעליה", "new": "כדי לקנות את מניותיהם של בעלי המניות שלחצו עליה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "למרות התחייבות בגודל לא ידוע" },
+      "problem": "\"התחייבות\" בעברית היא בעיקר מחויבות. כאן הכוונה לחבות כספית (liability).",
+      "proposal": { "old": "למרות התחייבות בגודל לא ידוע", "new": "למרות חבות בהיקף לא ידוע" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "הימר את הקריירה על כך" },
+      "problem": "מילת יחס: מהמרים \"בקריירה\" או \"על הקריירה\", לא \"את\".",
+      "proposal": { "old": "הימר את הקריירה על כך", "new": "הימר בקריירה שלו על כך" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "אינו מכוון לסביבת השוק הזאת" },
+      "problem": "\"מכוון ל\" משמעותו מתוכנן או מכוון לעבר. המשמעות הנדרשת היא אי-התאמה (בספר: out of step), וכך גם בניסוח בפסקה 19 (\"אינו מתאים\").",
+      "evidence": { "url": "book-copy", "line": 1381, "excerpt": "out of step" },
+      "proposal": { "old": "אינו מכוון לסביבת השוק הזאת", "new": "אינו מתאים לסביבת השוק הזאת" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "רקורד הגון" },
+      "problem": "משלב: \"רקורד\" הוא דיבורי ושאול. יש מקבילה עברית מקובלת.",
+      "proposal": { "old": "רקורד הגון", "new": "שיא הישגים הגון" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "אמר שמי שהיה לו שכל, הבין מזה את כל מה שצריך" },
+      "problem": "פסיק בין נושא לנשוא ו\"מזה\" דיבורי. קשה לשמוע את מבנה המשפט.",
+      "proposal": { "old": "אמר שמי שהיה לו שכל, הבין מזה את כל מה שצריך", "new": "אמר שמי שהיה לו שכל הבין מכך כל מה שצריך" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "כמעט מכר אותן בחזרה לסטנטון, אבל חשב שסטנטון מתמקח איתו על שלוש שמיניות נקודה" },
+      "problem": "משפט שקשה להבין בקריאה ראשונה: \"אבל\" לא מתחבר ל\"כמעט מכר\", ו\"מתמקח איתו על\" אינו מבהיר שהפער היה במחיר. בספר: באפט כמעט מכר, אך סבר שסטנטון מקצץ לו במחיר, ושלוש שמיניות נקודה הפרידו ביניהם.",
+      "evidence": { "url": "book-copy", "line": 1736, "excerpt": "Buffett was on the brink of selling out to him, but he thought that Stanton was chiseling him on the price." },
+      "proposal": { "old": "כמעט מכר אותן בחזרה לסטנטון, אבל חשב שסטנטון מתמקח איתו על שלוש שמיניות נקודה", "new": "כמעט מכר אותן בחזרה לסטנטון, אך סבר שסטנטון מקצץ לו במחיר, ושלוש שמיניות נקודה הפרידו ביניהם" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "זה היה מקרה מוחלט שברקשייר הפכה לכלי שלו" },
+      "problem": "\"מקרה מוחלט\" תרגום מילולי של absolute accident ואינו טבעי בעברית.",
+      "evidence": { "url": "book-copy", "line": 1738, "excerpt": "It was an absolute accident that Berkshire became his vehicle." },
+      "proposal": { "old": "זה היה מקרה מוחלט שברקשייר הפכה לכלי שלו", "new": "זה היה מקרה טהור שברקשייר הפכה לכלי שלו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "את צ'ייס ימדוד לפי הרווח כאחוז מההון המושקע" },
+      "problem": "משפט עצמאי בעתיד בתוך סיפור בעבר, בלי מילת הצגה. נשמע כהצהרה של הסוקר ולא כדברי באפט.",
+      "proposal": { "old": "את צ'ייס ימדוד לפי הרווח כאחוז מההון המושקע", "new": "הוא גם הודיע שימדוד את צ'ייס לפי הרווח כאחוז מההון המושקע" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "קנה ביותר ממאה ימים שונים" },
+      "problem": "\"קנה ימים\" מגושם ואינו אומר שמדובר בימי מסחר.",
+      "proposal": { "old": "קנה ביותר ממאה ימים שונים", "new": "קנה במשך יותר ממאה ימי מסחר שונים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 27, "quote": "חזה בהתמדה את נפילתו שלו" },
+      "problem": "\"חזה בהתמדה\" נשמע כצפייה פיזית. הכוונה לניבוי חוזר ונשנה. בספר: repeatedly prophesied his own fall.",
+      "evidence": { "url": "book-copy", "line": 1331, "excerpt": "he had repeatedly prophesied his own fall" },
+      "proposal": { "old": "חזה בהתמדה את נפילתו שלו", "new": "ניבא שוב ושוב את נפילתו שלו" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "כדי לנהוג בהגינות כלפי אנשיה" },
+      "problem": "\"אנשיה\" לא ברור: מדובר בבעלי המניות של וסקו.",
+      "evidence": { "url": "book-copy", "line": 2361, "excerpt": "Wesco feeling that shareholders had been fair" },
+      "proposal": { "old": "כדי לנהוג בהגינות כלפי אנשיה", "new": "כדי לנהוג בהגינות כלפי בעלי המניות שלה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "אחרי שהחברה נמלטה מפושטים" },
+      "problem": "\"פושטים\" נקרא בקלות כ\"פושטי רגל\". בספר: raiders, כלומר משתלטים עוינים. אותו מונח חוזר בפסקה 38.",
+      "evidence": { "url": "book-copy", "line": 3352, "excerpt": "raider" },
+      "proposal": { "old": "אחרי שהחברה נמלטה מפושטים", "new": "אחרי שהחברה נמלטה ממשתלטים עוינים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 37, "quote": "באפט נעשה לגורילה של מרפי, בעל מניות גדול שלא ימכור בשום מחיר" },
+      "problem": "\"גורילה\" ללא הסבר נשמע בהקראה כשם של חיה. הפירוש מגיע רק אחרי הפסיק.",
+      "proposal": { "old": "באפט נעשה לגורילה של מרפי, בעל מניות גדול שלא ימכור בשום מחיר", "new": "באפט נעשה לבעל מניות גדול ונאמן של מרפי, \"גורילה\" בלשון הספר, שלא ימכור בשום מחיר" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "סקוט פצר" },
+      "problem": "תעתיק: Fetzer נהגה \"פֶטְצֶר\" עם t. \"פצר\" ייקרא \"פֶּצֶר\" או \"פָּצַר\". הצורה מופיעה פעם אחת בגוף.",
+      "proposal": { "old": "סקוט פצר", "new": "סקוט פטצר" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "ולכן פושט אינו בהכרח מחליף מנהל גרוע" },
+      "problem": "אותו \"פושט\" בהקשר השתלטות עוינת, ראו language-22.",
+      "proposal": { "old": "ולכן פושט אינו בהכרח מחליף מנהל גרוע", "new": "ולכן משתלט עוין אינו בהכרח מחליף מנהל גרוע" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "לוונסטין מתאר בביקורת גם את קמצנותו" },
+      "problem": "\"מתאר בביקורת\" אינו עברית תקנית.",
+      "proposal": { "old": "לוונסטין מתאר בביקורת גם את קמצנותו", "new": "לוונסטין מתאר בעין ביקורתית גם את קמצנותו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-27",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הבונוסים שבו לזנק" },
+      "problem": "משלב: \"שבו לזנק\" ארכאי ועלול להיקרא \"שָׁבוּ\" (ישבו) או \"שְׁבוּ\". המשפט כולו גם שבור: שלושה חלקים באותו משפט בלי תחביר אחיד.",
+      "proposal": { "old": "הבונוסים שבו לזנק", "new": "הבונוסים חזרו לזנק" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-28",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 46, "quote": "דריק מוהן" },
+      "problem": "תעתיק: Deryck Maughan נהגה \"מוֹן\" (כמו mawn). \"מוהן\" ייקרא \"מוֹהֶן\". אין ערך במילון. רמת הוודאות בהגייה בינונית.",
+      "proposal": { "old": "דריק מוהן", "new": "דריק מון" },
+      "confidence": 0.45
+    },
+    {
+      "id": "language-29",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "והשופט ראה אפילו בכך שקנה את העיתון בלי לבקר במפעל ראיה לכוונה להשיג מונופול" },
+      "problem": "ניסוח מגושם: \"ראה אפילו בכך ... ראיה\" מפריד בין הפועל למושאו ב-12 מילים. קשה להבין מי קנה ומה הראיה.",
+      "proposal": { "old": "והשופט ראה אפילו בכך שקנה את העיתון בלי לבקר במפעל ראיה לכוונה להשיג מונופול", "new": "והשופט ראה ראיה לכוונה להשיג מונופול אפילו בכך שבאפט קנה את העיתון בלי לבקר במפעל" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-30",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "ממוצר או ממצאה אחת" },
+      "problem": "שגיאת כתיב: \"ממצאה\" אינה מילה. הכוונה ל\"מהמצאה\" (invention), כמו בשרשרת רוקפלר, קרנגי, גייטס.",
+      "proposal": { "old": "ממוצר או ממצאה אחת", "new": "ממוצר או מהמצאה אחת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-31",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "אבל המסקנה של לוונסטין חמה" },
+      "problem": "\"חמה\" במובן אוהדת הוא תרגום מילולי (warm). בעברית כתובה: אוהדת או חיובית.",
+      "proposal": { "old": "אבל המסקנה של לוונסטין חמה", "new": "אבל המסקנה של לוונסטין אוהדת" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-32",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 19, "quote": "הפרק השישי עוסק בשנות הגו גו" },
+      "problem": "\"גו גו\" מושג זר שלא הוסבר. המאזין הרגיל לא ידע שמדובר בשנות מניות הצמיחה הספקולטיביות. ההסבר מגיע רק במשפט הבא, בלי לקשור אותו למושג.",
+      "proposal": { "old": "הפרק השישי עוסק בשנות הגו גו", "new": "הפרק השישי עוסק בשנות הגו גו, כינוי לתקופת הספקולציה בסוף שנות השישים" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-33",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 26, "quote": "אבל לוונסטין מראה שגם במיזמים חברתיים" },
+      "problem": "חזרתיות: כ-20 משפטים בגוף נפתחים או נמשכים ב\"אבל\", וכאן שניים רצופים (\"אבל לוונסטין מראה\", \"אבל העיתון היה עסק חלש\"). בהקראה זה יוצר קצב אחיד. לא הוצע תיקון נקודתי, והעורך יכול להחליף חלק מהם ב\"ואולם\", \"עם זאת\", \"ובכל זאת\" או למחוק.",
+      "proposal": { "old": "אבל לוונסטין מראה שגם במיזמים חברתיים", "new": "עם זאת, לוונסטין מראה שגם במיזמים חברתיים" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-34",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 13, "quote": "המסקנה, כתב לשותפים, בלשונו: לעולם אין לסמוך על מכירה טובה." },
+      "problem": "\"כתב ... בלשונו\" כפל. הניסוח \"בלשונו:\" מופיע כשמונה פעמים בגוף, וכאן הוא מצטבר על \"כתב\".",
+      "proposal": { "old": "המסקנה, כתב לשותפים, בלשונו: לעולם אין לסמוך על מכירה טובה.", "new": "המסקנה, כתב לשותפים: לעולם אין לסמוך על מכירה טובה." },
+      "confidence": 0.5
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Roger Lowenstein", "he": "לוונסטין", "variants": ["לואנשטיין", "לואנסטיין"], "note": "קיים כבר כשאלה q3 ב-decisions.json: גוף הסיכום כותב \"לוונסטין\" כ-48 פעמים, author_he כותב \"לואנשטיין\". אין ממצא נפרד." },
+    { "en": "Ken Chace", "he": "צ'ייס", "variants": ["צייס"] },
+    { "en": "Seabury Stanton", "he": "סטנטון", "variants": ["סטנטן"] },
+    { "en": "Astrid Menks", "he": "אסטריד מנקס", "variants": ["מנקס"] },
+    { "en": "See's Candies", "he": "סיז קנדיז", "variants": ["סיס קנדיז", "סי'ז קנדיז"] },
+    { "en": "Blue Chip Stamps", "he": "בלו צ'יפ סטמפס", "variants": ["בלו צ'יפ"], "note": "הצורה הקצרה \"בלו צ'יפ\" נאמרת בגוף אחרי ההצגה הראשונה" },
+    { "en": "Deryck Maughan", "he": "דריק מון", "variants": ["דריק מוהן"], "note": "הגייה לא וודאית, ראו language-28" },
+    { "en": "Scott Fetzer", "he": "סקוט פטצר", "variants": ["סקוט פצר"], "note": "ראו language-24" },
+    { "en": "John Gutfreund", "he": "גוטפרוינד", "variants": ["גוטפרנד"], "note": "מופיע גם בפסקה 30 וגם בפסקה 45; ב-the-snowball ובספרים אחרים של סלומון כדאי לאחד" },
+    { "en": "Graham-Newman", "he": "גרהם ניומן", "variants": ["גרהם-ניומן"], "note": "קיים כבר כ-draft עם scope the-snowball. כדאי להוסיף את הספר ל-scope" },
+    { "en": "Capital Cities / Gillette / American Express / GEICO", "he": "קפיטל סיטיז / ג'ילט / אמריקן אקספרס / גייקו", "variants": [], "note": "קיימים כבר כ-draft עם scope של ספרים אחרים. הכתיב בספר הזה זהה, ולכן כדאי להרחיב את ה-scope" }
+  ]
+}

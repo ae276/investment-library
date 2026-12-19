@@ -1,0 +1,50 @@
+{
+  "slug": "the-art-and-science-of-technical-analysis-adam-grimes",
+  "copy_edition": "Wiley, 2012 (Wiley Trading 544), print ISBN 9781118115121; the copy is the 2012 PDF, 481 pages (qa/copies.json)",
+  "later_editions": [
+    {
+      "edition": "Reissue / format record only, no edition statement and no evidence of revised content",
+      "year": 2015,
+      "publisher": "John Wiley & Sons, Limited",
+      "isbn": "9781119202837",
+      "source_url": "https://openlibrary.org/books/OL21472008W"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "אין מהדורה שנייה או מהדורה מעודכנת של הספר. קטלוג סדרת Wiley Trading מציג את הספר רק בגרסת יולי 2012, בכריכה קשה, בלי מספר מהדורה ובלי מהדורה שנייה.",
+      "source_url": "https://books.wiley.com/series/wiley_trading/technical_analysis",
+      "evidence": "Series listing: the book appears once, dated July 2012, Hardcover, ISBN 9781118115121 in the product link; no second edition listed."
+    },
+    {
+      "fact_he": "דף O'Reilly של הספר האלקטרוני (ISBN 9781118238141) מציג הוצאת Wiley, יולי 2012, בלי ציון מהדורה ובלי אזכור של מהדורה מאוחרת.",
+      "source_url": "https://oreilly.com/library/view/the-art/9781118238141",
+      "evidence": "Book page metadata: publisher Wiley, release date July 2012; no edition statement; no later edition mentioned."
+    },
+    {
+      "fact_he": "רשומת הקטלוג של ספריית אוניברסיטת סאות'רן אינדיאנה: Wiley, 2012, ארבעה חלקים, ארבע מאות שישים ושלושה עמודים, בלי הצהרת מהדורה.",
+      "source_url": "https://library.usi.edu/record/462471",
+      "evidence": "Catalog record: John Wiley & Sons, Hoboken, 2012; xv, 463 p.; Wiley trading series 544; contents pt. 1-4; no edition statement."
+    },
+    {
+      "fact_he": "באופן ליברי מופיעה רשומה משנת 2015 של Wiley עם ISBN 9781119202837 וארבע מאות ושמונים עמודים, בלי הצהרת מהדורה ובלי תיאור של שינוי בתוכן. זו הדפסה או פורמט נוסף, לא מהדורה מעודכנת.",
+      "source_url": "https://openlibrary.org/books/OL21472008W",
+      "evidence": "Editions list: 2015, Wiley & Sons, Limited, John, ISBN 9781119202837, 480 pages; other four editions dated 2012; no edition statement or content description."
+    },
+    {
+      "fact_he": "בשנת 2017 פרסם גריימס ספר נפרד, The Art and Science of Trading: Course Workbook, והבהיר שאינו מהדורה שנייה של הספר מ-2012 ושאין חפיפת תוכן בין השניים.",
+      "source_url": "https://www.adamhgrimes.com/new-book-faq/",
+      "evidence": "FAQ dated 26 Oct 2017: \"No, not at all. There's no content overlap between the two books, though they support each other very well.\""
+    },
+    {
+      "fact_he": "לפי הודעת המחבר, החלק השני של ספר 2017 כולל בעיקר חומר שלא נכנס לספר הראשון, למשל ממוצעים נעים, יחסי פיבונאצ'י וטווח הפתיחה, והפרק האחרון מציג ראיות כמותיות לסגנון המסחר שלו.",
+      "source_url": "https://www.adamhgrimes.com/new-book-taas-of-trading/",
+      "evidence": "Post dated 11 Oct 2017: part two is \"mostly material that did not make it into my first book\"; final chapter on quantitative evidence."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "No later edition of The Art and Science of Technical Analysis was found in any reliable source (Wiley Trading series catalog, O'Reilly, USI library catalog, Open Library). The only post-2012 record is a 2015 Wiley & Sons Limited entry (ISBN 9781119202837, 480 pages) with no edition statement; the current summary's sources already cite a Wiley page for this 2015 'O-Book' with the same 12 chapters and 3 appendices, so it is a reissue/format, not a revision. Could not open the Wiley product pages directly (blocked by the session's URL allowlist), so the 2015 record's Wiley page was not re-verified in this run. Separately, Grimes published a different book in Oct 2017, The Art and Science of Trading: Course Workbook, Detailed Examples, and Further Reading; the author states it is not a second edition and has no content overlap. It is outside the scope of this summary (which is written from the 2012 copy) and should not be blended into it; at most the editor could mention it in one sentence as a separate companion book, but I do not recommend it, because the summary's subject is the 2012 book and the companion's content was not verified beyond the author's announcement. Note for the editor: the current summary (pre-rewrite) cites Topstep and TraderFeed, which mix the book with the later course/workbook; the rewrite from the copy should keep that separation."
+}

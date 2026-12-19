@@ -1,0 +1,9 @@
+{
+  "book": "evidence-based-technical-analysis-david-aronson",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "הפעלה מחדש של כל ההכרעות על before.md נותנת בדיוק את הקובץ הנוכחי, כך שאין שינוי בלי הכרעה ואין הכרעה שלא הוחלה. ה-front matter לא השתנה, וה-lint נקי. שלוש עשרה ההשלמות מהקריאה המלאה (fullread-01 עד 13) נבדקו מול העותק ונמצאו תואמות. גם דחיית facts-01 מוצדקת: החתול מופיע בעותק בשורה 10175, עמוד 219, בפרק החמישי ('cat, rhino, and so forth'). הציונים עדיין מורדים בגלל השאלות הפתוחות לאסף: q1 (ה-blurb סותר את הגוף) ו-q4 (שמות שאינם במילון), ובגלל ממצאי minor שנדחו (structure-01, audio-05)."
+}

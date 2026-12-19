@@ -1,0 +1,26 @@
+{
+  "book": "way-of-the-turtle-curtis-faith",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "The body did not change: git diff HEAD shows only two front-matter lines. There are no decisions with round: answers in rewrite-review/decisions.json, and none are needed, because there is no body change. In ../decisions.json, q1/q2/q3 have answer_option 0, answered true.",
+    "front_matter": "blurb: identical, word for word, to the corrected wording in the fidelity-01 decision (rewrite-review/decisions.json), as q1.update_19_12 directs, and not the original q1 wording, which had the two errors. author_he: \"קרטיס פיית\" without a geresh, quoted in YAML, which is valid. It matches the body (103 occurrences of פיית, none with a geresh), as q2 option 0 says. All other front-matter fields are unchanged.",
+    "facts_vs_copy": [
+      {"claim": "joined at 19 / Richard Dennis", "url": "book-copy", "location": "Introduction, p. xix (line 472)", "excerpt": "I was 19 years old and about to have an interview with Richard", "ok": true},
+      {"claim": "same rules, different results (not 'most did not follow')", "url": "book-copy", "location": "ch. 3 opening (lines 2341-2345)", "excerpt": "many Turtles, perhaps one-third to one-half of them, were less profitable than the highest-performing Turtles or were not successful at all", "ok": true},
+      {"claim": "edge, risk management, backtesting, original rules at the end (no 'second part')", "url": "book-copy", "location": "Contents (lines 174-205)", "excerpt": "five Trading with an Edge ... eight Risk and Money Management ... eleven Lies, Damn Lies, and Backtests ... bonus chapter Original Turtle Trading Rules", "ok": true}
+    ],
+    "later_editions": "Nothing was added in this round.",
+    "lint": "node scripts/qa-lint.mjs --json returns [], exit 0. The quotes are unchanged since verify-1 (8, within the limit).",
+    "risk": "The blurb is 2 sentences, describes the book, and has no imperative or investment advice.",
+    "glossary": "q3 option 0 is applied in full. Richard Dennis, William Eckhardt and Van K. Tharp are approved, with the-complete-turtletrader-michael-covel and way-of-the-turtle-curtis-faith in their scope. Curtis Faith \"פיית\" is approved (global). On the recheck after the coordinator's fix, the Van K. Tharp entry (line 2732) has status: approved, why with Asaf's approval of 20.12.2026, the scope extended to both books, and one entry only. glossary.yml is valid YAML."
+  },
+  "open_items_affecting_scores": [
+    "Rejected and still open: structure-02 (minor), language-04/08/10/15 (minor), audio-06/08/09 (minor).",
+    "audio-04: per the q2 answer, no niqqud for now. How the engine pronounces פיית still has to be checked in the trial recording; this is not scored as an open question."
+  ],
+  "summary": "All the answers-round changes match Asaf's answers: the blurb is in the corrected wording and was checked against the copy, author_he has no geresh, and the glossary entries (including Van K. Tharp after the fix) are approved for both turtle books. Lint is clean and the body did not change."
+}

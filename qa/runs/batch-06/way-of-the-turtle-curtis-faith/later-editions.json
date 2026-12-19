@@ -1,0 +1,37 @@
+{
+  "slug": "way-of-the-turtle-curtis-faith",
+  "copy_edition": "McGraw-Hill, 2007, first edition, hardcover, ISBN 9780071486644 (copy in qa/copies.json: edition 2007, 313 pages)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "דף ההוצאה של מקגרו-היל מציג את הספר כמהדורה ראשונה, שיצאה ב-9 במרץ 2007, ואינו מזכיר מהדורה מאוחרת יותר, פרקים חדשים או עדכון.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/way-turtle-secret-methods-that-turned-ordinary-people-legendary-traders.html",
+      "evidence": "Product page: '1st Edition', published March 9, 2007, (c) 2007; print ISBN 9780071486644, eBook ISBN 9780071509466; table of contents: Introduction plus 13 chapters."
+    },
+    {
+      "fact_he": "הספר האלקטרוני של מקגרו-היל, ISBN 9780071509466, הוא אותה מהדורה ראשונה משנת 2007 ולא מהדורה חדשה.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/way-turtle-secret-methods-turned-ordinary-people-legendary-traders.html",
+      "evidence": "Same product page lists print and eBook ISBNs together under '1st Edition', (c) 2007."
+    },
+    {
+      "fact_he": "באופן ליברי רשומות חמש רשומות של הספר, כולן משנת 2007: כריכה קשה, ספר אלקטרוני וספר שמע, ואין ביניהן מהדורה מאוחרת.",
+      "source_url": "https://openlibrary.org/books/OL9256617M",
+      "evidence": "Editions list: McGraw-Hill 2007 (hardcover, 9780071486644; electronic resource; unspecified) and American Media International audio CD, September 25, 2007."
+    },
+    {
+      "fact_he": "ביוגרפיית המחבר באתר של פירסון מתארת את הספר כרב מכר שתורגם לתשע שפות ואינה מזכירה מהדורה מעודכנת.",
+      "source_url": "https://www.informit.com/authors/bio/d0459959-0c78-4ede-a4e9-69fe414a0d5d",
+      "evidence": "Author bio: Way of the Turtle sold 70,000 copies and translated into nine languages; lists Trading from Your Gut and Inside the Mind of the Turtles; no later edition mentioned."
+    },
+    {
+      "fact_he": "הספר אינסייד דה מיינד אוף דה טרטלס משנת 2009 הוא ספר נפרד, שההוצאה מציגה כהמשך, ולא מהדורה חדשה של וויי אוף דה טרטל.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/inside-mind-turtles-how-world-s-best-traders-master-risk.html",
+      "evidence": "Product page: 'Inside the Mind of the Turtles: How the World's Best Traders Master Risk', 1st Edition, March 25, 2009, ISBN 9780071602433; described as a follow-up to Way of the Turtle."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "No later English edition was found. The publisher (McGraw-Hill) still lists only the 1st edition of March 2007 (print 9780071486644, eBook 9780071509466). Other 2007-2008 items are formats of the same text, not new editions: an audio CD by American Media International (Open Library dates it Sept 25, 2007; an AbeBooks listing gives 2008, ISBN 9781933309682, not verified against a publisher page). Translations exist (the author bio says nine languages; the summary already cites a review of the German translation), but translations are not later editions of the content. Faith's later books, Inside the Mind of the Turtles (McGraw-Hill 2009) and Trading from Your Gut, are separate works and should not be treated as an update of this book. Minor discrepancy for the editor: the McGraw-Hill page lists an introduction plus 13 chapters, while the summary's sources section describes the Windsor Books page as giving 'full 14 chapter contents'; check against the copy. Not checked: Library of Congress / WorldCat (econbiz.de blocked by bot protection). Goodreads editions pages appeared in search but are a forbidden source and were not used."
+}

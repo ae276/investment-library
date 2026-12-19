@@ -1,0 +1,201 @@
+{
+  "book": "the-art-and-science-of-technical-analysis-adam-grimes",
+  "reviewer": "language",
+  "round": "rewrite-review",
+  "scores": { "language": 4 },
+  "gates": {},
+  "summary": "עברית כתובה, בהירה ורהוטה, משלב אחיד וטבעי להקראה, בלי דקדוק שגוי מהותי. כל השמות שבמילון בסטטוס approved (ליוורמור, ג'יי פי מורגן, צ'רלס דאו, אס אנד פי חמש מאות) כתובים בצורה הקנונית, והתעתיק פנימית עקבי. נמצאו 16 תיקוני ניסוח קטנים (minor) וארבע הערות סגנון. השאלות על המילון (וייקוף, מתנד אם איי סי די ועוד) כבר הועברו לאסף ב-q2 ולא נפתחו מחדש.",
+  "glossary_candidates": [
+    { "en": "Richard Wyckoff", "he": "וייקוף", "variants": ["ווייקוף (תחילית ו)", "שווייקוף (תחילית ש)", "וַייקוֹף (הנוסח הקודם)"], "note": "שמונה הופעות. כבר ב-q2. ההוספה עם ו' ו-ש' מחייבת ש-qa-lint יכיר את צורות התחילית" },
+    { "en": "Keltner channels", "he": "רצועות קלטנר", "variants": ["קלטנר"], "note": "ב-q2" },
+    { "en": "Bollinger Bands", "he": "רצועות בולינגר", "variants": [], "note": "ב-q2" },
+    { "en": "Richard Schabacker", "he": "ריצ'רד שאבאקר", "variants": ["שבקר", "שאבקר"], "note": "ב-q2" },
+    { "en": "Edwards and Magee", "he": "אדוארדס ומגי", "variants": ["אדוורדס"], "note": "ב-q2" },
+    { "en": "Sun Tzu", "he": "סון דזה", "variants": ["סון טסו", "סון צו"], "note": "הופיע פעם אחת, בצורה 'סון טסו'. ממצא language-05 מציע צורה אחת. לא ב-q2" },
+    { "en": "Welles Wilder / Chuck LeBeau / Ralph Vince", "he": "וולס ויילדר / צ'אק לבו / ראלף וינס", "variants": [], "note": "ב-q2" }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "שמקבל את בכורת המחיר עצמו" },
+      "problem": "\"מקבל את בכורת\" ניסוח מגושם. הצירוף הרגיל הוא \"נותן בכורה\".",
+      "proposal": { "old": "שמקבל את בכורת המחיר עצמו", "new": "שנותן בכורה למחיר עצמו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "מוכרת לסוחרים מתקשים תקווה" },
+      "problem": "סדר המילים מקשה: \"מוכרת לסוחרים מתקשים\" נקרא כיחידה, והתקווה מגיעה אחרונה.",
+      "proposal": { "old": "מוכרת לסוחרים מתקשים תקווה", "new": "מוכרת תקווה לסוחרים מתקשים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "ההנחות שקושרות את הספר" },
+      "problem": "\"קושרות את הספר\" אינו ניסוח טבעי. בספר (שורה 354) \"tie this work together\", כלומר מחברות את הכתוב לאחדות.",
+      "evidence": { "url": "book-copy", "excerpt": "underlying themes ... that tie this work together (שורה 354)" },
+      "proposal": { "old": "ההנחות שקושרות את הספר", "new": "ההנחות שמחברות את הספר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "מאיפה בא היתרון?" },
+      "problem": "\"מאיפה\" משלב דיבור. בשאר הטקסט עברית כתובה.",
+      "proposal": { "old": "מאיפה בא היתרון?", "new": "מהיכן בא היתרון?" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "עצתו של סון טסו" },
+      "problem": "תעתיק לא מקובל. בעברית נפוצה הצורה \"סון דזה\". השם אינו במילון והופיע פעם אחת (ראו glossary_candidates).",
+      "proposal": { "old": "סון טסו", "new": "סון דזה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "ומהן כללים פשוטים" },
+      "problem": "משפט חסר פועל. \"מחיבור נקודות המפנה נוצרות התנודות, ומהן כללים פשוטים\" נקרא בקושי בקריאה ראשונה.",
+      "proposal": { "old": "ומהן כללים פשוטים", "new": "ומהן נגזרים כללים פשוטים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "הוא הסביר אותו בפעולות מתוכננות של גופים גדולים" },
+      "problem": "מילת היחס \"ב-\" אינה מתאימה: המחזור לא מוסבר \"בפעולות\" אלא כתוצאה מהן.",
+      "proposal": { "old": "הוא הסביר אותו בפעולות מתוכננות של גופים גדולים", "new": "הוא הסביר אותו כתוצאה של פעולות מתוכננות של גופים גדולים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "זה סימן לשיגעון ולזמן לצאת" },
+      "problem": "\"סימן לשיגעון ולזמן לצאת\" מגושם. אפשר להבין שהסימן הוא לשני דברים נפרדים.",
+      "proposal": { "old": "זה סימן לשיגעון ולזמן לצאת", "new": "זה סימן לשיגעון, ושהגיע הזמן לצאת" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "גם תמיכה שמחזיקה כמעט אף פעם אינה מחזיקה בניקיון" },
+      "problem": "חזרה על \"מחזיקה\" בשני מובנים במשפט אחד, וקשה להבין בקריאה ראשונה. המשפט הבא (ירידות קצרות מתחתיה) מבהיר שהכוונה לחריגות קצרות.",
+      "proposal": { "old": "גם תמיכה שמחזיקה כמעט אף פעם אינה מחזיקה בניקיון", "new": "גם תמיכה שמחזיקה כמעט אף פעם אינה נשארת נקייה מחריגות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "כמו של גאן ואליוט" },
+      "problem": "\"כמו של\" חסר. במשלב כתוב: \"כמו אלה של\".",
+      "proposal": { "old": "כמו של גאן ואליוט", "new": "כמו אלה של גאן ואליוט" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "אבל זו הנחיה גסה בלבד" },
+      "problem": "\"הנחיה גסה\" אינו צירוף מקובל. הכוונה להערכה או אומדן גס, וההקשר הוא הנחה לגבי אורך הרגל, לא הוראה.",
+      "proposal": { "old": "אבל זו הנחיה גסה בלבד", "new": "אבל זה אומדן גס בלבד" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "מביאים, לדבריו, את הסכנה של חיפוש אינסופי" },
+      "problem": "\"מביאים את הסכנה\" הוא תרגום מילולי. בעברית: \"טומנים בחובם סכנה\".",
+      "proposal": { "old": "מביאים, לדבריו, את הסכנה של חיפוש אינסופי", "new": "טומנים בחובם, לדבריו, סכנה של חיפוש אינסופי" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "גרפים תוך יומיים של מניית באידו" },
+      "problem": "\"תוך יומיים\" נקרא כ\"בתוך יומיים\" (פרק זמן), לא כ\"תוך-יומיים\" (intraday). בפסקה 29 נכתב \"תוך יומי\" נכון, כך שהשימוש כאן לא עקבי. נוגע גם לשיפוט של qa-audio.",
+      "proposal": { "old": "גרפים תוך יומיים של מניית באידו", "new": "גרפי תוך יום של מניית באידו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "גודל הפוזיציה נקבע כך שכל הפסד שווה." },
+      "problem": "המשפט נגמר באמצע: שווה למה? לפי הספר (שורה 16087) כל עסקה משפיעה על החשבון באותה מידה, בלי קשר למרחק העצירה.",
+      "evidence": { "url": "book-copy", "excerpt": "every trade will have a consistent impact on the bottom line regardless of the distance to the stop point (שורה 16087)" },
+      "proposal": { "old": "כך שכל הפסד שווה.", "new": "כך שכל הפסד משפיע על החשבון באותה מידה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "כשמונים וחמישה עד תשעים אחוז מהמסחר היה בתוכן" },
+      "problem": "\"בתוכן\" (בתוך הרצועות) אינו ברור בהקראה ובקריאה ראשונה: נקרא גם כ\"בתוכן\" (content).",
+      "proposal": { "old": "מהמסחר היה בתוכן", "new": "מהמסחר היה בתוך הרצועות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "סוחר שיקול דעת טוב" },
+      "problem": "סמיכות לא תקינה: \"סוחר שיקול דעת\". הכוונה לסוחר בעל שיקול דעת טוב.",
+      "proposal": { "old": "סוחר שיקול דעת טוב", "new": "סוחר בעל שיקול דעת טוב" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 44, "quote": "האחד בוחר יעד קרוב ועצירה רחבה. השנייה מנסה" },
+      "problem": "שני הסוחרים אינם מוגדרים במין, ומעבר מ\"האחד\" ל\"השנייה\" נשמע כאילו מדובר באדם אחר. אם הספר אינו מבחין, עדיף \"האחד... השני\".",
+      "proposal": { "old": "האחד בוחר יעד קרוב ועצירה רחבה. השנייה מנסה", "new": "האחד בוחר יעד קרוב ועצירה רחבה. השני מנסה" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 40, "quote": "לשלושה רעיונות: נטיית המגמה להימשך, ונטיית תמיכה והתנגדות גם להחזיק וגם להישבר" },
+      "problem": "נאמר \"שלושה\" אך נמנים שני סעיפים. הספר עצמו מנסח כך (שורה 8595), אבל בהקראה קשה לספור. אפשר לפרק לשלושה סעיפים מפורשים. לא בטוח שזו כוונת הספר, ולכן style בלבד.",
+      "evidence": { "url": "book-copy", "excerpt": "only three core concepts ... the tendency of the trend to continue and the tendency of support and resistance to both hold and break (שורה 8595)" },
+      "proposal": { "old": "נטיית המגמה להימשך, ונטיית תמיכה והתנגדות גם להחזיק וגם להישבר", "new": "נטיית המגמה להימשך, נטיית תמיכה והתנגדות להחזיק, ונטייתן להישבר" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 61, "quote": "לדבריו" },
+      "problem": "\"לדבריו\" מופיע 49 פעמים בטקסט (כל כ-130 מילים), והוא מקשה על ההקשבה. הייחוס חשוב, אבל אפשר לגוון (\"לטענתו\", \"הוא כותב\") או להשמיט כשהנושא ממילא גריימס. אין תיקון נקודתי.",
+      "confidence": 0.6
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 38, "quote": "ולא בהכרח מחזור נמוך" },
+      "problem": "\"מחזור\" משמש בשני מובנים: מחזור השוק של וייקוף (פסקאות 13-15, 40) ומחזור מסחר כנפח (פסקאות 29, 38, 61). בפסקה 38, שבאה אחרי דיון במחזור וייקוף, קל להתבלבל בהקראה. אפשרות: \"נפח מסחר\". הצירוף \"מחזור מסחר\" תקין ומקובל, ולכן style בלבד.",
+      "proposal": { "old": "ולא בהכרח מחזור נמוך", "new": "ולא בהכרח נפח מסחר נמוך" },
+      "confidence": 0.5
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "book": "the-complete-turtletrader-michael-covel",
+  "reviewer": "language",
+  "round": "rewrite-review",
+  "scores": { "language": 4 },
+  "summary": "עברית כתובה, בהירה וזורמת ברובה, ומתאימה להקראה. אין שגיאת דקדוק שמשנה משמעות. יש מעט תיקוני דקדוק ומשלב, כמה ניסוחים מגושמים (בעיקר 'המראית', 'כסף של השוק', 'חברתנו', 'הפכן') וניסוח אחד מעורפל בהקראה (שנה וכמות חוזים רצופות). התעתיק עקבי בתוך הסיכום. שאלות התעתיק של שם המחבר ושל המילון כבר הועברו לאסף ב-q2 וב-q4 ואינן נפתחות שוב. לציין: ה-blurb עדיין כותב 'ריצרד' בלי גרש, וזה כלול ב-q1.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 18, "quote": "קנתה בקיץ אלף תשע מאות ותשעים שלוש מאות וחמישים חוזי נפט" },
+      "problem": "שני מספרים רצופים: בהקראה אפשר להבין 'תשעים ושלוש' ו'מאות וחמישים', או 'אלף תשע מאות ותשעים' ו'שלוש מאות וחמישים'. הקורא עלול לשמוע שנה שגויה (1993). בעותק: 1990 ו-350 חוזים.",
+      "evidence": { "url": "book-copy", "excerpt": "She bought 350 oil contracts for under $20 a barrel in July 1990", "line": 3377 },
+      "proposal": { "old": "קנתה בקיץ אלף תשע מאות ותשעים שלוש מאות וחמישים חוזי נפט", "new": "קנתה שלוש מאות וחמישים חוזי נפט בקיץ אלף תשע מאות ותשעים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "שנתקלו בהן" },
+      "problem": "אי התאמה במין: 'רעיון' (זכר) ו'חוכמה' (נקבה) יחד דורשים זכר רבים.",
+      "proposal": { "old": "שנתקלו בהן", "new": "שנתקלו בהם" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "המידע הוא המראית" },
+      "problem": "'המראית' לבדה אינה מילה טבעית בעברית. הצורה המקובלת היא 'מראית עין'. בציטוט מדניס: 'price is the reality and intelligence is the appearance'.",
+      "evidence": { "url": "book-copy", "excerpt": "price is the reality and intelligence is the appearance", "line": 2418 },
+      "proposal": { "old": "המידע הוא המראית", "new": "המידע הוא רק מראית עין" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "אין כסף של השוק שמותר להסתכן בו יותר" },
+      "problem": "'כסף של השוק' הוא תרגום מילולי של 'playing with their money' ולא ברור למאזין. הכוונה: רווחים שנצברו אינם כסף שמותר להסתכן בו יותר.",
+      "evidence": { "url": "book-copy", "excerpt": "you can take more risks, because now you're playing with their money", "line": 2644 },
+      "proposal": { "old": "אין כסף של השוק שמותר להסתכן בו יותר", "new": "אין רווחים שנצברו שמותר להסתכן בהם יותר מבהון המקורי" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "המגמה היא חברתנו" },
+      "problem": "'חברתנו' פירושה גם 'החברה שלנו' (company), וכך המאזין עלול להבין את המשפט. המקור: 'the trend is our friend'. הניסוח גם גבוה ממשלב שאר הטקסט.",
+      "evidence": { "url": "book-copy", "excerpt": "motto was that the trend is our friend, today it might be that the trend is a harsh mistress", "line": 6165 },
+      "proposal": { "old": "המגמה היא חברתנו", "new": "המגמה היא ידידה שלנו" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "הפכן בנפשו" },
+      "problem": "'הפכן' מילה נדירה, ובהקראה היא עלולה להישמע לא מובנת. בעותק: 'contrarian at heart'.",
+      "evidence": { "url": "book-copy", "excerpt": "contrarian at heart, and that's really probably not good", "line": 5520 },
+      "proposal": { "old": "הפכן בנפשו", "new": "אדם שנוטה ללכת נגד הזרם" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "הקאמבק הצליח" },
+      "problem": "'קאמבק' סלנג לועזי. יש מקבילה עברית מקובלת, והטקסט כבר כותב 'דניס חוזר למשחק'.",
+      "proposal": { "old": "הקאמבק הצליח", "new": "החזרה למסחר הצליחה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "והצליחו מי שהיו" },
+      "problem": "התאמה: 'מי' בלי שם גוף ברור אחרי פועל בריבוי נשמע דבורי. 'אלה' טבעי יותר בכתיבה.",
+      "proposal": { "old": "והצליחו מי שהיו", "new": "והצליחו אלה שהיו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "במה עושים כשמפסידים" },
+      "problem": "חסרה מילת קישור: 'במה שעושים' או 'בשאלה מה עושים'.",
+      "proposal": { "old": "במה עושים כשמפסידים", "new": "במה שעושים כשמפסידים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "למסחר טוב חלש" },
+      "problem": "שני תארים ברצף ('טוב חלש') קשים לשמיעה ועלולים להישמע כ'מסחר טוב' ו'חלש' בנפרד.",
+      "proposal": { "old": "למסחר טוב חלש", "new": "להצלחה במסחר חלש" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "שיטה שתיים, הארוכה" },
+      "problem": "'שיטה שתיים' אינו תקני. צריך מספר סודר, וכך כבר נכתב 'שיטה אחת'.",
+      "proposal": { "old": "שיטה שתיים, הארוכה", "new": "השיטה השנייה, הארוכה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "תעלה בדיוק את הסכום הזה" },
+      "problem": "'תעלה' עלול להישמע כעלייה ולא כהפסד. הכוונה: תגרום להפסד בגובה הסכום.",
+      "proposal": { "old": "תעלה בדיוק את הסכום הזה", "new": "תגרום להפסד של בדיוק הסכום הזה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "הייתה אישה שנייה" },
+      "problem": "חסר יידוע: 'האישה השנייה', כדי להתאים להמשך 'שליז שבאל הייתה היחידה'.",
+      "proposal": { "old": "הייתה אישה שנייה", "new": "הייתה האישה השנייה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "ובשאר השנה היו רובם" },
+      "problem": "'היו רובם בהפסד' מגושם והנושא לא ברור. בעותק: רוב האנשים היו בהפסד של 30 אחוז.",
+      "evidence": { "url": "book-copy", "excerpt": "The rest of the year, most people were down minus 30 percent", "line": 4832 },
+      "proposal": { "old": "ובשאר השנה היו רובם", "new": "ובשאר השנה היו רוב הצבים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "כששת אלפים משקיעים חלקו" },
+      "problem": "שתי עמימויות בהקראה: 'כששת' נשמע כ'כש' (when) ועוד 'שת', ו'חלקו' עלול להישמע 'חלקו' במובן של חלוקה בדעות או 'היו חלק'. הכוונה: התחלקו.",
+      "proposal": { "old": "כששת אלפים משקיעים חלקו", "new": "בערך שישה אלפים משקיעים התחלקו ב" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "שמרנים מימין" },
+      "problem": "'שמרנים מימין' כפילות. בעותק: far-right-wing conservatives.",
+      "evidence": { "url": "book-copy", "excerpt": "both far-right-wing conservatives and bleeding-heart liberals", "line": 544 },
+      "proposal": { "old": "שמרנים מימין", "new": "שמרנים קיצוניים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "הסביר, מרגיש את כאב ההפסד" },
+      "problem": "'הסביר' תלוי באמצע משפט ארוך, ולא ברור מי הסביר. המשפט גם מסיר את ההקשר (מי שירש הון ולא הרגיש הפסד).",
+      "proposal": { "old": "הסביר, מרגיש את כאב ההפסד", "new": "מרגיש את כאב ההפסד, כך הסביר" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "סיכם את השיטה בשלושה" },
+      "problem": "חסר שם העצם אחרי 'בשלושה'.",
+      "proposal": { "old": "סיכם את השיטה בשלושה", "new": "סיכם את השיטה בשלושה עקרונות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "היחיד שמצא בידיו" },
+      "problem": "'מצא בידיו' ניסוח מגושם. הכוונה שהיו בידיו הנתונים.",
+      "proposal": { "old": "היחיד שמצא בידיו", "new": "היחיד שהיו בידיו" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "המשקיעים יעשו אליו דרך" },
+      "problem": "'יעשו אליו דרך' אינו ביטוי עברי מקובל במובן הזה ועלול להישמע כסלילת כביש.",
+      "proposal": { "old": "המשקיעים יעשו אליו דרך", "new": "המשקיעים יתדפקו על דלתו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "רשומות של עשרים שנה" },
+      "problem": "שרשרת של שלוש 'של' ('רשומות של עשרים שנה של שישה צבים ושל אקהרט'). קשה לשמיעה ועלולה להישמע שהצבים הם בני עשרים שנה.",
+      "proposal": { "old": "רשומות של עשרים שנה", "new": "רשומות ביצועים בנות עשרים שנה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 16, "quote": "חובט ממוצע מצליח" },
+      "problem": "הדימוי לבייסבול לא מוצג. הסיכום כותב 'חובט' בלי לומר באיזה ענף. בעותק זה בייסבול במפורש.",
+      "evidence": { "url": "book-copy", "excerpt": "being a batter at the plate in a baseball game", "line": 3021 },
+      "proposal": { "old": "חובט ממוצע מצליח", "new": "בבייסבול חובט ממוצע מצליח" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 34, "quote": "אינו נס כפי שתואר" },
+      "problem": "העותק: 'not as much of a miracle as it has been popularized'. 'כפי שתואר' מעורפל מעט. 'כפי שהתפרסם' קרוב יותר. להחלטת העורך.",
+      "evidence": { "url": "book-copy", "excerpt": "I don't think it was as much of a miracle as it has been popularized", "line": 7082 },
+      "proposal": { "old": "אינו נס כפי שתואר", "new": "אינו נס כפי שהתפרסם" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 12, "quote": "מה שקובע, לפי מה שלימדו, הוא שעסקאות טובות" },
+      "problem": "המשפט 'שעסקאות טובות, ולא בהכרח רווחיות, נעשות שוב ושוב' קשה להבנה בקריאה ראשונה. אפשר לקצר באותה משמעות: לבצע שוב ושוב עסקאות טובות, גם אם אינן בהכרח רווחיות. לא נוסח כהצעה אוטומטית כי הטענה עלולה להשתנות, והעורך יבדוק מול העותק (פסקה 12 במפה, שורות 2235-2279).",
+      "confidence": 0.5
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 10, "quote": "אם הוא מאמין במשפט הגבול המרכזי" },
+      "problem": "מונח סטטיסטי בלי הסבר, ומיד אחריו 'כדי לרמוז'. אפשר לפצל לשני משפטים קצרים. הרעיון עצמו תואם את העותק (שורות 1816-1822). אין חובה לשנות.",
+      "confidence": 0.5
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 6, "quote": "הפרק השני, נסיך הבור" },
+      "problem": "'הבור' לבדו עלול להישמע כחור בקרקע. כדאי להוסיף 'בור המסחר' באזכור הראשון (הבור חוזר בפסקאות 7 ו-27).",
+      "proposal": { "old": "הפרק השני, נסיך הבור,", "new": "הפרק השני, נסיך הבור, כלומר בור המסחר," },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-27",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 5, "quote": "פקיד טלפון" },
+      "problem": "'פקיד טלפון' אינו טבעי. בעותק phone clerk בחברת תיווך. לא נוסח כהצעה כי אין מקבילה מקובלת, והעורך יחליט.",
+      "evidence": { "url": "book-copy", "excerpt": "A.G. Becker (phone clerk)", "line": 563 },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-28",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 3, "quote": "בלשונו" },
+      "problem": "'בלשונו' מקדים ציטוט כשמונה פעמים בטקסט (פסקאות 3, 5, 11, 13, 20, 27, 33, 35) ובסדר זהה. אפשר לגוון ב'כך אמר' או בנקודתיים בלבד. אין חובה.",
+      "confidence": 0.5
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Michael Covel", "he": "קובל", "variants": ["קאוול"], "note": "q2 קיימת. author_he באתר מייקל קאוול בשני ספרי המחבר" },
+    { "en": "Curtis Faith", "he": "פיית", "variants": ["פיית'", "פית", "פייט"], "note": "author_he של דרכו של הצב הוא 'קרטיס פיית'' עם גרש, ובסיכום הזה בלי גרש. כדאי להכריע צורה אחת" },
+    { "en": "Liz Cheval", "he": "שבאל", "variants": ["שוואל", "שבל"], "note": "q4 קיימת" },
+    { "en": "Jerry Parker", "he": "ג'רי פרקר", "variants": [] },
+    { "en": "Russell Sands", "he": "ראסל סאנדס", "variants": [] },
+    { "en": "Mike Carr", "he": "מייק קאר", "variants": [], "note": "לא ברשימת q4" },
+    { "en": "Jim Melnick", "he": "ג'ים מלניק", "variants": [], "note": "לא ברשימת q4" },
+    { "en": "Jeff Gordon", "he": "ג'ף גורדון", "variants": [], "note": "לא ברשימת q4. מופיע בספרים אחרים כשם אחר, לכן עדיף scope לספר" },
+    { "en": "Sam Dennard", "he": "סם דנרדו", "variants": ["דנארד"], "note": "לא ברשימת q4" },
+    { "en": "Phil Lu", "he": "פיל לו", "variants": [], "note": "לא ברשימת q4" },
+    { "en": "Lucy Wyatt", "he": "לוסי וייאט", "variants": [], "note": "לא ברשימת q4" },
+    { "en": "Mike Shannon", "he": "מייק שאנון", "variants": [], "note": "לא ברשימת q4" },
+    { "en": "Mark Goodman", "he": "מארק גודמן", "variants": [], "note": "לא ברשימת q4" },
+    { "en": "David Shabel (Cheval)", "he": "דייוויד שבאל", "variants": [], "note": "לא ברשימת q4. לאחד עם שבאל" },
+    { "en": "Mark Walsh / Jonathan Crabel", "he": "מארק וולש / ג'ונתן קרייבן", "variants": [], "note": "לא ברשימת q4" },
+    { "en": "Sol Waksman", "he": "סול וקסמן", "variants": [], "note": "לא ברשימת q4" },
+    { "en": "Commodities Corporation", "he": "קומודיטיז קורפוריישן", "variants": [], "note": "לא ברשימת q4" },
+    { "en": "Drexel Burnham Lambert", "he": "דרקסל ברנהאם למברט", "variants": [], "note": "לא ברשימת q4" },
+    { "en": "Legg Mason", "he": "לג מייסון", "variants": [], "note": "לא ברשימת q4. בטקסט מופיע גם מייקל מובוסן, שנמצא כבר במילון כטיוטה, ויש להרחיב לו scope" }
+  ]
+}

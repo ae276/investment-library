@@ -1,0 +1,267 @@
+{
+  "book": "stock-market-wizards-jack-schwager",
+  "reviewer": "language",
+  "round": "rewrite-review",
+  "scores": { "language": 4 },
+  "gates": {},
+  "summary": "עברית נקייה, בהירה ומתאימה להקראה: משפטים קצרים, ייחוס עקבי ושמות אחידים לאורך כל הסיכום. הממצאים כולם קטנים: התאמה בהטיה אחת, מילים בשלב שיחה או נדירות (מוכין, הבריז, טיפ), כמה משפטים מגושמים וכינוי קושר מיותר. אין ממצא major. שמות המילון המאושרים (שוואגר, וולטון, לינץ', ליוורמור, וורן באפט, אס אנד פי חמש מאות) נכתבים בצורה הקנונית. שאלת אישור התעתיק של השמות החדשים כבר הועברה לאסף (decisions.json, q5) ולכן אינה נפתחת כממצא נוסף.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "שהתאים בדיעבד לנתוני העבר" },
+      "problem": "אי-התאמה במין: 'מערכת מסחר ... שהתאים'. כמו כן לא ברור מי התאים את המערכת.",
+      "proposal": { "old": "שהתאים בדיעבד לנתוני העבר", "new": "שהותאמה בדיעבד לנתוני העבר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "הדוחות הכספיים שלה משנתיים אחרונות" },
+      "problem": "חוסר ידיעה בצירוף: 'משנתיים אחרונות'. הצורה התקנית היא 'משתי השנים האחרונות'.",
+      "proposal": { "old": "הדוחות הכספיים שלה משנתיים אחרונות", "new": "הדוחות הכספיים שלה משתי השנים האחרונות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "המאזן צריך להיות חזק, ורצוי שבעלי עניין יקנו מניות או שהחברה תקנה מניות משלה." },
+      "problem": "הפסקה מכריזה על שישה מסננים, אבל המאזין שומע רק חמישה: קניית בעלי עניין או רכישה עצמית מוצגת כתוספת למאזן. בספר היא המסנן הרביעי העומד בפני עצמו, ולכן 'חמשת המסננים הראשונים' לא מסתדר בשמיעה. ממצא ניסוח; הכיסוי מאומת מול העותק.",
+      "evidence": { "url": "book-copy", "excerpt": "Fourth, I want to see either company share repurchases or insider buying.", "location": "שורה 1049" },
+      "proposal": { "old": "המאזן צריך להיות חזק, ורצוי שבעלי עניין יקנו מניות או שהחברה תקנה מניות משלה.", "new": "המאזן צריך להיות חזק. מסנן רביעי: רצוי שבעלי עניין יקנו מניות או שהחברה תקנה מניות משלה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "להוריד מוכין מהז'קט" },
+      "problem": "'מוכין' מילה נדירה שרוב המאזינים לא יבינו בהקראה. בספר: lint על הז'קט.",
+      "evidence": { "url": "book-copy", "excerpt": "you're too busy picking the lint off your jacket", "location": "שורה 193" },
+      "proposal": { "old": "להוריד מוכין מהז'קט", "new": "לנקות מוך מהז'קט" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "עבר שמונה חודשים של שיחות מכירה" },
+      "problem": "'עבר שמונה חודשים' נשמע כאילו וולטון עצמו עבר. הכוונה: חלפו שמונה חודשים.",
+      "proposal": { "old": "עבר שמונה חודשים של שיחות מכירה", "new": "חלפו שמונה חודשים של שיחות מכירה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "שהשוק, כדבריו, בירך אותן" },
+      "problem": "כינוי חוזר מיותר ('שהשוק בירך אותן') בשלב שיחה. בעברית כתובה: 'שהשוק בירך'.",
+      "proposal": { "old": "שהשוק, כדבריו, בירך אותן", "new": "שהשוק, כדבריו, בירך" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "הייתה שווה אז יותר מפי עשרים מהכנסותיה" },
+      "problem": "ניסוח מגושם: 'שווה יותר מפי עשרים מההכנסות'. המשמעות היא מכפיל מכירות. ניסוח קצר וטבעי יותר, באותה משמעות.",
+      "proposal": { "old": "הייתה שווה אז יותר מפי עשרים מהכנסותיה", "new": "נסחרה אז ביותר מפי עשרים מהכנסותיה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "שמתומחרות שלא ביעילות" },
+      "problem": "שני ש' ברצף ו'שלא ביעילות' קשה להקראה. הציטוט מאבד בהירות.",
+      "proposal": { "old": "שמתומחרות שלא ביעילות", "new": "שתומחרו באופן לא יעיל" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "החדשות שציפה להן יצאו" },
+      "problem": "'החדשות יצאו' בשלב שיחה. בעברית כתובה: התפרסמו.",
+      "proposal": { "old": "החדשות שציפה להן יצאו", "new": "החדשות שציפה להן התפרסמו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 9, "quote": "שהמניה שלה ירדה בשבעים אחוז" },
+      "problem": "שרשרת 'שהמניה שלה' כבדה. אפשר לקצר: 'שמניתה ירדה'.",
+      "proposal": { "old": "שהמניה שלה ירדה בשבעים אחוז", "new": "שמניתה ירדה בשבעים אחוז" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 12, "quote": "אבל לא לקחת סיכונים" },
+      "problem": "ההבחנה בין 'לקבל סיכון' ל'לקחת סיכונים' לא ברורה בשמיעה ראשונה. כדי לא לשנות משמעות, הדיווח הוא על הבהירות בלבד: כדאי שהכותב יבחר מילה שמבדילה בבירור (למשל 'להמר'), אחרי בדיקה מול הספר.",
+      "confidence": 0.5
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "ימכור אותה עד שתגיע לעשרים" },
+      "problem": "'עד שתגיע' דו-משמעי: האם ימכור כשתגיע לעשרים, או לפני כן. נראה שהכוונה: כשתגיע. יש לבדוק מול הספר לפני שמחליפים.",
+      "proposal": { "old": "ימכור אותה עד שתגיע לעשרים", "new": "ימכור אותה כשתגיע לעשרים" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "והבריז מבית הספר כדי לסחור" },
+      "problem": "'הבריז' סלנג. משלב כתוב: נעדר משיעורים.",
+      "proposal": { "old": "והבריז מבית הספר כדי לסחור", "new": "ונעדר משיעורים כדי לסחור" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "על פי טיפ למניית קומודור" },
+      "problem": "'טיפ' מילה זרה בשלב שיחה, ויש מקבילה עברית מקובלת (עצה, המלצה). גם 'טיפים' בסוף הפסקה.",
+      "proposal": { "old": "על פי טיפ למניית קומודור", "new": "על פי עצה על מניית קומודור" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 16, "quote": "הסתיר הפסדים באופציות בתמחור מנופח של אחזקות" },
+      "problem": "המשפט כבד וקשה להבנה בקריאה ראשונה: שלוש תוספות ברצף ('באופציות', 'בתמחור', 'של אחזקות'). לא ברור אם ההפסדים היו באופציות או שהתמחור המנופח היה של אופציות. יש לבדוק מול הספר ולנסח מחדש.",
+      "confidence": 0.5
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 17, "quote": "שלדעתו כדאי לשקול למכור" },
+      "problem": "הכינוי 'לדעתו' דו-משמעי: של שוואגר או של הקונה. מומלץ להבהיר את הדובר.",
+      "proposal": { "old": "שלדעתו כדאי לשקול למכור", "new": "שלדעת שוואגר כדאי לשקול למכור" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "ששיטותיו אינן ניתנות לחיקוי" },
+      "problem": "'שיטותיו' אחרי 'שוואגר מקדים ומזהיר' נקרא כשיטותיו של שוואגר. הכוונה לשיטותיו של פלטשר.",
+      "proposal": { "old": "ששיטותיו אינן ניתנות לחיקוי", "new": "ששיטותיו של פלטשר אינן ניתנות לחיקוי" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "וגם כשהרוויח הרבה ונאלצו לשלם מס" },
+      "problem": "משפט מגושם: 'וגם כשהרוויח הרבה ונאלצו לשלם מס' מערבב שני נושאים (מי הרוויח, מי שילם) בלי פסיק. אפשר להבהיר באותה משמעות.",
+      "proposal": { "old": "וגם כשהרוויח הרבה ונאלצו לשלם מס", "new": "וגם כשהרוויח הרבה, כי אז נאלצו לשלם מס" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 34, "quote": "מתחילים הוא מזהיר, בלשונו" },
+      "problem": "סדר מילים ספרותי ('מתחילים הוא מזהיר') שנשמע מוזר בהקראה.",
+      "proposal": { "old": "מתחילים הוא מזהיר, בלשונו", "new": "הוא מזהיר מתחילים, בלשונו" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "הזכירו הכי הרבה" },
+      "problem": "'הכי הרבה' משלב דיבור. בעברית כתובה: יותר מכול.",
+      "proposal": { "old": "הזכירו הכי הרבה", "new": "הזכירו יותר מכול" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 40, "quote": "ועוד הוא כותב שמורכבות" },
+      "problem": "'ועוד הוא כותב' בשלב שיחה.",
+      "proposal": { "old": "ועוד הוא כותב שמורכבות", "new": "והוא כותב גם שמורכבות" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "מאגו ומפני מינוף" },
+      "problem": "מילות יחס לא מקבילות ברצף 'מהקשבה ... מאגו ומפני מינוף'.",
+      "proposal": { "old": "מאגו ומפני מינוף", "new": "מאגו ומינוף" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "שנראו לו יקרות בטירוף" },
+      "problem": "'בטירוף' מילה משלב דיבור. בעברית כתובה: במידה קיצונית.",
+      "proposal": { "old": "שנראו לו יקרות בטירוף", "new": "שנראו לו יקרות במידה קיצונית" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 47, "quote": "והשאלה על כל אחזקה, לדבריו, אינה" },
+      "problem": "'לדבריו' חוזר ארבע פעמים בפסקה. אפשר להשמיט את הרביעי; הייחוס כבר ברור.",
+      "proposal": { "old": "והשאלה על כל אחזקה, לדבריו, אינה", "new": "והשאלה על כל אחזקה אינה" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "נכונות, לדעתו, להצלחה בכל תחום" },
+      "problem": "'נכונות להצלחה' בהקראה עלול להישמע כ'נְכוֹנוּת' (מוכנות) ולא 'נְכוֹנוֹת' (תקפות). 'תקפות' חד-משמעי.",
+      "proposal": { "old": "נכונות, לדעתו, להצלחה בכל תחום", "new": "תקפות, לדעתו, גם להצלחה בכל תחום" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 25, "quote": "לצידה הוא מדגיש" },
+      "problem": "כתיב: 'לצדה' הוא הכתיב התקני. 'לצידה' נפוץ אבל לא מומלץ בכתיבה מסודרת.",
+      "proposal": { "old": "לצידה הוא מדגיש", "new": "לצדה הוא מדגיש" },
+      "confidence": 0.5
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Michael Lauer", "he": "לאואר", "variants": ["לאוור", "לָאוּאֶר"] },
+    { "en": "Ahmet Okumus", "he": "אחמט אוקומוש", "variants": ["אהמט אוקומוש"] },
+    { "en": "Claudio Guazzoni", "he": "גואצוני", "variants": ["גואזוני"] },
+    { "en": "Mark Minervini", "he": "מינרוויני", "variants": [] },
+    { "en": "Steve Lescarbeau", "he": "לסקרבו", "variants": [] },
+    { "en": "Steve Watson", "he": "ווטסון", "variants": [] },
+    { "en": "Dana Galante (pseudonym)", "he": "גלנטה", "variants": [] },
+    { "en": "Mark Cook", "he": "קוק", "variants": [] },
+    { "en": "Alphonse (Buddy) Fletcher", "he": "פלטשר", "variants": [] },
+    { "en": "Michael Masters", "he": "מאסטרס", "variants": [] },
+    { "en": "John Bender", "he": "בנדר", "variants": [] },
+    { "en": "David Shaw", "he": "דייוויד שו", "variants": [] },
+    { "en": "Steve Cohen", "he": "כהן", "variants": [] },
+    { "en": "Ari Kiev", "he": "ארי קייב", "variants": [] },
+    { "en": "Stuart Walton", "he": "וולטון", "variants": [], "note": "אותה צורה כמו הרשומה המאושרת Sam Walton, בלי scope: אין סתירה, אבל כדאי לרשום את שני האנשים" },
+    { "en": "Black-Scholes", "he": "בלק ושולס", "variants": [] },
+    { "en": "Cities Service", "he": "סיטיז סרוויס", "variants": [] },
+    { "en": "Tektronix", "he": "טקטרוניקס", "variants": [] },
+    { "en": "Kidder Peabody", "he": "קידר פיבודי", "variants": [] },
+    { "en": "Bear Stearns", "he": "בר סטרנס", "variants": [] },
+    { "en": "Martha's Vineyard", "he": "מרתה'ס ויניארד", "variants": [] }
+  ]
+}

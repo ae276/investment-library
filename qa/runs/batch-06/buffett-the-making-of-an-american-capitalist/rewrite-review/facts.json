@@ -1,0 +1,80 @@
+{
+  "book": "buffett-the-making-of-an-american-capitalist",
+  "reviewer": "facts",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-320 טענות עובדתיות בכל 52 הפסקאות (ספירה מכנית: 6075 מילים), מול עותק הספר (מהדורת 2008, אחרית דבר מינואר 2008) ובשלוש בדיקות רשת. 313 אומתו, ובהן כל השנים, הסכומים, השיעורים והציטוטים המיוחסים (8 ציטוטים, כולם מילה במילה ולאדם הנכון; ציטוט 'חמדנים כשאחרים מפחדים' מתוארך נכון לשיחה מ-1987 לפי הערת השוליים). חמש טענות סותרות את המקור בצורה קלה (מהדורה 'מקורית', שלוש שנים בנברסקה, 'בעיקר מי ים', שנת הפוליצר, הגדרת הספקולציה שיוחסה ללוונסטין במקום לבאפט). שתיים לא נמצאו בעותק (דוק אנגל 'מההתחלה', 'ההבדל המכריע' לפי לוונסטין). כל הממצאים minor, אין critical ואין major. עדכון הפטירה מ-19.12.2026: הגוף מתאר את באפט בזמן עבר, והפטירה מופיעה רק בפרק המקורות. המקור של ABC News אומת: מת ב-1 בדצמבר 2026, בגיל 96, לפי ברקשייר. אין ממצא שחוזר על שאלות q1 עד q5 ב-decisions.json. נוצלו 3 מתוך 40 שאילתות, ולא נשארו טענות שלא נבדקו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "שמביאה את הטקסט המקורי ואחרית דבר חדשה מינואר אלפיים ושמונה" },
+      "problem": "לפי עמוד הזכויות, טקסט הכריכה הרכה שונה מעט מהמהדורה הקשה של 1995. פרק המקורות מציין זאת נכון, אבל הגוף אומר 'הטקסט המקורי'.",
+      "evidence": { "url": "book-copy", "excerpt": "line 88: Originally published in hardcover and in slightly different form in the United States by Random House" },
+      "proposal": { "old": "שמביאה את הטקסט המקורי ואחרית דבר חדשה מינואר אלפיים ושמונה", "new": "שמביאה את הטקסט בשינויים קלים לעומת המהדורה הראשונה, ואחרית דבר חדשה מינואר אלפיים ושמונה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "אחרי שנתיים עבר לאוניברסיטת נברסקה וסיים בה את התואר בשלוש שנים" },
+      "problem": "בספר כתוב שבאפט סיים את התואר כולו בשלוש שנים: שנתיים בוורטון ושנה בנברסקה. הנוסח הנוכחי נשמע כאילו למד שלוש שנים בנברסקה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 540: Buffett was rushing to finish college in three years, working a virtually full-time job" },
+      "proposal": { "old": "אחרי שנתיים עבר לאוניברסיטת נברסקה וסיים בה את התואר בשלוש שנים", "new": "אחרי שנתיים עבר לאוניברסיטת נברסקה, וסיים בה את התואר אחרי שלוש שנות לימוד בסך הכול" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "ובפועל הכילו בעיקר מי ים" },
+      "problem": "לפי הספר המכלים הכילו מעט מאוד שמן, ורק 'בחלקם' מי ים. 'בעיקר מי ים' מגזים.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1161: the tanks contained very little vegetable oil.” What they contained, in part, was seawater" },
+      "proposal": { "old": "ובפועל הכילו בעיקר מי ים", "new": "ובפועל הכילו מעט מאוד שמן, ובין השאר מי ים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "רופא שהשקיע איתו מההתחלה אמר" },
+      "problem": "הדובר הוא דוק אנגל. הספר מציג אותו כ'אחד השותפים המסורים' ב-1960, אבל הוא לא היה בין שבעת השותפים המקוריים מ-1956, שהספר מונה בשמם. 'מההתחלה' לא נמצא בעותק.",
+      "evidence": { "url": "book-copy", "excerpt": "line 980: In 1960, now just shy of thirty, Buffett approached one of the more devoted of his partners, a folksy cardiologist named William Angle." },
+      "proposal": { "old": "רופא שהשקיע איתו מההתחלה", "new": "רופא שהיה מהשותפים הנאמנים שלו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "ולוונסטין רואה בכך את ההבדל המכריע בינו לבין סטנטון" },
+      "problem": "הניגוד לסטנטון מופיע בספר (סטנטון המשיך להשקיע באריגה, והרווחים בתקופת באפט לא הושקעו מחדש בטקסטיל). אבל הקביעה שלוונסטין רואה בזה 'את ההבדל המכריע' לא נמצאה בעותק. העובדה נכונה, וההערכה שמיוחסת ללוונסטין לא נמצאה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1804: Profits were earned; however, they were not reinvested in textiles." },
+      "proposal": { "old": ", ולוונסטין רואה בכך את ההבדל המכריע בינו לבין סטנטון", "new": ", בניגוד לסטנטון, שהשקיע אותם שוב ושוב בטקסטיל" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "התחקיר זכה בפרס פוליצר בשנת אלף תשע מאות שבעים ושתיים" },
+      "problem": "לפי הספר (שורה 1992) התחקיר פורסם במרץ 1972. את הפרס הוא קיבל ב-1973: פרס פוליצר לתחקיר מקומי, שהוענק ל-Sun Newspapers of Omaha. הסיכום הפך את שנת הפרסום לשנת הפרס.",
+      "evidence": { "url": "https://www.pulitzer.org/winners/staff-10", "excerpt": "1973 Pulitzer Prize for Local Investigative Specialized Reporting: For uncovering the large financial resources of Boys Town, Nebraska, leading to reforms" },
+      "proposal": { "old": "התחקיר זכה בפרס פוליצר בשנת אלף תשע מאות שבעים ושתיים", "new": "התחקיר, שפורסם בשנת אלף תשע מאות שבעים ושתיים, זכה בפרס פוליצר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "כל קנייה במחיר גבוה מהערך המחושב, בתקווה למכור ביוקר עוד יותר, היא ספקולציה" },
+      "problem": "ההגדרה של ספקולציה כתובה בגוף שמבטא את פרשנות לוונסטין ('בעיניו'). בספר אלה דברי באפט עצמו, ממכתב שכתב שנה אחרי פרשת סלומון, ולוונסטין רק מצטט אותם.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 5201-5203: Anything else, he wrote a year after the Salomon episode, is unworthy of the name … should be labeled speculation" },
+      "proposal": { "old": "כל קנייה במחיר גבוה מהערך המחושב, בתקווה למכור ביוקר עוד יותר, היא ספקולציה", "new": "באפט עצמו כתב שכל קנייה במחיר גבוה מהערך המחושב, בתקווה למכור ביוקר עוד יותר, היא ספקולציה" },
+      "confidence": 0.85
+    }
+  ]
+}

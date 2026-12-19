@@ -1,0 +1,93 @@
+{
+  "book": "stock-market-wizards-jack-schwager",
+  "reviewer": "facts",
+  "run": "batch-06",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "All 51 paragraphs (5,263 words by mechanical count) were checked against the book copy, paragraph by paragraph and line by line. About 290 checkable claims were checked (years, numbers, names, roles, events, attributed quotes, and the 8 marked quotes). About 283 were verified. 7 contradict the copy, all minor: one sum that applies to each of several accounts but is read as a total, the definition of Cook's tick indicator, Okumus's Schwab position, 'in his life' instead of 'in the market', Lauer's margin call, who discovered the expiration-Friday pattern, and the reason Lescarbeau returned the money. None was left unverifiable. Background paragraph 11 on Lauer (relevant to question q3 in decisions.json): verified this round. The SEC release (LR-22355, May 2, 2012) states that the Eleventh Circuit affirmed the summary judgment and the disgorgement of more than 62 million dollars against Lauer on April 19, 2012. HedgeCo (April 29, 2011) reports that he was acquitted of securities fraud by a federal jury. The wording in the body matches both. Buffett is mentioned once in the body, in the past tense, as the source of an idea Okumus learned, so no change is needed under the 19.12.2026 update. Two web searches were used. No claims were left unchecked.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "בנוסף הפסיד יותר ממאה אלף דולר בחשבונות של אמו, של אביו ושל דודתו." },
+      "problem": "In the book, the loss was more than 100,000 dollars in each of the three accounts (mother, father, aunt). The summary reads as a single total for all three, which understates the loss about threefold.",
+      "evidence": { "url": "book-copy", "location": "line 2250-2251 (book p. 103)", "excerpt": "In addition, I had lost over $100,000 apiece in accounts I had for my mother, father, and aunt." },
+      "proposal": { "old": "בנוסף הפסיד יותר ממאה אלף דולר בחשבונות של אמו, של אביו ושל דודתו.", "new": "בנוסף הפסיד יותר ממאה אלף דולר בכל אחד מהחשבונות של אמו, של אביו ושל דודתו." },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "שמבוסס על ההפרש בין מניות שעלו למניות שירדו בבורסה של ניו יורק" },
+      "problem": "The tick that Cook's indicator is built on is not the difference between stocks that rose and stocks that fell (that is the advance/decline line). It is the number of NYSE stocks whose last trade was an uptick minus the number whose last trade was a downtick.",
+      "evidence": { "url": "book-copy", "location": "line 2318-2320 (book p. 105)", "excerpt": "the number of New York Stock Exchange stocks whose last trade was an uptick minus the number whose last trade was a downtick" },
+      "proposal": { "old": "שמבוסס על ההפרש בין מניות שעלו למניות שירדו בבורסה של ניו יורק", "new": "שמבוסס על ההפרש בין מספר המניות בבורסה של ניו יורק שהעסקה האחרונה בהן נעשתה במחיר גבוה מהקודמת, למספר המניות שהעסקה האחרונה בהן נעשתה במחיר נמוך מהקודמת" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "בדצמבר מכר אופציות רכש על מניות אינטרנט שנראו לו יקרות בטירוף, ובהן אמזון ושוואב, והן המשיכו לזנק." },
+      "problem": "In the book, Okumus 'went short' Schwab and covered after the stock rose 34 percent. For Amazon he clarifies that he did not actually go short but sold calls. So the call selling applies to Amazon, and the book describes Schwab as a short position.",
+      "evidence": { "url": "book-copy", "location": "line 3158-3159, 3186, 3204-3205 (book p. 148-149)", "excerpt": "At what price was Amazon trading when you went short? I didn't actually go short. I sold out-of-the-money call options." },
+      "proposal": { "old": "בדצמבר מכר אופציות רכש על מניות אינטרנט שנראו לו יקרות בטירוף, ובהן אמזון ושוואב, והן המשיכו לזנק.", "new": "בדצמבר הימר נגד מניות אינטרנט שנראו לו יקרות בטירוף. את שוואב מכר בחסר, ועל אמזון מכר אופציות רכש, ושתיהן המשיכו לזנק." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "את ההפסד של דצמבר הוא מתאר כחוויה הרגשית הקשה בחייו" },
+      "problem": "Schwager's question, which Okumus answers with 'Absolutely', is about his worst emotional experience in the market, not in his life.",
+      "evidence": { "url": "book-copy", "location": "line 3223-3224 (book p. 150)", "excerpt": "Was this your worst emotional experience in the market? Absolutely. It was by far the worst experience" },
+      "proposal": { "old": "את ההפסד של דצמבר הוא מתאר כחוויה הרגשית הקשה בחייו", "new": "את ההפסד של דצמבר הוא מתאר כחוויה הרגשית הקשה ביותר שעבר בשוק" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "קיבל דרישה להשלמת בטחונות, ונאלץ למכור." },
+      "problem": "Lauer says he could have borrowed the money to meet the margin call but thought it would be unwise. He was not forced. He chose not to borrow.",
+      "evidence": { "url": "book-copy", "location": "line 1138-1140 (book p. 46)", "excerpt": "Although I could have borrowed the money to cover my margin call, I thought doing so would be unwise." },
+      "proposal": { "old": "קיבל דרישה להשלמת בטחונות, ונאלץ למכור.", "new": "קיבל דרישה להשלמת בטחונות, והחליט לא ללוות כסף כדי לעמוד בה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "הוא מספר על סוחר שגילה שרוב הפסדיו נרשמו בימי שישי של פקיעת אופציות, לא הסכים לוותר עליהם, ופשט רגל." },
+      "problem": "In the book, Cook is the one who found, in the trader's trades, that four of his five big losses were on expiration Fridays. The trader answered that he already knew. The problem was not his discovery but his refusal to stop.",
+      "evidence": { "url": "book-copy", "location": "line 2596-2603 (book p. 111)", "excerpt": "\"Four out of five of your big losing trades were done on an expiration Friday.\" \"Oh, I knew that,\" he answered." },
+      "proposal": { "old": "הוא מספר על סוחר שגילה שרוב הפסדיו נרשמו בימי שישי של פקיעת אופציות, לא הסכים לוותר עליהם, ופשט רגל.", "new": "הוא מספר על סוחר שקוק מצא בעסקאות שלו שרוב הפסדיו הגדולים נרשמו בימי שישי של פקיעת אופציות. הסוחר ידע זאת, לא הסכים לוותר על הימים האלה, ופשט רגל." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "וגם כשהרוויח הרבה ונאלצו לשלם מס, ולכן החזיר להם את הכסף." },
+      "problem": "The summary presents the investors' complaints as the only reason he returned the money. In the book, Lescarbeau says his decision was split equally between the trouble with the mutual funds (limits on frequent trading) and the trouble with the investors, and that he used the funds as the excuse.",
+      "evidence": { "url": "book-copy", "location": "line 4198-4200 (book p. 201)", "excerpt": "Split equally! I think I used the headache I was getting from the funds as the excuse to give investors their money back." },
+      "proposal": { "old": "וגם כשהרוויח הרבה ונאלצו לשלם מס, ולכן החזיר להם את הכסף.", "new": "וגם כשהרוויח הרבה ונאלצו לשלם מס. לדבריו, הטרחה עם המשקיעים, לצד המגבלות של קרנות הנאמנות על מסחר תכוף, הביאה אותו להחזיר להם את הכסף." },
+      "confidence": 0.8
+    }
+  ],
+  "background_checks": [
+    {
+      "paragraph": 11,
+      "claim": "Civil fraud judgment against Lauer affirmed on appeal in 2012. Acquitted in a separate criminal case in 2011.",
+      "status": "verified",
+      "related_question": "q3",
+      "evidence": [
+        { "url": "https://www.sec.gov/litigation/litreleases/lr-22355", "note": "SEC Litigation Release dated May 2, 2012: the Eleventh Circuit (decision of April 19, 2012) affirmed the summary judgment against Lauer and disgorgement of more than 62 million dollars." },
+        { "url": "https://hedgeco.net/news/04/2011/ex-hedge-fund-chief-lauer-acquitted-in-fraud-case.html", "excerpt": "was acquitted Wednesday by a federal jury of securities fraud and related charges" }
+      ]
+    }
+  ]
+}

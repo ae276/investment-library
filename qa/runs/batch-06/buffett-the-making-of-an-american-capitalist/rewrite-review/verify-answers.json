@@ -1,0 +1,24 @@
+{
+  "book": "buffett-the-making-of-an-american-capitalist",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 4, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "השוואה מול HEAD אחרי החלפה מכנית של 'לוונסטין' ב'לואנסטיין' יוצאת זהה בכל הגוף ובפרק המקורות. כלומר השינוי היחיד בגוף הוא הכתיב של שם המחבר: 76 מופעים, כולל עם תחיליות (ו-, ש-, ל-), כמו ב-HEAD. ב-front matter השתנו ארבעה שדות. subtitle נוסף לפי q2, מילה במילה. note הוחלף לפי q5, מילה במילה. blurb הוחלף לפי q1, בנוסח האפשרות הראשונה ועם הכתיב החדש, כמו שההמלצה ביקשה. author_he הוא עכשיו 'רוג'ר לואנסטיין', לפי q3. לכל שינוי יש הכרעה עם round: answers. q4 הוכרעה 'להשאיר', וגוף הטקסט באמת לא השתנה.",
+    "q3_answer": "לפי המתזמר, ההודעה המרוכזת לאסף המליצה על 'לואנסטיין' בשני הספרים של לואנסטיין, ואסף ענה 'מקבל את הכל'. ההחלפה תואמת את המילון (Roger Lowenstein -> 'לואנסטיין', approved, והווריאנטים הם 'לוונסטין' ו'לואנשטיין') ואת ההוראות ב-ans. בגוף, ב-blurb וב-author_he לא נשאר אף מופע של הווריאנטים.",
+    "facts_vs_copy": "אין שינוי עובדתי בגוף. את ה-subtitle בדקתי מול העותק: '2008 Random House Trade Paperback Edition' בשורה 78, ו-'AFTERWORD: JANUARY 2008' בשורות 158 ו-5263. ה-blurb וה-note לא מוסיפים אף עובדה שאין בגוף (עיתונאי הוול סטריט ג'ורנל, אומהה, גרהם, השותפות, ברקשייר מטקסטיל לאימפריה, עד 1995 ועם אחרית דבר מ-2008).",
+    "later_editions": "ב-later-editions.json כתוב recommendation: none, והכרעת answers דחתה אותו. לא נוסף דבר לגוף או לפרק המקורות, ולכן אין מה לאמת.",
+    "lint": "node scripts/qa-lint.mjs: 0 ממצאים, exit 0.",
+    "quotes": "8 ציטוטים מסומנים ב'בלשונו', כמו ב-HEAD, כלומר בתוך המגבלה.",
+    "blurb_risk": "שלושה משפטים, תואמים לגוף, בלי ציווי ובלי ייעוץ השקעות. המשפט האחרון מסתייג במפורש: 'לא נוסחת התעשרות'.",
+    "front_matter_yaml": "ה-front matter נקרא כ-YAML תקין, וארבעת השדות שהשתנו מוקפים במירכאות."
+  },
+  "open_items": [
+    "רישום בלבד, לא בקובץ הספר: ב-../decisions.json, ב-q3, שדה recommendation עדיין ממליץ על 'לוונסטין', ושדה answer אומר 'ההמלצה הוחלה'. מי שיקרא את הקובץ בלי ההקשר יחשוב שהוחלה 'לוונסטין'. כדאי שהמתזמר יוסיף ל-answer משפט: ההמלצה בהודעה המרוכזת הייתה 'לואנסטיין' (האפשרות השלישית). גם ב-reason של הכרעת q3 ב-rewrite-review/decisions.json נשארה הערה על answer_option 0, שכבר לא רלוונטית.",
+    "ממצאים שנדחו ועדיין מורידים ציון (כולם minor או style): coverage-02, structure-03, structure-04, structure-06, language-02/05/14/15/23/24/28/32/33/34, audio-08. לכן coverage, structure, language ו-audio מקבלים 4.",
+    "ניקוד חד-פעמי של השם בפתיחה לא נוסף. ההוראה הייתה החלפת הכתיב בלבד, ו-lint נקי."
+  ],
+  "summary": "כל שינוי בקובץ תואם את תשובות אסף. בגוף הוחלף רק כתיב שם המחבר ל'לואנסטיין', ב-76 מופעים. ב-front matter עודכנו blurb, subtitle, note ו-author_he לפי q1, q2, q5 ו-q3, וה-subtitle אומת מול העותק. lint נקי, והציטוטים בתוך המגבלה. accuracy ו-fidelity עלו ל-5, כי ה-blurb כבר לא סותר את הגוף. audio עלה ל-4, כי audio-04 נסגר."
+}

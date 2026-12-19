@@ -1,0 +1,91 @@
+{
+  "book": "the-complete-turtletrader-michael-covel",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "Covel's thesis: Dennis's experiment proved that trading can be taught (nurture beats nature), but after the program closed the rules alone were not enough, and the Turtles who succeeded were the ones with drive, toughness and business sense (book-copy lines 664-672, 6976-6977, 7692-7697, 7758-7767). The rewritten summary presents this correctly in paragraphs 1, 5, 34, 37 and 38, attributes nearly every interpretive claim to Covel, Dennis, Eckhardt or a named Turtle, and has no invented content that I could find. The only real distortion is about Parker in paragraph 32. Risk: no investment advice (the rules are taught material and the tip boxes are described in the third person as the author's view), no quote over 15 words, and the claims about living people are attributed and balanced. Buffett is not mentioned in the body. The blurb still contradicts the body; that is open question q1, see fidelity-04.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 32, "quote": "ולא היה מהמרוויחים הגדולים בתקופת דניס" },
+      "problem": "As written, a listener hears that Parker was not a strong trader under Dennis. Covel says the opposite: after a losing first year Parker had three stellar years (129% in 1985 and 124% in 1986 in Table 7.1). He did not make the most money because of how Dennis allocated capital, not because of his performance. The summary drops the cause Covel gives, and that reverses his point. It also clashes with paragraph 24, which reports Parker's 124% year and his cut allocation.",
+      "evidence": { "url": "book-copy", "line": "6454-6459", "excerpt": "regrouping to have three stellar years ... he did not make the most money while working for Dennis, in large part due to Dennis's allotment of allocations, not his performance" },
+      "proposal": {
+        "old": "פרקר עצמו סיים את השנה הראשונה כצב בהפסד של עשרה אחוזים, ולא היה מהמרוויחים הגדולים בתקופת דניס.",
+        "new": "פרקר עצמו סיים את השנה הראשונה כצב בהפסד של עשרה אחוזים, ואחריה היו לו שלוש שנים מצוינות. לפי קובל, הוא לא הרוויח בתקופת דניס יותר מכולם בעיקר בגלל ההקצאות, ולא בגלל הביצועים."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "רק פיל לו לא נכנס, כי לפי כלל פרטי שלו" },
+      "problem": "The paragraph reads as if the Turtles who kept adding to the cocoa trade were the ones who broke the rules. In the book, Keefer says they added because they were 'allowed to add on'. The departure from the training was Phil Lu's: he skipped the trade because of a private rule, and Covel writes that this was 'clearly against how they had been trained'. The anecdote is accurate, but the summary puts the label 'exception to the rules' on the wrong side.",
+      "evidence": { "url": "book-copy", "line": "4720-4721, 4731-4733", "excerpt": "We generated the whole move because we were allowed to add on ... Lu's decision to not take the trade clearly was against how they had been trained." },
+      "proposal": {
+        "old": "בעסקת קקאו, הצבים הוסיפו עוד ועוד, דחפו בעצמם את המחיר למעלה, וכשהקנייה שלהם נגמרה השוק קרס. רק פיל לו לא נכנס, כי לפי כלל פרטי שלו",
+        "new": "בעסקת קקאו, הצבים הוסיפו עוד ועוד, כפי שהותר להם, דחפו בעצמם את המחיר למעלה, וכשהקנייה שלהם נגמרה השוק קרס. רק פיל לו לא נכנס, ודווקא זו הייתה החריגה מההכשרה, כי לפי כלל פרטי שלו"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 38, "quote": "לצד המסר הזה, הספר עצמו מתעד גם את הצד המורכב." },
+      "problem": "Each item in the closing list is in the book (unequal allocations; deviations from the rules; figures Covel could not verify, lines 5382-5388; a teacher who 'had a difficult time disciplining himself', line 5697; the Turtles succeeding inside a protected setting where Dennis 'covered the overhead', lines 7671-7674 and 7718-7728). The setup 'alongside this message', which sets the material against Covel's hopeful message, is the summary's own framing. Covel presents these points as part two of the same lesson, not as a counterweight. This is fine as it stands. The editor may want to soften it so it is not heard as a critique of Covel.",
+      "evidence": { "url": "book-copy", "line": "5696-5697", "excerpt": "He knew enough to make his students do the right thing, but had a difficult time disciplining himself." },
+      "proposal": {
+        "old": "לצד המסר הזה, הספר עצמו מתעד גם את הצד המורכב.",
+        "new": "לצד המסר הזה, וכחלק מאותו לקח, הספר מתעד גם את הצד המורכב."
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "field": "blurb", "quote": "מבוססת על ביקורות מקצועיות מלאות, ובהן SFO, MTA, Publishers Weekly וברט סטינברגר" },
+      "problem": "This is not a new question. It adds information to q1 in decisions.json. Until q1 is decided, the current blurb is wrong: it says the summary is based on reviews and includes their criticism, but the body is written from the book and has no reviews in it. I checked the replacement text proposed in q1 against the copy, and it matches the book except for one detail. 'גייס בשנת 1983' leaves out the second class: the Turtles were recruited in 1983 and 1984 for two classes, and the second class got only one week of training. Suggested fix: 'גייס בשנים 1983 ו-1984 שתי קבוצות של מתחילים, לימד אותם שיטה של מעקב מגמה'. Or keep '1983' and change 'בשבועיים' to 'בהכשרה קצרה'. If Asaf chooses to keep the current blurb, this becomes a critical misattribution of sources.",
+      "evidence": { "url": "book-copy", "line": "196-198", "excerpt": "an experiment with a group of would-be apprentice traders recruited during 1983 and 1984 for two trading \"classes.\"" },
+      "proposal": { "old": "(see q1)", "new": "Approve the q1 replacement, with '1983' changed to 'בשנים 1983 ו-1984' or 'בשבועיים' changed to 'בהכשרה קצרה'" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 34, "quote": "והרגולטור קבע שהחברה המנהלת אחראית למעשיו" },
+      "problem": "This is not a new question. It adds information to q3 in decisions.json. The paragraph matches the book exactly (lines 7053-7074). I also checked the regulator's own announcement. The CFTC order of January 16, 2007 found Acceleration Capital liable for the misappropriation by its former agent Toby Wayne Denniston. The principal it names is Yuri Plyam. Curtis Faith is not named in the announcement. So the wording in the summary, which does not attribute the embezzlement to Faith, is accurate and backed by a primary source. That supports option 1 or option 2 in q3. Whichever option is chosen, the summary should not call the fund 'Faith's fund' or say that Faith was sanctioned. It currently does neither.",
+      "evidence": { "url": "https://www.cftc.gov/PressRoom/PressReleases/pr5277-07", "excerpt": "Acceleration Capital ... is liable for Denniston's misappropriation of funds and false statements to customers" },
+      "proposal": { "old": "(see q3)", "new": "No textual change needed for accuracy; the decision stays with Asaf under q3" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 3, "quote": "את השם צבים נתן דניס אחרי ביקור בחוות גידול צבים בסינגפור" },
+      "problem": "This is accurate to the book (preface, lines 198-206), and the paragraph is framed as the preface. later-editions.json shows that Covel's own site later reported that participants disputed this origin. That is outside the 2007 text, and adding it is a separate decision (later-editions.json). Until then, a light attribution keeps the sentence true even if the addition is made: 'לפי ההקדמה, את השם צבים נתן דניס...'.",
+      "evidence": { "url": "book-copy", "line": "199-206", "excerpt": "He had been on a trip to Singapore and visited a turtle-breeding farm." },
+      "proposal": {
+        "old": "את השם צבים נתן דניס אחרי ביקור",
+        "new": "לפי קובל, את השם צבים נתן דניס אחרי ביקור"
+      },
+      "confidence": 0.6
+    }
+  ],
+  "checked_without_findings": [
+    "Thesis and its two parts: paragraphs 1, 5 and 37 against lines 664-672 and 7692-7768; paragraph 34 against 6976-6977 and 7091-7097",
+    "Interpretive attributions to Covel: the movie as a catalyst (1484-1486), mass merchandiser and publisher analogies (2801-2826), flying a plane (2276-2279), percent accuracy means nothing (3082), robustness to parameter changes (3318-3320), no fundamental expertise needed (3707-3709), Parker first to reduce leverage (5896-5897), Shanks camouflaging competition (6066-6068), the Faith WSJ figure (5039-5059, 5382-5388), the clients exiting at the bottom (6380-6384), deliberate practice like surgeons (7768-7783)",
+    "Tip boxes: paragraphs 17 and 20 match Tips #4 and #10 (3260-3270, 3884-3888), reported in the third person as the author's view",
+    "Risk, advice: the rules are described as what Dennis and Eckhardt taught; the opening and closing say the summary is not advice; nothing is addressed to the listener",
+    "Risk, quotes: 8 marked quotes, 7-15 English words each (rewrite-map quotes); I found no unmarked near-verbatim passages over 25 words",
+    "Risk, living people: Faith (paragraphs 25, 34) has his own version and his admission of the silver error included; Sands (paragraph 31) has his own version, including that he did nothing illegal; Dennis's 1988 lawsuit (paragraph 28) includes the court-approved settlement and no admission of wrongdoing (5638-5647); net-worth estimates are limited to the attributed Parker/Sands comparison (6429-6430)",
+    "Buffett: not mentioned in the body or the blurb, so the 19.12.2026 instruction does not apply"
+  ]
+}

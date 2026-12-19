@@ -1,0 +1,175 @@
+{
+  "book": "buffett-the-making-of-an-american-capitalist",
+  "round": "rewrite",
+  "primary_source": {
+    "copy": "/home/claude/book-copies/buffett-the-making-of-an-american-capitalist.txt (text conversion of the EPUB listed in qa/copies.json)",
+    "edition": "2008 Random House Trade Paperback Edition, Copyright 1995, 2008 by Roger Lowenstein, eISBN 978-0-8041-5060-6, with a new Afterword dated January 2008",
+    "first_published": 1995,
+    "line_refs": "line numbers in the copy text file"
+  },
+  "reading_scope": {
+    "read_fully": "the whole running text: front matter and contents (1-172), Introduction (174-208), all 23 chapters (210-5261), Afterword January 2008 (5263-5287), photo captions (5289-5362), Author's Note (5455-5470), opening of the Notes (5472-5478), About the Author (7806-7808). Second pass (at the coordinator's request) completed the previously partial ranges: ch6 1508-1560, ch8 2071-2125, ch9 2252-2380, ch10 2468-2560, ch11 2742-2894, ch12 3037-3050, ch13 3229-3290, ch14 3377-3406 and 3421-3524, ch15 3563-3675, ch16 3714-3760, ch17 3847-3950, ch18 4060-4122, ch19 4122-4196, ch20 4345-4480, ch21 4502-4751, ch22 4803-4873 and 4881-5055",
+    "not_read": "source notes (5479-7799), which hold only citations",
+    "changes_after_full_reading": "Paragraphs 27, 28, 29, 32, 36 and 37-47 updated (old paragraph 37 split into 37-38, so later paragraphs shift by one; 52 paragraphs in total); see 'full_reading_updates' (numbers there are the new ones)"
+  },
+  "full_reading_updates": [
+    "P27: Affiliated Publications identified as owner of the Boston Globe, bought at under five times earnings (2078-2086, 2131).",
+    "P28: Wesco episode added: Blue Chip killed the Wesco merger, then bought at the pre-collapse price out of fairness; SEC suspected manipulation (2249-2307, 2342-2370).",
+    "P29: Buffett tutored Kay Graham line by line through annual reports; the buyback was his initiative (2477-2481); he left the Post board because of FCC rules after the Cap Cities deal (3390-3392).",
+    "P32: toll-bridge testimony and the judge's reading of Buffett's not visiting the plant as evidence of intent (2828-2866).",
+    "P36: Mrs. B deal without audit or inventory check, judged on character (3248).",
+    "P37-38 (new split): Cap Cities details: Berkshire as 'gorilla', 18% for about half a billion, proxy to managers, leaving the Post board (3382-3394, 3474); Scott Fetzer for $315M (3424); Buffett's 1985 Columbia critique of takeovers and junk bonds, LBOs transfer value from society to shareholders via tax savings (3450-3510); debt aversion and holding forever as both economics (tax deferral, partner selection) and character, critic's view (3492-3502).",
+    "P39 (ch15): staff of eleven, no lawyers or planners, two-man investing, autonomy, never fired a manager, remote mentor, slow growth (3607-3669).",
+    "P40 (ch16): spring 1987 sale of all but the three permanent holdings and the warning that the market could halve (3720-3722); Salomon preferred as protection from Perelman (3732-3758).",
+    "P41 (ch17): Buffett's rejection of beta as risk, the Washington Post $40M vs $80M line (3924-3930).",
+    "P42 (ch18): Coke at 13 times expected earnings and Buffett's claim of a Graham-like margin of safety (4078-4080).",
+    "P43 (ch19): Howie's farm and the chapter-title remark about commodity corn (4162-4174).",
+    "P44 (ch20): 'whitemail' criticism and Lowenstein's view of Champion (4346-4366); Wells Fargo 1990 at five times earnings (4446-4452); American Express 1991 with capped upside (4474-4478).",
+    "P45 (ch21): Salomon's loss of partnership discipline, bonuses vs shareholder returns, Buffett's 1990 vote against the bonus plan (4539-4581).",
+    "P46 (ch22): full cooperation against lawyers' advice (4903-4909), criticism that he lost his touch (5009).",
+    "P47 (ch23): Wells Fargo moved here only as an outcome (62 -> 216, line 5103)."
+  ],
+  "paragraphs": [
+    {"n": 1, "topic": "Opening: book, author, first edition 1995, 2008 paperback copy with afterword, central claim (genius of character with a personal price), not advice", "lines": "78-100, 174-208, 5457"},
+    {"n": 2, "topic": "Introduction: four decades, 29.2% vs ~11%, $10,000 in 1956 -> $125M end 1995, imitable, strangely stunted", "lines": "178-202"},
+    {"n": 3, "topic": "Ch1: childhood numbers, lemonade, bottle caps; Sidney's grocery 1869, Ernest; Ernest on stock market; father Howard in securities", "lines": "218-262"},
+    {"n": 4, "topic": "Ch1: bank closed Aug 1931, Depression, drive to be rich, Cities Service first stock lesson in patience, Emerson independence", "lines": "262-304, 280-288"},
+    {"n": 5, "topic": "Ch1: mother's rages, avoidance of conflict, Peter's question (unanswerable), fear of death", "lines": "308-340"},
+    {"n": 6, "topic": "Ch1-2: Congress 1942, Washington, running away, paper routes, farmland at 14, pinball, $9,800 by 1950", "lines": "354-452, 486-488, 550-552"},
+    {"n": 7, "topic": "Ch2: Wharton, Nebraska, searching for system, Harvard rejection, Intelligent Investor, Columbia", "lines": "488-562"},
+    {"n": 8, "topic": "Ch3: Graham, Security Analysis, intrinsic value, voting machine, margin of safety, Mr. Market", "lines": "581-641"},
+    {"n": 9, "topic": "Ch3: Columbia top grade, GEICO visit, Davidson, low-cost model, experts said too expensive, Graham's crowd saying, GEICO purchase", "lines": "643-673, 691, 735"},
+    {"n": 10, "topic": "Ch3: Graham-Newman refusal, broker in Omaha, Carnegie, night class, greedy/fearful (1987 talk, per footnote), marriage 1952", "lines": "691-699, 729, 735-759, 884"},
+    {"n": 11, "topic": "Ch3: Graham-Newman 1954, net-working-capital bargains, Rockwood arbitrage, Haloid/Xerox, Fulbright hearing 1955", "lines": "783-864"},
+    {"n": 12, "topic": "Ch3-4: Graham retires 1956, $140,000, partnership May 1956, terms (Davis), secrecy, control", "lines": "866-872, 902-928"},
+    {"n": 13, "topic": "Ch4: early results, Sanborn Map, Dempster, Harry Bottle, cornerstone quote", "lines": "930, 962-968, 986-988, 998-1016, 1102-1120"},
+    {"n": 14, "topic": "Ch4: Munger, Bottle recommendation, 'spooky', merged partnership 1962, Kiewit Plaza", "lines": "1066-1102, 1436"},
+    {"n": 15, "topic": "Ch5: Berkshire stake 1962 at $7.60, salad oil scandal, AmEx stock drop, Ross's Steak House", "lines": "1151-1177"},
+    {"n": 16, "topic": "Ch5: franchise, no Graham margin of safety, quarter of assets, court testimony, $20M profit, Disney 5%", "lines": "1179-1199, 1315-1327, 1502"},
+    {"n": 17, "topic": "Ch5: letters, yardstick beat Dow by 10 points, no market forecasting, conservative vs conventional, concentration, Noah school, ten-year record", "lines": "1201-1247, 1346-1351"},
+    {"n": 18, "topic": "Ch5: money as scorecard, $15,000 refurnishing, politics, Rotary, father's death 1964, house 1958", "lines": "1249-1293, 3538"},
+    {"n": 19, "topic": "Ch6: Go-Go, Fred Carr, closing to new accounts 1966, October 1967 letter, lowered goals", "lines": "1388-1504"},
+    {"n": 20, "topic": "Ch6: 1968 +59%, price/value, liquidation May 1969, Go-Go crash, 13-year record 29.5% vs 7.4%", "lines": "1582-1626"},
+    {"n": 21, "topic": "Ch6: Ruane/Sequoia, kept Berkshire and Diversified, think of Berkshire as a business", "lines": "1628-1640"},
+    {"n": 22, "topic": "Ch7: New Bedford, Stanton reinvesting, commodity cloth, 3/8 point, 'accident', takeover May 1965, Ken Chace", "lines": "1658-1766"},
+    {"n": 23, "topic": "Ch7: no options, return on capital yardstick, $10M at 15% vs $100M at 5%, no new capital to textiles", "lines": "1772-1804"},
+    {"n": 24, "topic": "Ch7: National Indemnity 1967, Ringwalt, float, Heider, money temporarily on deposit (ch12), Sun and Illinois bank, managers stay", "lines": "1810-1862, 3114-3116"},
+    {"n": 25, "topic": "Ch7: 1970 textile vs insurance vs bank profits, 29% ownership, chairman, keeping the mill (Faustian pact)", "lines": "1882-1910"},
+    {"n": 26, "topic": "Ch8: early 1970s public role, social ventures needing a yardstick, Boys Town Pulitzer, dominant newspaper as toll bridge", "lines": "1934-2004"},
+    {"n": 27, "topic": "Ch8: nifty fifty, risk wherever investors imitate, 1973-74 crash, Washington Post $100M vs $400M, Affiliated (Boston Globe) 107 days under 5x earnings, Berkshire falls, Forbes Oct 1974", "lines": "2014-2185"},
+    {"n": 28, "topic": "Ch9: Munger 'no-man', invert, Blue Chip float, See's $25M and book value lesson, Wesco merger killed and fair-price buying, SEC suspicion and probe 1974-76, simplification, vice chairman", "lines": "2195-2437"},
+    {"n": 29, "topic": "Ch10: Kay Graham, letter, board 1974, line-by-line tutoring, shareholder orientation, buyback on his initiative, $10M -> $205M by 1985, left board after Cap Cities", "lines": "2443-2585, 3390-3392"},
+    {"n": 30, "topic": "Ch10: GEICO crisis 1975-76, Byrne at Graham's house, cost advantage, 500,000 shares, Gutfreund underwriting, quadrupling", "lines": "2587-2653"},
+    {"n": 31, "topic": "Ch10: Graham's death 1976, Intelligent Investor revision disagreement, Fisher and Munger influence, fidelity to Graham", "lines": "2603, 2673-2683"},
+    {"n": 32, "topic": "Ch11: Buffalo Evening News 1977, Sunday edition, antitrust suit, toll-bridge testimony, judge reads no plant visit as intent, injunction, appeal 1979, strike 1980, Courier-Express folds 1982, monopoly profits", "lines": "2697-2942"},
+    {"n": 33, "topic": "Ch11: profit-sharing refusal, pay rank 7th -> 30th, one paper fewer, 1972 letter on second papers, 'got his monopoly'", "lines": "2944-2972"},
+    {"n": 34, "topic": "Ch12: Susie moves out 1977, Astrid, annual letters begin, 1979 'Death of Equities', cheery consensus quote, 'Dow bond'", "lines": "3000-3030, 3050-3076"},
+    {"n": 35, "topic": "Ch12: letters' themes: inflation (wrongly permanent), acquisition 'kiss', manager-owner relation, charity plan, no split, 1983 principles", "lines": "3104-3184"},
+    {"n": 36, "topic": "Ch13: Mrs. B, NFM 1983 deal without audit (character), moat, textile parade analogy, turnarounds, mill closed 1985, Chace's verdict", "lines": "3194-3336"},
+    {"n": 37, "topic": "Ch14: Cap Cities/ABC 1985 $3.5B, Buffett as 'gorilla', 18% for about half a billion, proxy to managers, leaves Post board (FCC), 16x earnings, Scott Fetzer $315M", "lines": "3358-3408, 3418-3426, 3474"},
+    {"n": 38, "topic": "Ch14: 1985 Columbia critique of takeovers and junk bonds, LBOs transfer value via tax savings, debt aversion, holding forever as economics and character, young critic", "lines": "3438-3510"},
+    {"n": 39, "topic": "Ch15: folk hero, annual meetings as cult, staff of eleven, autonomy, never fired a manager, remote mentor, slow growth, autobiographical shadings", "lines": "3528-3552, 3542-3544, 3607-3669"},
+    {"n": 40, "topic": "Ch16: insurance odds, premiums 185 -> 134, 1985 turn, spring 1987 sale and 50% warning, Salomon $700M convertible preferred vs Perelman, misjudged, Black Monday", "lines": "3684-3722, 3732-3770, 3806-3816"},
+    {"n": 41, "topic": "Ch17: Efficient Market Theory, Columbia 1984, coin-flippers and orangutans, nine Graham-and-Dodd managers, beta vs risk, futures as casino, crash as blow to theory", "lines": "3826-3846, 3924-3986"},
+    {"n": 42, "topic": "Ch18: Coca-Cola 1988-89, $1.02B for 7%, bond-coupon valuation, guidelines, toll-bridge brand, 52 years, 13x earnings and Graham-like margin of safety, $3.75B", "lines": "4006-4048, 4078-4080"},
+    {"n": 43, "topic": "Ch19: inheritance views, food stamps image, Howie's farm and commodity corn, foundation small, causes, Lowenstein's critique, plan to leave stock to Susie then foundation", "lines": "4126-4174, 4210-4288"},
+    {"n": 44, "topic": "Ch20: rhinophobia, Gillette/USAir/Champion convertibles $1.3B, 'whitemail' criticism and Champion, USAir 'unforced error', Wells Fargo 1990, American Express 1991", "lines": "4336-4368, 4446-4494"},
+    {"n": 45, "topic": "Ch21-22: Salomon's lost partnership discipline and bonuses, Buffett's 1990 vote, Mozer's false bids, delayed disclosure, August 1991 crisis, partial reversal, interim chairman, reputation quote", "lines": "4539-4581, 4607-4679, 4769-4795, 4881"},
+    {"n": 46, "topic": "Ch22: apology to Congress, Maughan, full cooperation, bonus cuts and defections, criticism, no indictment May 1992, $290M settlement, stepped down June 1992, mixed verdict", "lines": "4875-4877, 4903-5009, 5059-5089"},
+    {"n": 47, "topic": "Ch23: early 1990s moves incl. Wells Fargo outcome, Berkshire $32,100 end 1995, 27.68% over 31 years vs Dow 10.31%, pure investor, 19th largest", "lines": "5101-5127"},
+    {"n": 48, "topic": "Ch23: Disney buys Cap Cities $19.5B, ~$2.5B profit, rest of GEICO $2.3B, super-cats, size and franchise risks, Class B, price above what he'd pay", "lines": "5129-5171"},
+    {"n": 49, "topic": "Ch23: Lowenstein's conclusion: growth/value illusory, speculation definition, holding on and fear of death (interpretation), Great Explainer, few victims except Buffalo, investments as relationships", "lines": "5181, 5199-5203, 5237-5251"},
+    {"n": 50, "topic": "Afterword 2008: autograph, little changed, ~16% since, market x2 vs Berkshire x6, never lose money, dot-com, 2007 crisis $45B liquid", "lines": "5267-5279"},
+    {"n": 51, "topic": "Afterword 2008: Susie's death 2004, marriage to Astrid, 2006 pledge 85% with five-sixths to Gates Foundation, circle of competence, giving chapter", "lines": "5285-5287"},
+    {"n": 52, "topic": "Closing summary and not-advice statement", "lines": "summary of the whole book"}
+  ],
+  "quotes": [
+    {"he": "אדם אינו צודק ואינו טועה רק משום שההמון חולק עליו", "source": "Graham, quoted in ch3, line 673", "en": "You are neither right nor wrong because the crowd disagrees with you.", "en_words": 12},
+    {"he": "מנסים להיות חמדנים כשאחרים מפחדים, ולפחד מאוד כשאחרים חמדנים", "source": "Buffett, 1987 talk to Capital Cities/ABC (book footnote line 884), quoted in ch3, line 759", "en": "You try to be greedy when others are fearful and you try to be very fearful when others are greedy.", "en_words": 20},
+    {"he": "לעולם אין לסמוך על מכירה טובה. מחיר הקנייה צריך להיות מושך כל כך, שגם מכירה בינונית תניב תוצאות טובות", "source": "Buffett letter to partners, ch4, line 1120", "en": "Never count on making a good sale. Have the purchase price be so attractive that even a mediocre sale gives good results.", "en_words": 22},
+    {"he": "לא אנטוש גישה שאת ההיגיון שלה אני מבין, גם אם פירוש הדבר ויתור על רווחים גדולים וקלים לכאורה", "source": "Buffett letter to partners, October 1967, ch6, line 1488", "en": "I will not abandon a previous approach whose logic I understand even though it may mean forgoing large, and apparently easy, profits", "en_words": 22},
+    {"he": "מחיר הוא מה שמשלמים, ערך הוא מה שמקבלים", "source": "Buffett to partners, ch6, line 1584", "en": "Price is what you pay, value is what you get.", "en_words": 10},
+    {"he": "עכשיו הזמן להשקיע ולהתעשר", "source": "Buffett to Forbes, October 1974, ch8, line 2185", "en": "Now is the time to invest and get rich.", "en_words": 9},
+    {"he": "העתיד לעולם אינו ברור. משלמים בשוק המניות מחיר גבוה מאוד על הסכמה עליזה", "source": "Buffett essay in Forbes, 1979, ch12, line 3070", "en": "The future is never clear; you pay a very high price in the stock market for a cheery consensus.", "en_words": 19},
+    {"he": "מי שיפסיד כסף לחברה, אגלה הבנה. מי שיפסיד לה שמץ מהמוניטין, אהיה חסר רחמים", "source": "Buffett's congressional testimony on Salomon, September 1991, ch22, line 4881", "en": "Lose money for the firm and I will be understanding; lose a shred of reputation for the firm, and I will be ruthless.", "en_words": 23}
+  ],
+  "proportions": {
+    "opening_and_introduction": 2,
+    "childhood_youth_ch1_ch2": 5,
+    "graham_and_beginnings_ch3_ch4": 7,
+    "partnership_years_ch5_ch6": 7,
+    "berkshire_takeover_and_1970s_ch7_ch10": 10,
+    "buffalo_and_letters_ch11_ch12": 4,
+    "1980s_ch13_ch17": 5,
+    "coca_cola_family_convertibles_ch18_ch20": 3,
+    "salomon_ch21_ch22": 2,
+    "final_chapter_ch23": 3,
+    "afterword_2008": 2,
+    "closing": 1,
+    "note": "52 paragraphs (ch14 now has 2). The early chapters (formation of the method) get relatively more space than their page share because the book's central argument is built there; the long Salomon narrative (ch21-22, ~13% of the text) is compressed to 2 paragraphs."
+  },
+  "background_sources": [
+    {
+      "fact": "Warren Buffett died on 1 December 2026, aged 96 (Berkshire Hathaway announcement).",
+      "url": "https://abc7.com/story/warren-buffett-legendary-investor-philanthropist-dies-age-96/20108246/",
+      "verified": "WebFetch 2026-12-19: headline 'Warren Buffett, legendary investor and philanthropist, dies at 96'; Berkshire Hathaway confirmed; page says 'Tuesday', publication metadata 1 Dec 2026.",
+      "where_used": "Sources section only, per the orchestrator's update of 19.12.2026. The body puts Buffett in the past tense and anchors time-bound statements ('כשנכתב הספר', 'בינואר אלפיים ושמונה')."
+    }
+  ],
+  "advice_risk_handling": [
+    "No second-person investment address anywhere in the body; imperative quotes were rendered impersonally (Graham's saying, the 'greedy/fearful' line, the Dempster cornerstone, the Salomon testimony).",
+    "Every rule or opinion is attributed to Buffett, Graham, Munger or Lowenstein; Lowenstein's interpretations (fear of death, philanthropy critique, Buffalo critique) are marked as his.",
+    "Companies and prices appear only as historical examples with their years; mistakes and costs (See's near-miss on book value, Dempster layoffs, USAir, the textile mill, Salomon as a mediocre investment) are kept to avoid a success-only picture.",
+    "The 'greedy/fearful' quote is dated to the 1987 talk per the book's own footnote, not presented as a timeless instruction.",
+    "Opening and closing both state that the summary describes the book and is not investment advice and does not promise returns."
+  ],
+  "conflicts_with_previous_summary": [
+    {
+      "previous": "The previous text stated it was based on three reviews (Kirsch, Halverson, Madrick), made no claim to direct reading, and that the 2008 afterword was not read and is excluded; the blurb says it covers only the 1995 book and not any update.",
+      "book": "The copy is the 2008 paperback with an Afterword dated January 2008 (lines 78-80, 158, 5263-5287).",
+      "resolution": "Rewritten from the copy; the afterword is summarized in paragraphs 50-51. The blurb (front matter) still describes the old method and scope: escalated as q1."
+    },
+    {
+      "previous": "Paragraph on the employees: 'בהערה בסוף המאמר, המבקר דן ביחס לעובדים. הוא מספר על בקשת תגמול בעיתון שהיה קשור לבאפט' (attributed to a reviewer, vague).",
+      "book": "Ch11: after the Courier-Express folded, Buffalo News managers asked about newsroom profit-sharing; Buffett replied nothing anyone in the newsroom could do affects profits; pay rank fell from 7th to 30th (lines 2944-2952).",
+      "resolution": "Stated precisely and attributed to the book in paragraph 33."
+    },
+    {
+      "previous": "Body spelled the author 'לוונסטין' while author_he is 'רוג'ר לואנשטיין'.",
+      "book": "Roger Lowenstein.",
+      "resolution": "Body keeps 'לוונסטין' (same as the when-genius-failed body); spelling escalated as q3."
+    }
+  ],
+  "confirmed_from_previous_summary": [
+    "Lowenstein was a Wall Street Journal reporter; the book rests on interviews with family, friends and associates, and Buffett neither collaborated nor interfered (Author's Note, lines 5457-5461).",
+    "Graham's approach looked for companies so cheap as to be free of risk, and Graham himself was nearly ruined after 1929 (lines 595-601).",
+    "The father's job and savings were lost when his bank closed in 1931 (line 262); the book links the hard years to Buffett's drive to be rich while calling such causation unanswerable (lines 268-270, 340).",
+    "American Express bought during a crisis of confidence, GEICO recapitalized when in trouble, Washington Post as a dominant local franchise, USAir as a mistake, Salomon role after 1991 scandal, Berkshire as a textile company redeployed.",
+    "Stretches without buying (1969 liquidation; three years without a common stock before Coca-Cola).",
+    "Tax deferral as one economic benefit of long holding: confirmed on full reading (ch14, line 3496 'a buy-and-hold investor put off the tax man'; footnote 3522), alongside the partnership letter on the largest after-tax compound rate (1209-1213). Kept briefly in paragraph 38. (After the first, partial reading this had been listed as a conflict; that was wrong and has been removed.)",
+    "Criticism of Buffett's slow philanthropy and the 'piling and heaping' theme (lines 4214-4234, Ann Landers quote 4222)."
+  ],
+  "book_internal_notes": [
+    "Compound-rate figures differ by span: 29.2% (Buffett's overall record, Introduction line 180, ch23 line 5129), 29.5% (partnership 1957-69, line 1626), 27.68% (Berkshire stock 1965-95, line 5121), 27% (first three decades, Afterword line 5273). The summary uses each with its own span.",
+    "The 'greedy when others are fearful' passage sits in the night-class scene but the book's footnote (line 884) says it is from a 1987 talk; the summary follows the footnote.",
+    "See's purchase: the book says Buffett and Munger 'got the opportunity' in 1971 (line 2217) without a closing date; the summary says only 'דרך בלו צ'יפ' without a year.",
+    "Disney stake year is not stated explicitly (around Mary Poppins, 1965-66, lines 1315-1325); summary says 'באמצע שנות השישים'.",
+    "Copyright page says the paperback text is 'in slightly different form' than the 1995 hardcover (line 88); differences are not specified."
+  ],
+  "glossary_candidates": [
+    {"en": "Roger Lowenstein", "he": "לוונסטין", "note": "author_he is 'רוג'ר לואנשטיין'; bodies of this book and when-genius-failed use 'לוונסטין'. Needs one canonical form (q3). Pronounced LOH-ən-styne."},
+    {"en": "Omaha", "he": "אומהה", "note": "as in the-snowball"},
+    {"en": "Howard Buffett (father)", "he": "הווארד באפט"},
+    {"en": "Leila Buffett", "he": "ליילה"},
+    {"en": "Susan (Susie) Thompson Buffett", "he": "סוזן תומפסון, סוזי"},
+    {"en": "Don Danly", "he": "דון דנלי"},
+    {"en": "Cities Service", "he": "סיטיז סרוויס"},
+    {"en": "Harry Bottle", "he": "הרי בוטל"},
+    {"en": "Diversified Retailing", "he": "דייברסיפייד ריטיילינג"},
+    {"en": "Buffalo Evening News / Courier-Express", "he": "הבאפלו איבנינג ניוז / הקורייר אקספרס"},
+    {"en": "Deryck Maughan", "he": "דריק מוהן", "note": "existing draft entry scoped to the-snowball; extend scope"},
+    {"en": "Existing scoped drafts used here", "he": "גייקו, סלומון ברדרס, גוטפרוינד, פול מוזר, קתרין גרהם, קפיטל סיטיז, סיז קנדיז, בלו צ'יפ סטמפס, נשיונל אינדמניטי, רוז בלומקין, נברסקה פרניצ'ר מארט, דמפסטר, ביאטריס, סנבורן מאפ, רוקווד, גרהם ניומן, קן צ'ייס, סיברי סטנטון, ג'ק רינגוולט, לורימר דייווידסון, ג'ק בירן, סקוט פצר, אסטריד מנקס, קיוויט פלאזה, ניקולס בריידי, אמריקן אקספרס, קרן סקויה / ביל רואן, פלוֹט", "note": "add buffett-the-making-of-an-american-capitalist to their scope"}
+  ],
+  "previous_sources_removed": "The three reviews (Kirsch/LA Times, Halverson/CSM, Madrick/NYRB), the reviewer-profile pages, the PRH and author pages and the cover image are no longer cited: the new body is written from the copy only.",
+  "word_count_estimate": 6800
+}

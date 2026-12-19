@@ -1,0 +1,19 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 7,
+      "quote": "הוקינס"
+    },
+    "problem": "\"קינס\" במקום \"קיינס\" (John Maynard Keynes)",
+    "proposal": {
+      "old": "הוקינס",
+      "new": "הוקיינס"
+    },
+    "confidence": 1
+  }
+]

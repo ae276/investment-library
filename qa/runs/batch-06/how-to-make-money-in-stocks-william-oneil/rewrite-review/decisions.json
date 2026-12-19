@@ -1,0 +1,341 @@
+{
+  "book": "how-to-make-money-in-stocks-william-oneil",
+  "round": 1,
+  "stage": "rewrite-review",
+  "decisions": [
+    {
+      "findings": ["facts-01"],
+      "decision": "accept",
+      "reason": "בספר כתוב רק שנורתרן פסיפיק 'chartered as the first transcontinental railroad' (שורה 1315), והמסלול הבין יבשתי הראשון הושלם ב-1869 על ידי קווים אחרים. השמטת 'הראשונה' מסירה טענה היסטורית שגויה בקול הסיכום.",
+      "evidence": { "url": "book-copy", "line": 1315, "excerpt": "Northern Pacific was chartered as the first transcontinental railroad." },
+      "change": { "old": "מנורתרן פסיפיק, מסילת הרכבת הבין יבשתית הראשונה,", "new": "מנורתרן פסיפיק, מסילת רכבת בין יבשתית," }
+    },
+    {
+      "findings": ["facts-02"],
+      "decision": "accept",
+      "reason": "בספר: 'a number of them are also bottom buyers' (שורה 1377), כלומר חלק מהמוסדיים שחקר, לא 'רבים'.",
+      "evidence": { "url": "book-copy", "line": 1377, "excerpt": "I have found that a number of them are also “bottom buyers.”" },
+      "change": { "old": "וגם מוסדיים רבים קונים בתחתיות", "new": "וגם לא מעט מוסדיים קונים בתחתיות" }
+    },
+    {
+      "findings": ["facts-03", "fidelity-02"],
+      "decision": "modify",
+      "reason": "שני הסוקרים צודקים: בספר (שורה 2751) החזקה של שמונה שבועות חלה על עלייה של עשרים אחוז בפחות משמונה שבועות, ו'החזקות מכולן' רק על זינוק בשבוע עד ארבעה שבועות. הנוסח שלי מפריד את הכללים, מנסח את ההחזקה כהמלצה ('should be held') ולא כהרגל אישי בהווה, ושומר על 'In many cases'.",
+      "evidence": { "url": "book-copy", "line": 2751, "excerpt": "In many cases, stocks that advance dramatically by 20% or more in only one to four weeks are the most powerful stocks of all" },
+      "change": {
+        "old": "מניות שעולות עשרים אחוז בפחות משמונה שבועות הן לעיתים החזקות מכולן, ולכן הוא מחזיק אותן לפחות שמונה שבועות.",
+        "new": "את המניה שעלתה עשרים אחוז בפחות משמונה שבועות הוא מציע להחזיק לפחות שמונה שבועות, ומניות שמזנקות כך בשבוע עד ארבעה שבועות הן לדבריו לעיתים קרובות החזקות מכולן."
+      }
+    },
+    {
+      "findings": ["facts-04"],
+      "decision": "accept",
+      "reason": "בספר: 'normally between a few weeks and three months' (שורה 2797).",
+      "evidence": { "url": "book-copy", "line": 2797, "excerpt": "Most of your losers will be held for much shorter periods, normally between a few weeks and three months." },
+      "change": { "old": "והמפסידות בדרך כלל שבועות ספורים", "new": "והמפסידות בדרך כלל בין כמה שבועות לשלושה חודשים" }
+    },
+    {
+      "findings": ["fidelity-01"],
+      "decision": "escalate",
+      "question": "q1",
+      "reason": "שינוי ב-blurb עובר לאסף, והנושא כבר פתוח ב-q1. מידע חדש לעדכון השאלה על ידי המתזמר: (א) המשפט 'מבחינה בין הספר לבין סינונים ממוחשבים, בין גרפים נבחרים לראיות ובין כלל יציאה לבין הפסד מובטח' מבטיח שלוש הבחנות ביקורתיות שהוסרו מהגוף. (ב) 'הסקירות מתייחסות גם למהדורות מאוחרות' כבר אינו נכון: אין סקירות בגוף ובמקורות, ולפי later-editions.json המהדורה הרביעית היא האחרונה של הטקסט. (ג) הנוסח המוצע ב-q1 משמיט את ההסתייגות 'אינו ייעוץ השקעות', וה-blurb מוצג בריחוף על העטיפה ומונה כלל מעשי. אני ממליץ לעדכן את הנוסח ב-q1 כך שיסתיים ב'נכתב מהמהדורה הרביעית, 2009, ואינו ייעוץ השקעות.', כפי שהציע הסוקר.",
+      "applied": false
+    },
+    {
+      "findings": ["fidelity-03"],
+      "decision": "accept",
+      "reason": "בספר שני המשפטים הם עצה לקורא ('When you see activity that impresses you, always refer to a weekly chart', שורה 4146; 'review a comprehensive chart book every week', שורה 4154), לא תיאור של הרגל שלו. התיקון גם מסיר תיאור בהווה של מעשיו.",
+      "evidence": { "url": "book-copy", "line": 4146, "excerpt": "When you see activity that impresses you, always refer to a weekly chart" },
+      "change": {
+        "old": "כשפעילות מרשימה תופסת את עינו, הוא בודק בגרף שבועי אם המניה בבסיס או רחוקה מדי מנקודת הקנייה. פעם בשבוע הוא עובר על ספר גרפים, ורושם רשימת מועמדות עם נקודת הקנייה של כל אחת.",
+        "new": "כשפעילות מרשימה תופסת את העין, הוא מציע לבדוק בגרף שבועי אם המניה בבסיס או רחוקה מדי מנקודת הקנייה. ופעם בשבוע, לדבריו, כדאי לעבור על ספר גרפים ולרשום רשימת מועמדות עם נקודת הקנייה של כל אחת."
+      }
+    },
+    {
+      "findings": ["fidelity-04"],
+      "decision": "accept",
+      "reason": "בספר אוניל כותב שהחמיץ את שתיהן (שורה 888), אבל את ההסבר על דעה שלא השתנתה הוא נותן רק ליוסטון אויל (שורה 914).",
+      "evidence": { "url": "book-copy", "line": 914, "excerpt": "my mind was slow to change when the stock suddenly altered its behavior in only nine weeks" },
+      "change": {
+        "old": "אוניל מודה שהחמיץ שתי מניות, ניו אינגלנד ניוקלאר ויוסטון אויל, כי לא שינה את דעתו כשהגרף השתנה.",
+        "new": "אוניל מודה שהחמיץ שתי מניות, ניו אינגלנד ניוקלאר ויוסטון אויל. על השנייה הוא כותב שלא שינה את דעתו כשהגרף השתנה."
+      }
+    },
+    {
+      "findings": ["fidelity-05"],
+      "decision": "modify",
+      "reason": "'כיום' מתייחס לשנת 2009 (שורה 166: 'It now analyzes more than 1,000'), ואוניל נפטר ב-2023, כך שנדרש עוגן זמן לפי הנחיית המתזמר. השתמשתי בנוסח האחיד 'כשנכתב הספר' ובזמן עבר.",
+      "evidence": { "url": "book-copy", "line": 166, "excerpt": "It now analyzes more than 1,000 of the biggest winning companies in recent market history" },
+      "change": { "old": "ולדבריו הוא מקיף כיום יותר מאלף מניות לאורך מאה עשרים וחמש שנה", "new": "ולדבריו, כשנכתב הספר, הוא הקיף יותר מאלף מניות לאורך מאה עשרים וחמש שנה" }
+    },
+    {
+      "findings": ["coverage-01"],
+      "decision": "reject",
+      "reason": "הסוקר עצמו כותב 'לא חובה'. סיפור המקור הוא המקום שבו נולדו כללי הקנייה, המכירה וכיוון השוק, והסיכום כולו בטווח האורך. מחיקת פירוט עובדתי מאומת אינה נדרשת לפי כלל."
+    },
+    {
+      "findings": ["structure-01"],
+      "decision": "reject",
+      "reason": "פסקה 45 מסכמת את עשרים ושלושת הכללים כפי שהספר עצמו מסכם אותם בפרק האחרון, והסוקר מציע גם להשאיר. החזרה משקפת את מבנה הספר."
+    },
+    {
+      "findings": ["structure-02"],
+      "decision": "modify",
+      "reason": "הבעיה אמיתית: עשרה נושאים בפסקה אחת. פיצלתי לשתי פסקאות בנקודה שהסוקר הציע (סיכון גבוה, ואחר כך שאר סוגי ההשקעות), בלי לשנות מילה.",
+      "change": { "old": "מהתיק. בהנפקות ראשוניות הוא מעדיף", "new": "מהתיק.\n\nבהנפקות ראשוניות הוא מעדיף" }
+    },
+    {
+      "findings": ["structure-03"],
+      "decision": "reject",
+      "reason": "כותרות פרקים בגוף אסורות לפי כלל 8, ושדה chapters נקבע רק אחרי ההקלטה החדשה ובשינוי front matter."
+    },
+    {
+      "findings": ["language-01", "audio-02"],
+      "decision": "accept",
+      "reason": "שני ממצאים על אותו משפט: 'שנקרא' מסמן באוזן ששמות החלקים הם שמות, והפירוק לשלושה רכיבים שווים מבהיר את חלוקת תשעת הפרקים. הוחלו יחד בהחלפה אחת.",
+      "change": {
+        "old": "החלק הראשון, מערכת מנצחת, מציג את קאן סלים בפרק של מאה גרפים, בפרק על קריאת גרפים ובשבעה פרקים, אחד לכל אות. החלק השני, להיות חכם מההתחלה, עוסק במכירה, בניהול הכסף ובטעויות נפוצות. החלק השלישי, להשקיע כמו מקצוען, עוסק",
+        "new": "החלק הראשון, שנקרא מערכת מנצחת, כולל פרק של מאה גרפים, פרק על קריאת גרפים ושבעה פרקים על קאן סלים, אחד לכל אות. החלק השני, שנקרא להיות חכם מההתחלה, עוסק במכירה, בניהול הכסף ובטעויות נפוצות. החלק השלישי, שנקרא להשקיע כמו מקצוען, עוסק"
+      }
+    },
+    {
+      "findings": ["language-02"],
+      "decision": "accept",
+      "reason": "בהקראה 'אלפיים' לבדו נשמע כמספר ולא כשנה, ו'שנת' מבהירה בלי לשנות תוכן.",
+      "change": { "old": "אחרי המפולות של אלפיים ושל אלפיים ושמונה", "new": "אחרי המפולות של שנת אלפיים ושל שנת אלפיים ושמונה" }
+    },
+    {
+      "findings": ["language-03"],
+      "decision": "modify",
+      "reason": "הבעיה אמיתית, אבל בספר כתוב '50 years ago or 100 years ago' (שורה 122), ולכן 'או' ולא 'ושל'.",
+      "evidence": { "url": "book-copy", "line": 122, "excerpt": "chart patterns are just the same today as they were 50 years ago or 100 years ago" },
+      "change": { "old": "זהים לדבריו לאלה של לפני חמישים ומאה שנה", "new": "זהים, לדבריו, לאלה של לפני חמישים או מאה שנה" }
+    },
+    {
+      "findings": ["language-04"],
+      "decision": "accept",
+      "reason": "'בהתאמה' בעברית פירושו 'לפי הסדר', והכוונה להתאמה לפיצולים.",
+      "change": { "old": "סיסקו, בהתאמה לפיצולים, עלתה", "new": "סיסקו, אחרי התאמה לפיצולי מניות, עלתה" }
+    },
+    {
+      "findings": ["language-05"],
+      "decision": "accept",
+      "reason": "משלב אחיד לפי ה-rubric: 'הכי הרבה' מדובר, ושאר הטקסט כתוב.",
+      "change": { "old": "בחרו בכל שנה את המניות שעלו הכי הרבה", "new": "בחרו בכל שנה את המניות שעלו יותר מכולן" }
+    },
+    {
+      "findings": ["language-06"],
+      "decision": "accept",
+      "reason": "'דוגמה ל' היא מילת היחס התקנית.",
+      "change": { "old": "מאה וחמש דוגמאות של התבנית", "new": "מאה וחמש דוגמאות לתבנית" }
+    },
+    {
+      "findings": ["language-07"],
+      "decision": "modify",
+      "reason": "בספר: 'from around the 12% to 15% range to upwards of 33%' (שורה 656). הנוסח שלי מבהיר שזה טווח תחתון אחד וגבול עליון אחד, במקום 'או' שמבלבל.",
+      "evidence": { "url": "book-copy", "line": 656, "excerpt": "varies from around the 12% to 15% range to upwards of 33%" },
+      "change": { "old": "נעה בדרך כלל בין שנים עשר או חמישה עשר אחוזים לשליש", "new": "נעה בדרך כלל בין טווח של שנים עשר עד חמישה עשר אחוזים לבין שליש" }
+    },
+    {
+      "findings": ["language-08"],
+      "decision": "modify",
+      "reason": "חסר פועל. בספר 'The handle should also be above the stock’s 10-week moving average' (שורה 686), ולכן 'נמצאת' מדויק יותר מ'נשארת'.",
+      "evidence": { "url": "book-copy", "line": 686, "excerpt": "The handle should also be above the stock’s 10-week moving average price line." },
+      "change": { "old": "ומעל הממוצע הנע של עשרה שבועות", "new": "ונמצאת מעל הממוצע הנע של עשרה שבועות" }
+    },
+    {
+      "findings": ["language-09"],
+      "decision": "accept",
+      "reason": "חסר מושא, והמשפט נקרא כאילו ליוורמור כינה מישהו אחר.",
+      "change": { "old": "שליוורמור כינה נקודת ציר", "new": "שליוורמור כינה אותה נקודת ציר" }
+    },
+    {
+      "findings": ["language-10"],
+      "decision": "accept",
+      "reason": "אומת מול העותק: 'It wedged up along its low points' (שורה 890), כלומר שפלים שעולים בהדרגה. הנוסח החדש ברור יותר בשמיעה ונאמן לספר.",
+      "evidence": { "url": "book-copy", "line": 890, "excerpt": "The handle was also too short and did not drift down to create a shakeout. It wedged up along its low points." },
+      "change": { "old": "ידית שמטפסת לאורך השפלים שלה, במקום לרדת", "new": "ידית ששפליה עולים בהדרגה, במקום לרדת" }
+    },
+    {
+      "findings": ["language-11"],
+      "decision": "accept",
+      "reason": "שלילה כפולה; אותה משמעות בניסוח שקל לשמוע.",
+      "change": { "old": "שלא לקנות מניה שהרווח שלה ברבעון האחרון לא עלה בשמונה עשר או עשרים אחוז לפחות", "new": "לא לקנות מניה שהרווח שלה ברבעון האחרון עלה בפחות משמונה עשר או עשרים אחוז" }
+    },
+    {
+      "findings": ["language-12"],
+      "decision": "accept",
+      "reason": "'את' מסמן את המושא המוקדם ומונע קריאה של 'הוא' כאוגד.",
+      "change": { "old": "רווח חד פעמי, כמו ממכירת נדל\"ן, הוא מוריד מהחישוב", "new": "את הרווח החד פעמי, כמו ממכירת נדל\"ן, הוא מוריד מהחישוב" }
+    },
+    {
+      "findings": ["language-13"],
+      "decision": "accept",
+      "reason": "'עד ... לפחות' נשמע סותר; הכוונה לרף מינימום.",
+      "change": { "old": "כרף של עשרים וחמישה עד חמישים אחוז לפחות", "new": "כרף מינימלי של עשרים וחמישה עד חמישים אחוז" }
+    },
+    {
+      "findings": ["language-14"],
+      "decision": "modify",
+      "reason": "תיקון התחביר של הסוקר, ובנוסף עוגן זמן לפי הנחיית המתזמר, כי 'מחשבת' מתאר את החברה בהווה. בספר: 'We show them in many of our institutional products' (שורה 1187), ולכן 'פרסמה'.",
+      "evidence": { "url": "book-copy", "line": 1187, "excerpt": "We show them in many of our institutional products as well as in Daily Graphs" },
+      "change": { "old": "ומדד ליציבות הרווחים שהחברה שלו מחשבת.", "new": "ומזכיר גם מדד ליציבות הרווחים, שהחברה שלו פרסמה כשנכתב הספר." }
+    },
+    {
+      "findings": ["language-15"],
+      "decision": "reject",
+      "reason": "'מובילות ראשונות' תקין ומובן; העדפת סגנון בלי כלל."
+    },
+    {
+      "findings": ["language-16"],
+      "decision": "accept",
+      "reason": "'פעם הרווח' נשמע כ'once'; 'פי ... מהרווח' הוא הניסוח התקני למכפלה.",
+      "change": { "old": "לשלם עשרים וחמש עד חמישים פעם הרווח", "new": "לשלם פי עשרים וחמישה עד פי חמישים מהרווח" }
+    },
+    {
+      "findings": ["language-17"],
+      "decision": "accept",
+      "reason": "בספר המכפיל ירד לשתיים (שורה 1255), וההפניה 'אותו' עלולה להישמע כמחיר המניה.",
+      "evidence": { "url": "book-copy", "line": 1255, "excerpt": "watched in disbelief as the stock declined to a P/E ratio of 2" },
+      "change": { "old": "וראה אותו יורד לשתיים", "new": "וראה את המכפיל יורד לשתיים" }
+    },
+    {
+      "findings": ["language-18"],
+      "decision": "accept",
+      "reason": "בספר 'to the majority' (שורה 1381). 'לרוב' לבדו נשמע כ'בדרך כלל' ומעוות ציטוט מסומן.",
+      "evidence": { "url": "book-copy", "line": 1381, "excerpt": "What seems too high in price and risky to the majority usually goes higher eventually" },
+      "change": { "old": "מה שנראה לרוב יקר מדי ומסוכן", "new": "מה שנראה לרוב האנשים יקר מדי ומסוכן" }
+    },
+    {
+      "findings": ["language-19", "audio-01"],
+      "decision": "modify",
+      "reason": "שני ממצאים על אותה מילה (כלל 11): 'הקטנה' נקראת כשם פעולה. הוספתי 'החברה' ופסיקים סביב 'לדבריו', בלי 'יותר' כפול שהציע audio-01 לפני 'ביצועים טובים יותר'.",
+      "evidence": { "url": "book-copy", "line": 1433, "excerpt": "the smaller one will usually be the better performer, if other factors are equal" },
+      "change": { "old": "לכן, כשאר הגורמים שווים, הקטנה תניב לדבריו ביצועים טובים יותר.", "new": "לכן, כשאר הגורמים שווים, החברה הקטנה תניב, לדבריו, ביצועים טובים יותר." }
+    },
+    {
+      "findings": ["language-20"],
+      "decision": "accept",
+      "reason": "משלב אחיד לפי ה-rubric.",
+      "change": { "old": "המניות שיורדות הכי פחות", "new": "המניות שיורדות פחות מכולן" }
+    },
+    {
+      "findings": ["language-21"],
+      "decision": "accept",
+      "reason": "התאמת זמנים בתיאור תופעה כללית.",
+      "change": { "old": "אם השוק יורד, שלוש מכל ארבע מניות ירדו איתו", "new": "אם השוק יורד, שלוש מכל ארבע מניות יורדות איתו" }
+    },
+    {
+      "findings": ["language-22"],
+      "decision": "accept",
+      "reason": "בספר: 'interpret daily price and volume charts of the key general market averages' (שורה 1769), כלומר המחיר והמחזור הם מה שבגרפים.",
+      "evidence": { "url": "book-copy", "line": 1769, "excerpt": "learn to interpret daily price and volume charts of the key general market averages" },
+      "change": { "old": "לעקוב כל יום אחר הגרפים של שלושה או ארבעה מדדים מרכזיים, אחר המחיר ואחר המחזור", "new": "לעקוב כל יום אחר המחיר והמחזור בגרפים של שלושה או ארבעה מדדים מרכזיים" }
+    },
+    {
+      "findings": ["language-23"],
+      "decision": "accept",
+      "reason": "משפט שמני ארוך שקל יותר לשמוע עם פועל.",
+      "change": { "old": "שורשי המשבר בחיזוק", "new": "שורשי המשבר נעוצים בחיזוק" }
+    },
+    {
+      "findings": ["language-24"],
+      "decision": "accept",
+      "reason": "משלב אחיד, כמו language-05.",
+      "change": { "old": "קונה רק את המניות שעלו הכי הרבה", "new": "קונה רק את המניות שעלו יותר מכולן" }
+    },
+    {
+      "findings": ["language-25"],
+      "decision": "accept",
+      "reason": "בספר לוֹבּ הוא הדובר (שורה 2339), ו'לו' עלול להישמע כאוניל.",
+      "change": { "old": "אמר לו שהוא עצמו מקווה", "new": "אמר לאוניל שהוא עצמו מקווה" }
+    },
+    {
+      "findings": ["language-26"],
+      "decision": "reject",
+      "reason": "'הוא כותב' הוא משפט ביניים, והמשפט תקין ומובן; העדפת סגנון בלי כלל."
+    },
+    {
+      "findings": ["language-27"],
+      "decision": "modify",
+      "reason": "הבעיה אמיתית, אבל הצורה התקנית לאלפים היא סמיכות ('ארבעת אלפים'), ולכן יישרתי לשתי צורות סמיכות.",
+      "change": { "old": "ארבעה או חמשת אלפים דולר", "new": "ארבעת אלפים או חמשת אלפים דולר" }
+    },
+    {
+      "findings": ["language-28"],
+      "decision": "modify",
+      "reason": "'סלים' בלי ביצים אינו דימוי מובן בעברית, אבל ההצעה מוחקת את הדימוי של המחבר ('putting your eggs in a few baskets that you know well', שורה 2779). הוספתי את הביצים.",
+      "evidence": { "url": "book-copy", "line": 2779, "excerpt": "by putting your eggs in a few baskets that you know well and watching them very carefully" },
+      "change": { "old": "את התוצאות הטובות משיגים בריכוז, בכמה סלים מוכרים שעוקבים אחריהם מקרוב.", "new": "את התוצאות הטובות משיגים בריכוז, כשמניחים את הביצים בכמה סלים מוכרים ועוקבים אחריהם מקרוב." }
+    },
+    {
+      "findings": ["language-29"],
+      "decision": "accept",
+      "reason": "בעברית 'פוטבול' עלול להישמע ככדורגל; קנוט רוקני היה מאמן פוטבול אמריקאי (שורה 3089).",
+      "change": { "old": "מאמן הפוטבול קנוט רוקני", "new": "מאמן הפוטבול האמריקאי קנוט רוקני" }
+    },
+    {
+      "findings": ["language-30"],
+      "decision": "modify",
+      "reason": "אומת מול העותק: 'Dome offers an extremely valuable lesson on why most stocks sooner or later have to be sold' (שורה 3181). הנוסח שלי משחזר את הלקח, ולא רק מחליף מילת יחס.",
+      "evidence": { "url": "book-copy", "line": 3181, "excerpt": "Dome offers an extremely valuable lesson on why most stocks sooner or later have to be sold." },
+      "change": { "old": "לדבריו, זה לקח על הסיבה שבסופו של דבר צריך למכור.", "new": "לדבריו, זה לקח על כך שאת רוב המניות צריך למכור, במוקדם או במאוחר." }
+    },
+    {
+      "findings": ["language-31"],
+      "decision": "modify",
+      "reason": "אומת מול העותק: 'positive selections have outperformed avoids more than 307 to 1' (שורה 4696), כלומר ביצועים. הוספתי את מה שנמדד.",
+      "evidence": { "url": "book-copy", "line": 4696, "excerpt": "Over the last 30 years, positive selections have outperformed avoids more than 307 to 1" },
+      "change": { "old": "רשימת הקנייה עלתה על רשימת ההימנעות ביחס של", "new": "הביצועים של רשימת הקנייה עלו על אלה של רשימת ההימנעות ביחס של" }
+    },
+    {
+      "findings": ["language-32"],
+      "decision": "accept",
+      "reason": "באוזן אי אפשר לספור ארבעה פריטים כשהראשון כולל שלושה; הפיצול לפי ראשית עד רביעית שומר על התוכן.",
+      "change": {
+        "old": "בחירת חברות לפי צמיחה ברווחים, חדשנות והובלה, תזמון לפי הגרף והבסיס, ניהול סיכון בכלל הפסד קשיח, ומעקב אחר כיוון השוק.",
+        "new": "ראשית, בחירת חברות לפי צמיחה ברווחים, חדשנות והובלה. שנית, תזמון לפי הגרף והבסיס. שלישית, ניהול סיכון בכלל הפסד קשיח. ורביעית, מעקב אחר כיוון השוק."
+      }
+    },
+    {
+      "findings": ["audio-03"],
+      "decision": "accept",
+      "reason": "פיצול רשימה של שישה פריטים לשני משפטים, בלי שינוי תוכן.",
+      "change": {
+        "old": "הם כוללים גם תשואה על ההון של שבעה עשר אחוזים ומעלה, דירוג חוזק יחסי של שמונים וחמש ומעלה, ענף מוביל, חברה מספר אחת, מוצר חדש ובעלות של ההנהלה.",
+        "new": "הם כוללים גם תשואה על ההון של שבעה עשר אחוזים ומעלה ודירוג חוזק יחסי של שמונים וחמש ומעלה. עוד נדרשים ענף מוביל, חברה מספר אחת, מוצר חדש ובעלות של ההנהלה."
+      }
+    },
+    {
+      "findings": ["orchestrator-oneil-time-anchor"],
+      "source": "orchestrator",
+      "decision": "modify",
+      "reason": "הנחיית המתזמר: אוניל נפטר ב-28 במאי 2023, ומשפט בהווה על החברה או עליו צריך עוגן זמן. עיגנתי את שני המשפטים שמתארים מצב קיים של החברה והעיתון (פסקאות 25 ו-40), בנוסף לפסקאות 4 ו-13 (fidelity-05, language-14) ופסקה 42 (fidelity-03). לא שיניתי את ההווה הספרותי ('הוא כותב', 'הוא ממליץ'), שמתאר את מה שכתוב בספר.",
+      "evidence": { "url": "book-copy", "line": 2257, "excerpt": "We are not investment advisors. We do not write and disseminate any research reports." },
+      "changes": [
+        { "old": "הוא מדגיש שהחברה שלו אינה יועצת השקעות", "new": "הוא מדגיש שהחברה שלו, כשנכתב הספר, אינה יועצת השקעות" },
+        { "old": "לכן העיתון שלו מחלק את השוק למאה תשעים ושבע קבוצות ענפיות.", "new": "לכן העיתון שלו חילק, כשנכתב הספר, את השוק למאה תשעים ושבע קבוצות ענפיות." }
+      ]
+    },
+    {
+      "findings": ["orchestrator-oneil-death-sources"],
+      "source": "orchestrator",
+      "decision": "modify",
+      "reason": "כמו בכלל באפט: הפטירה מצוינת רק בפרק המקורות, עם המקור, כדי להסביר את עוגני הזמן. אומת בדף SMU: 'passed away on May 28, 2023, at the age of 90'. המשפט 'לא נעשה שימוש במקורות משניים' צומצם לגוף, כי עכשיו יש מקור משני אחד בפרק המקורות. later-editions.json: ההמלצה none, ולכן לא שולב ממנו תוכן.",
+      "evidence": { "url": "https://www.smu.edu/News/Featured/SMU-remembers-William-J-ONeil", "excerpt": "passed away on May 28, 2023, at the age of 90" },
+      "changes": [
+        { "old": "אין בגוף מידע מחוץ לספר, ולא נעשה שימוש במקורות משניים. הביקורות", "new": "אין בגוף מידע מחוץ לספר, ולא נעשה בו שימוש במקורות משניים. ויליאם אוניל נפטר ב-28 במאי 2023, לפי הודעת SMU, ולכן מה שהגוף מתאר על אוניל, על החברה שלו ועל העיתון נכון לזמן כתיבת הספר, 2009. הביקורות" },
+        { "old": "print ISBN 978-0-07-161413-9).\n", "new": "print ISBN 978-0-07-161413-9).\n- [SMU: SMU remembers William J. O'Neil](https://www.smu.edu/News/Featured/SMU-remembers-William-J-ONeil)\n" }
+      ]
+    }
+  ],
+  "questions": [],
+  "question_updates": [
+    {
+      "id": "q1",
+      "findings": ["fidelity-01"],
+      "update": "להוסיף לשאלה: (א) ה-blurb הנוכחי מבטיח שלוש הבחנות ביקורתיות (סינונים ממוחשבים, גרפים נבחרים, כלל יציאה) שכבר לא נמצאות בגוף. (ב) 'הסקירות מתייחסות גם למהדורות מאוחרות' כבר אינו נכון, והמהדורה הרביעית היא האחרונה של הטקסט. (ג) לסיים את הנוסח המוצע ב'נכתב מהמהדורה הרביעית, 2009, ואינו ייעוץ השקעות.', כי ה-blurb מוצג בריחוף ומונה כלל מעשי."
+    }
+  ],
+  "summary": "48 ממצאים מחמישה סוקרים (lint ריק), שלושה צמדים כפולים אוחדו: 45 הכרעות על ממצאי סוקרים ועוד 2 הכרעות של המתזמר. 27 accept, 14 modify (12 על ממצאים ו-2 על הנחיית המתזמר), 5 reject, ו-escalate אחד (fidelity-01 אל q1 הקיימת, עם מידע חדש). אין שאלות חדשות. הוחלו ארבעה תיקוני דיוק ונאמנות מול העותק (נורתרן פסיפיק, קוני תחתיות, החזקה של שמונה שבועות, משך החזקה של מפסידות), שלושה תיקוני ייחוס (ניו אינגלנד ניוקלאר, עצות פרק 17, החזקה), עוגני זמן 'כשנכתב הספר' בחמישה מקומות וציון הפטירה עם קישור SMU בפרק המקורות, תיקוני הקראה ולשון, ופיצול פסקה 37. לא נוסף ציטוט. later-editions: none. ה-front matter לא שונה. צריך להריץ qa-lint."
+}

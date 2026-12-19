@@ -1,0 +1,40 @@
+{
+  "book": "when-genius-failed-roger-lowenstein",
+  "reviewer": "facts",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-235 טענות בטקסט המוקרא (56 פסקאות, 5948 מילים לפי הספירה המכנית) מול עותק הספר, כל הפרקים מהערת המחבר ועד אחרית הדבר 2010. 232 אומתו מול העותק (תאריכים, סכומים, אחוזים, מינוף, שמות ותפקידים, 8 הציטוטים המסומנים). 3 אי-דיוקים קלים (minor), אף אחד לא משנה טענה מרכזית. אין טענה סותרת מהותית ואין טענה לא ניתנת לאימות בטקסט המוקרא. כותרת המשנה, שאינה בשכבת הטקסט של העותק (עמוד השער הוא תמונה), אומתה בחיפוש רשת (Publishers Weekly). הסתירה הפנימית בספר על ההפסד היומי המרבי (45 מול 35 מיליון) כבר מתועדת ב-rewrite-map ונכונה בכל מקום לפי הספר. פרק המקורות: מקור ABC על פטירת באפט לא נבדק מחדש בסבב הזה, כי ה-WebFetch נכשל על מגבלת שימוש; הוא אומת על ידי המתזמר (rv-common) ובשלב הכתיבה מחדש. נוצלו 2 מתוך 40 שאילתות; לא נותרו טענות בגוף הטקסט שלא נבדקו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "ולורנס הילברנד, ככל הנראה החכם מכולם" },
+      "problem": "הסייג מוצמד לטענה הלא נכונה. בספר ה'כנראה' שייך לחנוני מכולם, ועל החכם מכולם המחבר כותב 'surely', כלומר בוודאות. הסיכום הופך את הקביעה הוודאית להשערה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 205: \"Probably the nerdiest, and surely the smartest, was Lawrence Hilibrand, who had two degrees from MIT.\"" },
+      "proposal": { "old": "ככל הנראה החכם מכולם", "new": "ללא ספק החכם מכולם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "עשר שנים בדיוק אחרי ההצלה קרסה ליהמן ברדרס" },
+      "problem": "המחבר כותב 'Ten years to the month', כלומר באותו חודש עשר שנים אחר כך, ולא 'בדיוק'. ליהמן קרסה באמצע ספטמבר 2008, ואילו ההצלה הייתה ב-23 עד 28 בספטמבר 1998. 'בדיוק' הוא חידוד שאין בספר.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2091: \"Ten years to the month after the rescue of Long-Term Capital Management, the following events occurred\"" },
+      "proposal": { "old": "עשר שנים בדיוק אחרי ההצלה קרסה", "new": "באותו חודש, עשר שנים אחרי ההצלה, קרסה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "מצ'ייס מנהטן השיגה הקרן קו אשראי מתחדש של חמש מאות מיליון דולר, בלי ביטחונות" },
+      "problem": "לפי הספר צ'ייס ארגנה את ההלוואה, אבל המממנת הייתה קבוצה גדולה של בנקים, ובפרק העשירי הספר מונה עשרים וארבעה בנקים בקבוצה. בניסוח הנוכחי נשמע שצ'ייס לבדה העמידה את האשראי. זה פישוט ולא טעות שמשנה משמעות.",
+      "evidence": { "url": "book-copy", "excerpt": "line 775: \"Pflug was sympathetic and arranged for a $500 million revolving loan from a large syndicate of banks\"" },
+      "proposal": { "old": "מצ'ייס מנהטן השיגה הקרן קו אשראי מתחדש של חמש מאות מיליון דולר, בלי ביטחונות", "new": "דרך צ'ייס מנהטן השיגה הקרן קו אשראי מתחדש של חמש מאות מיליון דולר מקבוצה גדולה של בנקים, בלי ביטחונות" },
+      "confidence": 0.6
+    }
+  ]
+}

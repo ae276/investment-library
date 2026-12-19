@@ -1,0 +1,120 @@
+{
+  "book": "stock-market-wizards-jack-schwager",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "Schwager's thesis: there is no single path to market success, and the fourteen traders' methods often contradict each other. What they share is discipline (the one trait he finds in all of them), loss control and a method that fits the trader's personality. The rewritten summary presents this faithfully and in the book's order. Every paragraph was checked against the copy (lines 1-7063). No invented content was found, and none of the critical attributions are wrong: Shaw's method is marked as Schwager's guesswork, performance figures are attributed to the book, and the Lauer background is marked aloud. The findings are nine small precision fixes plus two information notes for open questions q2 and q3. Risk: no investment advice, eight quotes each under 25 words, and the Lauer sentences are backed by the SEC release, which was checked again in this round. Question q1 (blurb) is still open: the current blurb ('סקירה ביקורתית', 'סינון המנצחים') does not match the new body. The replacement blurb proposed in q1 was checked against the book and is faithful to it.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "מנהל קרן אחר הסתיר הפסדים באופציות בתמחור מנופח של אחזקות בחברות פרטיות" },
+      "problem": "The summary presents as fact something Galante tells with explicit hedging ('Looking back, it seemed', 'Although I'm not sure'). The person is a pseudonym, so there is no living-person risk, but the attribution and the hedge are missing.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1875-1876: \"Looking back, it seemed that he tried to hide these losses by marking up the prices on privately held stock\"" },
+      "proposal": { "old": "מנהל קרן אחר הסתיר הפסדים באופציות בתמחור מנופח של אחזקות בחברות פרטיות", "new": "מנהל קרן אחר, כפי שנראה לה בדיעבד, הסתיר הפסדים באופציות בתמחור מנופח של אחזקות בחברות פרטיות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "בדצמבר מכר אופציות רכש על מניות אינטרנט שנראו לו יקרות בטירוף, ובהן אמזון ושוואב, והן המשיכו לזנק." },
+      "problem": "In the book Okumus sold calls on Amazon only. On Schwab he says he 'went short' and 'covered', with no mention of options. The summary says he sold calls on both.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3205: \"I didn't actually go short. I sold out-of-the-money call options\" (Amazon); line 3186-3187 (Schwab): \"was still going up when I finally covered my position\"" },
+      "proposal": { "old": "בדצמבר מכר אופציות רכש על מניות אינטרנט שנראו לו יקרות בטירוף, ובהן אמזון ושוואב, והן המשיכו לזנק.", "new": "בדצמבר הימר נגד מניות אינטרנט שנראו לו יקרות בטירוף: על אמזון מכר אופציות רכש, ואת שוואב מכר בחסר, והן המשיכו לזנק." },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "בנוסף הפסיד יותר ממאה אלף דולר בחשבונות של אמו, של אביו ושל דודתו" },
+      "problem": "The book says more than $100,000 in each of the three accounts. The wording reads as a combined total of $100,000. This also overlaps the accuracy dimension.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2250-2251: \"I had lost over $100,000 apiece in accounts I had for my mother, father, and aunt\"" },
+      "proposal": { "old": "בנוסף הפסיד יותר ממאה אלף דולר בחשבונות של אמו, של אביו ושל דודתו", "new": "בנוסף הפסיד יותר ממאה אלף דולר בכל אחד מהחשבונות של אמו, של אביו ושל דודתו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "מה שמשותף להם, לפי שוואגר, הוא משמעת, שליטה בהפסדים, עבודה קשה, ביטחון עצמי ושיטה שמתאימה לאישיות." },
+      "problem": "Schwager reserves 'shared by all' for discipline only. He describes the other traits as common to many. Paragraph 46 states this correctly; the closing paragraph attributes all five traits to everyone.",
+      "evidence": { "url": "book-copy", "excerpt": "line 6187-6189: \"there were numerous traits common to many of them. One trait that was shared by all the traders is discipline.\"" },
+      "proposal": { "old": "מה שמשותף להם, לפי שוואגר, הוא משמעת, שליטה בהפסדים, עבודה קשה, ביטחון עצמי ושיטה שמתאימה לאישיות.", "new": "התכונה שמשותפת לכולם, לפי שוואגר, היא משמעת, ולצידה חוזרות אצל רבים מהם שליטה בהפסדים, עבודה קשה, ביטחון עצמי ושיטה שמתאימה לאישיות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "וגם כשהרוויח הרבה ונאלצו לשלם מס, ולכן החזיר להם את הכסף." },
+      "problem": "Lescarbeau gives two reasons for returning the money, in equal parts: investor complaints and mutual funds' limits on frequent trading. He even says he used the funds' limits as the excuse. The summary gives only the complaints.",
+      "evidence": { "url": "book-copy", "excerpt": "line 4198-4200: \"Split equally! ... I think I used the headache I was getting from the funds as the excuse to give investors their money back.\"" },
+      "proposal": { "old": "וגם כשהרוויח הרבה ונאלצו לשלם מס, ולכן החזיר להם את הכסף.", "new": "וגם כשהרוויח הרבה ונאלצו לשלם מס. בגלל הטרדות האלה, ובגלל ההגבלות של קרנות הנאמנות על מסחר תכוף, החזיר להם את הכסף." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "שמבוסס על ההפרש בין מניות שעלו למניות שירדו בבורסה של ניו יורק" },
+      "problem": "The book describes the tick, not the advance/decline line. The tick is the number of NYSE stocks whose last trade was an uptick minus those whose last trade was a downtick. 'Stocks that rose minus stocks that fell' describes a different indicator. This also overlaps the accuracy dimension.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2318-2320: \"the number of New York Stock Exchange stocks whose last trade was an uptick minus the number whose last trade was a downtick\"" },
+      "proposal": { "old": "שמבוסס על ההפרש בין מניות שעלו למניות שירדו בבורסה של ניו יורק", "new": "שמבוסס על ההפרש, בכל רגע, בין מניות בבורסה של ניו יורק שהעסקה האחרונה בהן הייתה במחיר עולה למניות שהעסקה האחרונה בהן הייתה במחיר יורד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "הוא מספר על סוחר שגילה שרוב הפסדיו נרשמו בימי שישי של פקיעת אופציות" },
+      "problem": "In the story it was Cook who found the pattern in the trader's trades. The trader replied that he already knew. The summary credits the trader with the discovery.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2596-2603: \"discovered that four out of five of these trades had been done on expiration Fridays ... 'Oh, I knew that,' he answered.\"" },
+      "proposal": { "old": "הוא מספר על סוחר שגילה שרוב הפסדיו נרשמו בימי שישי של פקיעת אופציות", "new": "הוא מספר על סוחר שקוק מצא אצלו שרוב ההפסדים הגדולים נרשמו בימי שישי של פקיעת אופציות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ורצוי שבעלי עניין יקנו מניות או שהחברה תקנה מניות משלה" },
+      "problem": "In Lauer's method this is a required screen ('There must be'), not a preference. 'רצוי' weakens one of the six conditions.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1227-1228: \"4. There must be either insider buying or a company repurchase program or both.\"" },
+      "proposal": { "old": "ורצוי שבעלי עניין יקנו מניות", "new": "ונדרש שבעלי עניין יקנו מניות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "בניגוד לוולטון, כהן רואה בצוות את היתרון שלו." },
+      "problem": "Schwager does not draw this Walton/Cohen contrast in the book, neither in the Cohen chapter nor in the lessons. It is the summarizer's own linking, presented in the narration. The fact itself is correct (Walton works alone, Cohen calls himself 'not a lone wolf'), but it is better to give Cohen's own wording.",
+      "evidence": { "url": "book-copy", "excerpt": "line 5897-5899: \"I'm not a lone wolf. ... The main reason I am as successful as I am is that I've built an incredible team.\"" },
+      "proposal": { "old": "בניגוד לוולטון, כהן רואה בצוות את היתרון שלו.", "new": "כהן, שמגדיר את עצמו כמי שאינו זאב בודד, רואה בצוות את היתרון שלו." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 11, "quote": "מידע מחוץ לספר, כרקע בלבד:" },
+      "problem": "Information for open question q3, not a new question. The SEC release was opened again and confirms the wording: on 19.04.2012 the Eleventh Circuit affirmed the judgment against Lauer in the civil case (disgorgement of more than $62 million), with 'overwhelming evidence of Lauer's knowing false statements'. I could not open the Lexology link (not on this session's allowlist), so I did not verify it. The 2011 acquittal is confirmed by a Law360 report (acquitted in Florida of fraud charges). The article date is not shown on the page, but its index and other search results point to April 2011. Recommendation for q3: keep the two sentences, and add the Law360 link to the sources section or replace the Lexology link with it.",
+      "evidence": { "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-22355", "excerpt": "Eleventh Circuit affirmed ... \"overwhelming evidence of Lauer's knowing false statements\"; Law360 241775: \"acquitted Wednesday in Florida of fraud charges\"" },
+      "proposal": { "old": "", "new": "No change to the text. In the sources section, add: [Law360: Ex-Lancer Chief Acquitted In $200M Fraud Case, 2011 (later history, background only)](https://law360.com/amp/articles/241775)" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 23, "quote": "אלפונס פלטשר, שמכונה באדי" },
+      "problem": "Information for open question q2, not a new question. Official sources found in this round: (a) Cohen: SEC press release 2016-3 (08.01.2016). Cohen was charged with failing to supervise a portfolio manager at a SAC subsidiary who traded on inside information, and was barred from supervisory roles until 2018. He neither admitted nor denied the findings. (b) Fletcher: a decision of the U.S. Bankruptcy Court for the Southern District of New York (Ball v. Soundview, after a hearing in September 2018) granted the trustee about $78 million against Fletcher for breach of fiduciary duty in managing the Richcourt funds. That decision is not a fraud finding. Note for q2: the question text describes Fletcher's funds as collapsing over 'inflated valuations'. The court source I found does not support that wording. If a background sentence is added, it must stay within what these sources say (breach of fiduciary duty; for Cohen, failure to supervise, without admission) and must not say 'fraud'. I did not verify the 2013 SAC guilty plea from an official source in this round.",
+      "evidence": { "url": "https://www.sec.gov/news/press-release/2016-3", "excerpt": "Cohen \"neither admits nor denies the SEC's finding\"; nysb.uscourts.gov opinion 261351: Fletcher breached \"duty of loyalty\", $78 million to Trustee" },
+      "proposal": { "old": "", "new": "No change to the text. If Asaf chooses the first option in q2, use these sources and the wording limits above." },
+      "confidence": 0.75
+    }
+  ]
+}

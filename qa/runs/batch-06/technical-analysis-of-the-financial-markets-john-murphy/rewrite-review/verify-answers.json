@@ -1,0 +1,23 @@
+{
+  "book": "technical-analysis-of-the-financial-markets-john-murphy",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 5, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "git diff HEAD מראה שינוי אחד בלבד: שורת ה-blurb ב-front matter. הגוף ופרק המקורות זהים ל-HEAD (diff של הגוף בלי ה-front matter ריק). הנוסח החדש זהה תו בתו לאפשרות 0 של q1 ב-../decisions.json, שאסף קיבל (\"מקבל את הכל\", 20.12.2026). q2 (להשאיר את אחוזי ניהול ההון) ו-q3 (לא להוסיף רקע מחוץ לספר) הוכרעו באפשרות 0, שפירושה שהגוף נשאר כמות שהוא, ולכן אין שינוי שצריך להחיל. אין ב-rewrite-review/decisions.json הכרעות עם round answers, ולא היה צורך בהן כי הגוף לא השתנה. אין קובץ הנחיות ב-/home/claude/rank/b6/ans/ לספר הזה.",
+    "facts_against_copy": [
+      { "item": "blurb: מהדורת 1999", "evidence": { "url": "book-copy", "location": "עמוד זכויות היוצרים, שורה 47", "excerpt": "© 1999 by John J. Murphy" } },
+      { "item": "blurb: נרות יפניים", "evidence": { "url": "book-copy", "location": "תוכן העניינים, שורה 484", "excerpt": "Japanese Candlesticks 297" } },
+      { "item": "blurb: גלי אליוט, מחזורי זמן", "evidence": { "url": "book-copy", "location": "תוכן העניינים, שורות 493, 526", "excerpt": "Elliott Wave Theory 319 ... Time Cycles" } },
+      { "item": "blurb: ניהול הון, קשרים בין שווקים", "evidence": { "url": "book-copy", "location": "תוכן העניינים, שורות 585, 614", "excerpt": "Money Management 394 ... Intermarket Analysis 413" } },
+      { "item": "blurb: מחזור מסחר, ממוצעים נעים, מתנדים, תבניות", "evidence": { "url": "book-copy", "location": "תוכן העניינים, שורות 218-360", "excerpt": "Major Reversal Patterns; Continuation Patterns; Volume and Open Interest; Moving Averages; Oscillators and Contrary Opinion" } }
+    ],
+    "later_editions": "ב-later-editions.json ההמלצה היא none ולא נוסף לגוף מידע ממהדורות מאוחרות. ה-blurb מזכיר רק את מהדורת 1999, וזה תואם את הממצאים (1999 היא המהדורה האחרונה של הספר).",
+    "blurb_vs_body": "כל הנושאים ב-blurb מכוסים בגוף (נרות, אליוט, מחזורים, קשרים בין שווקים, ניהול הון, מחזור מסחר). הוא שני משפטים, בלי פנייה למאזין ובלי לשון ציווי, ואומר במפורש שהסיכום אינו ייעוץ השקעות. הסתירה הקודמת (\"הספר המקורי לא נקרא\", \"סקירה ביקורתית\") הוסרה.",
+    "lint": "node scripts/qa-lint.mjs מחזיר קוד יציאה 0 ומדווח רק על lint-01 (\"ולטון\" בתוך \"בולטון\", המילטון בולטון). הממצא היה כבר ב-lint.json והוא תוצאה שגויה. אין ממצא lint חדש. הגוף לא השתנה, ולכן מספר הציטוטים (8) וכללי ההקראה נשארו כפי שאומתו ב-verify-1.",
+    "scores_basis": "fidelity עלה מ-3 ל-5: fidelity-01 (major, ה-blurb) נפתר לפי q1, ו-fidelity-02..05 כבר תוקנו. שאר הציונים כמו ב-verify-1: structure 4 בגלל structure-01 (minor, נדחה), audio 4 בגלל audio-06 (minor, נדחה). כל השאלות לאסף נענו ואינן מורידות ציון. אין ממצא critical פתוח באף שער."
+  },
+  "summary": "השינוי היחיד הוא ה-blurb, והוא זהה לנוסח שאסף אישר ב-q1. q2 ו-q3 משאירים את הגוף כמו שהוא, והגוף אכן לא השתנה. lint נקי חוץ מהתוצאה השגויה הידועה. fidelity עולה ל-5."
+}

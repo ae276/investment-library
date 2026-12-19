@@ -1,0 +1,50 @@
+{
+  "slug": "buffett-the-making-of-an-american-capitalist",
+  "copy_edition": "Random House Trade Paperback Edition 2008 (Copyright 1995, 2008), with the 2008 Afterword; ISBN 9780812979275",
+  "later_editions": [
+    {
+      "edition": "Ebook (Random House). Same 512-page count as the 2008 paperback; the publisher's page describes no new material. A digital release of the 2008 text, not a new edition.",
+      "year": 2013,
+      "publisher": "Random House",
+      "isbn": "9780804150606",
+      "source_url": "https://www.penguinrandomhouse.com/books/103994/buffett-by-roger-lowenstein/9780804150606"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "בדף ההוצאה מופיעים רק שני פורמטים: הכריכה הרכה מ-29 באפריל 2008 (Random House Trade Paperbacks, 512 עמודים), שהיא מהדורת העותק, וספר אלקטרוני מ-24 ביולי 2013. אין בדף מהדורה מאוחרת יותר.",
+      "source_url": "https://www.penguinrandomhouse.com/books/103994/buffett-by-roger-lowenstein/",
+      "evidence": "Formats list on the publisher page: Paperback, Apr 29, 2008, 512 pages, ISBN 9780812979275; Ebook, Jul 24, 2013, 512 pages. The stored copy WebFetch served was retrieved 2026-11-13."
+    },
+    {
+      "fact_he": "הספר האלקטרוני מ-2013 יצא בהוצאת Random House ויש לו אותו מספר עמודים, 512. בדף שלו אין אזכור של אחרית דבר, מבוא או עדכון חדשים.",
+      "source_url": "https://www.penguinrandomhouse.com/books/103994/buffett-by-roger-lowenstein/9780804150606",
+      "evidence": "Ebook, 'Published on Jul 24, 2013 | 512 Pages', 'Published by Random House'. The description has no new afterword, introduction or update."
+    },
+    {
+      "fact_he": "החומר החדש היחיד שההוצאה מתארת הוא אחרית הדבר של מהדורת 2008, שעוסקת בין השאר בהתחייבות של באפט לתרום את הונו. היא כבר כלולה בעותק.",
+      "source_url": "https://www.penguinrandomhouse.com/books/103994/buffett-by-roger-lowenstein/9780812979275/",
+      "evidence": "\"And with an Afterword reflecting on, among other things, Buffett's commitment to give away his fortune to charity.\""
+    },
+    {
+      "fact_he": "באתר של המחבר הספר מתואר כ'מעודכן בידי המחבר', בלי שנה ובלי מהדורה. זה תואם את עדכון 2008, ואין שם רמז למהדורה מאוחרת יותר.",
+      "source_url": "https://rogerlowenstein.com/buffett",
+      "evidence": "\"The richly reported, landmark portrait of Warren Buffett's uniquely American life, updated by the author.\" No edition year, no afterword named. The stored copy was retrieved 2026-11-13."
+    },
+    {
+      "fact_he": "רשומת Open Library מאשרת שהעותק הוא 2008 Random House Trade pbk. ed. כל שאר המהדורות ברשימה מוקדמות יותר או מקבילות לו: 1995, 1996, 1997, 2001, וגם Scribe ב-2008.",
+      "source_url": "https://openlibrary.org/books/OL23109018M/Buffett",
+      "evidence": "Edition statement '2008 Random House Trade pbk. ed.', ISBN 9780812979275. The other editions listed: 1995/1996/1997 Random House and Main Street, 2001 Broadway Books, 2008 Scribe Publications."
+    },
+    {
+      "fact_he": "אחרי שבאפט פרש מתפקיד המנכ\"ל פרסם לואנשטיין מאמר ב-Boston Globe, ששוכפל בסאבסטק שלו ב-30 בדצמבר 2025. זה מאמר עיתונאי ולא מהדורה של הספר, ואין בו אזכור למהדורה חדשה.",
+      "source_url": "https://rogerlowenstein.substack.com/p/warren-buffett-a-question-of-character",
+      "evidence": "Substack post dated December 30, 2025, originally in the Boston Globe. The only mention of the book is a purchase link; no new edition, afterword or reissue is mentioned."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "No later edition with new content was found. The 2013 ebook is a digital release with the same page count and no new material described; it is probably the same text as the copy, and the copy may itself be this ebook, since qa/copies.json lists an epub. As of 19.12.2026, no reliable source shows an updated edition, reissue or new epilogue after Buffett's death on 1 December 2026. The searches turned up only obituaries and articles. The publisher page and the author's site were read from stored copies dated 2026-11-13, before his death, so a post-death reissue announced in the last few weeks could have been missed. Worth checking the publisher page again before the final recording. For the rewriter: the 2008 Afterword is in the copy itself, so the current summary's line that the afterword was not read and is excluded no longer applies once the summary is rewritten from the copy. That is part of the rewrite, not later-edition material. The 1995 original and the 2008 Afterword predate Buffett's death, so the rewritten summary should not present him as living 'today'; the editor may want one neutral sentence dating the book. That is a time-framing note, not later-edition content. Lowenstein's 2025 Boston Globe/Substack essay is not part of any edition, so it is not proposed as an addition. Per instructions, no personal family details are proposed. Not used (forbidden or unreliable sources): Goodreads, getAbstract, Amazon, Scribd, archive.org, a squarespace PDF, and Wikipedia."
+}
