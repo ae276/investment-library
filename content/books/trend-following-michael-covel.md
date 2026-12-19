@@ -3,7 +3,7 @@ id: 339
 title: Trend Following
 title_he: מעקב מגמה
 author: Michael Covel
-author_he: מייקל קאוול
+author_he: "מייקל קובל"
 year: 2004
 category: trading-hedge-funds
 status: recorded

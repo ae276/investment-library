@@ -218,8 +218,34 @@
       "findings": ["lint-01", "audio-01"],
       "decision": "reject",
       "reason": "A lint false positive: the string is part of the name הוקינס (Gregory Hawkins), not Keynes. The orchestrator confirmed this in the instruction, and the audio reviewer agrees."
+    },
+    {
+      "round": "answers",
+      "source": "asaf",
+      "findings": ["q3"],
+      "question_ref": "q3",
+      "decision": "accept",
+      "reason": "אסף אישר את הצורה הקנונית \"לואנסטיין\" (author_he עודכן ל\"רוג'ר לואנסטיין\"; במילון: Roger Lowenstein, he: לואנסטיין, status: approved, \"אסף אישר (batch-06, 20.12.2026)\"). הוחלפו כל המופעים של \"לואנשטיין\" בגוף הסיכום ובפרק המקורות, כולל עם תחיליות: 57 מופעים ב-46 פסקאות. אחרי ההחלפה לא נשאר מופע של \"לואנשטיין\" או של \"לוונסטין\" בקובץ. ה-front matter לא נגע.",
+      "change": {
+        "old": "לואנשטיין",
+        "new": "לואנסטיין",
+        "replace_all": true,
+        "count": 57,
+        "examples": [
+          { "old": "מאת העיתונאי הכלכלי רוג'ר לואנשטיין.", "new": "מאת העיתונאי הכלכלי רוג'ר לואנסטיין." },
+          { "old": "ולואנשטיין סבור שייתכן שהמכירות האלה", "new": "ולואנסטיין סבור שייתכן שהמכירות האלה" },
+          { "old": "הרעיונות בגוף הסיכום מיוחסים ללואנשטיין", "new": "הרעיונות בגוף הסיכום מיוחסים ללואנסטיין" }
+        ]
+      }
+    },
+    {
+      "round": "answers",
+      "source": "asaf",
+      "findings": ["q1", "q2", "q4", "q5"],
+      "decision": "accept",
+      "reason": "לפי הוראות המתזמר: q1 (blurb), q2 (subtitle) ו-q5 (note) כבר עודכנו ב-front matter על ידי המתזמר; q4 (תיקון copies.json) נעשה ב-PR נפרד. אין שינוי בגוף הסיכום. later-editions.json: recommendation none, ולכן לא נוסף דבר."
     }
   ],
   "questions": [],
-  "summary": "42 findings from 6 reviewers, merged into 37 decisions: 20 accepted, 6 modified, 10 rejected, 1 escalated (fidelity-01, the blurb, a continuation of the existing q1 with a correction to option one: 'ארבעה עשר בנקים חילצו אותה בהסדר פרטי שתיאם הבנק הפדרלי של ניו יורק'). No new questions. Every content correction was checked against the copy. No quotes were added (still eight). later-editions.json: recommendation none, so nothing was added. The front matter was not touched. Documentation note: the mechanical word count is 5,948, not about 6,500 as stated in rewrite-map and in the earlier decisions.json."
+  "summary": "42 findings from 6 reviewers, merged into 37 decisions: 20 accepted, 6 modified, 10 rejected, 1 escalated (fidelity-01, the blurb, a continuation of the existing q1 with a correction to option one: 'ארבעה עשר בנקים חילצו אותה בהסדר פרטי שתיאם הבנק הפדרלי של ניו יורק'). No new questions. Every content correction was checked against the copy. No quotes were added (still eight). later-editions.json: recommendation none, so nothing was added. The front matter was not touched. Documentation note: the mechanical word count is 5,948, not about 6,500 as stated in rewrite-map and in the earlier decisions.json. Answers round (20.12.2026): 2 decisions (accept). q3 applied: 57 occurrences of 'לואנשטיין' replaced with 'לואנסטיין' in the body and the sources section. q1, q2, q4, q5: no body change."
 }

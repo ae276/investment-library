@@ -287,18 +287,18 @@
       "state": "pending"
     },
     "buffett-the-making-of-an-american-capitalist": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-06",
       "scores": {
-        "accuracy": 4,
-        "fidelity": 4,
+        "accuracy": 5,
+        "fidelity": 5,
         "coverage": 4,
         "structure": 4,
         "language": 4,
-        "audio": 3
+        "audio": 4
       },
-      "weighted": 3.9
+      "weighted": 4.5
     },
     "bull-maggie-mahar": {
       "state": "pending"
@@ -501,18 +501,18 @@
       "state": "pending"
     },
     "evidence-based-technical-analysis-david-aronson": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-06",
       "scores": {
         "accuracy": 5,
-        "fidelity": 4,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 4,
         "language": 4,
         "audio": 4
       },
-      "weighted": 4.5
+      "weighted": 4.7
     },
     "exorbitant-privilege": {
       "state": "pending"
@@ -663,18 +663,18 @@
       "state": "pending"
     },
     "how-to-make-money-in-stocks-william-oneil": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-06",
       "scores": {
         "accuracy": 5,
-        "fidelity": 3,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 4,
-        "language": 4,
+        "language": 5,
         "audio": 5
       },
-      "weighted": 4.4
+      "weighted": 4.9
     },
     "how-to-measure-anything-douglas-hubbard": {
       "state": "pending"
@@ -1119,18 +1119,18 @@
       "state": "pending"
     },
     "stock-market-wizards-jack-schwager": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-06",
       "scores": {
-        "accuracy": 4,
-        "fidelity": 4,
+        "accuracy": 5,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 4,
         "language": 4,
-        "audio": 4
+        "audio": 5
       },
-      "weighted": 4.2
+      "weighted": 4.8
     },
     "stocks-for-the-long-run": {
       "state": "pending"
@@ -1157,18 +1157,18 @@
       "state": "pending"
     },
     "technical-analysis-of-the-financial-markets-john-murphy": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-06",
       "scores": {
         "accuracy": 5,
-        "fidelity": 3,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 4,
         "language": 5,
         "audio": 4
       },
-      "weighted": 4.4
+      "weighted": 4.8
     },
     "technological-revolutions-financial-capital": {
       "state": "pending"
@@ -1177,18 +1177,18 @@
       "state": "pending"
     },
     "the-alchemy-of-finance": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-06",
       "scores": {
-        "accuracy": 4,
-        "fidelity": 3,
+        "accuracy": 5,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 4,
         "language": 4,
         "audio": 5
       },
-      "weighted": 4.1
+      "weighted": 4.8
     },
     "the-algebra-of-wealth": {
       "state": "pending"
@@ -1200,18 +1200,18 @@
       "state": "pending"
     },
     "the-art-and-science-of-technical-analysis-adam-grimes": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-06",
       "scores": {
         "accuracy": 5,
-        "fidelity": 3,
+        "fidelity": 5,
         "coverage": 4,
         "structure": 4,
         "language": 4,
-        "audio": 4
+        "audio": 5
       },
-      "weighted": 4.1
+      "weighted": 4.6
     },
     "the-art-of-short-selling-kathryn-staley": {
       "state": "pending"
@@ -1292,7 +1292,7 @@
       "state": "pending"
     },
     "the-complete-turtletrader-michael-covel": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-06",
       "scores": {
@@ -1825,18 +1825,18 @@
       "state": "pending"
     },
     "way-of-the-turtle-curtis-faith": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-06",
       "scores": {
         "accuracy": 5,
-        "fidelity": 3,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 4,
         "language": 4,
-        "audio": 3
+        "audio": 4
       },
-      "weighted": 4.2
+      "weighted": 4.7
     },
     "what-i-learned-losing-a-million-dollars": {
       "state": "pending"
@@ -1845,18 +1845,18 @@
       "state": "pending"
     },
     "when-genius-failed-roger-lowenstein": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-06",
       "scores": {
         "accuracy": 5,
-        "fidelity": 3,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 4,
         "language": 4,
-        "audio": 4
+        "audio": 5
       },
-      "weighted": 4.3
+      "weighted": 4.8
     },
     "where-are-the-customers-yachts": {
       "state": "pending"

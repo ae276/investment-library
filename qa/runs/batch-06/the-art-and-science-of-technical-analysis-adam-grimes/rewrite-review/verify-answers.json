@@ -1,0 +1,27 @@
+{
+  "book": "the-art-and-science-of-technical-analysis-adam-grimes",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 4, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "לפי git diff HEAD, בקובץ הספר השתנתה רק שורה 10, ה-blurb. הגוף ופרק המקורות לא השתנו. ה-blurb החדש זהה מילה במילה לנוסח המוצע ב-q1, שאסף אישר (answer_option 0), ולכן השינוי ב-front matter לגיטימי. לספר הזה אין קובץ הוראות ב-/home/claude/rank/b6/ans/, ולכן הבדיקה נעשתה מול התשובות ב-decisions.json.",
+    "blurb_vs_copy": "כל רכיבי ה-blurb אומתו מול העותק. 'סוחר ואנליסט': שורה 20465. 'רוב תנועות המחיר אקראיות': שורות 356-357. 'כל יתרון נובע מחוסר איזון': שורות 816-818. מחזור וייקוף וארבע העסקאות: פרק 2. שמונה תבניות: שמונה סעיפים בפרק 6 (תוכן העניינים, שורות 220-228). ניהול סיכון: פרק 9. פסיכולוגיה: פרק 11. בדיקה סטטיסטית של תוצאות: פרק 12. כל אלה מתוארים גם בגוף. ה-blurb בנוי משני משפטים, ואין בו ציווי או ייעוץ השקעות.",
+    "glossary": "q2 הוחלה במלואה. כל 24 המועמדים מ-rewrite-map.json נמצאים ב-qa/glossary.yml עם scope לספר. וייקוף כתוב בלי ניקוד. הספר נוסף ל-scope של מובוסן, ויילי וספרנדאו. אחרי התיקון של הרכז, החמישה Bollinger bands, John Bollinger, Richard Wyckoff, Keltner channels ו-MACD מקבלים scope משותף לגריימס ולמרפי, וכך מוחל גם החלק השני של ההמלצה. ה-YAML תקין. הערה שאינה חוסמת: מונחים כמו Keltner channels, MACD, ATR ו-Kelly criterion נמצאים בסעיף people ולא ב-terms. ל-lint זה לא משנה, כי הוא קורא את שני הסעיפים יחד.",
+    "later_editions": "לא נוסף לגוף מידע, ולכן אין מה לבדוק מול later-editions.json.",
+    "lint": "node scripts/qa-lint.mjs --json לספר הזה מחזיר [] עם exit 0, וגם עם --include-draft אין ממצאים. אצל מרפי נשאר ממצא אחד, lint-01: 'בולטון' (המילטון בולטון) מזוהה בטעות כגרסה של Sam Walton. הממצא הזה היה קיים לפני התיקון, והוא כבר רשום ב-lint.json של מרפי. התיקון במילון לא יצר ממצא חדש באף אחד מהספרים.",
+    "quotes": "שמונה סימוני 'בלשונו', כמו בסבב 1. זה בגבול המותר.",
+    "front_matter": "השתנה רק ה-blurb, והשינוי מכוסה ב-q1."
+  },
+  "evidence": [
+    { "finding": "q1 / fidelity-07", "url": "book-copy", "location": "שורות 816-818, 'The Holy Grail', פרק 1", "excerpt": "Every edge we have, as technical traders, comes from an imbalance of buying and selling pressure.", "verdict": "אומת." },
+    { "finding": "q1 / fidelity-07", "url": "book-copy", "location": "שורות 355-357, ההקדמה", "excerpt": "They are usually very close to efficient, and most observed price movements are random.", "verdict": "אומת." },
+    { "finding": "q1 / fidelity-07", "url": "book-copy", "location": "שורה 20465, על המחבר", "excerpt": "Adam Grimes has nearly two decades of experience in the industry as a trader,", "verdict": "אומת ('סוחר ואנליסט')." }
+  ],
+  "notes": [
+    "הציונים אחרי התשובות. fidelity עלה מ-3 ל-5: ה-blurb (fidelity-07, major) תוקן, ולא נשאר בממד ממצא פתוח מעל רמת style. audio עלה מ-4 ל-5: q2 נסגרה, וכל ממצאי ה-audio תוקנו חוץ מ-audio-07, שהוא style. language נשאר 4 בגלל language-04 (minor, נדחה). coverage ו-structure נשארו 4 בגלל coverage-02, structure-01 ו-structure-04 (minor, נדחו).",
+    "למתזמר: בשדה summary ב-decisions.json עדיין כתוב 'ה-front matter לא שונה'. qa_status יעודכן בסגירה."
+  ],
+  "summary": "שינוי ה-blurb תואם את q1 ואומת מול העותק. q2 הוחלה במלואה אחרי תיקון ה-scope במילון. ה-lint נקי ואין בעיה חדשה."
+}

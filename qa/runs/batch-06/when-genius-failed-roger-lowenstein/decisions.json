@@ -27,7 +27,9 @@
         "Different wording from you"
       ],
       "recommendation": "Replace it with option one. The current blurb describes content that is no longer in the summary and contradicts the author's position. The proposed blurb is two sentences and matches the body.",
-      "update_19_12": "לפי סבב העריכה: בנוסח המוצע כתוב \"הבנק הפדרלי של ניו יורק כינס ארבעה עשר בנקים\", וזה לא מדויק. הבנק הפדרלי זימן יותר בנקים, ובסוף רק ארבעה עשר מהם התחייבו. הנוסח המתוקן: \"וארבעה עשר בנקים חילצו אותה בהסדר פרטי שתיאם הבנק הפדרלי של ניו יורק\"."
+      "update_19_12": "לפי סבב העריכה: בנוסח המוצע כתוב \"הבנק הפדרלי של ניו יורק כינס ארבעה עשר בנקים\", וזה לא מדויק. הבנק הפדרלי זימן יותר בנקים, ובסוף רק ארבעה עשר מהם התחייבו. הנוסח המתוקן: \"וארבעה עשר בנקים חילצו אותה בהסדר פרטי שתיאם הבנק הפדרלי של ניו יורק\".",
+      "answer": "אסף (20.12.2026): \"מקבל את הכל\". ההמלצה הוחלה.",
+      "answered": true
     },
     {
       "id": "q2",
@@ -39,7 +41,9 @@
         "Add subtitle: \"מהדורה עם אחרית דבר משנת 2010\"",
         "Leave it without subtitle"
       ],
-      "recommendation": "Add it, so a listener who hears about the 2008 crisis knows it comes from the 2010 afterword and not from the original book."
+      "recommendation": "Add it, so a listener who hears about the 2008 crisis knows it comes from the 2010 afterword and not from the original book.",
+      "answer": "אסף (20.12.2026): \"מקבל את הכל\". ההמלצה הוחלה.",
+      "answered": true
     },
     {
       "id": "q3",
@@ -52,7 +56,9 @@
         "Switch everywhere to 'לואנסטיין', which is closer to the English pronunciation"
       ],
       "recommendation": "Keep 'לואנשטיין' for now, for consistency with the site and with the 'Lowenstein' entries in other summaries. If the recording sounds wrong, switch to 'לואנסטיין' in one batch across the site and the glossary.",
-      "update_19_12": "אותה שאלה פתוחה גם ב-Buffett: The Making of an American Capitalist, שם הומלץ \"לוונסטין\". צריך להכריע פעם אחת לשני הספרים."
+      "update_19_12": "אותה שאלה פתוחה גם ב-Buffett: The Making of an American Capitalist, שם הומלץ \"לוונסטין\". צריך להכריע פעם אחת לשני הספרים.",
+      "answer": "אסף (20.12.2026): \"מקבל את הכל\". בהודעה המרוכזת שקיבל, ההמלצה ל-q3 בשני הספרים של המחבר הייתה הצורה \"לואנסטיין\", גם בגוף וגם ב-author_he, ולכן זו הצורה שהוחלה.",
+      "answered": true
     },
     {
       "id": "q4",
@@ -64,7 +70,9 @@
         "Fix it to 'edition': '2000 text + 2010 afterword (e-book)' in a separate PR",
         "Leave it"
       ],
-      "recommendation": "Fix it in a separate PR (not this content PR), so future runs know the copy includes the afterword."
+      "recommendation": "Fix it in a separate PR (not this content PR), so future runs know the copy includes the afterword.",
+      "answer": "אסף (20.12.2026): \"מקבל את הכל\". ההמלצה הוחלה.",
+      "answered": true
     },
     {
       "id": "q5",
@@ -77,7 +85,9 @@
         "Leave it"
       ],
       "recommendation": "Change note, because it shows on the site and the abbreviation means nothing to a Hebrew reader. src is a code question, so check it outside this PR.",
-      "update_19_12": "השדה src: true הוא דגל קטלוג שהועבר מהרשימה המקורית. הוא מופיע ב-348 ספרים ואין לו השפעה, ולכן אין צורך לגעת בו."
+      "update_19_12": "השדה src: true הוא דגל קטלוג שהועבר מהרשימה המקורית. הוא מופיע ב-348 ספרים ואין לו השפעה, ולכן אין צורך לגעת בו.",
+      "answer": "אסף (20.12.2026): \"מקבל את הכל\". ההמלצה הוחלה.",
+      "answered": true
     }
   ],
   "summary": "Rewrite round: one accept decision (rewrite from the copy), 56 paragraphs, about 6,500 words, 8 quotes, 7 conflicts with the previous summary corrected, 5 questions for Asaf. No provenance: unverified field, so there is no question about removing it."

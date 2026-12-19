@@ -271,6 +271,51 @@
         "נוספו לרשימה: British Library catalogue (2009 revised e-book, contents), Open Library editions, Open Road Media / HarperCollins 2009 e-book page",
         "נוסף להערת ההיקף: 'בגוף יש גם פסקה קצרה מחוץ לספר על המהדורה המתוקנת, לפי קטלוגים של ספריות, ובהם קטלוג הספרייה הבריטית; הסיבה להשמטת שני הראיונות לא ידועה ואינה מוזכרת.'"
       ]
+    },
+    {
+      "round": "answers",
+      "source": "asaf",
+      "findings": ["q2", "fidelity-11"],
+      "decision": "accept",
+      "reason": "תשובת אסף (20.12.2026): \"מקבל את הכל\". לפי הוראות המתזמר שנגזרו ממנה: להוסיף משפט רקע מסומן על פלטשר ועל כהן, בניסוח המוגבל של המקורות הרשמיים, בלי המילה 'הונאה'. כהן: הודעת הרשות לניירות ערך 2016-3 נפתחה ב-WebFetch ואישרה את הניסוח ('charged with failing to supervise a former portfolio manager who engaged in insider trading while employed at his firm'; 'Cohen neither admits nor denies the SEC's finding'), והמשפט נוסף בסוף הפסקה השנייה של כהן (כשלושים וארבע מילים, בלי ספרות). פלטשר: לא נוסף משפט. לפסק הדין של בית המשפט לפשיטות רגל (Ball v. Soundview, החלטה 261351) אין כתובת מלאה בשום קובץ, וניסיון לפתוח את אתר בית המשפט נחסם (URL_NOT_ON_ALLOWLIST, אין WebSearch בסשן). לפי הוראת המתזמר, במצב כזה נכתב רק המשפט על כהן. כדי להוסיף את המשפט על פלטשר צריך כתובת מלאה של ההחלטה.",
+      "evidence": { "url": "https://www.sec.gov/news/press-release/2016-3", "excerpt": "Cohen neither admits nor denies the SEC's finding that he failed reasonably to supervise Martoma." },
+      "change": {
+        "old": "שוואגר מסכם שאת תחושת הבטן של כהן אי אפשר ללמד, אבל את המשמעת שלו אפשר לחקות.",
+        "new": "שוואגר מסכם שאת תחושת הבטן של כהן אי אפשר ללמד, אבל את המשמעת שלו אפשר לחקות. מידע מחוץ לספר, כרקע בלבד: בשנת אלפיים ושש עשרה האשימה הרשות לניירות ערך האמריקאית את כהן בכשל בפיקוח על מנהל תיקים בחברתו שסחר על סמך מידע פנים, וכהן לא הודה בממצא ולא הכחיש אותו."
+      },
+      "sources_changes": [
+        "נוסף לרשימה: SEC Press Release 2016-3 (https://www.sec.gov/news/press-release/2016-3)",
+        "הערת ההיקף: 'בגוף יש שני משפטים מחוץ לספר, על ההליכים המשפטיים נגד מייקל לאואר אחרי צאת הספר, מסומנים בקול ומבוססים על המקורות ברשימה.' הפכה ל'בגוף יש שני משפטים מחוץ לספר, על ההליכים המשפטיים נגד מייקל לאואר אחרי צאת הספר, ומשפט אחד על ההליך של הרשות לניירות ערך האמריקאית נגד סטיב כהן בשנת 2016; כולם מסומנים בקול ומבוססים על המקורות ברשימה.'"
+      ],
+      "open": "המשפט על פלטשר לא נכתב: פסק הדין לא נפתח. ממתין לכתובת מלאה של ההחלטה (nysb.uscourts.gov, 261351). נסגר בהכרעה הבאה."
+    },
+    {
+      "round": "answers",
+      "source": "asaf",
+      "findings": ["q2", "fidelity-11"],
+      "decision": "accept",
+      "reason": "השלמה של q2 (תשובת אסף, 20.12.2026: \"מקבל את הכל\"), אחרי שהמתזמר העביר את הכתובת הרשמית של ההחלטה. ההחלטה נפתחה ב-WebFetch: בית המשפט לפשיטות רגל במחוז הדרומי של ניו יורק, Ball v. Soundview, השופטת ויסקוסיל, 6.11.2018. היא קבעה שפלטשר הפר את חובת האמונים (duty of loyalty and candor) כלפי קרנות ריצ'קורט, ושהנאמנת זכאית לפסק דין של שבעים ושמונה מיליון דולר על תביעות הפרת חובת האמונים. אין בה ממצא של הונאה. ההחלטה מוגשת כממצאים ומסקנות מוצעים, ואת פסק הדין הסופי יתן בית המשפט המחוזי ('a final judgment must be entered by the District Court'). לכן בחרתי ב'מצא... שפלטשר הפר' ולא ב'פסק נגדו', ולא כתבתי את הסכום. המשפט מסומן כמידע מחוץ לספר, בלי המילה 'הונאה', ומופיע בסוף הפסקה האחרונה של פלטשר (עשרים ושש מילים).",
+      "evidence": { "url": "https://www.nysb.uscourts.gov/sites/default/files/opinions/261351_216_opinion.pdf", "excerpt": "Fletcher breached his fiduciary duty to the Funds by failing to disclose the Richcourt Acquisition ... the Trustee is entitled to judgment in the amount of $78 million on her breach of fiduciary duty claims" },
+      "change": {
+        "old": "לצידה הוא מדגיש חדשנות ושליטה בסיכון, ואת שתיהן, לדבריו, כל משקיע יכול לאמץ.",
+        "new": "לצידה הוא מדגיש חדשנות ושליטה בסיכון, ואת שתיהן, לדבריו, כל משקיע יכול לאמץ. מידע מחוץ לספר, כרקע בלבד: בשנת אלפיים ושמונה עשרה מצא בית המשפט האמריקאי לפשיטות רגל בניו יורק שפלטשר הפר את חובת האמונים שלו בניהול קרנות ריצ'קורט."
+      },
+      "sources_changes": [
+        "נוסף לרשימה: U.S. Bankruptcy Court, S.D.N.Y., Ball v. Soundview Capital Management Ltd., opinion of November 6, 2018 (https://www.nysb.uscourts.gov/sites/default/files/opinions/261351_216_opinion.pdf)",
+        "הערת ההיקף: 'ומשפט אחד על ההליך של הרשות לניירות ערך האמריקאית נגד סטיב כהן בשנת 2016; כולם' הפכה ל'משפט אחד על החלטת בית המשפט לפשיטות רגל בניו יורק נגד אלפונס פלטשר בשנת 2018, ומשפט אחד על ההליך של הרשות לניירות ערך האמריקאית נגד סטיב כהן בשנת 2016; כולם'"
+      ]
+    },
+    {
+      "round": "answers",
+      "source": "asaf",
+      "findings": ["q3", "fidelity-10"],
+      "decision": "accept",
+      "reason": "תשובת אסף (20.12.2026): \"מקבל את הכל\". לפי הוראות המתזמר: שני המשפטים על לאואר נשארים; בפרק המקורות להחליף את Lexology ב-Law360 ולהוסיף את LR-22355 אם חסר. דף Law360 נפתח ב-WebFetch ואישר את הזיכוי ('Lancer Group founder Michael Lauer was acquitted Wednesday in Florida of fraud charges'). LR-22355 כבר ברשימה, ולא נוסף שוב. הגוף לא שונה.",
+      "evidence": { "url": "https://law360.com/amp/articles/241775", "excerpt": "Ex-Lancer Chief Acquitted In $200M Fraud Case" },
+      "change": {
+        "old": "- [Lexology / Winston & Strawn: Michael Lauer acquitted in criminal trial, 2011 (later history, background only)](https://www.lexology.com/library/detail.aspx?g=60a98e9d-dd1a-4fee-9f39-6b2d9b509639)",
+        "new": "- [Law360: Ex-Lancer Chief Acquitted In $200M Fraud Case, 2011 (later history, background only)](https://law360.com/amp/articles/241775)"
+      }
     }
   ],
   "questions": [],

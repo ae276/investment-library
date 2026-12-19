@@ -1,0 +1,21 @@
+{
+  "book": "the-alchemy-of-finance",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "decisions_vs_diff": "git diff HEAD מראה שינוי בשתי שורות בלבד, שתיהן ב-front matter: נוסף subtitle והוחלף blurb. גוף הסיכום לא השתנה, ולכן אין צורך בהכרעה עם round: answers ב-rewrite-review/decisions.json (ואין שם כזו). ה-blurb זהה תו לתו ל-proposal.new של fidelity-01 ב-rewrite-review/fidelity-risk.json, כלומר הנוסח עם הסייג של 1994, כפי שמפנה update_19_12 ב-q1. ה-subtitle זהה לאפשרות 0 ב-q2. q3 (ISBN) ו-q4 (בלי ביקורת חיצונית) לא דרשו שינוי, והקובץ אכן לא השתנה בהם: אין ISBN ואין ביקורת חיצונית. year נשאר 1987, כמו בהמלצה של q2.",
+    "book_copy": "כל טענה ב-blurb וב-subtitle אומתה בעותק. בעמוד השער: 'NEW PREFACE FOREWORD BY PAUL TUDOR JONES' (שורה 10). מהדורת 1994: ההקדמה נפתחת ב-'Seven eventful years have passed since The Alchemy of Finance was first published' (שורות 215–216). פרק המפולת: '20. The Crash of '87' (שורה 106). הסייג: 'I put forward the theory of reflexivity as if it were relevant at all times' (שורות 304–305), ו-near/far-from-equilibrium (שורות 309–312, 383–390). המעגל האימפריאלי של רייגן: שורות 448 ו-4390 ואילך. היומן: Quantum Fund (שורות 35, 217), שלבי הניסוי מאוגוסט 1985 עד נובמבר 1986 (שורות 82–86). 'אינם נוטים בהכרח לשיווי משקל' תואם את הסעיף Anti-equilibrium ואת הסייג.",
+    "later_editions": "בסבב הזה לא נוסף שום מידע ממהדורות מאוחרות. הפסקה על מהדורת 2003 לא השתנתה מאז verify-2.",
+    "front_matter": "השינוי תואם את התשובות. ה-YAML תקין, ו-subtitle מוגדר כ-z.string().optional() ב-src/content.config.ts. ה-blurb בן שלושה משפטים, בגרש ' ולא ׳, ותואם את הגוף ואת התעתיק ב-qa/glossary.yml ('פול טודור ג'ונס', 'קוונטום', 'סורוס'). אין בו לשון ציווי ואין ייעוץ השקעות.",
+    "lint": "node scripts/qa-lint.mjs the-alchemy-of-finance החזיר 0 ממצאים, קוד יציאה 0. עם --json החזיר []. הגוף לא השתנה, ולכן גם ספירת הציטוטים (8, כל אחד עד 25 מילים) נשארה בתוך המגבלות.",
+    "bookkeeping_note": "לא בעיה בקובץ הספר: ב-../decisions.json, בשאלה q3, הערך answer_option הוא 0 ('אסף בודק ושולח ISBN'), אבל ההמלצה שאסף קיבל ('ההמלצה הוחלה') היא אפשרות 1 ('להשאיר בלי ISBN'). מצב הקובץ תואם את ההמלצה. כדאי שהמתזמר יתקן את answer_option ל-1. בנוסף, אין קובץ /home/claude/rank/b6/ans/the-alchemy-of-finance.md, ולכן הבדיקה נשענה על ../decisions.json כפי שהמתזמר הורה."
+  },
+  "open_after_fixes": [
+    "structure-02 (minor) נדחה ועדיין מוריד את structure ל-4.",
+    "language-17 (minor) נדחה ועדיין מוריד את language ל-4."
+  ],
+  "summary": "בסבב התשובות השתנה רק ה-front matter: ה-blurb הוחלף בנוסח עם הסייג של סורוס מ-1994 (fidelity-01), ונוסף subtitle של המהדורה (q2). שניהם תואמים את התשובות ואומתו בעותק. ה-lint נקי, ו-fidelity-01 ו-q2/q3 כבר לא מורידים ציון."
+}

@@ -1,19 +1,19 @@
 # דוח בקרת איכות: When Genius Failed
 
-סבב `batch-06` · **סטטוס: ממתין להכרעה** (`needs-decision`) · ממוצע משוקלל 4.3
+סבב `batch-06` · **סטטוס: מאושר אחרי תיקונים** (`approved-after-fixes`) · ממוצע משוקלל 4.8
 
-הסיכום נכתב מחדש מעותק הספר (ראו `rewrite-map.json` ו-`decisions.json`), ואחר כך עבר חמישה סוקרים, עורך ובודק (`rewrite-review/`). ספירת מילים מכנית של הגוף: 5,978. הבדיקה האחרונה: `verify-1.json`, תוצאה `pass`.
+הסיכום נכתב מחדש מעותק הספר (ראו `rewrite-map.json` ו-`decisions.json`), ואחר כך עבר חמישה סוקרים, עורך ובודק (`rewrite-review/`). ספירת מילים מכנית של הגוף: 5,978. הבדיקה האחרונה: `verify-answers.json`, תוצאה `pass`.
 
 ## ציונים ושערים
 
 | ממד | ציון אחרי תיקון | שער |
 |---|---|---|
 | דיוק עובדתי | 5 | pass |
-| נאמנות וייחוס | 3 | pass |
+| נאמנות וייחוס | 5 | pass |
 | כיסוי | 5 | — |
 | מבנה ובהירות | 4 | — |
 | עברית | 4 | — |
-| מוכנות להקלטה | 4 | pass |
+| מוכנות להקלטה | 5 | pass |
 | סיכון | — | pass |
 
 ## השינויים שהוחלו
@@ -48,6 +48,7 @@
 | language-24 | accept | מסיור בפיורדים של אלסקה, בקו טלפון גרוע, הבהיר תנאי אחד | באפט, שהיה בסיור בפיורדים של אלסקה, הבהיר בקו טלפון גרוע תנאי אחד | A sentence with no subject at the end of a paragraph sounds detached when read aloud. Adding the subject makes it clear by ear. |
 | audio-03 | accept | בשני בספטמבר | בתאריך השני בספטמבר | Rule 11: 'בשני בספטמבר' can be heard as 'ביום שני', and Mondays come later in the same chapter. The date is confirmed in the copy (September 2). |
 | audio-05 | accept | זנב שמן | זנב שָׁמֵן | Rules 10 and 11: partial niqqud on a single word that could be read as 'שֶׁמֶן'. |
+| q3 | accept | לואנשטיין | לואנסטיין | אסף אישר את הצורה הקנונית "לואנסטיין" (author_he עודכן ל"רוג'ר לואנסטיין"; במילון: Roger Lowenstein, he: לואנסטיין, status: approved, "אסף אישר (batch-06, 20.12.2026)"). הוחלפו כל המופעים של "לואנשטיין" בגוף הסיכום ובפרק המקורות, כולל עם תחיליות: 57 מופעים ב-46 פסקאות. אחרי ההחלפה לא נשאר מופע של "לואנשטיין" או של "לוונסטין" בקובץ. ה-front matter לא נגע. |
 
 ## נדחו
 
@@ -82,6 +83,10 @@ The current blurb promises that the review 'also presents professional criticism
 
 **המלצה:** Replace it with option one. The current blurb describes content that is no longer in the summary and contradicts the author's position. The proposed blurb is two sentences and matches the body.
 
+**עדכון מסבב הבקרה:** לפי סבב העריכה: בנוסח המוצע כתוב "הבנק הפדרלי של ניו יורק כינס ארבעה עשר בנקים", וזה לא מדויק. הבנק הפדרלי זימן יותר בנקים, ובסוף רק ארבעה עשר מהם התחייבו. הנוסח המתוקן: "וארבעה עשר בנקים חילצו אותה בהסדר פרטי שתיאם הבנק הפדרלי של ניו יורק".
+
+**תשובה:** אסף (20.12.2026): "מקבל את הכל". ההמלצה הוחלה.
+
 ### q2
 
 The site shows year 2000. The copy is the 2000 text plus an afterword the author added in 2010, which the summary covers. Should we add an edition note in subtitle?
@@ -90,6 +95,8 @@ The site shows year 2000. The copy is the 2000 text plus an afterword the author
 2. Leave it without subtitle
 
 **המלצה:** Add it, so a listener who hears about the 2008 crisis knows it comes from the 2010 afterword and not from the original book.
+
+**תשובה:** אסף (20.12.2026): "מקבל את הכל". ההמלצה הוחלה.
 
 ### q3
 
@@ -100,6 +107,10 @@ The author's name in author_he is 'רוג'ר לואנשטיין', and the body w
 
 **המלצה:** Keep 'לואנשטיין' for now, for consistency with the site and with the 'Lowenstein' entries in other summaries. If the recording sounds wrong, switch to 'לואנסטיין' in one batch across the site and the glossary.
 
+**עדכון מסבב הבקרה:** אותה שאלה פתוחה גם ב-Buffett: The Making of an American Capitalist, שם הומלץ "לוונסטין". צריך להכריע פעם אחת לשני הספרים.
+
+**תשובה:** אסף (20.12.2026): "מקבל את הכל". בהודעה המרוכזת שקיבל, ההמלצה ל-q3 בשני הספרים של המחבר הייתה הצורה "לואנסטיין", גם בגוף וגם ב-author_he, ולכן זו הצורה שהוחלה.
+
 ### q4
 
 qa/copies.json lists the EPUB of this book as 'edition: 2001'. The copy's copyright page shows © 2000, and the file includes 'Afterword, 2010', so it is a post-2010 printing. Should we fix the entry?
@@ -109,6 +120,8 @@ qa/copies.json lists the EPUB of this book as 'edition: 2001'. The copy's copyri
 
 **המלצה:** Fix it in a separate PR (not this content PR), so future runs know the copy includes the afterword.
 
+**תשובה:** אסף (20.12.2026): "מקבל את הכל". ההמלצה הוחלה.
+
 ### q5
 
 The front matter has a 'note: קריסת LTCM' field, with Latin letters and the fund's abbreviation, and a 'src: true' field that is not in the schema described in AGENTS.md. Should they be fixed?
@@ -117,4 +130,8 @@ The front matter has a 'note: קריסת LTCM' field, with Latin letters and the
 2. Leave it
 
 **המלצה:** Change note, because it shows on the site and the abbreviation means nothing to a Hebrew reader. src is a code question, so check it outside this PR.
+
+**עדכון מסבב הבקרה:** השדה src: true הוא דגל קטלוג שהועבר מהרשימה המקורית. הוא מופיע ב-348 ספרים ואין לו השפעה, ולכן אין צורך לגעת בו.
+
+**תשובה:** אסף (20.12.2026): "מקבל את הכל". ההמלצה הוחלה.
 

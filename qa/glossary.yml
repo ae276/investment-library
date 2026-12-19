@@ -916,7 +916,7 @@ people:
   - en: "Michael Mauboussin"
     he: "מייקל מובוסן"
     variants: []
-    scope: ["capital-allocators", "the-warren-buffett-way"]
+    scope: ["capital-allocators", "the-art-and-science-of-technical-analysis-adam-grimes", "the-warren-buffett-way"]
     seen: [3]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
@@ -936,7 +936,7 @@ people:
   - en: "CNBC"
     he: "סי אן בי סי"
     variants: []
-    scope: [capital-allocators]
+    scope: ["capital-allocators", "technical-analysis-of-the-financial-markets-john-murphy"]
     seen: [4]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
@@ -1460,7 +1460,7 @@ people:
   - en: "Robert Shiller"
     he: "שילר"
     variants: []
-    scope: ["a-random-walk-down-wall-street", "irrational-exuberance"]
+    scope: ["a-random-walk-down-wall-street", "evidence-based-technical-analysis-david-aronson", "irrational-exuberance"]
     seen: [35]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
@@ -1481,7 +1481,7 @@ people:
   - en: "Amos Tversky"
     he: "טברסקי"
     variants: []
-    scope: ["a-random-walk-down-wall-street", "irrational-exuberance"]
+    scope: ["a-random-walk-down-wall-street", "evidence-based-technical-analysis-david-aronson", "irrational-exuberance"]
     seen: [21]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
@@ -1551,7 +1551,7 @@ people:
   - en: "Jack Dreyfus"
     he: "דרייפוס"
     variants: []
-    scope: [a-random-walk-down-wall-street]
+    scope: ["a-random-walk-down-wall-street", "how-to-make-money-in-stocks-william-oneil"]
     seen: [3]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
@@ -1684,7 +1684,7 @@ people:
   - en: "Paul Meehl"
     he: "מיל"
     variants: [מיהל]
-    scope: [thinking-fast-and-slow]
+    scope: ["evidence-based-technical-analysis-david-aronson", "thinking-fast-and-slow"]
     seen: [0, 0]
     status: draft
     why: "Meehl נהגה מִיל. נוסף מסבב batch-03 (15.12.2026)."
@@ -1786,7 +1786,7 @@ people:
   - en: "Texas Instruments"
     he: "טקסס אינסטרומנטס"
     variants: []
-    scope: [competitive-strategy]
+    scope: ["competitive-strategy", "how-to-make-money-in-stocks-william-oneil"]
     seen: [5]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -1800,7 +1800,7 @@ people:
   - en: "Xerox"
     he: "זירוקס"
     variants: []
-    scope: [competitive-strategy]
+    scope: ["competitive-strategy", "how-to-make-money-in-stocks-william-oneil"]
     seen: [13]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -1919,14 +1919,14 @@ people:
   - en: "George Soros"
     he: "סורוס"
     variants: []
-    scope: ["fooled-by-randomness-nassim-taleb", "market-wizards-jack-schwager"]
+    scope: ["fooled-by-randomness-nassim-taleb", "market-wizards-jack-schwager", "the-alchemy-of-finance"]
     seen: [55]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
   - en: "Karl Popper"
     he: "פופר"
     variants: []
-    scope: [fooled-by-randomness-nassim-taleb]
+    scope: ["fooled-by-randomness-nassim-taleb", "the-alchemy-of-finance"]
     seen: [30]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -1940,7 +1940,7 @@ people:
   - en: "David Hume"
     he: "דייוויד יוּם"
     variants: []
-    scope: [fooled-by-randomness-nassim-taleb]
+    scope: ["fooled-by-randomness-nassim-taleb", "the-complete-turtletrader-michael-covel"]
     seen: [2]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -1982,7 +1982,7 @@ people:
   - en: "Long-Term Capital Management"
     he: "לונג טרם קפיטל מנג'מנט"
     variants: []
-    scope: ["fooled-by-randomness-nassim-taleb", "the-snowball"]
+    scope: ["fooled-by-randomness-nassim-taleb", "the-snowball", "way-of-the-turtle-curtis-faith"]
     seen: [18]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -2367,7 +2367,7 @@ people:
   - en: "John Wiley & Sons"
     he: "ויילי"
     variants: []
-    scope: ["reminiscences-of-a-stock-operator-edwin-lefevre", "the-little-book-that-still-beats-the-market"]
+    scope: ["reminiscences-of-a-stock-operator-edwin-lefevre", "the-art-and-science-of-technical-analysis-adam-grimes", "the-little-book-that-still-beats-the-market"]
     seen: [13]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -2634,14 +2634,14 @@ people:
   - en: "Richard Dennis"
     he: "ריצ'רד דניס"
     variants: []
-    scope: ["market-wizards-jack-schwager"]
+    scope: ["market-wizards-jack-schwager", "the-complete-turtletrader-michael-covel", "way-of-the-turtle-curtis-faith"]
     seen: [0]
-    status: draft
-    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-06, 20.12.2026)."
   - en: "Paul Tudor Jones"
     he: "פול טודור ג'ונס"
     variants: []
-    scope: ["market-wizards-jack-schwager"]
+    scope: ["market-wizards-jack-schwager", "the-alchemy-of-finance", "the-complete-turtletrader-michael-covel"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
@@ -2662,7 +2662,7 @@ people:
   - en: "Larry Hite"
     he: "לארי הייט"
     variants: []
-    scope: ["market-wizards-jack-schwager"]
+    scope: ["market-wizards-jack-schwager", "the-complete-turtletrader-michael-covel"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
@@ -2676,7 +2676,7 @@ people:
   - en: "William O'Neil"
     he: "ויליאם אוניל"
     variants: []
-    scope: ["market-wizards-jack-schwager", "the-new-market-wizards-jack-schwager", "stock-market-wizards-jack-schwager"]
+    scope: ["how-to-make-money-in-stocks-william-oneil", "market-wizards-jack-schwager", "stock-market-wizards-jack-schwager", "the-new-market-wizards-jack-schwager"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
@@ -2732,10 +2732,10 @@ people:
   - en: "Van K. Tharp"
     he: "ואן תארפ"
     variants: []
-    scope: ["market-wizards-jack-schwager"]
+    scope: ["market-wizards-jack-schwager", "the-complete-turtletrader-michael-covel", "way-of-the-turtle-curtis-faith"]
     seen: [0]
-    status: draft
-    why: "th as ת without geresh, per the Thorp rule (נוסף מ-batch-05, market-wizards-jack-schwager)"
+    status: approved
+    why: "th נכתב ת בלי גרש, לפי כלל תורפ. אסף אישר (batch-06, 20.12.2026)."
   - en: "Eli Tullis"
     he: "אלי טאליס"
     variants: []
@@ -2792,13 +2792,6 @@ people:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
-  - en: "CANSLIM"
-    he: "קאנסלים"
-    variants: []
-    scope: ["market-wizards-jack-schwager"]
-    seen: [0]
-    status: draft
-    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
   - en: "Investor's Daily"
     he: "אינבסטורס דיילי"
     variants: []
@@ -2809,7 +2802,7 @@ people:
   - en: "Quantum Fund"
     he: "קוונטום"
     variants: []
-    scope: ["market-wizards-jack-schwager"]
+    scope: ["market-wizards-jack-schwager", "the-alchemy-of-finance"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
@@ -2823,7 +2816,7 @@ people:
   - en: "Teledyne"
     he: "טלדיין"
     variants: []
-    scope: ["market-wizards-jack-schwager"]
+    scope: ["how-to-make-money-in-stocks-william-oneil", "market-wizards-jack-schwager"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
@@ -2886,7 +2879,7 @@ people:
   - en: "Paul Volcker"
     he: "פול וולקר"
     variants: []
-    scope: ["principles-life-and-work"]
+    scope: ["principles-life-and-work", "the-alchemy-of-finance"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, principles-life-and-work)"
@@ -2991,7 +2984,7 @@ people:
   - en: "Bear Stearns"
     he: "בר סטרנס"
     variants: []
-    scope: ["principles-life-and-work", "the-big-short-michael-lewis"]
+    scope: ["principles-life-and-work", "stock-market-wizards-jack-schwager", "the-big-short-michael-lewis"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, principles-life-and-work)"
@@ -3278,7 +3271,7 @@ people:
   - en: "Merrill Lynch"
     he: "מריל לינץ'"
     variants: []
-    scope: ["the-big-short-michael-lewis", "the-little-book-of-common-sense-investing"]
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy", "the-big-short-michael-lewis", "the-little-book-of-common-sense-investing"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
@@ -3530,10 +3523,10 @@ people:
   - en: "William Eckhardt"
     he: "אקהרט"
     variants: []
-    scope: ["the-new-market-wizards-jack-schwager"]
+    scope: ["the-complete-turtletrader-michael-covel", "the-new-market-wizards-jack-schwager", "way-of-the-turtle-curtis-faith"]
     seen: [0]
     status: approved
-    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+    why: "אסף אישר את ההמלצה (batch-06, 20.12.2026)."
   - en: "Monroe Trout"
     he: "טראוט"
     variants: []
@@ -3551,7 +3544,7 @@ people:
   - en: "Stanley Druckenmiller"
     he: "דרוקנמילר"
     variants: []
-    scope: ["the-new-market-wizards-jack-schwager"]
+    scope: ["the-alchemy-of-finance", "the-new-market-wizards-jack-schwager"]
     seen: [0]
     status: approved
     why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
@@ -3572,7 +3565,7 @@ people:
   - en: "Victor Sperandeo"
     he: "ספרנדאו"
     variants: []
-    scope: ["the-new-market-wizards-jack-schwager"]
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes", "the-new-market-wizards-jack-schwager"]
     seen: [0]
     status: approved
     why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
@@ -3677,14 +3670,14 @@ people:
   - en: "Paul Mozer"
     he: "פול מוזר"
     variants: []
-    scope: ["the-snowball"]
+    scope: ["the-snowball", "when-genius-failed-roger-lowenstein"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-snowball)"
   - en: "Deryck Maughan"
     he: "דריק מוהן"
     variants: []
-    scope: ["the-snowball"]
+    scope: ["buffett-the-making-of-an-american-capitalist", "the-snowball"]
     seen: [0]
     status: draft
     why: "pronunciation 'Mawn'; verify (נוסף מ-batch-05, the-snowball)"
@@ -4059,6 +4052,1333 @@ people:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  # --- batch-06 (20.12.2026) ---
+  - en: "Omaha"
+    he: "אומהה"
+    variants: []
+    scope: ["buffett-the-making-of-an-american-capitalist"]
+    seen: [0]
+    status: draft
+    why: "as in the-snowball (נוסף מ-batch-06, buffett-the-making-of-an-american-capitalist)"
+  - en: "Howard Buffett (father)"
+    he: "הווארד באפט"
+    variants: []
+    scope: ["buffett-the-making-of-an-american-capitalist"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, buffett-the-making-of-an-american-capitalist)"
+  - en: "Leila Buffett"
+    he: "ליילה"
+    variants: []
+    scope: ["buffett-the-making-of-an-american-capitalist"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, buffett-the-making-of-an-american-capitalist)"
+  - en: "Susan (Susie) Thompson Buffett"
+    he: "סוזן תומפסון, סוזי"
+    variants: []
+    scope: ["buffett-the-making-of-an-american-capitalist"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, buffett-the-making-of-an-american-capitalist)"
+  - en: "Don Danly"
+    he: "דון דנלי"
+    variants: []
+    scope: ["buffett-the-making-of-an-american-capitalist"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, buffett-the-making-of-an-american-capitalist)"
+  - en: "Cities Service"
+    he: "סיטיז סרוויס"
+    variants: []
+    scope: ["buffett-the-making-of-an-american-capitalist", "stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, buffett-the-making-of-an-american-capitalist)"
+  - en: "Harry Bottle"
+    he: "הרי בוטל"
+    variants: []
+    scope: ["buffett-the-making-of-an-american-capitalist"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, buffett-the-making-of-an-american-capitalist)"
+  - en: "Diversified Retailing"
+    he: "דייברסיפייד ריטיילינג"
+    variants: []
+    scope: ["buffett-the-making-of-an-american-capitalist"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, buffett-the-making-of-an-american-capitalist)"
+  - en: "Buffalo Evening News / Courier-Express"
+    he: "הבאפלו איבנינג ניוז / הקורייר אקספרס"
+    variants: []
+    scope: ["buffett-the-making-of-an-american-capitalist"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, buffett-the-making-of-an-american-capitalist)"
+  - en: "Existing scoped drafts used here"
+    he: "גייקו, סלומון ברדרס, גוטפרוינד, פול מוזר, קתרין גרהם, קפיטל סיטיז, סיז קנדיז, בלו צ'יפ סטמפס, נשיונל אינדמניטי, רוז בלומקין, נברסקה פרניצ'ר מארט, דמפסטר, ביאטריס, סנבורן מאפ, רוקווד, גרהם ניומן, קן צ'ייס, סיברי סטנטון, ג'ק רינגוולט, לורימר דייווידסון, ג'ק בירן, סקוט פצר, אסטריד מנקס, קיוויט פלאזה, ניקולס בריידי, אמריקן אקספרס, קרן סקויה / ביל רואן, פלוֹט"
+    variants: []
+    scope: ["buffett-the-making-of-an-american-capitalist"]
+    seen: [0]
+    status: draft
+    why: "add buffett-the-making-of-an-american-capitalist to their scope (נוסף מ-batch-06, buffett-the-making-of-an-american-capitalist)"
+  - en: "David Aronson"
+    he: "ארונסון"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "author; as in author_he (נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Timothy Masters"
+    he: "טימותי מאסטרס"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Halbert White"
+    he: "הלברט וייט"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Kevin Chang / Carol Osler"
+    he: "קווין צ'אנג / קרול אוסלר"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Thomas Gilovich"
+    he: "תומס גילוביץ'"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Michael Shermer"
+    he: "מייקל שרמר"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Harry Roberts"
+    he: "הארי רוברטס"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Arditti"
+    he: "ארדיטי"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Smedslund"
+    he: "סמדסלונד"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Nicolas Darvas"
+    he: "ניקולס דרבאס"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Spear, Leeds & Kellogg"
+    he: "ספייר, לידס אנד קלוג"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Baruch College"
+    he: "ברוך קולג'"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "David Leinweber"
+    he: "דייוויד ליינוובר"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Martin Zweig"
+    he: "מרטין צווייג"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Jegadeesh and Titman"
+    he: "ג'גדיש וטיטמן"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "De Bondt"
+    he: "דה בונדט"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Barberis, Shleifer, Vishny"
+    he: "ברבריס, שלייפר, וישני"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Hong and Stein"
+    he: "הונג ושטיין"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Grossman and Stiglitz"
+    he: "גרוסמן וסטיגליץ"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Andrew Lo and Craig MacKinlay"
+    he: "אנדרו לו וקרייג מקינליי"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Markowitz and Xu"
+    he: "מרקוביץ ושו"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Romano and Wolf"
+    he: "רומנו וּוולף"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "partial niqqud on ו to avoid ווולף (נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Peter Hansen"
+    he: "פיטר הנסן"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Camerer"
+    he: "קמרר"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Hastie and Dawes"
+    he: "הייסטי ודוז"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Scott Armstrong"
+    he: "סקוט ארמסטרונג"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Alfred Cowles"
+    he: "אלפרד קאולס"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Dorian Pyle"
+    he: "דוריאן פייל"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Wiley"
+    he: "ויילי"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Investor's Business Daily"
+    he: "אינבסטורס ביזנס דיילי"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "previous summary had 'אינווסטורס'; follows the existing draft 'אינבסטורס דיילי' (נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "McGraw-Hill"
+    he: "מקגרו היל"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Bernard Baruch"
+    he: "ברנרד ברוך"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil", "the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Gerald M. Loeb"
+    he: "ג'רלד לוֹבּ"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "partial pointing so it is not read as the country (לוב) (נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Nathan Rothschild"
+    he: "נתן רוטשילד"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Joe Kennedy"
+    he: "ג'ו קנדי"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Andrew Carnegie"
+    he: "אנדרו קרנגי"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Fred C. Kelly"
+    he: "פרד קלי"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Knute Rockne"
+    he: "קנוט רוקני"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Thomas Sowell"
+    he: "תומס סואל"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Hayden, Stone"
+    he: "היידן סטון"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Syntex / Searle"
+    he: "סינטקס / סרל"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Northrop"
+    he: "נורתרופ"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "th as ת without geresh, per the Thorp rule (נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Northern Pacific"
+    he: "נורתרן פסיפיק"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Control Data"
+    he: "קונטרול דאטה"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Waste Management"
+    he: "וייסט מנג'מנט"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Dome Petroleum"
+    he: "דום פטרוליום"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Korvette / Chrysler"
+    he: "קורווט / קרייזלר"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Brunswick"
+    he: "ברנזוויק"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "New England Nuclear / Houston Oil & Minerals"
+    he: "ניו אינגלנד ניוקלאר / יוסטון אויל"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "AT&T"
+    he: "אי טי אנד טי"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Nasdaq"
+    he: "נאסדק"
+    variants: []
+    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    seen: [0]
+    status: draft
+    why: "existing draft with scope a-random-walk-down-wall-street; add this book (נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
+  - en: "Stuart Walton"
+    he: "סטיוארט וולטון"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "surname follows approved 'וולטון' (נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Michael Lauer"
+    he: "לאואר"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "previous summary used three forms; blurb already 'לאואר' (נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Steve Watson"
+    he: "סטיב ווטסון"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Dana Galante"
+    he: "דנה גלנטה"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Mark D. Cook"
+    he: "מארק קוק"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Alphonse \"Buddy\" Fletcher Jr."
+    he: "אלפונס פלטשר"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "first mention 'אלפונס פלטשר, שמכונה באדי' (נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Ahmet Okumus"
+    he: "אחמט אוקומוש"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "Turkish Okumuş; previous summary had 'אהמט' (נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Mark Minervini"
+    he: "מינרוויני"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Steve Lescarbeau"
+    he: "לסקרבו"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Michael Masters"
+    he: "מייקל מאסטרס"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "surname as in approved-style 'סת' מאסטרס' (נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "John Bender"
+    he: "ג'ון בנדר"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Claudio Guazzoni"
+    he: "גואצוני"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "Italian zz = ts; previous summary had 'גואזוני' (נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "David Shaw"
+    he: "דייוויד שו"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Steve Cohen"
+    he: "סטיב כהן"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Ari Kiev"
+    he: "ארי קייב"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Black-Scholes"
+    he: "בלק ושולס"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Tektronix"
+    he: "טקטרוניקס"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Kidder Peabody"
+    he: "קידר פיבודי"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "Martha's Vineyard"
+    he: "מרתה'ס ויניארד"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  - en: "John J. Murphy"
+    he: "ג'ון מרפי"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "as author_he (נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Charles Dow / Dow Theory"
+    he: "צ'רלס דאו / תורת דאו"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "צ'רלס follows the approved entry (נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Dow Jones"
+    he: "דאו ג'ונס"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy", "the-alchemy-of-finance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Ralph Nelson Elliott / Elliott Wave"
+    he: "ראלף נלסון אליוט / גלי אליוט"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "same as the-new-market-wizards-jack-schwager (נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Fibonacci"
+    he: "פיבונאצ'י"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "W. D. Gann"
+    he: "גאן"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy", "the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "J. Welles Wilder"
+    he: "וולס ויילדר"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "John Bollinger"
+    he: "ג'ון בולינגר"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy", "the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Richard Donchian"
+    he: "ריצ'רד דונצ'יאן"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy", "the-complete-turtletrader-michael-covel", "way-of-the-turtle-curtis-faith"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Joseph Granville"
+    he: "ג'וזף גרנוויל"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "George Lane"
+    he: "ג'ורג' ליין"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Gerald Appel"
+    he: "ג'רלד אפל"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Humphrey B. Neill"
+    he: "המפרי ניל"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "James Sibbet(t)"
+    he: "ג'יימס סיבט"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Edson Gould"
+    he: "אדסון גולד"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Victor deVilliers"
+    he: "ויקטור דה וילייה"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Robert Prechter"
+    he: "רוברט פרכטר"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "A. Hamilton Bolton"
+    he: "המילטון בולטון"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Edward R. Dewey"
+    he: "אדוארד דיואי"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Yale Hirsch"
+    he: "ייל הירש"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Perry Kaufman"
+    he: "פרי קאופמן"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "distinct from Peter D. Kaufman (poor-charlies-almanack) (נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Louis Lukac"
+    he: "לואיס לוקאק"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "J. Peter Steidlmayer"
+    he: "פיטר סטיידלמאייר"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Greg Morris"
+    he: "גרג מוריס"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Thomas E. Aspray"
+    he: "תומס אספריי"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Dennis C. Hynes"
+    he: "דניס היינס"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Fred G. Schutzman"
+    he: "פרד שוצמן"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Elyce Picciotti"
+    he: "אליס פיצ'וטי"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "pronunciation unverified (נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Richard Arms"
+    he: "ארמס"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "McClellan"
+    he: "מקללן"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Barron's"
+    he: "בארונס"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Market Technicians Association"
+    he: "איגוד הטכנאים של השוק"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Nikolai Kondratieff"
+    he: "קונדרטייב"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "A. W. Cohen"
+    he: "כהן"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy"]
+    seen: [0]
+    status: draft
+    why: "scope to this book; common surname (נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
+  - en: "Ronald Reagan"
+    he: "רייגן"
+    variants: []
+    scope: ["the-alchemy-of-finance"]
+    seen: [0]
+    status: draft
+    why: "new (נוסף מ-batch-06, the-alchemy-of-finance)"
+  - en: "Walter Wriston"
+    he: "וולטר ריסטון"
+    variants: []
+    scope: ["the-alchemy-of-finance"]
+    seen: [0]
+    status: draft
+    why: "new (נוסף מ-batch-06, the-alchemy-of-finance)"
+  - en: "Citicorp"
+    he: "סיטיקורפ"
+    variants: []
+    scope: ["the-alchemy-of-finance"]
+    seen: [0]
+    status: draft
+    why: "new (נוסף מ-batch-06, the-alchemy-of-finance)"
+  - en: "Heisenberg"
+    he: "הייזנברג"
+    variants: []
+    scope: ["the-alchemy-of-finance"]
+    seen: [0]
+    status: draft
+    why: "new (נוסף מ-batch-06, the-alchemy-of-finance)"
+  - en: "Textron / Teledyne"
+    he: "טקסטרון / טלדיין"
+    variants: []
+    scope: ["the-alchemy-of-finance"]
+    seen: [0]
+    status: draft
+    why: "new (נוסף מ-batch-06, the-alchemy-of-finance)"
+  - en: "Saul Steinberg"
+    he: "סול סטיינברג"
+    variants: []
+    scope: ["the-alchemy-of-finance"]
+    seen: [0]
+    status: draft
+    why: "new (נוסף מ-batch-06, the-alchemy-of-finance)"
+  - en: "Chemical Bank"
+    he: "כימיקל בנק"
+    variants: []
+    scope: ["the-alchemy-of-finance"]
+    seen: [0]
+    status: draft
+    why: "new (נוסף מ-batch-06, the-alchemy-of-finance)"
+  - en: "Financial Corporation of America"
+    he: "פייננשל קורפוריישן אוף אמריקה"
+    variants: []
+    scope: ["the-alchemy-of-finance"]
+    seen: [0]
+    status: draft
+    why: "new (נוסף מ-batch-06, the-alchemy-of-finance)"
+  - en: "Charles Knapp"
+    he: "צ'רלס נאפ"
+    variants: []
+    scope: ["the-alchemy-of-finance"]
+    seen: [0]
+    status: draft
+    why: "new; follows approved צ'רלס (נוסף מ-batch-06, the-alchemy-of-finance)"
+  - en: "Continental Illinois"
+    he: "קונטיננטל אילינוי"
+    variants: []
+    scope: ["the-alchemy-of-finance"]
+    seen: [0]
+    status: draft
+    why: "new (נוסף מ-batch-06, the-alchemy-of-finance)"
+  - en: "Ivan Boesky"
+    he: "איוון בוסקי"
+    variants: []
+    scope: ["the-alchemy-of-finance"]
+    seen: [0]
+    status: draft
+    why: "new (נוסף מ-batch-06, the-alchemy-of-finance)"
+  - en: "Louvre Accord"
+    he: "הסכם הלובר"
+    variants: []
+    scope: ["the-alchemy-of-finance"]
+    seen: [0]
+    status: draft
+    why: "new (נוסף מ-batch-06, the-alchemy-of-finance)"
+  - en: "Adam Grimes"
+    he: "גריימס"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "as in author_he (נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Richard Wyckoff"
+    he: "ריצ'רד וייקוף"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy", "the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "previous summary had 'וַייקוֹף' with full pointing; new body unpointed (נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Richard Schabacker"
+    he: "ריצ'רד שאבאקר"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Edwards and Magee"
+    he: "אדוארדס ומגי"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Tony Plummer"
+    he: "טוני פלאמר"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Elliott (wave theory)"
+    he: "אליוט"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Keltner channels"
+    he: "רצועות קלטנר"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy", "the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Bollinger bands"
+    he: "רצועות בולינגר"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy", "the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "same spelling as technical-analysis-of-the-financial-markets-john-murphy (נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "MACD"
+    he: "אם איי סי די"
+    variants: []
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy", "the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "always preceded by 'מתנד'/'המתנד' to avoid 'האם' being read as a question word (נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Average True Range"
+    he: "טווח אמיתי ממוצע"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Kelly criterion"
+    he: "נוסחת קלי"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Ralph Vince"
+    he: "ראלף וינס"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Welles Wilder (Parabolic SAR)"
+    he: "וולס ויילדר, הפרבוליק"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Chuck LeBeau (chandelier stop)"
+    he: "צ'אק לבו, עצירת הנברשת"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Larry Harris"
+    he: "לארי האריס"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Langer (illusion of control)"
+    he: "לנגר"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Baidu"
+    he: "באידו"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Procter & Gamble"
+    he: "פרוקטר אנד גמבל"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "the Turtles"
+    he: "הצבים"
+    variants: []
+    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
+  - en: "Jerry Parker"
+    he: "ג'רי פרקר"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "Liz Cheval"
+    he: "שבאל"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: approved
+    why: "First mention with partial nikud 'שֶבָאל'; the previous version used 'שוואל'. Pronounced 'sheh-VAHL' (נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "Dale Dellutri"
+    he: "דייל דלוטרי"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "Michael Cavallo"
+    he: "מייקל קבאלו"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "Jim DiMaria"
+    he: "ג'ים דימריה"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "Erle Keefer"
+    he: "ארל קיפר"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "Tom Shanks"
+    he: "טום שנקס"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "Paul Rabar"
+    he: "פול ראבאר"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "Jiri \"George\" Svoboda"
+    he: "יירי סבובודה"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "Russell Sands"
+    he: "ראסל סאנדס"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "Salem Abraham"
+    he: "סיילם אברהם"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "As in the previous version (נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "Tom Willis"
+    he: "טום ויליס"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "Howard Seidler"
+    he: "הווארד סיידלר"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "Chesapeake Capital"
+    he: "צ'סאפיק קפיטל"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "C&D Commodities"
+    he: "סי אנד די קומודיטיז"
+    variants: []
+    scope: ["the-complete-turtletrader-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+  - en: "Amaranth"
+    he: "אמרנת"
+    variants: []
+    scope: ["way-of-the-turtle-curtis-faith"]
+    seen: [0]
+    status: draft
+    why: "New; final th written ת without geresh. (נוסף מ-batch-06, way-of-the-turtle-curtis-faith)"
+  - en: "Trading Blox"
+    he: "טריידינג בלוקס"
+    variants: []
+    scope: ["way-of-the-turtle-curtis-faith"]
+    seen: [0]
+    status: draft
+    why: "New. (נוסף מ-batch-06, way-of-the-turtle-curtis-faith)"
+  - en: "Southwest Airlines"
+    he: "סאות'ווסט איירליינס"
+    variants: []
+    scope: ["way-of-the-turtle-curtis-faith"]
+    seen: [0]
+    status: draft
+    why: "New. Note: here th is mid-word; written ת' as in common usage. Asaf may prefer 'סאותווסט' per the th rule. (נוסף מ-batch-06, way-of-the-turtle-curtis-faith)"
+  - en: "Brett Steenbarger"
+    he: "ברט סטינברגר"
+    variants: []
+    scope: ["way-of-the-turtle-curtis-faith"]
+    seen: [0]
+    status: draft
+    why: "As in the previous summaries. (נוסף מ-batch-06, way-of-the-turtle-curtis-faith)"
+  - en: "Ari Kiev / Mark Douglas"
+    he: "ארי קייב / מארק דאגלס"
+    variants: []
+    scope: ["way-of-the-turtle-curtis-faith"]
+    seen: [0]
+    status: draft
+    why: "New; check against trading-in-the-zone-mark-douglas author_he. (נוסף מ-batch-06, way-of-the-turtle-curtis-faith)"
+  - en: "Richard Feynman"
+    he: "ריצ'רד פיינמן"
+    variants: []
+    scope: ["way-of-the-turtle-curtis-faith"]
+    seen: [0]
+    status: draft
+    why: "New. (נוסף מ-batch-06, way-of-the-turtle-curtis-faith)"
+  - en: "Whipsaw (stop strategy)"
+    he: "וויפסו"
+    variants: []
+    scope: ["way-of-the-turtle-curtis-faith"]
+    seen: [0]
+    status: draft
+    why: "New term. (נוסף מ-batch-06, way-of-the-turtle-curtis-faith)"
+  - en: "N (Turtle volatility measure)"
+    he: "אֶן"
+    variants: []
+    scope: ["way-of-the-turtle-curtis-faith"]
+    seen: [0]
+    status: draft
+    why: "Partial niqqud so it is not read 'אָן'. (נוסף מ-batch-06, way-of-the-turtle-curtis-faith)"
+  - en: "John Meriwether"
+    he: "מריוותר"
+    variants: []
+    scope: ["when-genius-failed-roger-lowenstein"]
+    seen: [0]
+    status: draft
+    why: "Double vav for W; the previous version used the same form. (נוסף מ-batch-06, when-genius-failed-roger-lowenstein)"
+  - en: "Lawrence Hilibrand"
+    he: "הילברנד"
+    variants: []
+    scope: ["when-genius-failed-roger-lowenstein"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, when-genius-failed-roger-lowenstein)"
+  - en: "Victor Haghani"
+    he: "הגאני"
+    variants: []
+    scope: ["when-genius-failed-roger-lowenstein"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, when-genius-failed-roger-lowenstein)"
+  - en: "Eric Rosenfeld"
+    he: "רוזנפלד"
+    variants: []
+    scope: ["when-genius-failed-roger-lowenstein"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, when-genius-failed-roger-lowenstein)"
+  - en: "David Mullins"
+    he: "מאלינס"
+    variants: []
+    scope: ["when-genius-failed-roger-lowenstein"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, when-genius-failed-roger-lowenstein)"
+  - en: "Vinny Mattone"
+    he: "מָטוֹן"
+    variants: []
+    scope: ["when-genius-failed-roger-lowenstein"]
+    seen: [0]
+    status: draft
+    why: "Niqqud to get the right pronunciation. (נוסף מ-batch-06, when-genius-failed-roger-lowenstein)"
+  - en: "J. F. Eckstein"
+    he: "אקשטיין"
+    variants: []
+    scope: ["when-genius-failed-roger-lowenstein"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, when-genius-failed-roger-lowenstein)"
+  - en: "Jon Corzine"
+    he: "קורזיין"
+    variants: []
+    scope: ["when-genius-failed-roger-lowenstein"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, when-genius-failed-roger-lowenstein)"
+  - en: "William McDonough"
+    he: "מקדונו"
+    variants: []
+    scope: ["when-genius-failed-roger-lowenstein"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, when-genius-failed-roger-lowenstein)"
+  - en: "James Cayne"
+    he: "קיין"
+    variants: []
+    scope: ["when-genius-failed-roger-lowenstein"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, when-genius-failed-roger-lowenstein)"
+  - en: "Herbert Allison"
+    he: "הרברט אליסון"
+    variants: []
+    scope: ["when-genius-failed-roger-lowenstein"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, when-genius-failed-roger-lowenstein)"
+  - en: "Royal Dutch / Shell Transport"
+    he: "רויאל דאץ' / של טרנספורט"
+    variants: []
+    scope: ["when-genius-failed-roger-lowenstein"]
+    seen: [0]
+    status: draft
+    why: "Avoid a bare 'של', which reads as the preposition. (נוסף מ-batch-06, when-genius-failed-roger-lowenstein)"
+  - en: "JWM Partners"
+    he: "ג'יי דבליו אם פרטנרס"
+    variants: []
+    scope: ["when-genius-failed-roger-lowenstein"]
+    seen: [0]
+    status: draft
+    why: "Spoken form of the acronym. (נוסף מ-batch-06, when-genius-failed-roger-lowenstein)"
+  - en: "Roger Lowenstein"
+    he: "לואנסטיין"
+    variants: ["לוונסטין", "לואנשטיין"]
+    seen: [0]
+    status: approved
+    why: "אסף אישר (batch-06, 20.12.2026)"
+  - en: "Michael Covel"
+    he: "קובל"
+    variants: ["קאוול"]
+    seen: [0]
+    status: approved
+    why: "אסף אישר (batch-06, 20.12.2026)"
+  - en: "Curtis Faith"
+    he: "פיית"
+    variants: []
+    seen: [0]
+    status: approved
+    why: "אסף אישר (batch-06, 20.12.2026)"
+  - en: "CAN SLIM"
+    he: "קאן סלים"
+    variants: ["קאנסלים"]
+    seen: [0]
+    status: approved
+    why: "אסף אישר (batch-06, 20.12.2026)"
+  - en: "Ren\u00e9 Descartes"
+    he: "רנה דקארט"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "William Whewell"
+    he: "ויליאם ויוול"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Lars Kestner"
+    he: "לארס קסטנר"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Michael Cooper"
+    he: "מייקל קופר"
+    variants: []
+    scope: ["evidence-based-technical-analysis-david-aronson"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, evidence-based-technical-analysis-david-aronson)"
+  - en: "Richcourt"
+    he: "ריצ'קורט"
+    variants: []
+    scope: ["stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
 terms:
   - en: hedge fund
     he: קרן גידור

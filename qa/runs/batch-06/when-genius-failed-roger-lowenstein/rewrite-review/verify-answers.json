@@ -1,0 +1,30 @@
+{
+  "book": "when-genius-failed-roger-lowenstein",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "בגוף הקובץ יש שינוי מסוג אחד בלבד: 'לואנשטיין' הוחלף ב'לואנסטיין', 57 מופעים בגוף הסיכום ובפרק המקורות (כולל 'ולואנסטיין' ו'ללואנסטיין'). אחרי שמחזירים את השם לצורה הקודמת, הגוף זהה ל-HEAD, ולכן אין שינוי נוסף. השינוי תואם את הכרעת answers על q3 ואת ההוראות ב-ans. לא נשאר בקובץ אף מופע של 'לואנשטיין' או 'לוונסטין'. הצורה תואמת את המילון (Roger Lowenstein, he: לואנסטיין, status: approved) ואת ספר Buffett באותו batch.",
+    "front_matter": "ארבעה שינויים שעשה המתזמר, וכולם תואמים לתשובות. q1: ה-blurb הוחלף בנוסח המתוקן מ-update_19_12 ('וארבעה עשר בנקים חילצו אותה בהסדר פרטי שתיאם הבנק הפדרלי של ניו יורק'). q2: נוסף subtitle 'מהדורה עם אחרית דבר משנת 2010'. q5: note הוא עכשיו 'קריסת לונג טרם קפיטל מנג'מנט, 1998', ו-src לא השתנה. q3: author_he הוא עכשיו 'רוג'ר לואנסטיין'. q4 לא נוגע בקובץ (PR נפרד). ה-YAML תקין, ו-subtitle מוגדר בסכמה.",
+    "facts_vs_copy": [
+      { "claim": "blurb: בתוך חמישה שבועות נמחק רוב הונה", "evidence": { "url": "book-copy", "location": "chapter 8", "quote": "Their fund had $3.6 billion in capital ... It would take only five weeks for them to lose it all." }, "ok": true },
+      { "claim": "blurb: ארבעה עשר בנקים חילצו אותה", "evidence": { "url": "book-copy", "location": "chapter 10", "quote": "the fund was taken over by fourteen banks." }, "ok": true },
+      { "claim": "blurb: הסדר שתיאם הבנק הפדרלי של ניו יורק", "evidence": { "url": "book-copy", "location": "Prologue / chapter 10", "quote": "The Fed was expecting wires from fourteen banks totaling $3.65 billion." }, "ok": true }
+    ],
+    "later_editions": "ב-later-editions.json כתוב recommendation: none, ולא נוסף דבר. ה-subtitle רק מתאר את העותק (טקסט משנת 2000 ואחרית דבר משנת 2010), ואת אחרית הדבר הגוף כבר מייחס לה במפורש.",
+    "lint": "qa-lint יצא עם קוד 0. הממצא היחיד הוא lint-01 ('קינס' בתוך 'הוקינס'). הוא זהה ל-lint.json, והמתזמר אישר שזו התרעת שווא. אין ממצא על שם המחבר. יש שמונה ציטוטים מסומנים 'בלשונו', כמו קודם, בתוך המגבלה.",
+    "blurb_risk": "ה-blurb תואם לגוף: מריוותר, שני זוכי נובל, מינוף, מודלים, קריסה תוך שבועות, ארבעה עשר בנקים, הבנק הפדרלי של ניו יורק. 'חמישה שבועות' מדויק יותר מ'כמה שבועות' שבפסקה הראשונה, והעותק תומך בו. ה-blurb בן שני משפטים, אין בו ציווי ואין בו ייעוץ השקעות."
+  },
+  "score_notes": {
+    "accuracy": "ללא שינוי מסבב 1. כל העובדות אומתו מול העותק.",
+    "fidelity": "fidelity-01 (ה-blurb) נסגר עם q1, וה-blurb החדש נאמן לספר ולגוף. אין ממצא פתוח.",
+    "coverage": "אין ממצאים.",
+    "structure": "structure-01 ו-02 (minor) נדחו, ולכן הציון נשאר 4.",
+    "language": "q3 נסגר והכתיב אחיד. language-09 (minor) נדחה, ולכן הציון נשאר 4.",
+    "audio": "q3 נסגר: 'לואנסטיין' קרוב להגייה האנגלית ואחיד בכל הקובץ. lint-01/audio-01 הם התרעת שווא."
+  },
+  "note_for_orchestrator": "תיעוד: בשדה answer של q3 ב-../decisions.json כתוב 'מקבל את הכל, ההמלצה הוחלה'. אבל ההמלצה ב-q3 הייתה להשאיר את 'לואנשטיין', ובפועל הוחל 'לואנסטיין'. האימות נעשה לפי הוראות המתזמר (ans) והמילון, ושם כתוב שאסף אישר 'לואנסטיין'. כדאי ליישר את נוסח השדה answer.",
+  "summary": "השינוי היחיד בגוף הוא ההחלפה של שם המחבר ל'לואנסטיין' (57 מופעים), לפי q3. שינויי ה-front matter (blurb, subtitle, note, author_he) תואמים לתשובות q1, q2, q3 ו-q5, וה-blurb אומת מול העותק. lint נקי חוץ מהתרעת השווא הידועה. כל השערים עוברים."
+}

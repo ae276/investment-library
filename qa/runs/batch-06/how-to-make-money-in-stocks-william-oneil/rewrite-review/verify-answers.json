@@ -1,0 +1,39 @@
+{
+  "book": "how-to-make-money-in-stocks-william-oneil",
+  "round": "answers",
+  "phase": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "git diff HEAD מראה שינויים ב-front matter בלבד: נוסף subtitle, והוחלפו blurb ו-note. גוף הסיכום ופרק המקורות לא השתנו, ולכן לא נדרשה הכרעה עם \"round\": \"answers\" ב-rewrite-review/decisions.json (ואין שם כזו). אין קובץ הנחיות /home/claude/rank/b6/ans/<slug>.md לספר הזה, וזה עקבי עם כך שלא נדרש שינוי בגוף.",
+    "answers": {
+      "q1": "הוחל (answer_option 0). ה-blurb זהה מילה במילה לנוסח המוצע, כולל ההסתייגות 'ואינו ייעוץ השקעות' שהומלצה ב-update_19_12. ה-note הוא 'CAN SLIM, מניות צמיחה, גרפים וכללי מכירה', בלי המילה מומנטום.",
+      "q2": "הוחל. subtitle: \"המהדורה הרביעית, 2009\". year נשאר 1988. השדה אופציונלי בסכמה (src/content.config.ts, שורה 27).",
+      "q3": "אפשרות א', להשאיר. הגוף לא השתנה, כנדרש.",
+      "q4": "הוחל ב-qa/glossary.yml: 'CAN SLIM' -> 'קאן סלים' (approved, עם variant 'קאנסלים'). שאר המועמדים מ-rewrite-map.json נוספו כ-draft עם scope לספר, ולטיוטות הקיימות (אוניל, דרייפוס, טלדיין, זירוקס, טקסס אינסטרומנטס ועוד) נוסף הספר ל-scope. בסיכום הזה כתוב 'קאן סלים' בכל המופעים, ו-'קאנסלים' לא מופיע."
+    },
+    "copy_checks": [
+      { "claim": "blurb: אוניל מייסד אינבסטורס ביזנס דיילי", "evidence": { "url": "book-copy", "location": "שורה 3579", "excerpt": "That’s why I started Investor’s Business Daily in April 1984" }, "ok": true },
+      { "claim": "blurb: שבע תכונות שמצא, לדבריו, במניות המנצחות", "evidence": { "url": "book-copy", "location": "שורה 652", "excerpt": "We analyzed the greatest winning stocks of the past and discovered they all had seven common characteristics" }, "ok": true },
+      { "claim": "blurb: לפני העליות שלהן", "evidence": { "url": "book-copy", "location": "שורה 2237", "excerpt": "Most successful stocks have these seven common characteristics at emerging growth stages" }, "ok": true },
+      { "claim": "blurb: קטיעת כל הפסד בשבעה או שמונה אחוזים", "evidence": { "url": "book-copy", "location": "שורה 1589", "excerpt": "why we recommend cutting all losses at 7% or 8%" }, "ok": true },
+      { "claim": "blurb: מכירה ברווח בדרך למעלה", "evidence": { "url": "book-copy", "location": "שורה 2511", "excerpt": "the best way to sell a stock is when it’s on the way up, while it’s still advancing" }, "ok": true },
+      { "claim": "note: הסרת 'מומנטום'", "evidence": { "url": "book-copy", "location": "שורה 2255", "excerpt": "I’m not even sure what “momentum investing” is." }, "ok": true },
+      { "claim": "subtitle: המהדורה הרביעית, 2009", "evidence": { "url": "book-copy", "location": "שורות 10, 18", "excerpt": "FOURTH EDITION ... Copyright © 2009, 2002 by William J. O’Neil" }, "ok": true }
+    ],
+    "later_editions": "later-editions.json קיים עם recommendation: none. לא נוסף מידע ממהדורות מאוחרות, ולכן אין מה לאמת ב-WebFetch.",
+    "blurb_vs_body": "כל רכיבי ה-blurb מופיעים בגוף: ייסוד העיתון (פסקת הפתיחה), תבנית הספל עם הידית, קטיעת הפסד בשבעה או שמונה אחוזים, מכירה בדרך למעלה. ה-blurb בשלושה משפטים, לפי הכלל באתר.",
+    "risk": "אין בציווי ב-blurb: הכללים מנוסחים כשמות פעולה שמתארים את תוכן הספר, והתכונות מיוחסות לאוניל ('לדבריו'). ההסתייגות 'ואינו ייעוץ השקעות' נשמרה. השער עובר.",
+    "lint": "node scripts/qa-lint.mjs how-to-make-money-in-stocks-william-oneil מחזיר 0 ממצאים (קוד יציאה 0), כמו lint.json. ה-blurb וה-front matter אינם מוקראים לפי qa/tts-rules.md. הגוף לא השתנה, ולכן מגבלות הציטוט (שמונה ציטוטים, עד 25 מילים) שאומתו בסבב 1 עדיין מתקיימות."
+  },
+  "follow_ups_outside_this_book": [
+    "qa/glossary.yml: הערך הישן 'CANSLIM' -> 'קאנסלים' (draft, scope market-wizards-jack-schwager, בערך שורה 2795) לא עודכן ולא הוסר, אף שאפשרות א' ב-q4 כוללת 'ולעדכן את הטיוטה של market-wizards'. עכשיו יש במילון שני ערכים סותרים לאותו מונח.",
+    "בגלל הערך המאושר החדש, node scripts/qa-lint.mjs market-wizards-jack-schwager מחזיר עכשיו ממצא minor חדש: כלל 9, פסקה 29, 'קאנסלים' במקום 'קאן סלים'. q4 קובע 'קאן סלים' בשני הספרים, אז צריך לתקן שם את המופע היחיד ולהסיר או ליישר את הטיוטה הישנה. אלה ספר וקובץ אחרים, ולכן זה לא נספר כבעיה חדשה בספר הזה."
+  ],
+  "remaining_open": [
+    "structure-01 (minor, נדחה) עדיין מוריד את structure ל-4. structure-03, language-15 ו-language-26 הם הערות סגנון שנדחו ולא מורידים. coverage-01 נדחה כ'לא חובה'."
+  ],
+  "summary": "השינויים בסבב התשובות הם ב-front matter בלבד: blurb, note ו-subtitle. כולם תואמים את תשובות אסף ל-q1 ול-q2, ואומתו מול העותק. הגוף לא השתנה, ה-lint נקי, ושער הסיכון עובר. fidelity עולה ל-5, כי q1 נסגר. נשאר לטפל בעניין אחד מחוץ לספר: הטיוטה הישנה 'קאנסלים' במילון, וממצא ה-lint החדש שהיא גוררת ב-market-wizards-jack-schwager."
+}
