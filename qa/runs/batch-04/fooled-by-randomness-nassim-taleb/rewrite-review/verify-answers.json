@@ -1,0 +1,21 @@
+{
+  "book": "fooled-by-randomness-nassim-taleb",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 4,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "ה-blurb (q1, בנוסח המתוקן) ו-author (q2) הוחלו בדיוק. q3 (מילון) ו-q4 (ISBN נשאר) לא דרשו שינוי בספר, וה-lint נקי. מול העותק: 'NASSIM NICHOLAS TALEB' בשער, black swan ו-survivorship bias בטקסט, והטענה על תדירות מול גודל ('How frequent the profit is irrelevant; it is the magnitude of the outcome that counts'). fidelity עלה ל-5 (q1/fidelity-07 נסגרו). language נשאר 4 בגלל language-10 ('בוסים'), שנדחה."
+}

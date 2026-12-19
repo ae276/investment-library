@@ -1,0 +1,21 @@
+{
+  "book": "poor-charlies-almanack",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 4,
+    "language": 4,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "q1 (provenance), q2 (subtitle עם 2008, אפשרות ב' אחרי שהשנה אומתה), q3 (blurb) ו-q5 (מילון) הוחלו. q4 הוחלה בפרק המקורות לפי WorldCat. בדקתי את הרשומה: Expanded third edition, Donning Company Publishers, Virginia Beach, VA, 2008, בלי ISBN. הפרטים מיוחסים לקטלוג ולא לעותק. מול העותק: 'Eleven Talks', ההרצאה מ-13 במאי 2007, 'Introduction by Peter D Kaufman', 'Twenty-Five Standard Causes of Human Misjudgment', ו-Patience/Decisiveness ברשימת הבדיקה. 'מר מרקט' בפסקה 31 תואם את המילון ואת 'Mr. Market' בעותק. ה-lint נקי. הערה: ב-decisions.json אין שדה answer לשאלות. accuracy ו-fidelity עלו ל-5. structure-04 ו-language-10 נדחו ועדיין מורידים."
+}

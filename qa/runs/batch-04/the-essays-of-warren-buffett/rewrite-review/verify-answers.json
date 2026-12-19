@@ -1,0 +1,21 @@
+{
+  "book": "the-essays-of-warren-buffett",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 4,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "provenance הוסר (q1), ה-blurb הוחלף (q2) ונוסף subtitle (q3). q4 (מילון) ו-q5 (פרופורציות) לא דרשו שינוי, וה-lint נקי. מול העותק: חמשת החלקים (CORPORATE GOVERNANCE, CORPORATE FINANCE AND INVESTING, COMMON STOCK, MERGERS AND ACQUISITIONS, ACCOUNTING AND TAXATION), 'Lessons for Corporate America' ו-'Selected, Arranged, and Introduced by Lawrence A. Cunningham'. טווח המכתבים, 1979 עד 1996, נקבע לפי הערות השוליים. העותק נושא '© 1997; 1998', וזה מתיישב עם פרק המקורות. fidelity ו-coverage עלו ל-5. language נשאר 4 (language-09/13 נדחו). עוד פתוח מההמלצה ב-q3: לבדוק שהעטיפה מ-Open Library היא של המהדורה הראשונה."
+}

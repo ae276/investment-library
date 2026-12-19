@@ -244,6 +244,37 @@
       "decision": "accept",
       "reason": "הרשימה עוברת לסירוגין בין שם פועל למשפט מלא. מילה אחת ('לזכור') מקבילה את הרשימה בלי לשנות תוכן.",
       "change": { "old": "שנית, בעקבות גלילאו, המציאות מתגלה", "new": "שנית, בעקבות גלילאו, לזכור שהמציאות מתגלה" }
+    },
+    {
+      "round": "answers",
+      "source": "asaf",
+      "findings": ["rewrite-bibliography", "facts-03"],
+      "question": "q4",
+      "decision": "accept",
+      "reason": "אסף, PR #74, 19.12.2026: \"מקבל את כל ההמלצות\". ההמלצה ב-q4 הייתה צילום של עמוד הזכויות, ואם אין, קטלוג ספרייה. אין צילום, ולכן הפרטים נלקחו מקטלוג. רשומת WorldCat (OCLC 250631679) נבדקה: Expanded third edition, Donning Company Publishers, Virginia Beach, VA, 2008. הפרטים נכנסו רק לפרק המקורות, עם ייחוס לקטלוג ולא לעותק. בגוף המוקרא לא היה משפט על שנת המהדורה השלישית, ולכן לא שונה. ה-ISBN (1-57864-501-8) וההפניה לוויקיפדיה לא נוספו, כי לא הצלחתי לפתוח את דף ויקיפדיה (הוא לא ברשימת הכתובות המותרות בסשן) ורשומת WorldCat אינה מציגה ISBN. אפשר להוסיף אותם אחרי שיאומתו. הסתירה עם ביקורת CFA (facts-03), שמתארכת את המהדורה השלישית ל-2006, נפתרת לטובת הקטלוג, שמתיישב עם ההרצאה ממאי 2007 שבעותק.",
+      "evidence": { "url": "https://search.worldcat.org/title/250631679", "excerpt": "Poor Charlie's almanack: the wit and wisdom of Charles T. Munger. Expanded third edition. Virginia Beach, VA: Donning Company Publishers, 2008" },
+      "change": [
+        { "old": "בעותק חסר עמוד זכויות היוצרים, ולכן שנת המהדורה, ההוצאה וה-ISBN לא אומתו מתוכו ואינם מצוינים כאן. מהטקסט עולה רק שהמהדורה כוללת", "new": "בעותק חסר עמוד זכויות היוצרים. לפי קטלוג הספריות WorldCat, המהדורה השלישית המורחבת יצאה בהוצאת Donning Company Publishers, וירג'יניה ביץ', בשנת 2008. הפרטים האלה לקוחים מהקטלוג ולא מהעותק. מהטקסט עצמו עולה שהמהדורה כוללת" },
+        { "old": "לא נעשה שימוש במקורות משניים, ואין בגוף הסיכום מידע מחוץ לספר.", "new": "בגוף הסיכום לא נעשה שימוש במקורות משניים, ואין בו מידע מחוץ לספר. קטלוג WorldCat שימש רק לפרטי ההוצאה שבפרק הזה." },
+        { "old": "Publisher, year and ISBN not verified: the copyright page is missing from the copy used.", "new": "Virginia Beach, VA: Donning Company Publishers, 2008. Publisher, place and year from the WorldCat record below, not from the copy (its copyright page is missing). ISBN not verified.\n- [WorldCat: ... (OCLC 250631679)](https://search.worldcat.org/title/250631679)" }
+      ]
+    },
+    {
+      "round": "answers",
+      "source": "asaf",
+      "findings": ["glossary-mr-market"],
+      "decision": "accept",
+      "reason": "אסף, PR #74, 19.12.2026: \"מקבל את כל ההמלצות\". זה כולל את ההכרעה במילון (the-essays-of-warren-buffett q4) ש'מר מרקט' היא הצורה הקנונית ו'מר שוק' וריאנט. כך כתוב היום ב-qa/glossary.yml, שורות 1711-1715. הוחלפה ההופעה היחידה בגוף, בפסקה 31.",
+      "change": { "old": "היה מר שוק, שותף", "new": "היה מר מרקט, שותף" }
+    },
+    {
+      "round": "answers",
+      "source": "asaf",
+      "findings": ["rewrite-provenance", "rewrite-edition", "rewrite-blurb", "rewrite-glossary", "structure-06"],
+      "question": ["q1", "q2", "q3", "q5"],
+      "decision": "accept",
+      "reason": "אסף, PR #74, 19.12.2026: \"מקבל את כל ההמלצות\". ההמלצות ל-q1 (הסרת provenance), q2 (subtitle), q3 (blurb חדש) ו-q5 (מילון) נוגעות ל-front matter ולמילון. לפי המתזמר הוא כבר החיל אותן, ולכן לא נגעתי בהן כאן. בגוף הסיכום אין שינוי שנובע מהן.",
+      "applied": "by-orchestrator"
     }
   ],
   "questions": [],

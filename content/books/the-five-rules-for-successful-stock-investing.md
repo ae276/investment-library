@@ -9,12 +9,11 @@ category: value-investing
 status: recorded
 blurb: "מדריך מעשי של מורנינגסטאר לבחירת מניות: חמישה כללים, ניתוח דוחות, הערכת שווי והבנת עסקים, צעד אחר צעד למשקיע הפרטי הרציני."
 note: ניתוח לפי ענפים
-provenance: unverified
 audio:
   file: the-five-rules-for-successful-stock-investing.mp3
 cover: https://covers.openlibrary.org/b/id/8649582-L.jpg
 added: 2026-11-15
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-19
 ---
 

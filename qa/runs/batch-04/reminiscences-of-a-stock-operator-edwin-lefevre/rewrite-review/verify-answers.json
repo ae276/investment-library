@@ -1,0 +1,21 @@
+{
+  "book": "reminiscences-of-a-stock-operator-edwin-lefevre",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 4,
+    "structure": 5,
+    "language": 4,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "ה-blurb הוחלף (q1, אפשרות א) ו-note תוקן ל'ליוורמור' (q3). לא נוסף משפט רקע (q2, אפשרות א), וה-lint נקי. כל רכיבי ה-blurb נמצאים בעותק: בתי ההימורים, הסרט, sit tight, line of least resistance, הכותנה, פשיטת הרגל ('I must go through bankruptcy') והמקורבים. ה-blurb כבר לא מייחס לספר את הקשר לליוורמור. fidelity עלה ל-5. coverage-01, language-18 והסיכון השיורי בהקראה עדיין מורידים."
+}

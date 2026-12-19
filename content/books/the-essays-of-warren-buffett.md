@@ -4,17 +4,17 @@ title: The Essays of Warren Buffett
 title_he: המאמרים של וורן באפט
 author: Warren Buffett (ed. Lawrence Cunningham)
 author_he: "וורן באפט (עורך: לורנס קנינגהם)"
+subtitle: "המהדורה הראשונה, 1997: Lessons for Corporate America, בעריכת לורנס קנינגהם"
 year: 1997
 category: value-investing
 status: recorded
-blurb: "אוסף מכתבי וורן באפט לבעלי המניות, מסודר לפי נושאים: ממשל תאגידי, הערכת שווי, רכישות ושוק ההון, בשפתו הבהירה של המשקיע הגדול בדורו."
+blurb: "מבחר ממכתביו של וורן באפט לבעלי המניות של ברקשייר, שסידר לורנס קנינגהם בחמישה חלקים: ממשל תאגידי, מימון והשקעות, מניות, מיזוגים ורכישות, וחשבונאות ומיסוי. המהדורה הראשונה, משנת 1997, מביאה מכתבים מסוף שנות השבעים עד 1996."
 note: מכתבי באפט לפי נושאים
-provenance: unverified
 audio:
   file: the-essays-of-warren-buffett.mp3
 cover: https://covers.openlibrary.org/b/id/6497216-L.jpg
 added: 2026-11-14
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-19
 ---
 

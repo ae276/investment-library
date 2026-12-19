@@ -4,17 +4,17 @@ title: "Valuation: Measuring and Managing the Value of Companies"
 title_he: "הערכת שווי: מדידה וניהול של ערך החברה"
 author: Tim Koller, Marc Goedhart & David Wessels
 author_he: טים קולר, מארק חודהארט ודייוויד וסלס
+subtitle: "הסיכום נכתב מהמהדורה הרביעית, 2005. בסופו תיאור קצר של המהדורה השמינית, 2025"
 year: 2025
 category: valuation-accounting
 status: recorded
-blurb: "מהדורה 8 (2025) של מדריך מקינזי להערכת שווי: כיצד תשואה על ההון, צמיחה והשקעה מחדש יוצרות תזרים וערך. סקירה ביקורתית עם דוגמאות עצמאיות על תחזיות, עלות ההון, מכפילים וציפיות השוק, ועל הגבול שבין מודל מסודר לוודאות מדומה."
+blurb: "ספר העבודה של מקינזי להערכת שווי: איך תשואה על ההון, צמיחה ועלות ההון קובעות ערך, ואיך מודדים ומנהלים לפיהן. הסיכום נכתב מהמהדורה הרביעית (2005) ועובר על היוון תזרימים, ערך מתמשך, מכפילים, רכישות, מבנה הון ותרחישים, עם הדוגמאות של הספר עצמו. בסופו תיאור קצר של המהדורה השמינית (2025)."
 note: הסטנדרט המקצועי
-provenance: unverified
 audio:
   file: valuation-mckinsey.mp3
 cover: valuation-mckinsey.jpg
 added: 2026-11-15
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-19
 ---
 

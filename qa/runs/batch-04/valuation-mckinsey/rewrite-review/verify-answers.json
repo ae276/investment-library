@@ -1,0 +1,21 @@
+{
+  "book": "valuation-mckinsey",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "provenance הוסר (q1), ה-blurb הוחלף בנוסח המתוקן (q2), ונוסף subtitle בלי שינוי ב-year (q3). 'חודהארט' אושר במילון עם scope (q4). ה-lint נקי, וה-blurb בן שלושה משפטים. מול העותק: 'FOURTH EDITION', ‏'Copyright © 1990, 1994, 2000, 2005', ופרקי Continuing Value, Multiples, M&A, Capital Structure ו-Creating Scenarios. fidelity עלה ל-5 (fidelity-01 נסגר), ו-language עלה ל-5 (q4). structure-01 נדחה ועדיין מוריד. הערה שאינה חוסמת: 'ספר העבודה של מקינזי' עלול להתבלבל עם ה-Valuation Workbook הנפרד שהעותק מזכיר. מכיוון שהעותק מגדיר את עצמו 'a how-to book' ו-'handbook', זו לא סתירה."
+}

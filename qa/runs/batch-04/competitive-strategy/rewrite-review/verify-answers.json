@@ -1,0 +1,21 @@
+{
+  "book": "competitive-strategy",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 4,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "השינויים ב-front matter (blurb חדש, subtitle של הדפסת 1998) תואמים את q1 ו-q2 מילה במילה, q3 (src נשאר) ו-q4 (מילון בלי טיימקס וג'ילט) הוחלו בלי שינוי בגוף, וה-lint נקי. כל רכיבי ה-blurb וה-subtitle אומתו מול העותק (book-copy: 'New introduction copyright © 1998', 'Stuck in the Middle', 'Strategic Groups', 'INDUSTRY EVOLUTION', 'CAPACITY EXPANSION', 'ENTRY INTO NEW BUSINESSES'). fidelity עלה ל-5 כי q1 נסגרה. language נשאר 4 בגלל language-26 ('בלופים'), שנדחה."
+}

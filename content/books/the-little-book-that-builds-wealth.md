@@ -9,12 +9,11 @@ category: value-investing
 status: recorded
 blurb: "פט דורסי ממורנינגסטאר על החפיר הכלכלי: ארבעה מקורות ליתרון תחרותי בר קיימא, איך לזהות אותם, ואיך להימנע מחפירים מדומים."
 note: חפירים כלכליים
-provenance: unverified
 audio:
   file: the-little-book-that-builds-wealth.mp3
 cover: https://covers.openlibrary.org/b/id/7915755-L.jpg
 added: 2026-11-15
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-19
 ---
 

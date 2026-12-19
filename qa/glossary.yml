@@ -1625,10 +1625,9 @@ people:
   - en: "Morningstar"
     he: "מורנינגסטאר"
     variants: ["מורנינגסטר"]
-    scope: [a-random-walk-down-wall-street]
     seen: [11, 0]
-    status: draft
-    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+    status: approved
+    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026). אסף אישר לכל הספרייה (batch-04, q2 של the-little-book-that-builds-wealth, 19.12.2026): האלף מבטיחה שהשם ייקרא 'סטאר'."
   - en: "David Dodd"
     he: "דוד"
     variants: []
@@ -1702,6 +1701,690 @@ people:
     seen: [14, 0, 0]
     status: draft
     why: "הצורה שבשימוש בכל הספרייה (עשרה סיכומים). 'שולז' הוצע והוחזר ב-batch-04 (the-black-swan), כדי לשמור על עקביות."
+  # --- batch-04 (19.12.2026) ---
+  - en: "Jesse Livermore"
+    he: "ליוורמור"
+    variants: ["ליברמור"]
+    seen: [1, 1]
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-04, 19.12.2026): שני ו\"ו נקראים V; \"ליברמור\" עלול להיקרא B."
+  - en: "Mr. Market"
+    he: "מר מרקט"
+    variants: ["מר שוק"]
+    seen: [16, 12]
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-04, 19.12.2026): הצורה הנפוצה בספרייה."
+  - en: "Berkshire Hathaway (full name)"
+    he: "ברקשייר האת'וויי"
+    variants: ["ברקשייר האת'אווייי"]
+    seen: [2, 0]
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-04, 19.12.2026): תואם את berkshire-hathaway.md."
+  - en: "Marc Goedhart"
+    he: "חודהארט"
+    variants: ["גודהארט", "גוּדהארט"]
+    scope: [valuation-mckinsey]
+    seen: [1, 6, 0]
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-04, 19.12.2026): Goedhart הולנדי, G נהגה קרוב ל-ח. scope בלבד: גודהארט ב-the-great-demographic-reversal הוא צ'ארלס גודהארט, אדם אחר."
+  - en: "Martin L. Leibowitz"
+    he: "לייבוביץ"
+    variants: ["לייבוביץ'"]
+    scope: [inside-the-yield-book]
+    seen: [24, 0]
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-04, 19.12.2026): witz נהגה ts; עם גרש נקרא ch."
+  - en: "Frederick Macaulay"
+    he: "מַקוֹלִי"
+    variants: []
+    scope: [inside-the-yield-book]
+    seen: [4]
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-04, 19.12.2026): ניקוד חלקי מונע את הקריאה מְקוּלִי."
+  - en: "TIAA-CREF"
+    he: "טיאה קרף"
+    variants: []
+    scope: [inside-the-yield-book]
+    seen: [1]
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-04, 19.12.2026). לבדוק את ההגייה במנוע ההקלטה."
+  - en: "Carl Jacobi"
+    he: "יעקובי"
+    variants: ["ג'קובי"]
+    scope: [poor-charlies-almanack]
+    seen: [2, 0]
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-04, 19.12.2026): הגייה גרמנית."
+  - en: "Adam Smith"
+    he: "אדם סמית"
+    variants: ["אדם סמית'"]
+    scope: [poor-charlies-almanack]
+    seen: [8, 0]
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-04, 19.12.2026). scope לספר הזה עד בדיקה מול שאר הספרייה."
+  - en: "Michael E. Porter"
+    he: "פורטר"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [102]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "General Electric"
+    he: "ג'נרל אלקטריק"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [14]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "General Motors"
+    he: "ג'נרל מוטורס"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [13]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "IBM"
+    he: "איי בי אם"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [15]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Texas Instruments"
+    he: "טקסס אינסטרומנטס"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [5]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Caterpillar"
+    he: "קטרפילר"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [2]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Xerox"
+    he: "זירוקס"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [13]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Philip Morris / Miller"
+    he: "פיליפ מוריס / מילר"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Folger's / Maxwell House"
+    he: "פולג'רס / מקסוול האוס"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Harnischfeger"
+    he: "הרנישפגר"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Briggs and Stratton"
+    he: "בריגס אנד סטרטון"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Martin-Brower"
+    he: "מרטין בראואר"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Clark Equipment / Hyster / Komatsu"
+    he: "קלארק אקוויפמנט / הייסטר / קומאטסו"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Raytheon"
+    he: "רייתיאון"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Procter and Gamble / Charmin"
+    he: "פרוקטר אנד גמבל / צ'רמין"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Prelude Corporation"
+    he: "פרלוד קורפוריישן"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Mr. Pibb / Dr. Pepper"
+    he: "מיסטר פיב / דוקטור פפר"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Bowmar"
+    he: "באומר"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Thomas Schelling"
+    he: "תומס שלינג"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Kathryn Rudie Harrigan"
+    he: "קתרין הריגן"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Kenneth Andrews / C. Roland Christensen"
+    he: "קנת אנדרוז / רולנד כריסטנסן"
+    variants: []
+    scope: [competitive-strategy]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Nassim Nicholas Taleb"
+    he: "טאלב"
+    variants: []
+    scope: [fooled-by-randomness-nassim-taleb]
+    seen: [257]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Nero Tulip"
+    he: "נירו טוליפ"
+    variants: []
+    scope: [fooled-by-randomness-nassim-taleb]
+    seen: [2]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "George Soros"
+    he: "סורוס"
+    variants: []
+    scope: [fooled-by-randomness-nassim-taleb]
+    seen: [55]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Karl Popper"
+    he: "פופר"
+    variants: []
+    scope: [fooled-by-randomness-nassim-taleb]
+    seen: [30]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Victor Niederhoffer"
+    he: "נידרהופר"
+    variants: []
+    scope: [fooled-by-randomness-nassim-taleb]
+    seen: [16]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "David Hume"
+    he: "דייוויד יוּם"
+    variants: []
+    scope: [fooled-by-randomness-nassim-taleb]
+    seen: [2]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Robert C. Merton"
+    he: "מרטון"
+    variants: []
+    scope: [fooled-by-randomness-nassim-taleb]
+    seen: [21]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Carneades"
+    he: "קרנאדס"
+    variants: []
+    scope: [fooled-by-randomness-nassim-taleb]
+    seen: [2]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "C. P. Cavafy"
+    he: "קוואפיס"
+    variants: []
+    scope: [fooled-by-randomness-nassim-taleb]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Croesus / Solon"
+    he: "קרויסוס / סולון"
+    variants: []
+    scope: [fooled-by-randomness-nassim-taleb]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Empirica"
+    he: "אמפיריקה"
+    variants: []
+    scope: [fooled-by-randomness-nassim-taleb]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Long-Term Capital Management"
+    he: "לונג טרם קפיטל מנג'מנט"
+    variants: []
+    scope: [fooled-by-randomness-nassim-taleb]
+    seen: [18]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Peter D. Kaufman"
+    he: "פיטר קאופמן"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Whitney Tilson"
+    he: "וויטני טילסון"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [3]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Michael Broggie"
+    he: "מייקל ברוגי"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Wesco Financial"
+    he: "וסקו"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [5]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "See's Candies"
+    he: "סיז קנדיז"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [4]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "GEICO"
+    he: "גייקו"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [7]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Johnny Carson"
+    he: "ג'וני קרסון"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Carl Braun"
+    he: "קרל בראון"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [2]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Richard Zeckhauser"
+    he: "ריצ'רד זקהאוזר"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Robert Cialdini"
+    he: "רוברט צ'יאלדיני"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Glotz"
+    he: "גלוץ"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Quant Tech"
+    he: "קוונט טק"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Epictetus"
+    he: "אפיקטטוס"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Cicero"
+    he: "קיקרו"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [4]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Demosthenes"
+    he: "דמוסתנס"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [2]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "McDonnell Douglas"
+    he: "מקדונל דאגלס"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Judith Rich Harris"
+    he: "ג'ודית ריץ' האריס"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Noam Chomsky"
+    he: "נועם חומסקי"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Bemidji"
+    he: "במידג'י"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Otis Booth"
+    he: "אוטיס בות'"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Gregory Mankiw"
+    he: "גרגורי מנקיו"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Westinghouse"
+    he: "ווסטינגהאוס"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "lollapalooza effect"
+    he: "אפקט לולאפלוזה"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [2]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "latticework (of mental models)"
+    he: "רשת של מודלים"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [3]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "moat"
+    he: "חפיר"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [140]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "circle of competence"
+    he: "מעגל הכשירות"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [4]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "febezzlement"
+    he: "מעילה פונקציונלית"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Deprival-Superreaction Tendency"
+    he: "נטיית התגובה המופרזת לקיפוח"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Social-Proof Tendency"
+    he: "נטיית ההוכחה החברתית"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Contrast-Misreaction Tendency"
+    he: "נטיית התגובה המוטעית לניגוד"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Persian Messenger Syndrome"
+    he: "תסמונת השליח הפרסי"
+    variants: []
+    scope: [poor-charlies-almanack]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Larry Livingston"
+    he: "לארי ליווינגסטון"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [2]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Jesse Lauriston Livermore"
+    he: "ג'סי לוריסטון ליוורמור"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Edwin Lefèvre"
+    he: "אדווין לפבר"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Partridge ('Old Turkey')"
+    he: "פרטרידג', טרקי"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "A. R. Fullerton & Co."
+    he: "פולרטון"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [3]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Harding Brothers / Ed Harding"
+    he: "הרדינג / אד הרדינג"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Cosmopolitan Stock Brokerage Company"
+    he: "קוסמופוליטן"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [2]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "James R. Keene"
+    he: "ג'יימס קין"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Jay Gould"
+    he: "ג'יי גולד"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [2]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Daniel Drew"
+    he: "דניאל דרו"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [2]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Commodore Vanderbilt"
+    he: "הקומודור ונדרבילט"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "John W. Gates"
+    he: "ג'ון גייטס"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Addison Cammack"
+    he: "אדיסון קמאק"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Percy Thomas"
+    he: "פרסי תומאס"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Dan Williamson / Williamson & Brown"
+    he: "דן ויליאמסון / ויליאמסון אנד בראון"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Alvin Marquand"
+    he: "אלווין מרקוונד"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "H. O. Havemeyer"
+    he: "הַבְמאייר"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Deacon S. V. White"
+    he: "הדיאקון וייט"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [1]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Union Pacific / Northern Pacific / Great Northern"
+    he: "יוניון פסיפיק / נורת'רן פסיפיק / גרייט נורת'רן"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Bethlehem Steel"
+    he: "בת'להם סטיל"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "U.S. Steel"
+    he: "יו אס סטיל"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [2]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Tropical Trading / Equatorial Commercial"
+    he: "טרופיקל טריידינג / אקווטוריאל קומרשל"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "Imperial Steel / Consolidated Stove / Borneo Tin"
+    he: "אימפריאל סטיל / קונסולידייטד סטוב / בורנאו טין"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "John Wiley & Sons"
+    he: "ויילי"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [13]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  - en: "bucket shop"
+    he: "בית הימורים על מחירים, באקט שופ"
+    variants: []
+    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    seen: [0]
+    status: draft
+    why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
 terms:
   - en: hedge fund
     he: קרן גידור

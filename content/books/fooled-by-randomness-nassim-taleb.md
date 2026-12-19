@@ -2,19 +2,19 @@
 id: 287
 title: Fooled by Randomness
 title_he: תעתועי האקראיות
-author: Nassim Taleb
+author: "Nassim Nicholas Taleb"
 author_he: נסים ניקולס טאלב
 year: 2001
 category: risk
 status: recorded
-blurb: מזל מול כישרון, החלטה מול תוצאה, והסיכונים שמסתתרים מאחורי רצף הצלחות. סקירה ביקורתית של ספרו המוקדם של נסים טאלב על הטיית הישרדות, אירועים נדירים, מידע ורעש, והקושי לחיות בזהירות בעולם שאינו צפוי.
+blurb: "נסים ניקולס טאלב על מזל שמתחפש לכישרון: הטיית ההישרדות, אירועים נדירים וברבורים שחורים, וההבדל בין רעש למידע. לדבריו, מה שקובע אינו כמה פעמים צודקים, אלא כמה מרוויחים כשצודקים וכמה מפסידים כשטועים."
 note: מזל מול כישרון
 src: true
 audio:
   file: fooled-by-randomness-nassim-taleb.mp3
 cover: fooled-by-randomness-nassim-taleb.jpg
 added: 2026-11-17
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-19
 ---
 

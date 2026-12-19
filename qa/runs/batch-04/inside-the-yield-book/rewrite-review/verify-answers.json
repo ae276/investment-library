@@ -1,0 +1,21 @@
+{
+  "book": "inside-the-yield-book",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 5,
+    "coverage": 4,
+    "structure": 5,
+    "language": 4,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "provenance הוסר (q1), ה-blurb הוחלף (q2), ה-subtitle הוחלף למהדורת 2004 (q3, אפשרות 1), ובגוף 'מר שוק' הוחלף ב'מר מרקט' לפי מילון essays/q4. q4 לא דרש שינוי, כי כל ההופעות כבר 'מַקוֹלִי'. הכול אומת מול העותק: 'With a Foreword by Henry Kaufman and two new sections by Martin L. Leibowitz', ‏HG4936.H65 2004, פרק 'Some Topics' על PV, ‏Macaulay Duration ו-Immunization, ארבעת סוגי ההחלפות, ו-'Mr. Market' בשורה 2385. ה-lint נקי. הערה שאינה חוסמת: ב-subtitle כתוב 'שני חלקים חדשים של לייבוביץ' ולא 'פרק חדש של לייבוביץ'' כמו באפשרות 1. זה תואם את השער ואת המילון. ב-decisions.json אין שדה answer ל-q1 עד q4, רק answered. fidelity עלה ל-5 ו-coverage נשאר 4 (coverage-02 נדחה). accuracy, language ו-audio נשארים 4 בגלל facts-04, language-12/15 ו-audio-03, שנדחו."
+}
