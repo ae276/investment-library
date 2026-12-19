@@ -1,0 +1,38 @@
+{
+  "book": "when-genius-failed-roger-lowenstein",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 3, "coverage": 5, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "23 שורות שהשתנו, ובהן 28 החלפות. כל אחת מהן תואמת הכרעת accept או modify ב-decisions.json, וכל 26 ההכרעות האלה הוחלו (כולל שלוש ההחלפות של language-07/08). אין שינוי בלי הכרעה. הכרעות reject ו-escalate לא נגעו בטקסט.",
+    "facts_vs_copy": [
+      { "finding": "facts-01", "evidence": { "url": "book-copy", "location": "line 205", "quote": "Probably the nerdiest, and surely the smartest, was Lawrence Hilibrand" }, "ok": true },
+      { "finding": "facts-02", "evidence": { "url": "book-copy", "location": "line 2091", "quote": "Ten years to the month after the rescue of Long-Term Capital Management" }, "ok": true },
+      { "finding": "facts-03", "evidence": { "url": "book-copy", "location": "line 775", "quote": "arranged for a $500 million revolving loan from a large syndicate of banks" }, "ok": true },
+      { "finding": "fidelity-02", "evidence": { "url": "book-copy", "location": "line 1755", "quote": "credits J.M. with a rather full understanding of a confused and quickly moving drama" }, "ok": true },
+      { "finding": "fidelity-03", "evidence": { "url": "book-copy", "location": "line 1463", "quote": "Goldman's traders in New York sold some of the very same positions" }, "ok": true },
+      { "finding": "fidelity-04", "evidence": { "url": "book-copy", "location": "line 1469", "quote": "traders are not random molecules ... but people moved by greed and fear" }, "ok": true },
+      { "finding": "language-14", "evidence": { "url": "book-copy", "location": "line 239", "quote": "you should be ten times bigger in it" }, "ok": true },
+      { "finding": "language-16", "evidence": { "url": "book-copy", "location": "line 375", "quote": "investors ... gradually forgot that they were taking a leap of faith" }, "ok": true },
+      { "finding": "language-18", "evidence": { "url": "book-copy", "location": "line 823", "quote": "Not once in 1996 did Long-Term suffer a monthly loss of 1 percent" }, "ok": true },
+      { "finding": "language-07/08", "evidence": { "url": "book-copy", "location": "lines 379, 913, 1933", "quote": "vice chairman of the U.S. Federal Reserve; the Fed's own margin rules; the Fed chief cut rates" }, "ok": true },
+      { "finding": "audio-02", "evidence": { "url": "book-copy", "location": "line 863", "quote": "Royal Dutch Petroleum of the Netherlands and Shell Transport of England" }, "ok": true },
+      { "finding": "audio-03", "evidence": { "url": "book-copy", "location": "line 1385", "quote": "Long-Term faxed the confidential letter on September 2" }, "ok": true },
+      { "finding": "structure-03", "evidence": { "url": "book-copy", "location": "line 37 (contents)", "quote": "7 • Bank of Volatility" }, "ok": true }
+    ],
+    "meaning_preserved": "תיקוני הלשון וההקראה לא שינו אף טענה. השינויים במשמעות (facts-01/02/03, fidelity-02/03/04, language-16/18) מקרבים את הנוסח לעותק. בפסקה 109 יש עכשיו 120 מילים, בתוך המגבלה.",
+    "front_matter": "ללא שינוי (שורות 1 עד 17 זהות ל-before.md).",
+    "lint": "הממצא היחיד הוא lint-01 ('קינס' בתוך 'הוקינס'). הוא זהה ל-lint.json, והמתזמר אישר שזו התרעת שווא. אין ממצא חדש."
+  },
+  "score_notes": {
+    "accuracy": "שלושת ממצאי ה-minor תוקנו ואומתו מול העותק.",
+    "fidelity": "נשאר ממצא major פתוח: fidelity-01, ה-blurb. הוא הועבר לאסף כהמשך של q1, ולכן הציון נשאר 3. ממצאי ה-minor ‏02 עד 04 תוקנו.",
+    "coverage": "אין ממצאים.",
+    "structure": "structure-03 תוקן. structure-01 ו-02 (minor) נדחו ועדיין מורידים. 04 ו-05 הם הערות סגנון.",
+    "language": "רוב הממצאים תוקנו. language-09 (minor) נדחה ועדיין מוריד, ו-q3 (כתיב שם המחבר) עדיין פתוחה.",
+    "audio": "audio-02 (major) ו-audio-03/04/05 תוקנו, ו-audio-01 הוא התרעת שווא. השאלה הפתוחה q3, על ההגייה של שם המחבר (לואנשטיין או לואנסטיין), עדיין מורידה."
+  },
+  "summary": "כל 28 ההחלפות של העורך תואמות את ההכרעות, וכל תיקון עובדתי אומת מול עותק הספר. ה-front matter לא השתנה ואין ממצא lint חדש. ציון fidelity נשאר 3 בגלל ה-blurb, שממתין להכרעת אסף (q1), ושאלות q2 עד q5 על ה-front matter עדיין פתוחות."
+}

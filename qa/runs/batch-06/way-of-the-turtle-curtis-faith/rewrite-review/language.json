@@ -1,0 +1,37 @@
+{
+  "book": "way-of-the-turtle-curtis-faith",
+  "run": "batch-06",
+  "agent": "language",
+  "scores": {"language": 4},
+  "summary": "עברית כתובה, בהירה ושוטפת, וברוב המקרים טבעית להקראה. אין שגיאה דקדוקית שמשנה משמעות. הממצאים הם ניסוחים מעורפלים או מגושמים בשמונה-עשר מקומות, וסטייה אחת בתרגום שם ספר (אשפי השוק מול קוסמי השוק באתר). התעתיק עקבי בתוך הסיכום ותואם את המילון המאושר (וורן באפט, אס אנד פי חמש מאות). סך הכול 18 ממצאים, כולם minor.",
+  "findings": [
+    {"id": "language-01", "severity": "minor", "type": "book-title", "paragraph": 51, "text": "הספר אשפי השוק של ג'ק שוואגר", "suggestion": "הספר קוסמי השוק של ג'ק שוואגר", "note": "title_he של market-wizards-jack-schwager באתר הוא \"קוסמי השוק\" (וכל סדרת הספרים כתובה כך). שם ספר זר מופיע בתרגום עקבי. בספר: Market Wizards.", "evidence": [{"url": "book-copy", "quote": "Market Wizards (Schwager)"}, {"url": "repo", "quote": "content/books/market-wizards-jack-schwager.md: title_he: קוסמי השוק"}]},
+    {"id": "language-02", "severity": "minor", "type": "grammar-ambiguity", "paragraph": 2, "text": "שלפי דיווח בעיתון הוול סטריט ג'ורנל הרוויח לדניס יותר משלושים ואחד מיליון דולר", "suggestion": "שפיית, לפי דיווח בוול סטריט ג'ורנל, הרוויח לדניס יותר משלושים ואחד מיליון דולר", "note": "הנושא של \"הרוויח\" לא ברור בקריאה ראשונה. \"בעיתון הוול סטריט ג'ורנל\" גם מגושם."},
+    {"id": "language-03", "severity": "minor", "type": "ambiguity", "paragraph": 2, "text": "שלח לחברה של דניס מבחן פסיכולוגי", "suggestion": "שלח לחברת דניס", "note": "\"חברה של דניס\" נשמע בקול כחברה במובן של בת זוג. \"חברת דניס\" חד-משמעי."},
+    {"id": "language-04", "severity": "minor", "type": "preposition", "paragraph": 4, "text": "תכנת מחשב של חברת אפל", "suggestion": "תכנת על מחשב של אפל", "note": "\"תכנת מחשב\" נשמע כמי שתכנן את המחשב עצמו."},
+    {"id": "language-05", "severity": "minor", "type": "clumsy", "paragraph": 5, "text": "את היכולת שדניס חיפש, ושבזכותה הבחין בה כבר אחרי חודש, פיית מכנה דרכו של הצב.", "suggestion": "את היכולת שדניס חיפש, ושהבחין בה כבר אחרי חודש, מכנה פיית דרכו של הצב.", "note": "\"שבזכותה הבחין בה\" כפול ומבלבל. הניסוח המוצע שומר על אותה טענה."},
+    {"id": "language-06", "severity": "minor", "type": "clumsy", "paragraph": 13, "text": "המושג יתרון לקוח מעולם ההימורים.", "suggestion": "המושג יתרון נלקח מעולם ההימורים.", "note": "בהקראה \"יתרון לקוח\" נשמע כ\"יתרון של לקוח\" (customer advantage). הפועל מבהיר."},
+    {"id": "language-07", "severity": "minor", "type": "clumsy", "paragraph": 14, "text": "ולשמור על פשטות: לתפוס כל מגמה, משום ששתיים או שלוש עסקאות עשויות להביא את כל הרווח של השנה.", "suggestion": "ולשמור על פשטות. הליבה של הגישה, לדבריו, היא לתפוס כל מגמה, משום ששתיים או שלוש עסקאות עשויות להביא את כל הרווח של השנה.", "note": "הנקודתיים גורמות להבין ש\"לתפוס כל מגמה\" היא ההגדרה של פשטות. בספר זו הסיבה לכך שהליבה פשוטה. מבטיח שלא משתנה משמעות.", "evidence": [{"url": "book-copy", "line": 2018, "quote": "Keep It Simple: The core of our approach was simple: catch every trend."}]},
+    {"id": "language-08", "severity": "minor", "type": "register", "paragraph": 14, "text": "שהיו מי שגבו אלפי דולרים", "suggestion": "שיש מי שגבו אלפי דולרים", "note": "\"היו מי ש\" דיבורי; \"יש מי ש\" טבעי יותר בכתיבה."},
+    {"id": "language-09", "severity": "minor", "type": "preposition", "paragraph": 17, "text": "אי אפשר לדעת את פרטיו, אבל אפשר לצפות את אופיו", "suggestion": "אי אפשר לדעת את פרטיו, אבל אפשר לחזות את אופיו", "note": "\"לצפות את\" אינו תקני בהקשר זה. הציטוט מסומן, לכן הצעה בלבד."},
+    {"id": "language-10", "severity": "minor", "type": "clumsy", "paragraph": 24, "text": "הוא משווה זאת לקרב, שבו קל לדעת מי ינצח רק כשהקרב קרוב לסיומו.", "suggestion": "הוא משווה זאת לקרב, שבו קל לדעת מי ינצח רק כשהוא קרוב לסיומו.", "note": "חזרה על \"קרב\" באותו משפט."},
+    {"id": "language-11", "severity": "minor", "type": "grammar", "paragraph": 26, "text": "נפתח היורודולר יותר משתי נקודות גבוה יותר", "suggestion": "נפתח היורודולר גבוה ביותר משתי נקודות", "note": "\"יותר\" כפול."},
+    {"id": "language-12", "severity": "minor", "type": "clumsy", "paragraph": 26, "text": "דניס לא ראה בהחזרת רווחים את אותו הדבר כמו ברצף של הפסדים", "suggestion": "דניס לא ראה בהחזרת רווחים דבר זהה לרצף של הפסדים", "note": "המבנה \"את אותו הדבר כמו\" קשה לעקוב אחריו בהקראה."},
+    {"id": "language-13", "severity": "minor", "type": "clumsy", "paragraph": 27, "text": "התשואה הממוצעת לשנה נעה", "suggestion": "התשואה השנתית הממוצעת בחלונות נעים", "note": "\"לשנה נעה\" לא מובן בקול. לא לשנות אם הנוסח המדויק בספר שונה."},
+    {"id": "language-14", "severity": "minor", "type": "register", "paragraph": 32, "text": "הן גם סיננו עסקאות בשווקים מאחרים", "suggestion": "הן גם סיננו עסקאות בשווקים שאותתו מאוחר יותר", "note": "\"מאחרים\" נשמע כ\"מְאַחֲרִים\" (עושים איחור). בפסקה גם \"שאיתתו\", צורה ארכאית; עדיף \"שנתנו אות\"."},
+    {"id": "language-15", "severity": "minor", "type": "tense", "paragraph": 33, "text": "לזהות מתי מגמה אולי התחילה ומתי הסתיימה", "suggestion": "לזהות מתי מגמה אולי מתחילה ומתי היא מסתיימת", "note": "אי התאמה בזמנים בתוך המשפט."},
+    {"id": "language-16", "severity": "minor", "type": "style", "paragraph": 38, "text": "לתופעה כזאת קוראים סוחרים צוק.", "suggestion": "לתופעה כזאת סוחרים קוראים צוק.", "note": "סדר המילים המקורי נקרא כ\"קוראים סוחרים\" (readers of traders)."},
+    {"id": "language-17", "severity": "minor", "type": "clumsy", "paragraph": 53, "text": "כי חיכו לשפל חדש תוך צפייה ברווחים שנמחקים", "suggestion": "כי נדרש לחכות לשפל חדש תוך צפייה ברווחים שנמחקים", "note": "נושא \"חיכו\" חסר."},
+    {"id": "language-18", "severity": "minor", "type": "register", "paragraph": 48, "text": "הגורם שהכי אחראי להצלחת הצבים", "suggestion": "הגורם האחראי ביותר להצלחת הצבים", "note": "\"הכי\" לשון דיבור."}
+  ],
+  "glossary_candidates": [
+    {"en": "Curtis Faith", "he": "פיית", "variants": ["פיית'"], "note": "כבר מוצע בשאלה q2 ב-decisions.json; author_he באתר עם גרש."},
+    {"en": "Richard Dennis", "he": "ריצ'רד דניס", "variants": ["ריצרד דניס"], "note": "מופיע במילון כטיוטה בהיקף market-wizards; חוזר עשרות פעמים. שאלה q3."},
+    {"en": "Van K. Tharp", "he": "ואן תארפ", "variants": ["ואן ת'ארפ"], "note": "q3"},
+    {"en": "Robert Shiller", "he": "שילר", "variants": [], "note": "בטיוטה בהיקפים אחרים"},
+    {"en": "Hersh Shefrin", "he": "הרש שפרין", "variants": [], "note": "חדש, מופיע פעם אחת"},
+    {"en": "Richard Donchian", "he": "דונצ'יאן", "variants": ["דונצ'ין"], "note": "חוזר הרבה (גם \"מגמת דונצ'יאן\"), כבר ב-rewrite-map"},
+    {"en": "Southwest Airlines", "he": "סאות'ווסט איירליינס", "variants": ["סאותווסט"], "note": "th באמצע מילה; כבר בשאלה פתוחה"},
+    {"en": "Market Wizards (title)", "he": "קוסמי השוק", "variants": ["אשפי השוק"], "note": "ראו language-01"}
+  ]
+}

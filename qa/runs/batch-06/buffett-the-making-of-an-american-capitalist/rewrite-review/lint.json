@@ -1,0 +1,36 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 8,
+      "quote": "מר שוק"
+    },
+    "problem": "\"מר שוק\" במקום \"מר מרקט\" (Mr. Market)",
+    "proposal": {
+      "old": "מר שוק",
+      "new": "מר מרקט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 19,
+      "quote": "מר שוק"
+    },
+    "problem": "\"מר שוק\" במקום \"מר מרקט\" (Mr. Market)",
+    "proposal": {
+      "old": "מר שוק",
+      "new": "מר מרקט"
+    },
+    "confidence": 1
+  }
+]

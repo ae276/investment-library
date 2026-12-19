@@ -1,0 +1,30 @@
+{
+  "book": "evidence-based-technical-analysis-david-aronson",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "Book's thesis (Introduction, copy lines 400-405 and 419-420): technical analysis must become a rigorous observational science, and only objective rules tested with statistical inference that accounts for data-mining bias count as knowledge. Most popular TA wisdom fails that test, and the 6,402-rule case study on the S&P 500 found no significant rule (lines 20793-20800). The summary presents this thesis faithfully, chapter by chapter, and attributes almost every claim clearly to Aronson or to the researcher he cites. I spot-checked about 50 specific claims against the copy (personal anecdotes, numbers, studies, the 8 marked quotes, the Fama-French critique, the case-study self-critique) and found no invented material, no critic's view presented as the book's, and no reversed position. Two minor nuances are below. Risk: no investment advice (positions on trend-following, risk premiums and momentum are attributed to Aronson or to the studies he cites, and both the opening and closing paragraphs carry a disclaimer). All 8 quotes are under 25 words. There is no unsourced harmful claim about a living person: the Fama-French critique is an academic critique attributed to Aronson ('ארונסון רואה בכך'). Buffett does not appear in the summary, so the 19.12.2026 update does not apply. The blurb still contradicts the body ('מבוססת על ביקורות מקצועיות', 'ידע סמוי'); this is already open as q1 in decisions.json, so I did not open a duplicate finding. Reading the copy supports q1's recommendation: neither 'tacit knowledge' nor the critics' debate appears in the book. Mechanical word count supplied: 6,181 words, 56 paragraphs.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "ומכיר בכך שהמחקר שלו חשוף לה. לכן הוא מאמץ שיפור של רומנו וּוולף, שמגביר את העוצמה." },
+      "problem": "Part of the author's position is missing, and the causal link is not the book's. After acknowledging that Part Two is vulnerable to Hansen's critique, Aronson reports Masters' tests: the concern is justified only when a rule with negative expected return has extreme variance, and in the more common cases both methods are reasonably resistant. He adopts Romano-Wolf 'despite' the reasonable power, not 'therefore'. As written, the listener may conclude that the author treats his own test as significantly weakened.",
+      "evidence": { "url": "book-copy", "excerpt": "line 15548-15549 (p. 330): \"in cases that one is more likely to encounter in TA rule data mining, both methods are reasonably resistant\"; line 15554: \"Despite the reasonable power of the initial versions\"" },
+      "proposal": { "old": "ומכיר בכך שהמחקר שלו חשוף לה. לכן הוא מאמץ שיפור של רומנו וּוולף, שמגביר את העוצמה.", "new": "ומכיר בכך שהמחקר שלו חשוף לה. לפי הבדיקות של טימותי מאסטרס שהוא מביא, החשש מוצדק רק במקרים קיצוניים, ובמקרים הנפוצים בכריית כללים שתי השיטות עמידות למדי. ובכל זאת הוא מאמץ שיפור של רומנו וּוולף, שמגביר את העוצמה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "ואחרי רצף של שלוש הודעות דומות הם משנים דעה ומגיבים ביתר." },
+      "problem": "The number three is not part of the BSV model as the book describes it. The model says only that if contradicting news keeps arriving, investors switch beliefs. Three positive reports in a row is Aronson's own illustration (Figure 7.12), and the summary presents it as a parameter of the researchers' model.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 17597-17598: \"if news that is at odds with a prior belief continues to occur, the investor will become convinced\"; line 17607: \"I illustrate the type of behavior predicted by BSV\"" },
+      "proposal": { "old": "ואחרי רצף של שלוש הודעות דומות הם משנים דעה ומגיבים ביתר.", "new": "ואם חדשות כאלה ממשיכות להגיע, הם משנים דעה ומגיבים ביתר. בהמחשה של ארונסון, זה קורה אחרי הדוח החיובי השלישי ברצף." },
+      "confidence": 0.75
+    }
+  ]
+}

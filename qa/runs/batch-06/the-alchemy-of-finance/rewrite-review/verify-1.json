@@ -1,0 +1,38 @@
+{
+  "book": "the-alchemy-of-finance",
+  "round": 1,
+  "result": "fail",
+  "scores": { "accuracy": 3, "fidelity": 3, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [
+    {
+      "id": "verify-01",
+      "severity": "major",
+      "dimension": "accuracy",
+      "location": "גוף הסיכום, הפסקה על מהדורת 2003 (שורה 105 בקובץ), המשפטים השלישי עד האחרון: 'לפי אותה סקירה, הוא מציג שם עיקרון...' / 'הוא גם מבקש להחיל את המסגרת על כל התופעות החברתיות, ולא רק על השווקים.' / 'הדברים האלה אינם חלק מהעותק...'",
+      "problem": "הטקסט החדש אומר יותר ממה שהמקור אומר. בסקירה של HedgeWorld המילה introduction מופיעה רק במשפט 'Now there is an updated edition, with a substantial new introduction', ושם גם מופיע 'sees weaknesses in his previous exposition'. עקרון אי הוודאות האנושי ('a human uncertainty principle that suggests our understanding is often incoherent and always incomplete') מופיע בפרק אחר של הסקירה, שאינו מייחס אותו למבוא. בסיכום המילה 'שם' ממקמת אותו במבוא החדש. המשפט על 'כל התופעות החברתיות' בא בסקירה כתיאור של מטרת הספר כולו ('These four themes ... interact in an effort to lay the groundwork for a new paradigm ... all social phenomena'), ולא כתוכן של המבוא החדש. מעבר לזה, הרעיון כבר מופיע בעותק של 1994: בהקדמה, שורות 468–470, 'relevant for society in general, not only for financial markets'. לכן המשפט המסכם 'הדברים האלה אינם חלק מהעותק' אינו נכון לגבי הרעיון הזה. בדקתי ב-grep בעותק: 'human uncertainty principle' ו-'lay the groundwork for a new paradigm' לא מופיעים בו. רק את הרעיון של החלה על החברה כולה כבר יש בו.",
+      "fix": "(1) למחוק את 'שם' ולייחס את העיקרון למהדורה ולא למבוא, למשל: 'לפי אותה סקירה, סורוס מציג במהדורה הזאת עיקרון שהוא מכנה עקרון אי הוודאות האנושי: ...'. (2) למחוק את המשפט 'הוא גם מבקש להחיל את המסגרת על כל התופעות החברתיות, ולא רק על השווקים', או לנסח אותו כך שיהיה ברור שהרעיון כבר מופיע בהקדמה של 1994, כדי שהמשפט 'אינם חלק מהעותק' יישאר נכון. (3) תיקונים קטנים באותה פסקה: (א) דף המוצר של ויילי לא מזכיר את ג'ונס. השמירה על דברי הפתיחה שלו מופיעה רק בתוכן העניינים, ולכן את חצי המשפט 'ודברי הפתיחה של ג'ונס נשמרו' צריך לייחס לתוכן העניינים. (ב) 'שירות החדשות המקצועי' הוא תיאור של HedgeWorld שהדף לא נותן, כי בדף מופיעה רק כותרת המקום 'NEW YORK (HedgeWorld.com)'. עדיף לכתוב 'לפי סקירה של הדג'וורלד שפורסמה עם צאת המהדורה' או משהו דומה.",
+      "evidence": [
+        { "url": "https://www.thinkadvisor.com/2004/02/23/lesson-from-soros-stands-the-test-of-time/", "excerpt": "'Now there is an updated edition, with a substantial new introduction.' The only occurrence of 'introduction'; 'human uncertainty principle' and 'all social phenomena' are not tied to it." },
+        { "url": "book-copy", "excerpt": "Preface, lines 469-470: 'it is relevant for society in general, not only for financial markets'" },
+        { "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0471445495.html", "excerpt": "Product page mentions the Volcker foreword, new Preface and expanded and revised Introduction; it does not mention Paul Tudor Jones." }
+      ]
+    }
+  ],
+  "checks": {
+    "decisions_vs_diff": "כל השינויים בקובץ תואמים הכרעה ב-decisions.json, וכל הכרעות ה-accept וה-modify הוחלו: 25 accept ו-11 modify, כולל ההכרעה על המהדורות המאוחרות ושש ההכרעות מהקריאה המלאה. אין שינוי שאין לו הכרעה.",
+    "book_copy": "כל השינויים העובדתיים מול העותק אומתו: תקופת הביקורת (שורות 84, 7891–7892). 37.0% עד 9 בדצמבר 1985 (שורות 7613, 7628. השורה '8/6/85' היא שגיאת OCR של 8/16, ראו שורה 6297). 'modicum of irony' (שורות 884–886). ההבנה הפגומה (1251, 1633–1635). shoelace pattern (1737–1739). shakeout period (2509–2512). unintended consequences (3457–3458). going public, going private (1958). ההפניה לנספח והסדר של דברי הפתיחה (473–476, 47–48). would impose (13366). badly caught (13607). הדיווח בניו יורק טיימס (13718–13720). יפן (11666–11680). שש ההכרעות מהקריאה המלאה: הימור המיתון ברשומה הראשונה, 18 באוגוסט 1985 (5817, 5959–5961). 'off to a bad start' ו-'losing heavily' (6112, 6156). 'the bulk of the profits' ו-341.2 מתוך 479.8 (9016–9017, 9040–9046). הטעות של השלב השני (11782–11786). 'bust/boom of our lifetime' (10585–10586). סיום היומן ב-8 בנובמבר 1986 (10986, 11042–11059). 'came to a premature end' (11348).",
+    "later_editions_web": "ב-WebFetch אומתו: דף ויילי (2nd Edition, ISBN 978-0-471-44549-4, וולקר 'former Chairman of the Federal Reserve', מבוא 'expanded and revised', 'new paradigm for the theory of reflexivity'). תוכן העניינים של 2003 (דברי הפתיחה של וולקר ושל ג'ונס, חמשת החלקים כולל הניסוי בזמן אמת והמפולת, נספח). רשומת ICPL (New edition, Hoboken 2003, xx+391, ISBN 9780471445494). הסקירה (הדיווח הוא 'NEW YORK (HedgeWorld.com)' ופרטי הספר הם Wiley 2003). הבעיה היחידה היא verify-01.",
+    "meaning": "תיקוני הלשון וההקראה לא שינו אף טענה.",
+    "front_matter": "לא השתנה, כי ההבדלים מתחילים בשורה 19.",
+    "lint": "node scripts/qa-lint.mjs the-alchemy-of-finance --json החזיר [], בלי ממצא חדש."
+  },
+  "open_after_fixes": [
+    "fidelity-01 (major, ה-blurb) הועבר לאסף ב-q1 ועדיין פתוח. הוא מוריד את fidelity.",
+    "structure-02 (minor) נדחה ועדיין מוריד את structure.",
+    "language-17 (minor) נדחה ועדיין מוריד את language.",
+    "q2 ו-q3 (subtitle, ISBN ותווית המהדורה) פתוחות.",
+    "verify-01 (major) מוריד את accuracy."
+  ],
+  "summary": "כל 42 ההכרעות הוחלו, ואין שינוי בלי הכרעה. שש ההשלמות מהקריאה המלאה ושאר התיקונים העובדתיים מאומתים בעותק. ה-lint נקי וה-front matter לא השתנה. בפסקה על מהדורת 2003 יש בעיה אחת: היא ממקמת במבוא החדש טענות שהסקירה אינה ממקמת בו, ומציגה כחדש רעיון שכבר נמצא בהקדמה של 1994. לכן התוצאה fail, והפסקה צריכה תיקון נקודתי בסבב 2."
+}

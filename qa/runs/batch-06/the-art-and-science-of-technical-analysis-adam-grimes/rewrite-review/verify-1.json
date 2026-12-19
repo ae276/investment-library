@@ -1,0 +1,26 @@
+{
+  "book": "the-art-and-science-of-technical-analysis-adam-grimes",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 3, "coverage": 4, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "29 שורות שונו ב-diff. כל שינוי תואם הכרעת accept או modify, וכל ההכרעות האלה הוחלו. בין השאר: audio-03 ו-audio-04 בכל ההופעות, ושני חלקי editor-02. אין שינוי בלי הכרעה.",
+    "front_matter": "לא שונה. ה-diff מתחיל בשורה 19.",
+    "lint": "node scripts/qa-lint.mjs --json מחזיר [], בדיוק כמו ב-lint.json. אין ממצא חדש, גם לא על אורך הפסקה החדשה או על פסקת התבניות.",
+    "quotes": "שמונה סימוני 'בלשונו' לפני התיקון ואחריו. לא נוסף ציטוט."
+  },
+  "evidence": [
+    { "finding": "editor-01", "url": "book-copy", "location": "שורות 9285, 9426-9436, פרק 7", "excerpt": "There is only one small problem: divergences fail about as often as they work.", "verdict": "אומת. 'One of the simplest ways' (9285), 'Any extended trend will set up multiple momentum divergences, most of which will fail', והנזק גם לסוחרים עם המגמה שיוצאים מוקדם." },
+    { "finding": "coverage-01 / editor-03", "url": "book-copy", "location": "שורות 10170-10178, 10216-10236, פרק 7", "excerpt": "When the higher time frame is ranging, expect sharp trends on lower time frames.", "verdict": "אומת. כל ארבעת הכללים מופיעים ברשימת הסיכום של הסעיף: מגמה בטווח הזמן הגבוה מחזקת תבניות בכיוונה ומכשילה תבניות נגדה, דשדוש מוביל למגמות חדות, פריצה בנקודת מפנה, ו'if you have to work hard to see them'. גם דימוי הכיסא על שפת הצוק אומת." },
+    { "finding": "coverage-01 / editor-03", "url": "book-copy", "location": "שורות 10285-10294, 10363-10365, 10414-10418, פרק 7", "excerpt": "you want to be long the strongest markets in an uptrend, and you want to be short the weakest in a downtrend", "verdict": "אומת. אסור לחפש מציאות, קונים את המובילים בחולשה ('buy them on weakness'), והסינון ממקד את הסוחר בשווקים שיש בהם חוסר איזון בלחץ הקנייה. הסעיף הזה הוא האחרון בפרק 7, ובשורה 10430 מתחיל פרק 8." },
+    { "finding": "editor-02", "url": "book-copy", "location": "שורות 7710-7744, 8073, 8198-8208, פרק 6", "excerpt": "traders entering on limits will not be filled on some winners but will be filled on every losing trade", "verdict": "אומת. ההימנעות מנסיגה אחרי שיא רגשי, והאפשרות של כניסה עם המגמה אחרי נסיגה מורכבת באותו אזור, נמצאות שם. גם 'usually hints' וגם 'sorely neglected in the trading literature' נמצאים." },
+    { "finding": "facts-01, facts-02, facts-03, fidelity-01, fidelity-03, fidelity-04, fidelity-05, audio-05, language-16", "url": "book-copy", "location": "שורות 658, 5709, 8296-8299, 8540-8543, 5040, 2357, 8622, 18144-18161, 12701, 10862", "excerpt": "the breakouts were not the important part of that system", "verdict": "כל הנוסחים החדשים תואמים את העותק." }
+  ],
+  "notes": [
+    "הערה שאינה חוסמת, ברמת style. בפסקת המתנד כתוב: 'מי שיוצא בגללן מוקדם מדי מעסקה עם המגמה נפגע לא פחות ממי שסוחר נגדה.' בספר כתוב 'can be equally damaging' (שורה 9433), כלומר זו אפשרות ולא קביעה. 'עלול להיפגע לא פחות' יהיה מדויק יותר. זו לא טעות עובדתית, ולכן היא לא נרשמה כבעיה חדשה.",
+    "הציונים אחרי התיקונים. fidelity נשאר 3 כי ה-blurb, fidelity-07, הוא ממצא major שעדיין פתוח ומחכה ל-q1. audio ו-language נשארו 4 כי q2 (המילון: וייקוף, אם איי סי די, סון צו) עדיין פתוחה, וכי הכרעות reject נשארו על ממצאי minor: language-04 ו-structure-01/04. אין ממצא critical פתוח, ולכן כל השערים עוברים. מצב הספר תלוי בשאלות q1 ו-q2 שמחכות לאסף."
+  ],
+  "summary": "כל השינויים תואמים הכרעות. שלוש השלמות העורך מפרקים 6 ו-7 (טווחי זמן ועוצמה יחסית, הסייג על הסטיות, ותוספות פרק 6) אומתו מול העותק. אין ממצא lint חדש, וה-front matter לא השתנה. fidelity נשאר 3 בגלל ה-blurb שפתוח ב-q1."
+}

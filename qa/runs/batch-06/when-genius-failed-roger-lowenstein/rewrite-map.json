@@ -1,0 +1,183 @@
+{
+  "book": "when-genius-failed-roger-lowenstein",
+  "round": "rewrite",
+  "primary_source": {
+    "copy": "/home/claude/book-copies/when-genius-failed-roger-lowenstein.txt (text of the EPUB listed in qa/copies.json as primary)",
+    "title": "When Genius Failed: The Rise and Fall of Long-Term Capital Management",
+    "publisher": "Random House",
+    "copyright": "Copyright © 2000 by Roger Lowenstein (copy line 2721)",
+    "isbn": "eISBN 978-0-375-50644-4 (copy line 2752)",
+    "edition_note": "E-book that contains the original 2000 text plus 'Afterword, 2010' (copy lines 2087-2113). qa/copies.json lists the edition as 2001; the copy itself shows © 2000 and a 2010 afterword, so the file is a post-2010 e-book printing."
+  },
+  "reading_scope": {
+    "read_in_full": "Contents, dedication, epigraph, Author's Note (69-85), Introduction (91-135), chapters 1-10 (137-1897), Epilogue (1899-2085), Afterword 2010 (2087-2113), About the Author and copyright page (2709-2756).",
+    "not_read": "Notes (2115-2707) were sampled only for chapter 1; the index is not in the copy. Footnotes inside the chapters were read.",
+    "copy_quality": "Clean e-book text, no OCR. Note: grep counts 1385 non-empty lines; the file actually runs to about 2760 lines."
+  },
+  "paragraphs": [
+    {"n": 1, "topic": "פתיחה: הספר, המחבר, מהדורה, טענה מרכזית, לא ייעוץ", "lines": "7-55, 2087-2093, 2721-2752"},
+    {"n": 2, "topic": "הערת המחבר: היסטוריה לא מורשית, מקורות, תזכיר ינואר 1999", "lines": "69-81"},
+    {"n": 3, "topic": "מבוא: הכינוס בבנק הפדרלי של ניו יורק, 23.9.1998", "lines": "95-105"},
+    {"n": 4, "topic": "מבוא: מינוף, נגזרים, איום בר סטרנס, סירוב קיין", "lines": "107-135"},
+    {"n": 5, "topic": "פרק 1: עסקת אקשטיין 1979 והאמונה של מריוותר", "lines": "149-163"},
+    {"n": 6, "topic": "פרק 1: הלקח שלא נלמד; רקע אישי; הקמת קבוצת הארביטראז' 1977", "lines": "165-189"},
+    {"n": 7, "topic": "פרק 1: גיוס האקדמאים, המודלים, אמונה בהתכנסות", "lines": "201-217"},
+    {"n": 8, "topic": "פרק 1: התרבות הסגורה והחשאית", "lines": "217-245"},
+    {"n": 9, "topic": "פרק 1: הסדר השכר 1989, פרשת מוזר 1991, באפט מנכ\"ל זמני", "lines": "255-267"},
+    {"n": 10, "topic": "פרק 1: התפטרות מריוותר, קנס ה-SEC, הפסד הילברנד, היציאה", "lines": "267-277"},
+    {"n": 11, "topic": "פרק 2: מהי קרן גידור, אלפרד וינסלו ג'ונס, תוכנית המינוף", "lines": "299-315"},
+    {"n": 12, "topic": "פרק 2: יעד הגיוס, עמלות, נעילה, מרטון ושולס", "lines": "321-371"},
+    {"n": 13, "topic": "פרק 2: מאלינס, המשקיעים, פתיחת הקרן בפברואר 1994", "lines": "375-391"},
+    {"n": 14, "topic": "פרק 3: משבר האג\"ח של 1994 והמינוף כאשם", "lines": "405-417"},
+    {"n": 15, "topic": "פרק 3: עסקת on the run / off the run", "lines": "421-435, 487"},
+    {"n": 16, "topic": "פרק 3: ויתור על ביטחון נוסף, הבנקים, החשאיות", "lines": "441-465"},
+    {"n": 17, "topic": "פרק 3: ניירות IO ועסקת איטליה", "lines": "495-533"},
+    {"n": 18, "topic": "פרק 3: היעדר פיקוח עצמאי, יתרון המימון, אזהרת קלארמן", "lines": "537-547"},
+    {"n": 19, "topic": "פרק 4: תשואות 1994, מכתב הסיכויים, סיכון מול אי ודאות", "lines": "565-581"},
+    {"n": 20, "topic": "פרק 4: התנודתיות כמדד סיכון, בלאק ושולס, יום שני השחור", "lines": "583-621"},
+    {"n": 21, "topic": "פרק 4: ספקות סמואלסון ופאמה, זנבות שמנים, ערך בסיכון", "lines": "641-677"},
+    {"n": 22, "topic": "פרק 4: 1995, מינוף פי 28, תשואה על נכסים, משל הביטוח", "lines": "685-703"},
+    {"n": 23, "topic": "פרק 5: גודל הקרן ב-1996, מה ידעו הבנקים", "lines": "717-729"},
+    {"n": 24, "topic": "פרק 5: מריל לינץ', בר סטרנס, צ'ייס, האופציה על הקרן", "lines": "733-787"},
+    {"n": 25, "topic": "פרק 5: תוצאות 1996 וזהירות מריוותר", "lines": "821-831"},
+    {"n": 26, "topic": "פרק 6: תחרות ומעבר למניות", "lines": "845-857"},
+    {"n": 27, "topic": "פרק 6: רויאל דאץ' ושל", "lines": "859-867"},
+    {"n": 28, "topic": "פרק 6: ארביטראז' מיזוגים, חוזי החלפה, ספר הנגזרים", "lines": "869-907"},
+    {"n": 29, "topic": "פרק 6: אופציית יו בי אס ומינוף אישי", "lines": "927-939"},
+    {"n": 30, "topic": "פרק 6: משבר אסיה, שלייפר ווישני, החזרת ההון", "lines": "955-979"},
+    {"n": 31, "topic": "פרק 6: פרס נובל, מכירת סלומון, תוצאות 1997", "lines": "983-1025"},
+    {"n": 32, "topic": "פרק 7: מכירת תנודתיות המניות", "lines": "1047-1067"},
+    {"n": 33, "topic": "פרק 7: היקף העסקה, הימורים חדשים, מודל ההפסד היומי", "lines": "1069-1091"},
+    {"n": 34, "topic": "פרק 7: הפסדי מאי-יוני, סגירת הארביטראז' בסלומון, מרווח ההחלפה", "lines": "1119-1163"},
+    {"n": 35, "topic": "פרק 7: רוסיה", "lines": "1165-1191"},
+    {"n": 36, "topic": "פרק 8: חדלות הפירעון של רוסיה ו-21 באוגוסט", "lines": "1209-1239"},
+    {"n": 37, "topic": "פרק 8: הניסיון לגייס הון, באפט, סורוס, מטון", "lines": "1243-1325"},
+    {"n": 38, "topic": "פרק 8: מאזן אוגוסט, המתאמים הגיעו לאחד", "lines": "1359-1363, 1433"},
+    {"n": 39, "topic": "פרק 9: המכתב שהודלף, מכירות מקדימות, בר סטרנס, חברת הניהול", "lines": "1373-1411"},
+    {"n": 40, "topic": "פרק 9: גולדמן זאקס והסחיטה בשוק התנודתיות", "lines": "1459-1493"},
+    {"n": 41, "topic": "פרק 9: הגורם האנושי והמתחים בין השותפים", "lines": "1467-1469, 1497-1507"},
+    {"n": 42, "topic": "פרק 9: כישלון הגיוס, עדות גרינספן, תנאי באפט", "lines": "1511-1577"},
+    {"n": 43, "topic": "פרק 10: ביקור פישר ומצרף הסיכונים", "lines": "1597-1629"},
+    {"n": 44, "topic": "פרק 10: 21 בספטמבר, קו האשראי, הבנקים מבינים", "lines": "1645-1657"},
+    {"n": 45, "topic": "פרק 10: הכינוס בבנק הפדרלי והצעת באפט", "lines": "1673-1753"},
+    {"n": 46, "topic": "פרק 10: הקונסורציום, סירוב בר סטרנס, התנאים", "lines": "1755-1795, 2015"},
+    {"n": 47, "topic": "פרק 10: המשא ומתן המשפטי והחתימה", "lines": "1803-1897"},
+    {"n": 48, "topic": "אפילוג: המחיר לשותפים, הורדות הריבית, המשקיעים", "lines": "1907-1959"},
+    {"n": 49, "topic": "אפילוג: התשואה הכוללת, חיסול הקרן, עמדת השותפים", "lines": "1961-2009"},
+    {"n": 50, "topic": "אפילוג: פירוק ההפסדים, מינוף ואי נזילות, פיזור בצורה", "lines": "2043-2073"},
+    {"n": 51, "topic": "אפילוג: המודלים, סיכון מול אי ודאות, מריל לינץ'", "lines": "2075-2083"},
+    {"n": 52, "topic": "אפילוג: ביקורת על הבנק הפדרלי ועל הבנקים", "lines": "2013-2039"},
+    {"n": 53, "topic": "אפילוג: ג'יי דבליו אם פרטנרס", "lines": "2085"},
+    {"n": 54, "topic": "אחרית הדבר 2010: ההקבלה ל-2008, סגירת הקרן השנייה", "lines": "2091-2097"},
+    {"n": 55, "topic": "אחרית הדבר 2010: התרחבות השווקים ושתי ההגנות", "lines": "2099-2113"},
+    {"n": 56, "topic": "סיום", "lines": "627, 2073-2081"}
+  ],
+  "quotes": [
+    {"he": "להחזיק בהפסדים עד שהם הופכים לרווחים", "source": "chapter 1, line 149", "en_words": 9},
+    {"he": "מי שאינו בחוב אינו יכול לפשוט רגל, ואי אפשר לאלץ אותו למכור", "source": "chapter 3, line 417", "en_words": 15},
+    {"he": "שתי טעויות גדולות בבת אחת יהיו, כמובן, הרות אסון", "source": "chapter 3, line 547 (Seth Klarman, as quoted)", "en_words": 11},
+    {"he": "לחיים תמיד יש זנב שמן", "source": "chapter 4, line 653 (Eugene Fama, as quoted)", "en_words": 6},
+    {"he": "זו תפיסה שגויה להאמין שאפשר לבטל סיכון רק משום שאפשר למדוד אותו", "source": "chapter 6, line 995 (Robert Merton, as quoted)", "en_words": 17},
+    {"he": "כשמישהו ירד בחצי, אנשים מניחים שהוא יכול לרדת עד הסוף", "source": "chapter 8, line 1325 (Vinny Mattone, as quoted)", "en_words": 14},
+    {"he": "הם שכחו את הגורם האנושי", "source": "chapter 9, line 1469", "en_words": 6},
+    {"he": "לא רק בסוף, אלא בכל יום ויום", "source": "Epilogue, line 2073", "en_words": 16}
+  ],
+  "proportions": {
+    "note": "By lines in the copy, the rise (Introduction + chapters 1-6) and the fall (chapters 7-10) are about equal. The summary gives the rise somewhat more room (29 paragraphs against 16), because chapters 3-4 carry the book's analytic argument about leverage and models that the later chapters rely on.",
+    "opening_and_author_note": 2,
+    "introduction": 2,
+    "chapters_1_to_6": 27,
+    "chapters_7_to_10": 16,
+    "epilogue": 6,
+    "afterword_2010": 2,
+    "closing": 1
+  },
+  "background_sources": [
+    {
+      "where": "sources section only (not read aloud)",
+      "claim": "Warren Buffett died on December 1, 2026, at 96, as announced by Berkshire Hathaway.",
+      "url": "https://abc7.com/story/warren-buffett-legendary-investor-philanthropist-dies-age-96/20108246/",
+      "verified": "WebFetch 2026-12-19: headline 'Warren Buffett, legendary investor and philanthropist, dies at 96', published Dec 1, 2026 23:21 UTC, Berkshire Hathaway announced it.",
+      "why": "Orchestrator rule of 19.12.2026. In the body Buffett appears only in past-tense historical scenes (1987-1998), so no sentence in the body needed a change or a time anchor."
+    }
+  ],
+  "advice_risk_handling": [
+    "Every judgment and lesson is attributed to Lowenstein ('לפי לואנשטיין', 'כותב', 'לדבריו'), including the epilogue's sharpest line about running from elegant risk models (paragraph 51).",
+    "No second-person address on investment matters. Mattone's quote, which is in second person in the original, was rendered in the third person.",
+    "Companies and people appear only as historical figures from 1979-2010. The opening and closing state that the summary is not investment advice.",
+    "Eight quotes, each under 25 English words and marked aloud with 'בלשונו'.",
+    "Claims about people who are alive: Goldman's alleged downloading of positions is presented as the testimony of witnesses with Goldman's denial, as in the book (line 1463). The 'obvious manipulation' in paragraph 44 is the author's own characterization and is attributed to him."
+  ],
+  "conflicts_with_previous_summary": [
+    {
+      "previous": "ספר המקור לא נקרא במלואו לצורך הכנתה; הסקירה מבוססת על ביקורות.",
+      "book": "The full copy is now available and was read in full.",
+      "resolution": "The summary was rewritten from the copy. The reviews were dropped as sources."
+    },
+    {
+      "previous": "לוונסטין משתמש בניגוד הדרמטי כדי לחקור יוהרה, אבל סקירה ביקורתית צריכה להימנע מן המסקנה שהכישלון של מוסד מבטל כל כלי מדעי שבו השתמש (וגם הפסקאות על ביקורת פלדמן ושפרין).",
+      "book": "The author's own conclusion is a clear indictment of relying on risk models: the flaw lies 'at the very heart—the very brain—of modern finance', and when a new elegant model is proposed, 'investors should run—and quickly—the other way' (lines 2081-2083). He also writes that the models were seductive because they were nearly always right (line 627).",
+      "resolution": "The book's position is presented as the author's, attributed to him. The opposing critiques from outside the book were removed; their removal is noted in the sources section."
+    },
+    {
+      "previous": "האם עצירת מכירה כפויה מונעת נזק מוצדק... אין מכאן תשובה קלה... הספר אינו מספק ניסוי",
+      "book": "Lowenstein takes a position: the Fed's involvement, 'though understandable', 'regrettably squandered a choice opportunity to send the markets a needed dose of discipline' (line 2017), and the banks were 'the fathers of the crisis' (line 2031).",
+      "resolution": "Paragraph 52 presents the author's position, together with Greenspan's counterargument as the book quotes it."
+    },
+    {
+      "previous": "הביקורת הזאת [התרחקות מתחומי מומחיות] מופיעה אצל כמה מכותבי הביקורות המקצועיות",
+      "book": "The criticism is in the book itself: Scholes and Merton argued that merger arbitrage was outside the fund's expertise (line 873), and the author repeats the point (lines 847, 1089).",
+      "resolution": "Attributed to the book and to the partners it names."
+    },
+    {
+      "previous": "דוגמה חשבונאית של שלושים יחידות נכסים מול יחידת הון אחת",
+      "book": "Not in the book. The book gives its own figures: leverage of 28 to 1 and return on assets of about 2.45 percent (line 693).",
+      "resolution": "Replaced with the book's figures."
+    },
+    {
+      "previous": "הסקירה עוסקת בספר המקורי... מהדורות מאוחרות כוללות אחרית דבר... אירועי 2008 אינם מוצגים כאן",
+      "book": "The copy includes 'Afterword, 2010' (lines 2087-2113).",
+      "resolution": "The afterword is summarized in paragraphs 54-55, explicitly attributed to the 2010 afterword and separate from the 2000 text. The previous sentence saying it is not covered was removed. This also follows the orchestrator's mid-task instruction."
+    },
+    {
+      "previous": "כאשר הגאונים נכשלו (שם הספר בגוף הסיכום)",
+      "book": "Not a conflict with the book. It is an inconsistency with title_he 'כשהגאונות נכשלה'.",
+      "resolution": "The body now uses title_he."
+    }
+  ],
+  "confirmed_from_previous_summary": [
+    "Structure: Introduction, two parts with 6 and 4 chapters, Epilogue (contents, lines 19-47).",
+    "Fund set up in 1993 and trading began in 1994 (lines 319-391).",
+    "Merton and Scholes won the Nobel Prize in 1997 (line 995).",
+    "Russia defaulted in August 1998 (line 1209).",
+    "A consortium of 14 institutions put in about $3.65 billion; the Fed coordinated but no public money was used (lines 1789, 1795, 2015).",
+    "Notional derivative exposure is not the same as expected loss; many contracts offset each other (line 907).",
+    "Returning capital in 1997 raised leverage (line 977).",
+    "Royal Dutch/Shell pair trade (lines 863-865).",
+    "Partners later set up a new fund (line 2085)."
+  ],
+  "book_internal_notes": [
+    "The maximum daily loss estimate appears as $45 million (line 1079), later $34 million after a cut (line 1163), and $35 million (lines 1239, 2095). The summary uses 45 for spring 1998 and 35 for the August comparison, following the book in each place.",
+    "Starting capital for 1998 appears as $4.7 billion (lines 115, 1025) and $4.67 billion (line 1239). The summary does not state it.",
+    "The partners' initial stake appears as $146 million (line 387) and 'initial $150 million' (line 793). The summary does not state it.",
+    "The front matter says 2000, which matches the copyright. qa/copies.json says 'edition 2001' for this EPUB, which does not match the copy: © 2000 plus a 2010 afterword."
+  ],
+  "glossary_candidates": [
+    {"en": "John Meriwether", "he": "מריוותר", "why": "Double vav for W; the previous version used the same form."},
+    {"en": "Roger Lowenstein", "he": "לואנשטיין", "why": "Matches author_he. Open question: the English pronunciation is closer to 'לוֹאֶנְסְטַיין' (with s, not sh). Raised as q3."},
+    {"en": "Lawrence Hilibrand", "he": "הילברנד", "why": ""},
+    {"en": "Victor Haghani", "he": "הגאני", "why": ""},
+    {"en": "Eric Rosenfeld", "he": "רוזנפלד", "why": ""},
+    {"en": "David Mullins", "he": "מאלינס", "why": ""},
+    {"en": "Paul Mozer", "he": "מוֹזֶר", "why": "Keep the niqqud every time: without it the TTS reads the Hebrew word 'מוזר' (weird)."},
+    {"en": "Vinny Mattone", "he": "מָטוֹן", "why": "Niqqud to get the right pronunciation."},
+    {"en": "J. F. Eckstein", "he": "אקשטיין", "why": ""},
+    {"en": "Jon Corzine", "he": "קורזיין", "why": ""},
+    {"en": "William McDonough", "he": "מקדונו", "why": ""},
+    {"en": "James Cayne", "he": "קיין", "why": ""},
+    {"en": "Herbert Allison", "he": "הרברט אליסון", "why": ""},
+    {"en": "Royal Dutch / Shell Transport", "he": "רויאל דאץ' / של טרנספורט", "why": "Avoid a bare 'של', which reads as the preposition."},
+    {"en": "JWM Partners", "he": "ג'יי דבליו אם פרטנרס", "why": "Spoken form of the acronym."}
+  ],
+  "word_count_estimate": 6500
+}

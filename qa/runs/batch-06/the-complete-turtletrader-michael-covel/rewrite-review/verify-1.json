@@ -1,0 +1,45 @@
+{
+  "book": "the-complete-turtletrader-michael-covel",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "decisions_applied": "כל 37 השינויים הנקודתיים ב-decisions.json הוחלו על before.md, כל old הופיע פעם אחת בדיוק, ואחרי ההחלה ההבדל היחיד מול הקובץ הנוכחי הוא הכרעת later-editions (שתי פסקאות, המשפט בפרק המקורות, חמישה קישורים). אין שינוי בלי הכרעה ואין הכרעת accept/modify שלא הוחלה.",
+    "front_matter": "זהה ל-before.md (שורות 1-21).",
+    "lint": "node scripts/qa-lint.mjs --json מחזיר [], כמו lint.json.",
+    "copy_spot_checks": [
+      { "finding": "facts-01", "url": "book-copy", "location": "שורות 4968, 5302 (טבלה 7.1)", "quote": "I produced plus 65 percent that year without a double-digit drawdown / Jeff Gordon 32% 82% 51%" },
+      { "finding": "facts-02", "url": "book-copy", "location": "שורה 2057", "quote": "had met each other at St. Laurence Catholic High School" },
+      { "finding": "facts-03", "url": "book-copy", "location": "שורות 1029-1030", "quote": "There were fifty or sixty guys in his one-bedroom apartment" },
+      { "finding": "facts-05", "url": "book-copy", "location": "טבלאות 5.10-5.14, שורות 3922-4069", "quote": "סך הסיכון להון המקורי: 1.28%, 1.92%, 1.60%, 1.68%, 2.4%" },
+      { "finding": "facts-06", "url": "book-copy", "location": "שורות 6320-6321", "quote": "1995 (108.9%) and 1996 (112.7%)" },
+      { "finding": "fidelity-01", "url": "book-copy", "location": "שורות 6455-6458", "quote": "down 10 percent before regrouping to have three stellar years ... in large part due to Dennis's allotment of allocations" },
+      { "finding": "fidelity-02", "url": "book-copy", "location": "שורות 4721, 4731-4733", "quote": "because we were allowed to add on ... Lu's decision to not take the trade clearly was against how they had been trained" },
+      { "finding": "fidelity-06", "url": "book-copy", "location": "הקדמה, שורות 198-205", "quote": "He had been on a trip to Singapore and visited a turtle-breeding farm" },
+      { "finding": "language-04", "url": "book-copy", "location": "שורות 2654-2656", "quote": "treat that additional $100,000 as they did their original $100,000" },
+      { "finding": "language-16", "url": "book-copy", "location": "שורות 543-544", "quote": "both far-right-wing conservatives and bleeding-heart liberals" },
+      { "finding": "language-01", "url": "book-copy", "location": "שורה 3377", "quote": "She bought 350 oil contracts for under $20 a barrel in July 1990" }
+    ],
+    "later_editions_web_checks": [
+      { "url": "https://www.turtletrader.com/myths", "result": "אומת: מאת קובל, עודכן 19.11.2026; 'an Afterword was needed for the paperback version'; ראיון עם Lucy Wyatt Mattinen ב-12.4.2008 אחרי צאת הספר; Shannon: 'Our original name, in the first year of our existence, was the Disciples'; Wyatt קשרה את השם ל-'the 1960s pop group The Turtles'; 'Faith had long positioned himself as the most successful TurtleTrader ... The evidence said otherwise', וה-FAQ חוזר על כך." },
+      { "url": "https://www.trendfollowing.com/books", "result": "אומת: שתי מהדורות באנגלית, 2007 ו-2009, והכותרת 'How 23 Novice Investors Became Overnight Millionaires'. הדף לא מזכיר ראיונות או אחרית דבר, והטקסט לא מייחס לו את זה." },
+      { "url": "https://en.wikipedia.org/wiki/The_Complete_TurtleTrader", "result": "אומת: כריכה רכה, Collins Business, 24.2.2009, ISBN 9780061241710." },
+      { "url": "https://www.TrendFollowing.com/pdfs/michael_covel_turtletrader_english_paper.pdf", "result": "אומת: הכותרת וה-ISBN על העטיפה. השורה על ראיונות חדשים ואחרית דבר שבורה ב-OCR, אבל ניתנת לשחזור ונתמכת בדף myths ובפודקאסט." },
+      { "url": "https://www.everand.com/podcast/417771429/Ep-135-The-Complete-TurtleTrader-Audiobook-Afterword-with-Michael-Covel-on-Trend-Following-Radio-Michael-Covel-just-released-the-first-chapter-and", "result": "אומת: לפי תיאור הפרק, אחרית הדבר לא נכללה במהדורה הראשונה ונוספה בכריכה הרכה. הנוסח 'הסביר קובל' נשען על תיאור הפרק בפודקאסט שהוא מגיש, ולא על דבריו המתומללים. זה מקובל." }
+    ],
+    "notes": [
+      "לא חוסם: הפסקה השנייה פותחת ב'עדויות שקיבל אחרי צאת הספר, ובהן ראיון עם לוסי וייאט באפריל 2008', ומיד אחריה מביאה את דברי שאנון ווייאט על מקור השם. בדף myths אין תאריך לשתי הגרסאות האלה (הן בפרק 'The Investigation Begins'), ושאנון רואיין לספר עצמו. הטקסט לא אומר במפורש שהגרסאות נמסרו אחרי 2007, ולכן אין כאן טעות. אם יהיה סבב נוסף, כדאי לנתק את שני המשפטים מ'אחרי צאת הספר', למשל: 'באותה רשימה מביא קובל גרסאות של כמה צבים על מקור השם'.",
+      "לא חוסם: 'יותר מבהון המקורי' (language-04) תקין, אבל במשלב גבוה. אפשר לשקול 'יותר מאשר בהון המקורי' בתיקון הבא.",
+      "בשמות החדשים בפסקאות (לוסי וייאט, מייק שאנון, קרטיס פיית) יש התאמה לאזכורים הקודמים בגוף. הניקוד פֵייְת מופיע בהופעה הראשונה בפסקה שמונה."
+    ]
+  },
+  "open_items_still_scoring": [
+    "fidelity-04 / q1: ה-blurb עדיין אומר שהסקירה מבוססת על ביקורות, ויש בו את הכתיב 'ריצרד' (minor, fidelity).",
+    "q2: author_he 'קאוול' מול 'קובל' בגוף (minor, language).",
+    "q3: טענות על אנשים חיים (פיית, סאנדס), עם ייחוס מלא. אין בהן critical, והשער risk עובר.",
+    "coverage-01, structure-01, language-08: נדחו, minor."
+  ],
+  "summary": "כל השינויים תואמים להכרעות, אין שינוי בלי הכרעה, ה-front matter לא השתנה וה-lint ריק. התיקונים העובדתיים אומתו בעותק, ושתי הפסקאות על מהדורת 2009 ועל מקור השם אומתו מול האתר של קובל ושאר המקורות. נשארו פתוחות שאלות q1-q4 לאסף, ואף אחת מהן אינה critical."
+}

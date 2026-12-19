@@ -1,0 +1,237 @@
+{
+  "book": "the-alchemy-of-finance",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית כתובה, נקייה ובהירה, עקבית בתעתיק (סורוס, ג'ונס, פופר, רייגן, וולקר) ובכתיב (תאוריה, בין לאומי), וברובה נוחה להקראה. ממצא אחד חשוב: 'ובין היפני' בפסקה 30 ייקרא 'ובין' במובן 'בין שניים' ויהפוך את משמעות המשפט. השאר ניסוחים קטנים שמגושמים בהקראה (סדר מילים, פסיקים חסרים, כינוי בלי נושא, מילים נדירות). אין שם שבמילון approved שנכתב בצורה לא קנונית. שם הספר העברי והתרגום של כותרת המשנה לא אומתו מול מהדורה עברית שיצאה לאור.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 30, "quote": "פוזיציות גדולות במרק הגרמני ובין היפני" },
+      "problem": "הכתיב 'ובין' (ו+ב+ין) זהה לכתיב של 'ו+בין' (מילת היחס). בהקראה ובקריאה ראשונה המשפט נשמע 'בין הגרמני והיפני' ומשנה את משמעותו. מקרה דומה, קל יותר, בפסקה 42 (ממצא 02).",
+      "evidence": { "url": "book-copy", "excerpt": "הכתיב 'ובין' אינו מבחין בין 'ובְּיֵן' ל'ובֵּין'. בעותק: positions in the deutsche mark and the yen (פרק ההמשך על הניסוי, שלב ראשון)" },
+      "proposal": { "old": "במרק הגרמני ובין היפני", "new": "במרק הגרמני ובמטבע היפני" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "וגם הין עדיין אינו מוכן לכך" },
+      "problem": "'הין' ייקרא 'הִין' (מידה מקראית) או ייראה כשגיאה. בפסקה 30 כתוב 'ין' בלי ה' הידיעה, ושם אין בעיה. כאן עדיף לנסח בלי ה' הידיעה על המילה.",
+      "evidence": { "url": "book-copy", "excerpt": "הניסוח מבוסס על הקטע: it is only a question of time before the yen takes over as the major reserve currency (שורה 13356)" },
+      "proposal": { "old": "וגם הין עדיין אינו מוכן לכך", "new": "וגם המטבע היפני עדיין אינו מוכן לכך" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "אבל טוען שהמשמעת הזאת תעצור את שחיקת כלכלתה" },
+      "problem": "'המשמעת הזאת' בלי נושא קודם בפסקה: אף משפט לא הזכיר משמעת. במאזין נוצרת תחושת חוסר. בספר המשמעת היא זו שמטבע בין לאומי היה מטיל על ארצות הברית.",
+      "evidence": { "url": "book-copy", "excerpt": "whether ... our people the will, to accept the discipline that an international currency would impose (שורה 13366)" },
+      "proposal": { "old": "אבל טוען שהמשמעת הזאת תעצור את שחיקת כלכלתה", "new": "אבל טוען שהמשמעת שמטבע כזה ידרוש מהן תעצור את שחיקת כלכלתה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "הוא נתפס בה כמו כולם" },
+      "problem": "'נתפס בה' נשמע כמו 'נעצר' או 'נלכד'. הכוונה שהופתע ולא היה ערוך, כמו כולם.",
+      "evidence": { "url": "book-copy", "excerpt": "I was as badly caught as the next fellow (שורה 13607)" },
+      "proposal": { "old": "הוא נתפס בה כמו כולם", "new": "הוא נתפס לא מוכן כמו כולם" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "ופרסום על אנשי משרד האוצר האמריקאי שמאשימים את גרמניה" },
+      "problem": "'פרסום על אנשים' אינו תקין. מדובר בדיווח בעיתון שציטט אנשי משרד האוצר.",
+      "evidence": { "url": "book-copy", "excerpt": "The New York Times in which Treasury officials were reported to ... (שורה 13719)" },
+      "proposal": { "old": "ופרסום על אנשי משרד האוצר האמריקאי שמאשימים את גרמניה", "new": "ודיווח על אנשי משרד האוצר האמריקאי שמאשימים את גרמניה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "בשתי תכונות של המפולת סורוס רואה מפתח" },
+      "problem": "סדר מילים מגושם: 'רואה מפתח' בלי 'ב-' מפריד בין הפועל למושא. קשה בקריאה ראשונה.",
+      "evidence": { "url": "book-copy", "excerpt": "אין שינוי משמעות; ניסוח בלבד" },
+      "proposal": { "old": "בשתי תכונות של המפולת סורוס רואה מפתח", "new": "סורוס רואה מפתח בשתי תכונות של המפולת" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "מתקדמת כמו שרוך נעל, מעובדות לתפיסות ומתפיסות לעובדות" },
+      "problem": "'מתקדמת כמו שרוך נעל' אינו מובן בהקראה: שרוך אינו 'מתקדם'. סורוס מדבר על דפוס שחוזר הלוך ושוב.",
+      "evidence": { "url": "book-copy", "excerpt": "perceptions to facts in a shoelace pattern ... a \"shoelace\" theory of history (שורות 1738-1739)" },
+      "proposal": { "old": "מתקדמת כמו שרוך נעל, מעובדות לתפיסות ומתפיסות לעובדות", "new": "מתקדמת בדפוס של שרוך נעל, הלוך ושוב בין עובדות לתפיסות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "החלטת השקעה דומה לדבריו להשערה מדעית" },
+      "problem": "חסרים פסיקים סביב 'לדבריו'. בהקראה נשמע 'דומה לדבריו' (כאילו הדמיון הוא לדברים שלו).",
+      "evidence": { "url": "book-copy", "excerpt": "אין שינוי משמעות; פיסוק בלבד" },
+      "proposal": { "old": "החלטת השקעה דומה לדבריו להשערה מדעית", "new": "החלטת השקעה דומה, לדבריו, להשערה מדעית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "הוא הרוויח עליה לדבריו יותר ממאה אחוז" },
+      "problem": "'עליה' עלול להיקרא 'עלייה' (suba), ובפסקה שמדברת על ירידה זה מבלבל. גם חסרים פסיקים סביב 'לדבריו'.",
+      "evidence": { "url": "book-copy", "excerpt": "אין שינוי משמעות; ניסוח בלבד" },
+      "proposal": { "old": "הוא הרוויח עליה לדבריו יותר ממאה אחוז", "new": "הוא הרוויח מהמכירה בחסר, לדבריו, יותר ממאה אחוז" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "שלמד כנער במלחמת העולם השנייה מאביו" },
+      "problem": "סדר מילים מגושם: 'מאביו' מרוחק מהפועל 'למד'. במבט ראשון אפשר להבין שהמלחמה היא 'מאביו'.",
+      "evidence": { "url": "book-copy", "excerpt": "אין שינוי משמעות; סדר מילים בלבד" },
+      "proposal": { "old": "שלמד כנער במלחמת העולם השנייה מאביו", "new": "שלמד מאביו כנער, במלחמת העולם השנייה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "לפי המזג שלו, הוא כותב, תמיד עניין אותו" },
+      "problem": "'לפי המזג שלו' אינו ניסוח טבעי (זה 'לפי' במובן 'על פי הדעה'). המשמעות: בהתאם לטבעו. הערה: 'מטבעו' אסור כאן כי הפרק עוסק במטבעות.",
+      "evidence": { "url": "book-copy", "excerpt": "אין שינוי משמעות; ניסוח בלבד" },
+      "proposal": { "old": "לפי המזג שלו, הוא כותב, תמיד עניין אותו", "new": "בהתאם למזגו, הוא כותב, תמיד עניין אותו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "הגירעון התקציבי הגדל" },
+      "problem": "'הגדל' (בינוני ארכאי) נשמע גבוה ולא טבעי להקראה. הצורה המקובלת: 'ההולך וגדל'.",
+      "evidence": { "url": "book-copy", "excerpt": "אין שינוי משמעות; משלב" },
+      "proposal": { "old": "הגירעון התקציבי הגדל", "new": "הגירעון התקציבי ההולך וגדל" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "ולפעולותיהם יש תוצאות שלא התכוונו אליהן" },
+      "problem": "'התכוונו אליהן' אינו תקין (התכוון ל-, לא אל). הצורה הפשוטה והנכונה: 'תוצאות בלתי מכוונות'.",
+      "evidence": { "url": "book-copy", "excerpt": "אין שינוי משמעות; דקדוק" },
+      "proposal": { "old": "ולפעולותיהם יש תוצאות שלא התכוונו אליהן", "new": "ולפעולותיהם יש תוצאות בלתי מכוונות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "להסתיר חובות בספק" },
+      "problem": "'חובות בספק' אינו המונח המקובל. המונח בבנקאות: 'חובות מסופקים'.",
+      "evidence": { "url": "book-copy", "excerpt": "אין שינוי משמעות; מונח" },
+      "proposal": { "old": "להסתיר חובות בספק", "new": "להסתיר חובות מסופקים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "את המודל הפעיל לראשונה באופן שיטתי" },
+      "problem": "'הפעיל' אינו הפועל הטבעי למודל או לתאוריה. הכוונה 'יישם'.",
+      "evidence": { "url": "book-copy", "excerpt": "אין שינוי משמעות; פועל" },
+      "proposal": { "old": "את המודל הפעיל לראשונה באופן שיטתי", "new": "את המודל יישם לראשונה באופן שיטתי" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "הנפקה ורכישה חוזרת של מניות, מיזוגים ורכישות, הנפקה לציבור ויציאה מהבורסה" },
+      "problem": "'הנפקה' מופיעה פעמיים ברצף, ובהקראה נשמע כחזרה. הצמד הרצוי: כניסה לבורסה ויציאה ממנה.",
+      "evidence": { "url": "book-copy", "excerpt": "אין שינוי משמעות; חזרה" },
+      "proposal": { "old": "הנפקה לציבור ויציאה מהבורסה", "new": "כניסה לבורסה ויציאה ממנה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "הרקורד שלו עגום" },
+      "problem": "'רקורד' מילה לועזית שיש לה מקבילה עברית מקובלת. כך גם בפסקה 4 ('הרקורד של סורוס בקוונטום').",
+      "evidence": { "url": "book-copy", "excerpt": "אין שינוי משמעות; משלב" },
+      "proposal": { "old": "הרקורד שלו עגום", "new": "תוצאותיו עגומות" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "עוסק בשוק המטבע" },
+      "problem": "'שוק המטבע' בלשון יחיד נשמע כשוק של מטבע אחד. המונח: 'שוק המטבעות'.",
+      "evidence": { "url": "book-copy", "excerpt": "אין שינוי משמעות; מונח" },
+      "proposal": { "old": "עוסק בשוק המטבע", "new": "עוסק בשוק המטבעות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "וכותרת המשנה שלה היא לקרוא את דעתו של השוק" },
+      "problem": "תרגום כותרת המשנה (Reading the Mind of the Market): 'דעתו' נשמע כ'דעה' (opinion). 'Mind' כאן הוא מחשבה. לא נמצא תרגום עברי שיצא לאור, לכן ההצעה עקבית עם 'מחשבות המשתתפים' בגוף הסיכום.",
+      "evidence": { "url": "book-copy", "excerpt": "Reading the Mind of the Market (כותרת המשנה, עמוד השער)" },
+      "proposal": { "old": "לקרוא את דעתו של השוק", "new": "לקרוא את מחשבתו של השוק" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 36, "quote": "עכשיו, כשהיא נעשתה ההטיה הרווחת, הוא מגדיר את עצמו כמתנגד לה" },
+      "problem": "'היא' ו'לה' מתייחסים להליכה נגד הקהל, אבל המרחק גדול ובקריאה ראשונה לא ברור. שתי הפניות לאותו כינוי בלי נושא ברור.",
+      "evidence": { "url": "book-copy", "excerpt": "Now that the contrarian viewpoint has become the prevailing bias, I have become a confirmed anti-contrarian (שורות 12130-12132)" },
+      "proposal": { "old": "עכשיו, כשהיא נעשתה ההטיה הרווחת, הוא מגדיר את עצמו כמתנגד לה", "new": "עכשיו, כשהגישה הזאת נעשתה ההטיה הרווחת, הוא מגדיר את עצמו כמתנגד לה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 38, "quote": "התנועה היא עכשיו להסרת פיקוח מופרזת" },
+      "problem": "'הסרת פיקוח מופרזת' מגושם: התואר צמוד לשם הפעולה. עדיף 'הסרה מופרזת של פיקוח'.",
+      "evidence": { "url": "book-copy", "excerpt": "אין שינוי משמעות; ניסוח בלבד" },
+      "proposal": { "old": "התנועה היא עכשיו להסרת פיקוח מופרזת", "new": "התנועה היא עכשיו להסרה מופרזת של פיקוח" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 15, "quote": "ניעור של הענף" },
+      "problem": "'ניעור' נדיר ולא ברור למאזין. יש לבדוק את הכוונה בעותק לפני תיקון, ולכן לא הוצע נוסח. סביר ש'טלטלה בענף' מתאים.",
+      "evidence": { "url": "book-copy", "excerpt": "לא נבדק בעותק (תיאור תסריט ארבע המערכות בדוח משנת 1970)" },
+      "proposal": { "old": "ניעור של הענף", "new": "טלטלה בענף" },
+      "confidence": 0.4
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "George Soros", "he": "סורוס", "variants": ["סורוס"] },
+    { "en": "Karl Popper", "he": "פופר", "variants": [] },
+    { "en": "Paul Volcker", "he": "וולקר", "variants": ["וולקר"] },
+    { "en": "Paul Tudor Jones", "he": "פול טודור ג'ונס", "variants": ["ג'ונס"] },
+    { "en": "Quantum Fund", "he": "קוונטום", "variants": [] },
+    { "en": "Ronald Reagan", "he": "רייגן", "variants": [] },
+    { "en": "Stanley Druckenmiller", "he": "דרוקנמילר", "variants": [] }
+  ]
+}

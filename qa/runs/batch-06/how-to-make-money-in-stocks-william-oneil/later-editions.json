@@ -1,0 +1,40 @@
+{
+  "slug": "how-to-make-money-in-stocks-william-oneil",
+  "copy_edition": "Fourth edition, McGraw-Hill 2009 (How to Make Money in Stocks: A Winning System in Good Times and Bad, Fourth Edition; ISBN 9780071614139, eBook 9780071614146). The current summary text (before.md) still describes the book as 1988 and is based on reviews; the copy is the 4th edition per qa/copies.json.",
+  "later_editions": [
+    {
+      "edition": "The How to Make Money in Stocks Complete Investing System: Your Ultimate Guide to Winning in Good Times and Bad (a bundle: 'revised 4th edition' of the book + bonus chapter 'Test Your Knowledge' + Action Plan DVD + one month of eIBD + IBD workshop admission). Not a fifth edition.",
+      "year": 2010,
+      "publisher": "McGraw-Hill",
+      "isbn": "9780071752114 (print), 9780071770958 (eBook)",
+      "source_url": "https://prnewswire.com/news-releases/classic-bestseller-how-to-make-money-in-stocks-now-expanded-into-complete-investing-system-103042604.html"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה הרביעית יצאה בהוצאת מקגרו-היל ב-18 במאי 2009, ודף ההוצאה מתאר אותה כמבוססת על מחקר של מניות מנצחות מ-1880 עד 2009, עם מאה גרפים חדשים.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/how-make-money-stocks-winning-system-good-times-bad-fourth-edition.html?viewOption=student",
+      "evidence": "Page: '© 2009 Published May 18, 2009'; 'Based on a major study of market winners from 1880 to 2009'; '100 new charts to help you spot today's most profitable trends.'"
+    },
+    {
+      "fact_he": "בספטמבר 2010 הוציאה מקגרו-היל את 'מערכת ההשקעה המלאה', חבילה הכוללת 'מהדורה רביעית מתוקנת' של הספר, פרק בונוס חדש בשם 'בחן את הידע שלך', DVD קצר, חודש מנוי לעיתון הדיגיטלי וכניסה לסדנה. ההודעה אינה מתארת שינוי אחר בטקסט.",
+      "source_url": "https://prnewswire.com/news-releases/classic-bestseller-how-to-make-money-in-stocks-now-expanded-into-complete-investing-system-103042604.html",
+      "evidence": "Press release dated LOS ANGELES, Sept. 16 (2010): 'This revised 4th edition outlines the CAN SLIM® Investing System'; 'all-new interactive bonus chapter, \"Test Your Knowledge.\"'"
+    },
+    {
+      "fact_he": "דף ההוצאה של החבילה מ-2010 מתאר אותה באותו ניסוח כמו המהדורה הרביעית: מחקר מנצחות 1880 עד 2009 ומאה גרפים חדשים. אין בו תוכן עניינים ואין עדכון נתונים מעבר ל-2009.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/how-make-money-stocks-complete-investing-system-your-ultimate-guide-winning-good-times-bad.html",
+      "evidence": "Page: 'Published August 10, 2010', '© 2011', 'study of the greatest stock market winners from 1880 to 2009'; 'Table of Contents not available'."
+    },
+    {
+      "fact_he": "אוניל נפטר ב-28 במאי 2023 בגיל תשעים. במקורות שנבדקו אין אזכור למהדורה חדשה של הספר לאחר מותו.",
+      "source_url": "https://www.smu.edu/News/Featured/SMU-remembers-William-J-ONeil",
+      "evidence": "SMU: 'passed away on May 28, 2023, at the age of 90.' WealthManagement (May 30, 2023) also reports his death at 90 and mentions no new edition."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "- [McGraw Hill: How to Make Money in Stocks, Fourth Edition, published May 18, 2009](https://www.mheducation.com/highered/mhp/product/how-make-money-stocks-winning-system-good-times-bad-fourth-edition.html?viewOption=student)",
+  "notes": "No fifth edition or posthumous reissue was found. The 4th edition (2009) is the last edition of the core text; the copy is therefore the latest edition. The only later item is the 2010 'Complete Investing System' bundle (revised 4th edition + bonus quiz chapter 'Test Your Knowledge' + DVD + eIBD trial + workshop). The press release does not say the rest of the text changed, and the publisher page repeats the 4th-edition description (winners 1880-2009, 100 new charts), so it adds nothing substantive for the listener. Not verified: whether the 2010 'revised' text differs from the 2009 copy anywhere beyond the bonus chapter (no TOC available on the publisher page; Apple Books lists the bundle ebook at 516 pages). Audiobook editions (e.g. a 4th-edition audiobook) are readings of the same text and were not counted. Searches for a 'fifth edition' found only unrelated titles and bookseller/piracy pages. Wikipedia (not used as a source) also lists no edition after 2010. Useful for the rewrite: the summary should say plainly that the copy is the fourth and latest edition, with the winners study running to 2009, and the current text's statements that 'later editions' are reflected only through reviews can be dropped. If the editor wants to mention O'Neil's death (May 28, 2023, per SMU), it is reliable, but it is not about the book's content."
+}

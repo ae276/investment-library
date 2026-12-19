@@ -1,0 +1,25 @@
+{
+  "book": "the-alchemy-of-finance",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 3, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "decisions_vs_diff": "שחזרתי את הקובץ: החלתי על before.md את כל ה-old/new שב-decisions.json (חוץ מהכרעת later-editions, שבה ה-new מקוצר ב-[...]). ההבדלים היחידים מול הקובץ הנוכחי הם פסקת מהדורת 2003 (שורה 105) וארבע שורות המקורות שהוספו בסבב 1. הפסקה זהה בדיוק ל-'המהדורה שעליה נשען הסיכום אינה האחרונה. ' ועוד ה-new של verify-01. ה-old של verify-01 כבר לא מופיע בקובץ. בסבב 2 לא השתנה שום דבר מלבד הפסקה הזאת.",
+    "verify_01_fix": "כל ארבעת חלקי התיקון שנדרשו הוחלו: (1) 'שם' נמחק, ועקרון אי הוודאות האנושי מיוחס עכשיו 'במהדורה הזאת'. (2) המשפט על 'כל התופעות החברתיות' נמחק. (3) שמירת דברי הפתיחה של ג'ונס מיוחסת לתוכן העניינים. (4) 'שירות החדשות המקצועי' נמחק.",
+    "sources_web": "אומת ב-WebFetch. הסקירה (ThinkAdvisor): הכותרת היא 'NEW YORK (HedgeWorld.com)' ואין שם כותב. 'introduction' מופיעה רק ב-'updated edition, with a substantial new introduction', וזה תואם את 'מבוא חדש ונרחב'. החולשות ב-'previous exposition' ועקרון אי הוודאות האנושי ('often incoherent and always incomplete') מוצגים כחלק מהספר, לא מהמבוא, וזה תואם את הייחוס החדש למהדורה. דף ויילי: וולקר 'former Chairman of the Federal Reserve', דברי פתיחה חדשים, 'new Preface and Introduction', מבוא 'expanded and revised'. אין בדף אזכור של פול טודור ג'ונס. תוכן העניינים: 'Foreword to the First Edition by Paul Tudor Jones II', חלקים שלוש עד חמש עד 'The Crash of '87', ובסוף 'Appendix'. הערה בלי השפעה על התוצאה: הדף מציג היום תאריך June 2015 ולא 2003. השנה 2003 נשענת על רשומת ICPL ועל פרטי הספר בסקירה, שאומתו בסבב 1, והמשפט הזה לא השתנה.",
+    "book_copy": "עקרון אי הוודאות האנושי לא מופיע בעותק, גם אחרי חיבור השורות (grep -i 'human uncertainty': 0). בעותק מופיע רק 'Heisenberg's uncertainty principle', כאנלוגיה, בשורות 522, 1324, 1383 ועוד. לכן המשפט 'הכינוי הזה אינו מופיע בעותק' נכון. הרעיון של החלה על החברה כולה נמצא בהקדמה, בשורות 468–470, והוא כבר לא מוצג כחדש.",
+    "meaning": "תיקון ממוקד בפסקה אחת. לא נוספה טענה שאין לה מקור, ולא השתנתה טענה אחרת.",
+    "front_matter": "זהה ל-before.md.",
+    "lint": "node scripts/qa-lint.mjs the-alchemy-of-finance --json החזיר []. כמו ב-lint.json, אין ממצא חדש.",
+    "minor_observation": "לא בעיה חדשה, ולא נגרמה בסבב הזה: 'ומציג ניסוח חדש לתאוריית הרפלקסיביות' מחובר לפסוקית של המבוא. בדף ויילי זה משפט נפרד ('He also describes a new paradigm...'), שבא מיד אחרי המשפט על המבוא. אפשר לקרוא אותו כחלק מהמבוא, ולכן זה לא שגוי, אבל הייחוס הוא למהדורה ולא דווקא למבוא. הניסוח הזה היה כבר בסבב 1 ועבר את הבדיקה. אם מתקנים אותו, אפשר לכתוב 'ובמהדורה הוא מציג ניסוח חדש...'."
+  },
+  "open_after_fixes": [
+    "fidelity-01 (major, ה-blurb) הועבר לאסף ב-q1 ועדיין פתוח. הוא מוריד את fidelity ל-3.",
+    "structure-02 (minor) נדחה ועדיין מוריד את structure.",
+    "language-17 (minor) נדחה ועדיין מוריד את language.",
+    "q2 ו-q3 (subtitle, ISBN ותווית המהדורה) עדיין פתוחות. הן ממצאים קטנים שמורידים את accuracy ל-4."
+  ],
+  "summary": "תיקון verify-01 הוחל במלואו, ובסבב 2 שום דבר אחר לא השתנה. כל טענה בפסקה על מהדורת 2003 מיוחסת עכשיו למקור שאומר אותה: דף ויילי, תוכן העניינים והסקירה של HedgeWorld (ThinkAdvisor), שכולם אומתו ב-WebFetch. המשפט המסכם אומת בעותק. ה-lint נקי וה-front matter לא השתנה."
+}

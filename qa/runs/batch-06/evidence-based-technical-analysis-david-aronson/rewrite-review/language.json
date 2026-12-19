@@ -1,0 +1,146 @@
+{
+  "book": "evidence-based-technical-analysis-david-aronson",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית כתובה, בהירה ועקבית, מתאימה להקראה. תעתיק השמות עקבי בתוך הסיכום, ושלושת השמות המאושרים במילון (כהנמן, תיילר, אס אנד פי חמש מאות) נכתבים בצורה הקנונית. נמצאו רק תיקונים קטנים: מילת יחס חסרה, כמה משפטים מגושמים, ומונח אחד (טכנאים) שאינו מקובל. אין ממצאי major. לא נבדקו מספרים, סימנים ואותיות לטיניות (שייכים ל-qa-audio). שאלת ה-blurb (q1) והמבקרים (q3) כבר אצל אסף ולא נפתחו מחדש.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "אבל הוא פחות לא ודאי מידע שנרכש" },
+      "problem": "חסרה מילת השוואה: 'פחות לא ודאי מידע' אינו תקין דקדוקית וקשה להבנה בשמיעה",
+      "evidence": { "url": "book-copy", "excerpt": "though less uncertain than knowledge acquired by less formal methods (שורה 580)" },
+      "proposal": { "old": "אבל הוא פחות לא ודאי מידע שנרכש", "new": "אבל הוא פחות לא ודאי מאשר ידע שנרכש" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "גורמת לייחס הצלחות" },
+      "problem": "מקור פעולה בלי נושא: מי מייחס",
+      "proposal": { "old": "גורמת לייחס הצלחות", "new": "גורמת לנו לייחס הצלחות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "מתי שהוא רוצה" },
+      "problem": "משלב דיבורי ('מתי ש...'). בכתב: 'כשהוא רוצה'",
+      "proposal": { "old": "מתי שהוא רוצה", "new": "כשהוא רוצה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "אשליית האשכולות, שראתה תבנית" },
+      "problem": "'שראתה' מתייחס לאשליה עצמה ולא לאנשים שראו; הניסוח מבלבל",
+      "proposal": { "old": "אשליית האשכולות, שראתה תבנית", "new": "אשליית האשכולות, שבה ראו תבנית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "נקראת ההיפותטית דדוקטיבית" },
+      "problem": "שם השיטה בלי שם העצם: 'ההיפותטית דדוקטיבית' אינו נשמע טבעי",
+      "proposal": { "old": "נקראת ההיפותטית דדוקטיבית", "new": "נקראת היפותטית-דדוקטיבית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "אותה הוא משמש בחלק השני" },
+      "problem": "שגיאת יחס: 'משמש' אינו מקבל מושא ישיר. צריך 'משתמש ב...'",
+      "proposal": { "old": "אותה הוא משמש בחלק השני", "new": "בה הוא משתמש בחלק השני" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "טכנאים אובייקטיביים" },
+      "problem": "'טכנאים' בעברית הם בעלי מקצוע טכני. בשאר הסיכום נכתב 'אנליסט' ו'ניתוח טכני'",
+      "proposal": { "old": "טכנאים אובייקטיביים", "new": "אנליסטים טכניים אובייקטיביים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "הביקוש לחוזים לא ייעלם" },
+      "problem": "'חוזים' ייקרא כחוזים משפטיים. בספר הכוונה לשירותי המנבאים (seers). המשפט הבא עוסק בלקוחות שמשלמים למומחים",
+      "evidence": { "url": "book-copy", "excerpt": "the brisk demand for the seers' services (שורה 21799)" },
+      "proposal": { "old": "הביקוש לחוזים לא ייעלם", "new": "הביקוש לשירותי החיזוי לא ייעלם" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "ווילי" },
+      "problem": "'ווילי' ייקרא Willy. במילון (draft, לא נאכף) המו\"ל נכתב 'ויילי'. מופיע פעם אחת בגוף הסיכום",
+      "proposal": { "old": "בהוצאת ווילי", "new": "בהוצאת ויילי" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "שבעותק שלה רשומה" },
+      "problem": "ניסוח מגושם בגלל 'שבעותק שלה'. אפשר לקצר",
+      "proposal": { "old": "שבעותק שלה רשומה שנת זכויות היוצרים", "new": "שבעמוד זכויות היוצרים שלה רשומה השנה" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 32, "quote": "מגזימים באופן שיטתי ביכולתו" },
+      "problem": "'מגזימים ביכולתו' לא מדויק: הביצועים מגזימים בהערכת היכולת",
+      "proposal": { "old": "מגזימים באופן שיטתי ביכולתו", "new": "מגזימים באופן שיטתי בהערכת יכולתו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 32, "quote": "הקליד ג'יבריש" },
+      "problem": "'ג'יבריש' סלנגי מעט למשלב. מקבילה: 'רצף אותיות חסר משמעות'",
+      "proposal": { "old": "הקליד ג'יבריש", "new": "הקליד רצף אותיות חסר משמעות" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 33, "quote": "אוסף סטטיסטיקות בייסבול מצא" },
+      "problem": "אוסף נתונים אינו 'מוצא'. הכוונה למי שחיפש בו",
+      "proposal": { "old": "אוסף סטטיסטיקות בייסבול מצא", "new": "מי שחיפש באוסף סטטיסטיקות בייסבול מצא" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 51, "quote": "שעמיד בפני" },
+      "problem": "'שעמיד' אינו נשמע טוב. עדיף 'שעומד בפני'",
+      "proposal": { "old": "שעמיד בפני", "new": "שעומד בפני" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "David Aronson", "he": "ארונסון", "variants": [] },
+    { "en": "Timothy Masters", "he": "מאסטרס", "variants": [] },
+    { "en": "Halbert White", "he": "וייט", "variants": ["ווייט"] },
+    { "en": "Elliott wave", "he": "אליוט", "variants": [] },
+    { "en": "Grossman and Stiglitz", "he": "גרוסמן וסטיגליץ", "variants": [] },
+    { "en": "Hulbert (newsletter)", "he": "הולברט", "variants": [] },
+    { "en": "Wiley", "he": "ויילי", "variants": ["ווילי"] },
+    { "en": "Popper / Fama / Shiller / Taleb / Tversky / Siegel", "he": "פופר / פאמה / שילר / טאלב / טברסקי / סיגל", "variants": [], "note": "קיימים כ-draft עם scope לספרים אחרים; להרחיב scope לספר הזה" }
+  ]
+}

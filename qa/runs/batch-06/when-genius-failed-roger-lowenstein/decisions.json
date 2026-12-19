@@ -1,0 +1,66 @@
+{
+  "book": "when-genius-failed-roger-lowenstein",
+  "round": "rewrite",
+  "decisions": [
+    {
+      "findings": ["rewrite"],
+      "decision": "accept",
+      "reason": "The body and the sources section were rewritten from a full copy of the book (Random House e-book, © 2000, eISBN 978-0-375-50644-4, with 'Afterword, 2010'). The copy was read in full, from the Author's Note to the afterword. The result is 56 paragraphs in the book's order, about 6,500 read-aloud words, and 8 quotes marked 'בלשונו'. The 2010 afterword is covered in two paragraphs explicitly attributed to it. Previous material from outside the book was removed: the Feldman and Shefrin reviews and the accounting example that was not in the book. 7 places where the previous summary conflicted with the book were corrected; see rewrite-map.json. All of the author's positions are attributed to him. Buffett appears only in historical past tense, and his death (1.12.2026) is mentioned only in the sources section, with a verified source.",
+      "change": {"old": "before.md (the full previous text)", "new": "content/books/when-genius-failed-roger-lowenstein.md"}
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "findings": ["rewrite"],
+      "question": "The current blurb promises that the review 'also presents professional criticism of turning the collapse into a verdict against financial models'. That criticism came from outside reviews (Feldman, Shefrin), and it was removed from the new summary because it is not in the book. The book's own position is actually the opposite: Lowenstein does see the collapse as a warning against relying on risk models. Should the blurb be replaced?",
+      "options": [
+        "Replace with: \"רוג'ר לואנשטיין משחזר את עלייתה ונפילתה של לונג טרם קפיטל מנג'מנט, קרן הגידור של ג'ון מריוותר ושני זוכי נובל, שבנתה על מינוף עצום ועל מודלים של סיכון. בתוך חמישה שבועות ב-1998 נמחק רוב הונה, והבנק הפדרלי של ניו יורק כינס ארבעה עשר בנקים להצלה פרטית.\"",
+        "Keep the current blurb",
+        "Different wording from you"
+      ],
+      "recommendation": "Replace it with option one. The current blurb describes content that is no longer in the summary and contradicts the author's position. The proposed blurb is two sentences and matches the body."
+    },
+    {
+      "id": "q2",
+      "findings": ["rewrite"],
+      "question": "The site shows year 2000. The copy is the 2000 text plus an afterword the author added in 2010, which the summary covers. Should we add an edition note in subtitle?",
+      "options": [
+        "Add subtitle: \"מהדורה עם אחרית דבר משנת 2010\"",
+        "Leave it without subtitle"
+      ],
+      "recommendation": "Add it, so a listener who hears about the 2008 crisis knows it comes from the 2010 afterword and not from the original book."
+    },
+    {
+      "id": "q3",
+      "findings": ["rewrite"],
+      "question": "The author's name in author_he is 'רוג'ר לואנשטיין', and the body was written to match it. The previous text used 'לוונסטין'. In English the name is pronounced with s and not sh (roughly 'לוֹאֶנְסְטַיין'). Should we fix author_he and the body, and set a canonical form in the glossary?",
+      "options": [
+        "Keep 'לואנשטיין' everywhere",
+        "Switch everywhere to 'לואנסטיין', which is closer to the English pronunciation"
+      ],
+      "recommendation": "Keep 'לואנשטיין' for now, for consistency with the site and with the 'Lowenstein' entries in other summaries. If the recording sounds wrong, switch to 'לואנסטיין' in one batch across the site and the glossary."
+    },
+    {
+      "id": "q4",
+      "findings": ["rewrite"],
+      "question": "qa/copies.json lists the EPUB of this book as 'edition: 2001'. The copy's copyright page shows © 2000, and the file includes 'Afterword, 2010', so it is a post-2010 printing. Should we fix the entry?",
+      "options": [
+        "Fix it to 'edition': '2000 text + 2010 afterword (e-book)' in a separate PR",
+        "Leave it"
+      ],
+      "recommendation": "Fix it in a separate PR (not this content PR), so future runs know the copy includes the afterword."
+    },
+    {
+      "id": "q5",
+      "findings": ["rewrite"],
+      "question": "The front matter has a 'note: קריסת LTCM' field, with Latin letters and the fund's abbreviation, and a 'src: true' field that is not in the schema described in AGENTS.md. Should they be fixed?",
+      "options": [
+        "Change note to 'קריסת לונג טרם קפיטל מנג'מנט, 1998' and check src separately",
+        "Leave it"
+      ],
+      "recommendation": "Change note, because it shows on the site and the abbreviation means nothing to a Hebrew reader. src is a code question, so check it outside this PR."
+    }
+  ],
+  "summary": "Rewrite round: one accept decision (rewrite from the copy), 56 paragraphs, about 6,500 words, 8 quotes, 7 conflicts with the previous summary corrected, 5 questions for Asaf. No provenance: unverified field, so there is no question about removing it."
+}

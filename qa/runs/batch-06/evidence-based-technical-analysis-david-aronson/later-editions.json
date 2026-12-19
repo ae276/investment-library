@@ -1,0 +1,32 @@
+{
+  "slug": "evidence-based-technical-analysis-david-aronson",
+  "copy_edition": "Wiley, 2007 (copy evidence-based-technical-analysis-david-aronson.pdf, 544 pages, per qa/copies.json). The first and only edition: released by Wiley in November 2006, copyright 2007, ISBN 9780470008744.",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "דף הספר באתר Wiley מציג מהדורה אחת בלבד: נובמבר 2006, 544 עמודים, ISBN 9780470008744, בהדפסה לפי דרישה, בלי אזכור של מהדורה אחרת או מתוקנת.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470008741,descCd-authorInfo.html",
+      "evidence": "Product details on the Wiley title page: publication date November 2006, print-on-demand, 544 pages, ISBN 978-0-470-00874-4; no other edition listed."
+    },
+    {
+      "fact_he": "O'Reilly, שמפיצה את הגרסה הדיגיטלית של Wiley, מציינת תאריך יציאה נובמבר 2006 ואותו ISBN, בלי מספר מהדורה.",
+      "source_url": "https://www.oreilly.com/library/view/evidence-based-technical-analysis/9780470008744/",
+      "evidence": "Book details: Publisher Wiley, Release date November 2006, ISBN 9780470008744, 540 pages; no edition statement."
+    },
+    {
+      "fact_he": "רשומת הקטלוג של ספריית אוניברסיטת טקסס איי אנד אם לספר האלקטרוני: Wiley, שנת פרסום וזכויות יוצרים 2007, ללא הצהרת מהדורה, והרשומה מבוססת על הגרסה המודפסת. כלומר הספר האלקטרוני הוא אותו טקסט.",
+      "source_url": "https://libcat.library.tamu.edu/Record/in00002782012/Details",
+      "evidence": "Record: John Wiley & Sons, [2007], ©2007; no edition field; 'Description based on print version record'; e-ISBN 9781118268315; print ISBN 0470008741."
+    },
+    {
+      "fact_he": "ב-Google Books מופיעה הנפקה דיגיטלית של Wiley מיולי 2011, ISBN 9781118160589, 544 עמודים. מספר העמודים זהה, ואין סימן לשינוי בתוכן. זו הנפקה חוזרת בפורמט אחר, לא מהדורה חדשה.",
+      "source_url": "https://books.google.com/books/about/Evidence_Based_Technical_Analysis.html?id=jbD47VkOHAEC",
+      "evidence": "Header: John Wiley & Sons, Jul 11, 2011; ISBN 1118160584, 9781118160589; 544 pages; the only other edition listed is the 2007 one."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "No later edition or revision found. Searches for a second, revised or new edition turned up only the single Wiley edition: print November 2006 with copyright 2007, so the copy dated 2007 is that edition. There are also e-book issues with ISBNs 9781118268315 and 9781118160589 (Google Books dates the latter July 2011). Both have the same 544 pages and no edition statement, so they look like format reissues, not content changes. The wiley.com product page could not be fetched (not allowed in this session); the Wiley title page at gov.wiley.com was used instead. Side note for the editor, not from a later edition: the current summary text says the book came out in 2006 and the old sources section says it was not read in full. If the rewrite from the copy keeps a year, '2006, copyright 2007' matches both Wiley and the catalog."
+}

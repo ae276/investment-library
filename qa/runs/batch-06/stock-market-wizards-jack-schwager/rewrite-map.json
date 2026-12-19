@@ -1,0 +1,223 @@
+{
+  "book": "stock-market-wizards-jack-schwager",
+  "run": "batch-06",
+  "round": "rewrite",
+  "primary_source": {
+    "copy": "/home/claude/book-copies/stock-market-wizards-jack-schwager.txt",
+    "edition": "First edition, HarperBusiness (HarperCollins), 2001, ISBN 0-06-662058-9 (copyright page, copy lines 17-53)",
+    "year": 2001,
+    "format": "text with page markers '=== page N ==='; 177 copy pages, mostly two book pages side by side (two-column interleaving), 7,063 lines",
+    "note": "The site shows year 2001, the same edition as the copy. No later-edition paragraph was needed."
+  },
+  "reading_scope": {
+    "read_in_full": "The whole copy, lines 1-7063: title and copyright pages, contents, acknowledgments, prologue, all fourteen trader interviews with Schwager's introductions and closing comments, the Ari Kiev interview, Wizard Lessons (items 1-65), the options appendix, and the index (skimmed for names and page references).",
+    "not_used": "Acknowledgments detail (databases, contacts) and the index content beyond name checks.",
+    "ocr_caveats": "Two-column layout is interleaved line by line; some OCR noise (e.g., '51. The Need for Self-Awareness' is item 31; '15. The Market Wizards Tend to Be Innovators' is item 13). Every number used in the summary was checked against the running text, not the headings."
+  },
+  "paragraphs": [
+    {"n": 1, "topic": "Opening: book, author, series, first edition 2001, HarperBusiness copy, focus on stocks, 14 traders + psychiatrist, central claim, not advice", "lines": "1-122, 805-809, 6177-6200, 6660-6661"},
+    {"n": 2, "topic": "Prologue: Martha's Vineyard airport, lint on the jacket, market myopia examples", "lines": "132-213"},
+    {"n": 3, "topic": "Walton: returned money June 1999, 115% average, cartoonist/journalist, first trade with father's $10,000, lost in three weeks", "lines": "217-361"},
+    {"n": 4, "topic": "Walton: San Francisco, eight months cold-calling, home-equity loan loss, Commodore tip, luck, clarity", "lines": "405-517"},
+    {"n": 5, "topic": "Walton: 'blessed' stocks, four quarters, holding period, buying back higher, 1998 long/short/long, gambling allocation", "lines": "483-598, 600-627"},
+    {"n": 6, "topic": "Walton: works alone, mistakes quote, posted rules, Schwager's five elements and lesson", "lines": "636-673, 676-790"},
+    {"n": 7, "topic": "Lauer: reluctance, 72% net since Jan 1993, drawdown 8.7%, cab driver, analyst, interview May 1999, fifteen positions", "lines": "794-869"},
+    {"n": 8, "topic": "Lauer: closet index funds, Microsoft at >20x revenue, Dell, AOL, great-companies quote, timing shorts, Intel cover", "lines": "874-1029, 1054-1084"},
+    {"n": 9, "topic": "Lauer: six screens, catalyst, Tektronix, stops on shorts only", "lines": "1027-1145, 1213-1253"},
+    {"n": 10, "topic": "Lauer: 1987 leverage loss, Schwager's fundamentals-vs-price principle, three timeless lessons", "lines": "1129-1157, 1198-1268"},
+    {"n": 11, "topic": "Background outside the book: SEC civil fraud judgment affirmed 2012; criminal acquittal 2011", "lines": "outside the book"},
+    {"n": 12, "topic": "Watson: snakes, accept vs take risk, <50% net, <4% drawdown, college lesson, broker, New York, $700,000, free office", "lines": "1271-1366"},
+    {"n": 13, "topic": "Watson: phone research, 8-12 P/E, catalysts, insider buying, rotation 10x to 20x, pig at the trough, >100 positions, 3% max", "lines": "1367-1465"},
+    {"n": 14, "topic": "Watson: one-product shorts, consumer research, Peter Lynch, covering at 20-30% against, squeezes, Schwager on short selling and risk", "lines": "1470-1662"},
+    {"n": 15, "topic": "Galante: swimmers parable, short-only, 15% vs Nasdaq 32% (1994-99), portfolio combination, family routine, pseudonyms", "lines": "1676-1726"},
+    {"n": 16, "topic": "Galante: career, front-running trader barred, manager hiding option losses in private holdings, mentor, own firm 1997, charts for timing", "lines": "1729-1917"},
+    {"n": 17, "topic": "Galante: high P/E + catalyst + stalled trend, red flags, 3% cap, cover a third at -20%, one-day spike episode, good company bad stock, Schwager's use for long-only investors", "lines": "1906-2090"},
+    {"n": 18, "topic": "Cook: Ohio farmer, S&P options, land and tractors, 87% profitable days, Elsie the Cow, first $20,000 lost", "lines": "2074-2219"},
+    {"n": 19, "topic": "Cook: 1981 option-selling system, June 1982 Cities Service, $350,000 deficit, family accounts, mother's reaction (quote)", "lines": "2224-2298"},
+    {"n": 20, "topic": "Cook: no naked options, parents' $200,000, farm loan, five years milking, diary 1986, cumulative tick, 1987 $55,000 -> $1.4M", "lines": "2265-2362"},
+    {"n": 21, "topic": "Cook: conjunction trade 3/6 points, 21 minutes, 7 of 8, Schwager on probability and personality, GET SMALLER, no size increase on streaks", "lines": "2303-2337, 2363-2393, 2659-2691"},
+    {"n": 22, "topic": "Cook: business plan, Tuesdays/Fridays, 3-5 years, expiration-Friday trader, knee injury and father's heart attack, Schwager's lesson", "lines": "2539-2651, 2696-2714"},
+    {"n": 23, "topic": "Fletcher: Harvard math, Bear Stearns, Kidder bonus dispute, court quote, arbitration, 47% since Sept 1995, not duplicable", "lines": "2707-2760, 2803-2809, 2891-2932"},
+    {"n": 24, "topic": "Fletcher: differential treatment insight, win-win, private financing with capped price, income and calls, Elliot Wolk rule", "lines": "2819-2870, 2885-2888, 2937-2982"},
+    {"n": 25, "topic": "Fletcher: prepaid phone card bankruptcy, secured recovery, Schwager's summary", "lines": "3085-3121"},
+    {"n": 26, "topic": "Okumus: Istanbul at 16, construction stock, 1989 immigration, $15,000 in 1992 -> >$6M by 2000, free office, good deals", "lines": "3136-3174, 3241-3291, 3309-3313"},
+    {"n": 27, "topic": "Okumus: 10,000 stocks, down 60-70%, fundamentals, insider buying vs salary, margin of safety from Buffett books, ten positions, 20-25% target, no stops, 90% winners", "lines": "3284-3366, 3396-3449, 3480-3495"},
+    {"n": 28, "topic": "Okumus: selling puts and Schwager's downside caveat, August 1998 -53% at 200% long, December 1998 short calls on Amazon and Schwab", "lines": "3154-3240, 3336-3399"},
+    {"n": 29, "topic": "Okumus: worst emotional experience, three new rules, catalyst rule for shorts, Schwager on not cutting losses, 13% invested mid-1999", "lines": "3207-3251, 3454-3460, 3502-3535"},
+    {"n": 30, "topic": "Minervini: dropout drummer, evasive, 220% since mid-1994, one down quarter, AIDS-drug tip wipeout, reversal of approach", "lines": "3538-3604, 3637-3678, 6211-6214"},
+    {"n": 31, "topic": "Minervini: money management over entries, 90% of the battle, ~50% winners, 10% cap study (+70%), poker, staying-wrong quote, re-entry", "lines": "3605-3640, 3680-3763, 3765-3777"},
+    {"n": 32, "topic": "Minervini: against paper trading, Livermore sentence, undisclosed patterns, contingency plans, Schwager on cliches", "lines": "3665-3720, 3834-3918"},
+    {"n": 33, "topic": "Lescarbeau: mutual-fund timing, >70% average, 3% drawdown, 91% profitable months, chemist/salesman, Gil Blake inspiration, futures losses and optimized system", "lines": "3937-4003, 4092-4121, 4228-4233"},
+    {"n": 34, "topic": "Lescarbeau: secrecy, systems' life span, January effect, market reactor, never missed a day, investor complaints, activity quote, Schwager on confidence and discipline", "lines": "4096-4201, 4240-4310"},
+    {"n": 35, "topic": "Masters: swimmer, fired broker, Marlin fund 1995, 86%, three losing months, Schwager's books, broker conflict, locked trading room", "lines": "4296-4482"},
+    {"n": 36, "topic": "Masters: catalysts, repetitive events, pre-report price trend, time stops, 40% cash, grocery store, business cards, Schwager's four steps", "lines": "4455-4570"},
+    {"n": 37, "topic": "Bender: Black-Scholes flawed, Philadelphia floor, gamblers' $80,000, 187% (1989-95), fund 33%, three gambling lessons, TV touting", "lines": "4574-4680, 4869-4895"},
+    {"n": 38, "topic": "Bender: probability distribution, drunkard's walk, non-random markets, gold 1993 trade, Schwager's question-everything quote", "lines": "4684-4855, 4924-4936"},
+    {"n": 39, "topic": "Guazzoni: Milan, photographer, Salomon, LBO firm, no losing month, 37%, acquisition finance for consolidators, guaranteed 10-20%, character judging", "lines": "4951-5059, 5085-5131"},
+    {"n": 40, "topic": "Guazzoni: just-say-no risk, restricted stock at half price, Schwager's summary and link to Fletcher, complexity not needed", "lines": "5063-5072, 5094-5098, 5187-5270"},
+    {"n": 41, "topic": "Shaw: quantitative firm, global relative-value trading, 22% since 1989, 11% drawdown, Schwager's guesswork, pairs trading", "lines": "5274-5348"},
+    {"n": 42, "topic": "Shaw: Columbia supercomputers, Morgan Stanley, combined inefficiencies, hypothesis-first testing, coin example, 1998 fixed-income exit, Bezos", "lines": "5405-5704"},
+    {"n": 43, "topic": "Cohen: 45% net after 50% incentive fee, trading room, team vs Walton, pairs and analyst teams, gut feel 50%, tape reading", "lines": "5684-5786, 5829-5866, 5893-5903"},
+    {"n": 44, "topic": "Cohen: IBM short and immediate cover, best trader 63%, take-in-half quote, position size, day trader vs investor, Schwager's summary", "lines": "5754-5826, 5911-5940"},
+    {"n": 45, "topic": "Kiev: Olympic athletes, S.A.C. since 1992, Bannister, public goals, $100M trader, dialogue process, examples, summary", "lines": "5953-6161"},
+    {"n": 46, "topic": "Wizard Lessons 1-10: no single path (quote), discipline, personality, perseverance, flexibility, time, records, philosophy, edge, confidence", "lines": "6169-6255"},
+    {"n": 47, "topic": "Wizard Lessons 11-24: hard work, obsessiveness, innovation, losses, risk control methods, fear of risk, value, catalysts, exits, market behavior, better investment", "lines": "6257-6410"},
+    {"n": 48, "topic": "Wizard Lessons 25-57: this time is never different, manuscript timing, fundamentals vs price, no forecasting, others' opinions, ego, leverage, past trades, position size, popularity", "lines": "6403-6520, 6603-6622"},
+    {"n": 49, "topic": "Wizard Lessons 58-65: short selling, 13 of 14, indispensable rule, Yahoo example, biased research, universality", "lines": "6624-6738"},
+    {"n": 50, "topic": "Appendix: options basics", "lines": "6726-6829"},
+    {"n": 51, "topic": "Closing", "lines": "6177-6200, 6403-6412, 6733-6738"}
+  ],
+  "quotes": [
+    {"he": "מי שמעולם לא טעה הוא מסוכן, כי טעויות יקרו", "source": "Walton, book p. 20, copy lines 692-693", "en_words": 13, "en": "Someone who has never made a mistake is dangerous, because mistakes will happen."},
+    {"he": "העסק הזה אינו השקעה בחברות נהדרות, אלא רווח ממניות שמתומחרות שלא ביעילות", "source": "Lauer, book p. 33, copy lines 1001-1002 (also 1199-1200)", "en_words": 16, "en": "this business is not about investing in great companies; it's about profiting from inefficiently priced stocks."},
+    {"he": "זה הכול? חשבתי שיש לך סרטן", "source": "Cook quoting his mother, book p. 104, copy line 2291", "en_words": 9, "en": "Oh, is that all! I thought you had cancer."},
+    {"he": "לטעות זה מקובל, אבל להישאר בטעות זה לגמרי לא מקובל", "source": "Minervini, book p. 178, copy lines 3716-3717", "en_words": 10, "en": "Being wrong is acceptable, but staying wrong is totally unacceptable."},
+    {"he": "אל תבלבלו פעילות עם הישג", "source": "Lescarbeau, book p. 204, copy line 4278", "en_words": 5, "en": "Don't confuse activity with accomplishment."},
+    {"he": "אל תקבלו שום דבר, הטילו ספק בכל דבר", "source": "Schwager on Bender, book p. 236, copy line 4926", "en_words": 5, "en": "Don't accept anything; question everything."},
+    {"he": "אם אתם חושבים שאתם טועים, או שהשוק נע נגדכם ואינכם יודעים למה, הורידו חצי", "source": "Cohen, book p. 281, copy lines 5796-5797", "en_words": 21, "en": "If you think you're wrong, or if the market is moving against you and you don't know why, take in half."},
+    {"he": "אין דרך אחת ויחידה להצליח בשווקים", "source": "Wizard Lessons item 1, book p. 298, copy line 6178", "en_words": 11, "en": "There is no single true path for succeeding in the markets."}
+  ],
+  "proportions": {
+    "method": "Book pages per section (from contents and running heads) vs paragraphs/approximate words in the summary.",
+    "rows": [
+      {"section": "Opening + prologue", "book_pages": 3, "paragraphs": 2, "words_approx": 230},
+      {"section": "Walton", "book_pages": 29, "paragraphs": 4, "words_approx": 460},
+      {"section": "Lauer (+ background)", "book_pages": 24, "paragraphs": 5, "words_approx": 470},
+      {"section": "Watson", "book_pages": 21, "paragraphs": 3, "words_approx": 335},
+      {"section": "Galante", "book_pages": 20, "paragraphs": 3, "words_approx": 320},
+      {"section": "Cook", "book_pages": 32, "paragraphs": 5, "words_approx": 510},
+      {"section": "Fletcher", "book_pages": 21, "paragraphs": 3, "words_approx": 320},
+      {"section": "Okumus", "book_pages": 21, "paragraphs": 4, "words_approx": 420},
+      {"section": "Minervini", "book_pages": 20, "paragraphs": 3, "words_approx": 315},
+      {"section": "Lescarbeau", "book_pages": 18, "paragraphs": 2, "words_approx": 215},
+      {"section": "Masters", "book_pages": 14, "paragraphs": 2, "words_approx": 190},
+      {"section": "Bender", "book_pages": 18, "paragraphs": 2, "words_approx": 230},
+      {"section": "Guazzoni", "book_pages": 15, "paragraphs": 2, "words_approx": 185},
+      {"section": "Shaw", "book_pages": 21, "paragraphs": 2, "words_approx": 220},
+      {"section": "Cohen", "book_pages": 13, "paragraphs": 2, "words_approx": 210},
+      {"section": "Kiev", "book_pages": 10, "paragraphs": 1, "words_approx": 135},
+      {"section": "Wizard Lessons", "book_pages": 29, "paragraphs": 4, "words_approx": 410},
+      {"section": "Appendix", "book_pages": 4, "paragraphs": 1, "words_approx": 70},
+      {"section": "Closing", "book_pages": 0, "paragraphs": 1, "words_approx": 85}
+    ],
+    "note": "Cook and Walton get the most space, as in the book. Masters, Guazzoni and Cohen are slightly compressed relative to their page counts; Lescarbeau and Bender roughly proportional."
+  },
+  "background_sources": [
+    {
+      "claim": "After the book, the SEC brought a civil case against Lauer; the fraud judgment was affirmed on appeal in 2012; he was acquitted in a separate criminal case in 2011.",
+      "where": "paragraph 11, marked aloud as 'מידע מחוץ לספר, כרקע בלבד'",
+      "urls": [
+        "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-22355",
+        "https://law.justia.com/cases/federal/appellate-courts/ca11/09-15138/09-15138-2012-04-19.html",
+        "https://www.lexology.com/library/detail.aspx?g=60a98e9d-dd1a-4fee-9f39-6b2d9b509639"
+      ],
+      "verification": "Carried over from the previous summary's source list. NOT re-fetched in this round, because the orchestrator restricted WebFetch to the URL given in rw-common.md. The wording was kept to what the previous summary stated (civil fraud judgment affirmed 2012; criminal acquittal 2011) and no new detail was added. The verifier should fetch these before approval (see question q3)."
+    },
+    {
+      "claim": "Warren Buffett died on December 1, 2026, at 96 (Berkshire Hathaway announcement).",
+      "where": "sources section only; the body mentions Buffett once, in past tense, as the source of Okumus's margin-of-safety idea",
+      "urls": ["https://abc7.com/story/warren-buffett-legendary-investor-philanthropist-dies-age-96/20108246/"],
+      "verification": "Fetched 2026-12-19: 'Warren Buffett died on Tuesday, Berkshire Hathaway confirmed', published December 1, 2026, age 96."
+    }
+  ],
+  "advice_risk_handling": [
+    "Every rule, method and recommendation is attributed to the trader or to Schwager ('לדבריו', 'לפי שוואגר', 'לדעתו').",
+    "No second-person address to the listener on investing; second person appears only inside the marked quotes (Cohen to his traders, Lescarbeau to novices, Schwager's 'question everything').",
+    "Performance numbers are introduced with 'לפי הספר' / 'לפי הנתונים בספר', and the closing says they are as reported to Schwager at the time and were not checked.",
+    "Okumus's put-selling technique is paired with Schwager's own caveat from the book (obligation to buy above market if the stock collapses).",
+    "Galante's companies and people are not named, because the book says all names in that chapter are pseudonyms.",
+    "Lauer's later legal history is given as two marked background sentences, with the civil judgment and the criminal acquittal kept distinct.",
+    "Opening and closing state that the summary describes the book and is not investment advice.",
+    "Open risk items for Asaf (not added, because of the two-sentence limit and no verified source): later history of Fletcher's funds and of S.A.C./Cohen (question q2)."
+  ],
+  "conflicts_with_previous_summary": [
+    {
+      "previous": "בריאיון מקצועי שנערך סמוך לפרסום, שוואגר ציין שהגיש את כתב היד כאשר השוק עדיין היה קרוב לשיאיו.",
+      "book": "Wizard Lessons item 25: 'By the time this manuscript was submitted, many of the Internet stocks had already witnessed enormous percentage declines' (copy lines 6408-6410).",
+      "resolution": "Rewritten from the book: by the time he submitted the manuscript, many internet stocks had already fallen sharply. The external interview claim was dropped."
+    },
+    {
+      "previous": "Sources paragraph: 'הכריכה היא דימוי המו\"ל למהדורת Wiley משנת 2001' and a Wiley-VCH '2001 edition' source.",
+      "book": "The first edition is HarperBusiness (HarperCollins), 2001, ISBN 0-06-662058-9 (copy lines 13-14, 26, 38, 47).",
+      "resolution": "Sources now cite the HarperBusiness first edition. The Wiley claim and link were removed; cover question raised as q4."
+    },
+    {
+      "previous": "קלאודיו גואזוני מציג הזדמנויות הקשורות למניות עם מגבלות מכירה ולעסקאות שאינן פתוחות באותו אופן לכל משקיע.",
+      "book": "Restricted stock was his early strategy, no longer used after the SEC shortened the lockup; 'Eighty percent of the business we do is acquisition finance' for consolidators, with guaranteed preferred returns (copy lines 5009, 5034-5047, 5219-5223).",
+      "resolution": "Summary leads with acquisition finance and presents restricted stock as how he started."
+    },
+    {
+      "previous": "בריאיון מופיע גם ספק כלפי מסחר מדומה כתחליף מלא לחוויה הרגשית של כסף אמיתי.",
+      "book": "Minervini: 'I think paper trading is the worst thing you can do' (copy line 3667).",
+      "resolution": "Stated as his outright opposition, with his boxing analogy."
+    },
+    {
+      "previous": "Lauer spelled three ways in the body: 'לאוור', 'לָאוּאֶר', 'לאואר'.",
+      "book": "One person, Michael Lauer.",
+      "resolution": "Unified as 'לאואר' (also the form in the blurb); glossary candidate."
+    },
+    {
+      "previous": "The previous summary was based on reviews and summaries and stated 'ספר המקור לא נקרא במלואו'; it relied on Publishers Weekly, TradingMarkets interview, Elearnmarkets, SenhorMercado, FindBook and a blog review.",
+      "book": "Full copy read.",
+      "resolution": "Rewritten from the copy; all review/summary-site sources removed. Commercial summary and blog sources would not be allowed under the current rules in any case."
+    },
+    {
+      "previous": "Order of chapters: Guazzoni paragraph placed after Bender, followed by 'שני הפרקים האלה' grouping it with Fletcher, and Fletcher discussed before Okumus but the grouping paragraph after Guazzoni.",
+      "book": "Order: Walton, Lauer, Watson, Galante, Cook, Fletcher, Okumus, Minervini, Lescarbeau, Masters, Bender, Guazzoni, Shaw, Cohen, Kiev, Wizard Lessons, Appendix (contents, copy lines 56-114).",
+      "resolution": "Summary follows the book's order; the Fletcher-Guazzoni link is given as Schwager draws it in the Guazzoni chapter (copy lines 5261-5268)."
+    }
+  ],
+  "confirmed_from_previous_summary": [
+    "Third book in the interview series; first published 2001 ('this book and its two predecessors', lines 6187, 6253).",
+    "Fourteen traders plus psychiatrist Ari Kiev, a Wizard Lessons chapter with sixty-five items, and an options appendix (contents and lines 6660-6661, 6733).",
+    "Walton returned investors' money and left trading at a career peak (lines 217-228); he was rescued by luck after a reckless trade (lines 487-501); he works alone because others' opinions destabilize him (lines 643-646).",
+    "Lauer: value, low expectations and a catalyst; short side also needs a catalyst; great company can be a bad investment (lines 1198-1253).",
+    "Watson: phone-based research; chapter title 'Dialing for Dollars'; replacing good holdings with better ones (pig at the trough) (lines 1367-1465, 1660-1671).",
+    "Galante: short-only; red flags including CFO turnover and auditor changes (lines 1989-1991, 2080-2090).",
+    "Cook: catastrophic option loss and his mother's reaction (lines 2263-2298); many small wins vs larger single losses (lines 2387-2392).",
+    "Fletcher: differing financing and tax conditions create win-win trades (lines 2836-2846).",
+    "Okumus: patience, insider buying, selling puts (lines 3284-3369).",
+    "Minervini: buys strength, high P/E not disqualifying, long self-education (lines 3593-3640, 3689-3698).",
+    "Lescarbeau: systematic mutual-fund trading with undisclosed signals; continuous research (lines 3937-3961, 4135-4161).",
+    "Masters: catalysts with time windows; competitive swimming background (lines 4368-4386, 4455-4507).",
+    "Bender: probability distributions vs Black-Scholes assumptions (lines 4684-4756).",
+    "Shaw: quantitative, combined weak signals, data-mining caution (lines 5562-5577, 5682-5704).",
+    "Cohen: team-based trading room, contrast with Walton, gut feel from experience (lines 5684-5745, 5893-5899, 5921-5929).",
+    "Kiev: performance psychiatrist working with traders, goal setting (lines 5960-6161)."
+  ],
+  "book_internal_notes": [
+    "Lauer interview was conducted May 4, 1999; the performance statistics in its introduction were updated through March 2000 (lines 855-858).",
+    "Galante chapter: 'pseudonyms have been used for all individuals and companies mentioned in this interview' (lines 1725-1726). Some company names in the chapter look real, but the summary names none.",
+    "Okumus: he says Amazon cost 17% of equity and Schwab 12% (line 3193-3194), while Schwager says December 1998 was a 16% losing month (line 3227). The summary avoids a specific figure for December.",
+    "Cook's edge is given as 'approximately 85 percent' in Wizard Lessons (line 6231) and as about seven of eight trades in the interview (lines 2390-2391); the summary uses the interview figure.",
+    "Cohen: about 55% winners in Lessons (line 6494) vs 'best trader 63%' in the interview (line 5773); summary uses the interview statement about his best trader.",
+    "Shaw chapter: the description of the method is explicitly Schwager's guesswork (lines 5289-5292, 5351-5352); the summary says so.",
+    "Bender says Black and Scholes 'won the Nobel Prize'; not repeated in the summary.",
+    "Ed Thorp is spelled 'Thorpe' in the book (line 5539); not used in the summary.",
+    "OCR numbering errors in Wizard Lessons headings ('51.' for 31, '15.' for 13)."
+  ],
+  "glossary_candidates": [
+    {"en": "Stuart Walton", "he": "סטיוארט וולטון", "note": "surname follows approved 'וולטון'"},
+    {"en": "Michael Lauer", "he": "לאואר", "variants": ["לאוור", "לָאוּאֶר"], "note": "previous summary used three forms; blurb already 'לאואר'"},
+    {"en": "Steve Watson", "he": "סטיב ווטסון"},
+    {"en": "Dana Galante", "he": "דנה גלנטה"},
+    {"en": "Mark D. Cook", "he": "מארק קוק"},
+    {"en": "Alphonse \"Buddy\" Fletcher Jr.", "he": "אלפונס פלטשר", "note": "first mention 'אלפונס פלטשר, שמכונה באדי'"},
+    {"en": "Ahmet Okumus", "he": "אחמט אוקומוש", "variants": ["אהמט"], "note": "Turkish Okumuş; previous summary had 'אהמט'"},
+    {"en": "Mark Minervini", "he": "מינרוויני"},
+    {"en": "Steve Lescarbeau", "he": "לסקרבו"},
+    {"en": "Michael Masters", "he": "מייקל מאסטרס", "note": "surname as in approved-style 'סת' מאסטרס'"},
+    {"en": "John Bender", "he": "ג'ון בנדר"},
+    {"en": "Claudio Guazzoni", "he": "גואצוני", "variants": ["גואזוני"], "note": "Italian zz = ts; previous summary had 'גואזוני'"},
+    {"en": "David Shaw", "he": "דייוויד שו"},
+    {"en": "Steve Cohen", "he": "סטיב כהן"},
+    {"en": "Ari Kiev", "he": "ארי קייב"},
+    {"en": "Black-Scholes", "he": "בלק ושולס"},
+    {"en": "Cities Service", "he": "סיטיז סרוויס"},
+    {"en": "Tektronix", "he": "טקטרוניקס"},
+    {"en": "Kidder Peabody", "he": "קידר פיבודי"},
+    {"en": "Bear Stearns", "he": "בר סטרנס"},
+    {"en": "Martha's Vineyard", "he": "מרתה'ס ויניארד"}
+  ],
+  "word_count_estimate": 5500
+}

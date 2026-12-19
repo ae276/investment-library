@@ -1,0 +1,57 @@
+{
+  "book": "how-to-make-money-in-stocks-william-oneil",
+  "reviewer": "facts",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כמאתיים וחמישים טענות בכל ארבעים ושש הפסקאות ובפרק המקורות, מול עותק המהדורה הרביעית (grep וקריאה של כל טווחי השורות שב-rewrite-map). כמאתיים ארבעים ושש אומתו מילה במילה או כמעט, כולל כל השנים, הספים, הדוגמאות, שמונת הציטוטים המסומנים, פרטי המחבר ודף הזכויות. ארבע טענות לא מדויקות, כולן minor: שלוש מהן ניסוח שמרחיב או מטשטש את הספר (פסקאות 16, 35, 36), ואחת עובדה היסטורית מחוץ לספר שמוצגת בקול הסיכום (נורתרן פסיפיק כמסילה הבין יבשתית הראשונה, פסקה 15). אין טענות שלא ניתנות לאימות, ואין ממצא critical או major. נוצלו שאילתת חיפוש אחת ושתי קריאות דף. אין טענות שנשארו לא בדוקות. הערה מחוץ לממד: ספירת המילים המכנית (5,576) נמוכה מההערכה שב-decisions.json (6,200 עד 6,600).",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "מנורתרן פסיפיק, מסילת הרכבת הבין יבשתית הראשונה" },
+      "problem": "הסיכום קובע בקולו שנורתרן פסיפיק היא מסילת הרכבת הבין יבשתית הראשונה. בספר כתוב שהיא 'chartered as the first transcontinental railroad' (שורה 1315). בפועל המסלול הבין יבשתי הראשון הושלם ב-1869 על ידי יוניון פסיפיק וסנטרל פסיפיק, ונורתרן פסיפיק הושלמה רק ב-1883. זו עובדה היסטורית מחוץ לשיטה, ולא נשען עליה טיעון. אפשר להשמיט את המילה 'הראשונה' או לייחס אותה לספר.",
+      "evidence": {
+        "url": "https://en.wikipedia.org/wiki/Northern_Pacific_Railway",
+        "excerpt": "The Union Pacific and Central Pacific lines had completed the first trans-continental route 12 years earlier in 1869."
+      },
+      "evidence_book": { "url": "book-copy", "line": 1315, "excerpt": "Northern Pacific was chartered as the first transcontinental railroad." },
+      "proposal": { "old": "מנורתרן פסיפיק, מסילת הרכבת הבין יבשתית הראשונה", "new": "מנורתרן פסיפיק, מסילת רכבת בין יבשתית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "וגם מוסדיים רבים קונים בתחתיות" },
+      "problem": "הספר אומר שחלק מהמוסדיים שאוניל עבד איתם הם 'קוני תחתיות', לא שמוסדיים רבים קונים בתחתיות. הניסוח מרחיב את הטענה.",
+      "evidence": { "url": "book-copy", "line": 1377, "excerpt": "I have found that a number of them are also “bottom buyers.”" },
+      "proposal": { "old": "וגם מוסדיים רבים קונים בתחתיות", "new": "וגם לא מעט מוסדיים קונים בתחתיות" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "מניות שעולות עשרים אחוז בפחות משמונה שבועות הן לעיתים החזקות מכולן" },
+      "problem": "הסיכום מחבר שני כללים לאחד. בספר, מניה שעלתה עשרים אחוז בפחות משמונה שבועות מוחזקת שמונה שבועות. רק על מניות שעלו כך בשבוע עד ארבעה שבועות נאמר שהן לעיתים החזקות מכולן. גם בפסקה 32 החריג מנוסח כעלייה בשבוע עד שלושה שבועות.",
+      "evidence": { "url": "book-copy", "line": 2751, "excerpt": "stocks that advance dramatically by 20% or more in only one to four weeks are the most powerful stocks of all" },
+      "proposal": {
+        "old": "מניות שעולות עשרים אחוז בפחות משמונה שבועות הן לעיתים החזקות מכולן, ולכן הוא מחזיק אותן לפחות שמונה שבועות.",
+        "new": "מניה שעלתה עשרים אחוז בפחות משמונה שבועות הוא מחזיק לפחות שמונה שבועות, ומניות שעולות כך בשבוע עד ארבעה שבועות הן לדבריו לעיתים החזקות מכולן."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "והמפסידות בדרך כלל שבועות ספורים" },
+      "problem": "בספר משך ההחזקה הרגיל של מפסידות הוא בין כמה שבועות לשלושה חודשים, לא שבועות ספורים בלבד.",
+      "evidence": { "url": "book-copy", "line": 2797, "excerpt": "Most of your losers will be held for much shorter periods, normally between a few weeks and three months." },
+      "proposal": { "old": "והמפסידות בדרך כלל שבועות ספורים", "new": "והמפסידות בדרך כלל בין כמה שבועות לשלושה חודשים" },
+      "confidence": 0.85
+    }
+  ]
+}
