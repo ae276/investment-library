@@ -1,0 +1,70 @@
+{
+  "book": "the-snowball",
+  "reviewer": "facts",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כמאתיים ועשרים טענות בטקסט המוקרא (שנים, סכומים, מחירי מניה, שמות ותפקידים, אירועים ושמונת הציטוטים) מול עותק הספר (Bantam, ספטמבר 2008), לפי rewrite-map.json. מאתיים וארבע עשרה אומתו, וכל שמונת הציטוטים נמצאו בספר ומיוחסים לדובר הנכון. ארבע סותרות מקור: שלוש סותרות את הספר (הקהל שאליו נאמר המשפט על המוניטין בסלומון, מועד הנפילה של קיי גרהם, ניסוח ההסדר בפרשת סלומון), ואחת נלקחה מהספר אך סותרת את מכתב ברקשייר עצמו (באיזה מכתב שנתי הופיע הכינוי כלי נשק פיננסיים להשמדה המונית). שתיים אינן ניתנות לאימות בספר (הסיפור האהוב על שרודר, המשבר הגדול בחייו). אין ממצא critical. נעשה שימוש בחיפוש אחד ובשליפה אחת באינטרנט, רק לבדיקת מכתב בעלי המניות של שנת 2002. אף ממצא אינו חופף לשאלות q1 עד q3 שב-decisions.json.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 36, "quote": "במכתב לשנת אלפיים ושתיים כינה אותם באפט פצצות זמן, ובמכתב של השנה הבאה כלי נשק פיננסיים להשמדה המונית" },
+      "problem": "שני מקורות אמינים סותרים זה את זה. הספר (שורות 24324–24328) מייחס את 'time bombs' למכתב 2002 ואת 'financial weapons of mass destruction' ל-'his 2003 letter'. אבל המכתב לבעלי המניות על שנת 2002, מ-21 בפברואר 2003, מכיל את שני הביטויים. הסיכום מחדד את זה ל'מכתב לשנת 2002' ול'מכתב של השנה הבאה', וכך מציג במפורש רצף שלא קרה. לא מכריע בין המקורות. מציע ניסוח שנכון לפי שניהם.",
+      "evidence": { "url": "https://fraser.stlouisfed.org/files/docs/historical/fct/fcic/fcic_docs_berkshire_2002_20100602.pdf", "excerpt": "derivatives are financial weapons of mass destruction, carrying dangers that, while now latent, are potentially lethal." },
+      "proposal": { "old": "במכתב לשנת אלפיים ושתיים כינה אותם באפט פצצות זמן, ובמכתב של השנה הבאה כלי נשק פיננסיים להשמדה המונית", "new": "במכתביו לבעלי המניות באותן שנים כינה אותם באפט פצצות זמן, וכלי נשק פיננסיים להשמדה המונית" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 30, "quote": "משם המשפט המפורסם שאמר לעובדי הבנק, בלשונו" },
+      "problem": "לפי הספר, באפט אמר את המשפט על כסף ומוניטין בעדותו בקונגרס, כשהסביר שלסלומון יהיו מעכשיו סדרי עדיפויות אחרים. הספר לא אומר שהמשפט נאמר לעובדי הבנק. הציטוט עצמו והדובר נכונים. שגוי רק הקהל.",
+      "evidence": { "url": "book-copy", "excerpt": "line 19963-19965: Salomon, he said, was going to have different priorities from now on. “Lose money for the firm, and I will be understanding." },
+      "proposal": { "old": "משם המשפט המפורסם שאמר לעובדי הבנק", "new": "משם המשפט המפורסם שאמר בעדותו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "מיד אחרי הכנס בסאן ואלי, מתה קיי גרהם לאחר נפילה" },
+      "problem": "לפי הספר, קיי גרהם נפלה במהלך הכנס בסאן ואלי בשנת 2001, באותו יום שבו נאם באפט, מול הכניסה לבית שבו התארחה, ולא אחריו. היא מתה כמה ימים לאחר מכן בבית חולים בבויסי.",
+      "evidence": { "url": "book-copy", "excerpt": "line 23290-23292: She looked and saw that Kay’s golf cart had already arrived, but it was empty… saw Kay lying at the top of the steps" },
+      "proposal": { "old": "ביולי אלפיים ואחת, מיד אחרי הכנס בסאן ואלי, מתה קיי גרהם לאחר נפילה.", "new": "ביולי אלפיים ואחת, במהלך הכנס בסאן ואלי, נפלה קיי גרהם, וכעבור כמה ימים מתה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "ההסדר עם רשות ניירות הערך כלל את הקנס השני בגודלו בהיסטוריה" },
+      "problem": "לפי הספר, ההסדר היה עם הפרקליטות ועם רשות ניירות הערך, וקרן הפיצויים של מאה מיליון דולר היא חלק מהסכום שהיה בסך הכול הקנס השני בגודלו, לא תוספת לו. הנוסח הנוכחי מציג את הקרן כרכיב נפרד.",
+      "evidence": { "url": "book-copy", "excerpt": "line 20291-20293: including the $100 million restitution fund, it was in total the second largest fine in history." },
+      "proposal": { "old": "ההסדר עם רשות ניירות הערך כלל את הקנס השני בגודלו בהיסטוריה, וקרן פיצויים של מאה מיליון דולר.", "new": "ההסדר עם הפרקליטות ועם רשות ניירות הערך, כולל קרן פיצויים של מאה מיליון דולר, היה בסך הכול הקנס השני בגודלו בהיסטוריה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "הסיפור האהוב במיוחד על שרודר בחלק הזה" },
+      "problem": "לא ניתן לאמת. בפרק על רוז בלומקין (שורות 16207–16303) ובשאר הספר שרודר לא כותבת שזה הסיפור האהוב עליה. זו טענה על המחברת שאין לה מקור. כל העובדות שבהמשך הפסקה אומתו.",
+      "evidence": { "url": "book-copy", "excerpt": "line 16265-16266: The German company had offered well over $90 million, but to Mrs. B, who had traveled 9,000 miles across Asia" },
+      "proposal": { "old": "הסיפור האהוב במיוחד על שרודר בחלק הזה הוא", "new": "אחד הסיפורים הבולטים בחלק הזה הוא" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "ומתארת אותה כמשבר הגדול בחייו של באפט" },
+      "problem": "לא ניתן לאמת. לא מצאתי בספר שרודר מכנה את השנה הזאת המשבר הגדול בחייו של באפט. בשורות 26697–26702 היא מתארת כחודשיים של דיכאון וחזרה הדרגתית לחיים, וזה כבר מופיע בפסקה. מציע להשמיט את התיאור.",
+      "evidence": { "url": "book-copy", "excerpt": "line 26700-26701: For about two months, he seemed deeply depressed. And then, as most people do, he gradually returned to living his life." },
+      "proposal": { "old": "שרודר מקדישה לשנה הזאת כמה פרקים, ומתארת אותה כמשבר הגדול בחייו של באפט.", "new": "שרודר מקדישה לשנה הזאת כמה פרקים." },
+      "confidence": 0.65
+    }
+  ]
+}

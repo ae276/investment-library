@@ -1,0 +1,23 @@
+{
+  "book": "market-wizards-jack-schwager",
+  "round": 1,
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 5, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_match_decisions": "כל ההחלפות ב-decisions.json הוחלו ברצף על before.md, והתוצאה זהה בדיוק לקובץ הנוכחי: אין שינוי בלי הכרעה, ואין הכרעת accept/modify שלא הוחלה. כל old הופיע פעם אחת בדיוק. שלוש השורות הריקות (51 ל-54 פסקאות) הן חלק מההכרעה הראשונה.",
+    "facts_vs_copy": "כל תיקון עובדתי נבדק מול העותק (book-copy): כותנה 'peak around 32-33 cents' (שורה 209); מרקוס שכר את ג'ון 'to be my commodity trading advisor at $30 a week' (441); הלוואה מהאם (548) ומהמשפחה (2153); קובנר 'moved off of limit-down by a little bit' (1497); עצה של דניס 'useful piece of advice offered by Dennis' (2857); 'second-guessing the signals' (3805); הוכחה סטטיסטית בדברי שוואגר (4259-4261); ג'נטק 'But I stayed short because' (4725); 'two basic rules' (4608); מתכת הכסף (4328); ההסתייגות בעיקרון השביעי (7646-7647); ממורקס 'went to about 96 and then went straight down to 2' (7014); תמליל של 200 עמודים (7679-7680); שוואגר 'I keep trying to separate these things out' (6515); התאריכים ב-1988 (1326, 4730, 5790, 7028, 2774, 3673, 4265).",
+    "weinstein": "שני התיקונים נכונים מול העותק. סיפור החבר (7880-7881): 'he had done the exact opposite trade in another account, and that the trade was mine. So I didn't really lose any money' תואם את הנוסח החדש. האמונה (8131-8136): 'I have long believed that very short-term market fluctuations (i.e., intraday price movements) were largely random. Weinstein has shaken this belief' תואם. ההודאה שלא אימת בדוחות חשבון נוגעת לוויינשטיין בלבד (7976-7977), כמו בנוסח החדש. הערת סגנון בלבד: ב'ערער ויינשטיין, כך הוא מודה' ה'הוא' קרוב לוויינשטיין, אבל 'אמונתו שלו' והלוגיקה של המשפט מכריעים שזה שוואגר.",
+    "attributions_after_lidvarav": "נבדקו כל 12 ההחלפות. בשש ההסרות הדובר ברור מן המשפט עצמו (שוואגר בפרולוג ובסיפורו, מרקוס על עצמו, אוניל ודרייפוס 5310-5312, ריאן על המכפיל 6023, סוחר הרצפה של תארפ 9741). בשש ההחלפות הדובר נשאר אותו דובר (קובנר, סייקוטה, שוורץ 6386, רוג'רס, בולדווין). שום עצה או מספר לא איבדו ייחוס.",
+    "front_matter": "לא השתנה.",
+    "lint": "node scripts/qa-lint.mjs --json מחזיר []. שני ממצאי ה-lint הקודמים (כלל 13) נסגרו, ואין ממצא חדש."
+  },
+  "open_items": [
+    "q1 (blurb): ה-blurb עדיין מתאר 'סקירה ביקורתית' ופרשנות של סוקר, ולא את הספר. מוריד את fidelity ל-4 עד הכרעת אסף.",
+    "q2 (מהדורה): העותק הוא הטקסט של 1989 (HarperBusiness, הקדמה ממאי 1989), ו-copies.json מסמן 2012. לא נוגע בגוף הסיכום; שנת 1989 באתר נכונה.",
+    "q3 (מילון) ו-audio-06: כתיב 'סליבה' פתוח (minor), ולכן audio ו-language נשארים 4. לעדכן ב-q3 את David Ryan ל'ריאן' (לא 'ראיין' כמו ברשימת language)."
+  ],
+  "summary": "כל השינויים תואמים בדיוק את decisions.json, וכל תיקון עובדתי, כולל שני התיקונים בפרק של ויינשטיין, מאומת בעותק. ה-front matter לא השתנה, ה-lint נקי, והייחוסים נשמרו אחרי צמצום 'לדבריו'. נשארו פתוחות רק השאלות לאסף (q1 blurb, q2 מהדורה, q3 מילון וסליבה). ממוצע משוקלל 4.6."
+}

@@ -1,0 +1,25 @@
+{
+  "book": "the-little-book-that-still-beats-the-market",
+  "round": 1,
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 5, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "fail" },
+  "new_problems": [],
+  "checks": {
+    "changes_match_decisions": "22 שורות שונו בגוף (פסקאות 1, 2, 6, 11, 12, 13, 14, 20, 22, 25, 28, 30, 33, 37, 38, 40, 42, 46, 47, 49, 50, 51). כל שינוי ברמת המילה תואם הכרעת accept/modify ב-decisions.json, וכל הכרעות accept/modify הוחלו. אין שינוי בלי הכרעה. הכרעות reject ו-escalate לא נגעו בקובץ.",
+    "factual_changes_vs_copy": "אומתו ב-grep מול העותק: would have returned (שורות 1790-1793); 12.4% ו-2002 (4.0)/(24.2) (שורות 1925, 1929); Of course, it's possible ו-No! לשאלה הכללית (1131-1151); at least 1 percent plus 20 percent (3640-3642); doesn't appear to have had (4538-4539); Twain aptly referred to golf (4804-4805), עכשיו מיוחס לגרינבלט; Rob Goldstein (124-125); הציטוט על מפעל הדינמיט (3177-3182), נוסחו לא השתנה; ninth-graders (3973); Company A/B (4422-4456); פתח הנספח על ההילוך המקרי והמעבר לקרנות מדד (4479-4492). התוספת של coverage-01 נשענת על העותק בלבד, שכבר בפרק המקורות.",
+    "meaning_preserved": "תיקוני הלשון וההקראה (language-01 עד 20, audio-05, 07, 08) לא שינו טענה. 'ההזדמנויות' במקום 'המציאות' עקבי בשלושת המקומות ושומר על המשמעות.",
+    "front_matter": "ללא שינוי (שורות 1-18 זהות לחלוטין). פרק המקורות ללא שינוי.",
+    "lint": "qa-lint --json מחזיר []. ממצא ה-lint היחיד מהבסיס (גולדסטין) נסגר, ואין ממצא חדש. הפסקה הארוכה ביותר שהשתנתה (47) היא 166 מילים, המשפט הארוך ביותר 30 מילים."
+  },
+  "open_items": [
+    "risk-01 (critical, blurb בציווי בגוף שני) הועבר לאסף ב-q4: השער risk נכשל עד שאסף יענה. הגוף עצמו נקי מייעוץ, מפנייה בגוף שני ומהבטחת תשואה.",
+    "fidelity-05 (minor, 'עם כל הביקורת הכנה עליה' ו'הנוסחה הקסומה' ב-blurb) ב-q4: מוריד את fidelity ל-4.",
+    "coverage-02 (minor, פרופורציה של תיבת החינוך, פסקאות 40-41) ב-q5: מוריד את coverage ל-4.",
+    "language-06, 10, 14 (minor) נדחו: language נשאר 4.",
+    "audio-03, audio-04 (minor, גותהאם, האוגן) נדחו ועוברים למועמדי המילון: audio נשאר 4.",
+    "q1 (provenance: unverified) ו-q2/q3 (שם, שנה ו-subtitle של המהדורה) פתוחות. הפער במהדורה מוצהר בפתיחה ובפסקה 50, וממצא fidelity-06 עליו הוא style, ולכן לא הוריד את accuracy."
+  ],
+  "summary": "כל שינויי העורך תואמים הכרעות, השינויים העובדתיים אומתו מול העותק, ה-front matter לא השתנה וה-lint נקי, ולכן pass. השער risk נכשל רק בגלל ה-blurb שבשאלה q4, והסטטוס יהיה needs-decision עד שאסף יענה על q4 (וגם על q1, q2, q3 ו-q5)."
+}

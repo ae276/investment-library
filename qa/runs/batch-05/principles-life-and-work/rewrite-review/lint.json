@@ -1,0 +1,15 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 49,
+      "quote": "בנספח מתוארים הכלים: המאמן, שמקשר מצבים לעקרונות; אספן הנקוד…"
+    },
+    "problem": "משפט של 41 מילים",
+    "confidence": 1
+  }
+]

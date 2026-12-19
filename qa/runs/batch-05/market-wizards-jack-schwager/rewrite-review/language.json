@@ -1,0 +1,323 @@
+{
+  "book": "market-wizards-jack-schwager",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "gates": {},
+  "summary": "עברית זורמת, טבעית להקראה ועקבית בתעתיק (שוואגר בכל המקומות, ושאר השמות באותה צורה לאורך הסיכום). נמצאו שלושה משפטים מעורפלים שעלולים להטעות מאזין: ההנהלה של סייקוטה שנוחשה את האותות במקום להתערב בהם, מחיר המניה אצל רוג'רס ('אחרי כמעט מאה'), והכסף (המתכת) אצל הייט שנקרא כמו כסף רגיל. נוסף על כך: אי עקביות בין 'אגרות' ל'איגרות', ומספר משפטים שהנושא שלהם לא ברור. בנוסף, בשלושה מקומות חסרה שורה ריקה בין פסקאות, כך שיש 51 פסקאות בפועל ולא 54 כפי שנכתב ב-decisions.json. ספירת המילים המכנית (6,086) נמוכה מההערכה שם (6,600 עד 7,000), אך בטווח התקין. בדיקת התעתיק מול המילון: אין התנגשות עם רשומות approved. הערה: 'תארפ' (Van Tharp) שונה מ'תורפ' (Thorp) שבמילון, ואין בעיה.",
+  "glossary_candidates": [
+    { "en": "Michael Marcus", "he": "מרקוס", "variants": ["מארקוס"] },
+    { "en": "Bruce Kovner", "he": "קובנר", "variants": ["קוב נר"] },
+    { "en": "Richard Dennis", "he": "דניס", "variants": ["דנס"] },
+    { "en": "Paul Tudor Jones", "he": "ג'ונס", "variants": ["ג'ונז"] },
+    { "en": "Gary Bielfeldt", "he": "בילפלדט", "variants": ["בילפלד"] },
+    { "en": "Ed Seykota", "he": "סייקוטה", "variants": ["סיקוטה", "סֵי קוֹטָה"] },
+    { "en": "Larry Hite", "he": "הייט", "variants": ["היית"] },
+    { "en": "Michael Steinhardt", "he": "שטיינהרדט", "variants": ["שטנהרדט", "שטיינהארט"] },
+    { "en": "William O'Neil", "he": "אוניל", "variants": ["אוניל", "או'ניל"] },
+    { "en": "David Ryan", "he": "ראיין", "variants": ["ריאן"] },
+    { "en": "Marty Schwartz", "he": "שוורץ", "variants": ["שווארץ"] },
+    { "en": "Jim Rogers", "he": "רוג'רס", "variants": ["רוג'ר"] },
+    { "en": "Mark Weinstein", "he": "ויינשטיין", "variants": ["וינשטיין"] },
+    { "en": "Brian Gelber", "he": "גלבר", "variants": ["גלברג"] },
+    { "en": "Tom Baldwin", "he": "בולדווין", "variants": ["בולדוין"] },
+    { "en": "Tony Saliba", "he": "סליבה", "variants": ["סאליבה"] },
+    { "en": "Van Tharp", "he": "ואן תארפ", "variants": ["ואן טארפ", "ואן תרפ"] },
+    { "en": "Elie Tully", "he": "טאליס", "variants": ["טולי"] },
+    { "en": "Commodities Corporation", "he": "קומודיטיז קורפוריישן", "variants": ["קומודיטי קורפוריישן"] },
+    { "en": "CAN SLIM", "he": "קאנסלים", "variants": ["קן סלים"] },
+    { "en": "Genentech", "he": "ג'נטק", "variants": ["ג'ננטק"] },
+    { "en": "Teledyne", "he": "טלדיין", "variants": ["טלדין"] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 20, "quote": "ההנהלה ניחשה את האותות" },
+      "problem": "בספר: management second-guessing the signals, כלומר ההנהלה פקפקה באותות והתערבה בהם. 'ניחשה את האותות' פירושו אחר, וגם 'דחתה אות קנייה' שאחריו מבוסס על ההתערבות. משנה משמעות.",
+      "evidence": { "url": "book-copy", "excerpt": "management couldn't keep from second-guessing the signals (שורה 3805)" },
+      "proposal": { "old": "ההנהלה ניחשה את האותות", "new": "ההנהלה התערבה באותות ופקפקה בהם" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 37, "quote": "ורק אחרי כמעט מאה צנחה לשתיים" },
+      "problem": "המשפט מעורפל: 'אחרי כמעט מאה' מה? בספר המניה עלתה לכ-96 ורק אז צנחה ל-2. מאזין עלול להבין שחלפו כמעט מאה ימים או חודשים.",
+      "evidence": { "url": "book-copy", "excerpt": "covering my shorts at 72. Memorex eventually went to about 96 and then went straight down to 2 (שורה 7014)" },
+      "proposal": { "old": "ורק אחרי כמעט מאה צנחה לשתיים", "new": "ורק אחרי שעלתה לכמעט מאה צנחה לשתיים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 23, "quote": "ואת הכסף בשנת אלף תשע מאות ושמונים" },
+      "problem": "'הכסף' בלי הסבר נשמע כמו כסף (מזומן). בספר הכוונה לכסף כמתכת: שיא של חמישים דולר בשנת 1980 וצניחה לחמישה. ברצף של צבעונים ומפולת 1929 המאזין יתקשה להבין.",
+      "evidence": { "url": "book-copy", "excerpt": "look at silver prices, which in 1980 reached a peak of $50 and subsequently fell to $5 (שורה 4328)" },
+      "proposal": { "old": "ואת הכסף בשנת", "new": "ואת מחיר הכסף, המתכת, שהגיע לשיא בשנת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "שוואגר מביא מספרו רשימה" },
+      "problem": "'מספרו' נקרא כספרו של שוואגר. הרשימה היא מספרו של אוניל (ובמקורות נאמר שהיא של אוניל).",
+      "evidence": { "url": "book-copy", "excerpt": "רשימת 18 הטעויות של אוניל, כפי שמצוין גם בפרק המקורות של הסיכום" },
+      "proposal": { "old": "שוואגר מביא מספרו רשימה", "new": "שוואגר מביא מספרו של אוניל רשימה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "ושכר אותו בשלושים דולר לשבוע" },
+      "problem": "מי שכר את מי? המשפט נקרא כאילו ג'ון שכר את מרקוס. בספר מרקוס שכר את ג'ון כיועץ מסחר.",
+      "evidence": { "url": "book-copy", "excerpt": "I hired John, who was a junior at my school, to be my commodity trading advisor at $30 a week (שורה 440)" },
+      "proposal": { "old": "ושכר אותו בשלושים דולר לשבוע", "new": "ומרקוס שכר אותו כיועץ מסחר בשלושים דולר לשבוע" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "ועוד עשרים אלף שלווה מאמו, שהמחלה תחזור" },
+      "problem": "ה'ש' בסוף מתחברת לאמא ולא להימור. המשפט צריך להיקרא: הימר על כך שהמחלה תחזור.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: ניסוח" },
+      "proposal": { "old": "ועוד עשרים אלף שלווה מאמו, שהמחלה תחזור", "new": "ועוד עשרים אלף דולר שלווה מאמו, על כך שהמחלה תחזור" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "כשהממשלה מכרה איגרות בתשואה" },
+      "problem": "אי עקביות: בסיכום כתוב בעיקר 'אגרות חוב', ובשני מקומות 'איגרות'. הצעה: צורה אחת, 'אגרות חוב'. כאן גם חסר 'חוב'.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: עקביות" },
+      "proposal": { "old": "מכרה איגרות בתשואה", "new": "מכרה אגרות חוב בתשואה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "קנה איגרות חוב ממשלתיות בהיקף" },
+      "problem": "אותה אי עקביות: 'איגרות חוב' מול 'אגרות חוב' ברוב הסיכום.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: עקביות" },
+      "proposal": { "old": "קנה איגרות חוב ממשלתיות", "new": "קנה אגרות חוב ממשלתיות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "העצות של מרקוס למתחילים" },
+      "problem": "חסרה שורה ריקה לפני הפסקה הזאת (היא רצה ישר אחרי פסקת הדיקט והפולים). הפסקאות מתמזגות באתר ובספירת הפסקאות של qa-lint. הסיכום מתחיל בפסקה חדשה כאן.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: מבנה הקובץ, שורות 35-36 בקובץ הסיכום" },
+      "proposal": { "old": "העצות של מרקוס למתחילים", "new": "[שורה ריקה לפני] העצות של מרקוס למתחילים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "שוואגר מסכם את גישת רוג'רס בשבעה עקרונות" },
+      "problem": "חסרה שורה ריקה לפני הפסקה הזאת, וגם לפני 'מארק ויינשטיין, מתווך'. שלוש פסקאות (רוג'רס, סיכום רוג'רס, ויינשטיין) מתמזגות לאחת. זה גם הסיבה ש-54 הפסקאות שנרשמו הן בפועל 51.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: מבנה הקובץ, שורות 92-94 בקובץ הסיכום" },
+      "proposal": { "old": "שוואגר מסכם את גישת רוג'רס בשבעה עקרונות", "new": "[שורה ריקה לפני] שוואגר מסכם את גישת רוג'רס בשבעה עקרונות. וכן להוסיף שורה ריקה לפני 'מארק ויינשטיין, מתווך'" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "שמרקוס ייחס לו את הצלחתו" },
+      "problem": "'הצלחתו' עלולה להיקרא כהצלחה של סייקוטה. הכוונה: מרקוס ייחס לסייקוטה את הצלחתו של עצמו.",
+      "evidence": { "url": "book-copy", "excerpt": "Ed provided an excellent role model (שורה 623) ובפתיחה של מרקוס" },
+      "proposal": { "old": "שמרקוס ייחס לו את הצלחתו", "new": "שאליו ייחס מרקוס את הצלחתו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "ואת שני הכללים שלו הוא מנסח כך" },
+      "problem": "לפני כן הופיעו ארבעה כללים של הייט, ו'שני הכללים שלו' נשמע כמו שניים מהם. בספר אלה שני כללי יסוד על ניצחון במסחר ובחיים.",
+      "evidence": { "url": "book-copy", "excerpt": "I have two basic rules about winning in trading as well as in life (שורה 4608)" },
+      "proposal": { "old": "ואת שני הכללים שלו הוא מנסח כך", "new": "ואת שני כללי היסוד שלו הוא מנסח כך" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "ולדבריו מרקוס לימד אותו" },
+      "problem": "'לדבריו' ממוקם לפני מרקוס ולכן נשמע כשייך לו. הכוונה לקובנר.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: ניסוח" },
+      "proposal": { "old": "ולדבריו מרקוס לימד אותו", "new": "ולדברי קובנר, מרקוס לימד אותו" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "ומכירה רק מכירה בו" },
+      "problem": "משחק מילים 'המכירה רק מכירה בו' קשה להבנה בהקראה, כי אותה מילה מופיעה פעמיים בשני תפקידים.",
+      "evidence": { "url": "book-copy", "excerpt": "If a stock drops 7 percent below my purchase price, I will automatically sell it (שורה 5457)" },
+      "proposal": { "old": "והמכירה רק מכירה בו", "new": "ומי שמוכר רק מודה בו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "הלקח שהוא מוציא מגלבר" },
+      "problem": "אחרי כמה משפטים על גלבר, 'הוא' נשמע כגלבר. הכוונה לשוואגר.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: ניסוח" },
+      "proposal": { "old": "הלקח שהוא מוציא מגלבר", "new": "הלקח ששוואגר מוציא מגלבר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "ומסיק שגם אם הזיכרון מגזים" },
+      "problem": "אחרי 'לי סטיבנס, שראה... וזכר...' הנושא של 'ומסיק' נשמע כסטיבנס. מי שמסיק הוא שוואגר.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: ניסוח" },
+      "proposal": { "old": "ומסיק שגם אם הזיכרון מגזים", "new": "ושוואגר מסיק שגם אם הזיכרון מגזים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "ששוורץ שונא, ומנסה להפריד" },
+      "problem": "הנושא של 'ומנסה להפריד' לא ברור (שוורץ או שוואגר). הרצף נשמע כמו שוורץ.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: ניסוח. יש לאמת מול הספר מי מנסה להפריד" },
+      "proposal": { "old": "ששוורץ שונא, ומנסה להפריד", "new": "ששוורץ שונא, ושוואגר מנסה להפריד" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "החבר יעץ לו עסקה" },
+      "problem": "'יעץ לו עסקה' אינו תקני. נדרש 'המליץ לו על עסקה'.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: דקדוק" },
+      "proposal": { "old": "החבר יעץ לו עסקה", "new": "החבר המליץ לו על עסקה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "הכלל שרוג'רס מחשיב מכולם" },
+      "problem": "ניסוח מגושם וחסר: 'מחשיב מכולם' חסר 'לחשוב'.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: ניסוח" },
+      "proposal": { "old": "הכלל שרוג'רס מחשיב מכולם", "new": "הכלל שרוג'רס מחשיב לחשוב מכולם" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ולסחור לפי האור של עצמו" },
+      "problem": "תרגום מילולי של follow your own light. בעברית זה לא טבעי, ובהקראה נשמע מוזר.",
+      "evidence": { "url": "book-copy", "excerpt": "You also have to follow your own light (שורה 1128)" },
+      "proposal": { "old": "ולסחור לפי האור של עצמו", "new": "ולסחור לפי הדרך של עצמו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "להקפיץ את פולי הסויה לשלושה ימים" },
+      "problem": "'להקפיץ לשלושה ימים' מגושם. 'במשך שלושה ימים' ברור יותר.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: ניסוח" },
+      "proposal": { "old": "להקפיץ את פולי הסויה לשלושה ימים", "new": "להקפיץ את פולי הסויה במשך שלושה ימים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "יש שהעריכו את הונו בהמשך בקרוב למאתיים מיליון" },
+      "problem": "'בהמשך בקרוב' מגושם וקשה להבנה בקריאה ראשונה.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: ניסוח" },
+      "proposal": { "old": "יש שהעריכו את הונו בהמשך בקרוב למאתיים מיליון", "new": "יש שהעריכו שהונו הגיע בהמשך לקרוב למאתיים מיליון" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "ראיון אחר שנתן תמליל של מאתיים עמודים" },
+      "problem": "'ראיון שנתן תמליל' אינו שגור. בספר: ראיון של חמש שעות שהניב תמליל של 200 עמודים.",
+      "evidence": { "url": "book-copy", "excerpt": "the interview lasted five hours and yielded a 200-page transcript (שורות 7679-7680)" },
+      "proposal": { "old": "ראיון אחר שנתן תמליל של מאתיים עמודים", "new": "ראיון אחר שהניב תמליל של מאתיים עמודים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "הסוחרים בכדור הארץ" },
+      "problem": "מילת היחס: על כדור הארץ.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: דקדוק" },
+      "proposal": { "old": "הסוחרים בכדור הארץ", "new": "הסוחרים על כדור הארץ" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "כמי שממדל הצלחה" },
+      "problem": "'ממדל' הוא סלנג של אנשי מקצוע, לא עברית כתובה מקובלת.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: משלב" },
+      "proposal": { "old": "כמי שממדל הצלחה", "new": "כמי שבונה מודלים של הצלחה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 15, "quote": "ועוד עצה שמשכה את שוואגר" },
+      "problem": "'משכה את שוואגר' אינו טבעי בהקשר הזה. 'עניינה' או 'הרשימה' מדויקים יותר.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: ניסוח" },
+      "proposal": { "old": "ועוד עצה שמשכה את שוואגר", "new": "ועוד עצה שהרשימה את שוואגר" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-27",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 42, "quote": "הפסד של חמישה יארד להפסד של שניים" },
+      "problem": "'יארד' היא יחידה לא מוכרת למאזין העברי. בספר yard הוא מונח של סוחר הרצפה בהקשר הזה, ולא ברור מה היחידה. אי אפשר לתקן בלי לשנות משמעות, ולכן רק הערת סגנון: אפשר להוסיף הסבר קצר.",
+      "evidence": { "url": "book-copy", "excerpt": "turn a five-yard loss into a two-yard loss (שורות 8847-8848)" },
+      "proposal": { "old": "הפסד של חמישה יארד להפסד של שניים", "new": "הפסד של חמישה יארד, כלשונו, להפסד של שניים" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-28",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 3, "quote": "בית מטבחיים חמש" },
+      "problem": "שם ספר זר בתרגום. אם יש תרגום עברי שיצא לאור, צריך להשתמש בשמו (נראה 'בית מטבחיים 5' או 'בית המטבחיים מספר חמש'). לא הצלחתי לאמת, אין לי כלי חיפוש בסבב הזה.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא ראיה: דורש בדיקה מול קטלוג ספרי תרגום" },
+      "proposal": { "old": "בית מטבחיים חמש", "new": "בית מטבחיים חמש (לבדוק שם התרגום העברי שיצא לאור)" },
+      "confidence": 0.3
+    },
+    {
+      "id": "language-29",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "יהפוך לסוחר על" },
+      "problem": "'סוחר על' הוא תרגום שאול (super trader), לא עברית טבעית. אפשר 'סוחר יוצא דופן'.",
+      "evidence": { "url": "book-copy", "excerpt": "ללא צורך בראיה: משלב" },
+      "proposal": { "old": "יהפוך לסוחר על", "new": "יהפוך לסוחר יוצא דופן" },
+      "confidence": 0.6
+    }
+  ]
+}

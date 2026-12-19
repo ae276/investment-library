@@ -1,0 +1,44 @@
+{
+  "book": "the-new-market-wizards-jack-schwager",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 3, "coverage": 5, "structure": 5, "language": 5, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "decisions_match_diff": "מבנה אחורי: החלת כל 25 ההחלפות שב-decisions.json על before.md נותנת קובץ זהה בדיוק לקובץ הנוכחי. אין שינוי בלי הכרעה, וכל הכרעות accept/modify הוחלו (כל old הופיע פעם אחת ב-before ואינו מופיע עוד, וכל new מופיע פעם אחת).",
+    "front_matter": "ללא שינוי (שורות 1-17 זהות ל-before.md, כולל blurb ו-year: 1992).",
+    "lint": "node scripts/qa-lint.mjs --json מחזיר [], כמו lint.json. אין ממצא חדש.",
+    "facts_vs_copy": [
+      { "finding": "facts-01", "evidence": { "url": "book-copy", "line": "1307-1309", "excerpt": "\"What do we want to do about this?\" he asked. I distinctly remember being struck by the fact that he used me word we, not you." } },
+      { "finding": "facts-02", "evidence": { "url": "book-copy", "line": 421, "excerpt": "The start of my work on this book coincided with the events immediately preceding the Persian Gulf War." } },
+      { "finding": "facts-03", "evidence": { "url": "book-copy", "line": "2362-2363", "excerpt": "Mulroney's overwhelming 24 percent lead had shrunk to a mere 8 percent margin overnight." } },
+      { "finding": "facts-04", "evidence": { "url": "book-copy", "line": "25, 33, 36-39, 45", "excerpt": "originally published in 1992 ... First paperback edition published 1994 ... ISBN 0-88730-667-5 (pbk.)" }, "note": "grep: אין בעותק אזכור של 1993/1994 או paperback מחוץ לשורה 33, ולכן 'לא נמצאו הקדמה או תוספות' נכון. מסת\"ב 0-88730-587-3 הוא של הכריכה הקשה לפי רשומת הספרייה בעמוד." },
+      { "finding": "fidelity-01", "evidence": { "url": "book-copy", "line": "8493-8496", "excerpt": "Successful traders tend to be instinctive rather than overly analytical." }, "note": "דברי ריצ'י נשארו, ההשוואה לטראוט שהוסיף הכותב הוסרה. הפסקה קוהרנטית." },
+      { "finding": "fidelity-02", "evidence": { "url": "book-copy", "line": "11196, 11221", "excerpt": "SOMETIMES ACTION IS MORE IMPORTANT THAN PRUDENCE ... LEARN TO BE DISLOYAL" } },
+      { "finding": "fidelity-04", "evidence": { "url": "book-copy", "line": 9744, "excerpt": "How do our brains process language? The answer is very, very literally." } },
+      { "finding": "structure-01", "evidence": { "url": "book-copy", "line": "10937-10938", "excerpt": "all that money management and discipline will do for you is to guarantee that you will gradually bleed to death." } },
+      { "finding": "structure-02", "evidence": { "url": "book-copy", "line": "11398-11401", "excerpt": "it was system trading that suited my personality ... It took me over a decade to figure out my natural direction." } },
+      { "finding": "language-02", "evidence": { "url": "book-copy", "line": 10326, "excerpt": "escaped from a forced march to a death camp" } },
+      { "finding": "language-03/04", "evidence": { "url": "book-copy", "line": "6754, 7668", "excerpt": "long several contracts of silver ... a silver arbitrage operation between the Chicago and New York markets" } },
+      { "finding": "language-05", "evidence": { "url": "book-copy", "line": 2447, "excerpt": "the breakouts that work look similar to the breakouts that are sucker plays." } },
+      { "finding": "language-07", "evidence": { "url": "book-copy", "line": "4785-4793", "excerpt": "he wanted me to do a study ... I went to see Jack Dreyfus on Saturday, October 17, to show him the results" } },
+      { "finding": "language-08", "evidence": { "url": "book-copy", "line": 3186, "excerpt": "There is what I refer to as \"the call of the countertrend.\"" } },
+      { "finding": "language-09", "evidence": { "url": "book-copy", "line": "1806-1807", "excerpt": "I wondered whether Lipschutz-s subconscious was perhaps a bit more foresightful than he realized." }, "note": "הסרת השלילה הכפולה שומרת על המשמעות: 'תוהה אם ... שירת'." },
+      { "finding": "audio-01", "evidence": { "url": "book-copy", "line": "5562-5564", "excerpt": "He had invested in a municipal bond fund ... his total return was actually declining rapidly" } },
+      { "finding": "audio-02", "evidence": { "url": "book-copy", "line": "1121-1122", "excerpt": "I don't take vacations very often, but I had had a very good year, and I was in Sardinia" } },
+      { "finding": "audio-03", "evidence": { "url": "book-copy", "line": 7507, "excerpt": "The subtitle of this chapter is taken from Mark Ritchie's autobiographical book" } },
+      { "finding": "audio-06", "evidence": { "url": "book-copy", "line": 351, "excerpt": "the dates of financial magazine covers he had brought along" } }
+    ],
+    "open_items_still_deducting": [
+      "fidelity-03 (major, blurb): הועבר לאסף ב-q1 עם נוסח מתוקן. ה-blurb עדיין מתאר 'סקירה ביקורתית' שנשענת על ביקורות ואינו תואם את הגוף. מוריד את fidelity ל-3. אינו critical, השער עובר.",
+      "audio-04 (minor, 'האל' עלול להיקרא 'הָאֵל'): הועבר לאסף ב-q3. מוריד את audio ל-4.",
+      "q3 (תעתיקים) ו-q2 (מידע מ-2016) פתוחות. התעתיקים בגוף עקביים, ו-q2 אינה פותחת פער בגוף."
+    ]
+  },
+  "notes_for_orchestrator": [
+    "qa/copies.json רושם לקובץ הזה edition: \"1992\", אבל עמוד הזכויות של העותק מצביע על מהדורת הכריכה הרכה הראשונה מ-1994 (ISBN 0-88730-667-5). כדאי לעדכן את הרשומה ב-PR נפרד.",
+    "העורך ביקש להוסיף 'מלקיל' לווריאנטים של הרשומה המאושרת 'מלכיאל' ב-qa/glossary.yml, כדי ש-qa-lint יתפוס אותו."
+  ],
+  "summary": "כל 25 ההחלפות תואמות הכרעות, כולן הוחלו, ה-front matter ללא שינוי, ו-lint נקי. כל שינוי עובדתי אומת מול העותק ואין טעות חדשה. נשארו פתוחים ה-blurb (q1, major) ו'האל' בהקראה (q3, minor), שמורידים את fidelity ואת audio, אבל אף שער לא נכשל."
+}

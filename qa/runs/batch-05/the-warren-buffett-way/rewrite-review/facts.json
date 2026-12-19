@@ -1,0 +1,49 @@
+{
+  "book": "the-warren-buffett-way",
+  "reviewer": "facts",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-240 טענות בכל 44 הפסקאות (שנים, סכומים, אחוזים, שמות ותפקידים, אירועים ו-8 הציטוטים המסומנים), כולן מול עותק המהדורה השנייה (book-copy), ופסקה 43 מול דף O'Reilly. אומתו כ-237. 3 טענות סותרות מקור, כולן minor: שנת היציאה של המהדורה השנייה והחשבון 'עשר שנים אחרי' (קשור לשאלה q2), ניסוח מוגזם של הירידה בקניות המניות של באפט, ומשפט של הגסטרום שמיוחס לבאפט (אמזון). אין טענות שלא ניתן לאמת, ואין טענות שלא נבדקו. 8 הציטוטים תואמים את המקור ומיוחסים נכון. בעמודים החסרים בעותק (18, 118, 205) לא נשען שום פרט בסיכום. פסקה 43 (המהדורה השלישית, ויילי, ספטמבר 2013, היינץ ו-IBM) אומתה בדף O'Reilly. שימוש בחיפוש: שאילתה אחת ושתי קריאות דף. הערה שאינה ממצא: ב-decisions.json כתוב שבסיכום 'כ-6,300 מילים', אבל הספירה המכנית היא 5,900.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "שיצאה בהוצאת ויילי בשנת אלפיים וחמש, עשר שנים אחרי הראשונה" },
+      "problem": "שנת הזכויות בעמוד הזכויות של העותק היא 2005, אבל ההקדמה של הגסטרום חתומה בספטמבר 2004, ולפי Open Library המהדורה יצאה ב-25 באוקטובר 2004. כלומר השנה שבה הספר 'יצא' שנויה במחלוקת בין המקורות, ואני לא מכריע בה. בנוסף, החשבון בסיכום לא מסתדר: 2005 פחות 1994 זה אחת עשרה שנים ולא עשר. ה'עשר שנים' בא מהספר עצמו ('This revised edition, ten years later'), ומתאים ל-2004. אותה שנה (2005) מופיעה גם בפרק המקורות, שלא מוקרא, וגם בשאלה q2 ב-decisions.json. העורך יכול להחליט על שתיהן יחד. ההצעה פשוט משמיטה את השנה מהטקסט המוקרא, כך שהוא נכון בכל אחד מהמקרים.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 68: \"Copyright © 2005 by Robert G. Hagstrom.\"; line 484: \"This revised edition, ten years later\"; lines 562-563: \"Villanova, Pennsylvania / September 2004\". Open Library (https://openlibrary.org/books/OL7619612M?v=6): \"Publish date: October 25, 2004\""
+      },
+      "proposal": { "old": "שיצאה בהוצאת ויילי בשנת אלפיים וחמש, עשר שנים אחרי הראשונה", "new": "שיצאה בהוצאת ויילי כעשר שנים אחרי הראשונה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "מאז סוף שנות התשעים הוא כמעט אינו קונה מניות." },
+      "problem": "הספר לא אומר שבאפט כמעט אינו קונה מניות. לפי הספר הוא פחות פעיל בשוק המניות, ובשנים האחרונות לא ביצע קניות גדולות חדשות של מניות. 'כמעט אינו קונה' מגזים, וגם לא מתיישב עם מה שהסיכום עצמו כותב בהמשך: קוקה קולה, וולס פארגו ואמריקן אקספרס, שבאפט הוסיף להן מניות.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "lines 1027-1028: \"starting in the late 1990s, Buffett has been less active in the stock market\"; lines 1068-1069: \"no new large buys of common stocks in the past few years\""
+      },
+      "proposal": { "old": "מאז סוף שנות התשעים הוא כמעט אינו קונה מניות.", "new": "מאז סוף שנות התשעים הוא פחות פעיל בשוק המניות, ולא ביצע קניות גדולות חדשות של מניות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "לדבריו הן היו זולות מאוד, ולא היה זה מעשה של חסד." },
+      "problem": "רק החלק הראשון הוא של באפט: לדבריו האג\"ח של אמזון היו 'extraordinarily cheap'. המשפט שלא היה זה מעשה של חסד הוא של הגסטרום ('he certainly was not on a goodwill mission'), אבל בסיכום שני החלקים מופיעים תחת 'לדבריו', וכך הוא מיוחס לבאפט.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "lines 6328-6329: \"but he certainly was not on a goodwill mission when he bought the Amazon.com bonds\"; lines 6346-6347: \"First, he said, they were 'extraordinarily cheap.'\""
+      },
+      "proposal": { "old": "לדבריו הן היו זולות מאוד, ולא היה זה מעשה של חסד.", "new": "לדבריו הן היו זולות מאוד, והגסטרום מוסיף שלא היה זה מעשה של חסד." },
+      "confidence": 0.85
+    }
+  ]
+}

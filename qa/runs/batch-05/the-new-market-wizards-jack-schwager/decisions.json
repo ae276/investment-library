@@ -1,0 +1,53 @@
+{
+  "book": "the-new-market-wizards-jack-schwager",
+  "round": "rewrite",
+  "decisions": [
+    {
+      "findings": [
+        "lint-01"
+      ],
+      "round": "rewrite",
+      "decision": "accept",
+      "reason": "Rewrote the narrated text and the sources section from Asaf's copy of the 1992 HarperBusiness edition. The previous version was based on reviews without reading the book. The new text has 54 paragraphs in the book's order, covering the preface, all eight parts, every interviewee and the 42-observation chapter. Each lesson is attributed to the trader who said it or to Schwager. There are 8 quotes and no outside-book material. lint-01 (a 37-word sentence in the old closing paragraph) is resolved because that sentence no longer exists.",
+      "change": {
+        "old": "Full body and sources section of before.md (reviews-based critical review, 12 secondary sources)",
+        "new": "Full body rewritten from the book copy; sources section lists only the book (HarperBusiness, 1992, ISBN 0-88730-587-3)"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "findings": [],
+      "question": "ה-blurb הנוכחי מתאר 'סקירה ביקורתית' שנשענת על ביקורות, ומדגיש 'גבולות הראיונות, עצות סותרות והסכנה שבהעתקת סיפורי הצלחה'. זה כבר לא מתאים לגוף החדש, שמסכם את הספר עצמו. לשנות?",
+      "options": [
+        "להחליף בנוסח: \"ספר ההמשך של ג'ק שוואגר משנת 1992: ראיונות עם סוחר המטבעות ביל ליפשוץ, סוחרי חוזים עתידיים כמו ויליאם אקהרט ורנדי מקיי, מנהלי קרנות כמו סטנלי דרוקנמילר, סוחרי אופציות, ושני אנשים שעובדים עם סוחרים על הצד הנפשי. בסופו שוואגר מרכז ארבעים ושתיים תובנות: יתרון, ניהול סיכון, משמעת והתאמה בין שיטת המסחר לאישיות.\"",
+        "להשאיר את ה-blurb הנוכחי"
+      ],
+      "recommendation": "להחליף. הנוסח המוצע מתאר את מה שיש בספר ובגוף החדש, ומחזיק שני משפטים כמו שהכלל דורש.",
+      "update_19_12": "הנוסח תוקן: בנוסח הקודם הם כונו \"שני אנשי פסיכולוגיה\", אבל לפי הספר פוקנר הוא מאמן NLP וקראוס הוא מהפנט. שאר הנוסח נבדק מול העותק."
+    },
+    {
+      "id": "q2",
+      "findings": [],
+      "question": "בנוסח הקודם הייתה פסקה על מאמר של שוואגר משנת 2016, שבו כתב שהיה מנסח בזהירות רבה יותר את דבריו על היקף הסיכון. הסרתי אותה: היא לא מתוך הספר, ובסבב הזה לא אומתה במקור. בגוף נשאר הכלל שלו מ-1992, לסכן אחוז אחד עד שניים מההון בעסקה, והוא מיוחס לו ומתוארך. להחזיר משפט רקע מסומן?",
+      "options": [
+        "להשאיר בלי מידע מחוץ לספר",
+        "להוסיף משפט אחד מסומן 'מידע מחוץ לספר, כרקע בלבד', אחרי שסוקר העובדות יאמת את המאמר"
+      ],
+      "recommendation": "להשאיר בלי. הכלל לא הופרך אחר כך, ושוואגר רק ניסח אותו מחדש, כך שהמאזין לא יטעה בלי המשפט. גם המשפט הקודם לא אמר מה שוואגר שינה בפועל."
+    },
+    {
+      "id": "q3",
+      "findings": [],
+      "question": "לאשר את התעתיקים החדשים למילון, ב-scope של הספר הזה: ליפשוץ, מקיי, אקהרט, טראוט, וייס, דרוקנמילר, דריהאוס, בלייק, ספרנדאו, באסו, ראשקי, ריצ'י, האל, יאס, סאסקווהאנה, פוקנר, קראוס, סייקוטה, סי אר טי ואן אל פי? בנוסח הקודם דריהאוס נכתב בשתי מילים מנוקדות, 'דְרִי הָאוּס'.",
+      "options": [
+        "לאשר כפי שהם",
+        "לאשר עם שינויים (לציין)"
+      ],
+      "recommendation": "לאשר. 'דריהאוס' במילה אחת נקרא נכון וחוסך ניקוד. 'קראוס' ו'האל' צריכים להיות מוגבלים לספר הזה, כי אלה שמות נפוצים.",
+      "update_19_12": "לאשר גם את \"האל\" בניקוד חלקי, \"הַאל\", בשני המקומות בגוף, כדי שלא ייקרא \"הָאֵל\". \"מלקיל\" כבר נוסף במילון כווריאנט של \"מלכיאל\"."
+    }
+  ],
+  "summary": "ממצא אחד (lint-01) הוחלף בכתיבה מחדש: הכרעה אחת, accept. שלוש שאלות לאסף: blurb, מידע מחוץ לספר משנת 2016 ותעתיקים למילון."
+}

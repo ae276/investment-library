@@ -1,0 +1,32 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 9,
+      "quote": "ומר שוק"
+    },
+    "problem": "\"מר שוק\" במקום \"מר מרקט\" (Mr. Market)",
+    "proposal": {
+      "old": "ומר שוק",
+      "new": "ומר מרקט"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 5,
+    "severity": "minor",
+    "location": {
+      "paragraph": 20,
+      "quote": "המו\"לית"
+    },
+    "problem": "ראשי תיבות שאינם ברשימת המוכרים; לכתוב במלואם",
+    "confidence": 1
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "book": "the-new-market-wizards-jack-schwager",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית כתובה, בהירה וטבעית להקראה, בלי סלנג ובלי ארכאיות, ועם תעתיק עקבי של שמות המרואיינים לאורך כל הטקסט. אין שגיאות דקדוק. הבעיות: שם אחד שאינו כפי שאושר במילון (מלקיל), מילה אחת שהשתמשו בה שלא במשמעותה (מצעד במקום צעדה), כמה ניסוחים עמומים בהקראה (כסף כמתכת מול כסף כממון, 'המטעות', 'זה ביקש') ומשפט כבד אחד. אף ממצא לא משנה משמעות. רשימת שמות המרואיינים מוצעת למילון ב-glossary_candidates, בהמשך לשאלה q3 ב-decisions.json.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "בורטון מלקיל, מחבר הספר על ההילוך המקרי בוול סטריט" },
+      "problem": "השם Burton Malkiel מופיע במילון בסטטוס approved בצורה 'מלכיאל' (אסף בחר, q3 של pilot-12). בסיכום כתוב 'מלקיל'. הווריאנט שרשום במילון הוא 'מלקיאל', ולכן qa-lint לא יתפוס את 'מלקיל': כדאי להוסיף אותו לווריאנטים.",
+      "evidence": { "url": "book-copy", "excerpt": "line 5942: How would you respond to Burton Malkiel [the author of A Random Walk Down Wall Street" },
+      "proposal": { "old": "בורטון מלקיל", "new": "בורטון מלכיאל" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "ברח ממצעד כפייה למחנה השמדה" },
+      "problem": "'מצעד' בעברית הוא תהלוכה חגיגית (parade). הכוונה לצעדה בכפייה, forced march, ובהקראה 'מצעד כפייה' נשמע מוזר.",
+      "evidence": { "url": "book-copy", "excerpt": "line 10326: he and a friend escaped from a forced march to a" },
+      "proposal": { "old": "ממצעד כפייה למחנה השמדה", "new": "מצעדה כפויה אל מחנה השמדה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "אחרי עסקה בכסף שבה ראה את החשבון מזנק וצונח" },
+      "problem": "'עסקה בכסף' בהקראה נשמעת כעסקה בממון. הכוונה לחוזים על מתכת הכסף. אותה עמימות בפסקה 38 ('ארביטראז' של כסף').",
+      "evidence": { "url": "book-copy", "excerpt": "line 6754: long several contracts of silver when the market exploded. We watched the account go up by about $500,000" },
+      "proposal": { "old": "אחרי עסקה בכסף שבה", "new": "אחרי עסקה במתכת הכסף שבה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "בארביטראז' של כסף בין שיקגו לניו יורק" },
+      "problem": "אותה עמימות כמו language-03: 'כסף' בלי הקשר נשמע כממון. 'ארביטראז'' מקובל מאוד בשוק ההון, ולכן ההצעה היא רק לתקן את 'כסף'.",
+      "evidence": { "url": "book-copy", "excerpt": "line 7668: setting up a silver arbitrage operation between the Chicago and New York markets." },
+      "proposal": { "old": "בארביטראז' של כסף בין שיקגו לניו יורק", "new": "בארביטראז' של מתכת הכסף בין שיקגו לניו יורק" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "הפריצות האמיתיות נראות כמו המטעות" },
+      "problem": "'המטעות' עמום בהקראה (מטעות, טעויות, מטעים) ואינו שם עצם מקובל. במקור מקיי אומר שפריצות שעובדות נראות כמו פריצות שווא, ושפריצות השווא אף עולות במספרן.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2447: the breakouts that work look similar to the breakouts that are sucker plays." },
+      "proposal": { "old": "הפריצות האמיתיות נראות כמו המטעות", "new": "הפריצות האמיתיות דומות לפריצות שווא" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "גם כשהעקיבה אחרי הכללים מסתיימת בהפסד קצר טווח" },
+      "problem": "'עקיבה' אינה מילה טבעית בהקשר הזה ונשמעת כמו 'עקיבות' (עקביות). הכוונה לביצוע הכללים.",
+      "proposal": { "old": "גם כשהעקיבה אחרי הכללים מסתיימת בהפסד קצר טווח", "new": "גם כשמילוי הכללים מסתיים בהפסד קצר טווח" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "הציג לג'ק דרייפוס נתונים שזה ביקש" },
+      "problem": "'זה' עמום: בשני המשתתפים במשפט (דרוקנמילר ודרייפוס) קשה להבין בהקראה מי ביקש את הנתונים.",
+      "proposal": { "old": "נתונים שזה ביקש", "new": "נתונים שדרייפוס ביקש" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "מה שהוא מכנה הקריאה של הנגד למגמה" },
+      "problem": "'הקריאה של הנגד למגמה' ניסוח מגושם ולא ברור בקריאה ראשונה. במקור: the call of the countertrend, כלומר הפיתוי לפעול נגד המגמה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3186: There is what I refer to as \"the call of the countertrend.\"" },
+      "proposal": { "old": "מה שהוא מכנה הקריאה של הנגד למגמה", "new": "מה שהוא מכנה הקריאה של הסחר נגד המגמה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 10, "quote": "הוא גם תוהה אם האובדן של החשבון הפרטי, בדיוק כשליפשוץ התחיל לעבוד בסלומון, לא שירת משאלה לא מודעת להימנע מניגוד עניינים." },
+      "problem": "משפט ארוך עם שלילה כפולה ('תוהה אם... לא שירת') ושתי 'לא' ברצף. קשה להבין בקריאה ראשונה.",
+      "proposal": { "old": "האובדן של החשבון הפרטי, בדיוק כשליפשוץ התחיל לעבוד בסלומון, לא שירת משאלה לא מודעת להימנע מניגוד עניינים", "new": "אובדן החשבון הפרטי, בדיוק כשליפשוץ התחיל לעבוד בסלומון, שירת רצון לא מודע להימנע מניגוד עניינים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 27, "quote": "במשך שנים האמין בתורת ההילוך המקרי" },
+      "problem": "המונח 'ההילוך המקרי' (פסקאות 27 ו-28). במילון יש רשומה בסטטוס draft, ב-scope של a-random-walk-down-wall-street בלבד, שבה הצורה היא 'הילוך אקראי'. אם אסף יאשר אותה לכל הספרייה, יש ליישר גם כאן. אין צורך לשנות עכשיו.",
+      "confidence": 0.4
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Bill Lipschutz", "he": "ליפשוץ", "variants": ["ליפשיץ", "ליפשוטז"] },
+    { "en": "Randy McKay", "he": "מקיי", "variants": ["מקאי", "מק'קיי"] },
+    { "en": "William Eckhardt", "he": "אקהרט", "variants": ["אקארט", "אקהארט"] },
+    { "en": "Stanley Druckenmiller", "he": "דרוקנמילר", "variants": ["דרוקנמיילר", "דראקנמילר"] },
+    { "en": "Richard Driehaus", "he": "דריהאוס", "variants": ["דְרִי הָאוּס", "דרי האוס", "דריהוס"] },
+    { "en": "Victor Sperandeo", "he": "ספרנדאו", "variants": ["ספרנדיו", "ספרנדו"] },
+    { "en": "Linda Bradford Raschke", "he": "ראשקי", "variants": ["רשקי", "ראשקה"] },
+    { "en": "Joe and Mark Richie", "he": "ריצ'י", "variants": ["ריצי", "ריצ'ה"] },
+    { "en": "Tom Basso", "he": "באסו", "variants": ["בסו"] },
+    { "en": "Gil Blake", "he": "בלייק", "variants": ["בלק"] },
+    { "en": "Monroe Trout", "he": "טראוט", "variants": ["טרוט"] },
+    { "en": "Ed Seykota", "he": "סייקוטה", "variants": ["סיקוטה", "סייקוטא"] },
+    { "en": "Blair Hull", "he": "האל", "variants": ["הול"] },
+    { "en": "Jeff Yass", "he": "יאס", "variants": ["ייס", "יאז"] },
+    { "en": "Charles Faulkner", "he": "פוקנר", "variants": ["פולקנר"] },
+    { "en": "Robert Krausz", "he": "קראוס", "variants": ["קראוז"] },
+    { "en": "Burton Malkiel (variant to add to the approved entry)", "he": "מלכיאל", "variants": ["מלקיל"] }
+  ]
+}
