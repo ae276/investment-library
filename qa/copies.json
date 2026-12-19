@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "folder": "ספריית ההשקעות - עותקי ספרים",
  "about": "Copies of books that Asaf supplied. The files live in his Google Drive folder named in \"folder\", never in this repository. See qa/README.md, section \"מקורות\". text: text = PDF with a text layer, ebook = epub/mobi/azw, scan = page images that need OCR. primary = the copy to summarize from. checked = the date the copy was checked against the book's title, author and publisher page; null = saved before that check was recorded.",
  "copies": {
@@ -24,10 +24,7 @@
    {"file": "a-complete-guide-to-volume-price-analysis.pdf", "edition": "2013", "text": "text", "pages": 157, "checked": "2026-12-18"}
   ],
   "a-random-walk-down-wall-street": [
-   {"file": "a-random-walk-down-wall-street.part1.pdf", "primary": true, "checked": null},
-   {"file": "a-random-walk-down-wall-street.part2.pdf", "primary": true, "checked": null},
-   {"file": "a-random-walk-down-wall-street.part3.pdf", "primary": true, "checked": null},
-   {"file": "a-random-walk-down-wall-street.part4.pdf", "primary": true, "checked": null},
+   {"file": "a-random-walk-down-wall-street.pdf", "primary": true, "checked": null},
    {"file": "a-random-walk-down-wall-street-10e.epub", "edition": "10th edition, 2012", "text": "ebook", "checked": "2026-12-18"},
    {"file": "a-random-walk-down-wall-street-11e.epub", "edition": "11th edition, 2015", "text": "ebook", "checked": "2026-12-18"},
    {"file": "a-random-walk-down-wall-street-10e.mobi", "edition": "10th edition, 2012", "text": "ebook", "checked": "2026-12-18"}
@@ -44,6 +41,9 @@
   ],
   "bad-blood": [
    {"file": "bad-blood.pdf", "primary": true, "checked": null}
+  ],
+  "berkshire-hathaway": [
+   {"file": "berkshire-hathaway-letters-1977-2019.pdf", "edition": "shareholder letters 1977-2019", "primary": true, "checked": null}
   ],
   "beyond-candlesticks": [
    {"file": "beyond-candlesticks-scan-annotated.pdf", "edition": "1994, second copy with highlights", "text": "text", "pages": 276, "checked": "2026-12-18"},
@@ -82,6 +82,9 @@
    {"file": "common-stocks-and-uncommon-profits.pdf", "primary": true, "checked": null},
    {"file": "common-stocks-and-uncommon-profits-2003.pdf", "edition": "2nd edition, 2003", "text": "scan", "pages": 317, "checked": "2026-12-18"},
    {"file": "common-stocks-and-uncommon-profits-2003.azw", "edition": "2nd edition, 2003", "text": "ebook", "checked": "2026-12-18"}
+  ],
+  "competitive-strategy": [
+   {"file": "competitive-strategy-1998.pdf", "edition": "1998 edition", "primary": true, "checked": null}
   ],
   "cryptoassets": [
    {"file": "cryptoassets.pdf", "edition": "2017", "text": "text", "pages": 368, "primary": true, "checked": "2026-12-18"}
@@ -170,6 +173,9 @@
   "inside-the-currency-market": [
    {"file": "inside-the-currency-market.pdf", "edition": "2011", "text": "text", "pages": 328, "primary": true, "checked": "2026-12-18"}
   ],
+  "inside-the-yield-book": [
+   {"file": "inside-the-yield-book-2004.pdf", "edition": "2004 edition", "primary": true, "checked": null}
+  ],
   "intermarket-trading-strategies": [
    {"file": "intermarket-trading-strategies.pdf", "edition": "2009", "text": "text", "pages": 429, "primary": true, "checked": "2026-12-18"}
   ],
@@ -218,9 +224,7 @@
    {"file": "new-frontiers-in-technical-analysis.pdf", "edition": "2011", "text": "text", "pages": 345, "primary": true, "checked": "2026-12-18"}
   ],
   "one-up-on-wall-street": [
-   {"file": "one-up-on-wall-street.part1.pdf", "primary": true, "checked": null},
-   {"file": "one-up-on-wall-street.part2.pdf", "primary": true, "checked": null},
-   {"file": "one-up-on-wall-street.part3.pdf", "primary": true, "checked": null},
+   {"file": "one-up-on-wall-street.pdf", "primary": true, "checked": null},
    {"file": "one-up-on-wall-street.epub", "edition": "2000", "text": "ebook", "checked": "2026-12-18"}
   ],
   "option-spread-strategies": [
@@ -229,19 +233,26 @@
   "option-volatility-and-pricing": [
    {"file": "option-volatility-and-pricing.pdf", "edition": "2nd edition, 1994", "text": "scan", "pages": 475, "primary": true, "checked": "2026-12-18"}
   ],
+  "options-futures-and-other-derivatives": [
+   {"file": "options-futures-and-other-derivatives-8e.pdf", "edition": "8th edition", "primary": true, "checked": null}
+  ],
+  "poor-charlies-almanack": [
+   {"file": "poor-charlies-almanack-3e.pdf", "edition": "3rd edition", "primary": true, "checked": null}
+  ],
   "principles-life-and-work": [
    {"file": "principles-life-and-work.epub", "edition": "2017", "text": "ebook", "primary": true, "checked": "2026-12-18"}
   ],
   "principles-of-corporate-finance": [
-   {"file": "principles-of-corporate-finance-7e.part1.pdf", "primary": true, "checked": null},
-   {"file": "principles-of-corporate-finance-7e.part2.pdf", "primary": true, "checked": null},
-   {"file": "principles-of-corporate-finance-7e.part3.pdf", "primary": true, "checked": null}
+   {"file": "principles-of-corporate-finance-7e.pdf", "edition": "7th edition", "primary": true, "checked": null}
   ],
   "reminiscences-of-a-stock-operator-edwin-lefevre": [
    {"file": "reminiscences-of-a-stock-operator-edwin-lefevre-2005.epub", "edition": "Wiley, 2005", "text": "ebook", "checked": "2026-12-18"},
    {"file": "reminiscences-of-a-stock-operator-edwin-lefevre-2008.pdf", "edition": "2008", "text": "text", "pages": 348, "restricted": true, "checked": "2026-12-18"},
    {"file": "reminiscences-of-a-stock-operator-edwin-lefevre-2006.pdf", "edition": "2006", "text": "text", "pages": 181, "checked": "2026-12-18"},
    {"file": "reminiscences-of-a-stock-operator-edwin-lefevre-2008.epub", "edition": "2008", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "security-analysis": [
+   {"file": "security-analysis-6e.pdf", "edition": "6th edition", "primary": true, "checked": null}
   ],
   "sentiment-in-the-forex-market": [
    {"file": "sentiment-in-the-forex-market.pdf", "edition": "2008", "text": "text", "pages": 211, "primary": true, "checked": "2026-12-18"}
@@ -291,6 +302,9 @@
   "the-big-short-michael-lewis": [
    {"file": "the-big-short-michael-lewis.epub", "edition": "2011", "text": "ebook", "primary": true, "checked": "2026-12-18"}
   ],
+  "the-black-swan": [
+   {"file": "the-black-swan-2e.pdf", "edition": "2nd edition", "primary": true, "checked": null}
+  ],
   "the-candlestick-course": [
    {"file": "the-candlestick-course.pdf", "edition": "2003", "text": "scan", "pages": 225, "primary": true, "checked": "2026-12-18"}
   ],
@@ -326,6 +340,9 @@
   ],
   "the-little-book-of-currency-trading": [
    {"file": "the-little-book-of-currency-trading.pdf", "edition": "2010", "text": "text", "pages": 58, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-little-book-that-builds-wealth": [
+   {"file": "the-little-book-that-builds-wealth-2008.pdf", "edition": "2008", "primary": true, "checked": null}
   ],
   "the-little-book-that-still-beats-the-market": [
    {"file": "the-little-book-that-still-beats-the-market-1e-2006.pdf", "edition": "1st edition, 2006 (The Little Book That Beats the Market)", "text": "text", "pages": 178, "primary": true, "checked": "2026-12-18"}
@@ -413,6 +430,9 @@
   "university-of-berkshire-hathaway": [
    {"file": "university-of-berkshire-hathaway.mobi", "edition": "2017", "text": "ebook", "checked": "2026-12-18"},
    {"file": "university-of-berkshire-hathaway.epub", "edition": "2017", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+  ],
+  "valuation-mckinsey": [
+   {"file": "valuation-mckinsey-4e.pdf", "edition": "4th edition", "primary": true, "checked": null}
   ],
   "visual-guide-to-chart-patterns": [
    {"file": "visual-guide-to-chart-patterns.pdf", "edition": "2012", "text": "text", "pages": 344, "primary": true, "checked": "2026-12-18"}
