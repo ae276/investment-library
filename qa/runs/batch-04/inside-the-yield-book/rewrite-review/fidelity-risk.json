@@ -1,0 +1,82 @@
+{
+  "book": "inside-the-yield-book",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "run": "batch-04",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: התשואה לפדיון היא אמת מידה נוחה למחיר, אבל לא מודדת את צמיחת ההון בפועל. התוצאה תלויה בשיעור ההשקעה מחדש של הקופונים, בתנודות המחיר ובאופק, ולכן צריך לחשב תשואה מצטברת ממומשת. גוף הסיכום מציג את התזה הזאת נאמנה. בדקתי כל פסקה מול העותק, ובפרקים 1 עד 7 וב'Some Topics' בדקתי גם את המספרים והייחוסים. לא מצאתי תוכן מומצא, ולא מצאתי עמדה של מבקר שמוצגת כעמדת הספר. כל ההמלצות של פרקים 3, 5 ו-7 מיוחסות למחברים ולשוק של 1971, והגילוי הנאות שלהם מצוטט. הבעיה היחידה ברמת major היא ה-blurb, שמתאר תוכן שאינו בגוף (שאלה q2 פתוחה). מצאתי לגביו מידע חדש, והוא בממצא fidelity-01. ארבעת הממצאים הקטנים הם ייחוס ומיקום. בממד הסיכון אין ממצאים. שמונת הציטוטים קצרים מעשרים וחמש מילים, ובאנגלית אורכם 8 עד 23 מילים. אין ניסוח שנשמע כייעוץ, ופתיחת הסיכום וסופו מצהירים שאינו ייעוץ. לגבי אנשים חיים (לייבוביץ, קאופמן, בלומברג) נאמרים רק דברים ניטרליים. הערה: ספירת המילים המכנית היא 4,993, לא כ-5,500 כפי שכתוב ב-decisions.json וב-rewrite-map.json. היא בתוך הטווח.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "field": "blurb", "paragraph": null, "quote": "ומסבירה מדוע התקרבות לתשואה התחלתית אינה הבטחה ואינה חלה באותה צורה על חוב בסיכון גבוה" },
+      "problem": "ממשיך את q2, לא ממצא כפול. ה-blurb מתאר שלושה דברים שאינם בגוף הסיכום: 'שמירה על מח\"מ קבוע', 'התקרבות לתשואה התחלתית' ו'חוב בסיכון גבוה'. יש לי שני פרטים חדשים. (1) שני הנושאים הראשונים לא הומצאו. הם החלק החדש של מהדורת 2013, Duration Targeting, שכתבו לייבוביץ, בובה וקוגלמן. זה מופיע בתוכן העניינים של המהדורה ב-O'Reilly ובביקורת של מרטין פרידסון ב-CFA Institute. אבל הם אינם בעותק של 2004 ואינם בגוף. (2) הטענה על חוב בסיכון גבוה לא מופיעה בתיאור של מהדורת 2013 ולא בביקורת של פרידסון. לפי conflicts_with_previous_summary היא באה ממחקר של פרידסון ושו, כלומר מעמדה של מבקר. אם ה-blurb יישאר כמו שהוא, הדף יציג ביקורת חיצונית כחלק ממה שהסיכום 'מסביר', בלי שהגוף מכיל אותה. בדקתי גם את הנוסח שהוצע ב-q2 (אפשרות 1) מול העותק. כל רכיביו נמצאים בספר ובגוף: ריבית על ריבית, תנודתיות, איגרות בפרמיה ובהנחה, ארבעה סוגי החלפות, ובפרק של 2004 ערך נוכחי, משך חיים ממוצע וחיסון תיק.",
+      "evidence": [
+        { "url": "https://www.oreilly.com/library/view/inside-the-yield/9781118417584/", "excerpt": "Part I: Duration Targeting: A New Look at Bond Portfolios (2013 Edition) ... Historical Convergence to Yield" },
+        { "url": "https://rpc.cfainstitute.org/blogs/enterprising-investor/2013/book-review-inside-the-yield-book-the-classic-that-created-the-science-of-bond-analysis", "excerpt": "duration targeting, a widespread approach to bond management in which duration is held constant over time" },
+        { "url": "book-copy", "line": "276-300", "excerpt": "Contents: Foreword ... Preface to the 2004 Edition ... Some Topics That Didn't Make It into the 1972 Edition ... Inside the Yield Book (Original Edition)" }
+      ],
+      "proposal": { "note": "ההחלטה ב-q2. ממליץ על אפשרות 1, בלי שינוי בנוסח שלה. אם אסף בוחר להשאיר את ה-blurb, צריך לפחות להסיר את 'ואינה חלה באותה צורה על חוב בסיכון גבוה'. החלק הזה מבוסס על מבקר ולא על אף מהדורה של הספר." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "בסיום ההקדמה הוא קובע, בלשונו" },
+      "problem": "הציטוט של קאופמן אינו בסוף ההקדמה. הוא מופיע באמצעה, בשורה 354, וההקדמה ממשיכה עד שורה 389. בסופה קאופמן מתאר את הקריירה של לייבוביץ ואת חיפושו המתמיד אחר הבנה עמוקה. המיקום השגוי מציג את המשפט כמסקנה של ההקדמה.",
+      "evidence": { "url": "book-copy", "line": "354-355", "excerpt": "The insights and observations in Inside the Yield Book are as true today as they were then." },
+      "proposal": { "old": "בסיום ההקדמה הוא קובע, בלשונו", "new": "בהמשך ההקדמה הוא קובע, בלשונו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "מי שמצפה לעליית תשואות יכול לעבור לקצרות" },
+      "problem": "פסקת 'כיווני המחשבה' של פרק 3 מסגרת היטב את הדברים כעמדת המחברים, וכל המשפטים בה מסומנים 'לדעתם', 'לדבריהם' או 'לפי המחברים'. רק במשפט הזה אין סימון. בהאזנה הוא עלול להישמע כהנחיה של הסיכום עצמו. זה אינו ממצא סיכון, כי המסגרת של הפסקה ברורה. אבל כדאי שהייחוס יהיה עקבי בכל המשפטים.",
+      "evidence": { "url": "book-copy", "line": "5391-5397", "excerpt": "If this preference is very strong, then they should invest in shorts ... The danger in this policy is, of course, the high risk of yield loss" },
+      "proposal": { "old": "מי שמצפה לעליית תשואות יכול לעבור לקצרות", "new": "מי שמצפה לעליית תשואות יכול, לדבריהם, לעבור לקצרות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "במקומו הציעו לחשב את כל מרכיבי התשואה" },
+      "problem": "המילה 'במקומו' מציגה את התשואה המצטברת הממומשת כתחליף לתשואה לפדיון. המחברים לא כתבו כך. לדבריהם התשואה לפדיון אינה מדד סופי, אבל היא נשארת אמת מידה משותפת וחשובה, והם ממליצים למשקיע לשלוט בה. התשואה המצטברת הממומשת היא בעיניהם מדד מקיף יותר שבא לצידה. פסקה 28 בסיכום מנסחת את זה נכון, ולכן פסקה 39 סותרת אותה מעט.",
+      "evidence": { "url": "book-copy", "line": "9102-9105", "excerpt": "it nonetheless serves the enormously important role of being a convenient, common yardstick for relating the cash flows of all bonds to their market prices" },
+      "proposal": { "old": "במקומו הציעו לחשב את כל מרכיבי התשואה", "new": "לצידו הציעו לחשב את כל מרכיבי התשואה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "אחר כך הוא מציג את גישת ערך הזיכיון, שפיתח עם סטנלי קוגלמן." },
+      "problem": "גוף הפרק אינו אומר שלייבוביץ פיתח את הגישה עם קוגלמן. ההפניה היחידה היא הערת שוליים 25, שמפנה למונוגרפיה המשותפת שלהם משנת 1994, וגם קאופמן מזכיר אותה בין כתביו של לייבוביץ. הקישור הוא היסק של הכותב, והוא מתועד ב-book_internal_notes. ההיסק סביר, אבל כפי שהוא מנוסח הוא מיוחס לספר. עדיף לנסח לפי מה שהספר מראה בפועל.",
+      "evidence": { "url": "book-copy", "line": "2230-2232, 3267-3269", "excerpt": "there is one particular approach—the \"franchise value\"—that gives rise to some rather different applications of the PV concept.25" },
+      "proposal": { "old": "אחר כך הוא מציג את גישת ערך הזיכיון, שפיתח עם סטנלי קוגלמן.", "new": "אחר כך הוא מציג את גישת ערך הזיכיון, ומפנה לחיבור שכתב עליה עם סטנלי קוגלמן." },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "field": "subtitle", "paragraph": null, "quote": "1972; הרחבות 2004, 2013" },
+      "problem": "ממשיך את q3, לא ממצא כפול. המידע החדש הוא שעכשיו יש מקורות מאומתים לאפשרות 2: תוכן העניינים של מהדורת 2013 ב-O'Reilly (הפצה מורשית של המו\"ל Wiley/Bloomberg) והביקורת של מרטין פרידסון באתר CFA Institute מ-29.11.2013. לפי שני המקורות, במהדורת 2013 נוסף חלק חדש בשם Duration Targeting, בן חמישה פרקים, שכתבו לייבוביץ, אנתוני בובה וסטנלי קוגלמן. כל עוד הגוף לא מתאר את מהדורת 2013, ה-subtitle מבטיח תוכן שאינו בסיכום.",
+      "evidence": [
+        { "url": "https://www.oreilly.com/library/view/inside-the-yield/9781118417584/", "excerpt": "Duration Targeting and the Trendline Model; Volatility and Tracking Error; Historical Convergence to Yield" },
+        { "url": "https://rpc.cfainstitute.org/blogs/enterprising-investor/2013/book-review-inside-the-yield-book-the-classic-that-created-the-science-of-bond-analysis", "excerpt": "Leibowitz is joined by Anthony Bova ... and Stanley Kogelman" }
+      ],
+      "proposal": { "note": "לא לשנות לפני ההחלטה של אסף ב-q3. אם הוא בוחר באפשרות 2, אלה המקורות המאומתים. כל טענה על מהדורת 2013 תיוחס לביקורת של פרידסון או לתוכן העניינים, ולא לספר עצמו, כי אין עותק שלה." },
+      "confidence": 0.85
+    }
+  ],
+  "checked_without_findings": {
+    "fidelity": "פסקאות 1 עד 39 נבדקו מול העותק. הקדמת 1972, פרקים 1 עד 7, פרק 12, פרק 15 והחלקים של 2004 (ההקדמה ההיסטורית ו'Some Topics') נבדקו שורה אחר שורה, כולל כל המספרים העיקריים: 2,201 דולר ו-58%, 2% ו-86%, 17.5/11.7/8.8 שנים, 42 קוודריליון, 109 ו-34 שנים, 66 ו-9 נקודות בסיס, 129 ו-4.3 נקודות בסיס, 91.4/169.2/24.5, מינוס 4.14% ו-914, 20 עד 29 נקודות בסיס, 46.68 שנים, 4.87/4.51/4.36, ורדינגטון 1952. פרקי החלק השני שלא נקראו במלואם (10, 11, 13, 14) מתוארים בסיכום ברמת נושא בלבד. התיאור מתאים לתוכן העניינים ולטבלאות המקוצרות, ולא מצאתי בו פרט שמומצא.",
+    "risk": "בפסקאות 6, 12, 15, 17, 21, 23 ו-34 יש המלצות או הערכות, וכולן מיוחסות למחברים או ללייבוביץ. האג\"ח שבדוגמאות הן איגרות תאורטיות של פברואר 1971. ההערה של לייבוביץ על סביבת ריבית נמוכה מנוסחת בהסתייגות שלו ('אפשר להתפתות להסיק'). שמונה ציטוטים, אף אחד מהם לא מעל 23 מילים במקור, ואין רצף של ציטוטים שמשחזר קטע מהספר."
+  }
+}

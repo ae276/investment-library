@@ -1,0 +1,60 @@
+{
+  "book": "the-essays-of-warren-buffett",
+  "reviewer": "facts",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כמאה ותשעים טענות שאפשר לבדוק בכל חמישים ואחת הפסקאות של הטקסט המוקרא (ספירה מכנית: 6,109 מילים). כל טענה על תוכן הספר נבדקה מול עותק מהדורת קרדוזו (1997; 1998) בחיפוש ובקריאת השורות הרלוונטיות. כ-185 אומתו, בהן כל השנים, הסכומים, האחוזים והשמות, כל שמונת הציטוטים המסומנים ושנות המכתבים לפי הערות השוליים. חמש טענות מנוסחות באופן לא מדויק ביחס לעותק, כולן minor ולא משנות את הטיעון: המשל של פישר, השכר באייץ' אייץ' בראון, מועד הקנייה בוולס פארגו, 'מלחמת וייטנאם' במקום ההסלמה בה, וטווח שנות המכתבים בסיכום. אין סתירה מהותית ואין טענה מרכזית שלא אומתה. פסקה 50, שמסומנת כמידע מחוץ לספר, אומתה מול שלושת המקורות המשניים שלה (GW: כנס בניו יורק ב-1997, חמש מהדורות, המהדורה החמישית ב-2019; Journal of Accountancy: אנטוניו וונג, מהדורה שלישית, ויילי, 2009, 328 עמודים; פאן מקמילן: The Cunningham Group, כריכה רכה, 352 עמודים), וגם רשומת LARC (כרך 19, גיליון 1–2, 1997, עמודים 1–220). פרט אחד לא נבדק בעותק: התואר 'הכלכלן' לג'ון בר ויליאמס (פסקה 23) אינו מופיע בספר. זו עובדה ידועה שהטיעון אינו נשען עליה, ולכן לא נפתח עליה ממצא. לא נמצאה חפיפה עם השאלות q1 עד q5 ב-decisions.json. בוצעו 4 שליפות רשת ו-0 חיפושים, ולא נשארו טענות שלא נבדקו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "אם תעבור כל הזמן ממטבח צרפתי לעוף מטוגן" },
+      "problem": "במשל של פישר כתוב take-out chicken (עוף לקחת), לא עוף מטוגן. זה אי-דיוק קטן בפרפרזה, והמשמעות לא משתנה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1128-1130: If the business vacillated between French cuisine and take-out chicken, the result would be a revolving door of confused and dissatisfied customers." },
+      "proposal": { "old": "לעוף מטוגן", "new": "לעוף בטייק אווי" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "שבעת אלפים ושמונה מאות דולר בשנה, ועוד אחוז מהרווח אחרי חיוב על ההון" },
+      "problem": "בספר כתוב a designated percentage of the profits, כלומר שיעור מוגדר מהרווח. בהקראה 'ועוד אחוז מהרווח' עלול להישמע כאחוז אחד בדיוק, ופרט כזה הספר לא מציין.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2584-2587: paid an annual salary of $7,800, to which is added a designated percentage of the profits of the company after these are reduced by a charge for capital employed" },
+      "proposal": { "old": "ועוד אחוז מהרווח", "new": "ועוד שיעור קבוע מראש מהרווח" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "בשנת אלף תשע מאות תשעים קנתה ברקשייר כעשרה אחוזים מבנק וולס פארגו" },
+      "problem": "לפי הספר כשישית מהאחזקה נקנתה בשנת 1989 והשאר בשנת 1990, עד קצת פחות מעשרה אחוזים. הניסוח בסיכום מייחס את כל הקנייה לשנת 1990. הספר עצמו מסכם במקום אחר 'our purchases of Wells Fargo in 1990', ולכן הסטייה קטנה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 4104-4107: increased our ownership to just under 10% ... About one-sixth of our position was bought in 1989, the rest in 1990." },
+      "proposal": { "old": "קנתה ברקשייר כעשרה אחוזים", "new": "השלימה ברקשייר את רכישת כעשרה אחוזים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "איש לא חזה לפני שלושים שנה את מלחמת וייטנאם" },
+      "problem": "הספר מדבר על ההתרחבות הגדולה של מלחמת וייטנאם, לא על המלחמה עצמה. שלושים שנה לפני המכתב (1994) המלחמה כבר הייתה בעיצומה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 8840-8841: Thirty years ago, no one could have foreseen the huge expansion of the Vietnam War, wage and price controls, two oil shocks" },
+      "proposal": { "old": "את מלחמת וייטנאם", "new": "את ההסלמה הגדולה במלחמת וייטנאם" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "ממכתבים שנכתבו בין סוף שנות השבעים לשנת אלף תשע מאות תשעים ושבע" },
+      "problem": "לפי הערות השוליים בספר, הקטע המאוחר ביותר הוא מהדו\"ח לשנת 1996, והמוקדם ביותר מ-1979. הסיכום מציין בכל מקום את שנת הדו\"ח לפי הערות השוליים (פסקה 1), ו'1997' כאן לא עקבי עם הכלל הזה. הוא גם לא עקבי עם הנוסח שהוצע ב-q2 ('מסוף שנות השבעים עד 1996'). מכתב 1996 אמנם נכתב בתחילת 1997, ובאחת ההערות של קנינגהם מוזכרת האסיפה של 1997, אבל אין בספר מכתב משנת 1997.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1110-1111: [1979. Footnotes throughout indicate the year of the annual report from which essays are taken.]; latest footnotes: line 3781 '[1996.]', 8817 '1996 Owner's Manual'" },
+      "proposal": { "old": "לשנת אלף תשע מאות תשעים ושבע", "new": "לשנת אלף תשע מאות תשעים ושש" },
+      "confidence": 0.65
+    }
+  ]
+}

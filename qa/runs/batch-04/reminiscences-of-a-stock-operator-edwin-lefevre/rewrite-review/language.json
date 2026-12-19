@@ -1,0 +1,245 @@
+{
+  "book": "reminiscences-of-a-stock-operator-edwin-lefevre",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "gates": {},
+  "summary": "עברית כתובה, בהירה ועקבית ברובה, עם ייחוס עקבי ('לדבריו', 'בלשונו') ותעתיק אחיד של רוב השמות. הבעיות: שתי בחירות מילה שגויות (הקלויים, ניתן לצפייה), עמימות בכינויי הגוף בפרשת בורנאו טין, תעתיק לא אחיד של רוקפלר, והסמיכות הקרובה מדי בין רדינג להרדינג. אין שגיאות דקדוק שמשנות טענה. מספרים ולטינית לא נבדקו (שייכים ל-qa-audio). לא נבדק אם יצא תרגום עברי לשם הספר. 'זיכרונותיו של ספקולנט' הוא שם הכותרת באתר ואינו מאומת.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "אז פנו הקלויים שמכרו לו בחסר" },
+      "problem": "'הקלויים' פירושו 'מה שנקלה', ולא בעלי בתי קלייה. בהקראה, בלי הקשר, המאזין שומע 'הקלויים'. בספר מדובר ב-roasters.",
+      "evidence": { "url": "book-copy", "excerpt": "line 7719: The sellers of the contracts I held were roasters" },
+      "proposal": { "old": "אז פנו הקלויים שמכרו לו", "new": "אז פנו בעלי בתי הקלייה שמכרו לו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "ואף הבלתי ניתן לצפייה" },
+      "problem": "'ניתן לצפייה' פירושו 'ניתן לצפות בו' (כמו בתוכן טלוויזיה). הכוונה היא unforeseeable, ובעברית 'בלתי ניתן לחיזוי'. ההקשר מצביע על המשמעות, ולכן minor.",
+      "proposal": { "old": "ואף הבלתי ניתן לצפייה", "new": "ואף הבלתי ניתן לחיזוי" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "נשיא החברה דאג לשבת ליד אשתו בארוחת ערב" },
+      "problem": "ניסוח מגושם: 'אשתו' נשמע כאשת נשיא החברה, אבל מדובר באשת המספר. ההבחנה נשענת על מה שבא אחר כך. בספר, הנשיא (ויזנשטיין) דאג לשבת ליד גברת ליווינגסטון.",
+      "evidence": { "url": "book-copy", "excerpt": "line 8031-8041: I gave Mrs. Livingston a five-hundred-dollar bill... she met at a dinner the president of the Borneo Tin Company" },
+      "proposal": { "old": "נשיא החברה דאג לשבת ליד אשתו בארוחת ערב", "new": "נשיא החברה דאג לשבת ליד אשת המספר בארוחת ערב" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "באותו זמן הוא עצמו מכר את המניה בחסר" },
+      "problem": "הכינוי 'הוא' בפסקה הזאת עלול להתפרש כנשיא החברה. מי שמכר בחסר הוא המספר. בספר: I started by selling about ten thousand shares of Borneo (שורה 8126).",
+      "evidence": { "url": "book-copy", "excerpt": "line 8125-8126: I had decided to begin my bear operations that very day" },
+      "proposal": { "old": "באותו זמן הוא עצמו מכר", "new": "באותו זמן המספר עצמו מכר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "נשיא החברה, הוא מסיק, טעה גם בה וגם בו, כי הוא אינו לוקח טיפים" },
+      "problem": "שלושה כינויי גוף ('הוא' פעמיים, 'בו') בלי שמות ברורים. שני 'הוא' מתייחסים לאנשים שונים, ולכן קשה להבין בהקראה. מוצע להבהיר רק את הכינויים, בלי לשנות את המשמעות.",
+      "proposal": { "old": "נשיא החברה, הוא מסיק, טעה גם בה וגם בו, כי הוא אינו לוקח טיפים", "new": "המספר מסיק שנשיא החברה טעה גם בה וגם בו, כי המספר אינו לוקח טיפים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "שהבמאייר, נשיא חברת הסוכר" },
+      "problem": "תעתיק של Havemeyer כ'הבמאייר'. עם ה' הידיעה (ה-במאייר) נשמע כמו 'הבמאי'. מוצע 'הייבמאייר', הקרוב להגייה האנגלית. השם חוזר בפסקה ובפסקה הבאה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3228: H. O. Havemeyer, president of the company" },
+      "proposal": { "old": "שהבמאייר, נשיא חברת הסוכר", "new": "שהייבמאייר, נשיא חברת הסוכר" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "מניית רדינג סירבה לרדת" },
+      "problem": "'רדינג' (Reading) ו'הרדינג' (Harding, בית הברוקרים שחוזר שוב ושוב) נבדלים באות אחת, ובהקראה נשמעים כמעט זהים. מוצע 'רידינג' למסילה. אותה הצעה בפסקה 38, ראו language-08.",
+      "proposal": { "old": "מניית רדינג סירבה לרדת", "new": "מניית רידינג סירבה לרדת" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "למכור את מניית רדינג מבנקאי" },
+      "problem": "אותה הבחנה כמו language-07: 'רדינג' מול 'הרדינג'. להחיל יחד.",
+      "proposal": { "old": "למכור את מניית רדינג מבנקאי", "new": "למכור את מניית רידינג מבנקאי" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "בשביל רוג'רס וויליאם רוקפלר מכר" },
+      "problem": "אי עקביות: בפסקה 27 'ויליאם רוקפלר', כאן 'וויליאם'. בנוסף, 'רוג'רס וויליאם' נשמע כשם אחד של אדם אחד. מוצע כתיב אחד ו'ו' מפרידה ברורה.",
+      "proposal": { "old": "בשביל רוג'רס וויליאם רוקפלר מכר", "new": "בשביל רוג'רס ובשביל ויליאם רוקפלר מכר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "נדירים מי שיודעים גם לצדוק וגם לשבת בשקט" },
+      "problem": "אי התאמה בין 'נדירים' (רבים) ל'מי' (יחיד, כינוי כללי), והפועל 'לצדוק' אינו טבעי בהקראה בעברית כתובה. 'להיות צודק' טבעי יותר.",
+      "proposal": { "old": "נדירים מי שיודעים גם לצדוק וגם לשבת בשקט", "new": "נדירים האנשים שיודעים גם להיות צודקים וגם לשבת בשקט" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 14, "quote": "לצדוק בכיוון, לדבריו, אינו קשה" },
+      "problem": "אותו פועל, 'לצדוק', כמו ב-language-10. מוצע 'להיות צודק'.",
+      "proposal": { "old": "לצדוק בכיוון, לדבריו, אינו קשה", "new": "להיות צודק בכיוון, לדבריו, אינו קשה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "מסילת נורת'רן פסיפיק" },
+      "problem": "הכלל שבמילון (תורפ, תורנדייק): th נכתב ת בלי גרש, כי ת' לא נקרא באופן צפוי. כאן 'נורת'רן', ובפסקה 20 עוד פעמיים. מוצע 'נורתרן' בכל המקומות (שורות 35 ו-57 בקובץ). הכלל במילון הוא הצעה לכלל, ולכן ביטחון בינוני.",
+      "proposal": { "old": "מסילת נורת'רן פסיפיק", "new": "מסילת נורתרן פסיפיק" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "גרייט נורת'רן ונורת'רן פסיפיק" },
+      "problem": "אותו כלל כמו language-12: ת' בתוך 'נורת'רן'.",
+      "proposal": { "old": "גרייט נורת'רן ונורת'רן פסיפיק", "new": "גרייט נורתרן ונורתרן פסיפיק" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "בת'להם סטיל" },
+      "problem": "אותו כלל כמו language-12: Bethlehem, ת' בתוך מילה. מוצע 'בתלהם'.",
+      "proposal": { "old": "בת'להם סטיל", "new": "בתלהם סטיל" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "אז ביקש ממנו שותף בבית הבנקאות המוביל, דרך חבר, להפסיק למכור" },
+      "problem": "משפט שקשה להבין בקריאה ראשונה. 'דרך חבר' תלוי באוויר בין השותף לבין הפועל. מוצע סדר שבו ברור מי ביקש ומי העביר.",
+      "proposal": { "old": "אז ביקש ממנו שותף בבית הבנקאות המוביל, דרך חבר, להפסיק למכור", "new": "אז העביר לו חבר בקשה של שותף בבית הבנקאות המוביל: להפסיק למכור" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "אבל ההיסוס שלו מטריד את המספר" },
+      "problem": "'שלו' עלול להתפרש כהיסוס של המספר, אבל הכוונה להיסוס של המחיר. מוצע לנסח מחדש בלי לשנות משמעות.",
+      "proposal": { "old": "אבל ההיסוס שלו מטריד את המספר", "new": "אבל המחיר מהסס, וזה מטריד את המספר" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "וההנפקה נרשמה ביתר של עשרים וחמישה אחוזים" },
+      "problem": "'נרשמה ביתר' אינו ניסוח מקובל, ולמאזין לא ברור מה הנרשם. מוצע ניסוח ישיר.",
+      "proposal": { "old": "וההנפקה נרשמה ביתר של עשרים וחמישה אחוזים", "new": "ובהנפקה התקבלו הזמנות בעשרים וחמישה אחוזים יותר מהכמות שהוצעה" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "המספר ניצל את הקונים" },
+      "problem": "'ניצל' דו משמעי בהקראה (ניצל מסכנה / ניצל ביטוי). הכוונה לניצול הביקוש. מוצע 'ניצל את הביקוש'.",
+      "proposal": { "old": "המספר ניצל את הקונים", "new": "המספר ניצל את הביקוש" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "היה עושה מכה" },
+      "problem": "משלב: 'עושה מכה' הוא ז'רגון. עברית כתובה: 'היה מרוויח בגדול'.",
+      "proposal": { "old": "היה עושה מכה", "new": "היה מרוויח בגדול" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "חוזר לאותם עקרונות. לסחור" },
+      "problem": "אחרי הנקודה בא רצף של מקורות חסרי נשוא, שנקרא כמשפט שבור. נקודתיים מחברים אותו לפתיחה.",
+      "proposal": { "old": "חוזר לאותם עקרונות. לסחור", "new": "חוזר לאותם עקרונות: לסחור" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 48, "quote": "המספר מספר שבעבר האשימו" },
+      "problem": "חזרה צלילית ('המספר מספר') שמעיקה בהקראה.",
+      "proposal": { "old": "המספר מספר שבעבר האשימו", "new": "לדברי המספר, בעבר האשימו" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 32, "quote": "דוב פעיל בגודלו של המספר" },
+      "problem": "ניסוח מגושם. מוצע קצר יותר.",
+      "proposal": { "old": "דוב פעיל בגודלו של המספר", "new": "דוב פעיל כמוהו" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "שמונת אלפים מניות בערך נקוב מלא" },
+      "problem": "ניסוח מעורפל: לא ברור למאזין איך שלושים ושניים אלף מניות שוות שמונת אלפים מניות בערך נקוב. הבעיה בניסוח. אם יש בעיה בעובדה, היא שייכת ל-qa-facts. אין הצעה נקודתית בלי לעיין בעותק, כדי לא לשנות משמעות.",
+      "proposal": { "old": "שמונת אלפים מניות בערך נקוב מלא", "new": "לבדיקת העורך מול העותק: ניסוח קצר ובהיר יותר של היחס בין מספר המניות לערכן הנקוב" },
+      "confidence": 0.4
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 11, "quote": "נכשל בגלל התמחות יתר" },
+      "problem": "הצירוף 'הסוחר הטיפוסי לפי הסרט נכשל בגלל התמחות יתר' קשה להבנה בקריאה ראשונה. לא הצעתי נוסח כדי לא לשנות טענה. מומלץ שהעורך ישווה לעותק ויבהיר.",
+      "proposal": { "old": "נכשל בגלל התמחות יתר", "new": "לבדיקת העורך מול העותק: ניסוח שמבהיר במה הסוחר מתמחה יתר על המידה" },
+      "confidence": 0.4
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Jesse Lauriston Livermore", "he": "ליוורמור", "variants": ["ליברמור"] },
+    { "en": "Larry Livingston", "he": "לארי ליווינגסטון", "variants": [] },
+    { "en": "Havemeyer", "he": "הייבמאייר", "variants": ["הבמאייר"] },
+    { "en": "Reading (railroad)", "he": "רידינג", "variants": ["רדינג"] },
+    { "en": "Harding (brokerage, Ed Harding)", "he": "הרדינג", "variants": [] },
+    { "en": "William Rockefeller", "he": "ויליאם רוקפלר", "variants": ["וויליאם רוקפלר"] },
+    { "en": "Northern Pacific / Great Northern", "he": "נורתרן", "variants": ["נורת'רן"] },
+    { "en": "Bethlehem Steel", "he": "בתלהם", "variants": ["בת'להם"] },
+    { "en": "Partridge", "he": "פרטרידג'", "variants": [] },
+    { "en": "Percy Thomas", "he": "פרסי תומאס", "variants": [] },
+    { "en": "Williamson", "he": "ויליאמסון", "variants": [] },
+    { "en": "Fullerton", "he": "פולרטון", "variants": [] },
+    { "en": "James R. Keene", "he": "קין", "variants": [] },
+    { "en": "Addison Cammack", "he": "קמאק", "variants": [] }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "book": "competitive-strategy",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית כתובה, בהירה ועקבית, מתאימה להקראה. אין שגיאת דקדוק שמשנה משמעות, והתעתיק אחיד לאורך הסיכום (למשל ג'נרל אלקטריק, ג'נרל מוטורס, מקסוול האוס, פיליפ מוריס). אין התנגשות עם רשומות approved במילון. הבעיות הן ניסוחים מגושמים או דו-משמעיים בכמה משפטים (בעיקר 'חדרי קפה לצבעים', 'אילו כוחות השוק', 'ההשוואה עלתה'), כמה קלקים מאנגלית, והחזרה על 'בלשונו'. 34 ממצאים, כולם minor או style.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "שגוף הספר בה הוא הנוסח של אלף תשע מאות ושמונים, ולפניו מבוא חדש של המחבר" },
+      "problem": "משפט משועבד: 'שגוף הספר בה' ו'ולפניו' (הכינוי חוזר ל'גוף הספר' אף שהמבוא החדש קודם להדפסה כולה). קשה לעקוב בקריאה ראשונה.",
+      "proposal": { "old": "שגוף הספר בה הוא הנוסח של אלף תשע מאות ושמונים, ולפניו מבוא חדש של המחבר", "new": "שגוף הספר בה הוא הנוסח המקורי מאלף תשע מאות ושמונים, ובתחילתה מבוא חדש של המחבר" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 3, "quote": "והוא משיב שדבר סטטי לא היה בכוונתו" },
+      "problem": "'דבר סטטי לא היה בכוונתו' ניסוח מגושם. אפשר לומר את אותו הדבר קצר וטבעי יותר.",
+      "proposal": { "old": "והוא משיב שדבר סטטי לא היה בכוונתו", "new": "והוא משיב שלא התכוון לסטטיות" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "אין עדיין דבר שאני משוכנע לחזור בי ממנו" },
+      "problem": "'משוכנע לחזור בי' אינו תקין דקדוקית: משוכנע + שיש/שעליי. הציטוט מסומן 'בלשונו', ולכן התיקון רק דקדוקי ולא משנה משמעות.",
+      "proposal": { "old": "אין עדיין דבר שאני משוכנע לחזור בי ממנו", "new": "אין עדיין דבר שאני משוכנע שעליי לחזור בי ממנו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "לשאול שאלות כאלה בסדר, אבל לא לענות עליהן" },
+      "problem": "'בסדר' בהקראה נשמע כ'בסדר, אבל...' (הסכמה), לא כ'באופן מסודר'. בספר: שאלות נשאלות 'בצורה מסודרת ומשמעתית' ולא נענות.",
+      "evidence": { "url": "book-copy", "excerpt": "asking these questions in an organized and disciplined way rather than on answering them (שורה 810)" },
+      "proposal": { "old": "לשאול שאלות כאלה בסדר, אבל לא לענות עליהן", "new": "לשאול שאלות כאלה באופן מסודר, אבל לא לענות עליהן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "והציפיות של החברה הרחבה" },
+      "problem": "ב-46 הפסקאות 'החברה' היא התאגיד. כאן הכוונה לחברה במובן הציבור. בהקראה אין סימון, והמאזין עלול לשמוע 'ציפיות של החברה'.",
+      "evidence": { "url": "book-copy", "excerpt": "responsive to broader societal concerns (שורה 1046)" },
+      "proposal": { "old": "והציפיות של החברה הרחבה", "new": "והציפיות של הציבור הרחב" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "פוטנציאל הרווח האולטימטיבי בענף" },
+      "problem": "מילה לועזית שיש לה מקבילה עברית מקובלת.",
+      "proposal": { "old": "פוטנציאל הרווח האולטימטיבי בענף", "new": "פוטנציאל הרווח הסופי בענף" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 7, "quote": "היא נטועה במבנה הכלכלי, ונקבעת בחמישה כוחות" },
+      "problem": "'נקבעת בחמישה כוחות' אינו טבעי. 'נקבעת על ידי' ברור יותר.",
+      "proposal": { "old": "היא נטועה במבנה הכלכלי, ונקבעת בחמישה כוחות", "new": "היא נטועה במבנה הכלכלי, ונקבעת על ידי חמישה כוחות" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 7, "quote": "בלשונו: עוצמת התחרות בענף" },
+      "problem": "הפתיחה 'בלשונו' חוזרת שמונה פעמים בשש פסקאות (3, 7, 22, 25, 26, 34), בנוסח זהה. בהקראה זה נשמע כתבנית. אפשר לגוון חלק מהמופעים, למשל 'כדבריו' או 'במילותיו'.",
+      "proposal": { "old": "(אין תיקון נקודתי)", "new": "לגוון חלק מהמופעים של 'בלשונו'" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "דוחפת כל הזמן את התשואה כלפי רצפה, שהיא בקירוב" },
+      "problem": "'כלפי רצפה' מגושם וקשה להבנה בשמיעה ראשונה. הכוונה: מטה, עד רצפה.",
+      "proposal": { "old": "דוחפת כל הזמן את התשואה כלפי רצפה, שהיא בקירוב", "new": "דוחפת את התשואה כלפי מטה, אל רצפה שהיא בקירוב" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "נכנסה לשוק המציתים החד פעמיים בעלות נמוכה מאחרים" },
+      "problem": "'בעלות נמוכה מאחרים' משווה עלות לאנשים. צריך 'נמוכה יותר מזו של אחרים'.",
+      "proposal": { "old": "נכנסה לשוק המציתים החד פעמיים בעלות נמוכה מאחרים", "new": "נכנסה לשוק המציתים החד פעמיים בעלות נמוכה יותר מזו של אחרים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 13, "quote": "מוצר שנתפס כסחורה" },
+      "problem": "'סחורה' לבדה נשמעת כ'מוצרים' בכלל ולא כ-commodity (מוצר אחיד שאין בו ייחוד). בהקראה המשמעות מתערפלת.",
+      "proposal": { "old": "מוצר שנתפס כסחורה", "new": "מוצר שנתפס כסחורה אחידה וחסרת ייחוד" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "כשספקים או מלווים מממנים בקלות כניסה" },
+      "problem": "'מממנים בקלות כניסה' נקרא תחילה כ'מממנים בקלות' ואז 'כניסה'. סדר המילים מבלבל.",
+      "proposal": { "old": "כשספקים או מלווים מממנים בקלות כניסה", "new": "כשספקים או מלווים מממנים כניסה בקלות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "כך שמירה אנושית מול מערכות אזעקה אלקטרוניות, והתגובה הנכונה לדעתו היא לשלב ביניהן" },
+      "problem": "משפט בלי נשוא: 'כך שמירה אנושית מול מערכות אזעקה'. קשה להבנה בקריאה ראשונה. הפרדה לשני משפטים מבהירה בלי לשנות את הטענה.",
+      "proposal": { "old": "כך שמירה אנושית מול מערכות אזעקה אלקטרוניות, והתגובה הנכונה לדעתו היא לשלב ביניהן", "new": "כך, למשל, שמירה אנושית מול מערכות אזעקה אלקטרוניות. התגובה הנכונה, לדעתו, היא לשלב ביניהן" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "תשומת לב מיוחדת מגיעה לדבריו לתחליפים שהיחס שלהם משתפר" },
+      "problem": "'תשומת לב מגיעה ל...' הוא קלק מ-deserve. בעברית 'ראויים לתשומת לב'.",
+      "proposal": { "old": "תשומת לב מיוחדת מגיעה לדבריו לתחליפים שהיחס שלהם משתפר", "new": "לדבריו, ראויים לתשומת לב מיוחדת תחליפים שהיחס שלהם משתפר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "קבוצת קונים חזקה, לפי פורטר, כשהיא מרוכזת" },
+      "problem": "חסר נשוא: 'קבוצת קונים חזקה, ... כשהיא'. נקרא כצירוף שם ולא כמשפט.",
+      "proposal": { "old": "קבוצת קונים חזקה, לפי פורטר, כשהיא מרוכזת", "new": "קבוצת קונים היא חזקה, לפי פורטר, כשהיא מרוכזת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 16, "quote": "ייצרו חלק מצורכיהן ברכיב מסוים בעצמן" },
+      "problem": "'חלק מצורכיהן ברכיב מסוים' מגושם ומרוחק מהפועל. סדר טבעי יותר מבהיר מה יוצר ומה נקנה.",
+      "proposal": { "old": "ייצרו חלק מצורכיהן ברכיב מסוים בעצמן", "new": "ייצרו בעצמן חלק מהכמות שהן צריכות מרכיב מסוים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "פורטר מדגיש שיש לראות גם בעבודה ספק" },
+      "problem": "'בעבודה' דו-משמעי בשמיעה (בַּעֲבוֹדָה). הכוונה לכוח העבודה, כלומר עובדים.",
+      "proposal": { "old": "פורטר מדגיש שיש לראות גם בעבודה ספק", "new": "פורטר מדגיש שיש לראות גם בכוח העבודה ספק" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 18, "quote": "שיוצרת עמדה בת הגנה מול חמשת הכוחות" },
+      "problem": "'עמדה בת הגנה' קלק מ-defendable. מופיע גם בפסקה 37 ('עמדה בת הגנה'). 'עמדה שאפשר להגן עליה' טבעי יותר להקראה. אם מתקנים, לתקן בשני המקומות.",
+      "proposal": { "old": "שיוצרת עמדה בת הגנה מול חמשת הכוחות", "new": "שיוצרת עמדה שאפשר להגן עליה מול חמשת הכוחות" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 18, "quote": "עוד הוא מוסיף שהוויכוח על גבולות הענף" },
+      "problem": "'עוד' ו'מוסיף' מיותרים יחד.",
+      "proposal": { "old": "עוד הוא מוסיף שהוויכוח על גבולות הענף", "new": "הוא מוסיף שהוויכוח על גבולות הענף" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "וחדרי קפה לצבעים" },
+      "problem": "'צבעים' בהקשר הזה הם צבעי בניין (אנשי מקצוע), אבל במשפט שקודם 'צבעים מקצועיים' הם החומר. בהקראה 'חדרי קפה לצבעים' נשמע חסר משמעות. בספר: חדרי קפה חינם לצבעים המקצועיים.",
+      "evidence": { "url": "book-copy", "excerpt": "free coffee rooms designed to provide a home for professional painters (שורות 2815-2816)" },
+      "proposal": { "old": "וחדרי קפה לצבעים", "new": "וחדרי קפה לעובדי הצביעה המקצועיים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "פורטר פיינט, למשל, התמקדה בצבעים מקצועיים ולא בשוק העשה זאת בעצמך" },
+      "problem": "שם החברה 'פורטר פיינט' נשמע כמו שם המחבר, ועלול לבלבל במשפט שמדבר על 'פורטר'. הוספת 'חברת הצבעים' מבהירה. כמו כן 'בשוק העשה זאת בעצמך' בלי סימון שם הוא מגושם.",
+      "evidence": { "url": "book-copy", "excerpt": "Porter Paint focuses on the professional painter rather than the do-it-yourself market (שורה 2812)" },
+      "proposal": { "old": "פורטר פיינט, למשל, התמקדה בצבעים מקצועיים ולא בשוק העשה זאת בעצמך", "new": "חברת הצבעים פורטר פיינט, למשל, התמקדה בצבעים מקצועיים ולא בשוק של \"עשה זאת בעצמך\"" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "מרטין בראואר, מפיץ המזון השלישי בגודלו בארצות הברית, צמצמה" },
+      "problem": "אי התאמה במין: 'מפיץ ... בגודלו' (זכר) ו'צמצמה' (נקבה). בהמשך 'היא אינה המפיץ הזול ביותר' מוסיף לבלבל.",
+      "proposal": { "old": "מרטין בראואר, מפיץ המזון השלישי בגודלו בארצות הברית, צמצמה", "new": "מרטין בראואר, חברת הפצת המזון השלישית בגודלה בארצות הברית, צמצמה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "החברה התקועה באמצע מובטחת כמעט ברווחיות נמוכה" },
+      "problem": "'מובטחת ברווחיות' אינו תקין. הציטוט מסומן 'בלשונו', והתיקון לא משנה משמעות: 'almost guaranteed low profitability'.",
+      "evidence": { "url": "book-copy", "excerpt": "The firm stuck in the middle is almost guaranteed low profitability (שורה 2964)" },
+      "proposal": { "old": "החברה התקועה באמצע מובטחת כמעט ברווחיות נמוכה", "new": "לחברה התקועה באמצע כמעט מובטחת רווחיות נמוכה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "ימצאו תת שוק בתוך היעד וימקדו טוב יותר" },
+      "problem": "'וימקדו טוב יותר' בלי מושא. חסר 'את עצמם' או 'את המיקוד'.",
+      "proposal": { "old": "ימצאו תת שוק בתוך היעד וימקדו טוב יותר", "new": "ימצאו תת שוק בתוך היעד וימקדו את עצמם טוב יותר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "ההשוואה עלתה למקסוול האוס הרבה יותר" },
+      "problem": "'ההשוואה עלתה' אינו ברור. בספר העלות היא של התאמה למהלך המחירים (matching these cuts).",
+      "evidence": { "url": "book-copy", "excerpt": "the cost of matching these cuts were enormous for Maxwell House (שורות 4336-4337)" },
+      "proposal": { "old": "ההשוואה עלתה למקסוול האוס הרבה יותר", "new": "ההתאמה להורדות המחירים עלתה למקסוול האוס הרבה יותר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "וחלקם בלופים שנועדו להטעות" },
+      "problem": "'בלופים' סלנג. יש מקבילה כתובה.",
+      "proposal": { "old": "וחלקם בלופים שנועדו להטעות", "new": "וחלקם הטעיות מכוונות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-27",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "כדאי לזהות מוקד רצוי מוקדם" },
+      "problem": "'רצוי מוקדם' שתי מילים צמודות שנשמעות כ'רצוי' בהמלצה. קשה לשמוע שהכוונה 'בשלב מוקדם'.",
+      "proposal": { "old": "כדאי לזהות מוקד רצוי מוקדם", "new": "כדאי לזהות מוקד רצוי בשלב מוקדם" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-28",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "הריכוזיות עלתה ביותר משתי נקודות אחוז בשישים ותשעה, וירדה כך בחמישים ושניים" },
+      "problem": "'בשישים ותשעה' בלי 'מהם', ו'וירדה כך' סתום. בספר: ב-69 ענפים עלתה ביותר מ-2 נקודות אחוז, וב-52 ירדה.",
+      "evidence": { "url": "book-copy", "excerpt": "69 increased in 4-firm concentration more than 2 percentage points, whereas 52 decreased more (שורות 9700-9701)" },
+      "proposal": { "old": "הריכוזיות עלתה ביותר משתי נקודות אחוז בשישים ותשעה, וירדה כך בחמישים ושניים", "new": "הריכוזיות עלתה ביותר משתי נקודות אחוז בשישים ותשעה מהם, וירדה בהיקף דומה בחמישים ושניים מהם" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-29",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "נושאים באותן תקורות ומטרות כמו תאגיד" },
+      "problem": "'נושאים במטרות' צירוף לא תקין. אפשר: יש להם אותן תקורות ומטרות.",
+      "proposal": { "old": "נושאים באותן תקורות ומטרות כמו תאגיד", "new": "יש להם אותן תקורות ומטרות כמו לתאגיד" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-30",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "גודל היעילות של מפעל מודרני" },
+      "problem": "צירוף לא טבעי. המונח המקובל: הגודל היעיל.",
+      "proposal": { "old": "גודל היעילות של מפעל מודרני", "new": "הגודל היעיל של מפעל מודרני" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-31",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "חישוב הזרם המהוון פשוט" },
+      "problem": "'הזרם המהוון' אינו מונח מקובל. בספר discounted cash flow, ובעברית 'היוון תזרימי מזומנים'.",
+      "evidence": { "url": "book-copy", "excerpt": "complexity of the discounted cash flow cal- (שורה 15742)" },
+      "proposal": { "old": "חישוב הזרם המהוון פשוט", "new": "חישוב היוון תזרימי המזומנים פשוט" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-32",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "אסטרטגיה של קדימה, תפיסת חלק גדול מהשוק כדי להרתיע אחרים," },
+      "problem": "'אסטרטגיה של קדימה' נשמע כקריאה ('קדימה!') ולא כמונח. בספר preemptive strategy.",
+      "evidence": { "url": "book-copy", "excerpt": "preemptive strategy, in which the firm seeks to lock up a major por- (שורות 16203-16204)" },
+      "proposal": { "old": "אסטרטגיה של קדימה, תפיסת חלק גדול מהשוק כדי להרתיע אחרים,", "new": "אסטרטגיית תפיסה מוקדמת, כלומר תפיסת חלק גדול מהשוק כדי להרתיע אחרים," },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-33",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "אילו כוחות השוק פעלו בשלמות, אף" },
+      "problem": "'אילו כוחות השוק' נקרא תחילה כשאלה ('אילו כוחות?'). 'אילו' כמילת תנאי צריכה להיות לפני הפועל.",
+      "proposal": { "old": "אילו כוחות השוק פעלו בשלמות, אף", "new": "אילו פעלו כוחות השוק בשלמות, אף" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-34",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "לצידה מוצג מסך האטרקטיביות" },
+      "problem": "'מסך' (screen) נשמע כצג. בשיטה מדובר במטריצה. ובכתיב: 'לצדה'.",
+      "evidence": { "url": "book-copy", "excerpt": "Company Position/Industry Attractiveness Screen (שורה 17353)" },
+      "proposal": { "old": "לצידה מוצג מסך האטרקטיביות", "new": "לצדה מוצגת מטריצת האטרקטיביות" },
+      "confidence": 0.65
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "General Electric", "he": "ג'נרל אלקטריק", "variants": ["גנרל אלקטריק", "ג'נרל אלקטרי"] },
+    { "en": "General Motors", "he": "ג'נרל מוטורס", "variants": ["גנרל מוטורס"] },
+    { "en": "IBM", "he": "איי בי אם", "variants": ["יבם"] },
+    { "en": "Texas Instruments", "he": "טקסס אינסטרומנטס", "variants": [] },
+    { "en": "Philip Morris", "he": "פיליפ מוריס", "variants": ["פיליפ מורים"] },
+    { "en": "Maxwell House", "he": "מקסוול האוס", "variants": ["מקסוול הואוס"] },
+    { "en": "Xerox", "he": "זירוקס", "variants": ["זרוקס"] },
+    { "en": "Procter & Gamble", "he": "פרוקטר אנד גמבל", "variants": ["פרוקטר וגמבל"] },
+    { "en": "Martin-Brower", "he": "מרטין בראואר", "variants": ["מרטין בראוור"] },
+    { "en": "Porter Paint", "he": "פורטר פיינט", "variants": [] },
+    { "en": "Bowmar", "he": "באומר", "variants": ["בומר"] },
+    { "en": "Thomas Schelling", "he": "תומס שלינג", "variants": ["תומאס שלינג"] },
+    { "en": "Kathryn Harrigan", "he": "קתרין הריגן", "variants": ["קת'רין הריגן"] },
+    { "en": "Kenneth Andrews", "he": "קנת אנדרוז", "variants": ["קנת' אנדרוז"] }
+  ]
+}

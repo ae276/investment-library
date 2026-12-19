@@ -1,0 +1,36 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 6,
+    "severity": "minor",
+    "location": {
+      "paragraph": 1,
+      "quote": "ז׳אק"
+    },
+    "problem": "גרש עברי ׳ במקום אפוסטרוף '",
+    "proposal": {
+      "old": "׳",
+      "new": "'"
+    },
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 6,
+    "severity": "minor",
+    "location": {
+      "paragraph": 39,
+      "quote": "ז׳אק"
+    },
+    "problem": "גרש עברי ׳ במקום אפוסטרוף '",
+    "proposal": {
+      "old": "׳",
+      "new": "'"
+    },
+    "confidence": 1
+  }
+]

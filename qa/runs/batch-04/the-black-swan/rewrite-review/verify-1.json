@@ -1,0 +1,27 @@
+{
+  "book": "the-black-swan",
+  "round": 1,
+  "result": "fail",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [
+    {
+      "id": "verify-01",
+      "severity": "minor",
+      "dimension": "language",
+      "rule": "תעתיק עקבי (מחוון, ממד language; tts-rules כלל 9)",
+      "location": { "paragraph": 48, "line": 113, "quote": "הוענק הפרס למיירון שולז ולרוברט מרטון הבן" },
+      "problem": "בהכרעות audio-03 ו-language-01 העורך שינה את הכתיב של Myron Scholes מ'שולס' ל'שולז'. בספרייה הכתיב העקבי הוא 'שולס': 13 הופעות ב-capital-ideas, capital-ideas-evolving, principles-of-corporate-finance, financial-modeling, efficiently-inefficient-lasse-pedersen, fooled-by-randomness-nassim-taleb ועוד, ו'שולז' מופיע רק בספר הזה. זו גם הצורה המקובלת בעברית ('מודל בלק-שולס'), וסוקר הלשון הציע את 'שולס' כצורה הקנונית למילון ואת 'שולז' כגרסה. העורך עצמו ציין שהדבר דורש הכרעה במילון.",
+      "fix": "להחזיר ל'שולס' בשתי ההופעות בפסקה 48 (שורה 113): 'למיירון שולז ולרוברט' -> 'למיירון שולס ולרוברט', ו-'שולז ומרטון היו' -> 'שולס ומרטון היו'. שאר התיקון של language-01 (זוכי הפרס, בַּשְׁלְיֶה) נשאר. למתזמר: להוסיף ל-qa/glossary.yml את Myron Scholes = 'שולס' (גרסאות: 'שולז', 'שולטס')."
+    }
+  ],
+  "checks": {
+    "changes_match_decisions": "כל 25 השורות ששונו בין before.md לקובץ הנוכחי מוסברות בהכרעות. החלה חוזרת של כל ה-old->new על before.md נותנת קובץ זהה לקובץ הנוכחי. כל הכרעות accept/modify הוחלו (שני הפריטים של audio-03 על בשלייה ושולס הוחלו בתוך language-01, כפי שהעורך ציין).",
+    "new_errors": "כל השינויים העובדתיים אומתו בעותק: Elster ושני העניינים הקשורים (11952-11968), Mandelbrotian randomness (2182-2183), סקסטוס והאסכולה האמפירית (2476-2497), הערת השוליים על הקריירה (1631-1639), האסימטריה כרעיון המרכזי (8563, 8589-8591), odds are (414-415), do not usually have experts (6264), Mother Nature ו-convexity (12134, 12323-12325), LTCM בפרק 4 (2402-2404), Scholes and Merton made the formula dependent on the Gaussian (11022-11024), הבנקים ב-1982 (2378-2382), tamed uncertainty (637), authoritative and learned people (1091-1092), chess grand masters / chess masters (2988, 6248), foam from the horse's mouth (8351), very small and very numerous (11365), תוכן העניינים של החלק הרביעי (276-281), התיאור העצמי בפרק 19 (11587-11590). התוספות בחיבור באות מהספר עצמו, שכבר רשום בפרק המקורות.",
+    "meaning_preserved": "תיקוני הלשון וההקראה לא שינו טענה. language-01 תיקן ייחוס שגוי (השניים = בשלייה ותורפ) לשולס ומרטון, כמו בספר.",
+    "front_matter": "לא השתנה (שורות 1-17 זהות).",
+    "lint": "node scripts/qa-lint.mjs the-black-swan --json מחזיר [] , כמו lint.json. אין ממצא חדש."
+  },
+  "score_notes": "accuracy, fidelity, coverage, structure: כל ממצאי הגוף תוקנו, ונשארו רק ממצאי style שנדחו. הציונים שמתחת ל-5 נובעים מהשאלות הפתוחות ברמת הכתיבה מחדש (q1-q3): ה-blurb מתאר 'היצירה המקורית מ-2007', 'לא התוספת מ-2010' ו'נשענת על ביקורות מקצועיות', וזה סותר את הגוף (accuracy). 'הזנחת שינוי איטי' מוצג כביקורת שהספר מקבל, והספר עצמו כותב שיש ברבורים שנבנים לאט (fidelity). ה-blurb ארוך מכלל שניים-שלושה המשפטים, וחסרה הערת מהדורה (structure). language: 'נאסים' ב-blurb מול 'נסים', רווח חסר ב-note ('המקורית2007'), ו-verify-01. audio: כל ממצאי ההקראה תוקנו ו-lint נקי. risk: q4 ו-q5 פתוחות, אבל הסוקר מצא שהטענות מיוחסות ונאמנות לספר, ואין ממצא critical.",
+  "summary": "התיקונים של העורך תואמים את ההכרעות, אומתו מול העותק ולא הכניסו טעות חדשה. ה-lint נקי וה-front matter לא השתנה. בעיה חדשה אחת: הכתיב 'שולז' סוטה מ'שולס' הנהוג בספרייה, וצריך להחזיר אותו בשתי ההופעות בפסקה 48. כל השערים עוברים."
+}

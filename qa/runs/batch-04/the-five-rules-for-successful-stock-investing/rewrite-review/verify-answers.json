@@ -1,0 +1,21 @@
+{
+  "book": "the-five-rules-for-successful-stock-investing",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 4,
+    "coverage": 5,
+    "structure": 5,
+    "language": 4,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "השינוי היחיד הוא הסרת provenance (q1). year נשאר 2003, כמו שהומלץ ב-q2, וה-lint נקי. accuracy עלה ל-5 כי facts-05 נסגר בהכרעת q2: הגוף ופרק המקורות כבר מציינים את זכויות היוצרים של 2004. fidelity-08, ממצאי ה-language שנדחו ו-audio-04 עדיין מורידים."
+}

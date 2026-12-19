@@ -1,0 +1,61 @@
+{
+  "book": "inside-the-yield-book",
+  "reviewer": "facts",
+  "run": "batch-04",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו 182 טענות בטקסט המוקרא (4,993 מילים, 39 פסקאות) מול העותק של מהדורת 2004: שנים, מספרים ודוגמאות מכל חמשת עשר הפרקים, הקדמת קאופמן, ההקדמה ההיסטורית והפרק החדש של לייבוביץ, שמונת הציטוטים ופרטי המחברים. 178 אומתו, 4 סותרות את העותק בפרט משני (כולן minor: מיקום הציטוט ופתיחת הקדמת קאופמן, 'מיד' במקום 'כעבור שבוע', ותיאור לימודי הומר שהספר עצמו מתאר בשתי דרכים), 0 לא ניתנות לאימות. כל המספרים שהטיעון נשען עליהם (58 אחוז, 7.07 ו-9.01, 2 ו-86 אחוז, 109 ו-34 שנה, 66 ו-9 נקודות בסיס, 129 ו-4.3, 91.4, 169.2 ו-24.5, 914 ו-37, 20 עד 29, 20 עד 23 ו-46.68, 4.87, 4.51 ו-4.36, רדינגטון 1952, מקולי 1938) תואמים לטקסט הרץ. ממצא נוסף אחד (facts-05) מוסיף מקור מאומת לשאלה q3 על מהדורת 2013. בוצעו שאילתת חיפוש אחת ושליפה אחת; לא נותרו טענות לא בדוקות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "בסיום ההקדמה הוא קובע, בלשונו:" },
+      "problem": "הציטוט של קאופמן אינו בסיום ההקדמה. הוא בפסקה השלישית מתוך שש, ואחריו קאופמן מתאר את הקריירה של לייבוביץ בסלומון ובטיאה קרף. הציטוט עצמו מדויק.",
+      "evidence": { "url": "book-copy", "line": 354, "excerpt": "The insights and observations in Inside the Yield Book are as true today as they were then." },
+      "proposal": { "old": "בסיום ההקדמה הוא קובע, בלשונו:", "new": "על הספר עצמו הוא קובע, בלשונו:" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "קאופמן פותח בהסבר לשם הספר." },
+      "problem": "קאופמן פותח בזיכרון מ-1969, כשהומר ביקש ממנו לפגוש את לייבוביץ, ובהצטרפות של הומר לסלומון. ההסבר לשם הספר בא רק בפסקה השנייה. אין לזה השפעה על המשמעות.",
+      "evidence": { "url": "book-copy", "line": 310, "excerpt": "I STILL RECALL when in 1969 Sidney Homer asked me to meet with Martin Leibowitz" },
+      "proposal": { "old": "קאופמן פותח בהסבר לשם הספר.", "new": "בתחילת ההקדמה מסביר קאופמן את שם הספר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "הומר כתב מיד טיוטה של מזכר" },
+      "problem": "לפי לייבוביץ, הומר איתר אותו כעבור שבוע, כשהיה בחופשה בפלורידה, וכבר הכין טיוטה. 'מיד' אינו מדויק.",
+      "evidence": { "url": "book-copy", "line": 617, "excerpt": "A week later, while I was on vacation in Florida, Sidney tracked me down" },
+      "proposal": { "old": "הומר כתב מיד טיוטה של מזכר", "new": "כעבור שבוע כבר כתב הומר טיוטה של מזכר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "הוא סיים לימודי קלאסיקה בהרווארד בשלוש שנים" },
+      "problem": "הספר מתאר את לימודי הומר בשתי דרכים. בהקדמה של 2004 (שורה 433) לייבוביץ כותב 'finishing an education in classics at Harvard in three years'. בדף על המחברים (שורות 11930-11931) כתוב 'graduated magna cum laude from Harvard College with a concentration in philosophy'. ייתכן שהשניים מתיישבים (השכלה קלאסית לצד התמחות בפילוסופיה). הסיכום מוסר נאמנה את דברי לייבוביץ, ולא הכרעתי ביניהם. ההצעה רק מבהירה שזה תיאור של לייבוביץ.",
+      "evidence": { "url": "book-copy", "line": 433, "excerpt": "cation in classics at Harvard in three years" },
+      "proposal": { "old": "הוא סיים לימודי קלאסיקה בהרווארד בשלוש שנים", "new": "לדבריו, הוא סיים לימודי קלאסיקה בהרווארד בשלוש שנים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "התוספות של המהדורה השלישית משנת 2013 אינן בעותק ולא סוכמו." },
+      "problem": "מידע חדש לשאלה q3, ולא שאלה כפולה. דף המו\"ל של וויילי מאמת שיש מהדורה שלישית: מאי 2013, ISBN 978-1-118-39013-9. המחברים בה הם לייבוביץ, אנתוני בובה, סטנלי קוגלמן והומר. היא כוללת הקדמה חדשה ו'over one hundred pages of new material on the role of bonds within the total portfolio', ובהם חלק בשם 'Duration Targeting: A New Look at Bond Portfolios'. לכן המשפט בפרק המקורות נכון, וגם השם של בובה וקוגלמן בסיכום הקודם נכון. אם אסף יבחר באפשרות השנייה של q3, זה מקור מאומת לפסקה על מהדורת 2013. הגוף המוקרא אינו מושפע.",
+      "evidence": { "url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/inside-the-yield-book-978-1-118-39013-9", "excerpt": "This edition updates the widely respected classic with new material from Martin L. Leibowitz." },
+      "proposal": { "old": "", "new": "אין תיקון נקודתי. המידע עובר להכרעה של אסף בשאלה q3 (subtitle וכיסוי של מהדורת 2013)." },
+      "confidence": 0.9
+    }
+  ]
+}

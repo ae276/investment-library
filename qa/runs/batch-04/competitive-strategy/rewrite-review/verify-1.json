@@ -1,0 +1,42 @@
+{
+  "book": "competitive-strategy",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 5, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "diff_vs_decisions": "כל 51 הממצאים מכוסים ב-39 הכרעות. החלתי את כל זוגות old/new על before.md: כל old מופיע פעם אחת בדיוק, והתוצאה זהה בית-בבית לקובץ הנוכחי. אין שינוי בלי הכרעה, ואין הכרעת accept/modify שלא הוחלה.",
+    "front_matter": "זהה ל-before.md.",
+    "lint": "node scripts/qa-lint.mjs competitive-strategy --json החזיר []. גם lint.json ריק, ולכן אין ממצא חדש.",
+    "facts_vs_copy": [
+      { "decision": "facts-01", "url": "book-copy", "location": "שורות 5976-5979", "excerpt": "logical price points, percentage markup pricing rules, round-number divisions of market shares, informal sharings of the market on some geographic", "ok": true },
+      { "decision": "facts-02", "url": "book-copy", "location": "שורות 3182-3185", "excerpt": "the cost differential between broad-range competitors and the focused firm widens to eliminate the cost advantages", "ok": true },
+      { "decision": "fidelity-01", "url": "book-copy", "location": "שורה 13787, עמ' 278 (עמוד PDF 307), ומפתח שורה 18897", "excerpt": "modern high-speed steel mills have a minimum efficient scale ... High speed steel industry, 278", "ok": true },
+      { "decision": "fidelity-02", "url": "book-copy", "location": "שורות 13943-13950, 13998, 14088, 14103", "excerpt": "Some of these impediments are economic ... A third category ... institutional or governmental ... perceptual or resource limitations", "ok": true },
+      { "decision": "fidelity-03", "url": "book-copy", "location": "שורה 2975", "excerpt": "Clark Equipment may well be stuck in the middle", "ok": true },
+      { "decision": "fidelity-04", "url": "book-copy", "location": "שורות 17166-17167, 17183-17200", "excerpt": "Portfolio Techniques In Competitor Analysis ... discussing their use in competitor analysis", "ok": true },
+      { "decision": "coverage-01", "url": "book-copy", "location": "שורות 11416-11422; 12494-12497", "excerpt": "the early markets often exert a major influence ... Tighter budgeting, stricter control, and new performance-based incentive systems may well be required", "ok": true },
+      { "decision": "coverage-02", "url": "book-copy", "location": "שורות 15441-15466", "excerpt": "a firm should always consider the option of contracting with an independent entity", "ok": true },
+      { "decision": "audio-02/language-23", "url": "book-copy", "location": "שורה 2964", "excerpt": "The firm stuck in the middle is almost guaranteed low profitability", "ok": true },
+      { "decision": "language-03", "url": "book-copy", "location": "שורות 507-508", "excerpt": "there is nothing yet that I am persuaded to retract", "ok": true },
+      { "decision": "language-04", "url": "book-copy", "location": "שורה 811", "excerpt": "asking these questions in an organized and disciplined way rather than on answering them", "ok": true },
+      { "decision": "language-13/14", "url": "book-copy", "location": "שורות 2165-2168", "excerpt": "the appropriate response of security guard firms is probably to offer packages of guards and electronic systems", "ok": true },
+      { "decision": "language-20/21", "url": "book-copy", "location": "שורות 2812-2817", "excerpt": "Porter Paint focuses on the professional painter ... free coffee rooms ... at factory stores", "ok": true },
+      { "decision": "language-22", "url": "book-copy", "location": "שורות 2840-2841", "excerpt": "Martin-Brower, the third largest food distributor in the United States", "ok": true },
+      { "decision": "language-25", "url": "book-copy", "location": "שורות 4335-4337", "excerpt": "the cost of matching these cuts were enormous for Maxwell House", "ok": true },
+      { "decision": "language-28", "url": "book-copy", "location": "שורות 9699-9701", "excerpt": "69 increased in 4-firm concentration more than 2 percentage points, whereas 52 decreased more", "ok": true }
+    ],
+    "meaning_preserved": "תיקוני הלשון וההקראה לא שינו טענה. כל שמונת הציטוטים עדיין מסומנים במילים ('בלשונו', 'ובמילותיו', 'ובמשפט נוסף כתב', 'כך הוא כותב'), ואחרי כל ציטוט שגבולו היה עמום יש עכשיו חזרה מפורשת לקול הסיכום. הצמצום של טיימקס וג'ילט לא הסיר טענה, והמחיקה של בחירת הקונים בפסקת כוח הקונים חוזרת בפסקה על הפרק השישי.",
+    "notes_not_blocking": [
+      "בתוספת על בגרות כתוב 'ולעיתים קרובות', ובספר 'may well be required'. הסטייה בדרגת הוודאות קטנה ולא משנה את הטענה.",
+      "בתוספת על החוזה כתוב 'חוזה ארוך טווח', ובספר 'long-term or even short-term contract'. זה צמצום קל ולא טעות.",
+      "בספר החלוקה המוסכמת היא 'on some geographic or customer basis', והסיכום אומר רק 'לפי אזורים'. זה ניסוח שהיה כבר לפני הסבב ולא נפתח עליו ממצא."
+    ],
+    "open_items_affecting_scores": [
+      "fidelity: שאלה q1 פתוחה. ה-blurb עדיין אומר שהסיכום מבוסס על ביקורות ושהספר לא נקרא, וזה סותר את הגוף ואת פרק המקורות. הפריט הזה משפיע גם על q3 (src: true).",
+      "language: language-26 ('בלופים', minor) נדחה ונשאר פתוח. שאלה q4 (תעתיקים שאינם במילון) פתוחה."
+    ]
+  },
+  "summary": "כל השינויים תואמים בדיוק את 39 ההכרעות, ה-front matter לא השתנה וה-lint נקי. כל תיקון עובדתי וכל השלמה אומתו מול העותק. הציונים שלא מגיעים ל-5 נובעים מה-blurb הסותר (q1) ומ'בלופים' ומהמילון (q4), שכולם עדיין פתוחים. אין ממצא critical."
+}

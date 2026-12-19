@@ -1,0 +1,21 @@
+{
+  "book": "the-little-book-that-builds-wealth",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "השינוי היחיד בספר הוא הסרת provenance (q1). q2 ('מורנינגסטאר' אושר במילון לכל הספרייה) הוחלה במילון, וה-lint נקי. fidelity ו-language עלו ל-5. structure נשאר 4 בגלל structure-01, שטופל רק בחלקו."
+}

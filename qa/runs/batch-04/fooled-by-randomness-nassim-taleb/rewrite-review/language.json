@@ -1,0 +1,266 @@
+{
+  "book": "fooled-by-randomness-nassim-taleb",
+  "reviewer": "language",
+  "round": "rewrite-review",
+  "scores": { "language": 4 },
+  "gates": {},
+  "summary": "עברית כתובה, זורמת וברורה להקראה, בלי סלנג משמעותי ובלי שגיאות דקדוק שמשנות משמעות. התעתיק עקבי (נירו, ג'ון, שילר, סורוס, פופר, כהנמן וטברסקי כתובים בצורה אחת), ואין הפרה של רשומה approved במילון. הממצאים הם תיקוני דקדוק נקודתיים (הדמה במקום דימה, סמיכות עם אותן, חסר ש' אחרי לדמיין), שלושה מקומות שבהם ההקראה עלולה להתבלבל (שנתיים, נכונות, שרת), כמה ניסוחים מגושמים או דו-משמעיים, ומילה לועזית אחת עם מקבילה עברית (בוסים). 24 ממצאים: 18 minor ו-6 style. לא נבדקו עובדות. אין חפיפה עם השאלות q1-q4 ב-decisions.json.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "בעזרתם הדמה אוכלוסיות של סוחרים" },
+      "problem": "הצורה \"הדמה\" אינה פועל תקני. הפועל הוא \"דימה\" (לדמות). \"הדמה\" נקרא כשם עצם או כשגיאה.",
+      "evidence": null,
+      "proposal": { "old": "בעזרתם הדמה אוכלוסיות", "new": "בעזרתם דימה אוכלוסיות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "וטאלב מקניית אותן אופציות" },
+      "problem": "סמיכות שגויה: \"קניית\" (נסמך) לא יכול להיסמך ל\"אותן אופציות\". גם הפועל חסר בחצי המשפט השני, וההקבלה לא ברורה בשמיעה.",
+      "evidence": null,
+      "proposal": { "old": "וטאלב מקניית אותן אופציות", "new": "וטאלב מתפרנס מקניית אופציות כאלה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "טאלב מציע לדמיין את אותו ספר נכתב בשנת" },
+      "problem": "\"לדמיין את אותו ספר נכתב\" אינו תקין. חסרה מילת קישור לפני הפועל הסביל.",
+      "evidence": null,
+      "proposal": { "old": "טאלב מציע לדמיין את אותו ספר נכתב בשנת", "new": "טאלב מציע לדמיין שאותו ספר נכתב בשנת" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "הסתפק בדוחות חודשיים, ואולי אף שנתיים" },
+      "problem": "\"שנתיים\" הוא הומוגרף: שנתַיים (שתי שנים) או שנתִיים (פעם בשנה). בהקראה סביר שייקרא \"שְׁנָתַיִם\", ובקריאה ראשונה המשפט נשמע כמו \"דוחות כל שנתיים\". כאן הכוונה לדוחות שנתיים. ייתכן שחופף ל-qa-audio.",
+      "evidence": null,
+      "proposal": { "old": "ואולי אף שנתיים", "new": "ואולי אף בדוחות של פעם בשנה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "בין נכונות לבין בהירות" },
+      "problem": "\"נכונות\" בעברית היא בעיקר willingness (\"נכונות לעזור\"). המקור: correctness vs. intelligibility. המאזין עלול להבין \"בין נכונות (רצון) לבהירות\".",
+      "evidence": { "url": "book-copy", "excerpt": "line 1852: \"Beware the confusion between correctness and intelligibility.\"" },
+      "proposal": { "old": "בין נכונות לבין בהירות", "new": "בין היותו נכון לבין היותו מובן" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "כשטאלב רואה משקיע שעוקב אחרי תיקו במחירים חיים בטלפון, הוא כותב, הוא מחייך" },
+      "problem": "\"הוא כותב\" עומד בין שני \"הוא\", ובשמיעה לא ברור מי כותב ומי מחייך. משפט שקשה להבין בקריאה ראשונה.",
+      "evidence": null,
+      "proposal": { "old": "כשטאלב רואה משקיע שעוקב אחרי תיקו במחירים חיים בטלפון, הוא כותב, הוא מחייך", "new": "טאלב כותב שכשהוא רואה משקיע שעוקב אחרי תיקו במחירים חיים בטלפון, הוא מחייך" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "הוא מנסה להרוויח מאירועים נדירים, לעיתים רחוקות ככל האפשר" },
+      "problem": "\"לעיתים רחוקות ככל האפשר\" נשמע כמתאר את האירועים, אבל במקור זו תדירות הרווח של טאלב (I try to make money infrequently, as infrequently as possible). בשמיעה אפשר להבין \"אירועים נדירים ככל האפשר\".",
+      "evidence": { "url": "book-copy", "excerpt": "line 3971: \"I try to make money infrequently, as infrequently as\"" },
+      "proposal": { "old": "הוא מנסה להרוויח מאירועים נדירים, לעיתים רחוקות ככל האפשר", "new": "הוא מנסה להרוויח לעיתים רחוקות ככל האפשר, ורק מאירועים נדירים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "כעבור חודשים ספורים הוא התפוצץ" },
+      "problem": "ב\"הוא\" לא ברור אם הכוונה למנהל הקרן או לטאלב, שהוא המספר במשפט הקודם. בהקראה אין אפשרות לחזור אחורה.",
+      "evidence": null,
+      "proposal": { "old": "כעבור חודשים ספורים הוא התפוצץ", "new": "כעבור חודשים ספורים המנהל הזה התפוצץ" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "שרת שזכה בלוטו ועבר לשכונה עשירה" },
+      "problem": "\"שרת\" (janitor בספר) הוא כתיב לא מנוקד שנקרא בקלות \"שָׂרַת\" או \"שַׁרָת\", ובשמיעה מזכיר \"שרה\" או שרת (minister). מופיע בפסקאות 7 ו-12. \"אב בית\" ברור יותר.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2403: \"The janitor in Chapter 1 who won the lottery\"" },
+      "proposal": { "old": "שרת שזכה בלוטו ועבר לשכונה עשירה", "new": "אב בית שזכה בלוטו ועבר לשכונה עשירה" },
+      "confidence": 0.6,
+      "note": "אם מחליפים, להחליף בכל המופעים: בפסקה 7 (\"השרת היה נשאר שרת\") ובפסקה 12 (\"שרת שזכה בלוטו לא יזכה\")."
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "טאלב מתאר שני בוסים שהיו לו" },
+      "problem": "\"בוסים\" הוא סלנג לועזי, ויש מקבילה עברית מקובלת.",
+      "evidence": null,
+      "proposal": { "old": "טאלב מתאר שני בוסים שהיו לו", "new": "טאלב מתאר שני ממונים שהיו לו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ולא הבין את טענותיו על הטיית ההישרדות" },
+      "problem": "\"טענותיו\" דו-משמעי: של קני או של טאלב. מהקשר, של טאלב.",
+      "evidence": null,
+      "proposal": { "old": "ולא הבין את טענותיו על הטיית ההישרדות", "new": "ולא הבין את טענותיו של טאלב על הטיית ההישרדות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "ייתכן שהרכב הכד עצמו משתנה" },
+      "problem": "\"הכד\" מוצג כידוע, אבל לא הוזכר קודם בפסקה, וההקשר (כדורים בכד) מתברר רק במשפט שאחריו. קשה להבין בקריאה ראשונה.",
+      "evidence": null,
+      "proposal": { "old": "ייתכן שהרכב הכד עצמו משתנה", "new": "ייתכן שהרכב הכד שאנחנו שולפים ממנו משתנה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "ובאותה נשימה שהוא מחזיק פוזיציה גדולה נגד השוק" },
+      "problem": "הפועל \"אמר\" מרוחק, והמשפט נשמע כאילו חסר פועל (\"אמר ש... ובאותה נשימה ש...\"). אפשר להבהיר בלי לשנות את הטענה.",
+      "evidence": null,
+      "proposal": { "old": "ובאותה נשימה שהוא מחזיק פוזיציה גדולה נגד השוק", "new": "ובאותה נשימה הוסיף שהוא מחזיק פוזיציה גדולה נגד השוק" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "במחקר של כהנמן וטברסקי, שלפי טאלב הראו" },
+      "problem": "אי התאמה במספר: \"שלפי טאלב הראו\" (רבים) נשמע כמתייחס ל\"מחקר\" (יחיד), שהוא המילה הסמוכה.",
+      "evidence": null,
+      "proposal": { "old": "במחקר של כהנמן וטברסקי, שלפי טאלב הראו", "new": "במחקר של כהנמן וטברסקי, שלפי טאלב הראה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "הוא מבקר את מי שמחילים דרוויניזם פשטני על הכלכלה, ומאמינים" },
+      "problem": "\"מי ש\" ביחיד דקדוקית, וכאן הפעלים ברבים (\"מחילים... ומאמינים\"). משלב דיבור. אותה תבנית גם בפסקה 20 (\"מי שמתים מתים מוקדם, אבל מי ששורדים חיים\"). הצעה לפסקה 19, והשאר אופציונלי.",
+      "evidence": null,
+      "proposal": { "old": "את מי שמחילים דרוויניזם פשטני על הכלכלה, ומאמינים", "new": "את אלה שמחילים דרוויניזם פשטני על הכלכלה ומאמינים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "משקיע שעמד בשנת אלף תשע מאות מול שוקי המניות של העולם, היה צריך" },
+      "problem": "פסיק מפריד בין הנושא (\"משקיע שעמד...\") לנשוא (\"היה צריך\"). בהקראה יוצר הפסקה שמנתקת את המשפט.",
+      "evidence": null,
+      "proposal": { "old": "מול שוקי המניות של העולם, היה צריך לשקול", "new": "מול שוקי המניות של העולם היה צריך לשקול" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "רופא השיניים עשיר יותר בממוצע של כל החיים שיכול היה לחיות" },
+      "problem": "\"ממוצע של כל החיים שיכול היה לחיות\" קשה להבנה בקריאה ראשונה: הכוונה לממוצע על פני כל החיים האפשריים שלו.",
+      "evidence": null,
+      "proposal": { "old": "רופא השיניים עשיר יותר בממוצע של כל החיים שיכול היה לחיות", "new": "רופא השיניים עשיר יותר בממוצע על פני כל החיים האפשריים שלו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "הוא מונה את מי שהתפוצצו במפולת" },
+      "problem": "אותה תבנית כמו בממצא 15 (\"מי ש\" עם פועל ברבים). נשאר כממצא נפרד לתיעוד, והעורך רשאי לצרף אותו ל-15.",
+      "evidence": null,
+      "proposal": { "old": "הוא מונה את מי שהתפוצצו במפולת", "new": "הוא מונה את אלה שהתפוצצו במפולת" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "ובדרך כלל מדויקת מאוד" },
+      "problem": "\"סיבה מדויקת מאוד\" נשמע מוזר (המקור: generally very precise, reason). אפשר \"ספציפית\". הטענה זהה, ולכן style בלבד.",
+      "evidence": { "url": "book-copy", "excerpt": "line 511-512: \"attributes his success to some other, generally very precise, reason\"" },
+      "proposal": { "old": "ובדרך כלל מדויקת מאוד", "new": "ובדרך כלל ספציפית מאוד" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 19, "quote": "הערכת יתר של הדיוק של אמונותיהם" },
+      "problem": "שני \"של\" ברצף, ומשפט כבד להקראה.",
+      "evidence": null,
+      "proposal": { "old": "הערכת יתר של הדיוק של אמונותיהם", "new": "הערכת יתר של דיוק אמונותיהם" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 16, "quote": "הוא מביא משפטים שהפיק מנוע אקראי ונשמעים כמו מאמר פוסט מודרני" },
+      "problem": "פסוקית זיקה אחת עם שני נושאים שונים (\"שהפיק מנוע... ונשמעים\"). בשמיעה \"ונשמעים\" נתלה ב\"מנוע\".",
+      "evidence": null,
+      "proposal": { "old": "הוא מביא משפטים שהפיק מנוע אקראי ונשמעים כמו מאמר פוסט מודרני", "new": "הוא מביא משפטים שמנוע אקראי הפיק, והם נשמעים כמו מאמר פוסט מודרני" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 27, "quote": "שבה תעלה בסדר הניקור" },
+      "problem": "המונח המקובל בעברית ל-pecking order הוא \"סדר נקירה\". לא בטוח, ולכן style.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1161: \"Economics, schmeconomics, it is all pecking order\"" },
+      "proposal": { "old": "שבה תעלה בסדר הניקור", "new": "שבה תעלה בסדר הנקירה" },
+      "confidence": 0.45
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 17, "quote": "פקודות לעצירת הפסד הן לפראיירים" },
+      "problem": "\"פראיירים\" ממשלב הדיבור. מתאים לציטוט של קרלוס בנפילה, ואולי מכוון. הערה בלבד, בלי הצעה לשינוי.",
+      "evidence": null,
+      "proposal": { "old": "פקודות לעצירת הפסד הן לפראיירים", "new": "פקודות לעצירת הפסד הן לפראיירים" },
+      "confidence": 0.3
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 8, "quote": "למשחק כזה בנעוריהם" },
+      "problem": "\"בנעוריהם\" (רבים) לא ברור: של טאלב ושל החבר, או של טאלב בלבד. לא שונה בלי בדיקה מול העותק, כי הצעה עלולה לשנות פרט עובדתי. לבדיקת qa-facts.",
+      "evidence": null,
+      "proposal": { "old": "למשחק כזה בנעוריהם", "new": "למשחק כזה בנעוריהם" },
+      "confidence": 0.3
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Nero Tulip", "he": "נירו טוליפ", "variants": ["נרו טוליפ", "נרו"], "note": "הדמות המרכזית. בלי י קרוב ל\"נֵרוֹ\". חוזר כ\"נירו\" עשרות פעמים." },
+    { "en": "David Hume", "he": "דייוויד יוּם", "variants": ["דיוויד יום", "דייוויד יום"], "note": "בלי ניקוד נקרא \"יום\" (day). להשאיר ניקוד חלקי." },
+    { "en": "Nassim Nicholas Taleb", "he": "טאלב", "variants": ["טלב", "טאליב"], "note": "כמו author_he" },
+    { "en": "George Soros", "he": "סורוס", "variants": ["סורס"] },
+    { "en": "Karl Popper", "he": "פופר", "variants": ["פּופר"] },
+    { "en": "Victor Niederhoffer", "he": "נידרהופר", "variants": ["נידרהפר", "ניידרהופר"] },
+    { "en": "Robert Merton", "he": "מרטון", "variants": ["מרתון"], "note": "\"מרתון\" הוא גם המילה למרוץ" },
+    { "en": "Carneades", "he": "קרנאדס", "variants": ["קרניאדס"] },
+    { "en": "Constantine Cavafy", "he": "קוואפיס", "variants": ["קאוואפיס", "קוואפי"] },
+    { "en": "Empirica", "he": "אמפיריקה", "variants": [] },
+    { "en": "Amos Tversky", "he": "טברסקי", "variants": [], "note": "קיים כ-draft עם scope של a-random-walk-down-wall-street. להרחיב scope." },
+    { "en": "Robert Shiller", "he": "שילר", "variants": [], "note": "קיים כ-draft עם scope של a-random-walk-down-wall-street. להרחיב scope." },
+    { "en": "Harry Markowitz", "he": "הארי מרקוביץ", "variants": [], "note": "קיים כ-draft עם scope של capital-allocators. להרחיב scope." }
+  ]
+}

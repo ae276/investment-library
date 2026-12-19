@@ -1,0 +1,21 @@
+{
+  "book": "the-black-swan",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "blurb, note ו-subtitle הוחלפו כלשון q1 עד q3. q4 ו-q5 נשארו בלי שינוי, כמו שהומלץ, וה-lint נקי. מול העותק: PART ONE עד PART FOUR, 'NOTE TO THE SECOND EDITION', 'ON ROBUSTNESS AND FRAGILITY', '2010 Random House Trade Paperback Edition', תרנגול ההודו, מדיוקריסטן, וכשל הנרטיב. כל ההורדות בסבב 2 נבעו מהשאלות הפתוחות ומה-front matter, ועכשיו כולן סגורות. נשארו רק ממצאי style שנדחו."
+}

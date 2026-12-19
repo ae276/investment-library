@@ -1,0 +1,39 @@
+{
+  "book": "fooled-by-randomness-nassim-taleb",
+  "round": 1,
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 5, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "checks": {
+    "changes_match_decisions": "22 שורות השתנו (19, 21, 29, 31, 35, 37, 39, 41, 43, 47, 49, 55, 57, 59, 61, 63, 67, 73, 79, 95, 97, 107). כל שינוי תואם הכרעת accept/modify, וכל הכרעות accept/modify הוחלו. אין שינוי בלי הכרעה. 'שרת' לא נשאר בטקסט במובן janitor (שלוש ההופעות הנותרות הן 'עשרת').",
+    "factual_changes_verified": [
+      { "finding": "facts-01/fidelity-02", "evidence": { "url": "book-copy", "location": "pp. 87-88", "excerpt": "\"in the event of its going down, it could go down a lot\" / \"Let us assume ... go up by 1% on average\"" }, "ok": true },
+      { "finding": "facts-02/fidelity-03", "evidence": { "url": "book-copy", "location": "ch. 7", "excerpt": "\"He was a terrible listener\"" }, "ok": true },
+      { "finding": "facts-03", "evidence": { "url": "book-copy", "location": "contents", "excerpt": "\"Index 198\" / \"About TEXERE 204\"" }, "ok": true },
+      { "finding": "fidelity-01", "evidence": { "url": "book-copy", "location": "ch. 3", "excerpt": "\"purely on methodological grounds\" / \"later introduced himself as the 'founding partner'\"" }, "ok": true },
+      { "finding": "fidelity-04", "evidence": { "url": "book-copy", "location": "pp. 185-186", "excerpt": "\"did not seem to recall it. Proust reviles him\" / \"is made to be ashamed\"" }, "ok": true },
+      { "finding": "fidelity-05", "evidence": { "url": "book-copy", "location": "ch. 13", "excerpt": "\"It was said that science evolves from funeral to funeral.\"" }, "ok": true },
+      { "finding": "fidelity-06", "evidence": { "url": "book-copy", "location": "about the author", "excerpt": "\"founder of Empirica Capital LLC, a crisis-hunting hedge fund operator\"" }, "ok": true },
+      { "finding": "language-09/audio-01", "evidence": { "url": "book-copy", "location": "ch. 1", "excerpt": "\"John Doe A, a janitor who won the New Jersey lottery\"" }, "ok": true },
+      { "finding": "language-02", "evidence": { "url": "book-copy", "location": "ch. 7", "excerpt": "\"He sells out-of-the-money options for a living; I buy them for a living\"" }, "ok": true },
+      { "finding": "language-07", "evidence": { "url": "book-copy", "location": "ch. 6", "excerpt": "\"I try to make money infrequently, as infrequently as possible\"" }, "ok": true },
+      { "finding": "language-14", "evidence": { "url": "book-copy", "location": "ch. 1", "excerpt": "\"Psychologists Kahneman and Tversky showed that most people prefer to make $70,000\"" }, "ok": true }
+    ],
+    "meaning_preserved": "תיקוני הלשון וההקראה (דימה, אלה ש, שאותו ספר, הפילוסוף הֶגֶל, טור ראשון/שני, דוח אחד בשנה, מה שנכון/מה שמובן, הכד, המנהל הזה, טענותיו של טאלב) לא שינו טענה.",
+    "front_matter": "זהה ל-before.md (שורות 1-18).",
+    "lint": "node scripts/qa-lint.mjs fooled-by-randomness-nassim-taleb --json: [] (גם lint.json היה []). אין ממצא חדש.",
+    "word_count_body": 5398
+  },
+  "score_notes": {
+    "accuracy": "facts-01 עד facts-03 תוקנו ואומתו בעותק. facts-04 (style) הועבר לאסף דרך q4; ה-ISBN מסומן בשקיפות כלא מאומת מהעותק, ואינו מוריד.",
+    "fidelity": "fidelity-01 עד fidelity-06 תוקנו. fidelity-07 (minor) והשאלה q1 פתוחים: ה-blurb עדיין מתאר 'סקירה ביקורתית', שאינה תואמת את הגוף החדש. מוריד לציון 4.",
+    "coverage": "coverage-01 (style) נדחה, אינו מוריד.",
+    "structure": "structure-01/02 (style) נדחו, אינם מורידים. אורך הגוף כ-5,400 מילים, בטווח.",
+    "language": "language-10 ('בוסים', minor) נדחה ועדיין מוריד. גם q2 (author באנגלית בלי Nicholas) פתוחה. שאר ממצאי ה-minor תוקנו.",
+    "audio": "audio-01 (major) ו-audio-02/03/05 תוקנו. audio-04 הוחל בהכרעת modify (טור ראשון/שני); 'לפי הטבלה של טאלב' בפסקה 14 נשאר, מובן בשמיעה."
+  },
+  "new_problems": [],
+  "open_items_for_asaf": ["q1 (blurb, עם עדכון ל-fidelity-07)", "q2 (author)", "q3 (מילון)", "q4 (ISBN, עם מידע מ-Open Library)"],
+  "summary": "כל השינויים של העורך (28 הכרעות accept/modify) תואמים הכרעות, השינויים העובדתיים אומתו מול העותק (Texere 2001), ה-front matter לא השתנה ו-lint נקי. נשארו פתוחות רק שאלות q1-q4 לאסף, ובהן ה-blurb שמוריד את ציון הנאמנות ל-4."
+}

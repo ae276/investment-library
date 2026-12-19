@@ -1,0 +1,40 @@
+{
+  "book": "valuation-mckinsey",
+  "round": 1,
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 3, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_match_decisions": "כל 30 השינויים בהכרעות accept/modify הוחלו על before.md באופן מכני (כל old נמצא פעם אחת בדיוק), והתוצאה זהה בייט לבייט לקובץ הנוכחי. אין שינוי בלי הכרעה, ואין הכרעה שלא הוחלה. ההכרעה escalate (fidelity-01, ה-blurb) לא שינתה את הקובץ, כנדרש.",
+    "factual_changes_verified": [
+      { "finding": "facts-01/fidelity-02", "url": "book-copy", "location": "Preface, lines 181-183", "excerpt": "This book explains the core principles, describes how companies can increase value by applying the principles, and demonstrates the practical ways" },
+      { "finding": "facts-02/fidelity-09", "url": "book-copy", "location": "Acknowledgments, lines 378-380", "excerpt": "Ennius initiated the development of McKinsey's corporate finance practice in the mid-1980s. He inspired the original internal McKinsey valuation handbook" },
+      { "finding": "facts-03/fidelity-07, language-12", "url": "book-copy", "location": "Chapter 14, lines 21199-21216", "excerpt": "Complete buy-in at all levels on the priority and mind-set of value creation. Midlevel managers are unlikely to buy into" },
+      { "finding": "fidelity-04", "url": "book-copy", "location": "Preface, lines 331-333", "excerpt": "the fourth edition has five new chapters, including: Thinking about Return on Invested Capital and Growth (Chapter 6)" },
+      { "finding": "fidelity-05", "url": "book-copy", "location": "Chapter 15, lines 23191-23198", "excerpt": "By 2005, both International Financial Reporting Standards (IFRS) and U.S. GAAP eliminated amortization of goodwill" },
+      { "finding": "fidelity-08", "url": "book-copy", "location": "Chapter 1, lines 1197-1198", "excerpt": "Deviations are usually short-lived, focused on a particular segment of the economy, or both." },
+      { "finding": "audio-01", "url": "book-copy", "location": "Chapter 3, lines 3518-3520", "excerpt": "relates a company's value to the fundamental drivers of economic value: growth, ROIC, and the cost of capital" },
+      { "finding": "audio-02", "url": "book-copy", "location": "Chapter 7, lines 8567-8569", "excerpt": "Nonoperating items such as nonoperating assets and capital structure, however, bias these measures." },
+      { "finding": "audio-03", "url": "book-copy", "location": "Chapter 10, lines 16264-16266", "excerpt": "deriving an unlevered industry beta and then relevering the industry beta to the company's target capital structure" },
+      { "finding": "language-14", "url": "book-copy", "location": "Chapter 10, lines 17030-17034", "excerpt": "The cost of capital should rely on target weights, rather than current weights" },
+      { "finding": "language-06", "url": "book-copy", "location": "Chapter 11, lines 17555-17557", "excerpt": "The value of operations should be adjusted for midyear discounting." },
+      { "finding": "audio-05", "url": "book-copy", "location": "Chapter 11, Exhibit 11.10, lines 18872-18877", "excerpt": "Equity value per share 46.97 34.35 24.55 / Probability 25% 60% 15%" },
+      { "finding": "audio-06", "url": "book-copy", "location": "Chapter 7, lines 10532, 10633, 10725, 10829, 11086", "excerpt": "Operating Leases ... Research and Development ... Employee Stock Options ... Provisions and Reserves ... Pensions" },
+      { "finding": "language-02", "url": "book-copy", "location": "Chapter 17, lines 26394-26395", "excerpt": "companies can create much more value for shareholders in their business activities than in financial engineering" },
+      { "finding": "language-08", "url": "book-copy", "location": "Chapter 23, line 34037", "excerpt": "UNCERTAINTY IS HERE TO STAY" },
+      { "finding": "structure-02", "url": "book-copy", "location": "Contents, line 516", "excerpt": "19 Valuing Multibusiness Companies" }
+    ],
+    "meaning_preserved": "תיקוני הלשון וההקראה (language-01..13, audio-01..06) לא שינו טענה. הנוסחה בפסקה 39 זהה לספר: רווח תפעולי כפול אחד פחות צמיחה חלקי תשואה על הון חדש, מחולק בעלות ההון פחות הצמיחה. לא נוספו ציטוטים.",
+    "front_matter": "לא השתנה (השוואה מלאה בין before.md לקובץ הנוכחי).",
+    "lint": "node scripts/qa-lint.mjs valuation-mckinsey --json החזיר [], כמו lint.json. אין ממצא חדש."
+  },
+  "open_items_affecting_scores": [
+    "fidelity: fidelity-01 (major) פתוח. ה-blurb עדיין אומר 'מהדורה 8' ו'דוגמאות עצמאיות' וסותר את הגוף. ההכרעה הועברה לאסף ב-q2. אם q2 יתקבל, הציון יעלה ל-5, כי כל ממצאי ה-minor תוקנו.",
+    "structure: structure-01 (minor) נדחה, ולכן עדיין מוריד. הוא עוסק באזהרה מפני מכפיל ענפי ממוצע, שמופיעה פעמיים, בפסקאות 41 ו-71.",
+    "language: הכתיב 'חודהארט' ממתין להכרעה ב-q4, וסימנו לא נכנס למילון. הערת סגנון על נוסח שהעורך הוסיף בפסקה 89: ב'הפרק התשעה עשר עוסק בחברה עם כמה עסקים, ובה המחברים ממליצים', המילה 'ובה' מתייחסת לחברה ולא לפרק. הניסוח תקין, אבל 'ולגביה' או 'ובפרק הזה' יהיו ברורים יותר. זו לא בעיה חדשה שמכשילה.",
+    "q1 (provenance) ו-q3 (subtitle ו-year) פתוחות. הן לא מורידות אף ממד מעבר למה שכבר נכלל ב-fidelity."
+  ],
+  "summary": "כל שינויי העורך תואמים בדיוק את ההכרעות ב-decisions.json. כל שינוי עובדתי אומת מול עותק המהדורה הרביעית, ה-front matter לא השתנה וה-lint נקי. נשארו פתוחים ה-blurb (q2, ממצא major בנאמנות), ממצא המבנה שנדחה וכתיב השם (q4). אין ממצא critical, וכל השערים עוברים."
+}

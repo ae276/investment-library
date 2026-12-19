@@ -1,0 +1,128 @@
+{
+  "book": "the-five-rules-for-successful-stock-investing",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: קניית מניה היא קניית חלק מעסק, וההצלחה תלויה בזיהוי עסק עם חפיר כלכלי (שמאומת בדוחות ובתזרים) ובקנייתו במרווח ביטחון מתחת לשווי הפנימי. הסיכום מציג אותה נכון ובסדר הספר. כל כלל מיוחס לדורסי, להקדמה של מנסואטו, למי שהוא מצטט (טמפלטון, בוגל) או ל'כותבים' בפרקי הענפים, וזה תואם לחתימות בעותק ('... with Pat Dorsey', שורות 8662 עד 14931). החברות מוצגות ככלל כדוגמאות מ-2002 עד 2003, עם מסגור בפתיחה, בסיום ובפרק אחת עשרה ('כפי שהיו בשנת אלפיים ושלוש'). נבדקו מול העותק כל המספרים והטענות בפרקים 1 עד 13, ודגימה רחבה בפרקי הענפים ובנספח. לא נמצא ייחוס הפוך, תוכן מומצא או ייעוץ השקעות. שמונה הציטוטים קצרים מעשרים וחמש מילים. הממצאים: ארבעה משפטים בזמן הווה שנשמעים כעובדה עדכנית, פרט קטן אחד שאינו בספר ('שדורסי חוזר אליו'), מסקנה אחת שצומצמה (מבחן הדולר של דל), גל אחד שלא סומן כחוקי (פנסיה בג'נרל אלקטריק), והאמרה של באפט שמוצגת בלשונו של דורסי.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "המבוא נפתח במשפט שדורסי חוזר אליו, בלשונו:" },
+      "problem": "המשפט 'השקעה מוצלחת היא פשוטה, אבל היא לא קלה' מופיע בעותק פעם אחת בלבד, בפתיחת המבוא. חיפוש בכל העותק לא מצא חזרה אליו, כך ש'שדורסי חוזר אליו' הוא פרט שאין לו בסיס בספר.",
+      "evidence": { "url": "book-copy", "excerpt": "line 664: \"SUCCESSFUL INVESTING Is simple, but it's not easy.\" (grep for 'simple, but' / 'not easy' finds no repeat of the phrase)" },
+      "proposal": { "old": "המבוא נפתח במשפט שדורסי חוזר אליו, בלשונו:", "new": "המבוא נפתח במשפט הזה, בלשונו:" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "להטיס נוסע מייל אחד עולה לסאות'ווסט עשרים וחמישה אחוז פחות" },
+      "problem": "נתון של הספר משנים 2002 עד 2003 מוצג בזמן הווה, בלי סימון זמן, ונשמע כעובדה עדכנית על חברה קיימת. בפסקה הזאת אין מסגור היסטורי (בשונה מפסקאות 50 עד 54).",
+      "evidence": { "url": "book-copy", "excerpt": "lines 1956-1957: \"It costs Southwest 25 percent less to fly one passenger one mile than the leanest of the major airlines\"" },
+      "proposal": { "old": "בצד העלות, להטיס נוסע מייל אחד עולה לסאות'ווסט עשרים וחמישה אחוז פחות מאשר לחסכונית שבחברות הגדולות.", "new": "בצד העלות, להטיס נוסע מייל אחד עלה אז לסאות'ווסט עשרים וחמישה אחוז פחות מאשר לחסכונית שבחברות הגדולות." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "מרוויח פי חמש מאות מעובד ממוצע" },
+      "problem": "הספר כותב 'currently earns' כלומר נכון לזמן הכתיבה. בסיכום הנתון בזמן הווה ובלי ייחוס, ומאזין ב-2026 ישמע אותו כנתון עדכני.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 5218-5219: \"the average CEO of a large U.S. firm currently earns about 500 times as much as the average employee. Twenty years ago, this multiple was just 40.\"" },
+      "proposal": { "old": "ומנכ\"ל ממוצע בחברה אמריקאית גדולה מרוויח פי חמש מאות מעובד ממוצע, לעומת פי ארבעים עשרים שנה קודם.", "new": "ובזמן כתיבת הספר הרוויח מנכ\"ל ממוצע בחברה אמריקאית גדולה פי חמש מאות מעובד ממוצע, לעומת פי ארבעים עשרים שנה קודם." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "ועוד צפויה לצמוח" },
+      "problem": "ההערכה על קלורוקס היא של דורסי לסוף 2003, אבל 'ועוד צפויה לצמוח' בזמן הווה ובלי ייחוס נשמע כתחזית עדכנית על מניה מסוימת. כדאי לסמן את זה כעמדתו בזמנו.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 6569-6571: \"Throw in the fact that Clorox's free cash flow is likely to grow over time ... Clorox starts to look like a pretty solid value.\"" },
+      "proposal": { "old": "תשואת המזומן, כמעט שישה אחוזים, נראתה טובה מול האג\"ח, ועוד צפויה לצמוח.", "new": "תשואת המזומן, כמעט שישה אחוזים, נראתה לו טובה מול האג\"ח, והתזרים אף צפוי היה לצמוח." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "ביומט מייצרת מפרקים מלאכותיים" },
+      "problem": "הפסקה עוברת בין זמן הווה ('מייצרת') לעבר ('פעלה אז', 'נוהלה'). המסגור של פרק אחת עשרה נכון ('כפי שהיו בשנת אלפיים ושלוש', פסקה 50), אבל משפט הפתיחה בהווה מציג את ביומט כחברה פעילה כיום. עדיף שהזמן יהיה עקבי ויתאים לספר.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 7752-7756: \"Medical-device firm Biomet ... makes artificial joints—mainly hips and knees ... has been around for about 25 years, is still run by one of the founders\"" },
+      "proposal": { "old": "ביומט מייצרת מפרקים מלאכותיים, בעיקר ירכיים וברכיים. היא פעלה אז כעשרים וחמש שנה", "new": "ביומט ייצרה אז מפרקים מלאכותיים, בעיקר ירכיים וברכיים. היא פעלה כעשרים וחמש שנה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "כנראה אינו מבין את העסק מספיק" },
+      "problem": "המסקנה של מבחן הדולר צומצמה. לפי הספר, מי שאינו מבין את מסלול הדולר צריך להבין שמשהו לא בסדר: או שמודל העסק מסובך מדי, או שצריך לחקור עוד. הסיכום השמיט את האפשרות הראשונה, שהיא בעצם אזהרה על העסק עצמו.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 4122-4126: \"something's amiss. Either the company's business model is too confusing or you need to do more digging before committing any of your money.\"" },
+      "proposal": { "old": "מי שאינו מבין איך דולר עובר מהלקוחות אל בעלי המניות, הוא מסכם, כנראה אינו מבין את העסק מספיק.", "new": "מי שאינו מבין איך דולר עובר מהלקוחות אל בעלי המניות, הוא מסכם, צריך לחשוד: או שמודל העסק מסובך מדי, או שצריך לחקור עוד." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "השלישית היא רווח מקרן פנסיה בעודף, שניפח את הרווחים של ג'נרל אלקטריק" },
+      "problem": "בפרק על חשבונאות אגרסיבית והונאה, ג'נרל אלקטריק מוזכרת בלי ההסתייגות של הספר שזה נוהג חוקי לגמרי. כך המאזין עלול לשייך אותה להונאה, ולא זו טענת הספר.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 5864-5867: \"Flowing gains from an overfunded pension plan through the income statement is a perfectly legal practice that pumped up earnings at General Electric for years\"" },
+      "proposal": { "old": "השלישית היא רווח מקרן פנסיה בעודף, שניפח את הרווחים של ג'נרל אלקטריק ושל חברות ביטחוניות.", "new": "השלישית היא רווח מקרן פנסיה בעודף, נוהג חוקי לגמרי לדבריו, שניפח את הרווחים של ג'נרל אלקטריק ושל חברות ביטחוניות." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "בלשונו: עדיף לשלם מחיר הוגן על עסק מצוין מאשר מחיר מצוין על עסק הוגן." },
+      "problem": "המשפט אכן כתוב בספר, בלשונו של דורסי ובלי ייחוס (שורות 7280-7281), ולכן הציטוט מדויק. אבל זו אמרה מוכרת של באפט, מתוך פרק 'הטעויות של עשרים וחמש השנים הראשונות' בדוח השנתי של ברקשייר ל-1989, ומאזין עלול להבין שדורסי טבע אותה. זו שאלה של 'מי אמר מה' ולא טעות. שתי אפשרויות: (א) להשאיר כמו שזה, כי הסיכום נאמן לטקסט; (ב) לסמן בקול שהניסוח מזכיר את באפט. אפשרות ב' מוסיפה מידע מחוץ לספר, ולכן תחייב להוסיף מקור לפרק המקורות ולעדכן בו את המשפט 'אין בגוף הסיכום משפטים מחוץ לספר'. ההחלטה לעורך.",
+      "evidence": { "url": "https://money.cnn.com/magazines/fortune/fortune_archive/1990/04/09/73359/index.htm", "excerpt": "\"It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price.\" (Buffett, Berkshire 1989 annual report, reprinted in Fortune 1990); book-copy lines 7280-7281: \"it's better to pay a fair price for a great business than a great price for a fair business.\"" },
+      "proposal": { "old": "בלשונו: עדיף לשלם מחיר הוגן על עסק מצוין מאשר מחיר מצוין על עסק הוגן.", "new": "בלשונו, ובניסוח שמזכיר משפט ידוע של באפט: עדיף לשלם מחיר הוגן על עסק מצוין מאשר מחיר מצוין על עסק הוגן." },
+      "confidence": 0.55
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 17, "quote": "איי בי אם חזרה עם מוצרים דומים וזולים, ונתח השוק חזר אליה." },
+      "problem": "הספר כותב ש-IBM 'began regaining market share', כלומר התחילה להחזיר נתח שוק. 'ונתח השוק חזר אליה' מחזק את הטענה מעבר לכתוב.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 1880-1881: \"IBM began regaining market share, and EMC's business suffered.\"" },
+      "proposal": { "old": "איי בי אם חזרה עם מוצרים דומים וזולים, ונתח השוק חזר אליה.", "new": "איי בי אם חזרה עם מוצרים דומים וזולים, והתחילה להחזיר לעצמה נתח שוק." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 57, "quote": "עיתון יומי נהנה לרוב ממונופול טבעי" },
+      "problem": "הספר מדבר על 'natural oligopolies or monopolies' ועל כך שבעיר אחת אין ביקוש ליותר משניים-שלושה עיתונים יומיים. בסיכום נשאר רק 'מונופול', וזה מחדד את הטענה.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 8605-8607: \"build moats around themselves through natural oligopolies or monopolies—there's little demand for more than a couple of daily newspapers in any one city\"" },
+      "proposal": { "old": "עיתון יומי נהנה לרוב ממונופול טבעי", "new": "עיתון יומי נהנה לרוב ממונופול או מאוליגופול טבעי" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 62, "quote": "בנקים גדולים מאבדים רק כחמישה עשר אחוז מהלקוחות בשנה" },
+      "problem": "לפי הספר זו הערכה של הבנקים עצמם (יו אס בנקורפ, וולס פרגו ואחרים), ולא נתון של הכותבים. בסיכום היא מוצגת כעובדה ובזמן הווה.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 10840-10842: \"U.S. Bancorp, Wells Fargo, and other large retail banks estimate that attrition runs at about 15 percent per year.\"" },
+      "proposal": { "old": "בנקים גדולים מאבדים רק כחמישה עשר אחוז מהלקוחות בשנה", "new": "לפי הערכת הבנקים הגדולים עצמם, הם איבדו רק כחמישה עשר אחוז מהלקוחות בשנה" },
+      "confidence": 0.6
+    }
+  ],
+  "checks": {
+    "rules_attribution": "Every rule in chapters 1-12 is attributed to Dorsey ('לפי דורסי', 'לדבריו', 'הוא ממליץ', 'בלשונו'); 'we recommend' in the book (line 909) is Morningstar's voice under Dorsey's authorship, so attribution to Dorsey is correct. Sector chapters 14-26 are attributed to 'הכותבים', matching the bylines (lines 8662, 9471, 9975, 10429, 11093, 11858, 12282, 12672, 13100, 13452, 13939, 14498, 14931). Energy and utilities to Paul Larson with Dorsey, correctly named in paragraph 70. The statement that about 30 analysts wrote them is supported (line 8527).",
+    "historical_framing": "Opening, closing and sources section state that companies and numbers are the book's examples from 2002-2003; chapter 11 is framed 'כפי שהיו בשנת אלפיים ושלוש'; Dorsey's own trades (Home Depot/Citigroup, Ballantyne) and valuations (AMD about $5 vs $12, Biomet about $21-30, interest at $24, Clorox about $54 vs $45) are past-tense judgments of his time. Moat classifications match Figures 3.1-3.3 (Dell, eBay, Wal-Mart wide; FedEx, Nokia narrow; GM, Micron, Delta none) and the appendix (Biomet, Wal-Mart, Microsoft wide; Telecommunications 'None' line 15327; Utilities 'None' line 15362). Residual present-tense lines are fidelity-02 to fidelity-05 and fidelity-11.",
+    "quotes": "Eight quotes, each under 25 English words and marked 'בלשונו'; checked against lines 664, 979-980, 1400, 1461-1463, 3626, 5660, 7280-7281, 7326-7327. No passage reproduced.",
+    "risk": "No buy/sell/hold advice to the listener; all thresholds and recommendations are attributed. No unsourced offensive claim about a living person: management criticism (Coca-Cola board, Disney compensation, AMD pay) is the book's and names no individual; Dane Miller is mentioned only favourably; Lucent, AOL, GE appear as companies under the book's own framing (see fidelity-07).",
+    "blurb": "Matches body and book. Not changed; no finding.",
+    "provenance_and_year": "Already escalated as q1 (provenance) and q2 (year 2003 vs copyright 2004) in decisions.json; no duplicate finding. No new information on either."
+  }
+}

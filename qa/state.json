@@ -366,7 +366,18 @@
       "state": "pending"
     },
     "competitive-strategy": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.9
     },
     "concentrated-investing": {
       "state": "pending"
@@ -533,7 +544,18 @@
       "state": "pending"
     },
     "fooled-by-randomness-nassim-taleb": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.9
     },
     "fooling-some-of-the-people": {
       "state": "pending"
@@ -638,7 +660,18 @@
       "state": "pending"
     },
     "inside-the-yield-book": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.3
     },
     "intelligent-asset-allocator": {
       "state": "pending"
@@ -880,7 +913,18 @@
       "state": "pending"
     },
     "poor-charlies-almanack": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.8
     },
     "positional-option-trading-euan-sinclair": {
       "state": "pending"
@@ -933,7 +977,18 @@
       "state": "pending"
     },
     "reminiscences-of-a-stock-operator-edwin-lefevre": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.6
     },
     "richer-wiser-happier": {
       "state": "pending"
@@ -1079,7 +1134,18 @@
       "state": "pending"
     },
     "the-black-swan": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
     },
     "the-bond-king": {
       "state": "pending"
@@ -1141,7 +1207,18 @@
       "state": "pending"
     },
     "the-essays-of-warren-buffett": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.9
     },
     "the-everything-store": {
       "state": "pending"
@@ -1150,7 +1227,18 @@
       "state": "pending"
     },
     "the-five-rules-for-successful-stock-investing": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.6
     },
     "the-flaw-of-averages-sam-savage": {
       "state": "pending"
@@ -1262,7 +1350,18 @@
       "state": "pending"
     },
     "the-little-book-that-builds-wealth": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.9
     },
     "the-little-book-that-still-beats-the-market": {
       "state": "pending"
@@ -1496,7 +1595,18 @@
       "state": "pending"
     },
     "valuation-mckinsey": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-19",
+      "run": "batch-04",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.9
     },
     "value-investing-tools-and-techniques": {
       "state": "pending"

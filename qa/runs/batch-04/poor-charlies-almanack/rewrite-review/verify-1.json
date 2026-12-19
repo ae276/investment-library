@@ -1,0 +1,48 @@
+{
+  "book": "poor-charlies-almanack",
+  "round": 1,
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "decisions_mapping": "הוחלו כל שינויי accept/modify (33 מחרוזות ב-29 הכרעות) על before.md, והתוצאה זהה לקובץ הנוכחי תו בתו. אין שינוי בלי הכרעה, ואין הכרעת accept/modify שלא הוחלה. בהכרעות reject ו-escalate אין שינוי בגוף.",
+    "facts_vs_copy": [
+      { "finding": "facts-01", "url": "book-copy", "location": "הרצאה שנייה, שורות 5645-5647", "excerpt": "this is one of the very few business classes in the United States where anybody will be saying so" },
+      { "finding": "facts-02", "url": "book-copy", "location": "ההרצאה האחרונה, שורות 15859-15861", "excerpt": "in World War II when the super athlete, superstudent son of a family friend flew off over the Atlantic Ocean and never came back" },
+      { "finding": "fidelity-01", "url": "book-copy", "location": "מבוא, שורה 120", "excerpt": "Next, we summarize the Munger approach to life, learning, decision making, and investing." },
+      { "finding": "fidelity-02", "url": "book-copy", "location": "הרצאה שישית, שורות 10070-10093", "excerpt": "its excess of professionalism ... Smart, hardworking people aren't exempted from professional disasters from overconfidence." },
+      { "finding": "fidelity-03", "url": "book-copy", "location": "מאנגריזמים, שורה 3018", "excerpt": "Beta and modern portfolio theory and the like none of it makes any sense to me." },
+      { "finding": "structure-01, structure-02", "url": "book-copy", "location": "תוכן העניינים, שורות 1-8", "excerpt": "Rebuttal, Munger on Buffett / Introduction by Peter D Kaufman / A Portrait ... / Praising Old Age / Remembering" },
+      { "finding": "structure-03", "url": "book-copy", "location": "הרצאה ראשונה, שורות 4450-4451", "excerpt": "smile (as you did) at the rustic's ignorance and ignore his basic wisdom" },
+      { "finding": "audio-01", "url": "book-copy", "location": "הרצאה שנייה, שורות 5789-5790", "excerpt": "gradually the world wised up, and those real obvious bargains disappeared" },
+      { "finding": "audio-02", "url": "book-copy", "location": "הרהורים על זקנה, שורה 1000", "excerpt": "the inferior part of life is the early part" },
+      { "finding": "audio-03", "url": "book-copy", "location": "הרצאה שנייה, שורה 6000", "excerpt": "or only 9.75 percent per year compounded" },
+      { "finding": "language-08", "url": "book-copy", "location": "מאנגריזמים, שורות 3617-3618", "excerpt": "Do you really understand your derivatives book? Anyone who says yes is either crazy or lying." },
+      { "finding": "language-11", "url": "book-copy", "location": "מאנגריזמים, שורה 3065", "excerpt": "Ira Marshall said you guys are crazy" },
+      { "finding": "language-12", "url": "book-copy", "location": "הרצאה שנייה, שורות 5449-5451", "excerpt": "The fact that we don't think we're very good at it ... doesn't mean that it's irrational for you to do it." },
+      { "finding": "language-18", "url": "book-copy", "location": "פרק הגישה, רשימת הבדיקה", "excerpt": "bet (allocate) heavily ... Be fearful when others are greedy, and greedy when others are fearful" },
+      { "finding": "language-03", "url": "book-copy", "location": "הרצאה, שורות 12893 ו-12905", "excerpt": "It's getting rid of the old ones ... Better roughly right than precisely wrong." },
+      { "finding": "language-22", "url": "book-copy", "location": "דיוקן, שורות 395-397", "excerpt": "terminally ill with leukemia ... there was no hope" },
+      { "finding": "audio-04, audio-05, audio-06", "url": "book-copy", "location": "שורות 5372-5373, 10582, 5435", "excerpt": "buggy whip factory / the embezzler spends more / Bemidji" }
+    ],
+    "meaning_preserved": "תיקוני הלשון וההקראה לא שינו טענה. בכל שינוי עובדתי או ייחוס, הנוסח החדש קרוב יותר לעותק.",
+    "front_matter": "ללא שינוי (20 השורות הראשונות זהות).",
+    "lint": "node scripts/qa-lint.mjs poor-charlies-almanack --json החזיר [] (גם lint.json היה ריק). אין ממצא חדש. הניקוד החלקי בבֶּמִידְגִ'י מותר לפי כלל 10."
+  },
+  "score_notes": {
+    "accuracy": "4: שני ה-minor תוקנו. נשארה פתוחה q4 (פרטי ההוצאה ושנת המהדורה השלישית לא אומתו, ו-facts-03 הועבר אליה), וגם q2 (subtitle/year). שנת 2005 בגוף נכונה.",
+    "fidelity": "4: שלושת הממצאים תוקנו. פתוחות q3 (ב-blurb 'סולם' הוא תרגום שגוי של latticework) ו-q1 (provenance: unverified כבר לא מתאר את הטקסט).",
+    "coverage": "5: אין רעיון מרכזי חסר. structure-06 (blurb) הוא style והועבר ל-q3.",
+    "structure": "4: structure-01 עד 03 תוקנו. structure-04 (minor, פרופורציית הדיוקן) נדחה ועדיין מוריד. structure-05 הוא style.",
+    "language": "4: רוב ה-minor תוקנו. language-10 (minor) נדחה, language-14 התקבל רק בחלקו ('שני מיליון דולר' נשאר), ו-q5 (כתיב יעקובי, אדם סמית) פתוחה.",
+    "audio": "5: שני ה-major מכלל 11 וארבעת ה-minor תוקנו, ו-lint נקי."
+  },
+  "notes": [
+    "בפסקה 27 'הימנעותם' מתייחס לבאפט ומאנגר שבתחילת הפסקה, כמה משפטים קודם. גם בנוסח הקודם היה כך ('הם עצמם'), ולכן זו לא בעיה חדשה. אפשר לשקול לחדד בעתיד.",
+    "הממוצע המשוקלל לפי המחוון: 4.3. כל השערים עוברים. בשאלות q1 עד q5 ברמת הכתיבה מחדש עדיין נדרשת החלטה של אסף, ולכן לפי המחוון הסטטוס הוא needs-decision עד שיוכרעו.",
+    "ספירת המילים המכנית היא 6,094, כפי שציינו הסוקרים והעורך. ב-decisions.json של סבב הכתיבה מחדש כתוב כששת אלפים ושש מאות."
+  ],
+  "summary": "כל 29 ההכרעות עם שינוי הוחלו בדיוק, ואין שינוי בלי הכרעה. שני תיקוני העובדה ושלושת תיקוני הייחוס אומתו מול העותק, ה-front matter לא השתנה ו-lint נקי. עדיין מורידים ציון: השאלות הפתוחות q1 עד q5, structure-04 ו-language-10."
+}
