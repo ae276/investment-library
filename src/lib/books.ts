@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { SITE, audioUrl, coverUrl } from '../../site.config.mjs';
 
@@ -51,6 +51,22 @@ export const hasSummary = (b: Book) => b.data.status === 'recorded' && wordCount
 export const isFinal = (b: Book) =>
   (b.data.qa_status === 'approved' || b.data.qa_status === 'approved-after-fixes') && Boolean(b.data.rerecorded);
 export const isDraft = (b: Book) => hasSummary(b) && !isFinal(b);
+
+/**
+ * Inside a shelf (home shelves, "more on this topic", a category page) books go from the highest importance score to the lowest.
+ * The order is `order` in qa/priority.json (see qa/priority.md); a book missing from it comes last, by id.
+ * It only orders the books within one shelf; it never reorders the shelves themselves.
+ */
+let priorityRank: Map<string, number> | undefined;
+export function byPriority(books: Book[]): Book[] {
+  if (!priorityRank) {
+    const file = 'qa/priority.json';
+    const order: string[] = existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')).order ?? []) : [];
+    priorityRank = new Map(order.map((slug, i) => [slug, i]));
+  }
+  const rank = (b: Book) => priorityRank!.get(b.id) ?? Number.MAX_SAFE_INTEGER;
+  return [...books].sort((a, b) => rank(a) - rank(b) || a.data.id - b.data.id);
+}
 
 /** Books to show on the site, in catalog order (category order, then id). Books without a summary are left out. */
 export async function allBooks() {

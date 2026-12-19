@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import BookCard from '../../components/BookCard.astro';
 import Icon from '../../components/Icon.astro';
 import FinalFilter from '../../components/FinalFilter.astro';
-import { allBooks, allCategories, isFinal, url, type Category } from '../../lib/books';
+import { allBooks, allCategories, byPriority, isFinal, url, type Category } from '../../lib/books';
 
 export async function getStaticPaths() {
   const cats = await allCategories();
@@ -12,7 +12,7 @@ export async function getStaticPaths() {
 const { cat } = Astro.props as { cat: Category };
 const [books, cats] = await Promise.all([allBooks(), allCategories()]);
 const inCat = books.filter((b) => b.data.category.id === cat.id);
-const recorded = inCat; // books without a summary are not shown
+const recorded = byPriority(inCat); // books without a summary are not shown
 const finalCount = recorded.filter(isFinal).length;
 ---
 <Base title={cat.data.name} description={`${recorded.length} סיכומים מוקלטים בעברית בנושא ${cat.data.name}.`} nav="topics">
