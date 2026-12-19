@@ -1,0 +1,15 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 7,
+    "severity": "minor",
+    "location": {
+      "paragraph": 29,
+      "quote": "המשמעות של פער בין שבעה לשתים עשרה אחוז על פני רבע מאה היא ה…"
+    },
+    "problem": "משפט של 36 מילים",
+    "confidence": 1
+  }
+]

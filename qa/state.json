@@ -508,7 +508,9 @@
       "state": "pending"
     },
     "extraordinary-popular-delusions": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-19",
+      "run": "batch-05"
     },
     "family-wealth": {
       "state": "pending"
@@ -698,7 +700,9 @@
       "state": "pending"
     },
     "irrational-exuberance": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-19",
+      "run": "batch-05"
     },
     "israel-and-the-world-economy": {
       "state": "pending"
@@ -768,7 +772,9 @@
       "weighted": 4.8
     },
     "market-wizards-jack-schwager": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-19",
+      "run": "batch-05"
     },
     "mastering-the-market-cycle": {
       "state": "pending"
@@ -930,7 +936,9 @@
       "state": "pending"
     },
     "principles-life-and-work": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-19",
+      "run": "batch-05"
     },
     "principles-of-corporate-finance": {
       "state": "approved-after-fixes",
@@ -1128,7 +1136,9 @@
       "state": "pending"
     },
     "the-big-short-michael-lewis": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-19",
+      "run": "batch-05"
     },
     "the-bitcoin-standard": {
       "state": "pending"
@@ -1344,7 +1354,9 @@
       "state": "pending"
     },
     "the-little-book-of-common-sense-investing": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-19",
+      "run": "batch-05"
     },
     "the-little-book-of-valuation": {
       "state": "pending"
@@ -1364,7 +1376,9 @@
       "weighted": 4.9
     },
     "the-little-book-that-still-beats-the-market": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-19",
+      "run": "batch-05"
     },
     "the-lords-of-easy-money": {
       "state": "pending"
@@ -1417,7 +1431,9 @@
       "state": "pending"
     },
     "the-new-market-wizards-jack-schwager": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-19",
+      "run": "batch-05"
     },
     "the-new-tycoons": {
       "state": "pending"
@@ -1483,7 +1499,9 @@
       "state": "pending"
     },
     "the-snowball": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-19",
+      "run": "batch-05"
     },
     "the-success-equation-michael-mauboussin": {
       "state": "pending"
@@ -1501,7 +1519,9 @@
       "state": "pending"
     },
     "the-warren-buffett-way": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-19",
+      "run": "batch-05"
     },
     "the-wizard-of-lies": {
       "state": "pending"
