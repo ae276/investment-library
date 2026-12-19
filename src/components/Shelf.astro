@@ -1,7 +1,7 @@
 ---
 import Icon from './Icon.astro';
 import BookCard from './BookCard.astro';
-import type { Book, Category } from '../lib/books';
+import { byPriority, type Book, type Category } from '../lib/books';
 interface Props { title: string; books: Book[]; cats: Category[]; href?: string; count?: number; id?: string; finalCount?: number }
 const { title, books, cats, href, count, id, finalCount } = Astro.props;
 ---
@@ -14,5 +14,5 @@ const { title, books, cats, href, count, id, finalCount } = Astro.props;
     <button type="button" class="arrow glass" data-shelf-prev aria-label="הקודם"><Icon name="chev-right" size={14} /></button>
     <button type="button" class="arrow glass" data-shelf-next aria-label="הבא"><Icon name="chev-left" size={14} /></button>
   </div>
-  <div class="row" data-shelf-row>{books.map((b) => <BookCard book={b} cats={cats} />)}</div>
+  <div class="row" data-shelf-row>{byPriority(books).map((b) => <BookCard book={b} cats={cats} />)}</div>
 </section>

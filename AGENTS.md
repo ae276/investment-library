@@ -82,6 +82,7 @@ Asaf supplies copies of books (PDF, EPUB, MOBI). A copy is the primary source fo
 - The blurb is also the hover summary on every cover: keep it to 2-3 sentences.
 - Every UI change is checked on mobile and desktop, light and dark (screenshots in the PR).
 - Keep `listened_v1` (localStorage key) as is: users' "listened" marks depend on it.
+- **Order inside a shelf.** Every shelf (home page, "more on this topic" on a book page, a category page) lists its books from the highest importance score to the lowest, using `order` in `qa/priority.json` (`byPriority()` in `src/lib/books.ts`). The rule applies only within one shelf: the order of the shelves themselves is unchanged. Learning paths keep their own curated order, and search ranks by relevance.
 - **Only books with a summary appear on the site.** A file in `content/books/` with `status: planned` (no summary) is hidden everywhere (cards, shelves, categories, paths, search, no page). It stays in the work list. **Never delete a book file, or remove a book from the list, without Asaf's explicit approval.**
 - **Draft vs final.** A book with a summary is shown with a "טיוטה" label until it is final: `qa_status` is `approved` / `approved-after-fixes` **and** the front-matter field `rerecorded: <date>` is set. Set `rerecorded` only in the PR that publishes the new final recording; the label disappears by itself. See "Publishing a final recording".
 
