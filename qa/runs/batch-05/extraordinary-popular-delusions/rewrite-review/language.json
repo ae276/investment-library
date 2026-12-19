@@ -1,0 +1,306 @@
+{
+  "book": "extraordinary-popular-delusions",
+  "reviewer": "language",
+  "round": "rewrite-review",
+  "scores": { "language": 3 },
+  "gates": {},
+  "summary": "עברית זורמת ובהירה בדרך כלל, משלב אחיד וטבעי להקראה, ושמות הפרטיים כתובים בצורה עקבית (אין שם שנכתב בשתי צורות, מלבד פטר/פיוטר). שלוש בעיות ממשיות: שמו של ג'ון לו, שהמילה לו (ואחרי ש- גם שלו) נקראת כמילה עברית רגילה; משפט המלח עם גלגל המרכבה, שבו משה נקרא כאדם; והשוואה חסרה (מפותחת משלהם). נוסף על כך 25 תיקוני ניסוח קטנים ושתי הערות סגנון. לא מצאתי תרגום עברי שיצא לאור לשם הספר (אין לי כלי חיפוש בסבב הזה), ולכן לא נגעתי בכותרת. שאלת הכתיב מקאי מול מקיי בתקציר (blurb) ובמילון כבר הועברה לאסף (decisions.json, q2 ו-q5), ולא נפתח ממצא כפול.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 12, "quote": "הטעות הגדולה של העוצר, שלו לא ניסה לתקן" },
+      "problem": "שלו לא ניסה לתקן נקרא כמילת הקניין שלו, והמשפט נשבר. הכוונה: ג'ון לו לא ניסה לתקן את הטעות.",
+      "proposal": { "old": "שלו לא ניסה לתקן", "new": "שג'ון לו לא ניסה לתקן" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "כשסיפר שמשה מן הים האדום גלגל זהב ממרכבת פרעה" },
+      "problem": "שמשה נקרא כאדם בשם משה, וגלגל נקרא כפועל. המשפט נשמע כמו משה שגילגל זהב, והסיפור של המלח נעלם. בספר המלח אומר שהעלו ברשתות גלגל מרכבה עשוי זהב, ושהקברניט אמר שהוא מאחד מגלגלי המרכבה של פרעה.",
+      "evidence": { "url": "book-copy", "excerpt": "we brought up a chariot-wheel, made all of gold (שורות 6106-6109)" },
+      "proposal": { "old": "שמשה מן הים האדום גלגל זהב ממרכבת פרעה", "new": "שהעלו ברשת מן הים האדום גלגל מרכבה מזהב, אחד ממרכבות פרעה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 45, "quote": "נחשפו לתרבות מפותחת משלהם" },
+      "problem": "ההשוואה חסרה, ולכן המשפט משמעותו שונה: תרבות מפותחת משלהם נקרא כתרבותם שלהם. בספר מדובר בתרבות מפותחת יותר משלהם.",
+      "evidence": { "url": "book-copy", "excerpt": "coming in contact, in Asia, with a civilization superior to their own (שורות 10843-10845)" },
+      "proposal": { "old": "תרבות מפותחת משלהם", "new": "תרבות מפותחת יותר משלהם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "לדבריו, לו הבין את שאלת הכסף" },
+      "problem": "המילה לו בראש המשפט נקראת לוּ (אילו) או לוֹ (אליו). הקורא מבין רק אחרי כמה מילים שזה השם. כדאי לכתוב ג'ון לו גם בהמשך הפרשה, בכל מקום שבו השם בא אחרי ש-, ו- או בראש משפט (ראו language-05 עד language-11).",
+      "proposal": { "old": "לו הבין את שאלת", "new": "ג'ון לו הבין את שאלת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "לו נולד באדינבורו" },
+      "problem": "פותח את הפסקה: לו נולד נקרא כאילו נולד לו. אותה בעיה כמו language-04.",
+      "proposal": { "old": "לו נולד באדינבורו", "new": "ג'ון לו נולד באדינבורו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "אבל הוא קובע שלו, בחולשה שראויה לגינוי" },
+      "problem": "שלו נקרא כמילת הקניין. אותה בעיה כמו language-01.",
+      "proposal": { "old": "קובע שלו, בחולשה", "new": "קובע שג'ון לו, בחולשה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ולו הבטיח דיבידנד שנתי" },
+      "problem": "ולו הבטיח נקרא ולוּ (אילו) או ולוֹ, ולא וגם לו. אותה בעיה.",
+      "proposal": { "old": "ולו הבטיח דיבידנד", "new": "וג'ון לו הבטיח דיבידנד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "הפסיק הבנק לפרוע במטבע, ולו פוטר" },
+      "problem": "ולו פוטר: אותה בעיה כמו language-07.",
+      "proposal": { "old": "ולו פוטר", "new": "וג'ון לו פוטר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "מקאי מדגיש שלו לא התעשר על חשבון האומה" },
+      "problem": "שלו לא התעשר נקרא כמילת הקניין. אותה בעיה כמו language-01.",
+      "proposal": { "old": "מדגיש שלו לא התעשר", "new": "מדגיש שג'ון לו לא התעשר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "טען העוצר שלו הנפיק על דעת עצמו" },
+      "problem": "שלו הנפיק נקרא כמילת הקניין. אותה בעיה.",
+      "proposal": { "old": "העוצר שלו הנפיק", "new": "העוצר שג'ון לו הנפיק" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "לו חזר להמר, ומת בוונציה" },
+      "problem": "לו חזר נקרא אילו חזר. אותה בעיה כמו language-04.",
+      "proposal": { "old": "לו חזר להמר", "new": "ג'ון לו חזר להמר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "במאי חושב שבמחזור יש שטרות" },
+      "problem": "חושב נקרא בבניין קל (הוא חושב), ולא בבניין סביל. המשפט נשמע כאילו מישהו חושב.",
+      "proposal": { "old": "חושב שבמחזור", "new": "חישבו שבמחזור" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "ואילו נוסדו בעת רגועה היו יכולים להועיל" },
+      "problem": "ואילו כאן בא במקום ושאילו (תנאי). ואילו היא מילת ניגוד, ובמשפט הזה הקורא מתקשה להבין.",
+      "proposal": { "old": "ואילו נוסדו בעת רגועה", "new": "ושאילו נוסדו בעת רגועה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "כונסה אספה כללית של בעלי המניות" },
+      "problem": "הצורה התקנית היא אסיפה.",
+      "proposal": { "old": "אספה כללית", "new": "אסיפה כללית" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "ולפי הספר הגיע עד סכנת חיים" },
+      "problem": "הגיע עד סכנת חיים אינו עברית טבעית. בספר: חייו היו בסכנה.",
+      "evidence": { "url": "book-copy", "excerpt": "Gay sunk under the calamity so low that his life became in danger (שורה 2214)" },
+      "proposal": { "old": "הגיע עד סכנת חיים", "new": "חייו היו בסכנה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "ולמחרת קרע לפיסות מזכרת את בגדיו ואת דלת ביתו" },
+      "problem": "סדר המילים מגושם: קרע לפיסות מזכרת את בגדיו. הצעה: קרע לפיסות את בגדיו ואת דלת ביתו, כמזכרת.",
+      "proposal": { "old": "ולמחרת קרע לפיסות מזכרת את בגדיו ואת דלת ביתו", "new": "ולמחרת קרע לפיסות את בגדיו ואת דלת ביתו, כמזכרת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "נמכרו חבלי תלייה בגיני לרגל" },
+      "problem": "לרגל נקרא כמילת היחס לרגל (לכבוד), ולא כיחידת מידה. בספר: גיני לכל רגל של חבל.",
+      "evidence": { "url": "book-copy", "excerpt": "The ropes with which they have been hanged are very often bought by collectors at a guinea per foot (שורות 3219-3220)" },
+      "proposal": { "old": "בגיני לרגל", "new": "בגיני לכל רגל של חבל" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "רבים ממה שנמכר בשמם מזויף" },
+      "problem": "אי התאמה במספר: רבים (רבים) ואחריהם מזויף (יחיד).",
+      "proposal": { "old": "רבים ממה שנמכר בשמם מזויף", "new": "רבים מן הפריטים שנמכרו בשמם מזויפים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "נבואותיהם עמומות דיין, כך שתמיד יימצא אירוע" },
+      "problem": "דיין נקרא כמו הדַּיָּן (שופט). עדיף מספיק.",
+      "proposal": { "old": "עמומות דיין", "new": "עמומות מספיק" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "שנהנים מסיפורי נוכלים בלי סכנה שיחקו אותם" },
+      "problem": "שיחקו אותם אינו הפועל הנכון: הכוונה לחיקוי (באנגלית imitation), וכך כתוב בהמשך הפסקה (לחקות). המשפט לא ברור בקריאה ראשונה.",
+      "evidence": { "url": "book-copy", "excerpt": "Here there is no fear of imitation (שורה 4395)" },
+      "proposal": { "old": "בלי סכנה שיחקו אותם", "new": "בלי חשש שמישהו יחקה אותם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "אופרת הקבצנים של גיי והמחזה השודדים של שילר" },
+      "problem": "המחזה השודדים אינו תקין בלי סימני ציטוט (שם מחזה). בהקראה השם נבלע.",
+      "proposal": { "old": "והמחזה השודדים של שילר", "new": "והמחזה של שילר, השודדים," },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "היה של פיוטר הגדול" },
+      "problem": "אותו שם נכתב בשתי צורות בטקסט: פטר הנזיר בפסקה 44 ופיוטר הגדול כאן. בעברית המקובלת: פטר הגדול.",
+      "proposal": { "old": "פיוטר הגדול", "new": "פטר הגדול" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "הקרב היחידני שימש בימי הביניים" },
+      "problem": "הקרב היחידני אינו מונח מקובל. בהמשך הפרק נאמר דו קרב.",
+      "proposal": { "old": "הקרב היחידני", "new": "הדו קרב" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "ואומות מיושבות הפכו בבת אחת למהמרות" },
+      "problem": "אומות מיושבות נקרא כאומות שיושבו (בהתנחלות). בספר: sober nations, כלומר אומות מפוכחות.",
+      "evidence": { "url": "book-copy", "excerpt": "Sober nations have all at once become gamblers (שורה 124)" },
+      "proposal": { "old": "ואומות מיושבות", "new": "ואומות מפוכחות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "שנקשר לפרשת ענק היהלומים בחצר צרפת" },
+      "problem": "ענק (שרשרת, מקראי) נקרא כמו הענק (giant), והשם המקובל בעברית הוא פרשת שרשרת היהלומים.",
+      "evidence": { "url": "book-copy", "excerpt": "a magnificent diamond necklace (שורה 19912)" },
+      "proposal": { "old": "ענק היהלומים", "new": "שרשרת היהלומים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "בהם ניקולא פלאמל, הסופר הפריזאי שעל פי המסורת התעשר בזכות ספר עתיק, פרצלסוס, והמלומד האנגלי" },
+      "problem": "הפסיקים יוצרים אפוזיציה: ספר עתיק, פרצלסוס, כאילו הספר הוא של פרצלסוס. שלושת השמות צריכים להיות ברשימה ברורה.",
+      "proposal": { "old": "בהם ניקולא פלאמל, הסופר הפריזאי שעל פי המסורת התעשר בזכות ספר עתיק, פרצלסוס, והמלומד האנגלי", "new": "בהם פרצלסוס, הסופר הפריזאי ניקולא פלאמל, שעל פי המסורת התעשר בזכות ספר עתיק, והמלומד האנגלי" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-27",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "משם הוא עובר לפרצלסוס ולמגנט, ואחר כך למסמר" },
+      "problem": "מסמר, ללא הקשר, נקרא כמילה העברית מסמר (nail). הכתיב מקובל בעברית, אבל בהזכרה הראשונה כדאי לתת הקשר: רופא. בספר מסמר מוגדר כרופא (physician). כדאי גם להוסיף הערת הגייה למילון (ראו glossary_candidates).",
+      "evidence": { "url": "book-copy", "excerpt": "Mesmer ... a physician whom he had employed (שורה 21323)" },
+      "proposal": { "old": "ואחר כך למסמר", "new": "ואחר כך לרופא מסמר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-28",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "שהוא עצמו הקדים בדיעבד את תאריכי הצווים כדי לחפות עליו" },
+      "problem": "הקדים בדיעבד סותר את עצמו בקריאה ראשונה, ואין דרך לדעת מה הכוונה (תיארוך לאחור).",
+      "proposal": { "old": "הקדים בדיעבד את תאריכי הצווים", "new": "רשם בדיעבד תאריכים מוקדמים על הצווים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-29",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 27, "quote": "ממנה, כתב, אפשר ללמוד, בלשונו, כמה מסוכן" },
+      "problem": "שלוש הוספות בתוך משפט אחד (כתב, בלשונו, אפשר ללמוד) מקשות על ההאזנה.",
+      "proposal": { "old": "ממנה, כתב, אפשר ללמוד, בלשונו, כמה מסוכן", "new": "ממנה אפשר ללמוד, כתב בלשונו, כמה מסוכן" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-30",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 6, "quote": "לפי מקאי, הרסני" },
+      "problem": "נוסחות הייחוס (לדבריו, לפי מקאי, כותב מקאי, מקאי מציין) חוזרות בכמעט כל משפט שני לאורך הטקסט. בהקראה זה יוצר רעש. מספיק ייחוס בתחילת כל קטע, ובמקומות שבהם הייחוס חשוב (דעה, אומדן). אין להסיר ייחוס מטענות מחלוקת. הערה בלבד.",
+      "proposal": "בכל פסקה להשאיר ייחוס אחד או שניים, ולהסיר את השאר בלי לשנות משמעות.",
+      "confidence": 0.6
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "John Law", "he": "ג'ון לו", "variants": ["לו"], "note": "המילה לו לבדה נקראת כמילה עברית. מומלץ שמו המלא בראש כל משפט ובכל מקום שאחרי ש-/ו- (language-01, 04 עד 11). מומלץ הערת הגייה." },
+    { "en": "Charles Mackay", "he": "מקאי", "variants": ["מקיי"], "note": "בגוף הסיכום מופיעה צורה אחת בלבד, מקאי. בתקציר (blurb) מופיע מקיי (q2, q5 הועברו לאסף)." },
+    { "en": "Mesmer", "he": "מסמר", "variants": [], "note": "נקרא כמילה מסמר (nail). בהזכרה ראשונה: הרופא מסמר, או ניקוד חלקי. לא נמצאה צורה אחרת בטקסט." },
+    { "en": "Bailly", "he": "באיי", "variants": ["בייי", "בלי"], "note": "מופיע פעמיים בצורה אחת. הכתיב עלול להיקרא באיי (שתי הברות). לבדוק עם אסף." },
+    { "en": "Peter the Great", "he": "פטר הגדול", "variants": ["פיוטר הגדול"], "note": "נכתב פיוטר בגוף הטקסט ופטר בפטר הנזיר (language-22)." },
+    { "en": "Duke of Orleans (the Regent)", "he": "דוכס אורליאן", "variants": [] },
+    { "en": "Rue Quincampoix", "he": "רחוב קנקמפואה", "variants": [] },
+    { "en": "Robert Walpole", "he": "וולפול", "variants": [] },
+    { "en": "Sir John Blunt", "he": "סר ג'ון בלאנט", "variants": [] },
+    { "en": "Aislabie", "he": "אייזלבי", "variants": [] },
+    { "en": "Exchange Alley", "he": "סמטת אקסצ'יינג'", "variants": [] },
+    { "en": "Semper Augustus", "he": "סמפר אוגוסטוס", "variants": [] },
+    { "en": "Cagliostro", "he": "קליוסטרו", "variants": [] },
+    { "en": "Paracelsus", "he": "פרצלסוס", "variants": [] },
+    { "en": "Masaniello", "he": "מסניילו", "variants": [] },
+    { "en": "Sleeman", "he": "סלימן", "variants": [] }
+  ]
+}

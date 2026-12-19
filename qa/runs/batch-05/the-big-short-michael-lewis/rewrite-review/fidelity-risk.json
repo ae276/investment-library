@@ -1,0 +1,132 @@
+{
+  "book": "the-big-short-michael-lewis",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של לואיס: המשבר היה צפוי מראש, ורק קומץ אנשים מוזרים ראה אותו והימר נגדו, משום שמערכת תמריצים (מלווים שאינם מחזיקים בהלוואות, חברות דירוג שמקבלות שכר מהמנפיקים, הפיכת השותפויות לחברות ציבוריות) תגמלה החלטות טיפשיות ועדיין מתגמלת אותן. הסיכום מציג את התזה נאמנה, בעיקר בפסקאות 51 עד 55, ועובר על הספר לפי הסדר בלי תוכן מומצא. כל פסקה נבדקה מול העותק, וכל תיאור ושיפוט של אדם חי מיוחס ללואיס, למקורותיו או לדובר עצמו. הספר כולל כינויי גנאי וטענות הונאה ('fraud', 'Ponzi', 'crooks or morons', 'liar'), ואלה הושמטו או רוככו: אין בסיכום טענת הונאה או חוסר יושר כלפי אדם חי בשמו, גרינבלט 'לחץ' (בספר: בא לומר לברי שהוא שקרן), ומנהל הכספים של מריל לינץ', מנכ\"ל אופשן וואן והמשקיע ביל מילר מופיעים בלי שם. אין ייעוץ השקעות ואין גוף שני. שמונה הציטוטים קצרים: הארוך בהם בן עשרים ושתיים מילים באנגלית. נמצאו שמונה ממצאי minor (פערי ניסוח מול הספר, ייחוס החלטה לאדם חי בלבד, ניסוח דו-משמעי אחד, מידע לשאלה q4) וממצא style אחד (מידע לשאלה q3). ממצא fidelity-01 מוסיף גם מידע לשאלה q1. ה-blurb עדיין אינו מתאים למקור של הסיכום (q1 פתוחה), ולכן לא פתחתי עליו ממצא כפול.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "לא ראתה סיכון שהיה גלוי לכל מי שטרח לקרוא את המסמכים" },
+      "problem": "המשפט שמציג את 'הטענה המרכזית' של לואיס מצמצם אותה לעיוורון. באחרית הדבר לואיס אומר במפורש שהבעיה היא מערכת התמריצים, וזו גם המסקנה של הסיכום עצמו בפסקאות 51, 52 ו-55. גם הניסוח 'גלוי לכל מי שטרח לקרוא את המסמכים' חזק מהספר: לפי לואיס, את תוכנם של הסי די או לא ידעה אפילו אס אנד פי (פסקה 29 בסיכום), וחלק מאנשי השוק ראו את הסיכון והמשיכו בכל זאת. מידע לשאלה q1: גם ה-blurb החלופי שהוצע שם ('שואל איך כמעט כל המערכת לא ראתה') מציג רק את העיוורון. כדאי שיזכיר גם את התמריצים.",
+      "evidence": [
+        { "url": "book-copy", "excerpt": "line 1395: \"I thought it was more complicated. Greed on Wall Street was a given... The problem was the system of incentives that channeled the greed.\"" },
+        { "url": "book-copy", "excerpt": "line 1399: \"The incentives on Wall Street were all wrong; they're still all wrong.\"" },
+        { "url": "book-copy", "excerpt": "line 657: \"The catastrophe was foreseeable, yet only a handful noticed.\"" },
+        { "url": "book-copy", "excerpt": "line 841: \"Seven years? I don't care about seven years. I just need it to last for another two.\"" }
+      ],
+      "proposal": {
+        "old": "לא ראתה סיכון שהיה גלוי לכל מי שטרח לקרוא את המסמכים",
+        "new": "לא ראתה, או לא רצתה לראות, סיכון שאפשר היה לצפות מראש, משום שמערכת התמריצים בוול סטריט תגמלה גם החלטות טיפשיות"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "כאדם שאינו יודע להעמיד פנים" },
+      "problem": "לואיס כותב שאייזמן יכול היה להעמיד פני אופטימיות, ולפעמים אכן עשה זאת, אבל העדיף לא לטרוח. 'אינו יודע' מייחס ללואיס יותר ממה שכתב.",
+      "evidence": { "url": "book-copy", "excerpt": "line 143: \"He could fake upbeat, and sometimes did, but he was happier not bothering.\"" },
+      "proposal": { "old": "כאדם שאינו יודע להעמיד פנים", "new": "כאדם שאינו טורח להעמיד פנים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "באותו תהליך, לפי לואיס, נוצר המכשיר שבמרכז הספר" },
+      "problem": "לפי לואיס, מה שגולדמן יצר באותו תהליך הוא הסי די או הסינתטי המגובה באג\"ח סאבפריים. הסי די או עצמו הומצא קודם לכן לחובות של חברות וממשלות, ובאחרית הדבר לואיס מוסיף שהסי די או מסוג מזנין הומצא בדרקסל בשנת אלף תשע מאות שמונים ושבע. הניסוח הנוכחי מייחס ללואיס טענה שאין בספר, וגם מתנגש בפסקה 18 ('כך נולד הסי די או הסינתטי').",
+      "evidence": [
+        { "url": "book-copy", "excerpt": "line 479: \"Like the credit default swap, the CDO had been invented to redistribute the risk of corporate and government bond defaults\"" },
+        { "url": "book-copy", "excerpt": "line 1389: \"The mezzanine CDO was invented by Michael Milken's junk bond department at Drexel Burnham in 1987.\"" }
+      ],
+      "proposal": {
+        "old": "באותו תהליך, לפי לואיס, נוצר המכשיר שבמרכז הספר",
+        "new": "באותו תהליך, לפי לואיס, הותאם לסאבפריים המכשיר שבמרכז הספר, שהומצא במקור לחובות של חברות וממשלות"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "מאז קנה הגנה דווקא על הסי די או שמנהל כזה הרכיב" },
+      "problem": "לפי לואיס, אייזמן החליט להמר נגד הסי די או של המנהל המסוים שישב לידו ('I want to short his paper. Sight unseen'), לא נגד הסי די או של מנהלים כמותו. 'מנהל כזה' משנה את המשמעות. אם השם נשאר מושמט (q3), אפשר לכתוב 'המנהל הזה'.",
+      "evidence": { "url": "book-copy", "excerpt": "line 825: \"from now on he'd buy specifically credit default swaps on Wing Chau's CDOs.\"" },
+      "proposal": { "old": "שמנהל כזה הרכיב", "new": "שהמנהל הזה הרכיב" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "ריי מקדניאל, אמר להם" },
+      "problem": "אדם חי, בשמו. אצל לואיס הסצנה מבוססת על הזיכרון של ויני ('recalls Vinny'), ולואיס מציין שמקדניאל הזמין אותם למשרדו, מחווה שבגללה אייזמן חיבב אותו. בסיכום הדברים מוצגים כעובדה, בלי המקור ובלי ההקשר. הסיכום השמיט, ובצדק, את הסיום של ויני בספר ('you're delusional', 'a fool or a crook').",
+      "evidence": { "url": "book-copy", "excerpt": "line 935: \"\\\"But we're sitting there,\\\" recalls Vinny, \\\"and he says to us, like he actually means it, 'I truly believe that our ratings will prove accurate.'\\\"\"" },
+      "proposal": {
+        "old": "ריי מקדניאל, אמר להם",
+        "new": "ריי מקדניאל, שהזמין אותם למשרדו, אמר להם, לפי זיכרונו של ויני,"
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "בהפסד של כמה עשרות מיליונים, ובחר שלא" },
+      "problem": "אדם חי, ומדובר בהחלטה שעלתה למורגן סטנלי, לפי לואיס, כמעט שישה מיליארד דולר. בספר, ההחלטה שלא למכור באפריל אלפיים ושבע התקבלה במשותף עם נשיאת הבנק. הסיכום מייחס אותה להובלר לבדו.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1133: \"Hubler conferred with Morgan Stanley's president, Zoe Cruz; together they decided that they'd rather keep the subprime risk\"" },
+      "proposal": {
+        "old": "בהפסד של כמה עשרות מיליונים, ובחר שלא",
+        "new": "בהפסד של כמה עשרות מיליונים, אבל הוא ונשיאת הבנק החליטו שלא"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "מהימור נגד החברה שלהם" },
+      "problem": "דו-משמעות שמשנה את המשמעות. לואיס כותב שוויני התלבט בתפקידם כמי שהימרו נגד החברה במובן של society. בהאזנה, 'החברה שלהם' נשמע כמו החברה העסקית שלהם (פרונטפוינט או מורגן סטנלי).",
+      "evidence": { "url": "book-copy", "excerpt": "line 1371: \"as the guys who had made a fortune betting against their own society--was Vincent Daniel.\"" },
+      "proposal": { "old": "מהימור נגד החברה שלהם", "new": "מהימור נגד החברה שבה הם חיים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "אחרי שבנו אובחן עם תסמונת אספרגר, קרא ברי ספרים על התסמונת" },
+      "problem": "מידע חדש לשאלה q4, לא ממצא כפול. ההחלטה של אסף. (א) בפסקה 37 נחשף גם האבחון של הבן, שהיה אז בן ארבע. זה צד שלישי שלא דיבר עם לואיס, והאבחון שלו אינו נחוץ לטיעון. 'בלי שם הבן' לא פותר את זה, כי ההורה מזוהה בשמו. (ב) q4 ו-rewrite-map מתארים את הפרטים הרפואיים שנשארו כאספרגר והמשפט על מוזס בלבד. אבל בפסקה 11 נשאר פרט רפואי נוסף: 'בגיל שנתיים איבד עין בניתוח להסרת גידול' (בספר: סוג נדיר של סרטן). עין הזכוכית מרכזית בדיוקן שלואיס משרטט, ופסקה 37 נשענת עליה, אבל הניתוח והגידול אינם נחוצים. אפשר לכתוב 'מגיל שנתיים יש לו עין תותבת'. (ג) לגבי מוזס: המשפט נשען על עדות שמוזס עצמו מסר בהרחבה ובציטוט ישיר, ולואיס מודה לו בשמו על שיתוף הפעולה. זה מחליש את החשש. גם ברי עצמו מדבר על האספרגר שלו בספר, בציטוטים.",
+      "evidence": [
+        { "url": "book-copy", "excerpt": "line 983: \"the tests administered by a child psychologist proved that their child had Asperger's syndrome.\"" },
+        { "url": "book-copy", "excerpt": "line 285: \"he'd developed a rare form of cancer, and the operation to remove the tumor had cost him his left eye.\"" },
+        { "url": "book-copy", "excerpt": "line 1321: \"Porter, I think I'm having a heart attack,\" he said." },
+        { "url": "book-copy", "excerpt": "line 1445: \"Steve Eisman, Michael Burry, ... Danny Moses ... allowed me to enter their lives.\"" }
+      ],
+      "proposal": {
+        "old": "אחרי שבנו אובחן עם תסמונת אספרגר, קרא ברי ספרים על התסמונת",
+        "new": "קרא ברי ספרים על תסמונת אספרגר",
+        "note": "אופציה לשאלה q4, להחלה רק לפי הכרעת אסף. התוצאה: 'באותה תקופה, קרא ברי ספרים על תסמונת אספרגר, והבין, כך מתאר לואיס, שהוא קורא על עצמו.' אופציה נוספת לפסקה 11: 'בגיל שנתיים איבד עין בניתוח להסרת גידול' יוחלף ב'מגיל שנתיים יש לו עין תותבת'."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 30, "quote": "בארוחת ערב שארגן הושיב את אייזמן ליד מנהל סי די או" },
+      "problem": "מידע חדש לשאלה q3, לא ממצא כפול. ההחלטה של אסף. מנהל הסי די או שלואיס מזכיר בשמו בפרק השישי, וינג צ'או, תבע את לואיס, את אייזמן ואת נורטון על לשון הרע בשנת אלפיים ואחת עשרה. התביעה התבססה על עשרים ושש אמירות מהפרק הזה, ובהן התיאור שלו כ'נוכלים או מטומטמים' וציטוטים שלטענתו הומצאו. התביעה נדחתה במרץ אלפיים ושלוש עשרה, והערעור נדחה ברוב של שניים מול אחד בבית המשפט הפדרלי לערעורים במעגל השני, בארבעה עשר בנובמבר אלפיים וארבע עשרה. שופט המיעוט קבע שהאמירות עלולות להוביל מושבעים למסקנה שצ'או רימה משקיעים. כלומר הספר ניצח, אבל הנושא רגיש ושנוי במחלוקת. המידע תומך בהמלצה להשאיר את המנהל בלי שם. הנוסח הנוכחי, תפקיד בלבד וציטוט אחד שמיוחס לאייזמן, אינו פוגע בשער הסיכון.",
+      "evidence": [
+        { "url": "https://amp.insurancejournal.com/news/east/2014/11/14/347119.htm", "excerpt": "Chau said the book portrayed him and other CDO managers as \"crooks or morons\"; 2nd Circuit ruled 2-1 against Chau, upholding a March 2013 dismissal" },
+        { "url": "https://ww3.ca2.uscourts.gov/decisions/OPN/13-1217_complete_opn.pdf", "excerpt": "Chau v. Lewis, No. 13-1217 (2d Cir. Nov. 14, 2014)" }
+      ],
+      "proposal": { "note": "בלי שינוי בטקסט. מידע לשאלה q3." },
+      "confidence": 0.85
+    }
+  ]
+}

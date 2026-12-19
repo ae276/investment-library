@@ -1,0 +1,228 @@
+{
+  "book": "irrational-exuberance",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית כתובה, בהירה ומתאימה להקראה, עם תעתיק עקבי של השמות לאורך כל הטקסט. אין שגיאות דקדוק ששוברות משמעות. נמצאו ניסוחים מגושמים בודדים, כמה קלקים מאנגלית ושימוש אחד בניב דיבורי. ההצעות כולן נקודתיות. בעיות של מספרים, סימנים ואותיות לטיניות שייכות ל-qa-audio ולא נבדקו כאן.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "סיפור מספר בשם דאו ארבעים אלף" },
+      "problem": "הצירוף \"סיפור מספר בשם\" קשה להבנה בשמיעה ראשונה: נשמע כאילו הסיפור הוא מספר. בספר Dow 40,000 הוא שם של ספר מ-1999 (מאת דייוויד אליאס), והסיפור לקוח ממנו.",
+      "evidence": { "url": "book-copy", "excerpt": "from the 1999 book Dow 40,000 by David Elias (שורה 4593)" },
+      "proposal": { "old": "סיפור מספר בשם דאו ארבעים אלף", "new": "סיפור מתוך ספר בשם דאו ארבעים אלף" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "פרסם שלט בקונטיקט הימורים על מרוצי סוסים במילים כמו" },
+      "problem": "משפט מגושם: לא ברור מי פרסם, והצירוף \"שלט בקונטיקט הימורים\" נשמע כרצף שמות עצם. הספר מתאר שלט פרסומת בקונטיקט להימורים מחוץ למסלול, שתיאר אותם כ\"כמו שוק המניות, רק מהר יותר\".",
+      "evidence": { "url": "book-copy", "excerpt": "a Connecticut billboard advertising off-track betting touted it ... \"Like the Stock Market, Only Faster\" (שורות 3813-3815)" },
+      "proposal": { "old": "פרסם שלט בקונטיקט הימורים על מרוצי סוסים במילים כמו", "new": "שלט בקונטיקט שפרסם הימורים על מרוצי סוסים תיאר אותם במילים כמו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "שאם צפויה פירושה שאפשר לנקוב בתאריך ההתפוצצות" },
+      "problem": "המילה \"צפויה\" עומדת לבדה ואינה מובנת בהקראה כציטוט של מילה מההגדרה של פאמה. כדאי להקדים לה \"המילה\".",
+      "proposal": { "old": "שאם צפויה פירושה שאפשר לנקוב בתאריך ההתפוצצות", "new": "שאם המילה צפויה פירושה שאפשר לנקוב בתאריך ההתפוצצות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "בסקר של קונים טריים של דירות בשנת אלפיים וארבע" },
+      "problem": "\"קונים טריים\" הוא קלק דיבורי מ-recent buyers, ושלוש מילים רצופות עם \"של\" מכבידות.",
+      "proposal": { "old": "בסקר של קונים טריים של דירות בשנת אלפיים וארבע", "new": "בסקר של מי שרכשו דירה זה עתה, בשנת אלפיים וארבע" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "גורמים מן הגאויות שאחרי שנת אלפיים" },
+      "problem": "מילת יחס שגויה: בפסקה 15 הסיכום אומר \"גורמים לגאויות\", ושם זה הצירוף הנכון. \"גורמים מן הגאויות\" נשמע כאילו הגורמים הם חלק מהגאויות.",
+      "proposal": { "old": "גורמים מן הגאויות שאחרי שנת אלפיים", "new": "גורמים לגאויות שאחרי שנת אלפיים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "שהחל הנשיא תאודור רוזוולט כעבור חודשים ספורים" },
+      "problem": "פועל יוצא בלי מושא: \"שהחל\" מתייחס לאכיפה, ולכן נדרש \"שהחל בה\".",
+      "proposal": { "old": "שהחל הנשיא תאודור רוזוולט כעבור חודשים ספורים", "new": "שהחל בה הנשיא תאודור רוזוולט כעבור חודשים ספורים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "מי שאינו מזהיר מפני ביטחון יתר מפני שאולי יטעה" },
+      "problem": "שני \"מפני\" רצופים בשני תפקידים שונים (מושא האזהרה וסיבה) מבלבלים בהקראה.",
+      "proposal": { "old": "מי שאינו מזהיר מפני ביטחון יתר מפני שאולי יטעה", "new": "מי שאינו מזהיר מפני ביטחון יתר מחשש שאולי יטעה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "אין לנסות לפוצץ בועה בהידוק אגרסיבי" },
+      "problem": "מילה זרה שיש לה מקבילה עברית מקובלת.",
+      "proposal": { "old": "בהידוק אגרסיבי", "new": "בהידוק חריף" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "צריך לכל היותר להישען בעדינות נגד בועות" },
+      "problem": "קלק מ-lean against: \"להישען נגד\" אינו עברית טבעית ומבלבל.",
+      "proposal": { "old": "להישען בעדינות נגד בועות", "new": "לפעול בעדינות נגד בועות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "הסיכונים שאדם כבר תקוע בהם" },
+      "problem": "משלב דיבורי (\"תקוע בהם\") בטקסט כתוב.",
+      "proposal": { "old": "הסיכונים שאדם כבר תקוע בהם", "new": "הסיכונים שאדם כבר חשוף להם" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "הורידה את הבורסה בטוקיו רק מעט ביומה" },
+      "problem": "\"ביומה\" ארכאי ולא טבעי בהקראה.",
+      "proposal": { "old": "רק מעט ביומה", "new": "רק מעט באותו יום" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "בלב העניין לולאת משוב" },
+      "problem": "משפט בלי פועל. בהקראה נשמע שבור.",
+      "proposal": { "old": "בלב העניין לולאת משוב", "new": "בלב העניין עומדת לולאת משוב" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "הלכו אחרי האינפלציה של העשור שעבר" },
+      "problem": "קלק מ-followed. הפועל המקובל הוא \"עקבו אחר\".",
+      "proposal": { "old": "הלכו אחרי האינפלציה של העשור שעבר", "new": "עקבו אחר האינפלציה של העשור שעבר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "את הסיסמה כוחו של הכן" },
+      "problem": "\"הכן\" נקרא בקלות כמילה אחרת (כן של אפר, הֵכֵן) ולא כתשובה \"כן\". הסיסמה בספר היא The Power of Yes. הניסוח עם המילה ברור יותר בשמיעה.",
+      "evidence": { "url": "book-copy", "excerpt": "adopted and publicized the motto \"The Power of Yes\" (שורה 2778)" },
+      "proposal": { "old": "את הסיסמה כוחו של הכן", "new": "את הסיסמה כוחו של המילה כן" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "בערים נוצצות כמו בוסטון" },
+      "problem": "\"ערים נוצצות\" תרגום דחוק של glamorous cities. \"זוהרות\" טבעי יותר.",
+      "evidence": { "url": "book-copy", "excerpt": "in the big glamorous cities (and associated regions) of the world (שורה 2335)" },
+      "proposal": { "old": "בערים נוצצות כמו בוסטון", "new": "בערים זוהרות כמו בוסטון" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "אנשים שוקלים את כוחה של הסיבה להמשיך להחזיק בהשקעה" },
+      "problem": "\"כוחה של הסיבה\" אינו ברור בשמיעה ראשונה (נשמע כמו כוחו של ההיגיון).",
+      "proposal": { "old": "אנשים שוקלים את כוחה של הסיבה להמשיך להחזיק בהשקעה", "new": "אנשים שוקלים כמה חזקה הסיבה להמשיך להחזיק בהשקעה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "כלומר מכפיל רווח מתואם מחזור" },
+      "problem": "חסרה מילת יחס והמילה \"מחזור\" לבדה משמעה גם מחזור מכירות. נדרש \"מתואם למחזור הכלכלי\".",
+      "proposal": { "old": "כלומר מכפיל רווח מתואם מחזור", "new": "כלומר מכפיל רווח מתואם למחזור הכלכלי" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "יש בה משהו דמוי בועה" },
+      "problem": "\"דמוי בועה\" ספרותי ומגושם בהקראה.",
+      "proposal": { "old": "יש בה משהו דמוי בועה", "new": "יש בה משהו שדומה לבועה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "בדרך ההתלהבות מגבירה סיפורים" },
+      "problem": "\"בדרך\" בלי המשך נשמע כמו מקום (בדרך אל...). הכוונה: תוך כדי כך.",
+      "proposal": { "old": "בדרך ההתלהבות מגבירה סיפורים", "new": "תוך כדי כך ההתלהבות מגבירה סיפורים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 7, "quote": "הוא נותן שמות לשלוש גאויות" },
+      "problem": "הרבים \"גאויות\" נדיר, ו\"גאות\" לבדה מזוהה בעיקר עם גאות וגאות בים. הצירוף חוזר בפסקאות 1, 7, 15 ו-41. הוא מובן מההקשר, אבל אפשר לשקול \"גלי עלייה\" או \"תקופות גאות\". גם \"חברת הבעלות\" (ownership society) הוא תרגום שאינו מקובל. כדאי להחליט על מונח אחד ולהוסיף למילון.",
+      "proposal": { "old": "הוא נותן שמות לשלוש גאויות", "new": "הוא נותן שמות לשלוש תקופות גאות" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 15, "quote": "ודיברו על הפוט של גרינספן" },
+      "problem": "המונח \"פוט\" (אופציית מכר) לא מוסבר ועלול להיות לא ברור למאזין שאינו מכיר אופציות. אפשר \"אופציית הפוט של גרינספן\".",
+      "proposal": { "old": "ודיברו על הפוט של גרינספן", "new": "ודיברו על אופציית הפוט של גרינספן" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 24, "quote": "אבל היא מופיעה בפעימות, ובדרך כלל אחרי עליות" },
+      "problem": "\"היא\" ללא נשוא ברור: יכול להתפרש כרמת החיים או כחשיבת העידן החדש. כדאי להבהיר מי מופיע בפעימות. לא שיניתי הצעה כדי לא לשנות משמעות. הכרעה בין שתי הקריאות היא עניין לקריאה בספר (qa-fidelity-risk).",
+      "proposal": { "old": "", "new": "" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 28, "quote": "ברב המכר המיליונר מהבית הסמוך" },
+      "problem": "שמות ספרים זרים בגוף הסיכום (המיליונר מהבית הסמוך, מניות לטווח ארוך, רוחות חייתיות) אינם מאומתים מול תרגום עברי שיצא לאור, ושם הספר באתר נשאר פתוח בשאלה q3 ב-decisions.json. לא ניתן היה לבדוק כאן ברשת. מומלץ לבדוק בקטלוג הספרייה הלאומית ולהתאים את כל השמות לתרגומים שיצאו.",
+      "proposal": { "old": "", "new": "" },
+      "confidence": 0.4
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Robert Shiller", "he": "שילר", "variants": ["שיילר", "שלר"] },
+    { "en": "Alan Greenspan", "he": "גרינספן", "variants": ["גרינספאן"] },
+    { "en": "John Campbell", "he": "קמפבל", "variants": ["קמבל"] },
+    { "en": "Karl Case", "he": "קייס", "variants": ["קיס"] },
+    { "en": "Charles Ponzi", "he": "פונזי", "variants": ["פונצי"] },
+    { "en": "CAPE", "he": "קייפ", "variants": ["קאפ"] },
+    { "en": "David Dodd", "he": "דוד", "variants": [] }
+  ]
+}

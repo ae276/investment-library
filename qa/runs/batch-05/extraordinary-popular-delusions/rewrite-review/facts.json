@@ -1,0 +1,50 @@
+{
+  "book": "extraordinary-popular-delusions",
+  "reviewer": "facts",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "About 240 checkable claims in the 56 read-aloud paragraphs (mechanical word count 5,674) were checked against the book copy, with grep and by reading the relevant passages. All three financial chapters were checked claim by claim: dates, amounts, prices, vote counts, names and quotes. The other chapters were checked on every name, date and number. 236 claims match the copy. 3 claims are minor inaccuracies against the copy or an outside source: the House in which Molesworth spoke, the 'small majority' acquittals, and haunted houses 'almost' sending no one to the gallows. 1 informational finding adds new outside information to existing question q1, on the original 1841 title and the 1852 revision. Unverifiable: 0. The body has no information from outside the book, so every claim could be checked against the copy. The book's own known errors (line 7704 '1855', line 1392, line 16221) are not used in the summary. Searches: 4 web searches and 4 fetches, all for the outside facts only.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "בבית הלורדים הציע לורד אחד לתפור את המנהלים בשקים ולהשליכם לתמזה" },
+      "problem": "The book does not say in which House Molesworth spoke. It says only 'The Lord Molesworth was particularly vehement' (book-copy, line 2348), in the debate on the answer to the King's speech, under 'The two Houses of Parliament'. The summary added 'in the House of Lords'. Robert Molesworth was an Irish peer (Viscount Molesworth in the Peerage of Ireland). Irish peers could sit in the British House of Commons, and he sat there as the member for Mitchell from 1715 to 1722. The Wikipedia page lists him as MP for Mitchell and quotes his call for 'the Commons' to follow the Romans. The History of Parliament also has an entry for him in its Commons volume for 1715–1754, but the page could not be fetched. So the speech was apparently given in the Commons, not the Lords. The meaning does not change, which is why this finding is minor. The fix is to drop the name of the House.",
+      "evidence": { "url": "https://en.wikipedia.org/wiki/Robert_Molesworth,_1st_Viscount_Molesworth", "excerpt": "In the following year, he was created Viscount Molesworth, of Swords, in the Peerage of Ireland." },
+      "proposal": { "old": "בבית הלורדים הציע לורד אחד", "new": "בפרלמנט הציע לורד אחד" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "אחרים זוכו ברוב קטן, לזעם הציבור." },
+      "problem": "Only Charles Stanhope was acquitted by a small majority, of three votes (line 2621). The Earl of Sunderland was acquitted by 233 to 172 (line 2669), which is not a small majority. Both acquittals made the public angry, so that part is correct. Only the plural 'ברוב קטן' is wrong.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2621: \"He was, however, acquitted by a majority of three only.\" / line 2669: \"He was eventually acquitted, by a majority of 233 against 172\"" },
+      "proposal": { "old": "אחרים זוכו ברוב קטן, לזעם הציבור.", "new": "אחרים זוכו, אחד מהם ברוב של שלושה קולות בלבד, לזעם הציבור." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "אבל שטות יותר משיגעון, שכמעט לא שלחה איש לגרדום." },
+      "problem": "Mackay writes that the haunted-house belief sent no one to the stake or the gallows, and only a few to the pillory. The summary's 'almost no one' slightly misstates what he wrote.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 14745-14746: \"it has sent no wretches to the stake or the gibbet, and but a few to the pillory only.\"" },
+      "proposal": { "old": "אבל שטות יותר משיגעון, שכמעט לא שלחה איש לגרדום.", "new": "אבל שטות יותר משיגעון, שלא שלחה איש למוקד או לגרדום." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "הספר יצא לראשונה בשנת אלף שמונה מאות ארבעים ואחת, בשלושה כרכים." },
+      "problem": "This finding adds new information to existing question q1 (in decisions.json) and does not reopen it. The year 1841 and the three volumes are confirmed. Wikipedia gives the same three volume names as the copy (National Delusions, Peculiar Follies, Philosophical Delusions), which supports the claim that the copy is the 1841 text. New information from Econlib's editorial note: the original 1841 title (Richard Bentley, London) was 'Memoirs of Extraordinary Popular Delusions', and 1852 brought 'a substantially revised, two-volume second edition'. The note also mentions an 1841 preface dated 23 April 1841, which the Litrix copy does not have. Wikipedia states the same original title, but its citations use the long title, so the two sources disagree. The body attaches the long title to the 1841 printing only by implication, so this is not an error. If Asaf chooses option A in q1, the sentence could name the original title. If he chooses B, the Econlib note is a verified source for the 1852 changes. The orchestrator should decide.",
+      "evidence": { "url": "https://www.econlib.org/library/Mackay/macEx.html", "excerpt": "Memoirs of Extraordinary Popular Delusions ... substantially revised, two-volume second edition" },
+      "proposal": { "old": "הספר יצא לראשונה בשנת אלף שמונה מאות ארבעים ואחת, בשלושה כרכים.", "new": "הספר יצא לראשונה בשנת אלף שמונה מאות ארבעים ואחת, בשלושה כרכים, ושמו המלא ניתן לו במהדורה המתוקנת של אלף שמונה מאות חמישים ושתיים." },
+      "confidence": 0.7
+    }
+  ]
+}

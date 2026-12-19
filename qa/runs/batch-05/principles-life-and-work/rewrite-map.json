@@ -1,0 +1,208 @@
+{
+  "book": "principles-life-and-work",
+  "round": "rewrite",
+  "primary_source": {
+    "copy": "/home/claude/book-copies/principles-life-and-work.txt",
+    "format": "epub converted to text (ebook, ISBN 978-1-5011-2405-1)",
+    "edition": "First Simon & Schuster hardcover edition, September 2017, ISBN 978-1-5011-2402-0",
+    "year": 2017,
+    "line_refs": "line numbers in the text copy (6,681 lines)"
+  },
+  "reading_scope": {
+    "read_in_full": [
+      "Introduction (115-205)",
+      "Part I, Where I'm Coming From, chapters 1-8 and the PRINCIPLES bridge (207-1155)",
+      "Part II, Life Principles, chapters 1-5 and Putting It All Together (1157-2319)",
+      "Part III introduction, culture section intro (3495-3636)",
+      "Work Principles ch.1-2 in full (3637-3816), ch.3 in full (3817-3876)",
+      "Work Principles ch.5-7 in full (3997-4234)",
+      "Work Principles ch.14-16, Putting It All Together, Acknowledgments, About the Author, Conclusion, Appendix (5181-5445)",
+      "Copyright page (6653-6681)"
+    ],
+    "read_partially": [
+      "Work Principles ch.4 (3877-3943 of 3877-3996)",
+      "Work Principles ch.8 (4235-4354, nearly all)",
+      "Work Principles ch.9 (4355-4404 of 4355-4546)",
+      "Work Principles ch.10 (4547-4602 of 4547-4754)",
+      "Work Principles ch.11 (4755-4794 of 4755-4820)",
+      "Work Principles ch.12 (4821-4860 of 4821-5004)",
+      "Work Principles ch.13 (5005-5034 of 5005-5180)"
+    ],
+    "not_read": [
+      "Summary and Table of Life Principles (2321-2636), a restatement of the principle headings",
+      "Summary and Table of Work Principles (2637-3494), a restatement of the principle headings",
+      "Remaining sub-principles of Work Principles ch.4, 9-13 (lines listed above as not read)",
+      "Bibliography and index (5447-6640)"
+    ],
+    "method": "Chapter openings, the narrative cases and the chapter conclusions were read for every chapter; every number, name, year and example in the summary was checked against the copy."
+  },
+  "paragraphs": [
+    {"n": 1, "topic": "Opening: book, author, edition, structure, not investment advice", "lines": "115-197, 6661-6679"},
+    {"n": 2, "topic": "Introduction: not knowing, principles as recipes, first principle, fail well, 2010 online release", "lines": "115-199"},
+    {"n": 3, "topic": "Part I ch.1: childhood, first stock, 1966 market top", "lines": "181, 207-253"},
+    {"n": 4, "topic": "Part I ch.2: college, HBS, Nixon 1971, Nifty Fifty, another one of those", "lines": "259-305"},
+    {"n": 5, "topic": "Part I ch.2: pork bellies, fired, Bridgewater 1975, markets as machines, McNuggets, $100,000 loss", "lines": "307-373"},
+    {"n": 6, "topic": "Part I ch.3: Volcker, Bunker Hunt and silver, timing", "lines": "379-401"},
+    {"n": 7, "topic": "Part I ch.3: depression call 1981-82, Mexico, testimony, 75 percent memo, wrong", "lines": "409-435"},
+    {"n": 8, "topic": "Part I ch.3: arrogance, down to one employee, How do I know I'm right, idea meritocracy, go slowly", "lines": "437-481"},
+    {"n": 9, "topic": "Part I ch.4: systemized decision rules and backtesting, under 2 percent overrides, 1987 essay, World Bank account, China", "lines": "489-547"},
+    {"n": 10, "topic": "Part I ch.4: Black Monday, 1988, Kodak, Holy Grail chart", "lines": "573-607"},
+    {"n": 11, "topic": "Part I ch.4: correlation argument, Pure Alpha, 26 years record, uncorrelated bets principle", "lines": "611-627"},
+    {"n": 12, "topic": "Part I ch.4: Ross's mistake and error log, 1993 feedback memo", "lines": "639-663"},
+    {"n": 13, "topic": "Part I ch.4: response to the memo, three agreements, two yous", "lines": "663-685"},
+    {"n": 14, "topic": "Part I ch.5: 1995 size, Greg Jensen, inflation-indexed bonds, All Weather, risk parity", "lines": "701-727"},
+    {"n": 15, "topic": "Part I ch.5: growth, written principles 2006, taped meetings, psychometrics, baseball cards, Paul", "lines": "729-779"},
+    {"n": 16, "topic": "Part I ch.5: 2008 crisis, depression gauge, Geithner, 14 percent in 2008, 2010 returns", "lines": "793-831"},
+    {"n": 17, "topic": "Part I ch.6: three phases of life, CEO transition 2011, shapers", "lines": "877-929"},
+    {"n": 18, "topic": "Part I ch.6: systemizing management 2012, Europe and Draghi, video, Campbell, philanthropy", "lines": "937-1061"},
+    {"n": 19, "topic": "Part I ch.7-8: 2016 crisis, Jim Collins, April 2017, looking back", "lines": "1083-1131"},
+    {"n": 20, "topic": "Part I closing PRINCIPLES section: cause-effect machines, claim that success came from principles, three levels", "lines": "1133-1155"},
+    {"n": 21, "topic": "Life ch.1: game and gems, hyperrealist, truth, radical openness, eighteen months", "lines": "1161-1209"},
+    {"n": 22, "topic": "Life ch.1: nature, hyenas, evolution, imperfection, perspective", "lines": "1211-1299"},
+    {"n": 23, "topic": "Life ch.1: Pain + Reflection = Progress, tough love, second-order consequences, own outcomes", "lines": "1301-1361"},
+    {"n": 24, "topic": "Life ch.1: machine, designer vs worker, four choices for weaknesses, five decisions", "lines": "1363-1413"},
+    {"n": 25, "topic": "Life ch.2: the 5-Step Process, goals vs desires, proximate vs root cause, plan as script", "lines": "1489-1571"},
+    {"n": 26, "topic": "Life ch.2: nobody does all steps, one big thing, humility, mental maps chart", "lines": "1583-1611"},
+    {"n": 27, "topic": "Life ch.3: ego and blind-spot barriers, two yous", "lines": "1615-1649, 1793"},
+    {"n": 28, "topic": "Life ch.3: radical open-mindedness, thoughtful disagreement, two-minute rule, believability", "lines": "1651-1699"},
+    {"n": 29, "topic": "Life ch.3: Barrett's esophagus story, signs of closed-mindedness, meditation", "lines": "1701-1783"},
+    {"n": 30, "topic": "Life ch.4: wiring, bond project, psychometrics, assessment dimensions", "lines": "1801-1991"},
+    {"n": 31, "topic": "Life ch.4: subconscious, amygdala, habits, plasticity, shapers, conductor", "lines": "1893-2009"},
+    {"n": 32, "topic": "Life ch.5: learning before deciding, synthesis, levels, expected value", "lines": "2031-2165"},
+    {"n": 33, "topic": "Life ch.5: probability math, simplify, principles, algorithms, AI caution, Putting It All Together", "lines": "2169-2317"},
+    {"n": 34, "topic": "Work intro: written first, idea meritocracy formula, radical truth and transparency, Kegan, cult", "lines": "2317, 3495-3555"},
+    {"n": 35, "topic": "Work intro: results and logic, use as reference, GPS, three sections, passion and work", "lines": "3549-3597"},
+    {"n": 36, "topic": "Work ch.1: back office case, integrity, speak up own it or get out, dishonesty, limits of transparency, taping, leaks", "lines": "3637-3741"},
+    {"n": 37, "topic": "Work ch.1-2: adaptation, family business, benefits, fairness vs generosity, size of community", "lines": "3645-3649, 3747-3811"},
+    {"n": 38, "topic": "Work ch.3: mistakes, Issue Log, fail well, Jordan, accurate vs blame, car analogy", "lines": "3817-3865"},
+    {"n": 39, "topic": "Work ch.4: getting in sync, D-minus email, Greg case, open-minded and assertive", "lines": "3877-3943"},
+    {"n": 40, "topic": "Work ch.5: believability weighting, Dot Collector, 2012 Draghi vote, Responsible Party", "lines": "3997-4089"},
+    {"n": 41, "topic": "Work ch.6: getting beyond disagreements, martial law, power will rule", "lines": "4111-4171"},
+    {"n": 42, "topic": "Work ch.7-8: who before what, conductor, Responsible Parties, values-abilities-skills, three C's", "lines": "4175-4259"},
+    {"n": 43, "topic": "Work ch.8: systematic hiring, no pull, school records, people don't change much, warts, pay, bigger pie", "lines": "4261-4341"},
+    {"n": 44, "topic": "Work ch.9: train test sort, department-head case, accuracy and kindness, 301 percent", "lines": "4355-4401"},
+    {"n": 45, "topic": "Work ch.10: manager as organizational engineer, metrics, two purposes, two levels, case law", "lines": "4547-4601"},
+    {"n": 46, "topic": "Work ch.11-13: client-service quality case, frog, group-think, diagnosis questions, Quality Day, build the machine", "lines": "4755-4835, 4839-4847, 5005-5023"},
+    {"n": 47, "topic": "Work ch.14-15: push through, checklists, rest, tools and protocols", "lines": "5181-5255"},
+    {"n": 48, "topic": "Work ch.16: governance, benevolent despot, Caesar, board, co-CEOs", "lines": "5257-5307"},
+    {"n": 49, "topic": "Work Putting It All Together, Appendix tools, Conclusion", "lines": "5309-5327, 5363-5445"},
+    {"n": 50, "topic": "Closing synthesis and disclaimer", "lines": "whole book"}
+  ],
+  "quotes": [
+    {"he": "כל הצלחה שהייתה לו נבעה יותר מהידיעה איך להתמודד עם מה שאינו יודע, מאשר מכל דבר שהוא יודע", "source": "Introduction, line 117", "en_words": 25},
+    {"he": "הוא ראה שהיה טיפוס יהיר, בטוח לחלוטין בהשקפה שגויה לחלוטין", "source": "Part I ch.3, line 437", "en_words": 18},
+    {"he": "ריי לפעמים אומר או עושה דברים שגורמים לעובדים להרגיש חסרי יכולת, מיותרים, מושפלים, מוצפים, מוקטנים, מדוכאים או רע בדרך אחרת", "source": "Part I ch.4, line 661; the 1993 memo by Prince, Wagner and Bernstein, marked in the text as their words", "en_words": 21},
+    {"he": "עם חמישה עשר עד עשרים זרמי תשואה טובים ולא מתואמים, יוכל להקטין דרמטית את הסיכון בלי להקטין את התשואה הצפויה", "source": "Part I ch.4, line 607", "en_words": 19},
+    {"he": "אסור לתת לצורך להיות צודק להיות חשוב יותר מהצורך לגלות מה נכון", "source": "Life ch.3, line 1633", "en_words": 23},
+    {"he": "כאב ועוד התבוננות שווה התקדמות", "source": "Life principle 1.7, line 1317", "en_words": 3},
+    {"he": "לחשוב באופן עצמאי ולערער על רעיונות של אחרים זו התנהגות אנטי כיתתית, וזו מהות מה שעושים בברידג'ווטר", "source": "Work intro, line 3555", "en_words": 22},
+    {"he": "בסופו של דבר, דיוק וטוב לב הם אותו דבר", "source": "Work principle 9.3a, line 4391", "en_words": 9}
+  ],
+  "proportions": {
+    "book": "By text lines excluding the two summary tables: Introduction about 4%, Part I about 25%, Part II about 30%, Part III with appendix about 41%. Part III is the longest part, but it is written as a reference work, and Dalio says Life Principles is meant to be read in full while Work Principles is a reference (line 1155).",
+    "summary": "Opening and introduction 2 paragraphs; Part I 18 paragraphs (about 36%); Part II 13 paragraphs (about 28%); Part III 16 paragraphs (about 33%); closing 1 paragraph.",
+    "note": "Part I is slightly over its share because it carries the events (1971, 1979-82, the 1993 memo, 2008, 2016) that the later parts keep referring to. If the reviewers want stricter proportion, paragraphs 9 and 18 are the easiest to shorten."
+  },
+  "background_sources": [],
+  "advice_risk_handling": [
+    "Opening and closing paragraphs state that the summary describes the book and is not investment advice.",
+    "Investment results (Pure Alpha record, 22 percent in 1987, over 14 percent in 2008, All Weather assets) are attributed to Dalio and described as reported in the book, as of the years given.",
+    "The Holy Grail principle and expected-value examples are attributed to Dalio (לפי דליו, בעיניו); no second-person address anywhere in the body.",
+    "Products and companies (Pure Alpha, All Weather, Kodak, World Bank, McDonald's, Northeast Airlines) appear only as historical examples from the book.",
+    "The book's claim that Dalio's success came from his principles (line 1145) is reported as his claim, not endorsed.",
+    "Health of living people: Dalio's own Barrett's esophagus story (told by him); his son Paul's bipolar disorder is mentioned in one sentence, as the book does, with the book's statement that Paul is open about it (lines 771, 777). Flagged for Asaf as q3.",
+    "Negative statements about named living people: the 1993 memo criticizes Dalio himself; the 2016 episode is described in Dalio's words, including his statement that the press account was wrong; the department-head and client-service staff are not named."
+  ],
+  "conflicts_with_previous_summary": [
+    {
+      "previous": "אין בספר הזה נוסחה אוניברסלית למספר הנכסים, ואין מעבר אוטומטי מתרשים של מתאם להחלטת השקעה מתאימה.",
+      "book": "Line 607: Dalio writes that with fifteen to twenty good, uncorrelated return streams he could dramatically reduce risk without reducing expected return, and makes it a general principle (line 619).",
+      "resolution": "The new summary reports the fifteen-to-twenty figure and the principle, attributed to Dalio, with a not-investment-advice frame."
+    },
+    {
+      "previous": "Paragraph on a decision journal: \"זו המחשה מעשית ברוח הדיון, ולא טענה שיש בספר נוהל זהה\".",
+      "book": "Line 499: from early on Dalio wrote down the criteria for every position and reflected on them when he closed the trade; the Issue Log and Pain Button (643-647, 5403-5413) are documented procedures of this kind.",
+      "resolution": "Described as the book's own practice, in paragraphs 9, 12 and 49."
+    },
+    {
+      "previous": "Separating event, cause and remedy after a professional mistake was presented as the reviewer's own illustration, not from the book.",
+      "book": "Proximate vs root cause (line 1555) and the three diagnosis questions (4839-4845) are explicit principles in the book.",
+      "resolution": "Presented as book content in paragraphs 25 and 46."
+    },
+    {
+      "previous": "Backtesting rules over time was attributed to Meier's review (\"מאייר מתאר בסקירתו ניסיון לקשר בין רעיונות על הכלכלה לבין החלטות ותוצאות\").",
+      "book": "Lines 499-501: Dalio himself describes converting criteria into formulas and testing them on more than a century of data from every country available.",
+      "resolution": "Attributed to Dalio, paragraph 9."
+    },
+    {
+      "previous": "Agreeing first on the question before presenting conclusions was given as \"המחשה של שימוש ברעיון, לא תיאור נוהל מסוים מהספר\".",
+      "book": "Line 2215: in a disagreement, start by agreeing on the principles for the decision; line 3911 and 5415-5417: the Dispute Resolver lays out the path.",
+      "resolution": "Covered as book content in paragraphs 33, 39 and 49."
+    },
+    {
+      "previous": "The main frame of the previous version was that the link between the principles and Bridgewater's success is unproven, and the book was presented mainly through the doubts of reviewers.",
+      "book": "Dalio explicitly claims the link: line 169 (it was the approach and the principles, not me), line 1145 (anyone following these principles can expect broadly similar results), lines 3549-3553 (judge by results and logic).",
+      "resolution": "The new summary reports the claim as Dalio's (paragraphs 20 and 35) and drops the reviewers' framing, since the rewrite is from the book. Whether to keep a short note on critical reception is put to Asaf (q2)."
+    },
+    {
+      "previous": "General: the previous version was a critical essay built on reviews (Akst, Meier, Larsson, Calvello) and on the reviewer's own illustrations, without the book's narrative, the 5-Step Process detail, the brain chapter, the decision-making chapter or the Work Principles structure.",
+      "book": "Whole book.",
+      "resolution": "Rewritten as a chapter-by-chapter summary of the copy."
+    }
+  ],
+  "confirmed_from_previous_summary": [
+    "Published in 2017; three parts: the author's story, life principles, work principles (lines 175-189, 6665).",
+    "Dalio founded Bridgewater in the 1970s (1975, line 323).",
+    "A painful mistaken forecast in the early 1980s (lines 409-443).",
+    "Senior colleagues gave him critical feedback on how he treated people (1993 memo, lines 653-663).",
+    "Recorded meetings, mutual assessments and baseball cards with people's strengths and weaknesses (lines 751, 763-767).",
+    "Idea meritocracy and believability weighting by track record (lines 471, 3507, 4001).",
+    "The machine metaphor for life and organizations (lines 1363-1373, 4547-4567).",
+    "Advice on checklists and rest appears in the book (lines 5211-5219).",
+    "An earlier version of the principles circulated online before the book (lines 171, 847-849).",
+    "The book is not a full guide to Bridgewater's investment method; economic and investment principles were deferred to another book (lines 173, 195, 347).",
+    "Dalio encourages readers to choose their own principles rather than follow his blindly (lines 143, 1145)."
+  ],
+  "book_internal_notes": [
+    "All performance figures are self-reported by Dalio, as of 2017: Pure Alpha profitable in 23 of 26-plus years (line 627), over 14 percent in 2008 (813), All Weather nearly $80 billion (727).",
+    "Footnote 25 (line 1793): Dalio says his amygdala/prefrontal description simplifies more complex neuroanatomy; the summary mentions this.",
+    "Dalio says he wrote Work Principles first and Life Principles afterwards (line 2317).",
+    "The Part I chapter titles follow Joseph Campbell's hero's journey (Call to Adventure, Abyss, Road of Trials, Ultimate Boon, Returning the Boon), explained at lines 1019-1035.",
+    "Bridgewater's flagship fund is called 'our flagship fund' for 2008 (line 813) and Pure Alpha elsewhere; the summary says 'the flagship fund' for 2008 to avoid an inference.",
+    "The book announces an app and a forthcoming Economic and Investment Principles volume (lines 193-197, 5369-5371); the summary only says Dalio turned to economic and investment principles.",
+    "The 2012 believability-weighted vote on Draghi (line 4013) and the September 2012 ECB move (line 985) are told in two places; the summary follows the book's own wording ('a few days later')."
+  ],
+  "glossary_candidates": [
+    {"en": "Ray Dalio", "he": "דליו", "note": "Body follows the glossary form דליו (draft). author_he here and in big-debt-crises, changing-world-order and how-countries-go-broke is ריי דאליו. See q4."},
+    {"en": "Bob Prince", "he": "בוב פרינס"},
+    {"en": "Greg Jensen", "he": "גרג ג'נסן"},
+    {"en": "Giselle Wagner", "he": "ז'יזל וגנר"},
+    {"en": "Dan Bernstein", "he": "דן ברנשטיין"},
+    {"en": "Ross Waller", "he": "רוס וולר"},
+    {"en": "David McCormick", "he": "דייוויד מקורמיק"},
+    {"en": "Eileen Murray", "he": "איילין מאריי"},
+    {"en": "Paul Volcker", "he": "פול וולקר"},
+    {"en": "Bunker Hunt", "he": "בנקר האנט"},
+    {"en": "Hilda Ochoa", "he": "הילדה אוצ'ואה"},
+    {"en": "Mario Draghi", "he": "מריו דראגי"},
+    {"en": "Wang Qishan", "he": "וואנג צ'ישאן"},
+    {"en": "Joseph Campbell", "he": "ג'וזף קמפבל"},
+    {"en": "Robert Kegan", "he": "רוברט קיגן"},
+    {"en": "Charles Duhigg", "he": "צ'רלס דוהיג"},
+    {"en": "Jim Collins", "he": "ג'ים קולינס"},
+    {"en": "Elon Musk", "he": "אילון מאסק"},
+    {"en": "Myers-Briggs", "he": "מאיירס בריגס"},
+    {"en": "Pure Alpha", "he": "פיור אלפא"},
+    {"en": "All Weather", "he": "אול ווד'ר"},
+    {"en": "Northeast Airlines", "he": "נורת'איסט איירליינס"},
+    {"en": "Lane Processing", "he": "ליין פרוססינג"},
+    {"en": "Bear Stearns", "he": "בר סטרנס"},
+    {"en": "Dot Collector", "he": "אספן הנקודות"},
+    {"en": "Baseball Cards", "he": "כרטיסי בייסבול"},
+    {"en": "Issue Log", "he": "יומן הבעיות"},
+    {"en": "Pain Button", "he": "כפתור הכאב"}
+  ],
+  "sources_section_changes": "All previous secondary links (Akst WSJ review, Meier, Larsson, Akst and Meier biographies, Kiel Economics, InvestingByTheBooks, Calvello and his biography, publisher page, publisher cover image) were removed, because the body no longer relies on them. The previous sources paragraph also noted that the cover image matches the publisher site; that note is gone with the publisher link. No URLs were fetched in this round.",
+  "word_count_estimate": 6750,
+  "word_count_note": "Manual estimate, 50 paragraphs of about 100-170 words. Upper bound 7,000; if lint counts more, shorten paragraphs 9 and 18 first."
+}

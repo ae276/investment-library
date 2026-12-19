@@ -1,0 +1,41 @@
+{
+  "book": "the-big-short-michael-lewis",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 5, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "25 קטעי diff, וכל שינוי תואם הכרעת accept/modify עם old ו-new זהים לטקסט. כל 30 ההכרעות שהן accept/modify הוחלו. אין שינוי בלי הכרעה. structure-02 הוא פיצול פסקה בלבד, והטקסט לא השתנה.",
+    "facts_vs_copy": [
+      { "finding": "facts-01", "evidence": { "url": "book-copy", "location": "שורה 479", "quote": "Goldman Sachs created ... the synthetic subprime mortgage bond-backed CDO ... the CDO had been invented to redistribute the risk of corporate and government bond defaults" }, "ok": true },
+      { "finding": "facts-02", "evidence": { "url": "book-copy", "location": "שורה 761", "quote": "A fellow at Deutsche Bank named Rich Rizzo, who worked for Greg Lippmann" }, "ok": true },
+      { "finding": "facts-03", "evidence": { "url": "book-copy", "location": "שורות 1259-1273", "quote": "At 9:13, as Eisman was finding his place at the front of the room, Bear Stearns had announced" }, "ok": true, "note": "המניה צנחה בזמן שדיבר: 'The minute Steve starts to speak, the stock starts to fall'." },
+      { "finding": "facts-04", "evidence": { "url": "book-copy", "location": "שורה 1359", "quote": "\"I guess I was right, huh?\" Instantly, and amazingly, he regretted having said it." }, "ok": true },
+      { "finding": "facts-05", "evidence": { "url": "book-copy", "location": "שורה 263", "quote": "In early 2004 another stock market investor, Michael Burry, immersed himself" }, "ok": true },
+      { "finding": "fidelity-01", "evidence": { "url": "book-copy", "location": "שורות 657, 1395, 1399", "quote": "The catastrophe was foreseeable ... The incentives on Wall Street were all wrong; they're still all wrong." }, "ok": true },
+      { "finding": "fidelity-02", "evidence": { "url": "book-copy", "location": "שורה 143", "quote": "He could fake upbeat, and sometimes did, but he was happier not bothering." }, "ok": true },
+      { "finding": "fidelity-04", "evidence": { "url": "book-copy", "location": "שורה 825", "quote": "from now on he'd buy specifically credit default swaps on Wing Chau's CDOs" }, "ok": true },
+      { "finding": "fidelity-05", "evidence": { "url": "book-copy", "location": "שורה 935", "quote": "the CEO, Ray McDaniel, even invited Eisman and his team to his office ... recalls Vinny" }, "ok": true },
+      { "finding": "fidelity-06", "evidence": { "url": "book-copy", "location": "שורה 1133", "quote": "Hubler conferred with Morgan Stanley's president, Zoe Cruz; together they decided" }, "ok": true },
+      { "finding": "fidelity-07", "evidence": { "url": "book-copy", "location": "שורה 1371", "quote": "betting against their own society" }, "ok": true },
+      { "finding": "language-01/audio-05", "evidence": { "url": "book-copy", "location": "שורה 899", "quote": "closed at 49.25: It had lost more than half its value" }, "ok": true },
+      { "finding": "language-02/audio-06", "evidence": { "url": "book-copy", "location": "שורה 475", "quote": "went from being 2 percent subprime mortgages to being 95 percent subprime mortgages" }, "ok": true },
+      { "finding": "language-07", "evidence": { "url": "book-copy", "location": "שורה 1199", "quote": "had just netted, from a million-dollar bet, more than $80 million" }, "ok": true },
+      { "finding": "audio-04", "evidence": { "url": "book-copy", "location": "שורה 235", "quote": "Porter Collins, a two-time Olympic oars-man" }, "ok": true }
+    ],
+    "burry_son": "האבחון של בנו של ברי הוסר לגמרי. בגוף אין אזכור לבן, לילד או לאבחון שלו. בפסקה 37 נשאר רק שברי קרא ספרים על התסמונת וזיהה בהם את עצמו (שורה 1013 בעותק). העין והניתוח בפסקה 11 ממתינים להכרעה ב-q4.",
+    "living_persons": "כל השינויים שנוגעים לאנשים חיים מוסיפים ייחוס ולא מסירים אותו: מקדניאל לפי זיכרונו של ויני, נשיאת מורגן סטנלי שותפה להחלטה של הובלר, מנהל הסי די או נשאר בלי שם. סריקת מילות שיפוט בכל הגוף לא העלתה שיפוט על אדם חי שאינו מיוחס ללואיס, למקורותיו או לדובר עצמו.",
+    "meaning_preserved": "תיקוני הלשון וההקראה לא שינו אף טענה. גם השמטת 'סי די אס' (audio-08) והשמטת כותרת המשנה באנגלית (lint-01) לא גרעו מידע, כי ההגדרה והתרגום העברי נשארו.",
+    "front_matter": "לא השתנה (שורות 1-18 זהות).",
+    "sources": "פרק המקורות לא השתנה. לא נוסף תוכן מחוץ לעותק.",
+    "lint": "node scripts/qa-lint.mjs the-big-short-michael-lewis --json החזיר [] (שני ממצאי ה-lint הקודמים נסגרו, ואין ממצא חדש).",
+    "quotes": "7 ציטוטים מסומנים ב'בלשונו', בתוך המגבלה של 8."
+  },
+  "open_items_affecting_scores": [
+    "fidelity: ה-blurb (q1) עדיין אומר שהסקירה מבוססת על ביקורות, וזה סותר את המקור של הסיכום. q3 ו-q4 (כולל העין והניתוח בפסקה 11) פתוחים. כולם minor ואינם מכשילים את השער.",
+    "language: language-10 ו-language-12 נדחו, ושניהם minor. הכתיב 'סאב-פריים' ב-blurb תלוי ב-q1.",
+    "coverage: coverage-01, הערת פרופורציה בדרגת minor, עבר ל-q4. הסוקר נתן 5 גם כשהממצא הזה כבר היה לפניו."
+  ],
+  "summary": "כל 25 השינויים תואמים הכרעות ומאומתים מול העותק. האבחון של בנו של ברי הוסר לגמרי, וכל שיפוט על אדם חי מיוחס. ה-lint נקי וה-front matter לא השתנה. הציונים מורדים רק בשל השאלות הפתוחות לאסף (q1, q3, q4, q5) ושני ממצאי לשון שנדחו."
+}

@@ -1,0 +1,139 @@
+{
+  "book": "the-big-short-michael-lewis",
+  "reviewer": "audio",
+  "scores": {
+    "audio": 4
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "2 ממצאי lint, שניהם שגויים (שם הספר המקורי בפתיחה; הרבים של מנכ\"ל). 6 ממצאים נוספים: נח/נוח (major, כלל 11), חתר/חותר, מערכה, מניתה, משפט מקוטע בפסקה 16 (minor) ובלבול סי די אס/סי די או (style). אין מכשולי הקראה מכללים 1, 2, 4, 8. הטקסט נקי מספרות, סימנים, סוגריים ועיצוב; הציטוטים מסומנים ב'בלשונו'.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 4,
+      "severity": "major",
+      "location": {
+        "paragraph": 1,
+        "quote": "Inside the Doomsday Machine"
+      },
+      "problem": "ממצא lint שגוי: זה שם הספר המקורי בפתיחה, פעם אחת, וזה מותר לפי כלל 4.",
+      "confidence": 1,
+      "lint_false_positive": true
+    },
+    {
+      "id": "audio-02",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 5,
+      "severity": "minor",
+      "location": {
+        "paragraph": 52,
+        "quote": "מנכ\"לי"
+      },
+      "problem": "ממצא lint שגוי: הצורה הרבים של מנכ\"ל, שברשימת המוכרים, והיא נקראת נכון. אותה צורה מופיעה גם בפסקה 36 ('מנכ\"לים').",
+      "confidence": 0.8,
+      "lint_false_positive": true
+    },
+    {
+      "id": "audio-03",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "paragraph": 46,
+        "quote": "נח בתיבה בסדר"
+      },
+      "problem": "דו-משמעות: 'נח' יכול להיקרא כתואר (נינוח) ולא כשם נוח, והמשפט 'נח בתיבה בסדר' נשמע כמו 'נינוח בתיבה'. הציטוט של אייזמן מדבר על נוח של המבול (בספר: Noah).",
+      "confidence": 0.8,
+      "proposal": {
+        "old": "נח בתיבה בסדר",
+        "new": "נֹחַ בתיבה בסדר"
+      }
+    },
+    {
+      "id": "audio-04",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 8,
+        "quote": "חתר אולימפי"
+      },
+      "problem": "'חתר' נקרא כפועל בעבר ('התאמץ'), לא כשם התואר. הצורה הנכונה 'חותר'. בעותק: Olympic rower (שורה 'Porter Collins').",
+      "confidence": 0.8,
+      "proposal": {
+        "old": "חתר אולימפי לשעבר",
+        "new": "חותר אולימפי לשעבר"
+      }
+    },
+    {
+      "id": "audio-05",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 33,
+        "quote": "נסחרה בכחצי מערכה"
+      },
+      "problem": "'מערכה' נשמע כמלה 'campaign' ולא כ'מערך/ערך שלה'. בעותק (שורה 899) השכבה נסגרה ב-49.25, כלומר מתחת למחצית הערך.",
+      "confidence": 0.8,
+      "proposal": {
+        "old": "נסחרה בכחצי מערכה",
+        "new": "נסחרה בפחות ממחצית ערכה"
+      }
+    },
+    {
+      "id": "audio-06",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 7,
+      "severity": "minor",
+      "location": {
+        "paragraph": 16,
+        "quote": "מכשני אחוזים הלוואות סאבפריים לתשעים וחמישה אחוזים"
+      },
+      "problem": "משפט שנשמע מקוטע ומבלבל באוזן: חסרות מילים. בעותק (שורה 475): ערימות שהיו 2 אחוזים סאבפריים הפכו ל-95 אחוזים.",
+      "confidence": 0.8,
+      "proposal": {
+        "old": "עברו מכשני אחוזים הלוואות סאבפריים לתשעים וחמישה אחוזים",
+        "new": "עברו מהרכב של כשני אחוזים הלוואות סאבפריים להרכב של תשעים וחמישה אחוזים"
+      }
+    },
+    {
+      "id": "audio-07",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 25,
+        "quote": "שמניתה קרסה"
+      },
+      "problem": "'מניתה' ניתנת לקריאה כ'מנתה' (ספרה) ולא 'המניה שלה'; ההקשר (כרטיסי אשראי, מניה) מכריע בדרך כלל, אבל קל לטעות.",
+      "confidence": 0.8,
+      "proposal": {
+        "old": "חברת כרטיסי אשראי שמניתה קרסה",
+        "new": "חברת כרטיסי אשראי שהמניה שלה קרסה"
+      }
+    },
+    {
+      "id": "audio-08",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 12,
+      "severity": "style",
+      "location": {
+        "paragraph": 10,
+        "quote": "סי די אס / סי די או"
+      },
+      "problem": "שני מונחים קרובים מאוד באוזן (סי די אס: חוזה החלפת סיכון אשראי; סי די או: איגרת חוב מגובת חובות). המאזין עלול לבלבל. עדיף להשתמש אחרי ההגדרה ב'חוזה ההגנה' או 'חוזה הביטוח' עבור הראשון, וכך נעשה ברוב הטקסט, ולכן ממצא ברמת סגנון בלבד.",
+      "confidence": 0.5
+    }
+  ]
+}

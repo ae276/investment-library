@@ -1,0 +1,80 @@
+{
+  "book": "the-snowball",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: באפט בנה את הונו ואת ברקשייר כמו כדור שלג, מהצטברות סבלנית של כסף, ידע וקשרים, ושרודר טוענת שמה שהניע את זה היה אהבה לכסף ולא 'תאונות שמחות' (שורות 27407-27463 ו-27515-27520 בעותק). הסיכום מציג את התזה הזאת נכון, בפתיחה, בפסקה 41 ובסיכום. בדקתי מול העותק עשרות טענות, ציטוטים וייחוסים לאורך כל ששת החלקים ואחרית הדבר, וכמעט כולם נמצאו בספר ומיוחסים נכון לשרודר, לבאפט או למאנגר. יש ייחוס אחד שאין לו עקבות בספר (פסקה 25: 'הסיפור האהוב במיוחד על שרודר'), ועוד כמה עמימויות וניואנסים קטנים. סיכון: כל שמונת הציטוטים המסומנים קצרים מ-25 מילים. אין פנייה למאזין בגוף שני בענייני השקעות, וכל כלל מיוחס למי שאמר אותו. גם הטענות השליליות על אנשים מגובות בספר: ממצא רשות ניירות הערך נגד בלו צ'יפ מנוסח כ'לא הודתה ולא הכחישה' ו'איש לא הואשם אישית' (שורות 13625-13629), ועונש המאסר של מוזר מופיע בשורה 20294. הפרטים האישיים, המשפחתיים והרפואיים מצומצמים לרשימה שב-q3, ומיוחסים לשרודר. החריג היחיד הוא 'דיכאון עמוק' (fidelity-04). על q1: ה-blurb הנוכחי עדיין סותר את הגוף, והנוסח המומלץ בשאלה תואם את העותק (הגישה לזמן, למשפחה ולתיקים בשורות 34535-34536, חנות המכולת של הסב ארנסט בשורה 2241). לא פתחתי על זה ממצא כפול. נוסח של כ-37 מילים בפסקה 24, שמתרגם כמעט מילה במילה את תיאור השיטה (שורות 15612-15615), נבדק ולא סומן כסיכון: הוא אינו מוצג כציטוט, הוא מיוחס לשרודר, והוא רשימת מושגים ולא פרוזה.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 25, "quote": "הסיפור האהוב במיוחד על שרודר בחלק הזה הוא רוז בלומקין, גברת בי." },
+      "problem": "הסיכום מייחס לשרודר העדפה אישית ('הסיפור האהוב עליה') שאין לה עקבות בעותק. חיפשתי favorite/beloved ליד Blumkin/Mrs. B ולא מצאתי דבר, ובפרק עצמו (שורות 16207-16303) אין שום אמירה כזאת של המחברת. הקרוב ביותר בספר הוא שבלומקין הייתה 'his icon', כלומר האייקון של באפט, לא של שרודר (שורה 26820). זו פרשנות של הכותב שמוצגת כעמדת המחברת.",
+      "evidence": { "url": "book-copy", "excerpt": "line 26820: \"And of course, there was his icon, Rose Blumkin.\"" },
+      "proposal": { "old": "הסיפור האהוב במיוחד על שרודר בחלק הזה הוא רוז בלומקין, גברת בי.", "new": "אחד הסיפורים הבולטים בחלק הזה הוא של רוז בלומקין, גברת בי." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "את שותפו לחדר מוורטון ואת אמו" },
+      "problem": "בהאזנה אפשר להבין 'אמו' כאמו של באפט, לילה, אבל בספר השותפה החמישית היא אמו של השותף לחדר, אליזבת פיטרסון. אמו של באפט אינה ברשימת שבעת השותפים.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 6421-6422: \"Warren’s fifth partner was Peterson’s mother, Elizabeth, who invested $25,000\"" },
+      "proposal": { "old": "את שותפו לחדר מוורטון ואת אמו", "new": "את שותפו לחדר מוורטון ואת אמו של אותו שותף" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "והביא מנהל שלדבריו הציל אותה מקריסה" },
+      "problem": "לא ברור על מי חל 'שלדבריו': על המנהל או על באפט. בספר זו התחושה של באפט ('He had saved a dying company'), ואת המנהל, הארי בוטל, הציע לו מאנגר. בנוסח הנוכחי המאזין לא יודע מי טוען שהחברה ניצלה.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 7849-7852: \"Buffett was shocked. He had saved a dying company. Didn’t they understand that? Without him, Dempster would have gone under.\"" },
+      "proposal": { "old": "והביא מנהל שלדבריו הציל אותה מקריסה", "new": "ובעצת מאנגר הביא מנהל שהחזיר אותה לרווח. באפט, כותבת שרודר, היה בטוח שהציל חברה גוססת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "אחרי כחודשיים של דיכאון עמוק" },
+      "problem": "מידע חדש ל-q3. הספר כותב שבאפט 'seemed deeply depressed' ומתאר אבל ('Instead he mourned'), ומדגיש שלא שקע בדיכאון ממושך. 'דיכאון עמוק' בעברית נשמע כמו קביעה קלינית על בריאותו הנפשית של אדם חי, וזה יותר ממה שהספר אומר. פרט כזה גם לא מופיע ברשימת הפרטים האישיים ששאלה q3 מציגה לאסף.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 26699-26701: \"he did not lapse into a years-long depression… Instead he mourned. For about two months, he seemed deeply depressed.\"" },
+      "proposal": { "old": "אחרי כחודשיים של דיכאון עמוק", "new": "אחרי כחודשיים של אבל כבד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "ובמכתב של השנה הבאה כלי נשק פיננסיים להשמדה המונית" },
+      "problem": "לבודק העובדות. הספר כותב 'In his 2002 shareholder letter … time bombs' ו-'In his 2003 letter … financial weapons of mass destruction', כנראה לפי שנת הכתיבה. הסיכום הפך את זה ל'מכתב לשנת 2002' ו'מכתב של השנה הבאה', וכך יצאה שגיאה עובדתית: שני הביטויים מופיעים באותו מכתב, המכתב על שנת 2002, שנחתם ב-21 בפברואר 2003. הנוסח המוצע נכון לפי המקור ואינו סותר את הספר.",
+      "evidence": { "url": "https://www.berkshirehathaway.com/letters/2002pdf.pdf", "excerpt": "\"We view them as time bombs…\"; \"In our view, however, derivatives are financial weapons of mass destruction\"; signed February 21, 2003. Book-copy lines 24324-24328." },
+      "proposal": { "old": "במכתב לשנת אלפיים ושתיים כינה אותם באפט פצצות זמן, ובמכתב של השנה הבאה כלי נשק פיננסיים להשמדה המונית.", "new": "במכתב לבעלי המניות על שנת אלפיים ושתיים כינה אותם באפט פצצות זמן, וכלי נשק פיננסיים להשמדה המונית." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 18, "quote": "ובאפט, לפי שרודר, ראה בחברה מעין איגרת חוב" },
+      "problem": "בספר שני השותפים הגיעו יחד להשוואה לאיגרת חוב ('They decided'), והסיכום מייחס אותה לבאפט לבדו.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 11231-11234: \"They decided that See’s was like a bond… So See’s was like a bond whose interest payments grew.\"" },
+      "proposal": { "old": "ובאפט, לפי שרודר, ראה בחברה מעין איגרת חוב", "new": "ולפי שרודר, השניים ראו בחברה מעין איגרת חוב" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 31, "quote": "והחברה שבה אדם נולד קובעת חלק גדול מגורלו" },
+      "problem": "הסיכום מחמיר מעט את הניסוח של באפט. הוא אמר שלחברה 'יש קשר' לגורל, לא שהיא 'קובעת חלק גדול' ממנו.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 21326-21327: \"society has something to do with your fate and not just your innate qualities\"" },
+      "proposal": { "old": "והחברה שבה אדם נולד קובעת חלק גדול מגורלו", "new": "ולחברה שבה אדם נולד יש חלק בגורלו, ולא רק לכישוריו" },
+      "confidence": 0.65
+    }
+  ]
+}

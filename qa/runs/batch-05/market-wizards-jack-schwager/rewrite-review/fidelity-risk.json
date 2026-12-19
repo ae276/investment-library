@@ -1,0 +1,122 @@
+{
+  "book": "market-wizards-jack-schwager",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר, לפי ההקדמה (שורות 87-88) והמילה האחרונה (10233-10251): אין גביע קדוש. שיטות המסחר של המרואיינים שונות מאוד, ומה שמשותף להם הוא יחס ולא שיטה: משמעת, שליטה בסיכון, סבלנות, עצמאות מול הקהל והשלמה עם הפסדים. הסיכום מציג את התזה הזאת נאמנה, בפתיחה, לאורך הראיונות ובסיום. בדקתי כל פסקה מול העותק. כמעט כל לקח, כלל ומספר מיוחס לסוחר שאמר אותו, ודברי שוואגר מסומנים בנפרד. לא מצאתי תוכן מומצא, ולא מצאתי עצת מסחר בלי ייחוס. שמונת הציטוטים קצרים, הארוך שבהם עשרים ואחת מילים באנגלית. בסיכום אין טענה פוגענית על אדם חי: הבוס הראשון של גלבר, החבר של ויינשטיין והחברה שמואשמת אצל שוורץ בניצול מידע פנים אינם נזכרים בשמם. האמירות של רוג'רס על גרינספן ותחזיות השורט על יפן הושמטו. שער הסיכון עובר. הממצאים הם ניסוחים מקומיים שמטשטשים את הייחוס או את המשמעות: שני major, סיפור החבר של ויינשטיין (fidelity-01) ו'אמונתו' העמומה בסיכום פרק ויינשטיין (fidelity-03), ועוד שבעה minor ואחד style. כולם ניתנים לתיקון נקודתי. הערה בלי ממצא, בהפניה ל-q1: נוסח ה-blurb המוצע שם נבדק מול העותק ונשען עליו במלואו (שורות 87-88 ו-10233-10251). אין לי מידע חדש על q2 ועל q3. הערה טכנית לעורך: מספרי הפסקאות כאן לפי qa-lint, שבו 51 פסקאות. ב-lint שתי פסקאות ממוזגות, כי אין שורה ריקה בין שורות 35 ו-36 בקובץ ובין שורות 92, 93 ו-94. לכן המספור כאן שונה מהמספור ב-rewrite-map.json.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 37, "quote": "וכשחזר גילה שהחבר עשה במקביל עסקה הפוכה ורשם אותה לזכותו" },
+      "problem": "המשמעות של סיפור החבר מתהפכת. בספר החבר מספר לוויינשטיין שעשה את העסקה ההפוכה בחשבון אחר ושהעסקה הזאת שייכת לוויינשטיין, ולכן ויינשטיין לא הפסיד דבר. בסיכום כתוב 'ורשם אותה לזכותו', ובקריאה הטבעית החבר רשם את הרווח לעצמו, על חשבון ויינשטיין. בנוסף, הסיכום משמיט את העובדה שויינשטיין לא הפסיד בסופו של דבר.",
+      "evidence": { "url": "book-copy", "excerpt": "line 7880-7881: \"he had done the exact opposite trade in another account, and that the trade was mine. So I didn't really lose any money.\"" },
+      "proposal": {
+        "old": "וכשחזר גילה שהחבר עשה במקביל עסקה הפוכה ורשם אותה לזכותו, כדי ללמד אותו לא לסמוך בעיוורון על איש",
+        "new": "וכשחזר, סיפר לו החבר שעשה במקביל את העסקה ההפוכה בחשבון אחר, ושהרווח ממנה שייך לויינשטיין, כך שלמעשה לא הפסיד דבר. לדבריו, החבר רצה ללמד אותו לא לסמוך בעיוורון על איש"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "הלקח שהוא מוציא מגלבר הוא אזהרה" },
+      "problem": "שוואגר לא נזכר בפסקה הזאת, והמשפט הקודם עוסק בגלבר. המאזין צריך להסיק בעצמו ש'הוא' הוא שוואגר. אלה מסקנות שוואגר מסוף הפרק, וצריך לציין זאת במפורש.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 8627-8631: \"one of the primary caveats provided by Gelber concerned the misuse of brokerage research... flexibility and suppression of ego are key elements\" (Schwager's closing comment)" },
+      "proposal": { "old": "הלקח שהוא מוציא מגלבר", "new": "הלקח ששוואגר מוציא מגלבר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 38, "quote": "ושגם אמונתו שתנודות של יום אחד הן אקראיות התערערה" },
+      "problem": "ייחוס עמום שעלול להתהפך. מי שהאמין שתנודות המחיר בתוך יום המסחר אקראיות הוא שוואגר, וויינשטיין הוא שערער את האמונה הזאת. בסיכום, השם הקרוב ביותר ל'אמונתו' הוא ויינשטיין. לכן המאזין עלול להבין שויינשטיין האמין שהתנודות אקראיות, וזה ההפך מהשיטה שלו. בנוסף, 'של יום אחד' אינו מדויק: בספר מדובר בתנודות בתוך יום המסחר.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 8131-8136: \"I have long believed that very short-term market fluctuations (i.e., intraday price movements) were largely random. Weinstein has shaken this belief.\"" },
+      "proposal": {
+        "old": "ושגם אמונתו שתנודות של יום אחד הן אקראיות התערערה",
+        "new": "ושוויינשטיין ערער את אמונתו של שוואגר עצמו, שתנודות המחיר בתוך יום המסחר אקראיות ברובן"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "ועוד עצה שמשכה את שוואגר: תקופות ההפסד" },
+      "problem": "לא ברור של מי העצה. המשפט נקרא כאילו זו עצה כללית או עצה של שוואגר, בלי ייחוס לסוחר. בספר זו עצה של דניס ששוואגר מבליט.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2857: \"One particularly useful piece of advice offered by Dennis is that the times when you least want to think about trading\"" },
+      "proposal": { "old": "ועוד עצה שמשכה את שוואגר:", "new": "ועוד עצה של דניס שמשכה את שוואגר:" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "שלדבריו הוכיחו שרעיונותיו תקפים סטטיסטית" },
+      "problem": "ייחוס שגוי של דובר. את המשפט על ההוכחה הסטטיסטית כתב שוואגר בפתיחת הפרק, ולא הייט בראיון. מהייט מובא בפתיחה רק שבלי מתיוס ודלמן ההצלחה של מינט לא הייתה אפשרית.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 4259-4261: \"their work provided the mathematical proof that Hite's trading concepts were indeed statistically sound. Hite is emphatic that Mint's success would not have been possible\"" },
+      "proposal": { "old": "שלדבריו הוכיחו שרעיונותיו תקפים סטטיסטית", "new": "שלפי שוואגר הוכיחו שרעיונותיו של הייט תקפים סטטיסטית" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "ההנהלה ניחשה את האותות" },
+      "problem": "התרגום משנה את המשמעות. בספר ההנהלה פקפקה באותות של המערכת ועקפה אותם, כלומר second-guessing. 'ניחשה את האותות' נשמע כאילו ההנהלה ניסתה לחזות את האותות מראש.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 3805-3806: \"the problem was that management couldn't keep from second-guessing the signals\"" },
+      "proposal": { "old": "ההנהלה ניחשה את האותות", "new": "ההנהלה פקפקה באותות ועקפה אותם" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "והפסיד בה הרבה, כי העריך שהתרופה המרכזית שלה" },
+      "problem": "המילה 'כי' יוצרת קשר סיבתי שגוי, כאילו ההערכה של שטיינהרדט היא הסיבה להפסד. בספר ההערכה היא הסיבה לכך שנשאר בחסר למרות ההפסדים.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 4724-4726: \"we lost a lot of money in that position. But I stayed short because I continued to have a variant perception about the future of their drug\"" },
+      "proposal": { "old": "והפסיד בה הרבה, כי העריך", "new": "ספג בה הפסדים גדולים, ונשאר בחסר כי העריך" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "ולדעת מתי להחזיק בעמדה מפסידה ומתי לצאת." },
+      "problem": "בעיקרון השביעי שוואגר מוסיף הסתייגות מפורשת: להחזיק בעמדה מפסידה מותר רק למי שמבין היטב את הסיכון. הסיכום מביא את האזהרה של שוואגר על עיקרון ההיסטריה, אבל משמיט את ההסתייגות הזאת. לפני כן מובאת עצתו של רוג'רס לשבת בשקט כשההיסטריה שוטפת, והיא מיוחסת לו כראוי ולכן אינה ממצא סיכון. אבל ההסתייגות של המחבר על החלק המסוכן ביותר בגישה חסרה.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 7646-7647: \"this latter condition should be applied only by traders who fully understand the risks involved.\"" },
+      "proposal": {
+        "old": "ולדעת מתי להחזיק בעמדה מפסידה ומתי לצאת.",
+        "new": "ולדעת מתי להחזיק בעמדה מפסידה ומתי לצאת. גם כאן הוא מסייג: רק סוחרים שמבינים היטב את הסיכון צריכים להחזיק בעמדה מפסידה."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "ומודה שלא יכול היה לאמת כל טענה" },
+      "problem": "ההכללה מייחסת לשוואגר הודאה כללית שאינה בספר. שוואגר כותב שלא יכול היה לאמת בדוחות חשבון את טענותיו של ויינשטיין בלבד. אצל מרואיינים אחרים הוא מביא נתוני ביצועים כעובדות, ולפעמים אף מתקן אותם, כמו בהערה על ג'ונס.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 7976-7977: \"I could not verify his claims by examining account statements because his partners are vigorous in maintaining the confidentiality\"" },
+      "proposal": { "old": "ומודה שלא יכול היה לאמת כל טענה", "new": "ומודה שאת טענותיו של ויינשטיין לא יכול היה לאמת בדוחות חשבון" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "מנהל קרן שבמשך חמש שנים רצופות כמעט הכפיל את הכסף, או יותר, בכל שנה" },
+      "problem": "הפסקה מציגה את מה שכתוב בהקדמה. בהקדמה כתוב 'תשואה תלת ספרתית חמש שנים ברציפות', ואת התיקון ל-99.2 אחוזים בשנת 1986 שוואגר מביא רק בפרק של ג'ונס. הסיכום מתקן את ההקדמה בלי לומר זאת. הניסוח הנוכחי נכון במהותו, ולכן זו הערת סגנון בלבד.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 77-78: \"five consecutive years of triple-digit percentage returns\"; lines 2873-2874: \"I am fudging slightly; in 1986, Paul's fund realized only a 99.2 percent gain!\"" },
+      "proposal": {
+        "old": "מנהל קרן שבמשך חמש שנים רצופות כמעט הכפיל את הכסף, או יותר, בכל שנה",
+        "new": "מנהל קרן שלפי ההקדמה השיג תשואה של יותר ממאה אחוזים חמש שנים ברציפות, ובפרק עצמו שוואגר מודה שבשנה אחת היא הייתה מעט פחות"
+      },
+      "confidence": 0.6
+    }
+  ]
+}

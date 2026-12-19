@@ -1,0 +1,36 @@
+{
+  "book": "the-snowball",
+  "round": 1,
+  "result": "fail",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 4, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [
+    {
+      "id": "verify-01",
+      "check": 1,
+      "severity": "critical",
+      "dimension": "structure",
+      "location": {
+        "file": "content/books/the-snowball.md",
+        "lines": "87-88",
+        "paragraph_before": "35-36 in before.md (the one on terror insurance and estate tax, and the one on options and derivatives)",
+        "quote": "יגלגל את הנטל לכל השאר.\nשני מאבקים נוספים מאפיינים את השנים האלה."
+      },
+      "problem": "When coverage-02 was applied (removing the sentence comparing the repeal to picking the Olympic team), the blank line after the paragraph was removed as well. In Markdown the two lines now merge into one paragraph of 172 words that covers two topics: terror and the estate tax, then options and derivatives. The body went from 42 paragraphs to 41, and every paragraph number after this point in the reviewer files and decisions.json is off by one. No decision in decisions.json covers this change. It is mechanical and does not affect any fact, but by check 1 an unauthorized change is critical. Lint does not catch it because the merged paragraph is just under 180 words.",
+      "fix": "Restore the blank line between 'ושביטולו יגלגל את הנטל לכל השאר.' and 'שני מאבקים נוספים מאפיינים את השנים האלה.'. Change nothing else."
+    }
+  ],
+  "checked": {
+    "decisions_applied": "All 45 accept and modify decisions (55 changes) were checked against the file. Every new wording is there and every old wording is gone. The escalation (fidelity-04, 'דיכאון עמוק') was correctly left unchanged. The rejections were not applied.",
+    "facts_vs_copy": "Each factual change was checked with grep in the book copy. Derivatives (paragraph 36 in before.md): the book gives 'time bombs' in the 2002 letter and 'weapons of mass destruction' in the 2003 letter (book-copy p.461, lines 24324-24328). The chairman's letter for 2002 (evidence.url on fraser.stlouisfed.org, signed 21.2.2003) contains both phrases, so the new wording 'במכתביו ... בתחילת שנות האלפיים' is correct by both sources and adds nothing from outside the book. Salomon (paragraph 30): the sentence about reputation appears in the congressional testimony (lines 19951-19966), and the settlement was with the U.S. Attorney and the SEC, with the $100 million fund included in the second-largest fine (lines 20289-20294). Blumkin (paragraph 25): 'his icon, Rose Blumkin' (line 26820), with no claim about the author's preference. The neutral wording is correct, and the fifty-third birthday matches line 16301. Kay Graham (paragraph 34): she fell on the Saturday of Buffett's speech, after lunch (lines 23240, 23280-23292), and 'Two days later, the call came that Kay had died' (line 23475). Also checked: Peterson's mother (6417-6422), Dempster and Bottle on Munger's advice (7790-7792, 7818, 7849), See's 'They decided' (11231), the ovarian lottery (21326-21327), 'implacable acquirer' (27461-27462), $15 million above cost (9734-9735), Heider and Ringwalt (9777-9788; Heider also lunched with Ringwalt, so 'חבר משותף' is supported), the $30 billion guarantee for Bear Stearns (27252-27253), 'almost like he found a god' (4088), and tenant farmer and tip sheet (3050, 3385).",
+    "meaning": "The wording and read-aloud fixes did not change any claim. The time-jump linking phrases ('עוד קודם לכן' before 1971 and 'עוד לפני משבר סלומון' before July 1991) are chronologically correct.",
+    "front_matter": "Unchanged. The sources section is unchanged too.",
+    "lint": "node scripts/qa-lint.mjs the-snowball --json returns []. The two findings in lint.json (lint-01, lint-02) were fixed, and there is no new finding."
+  },
+  "open_items": [
+    "q1 (blurb) is open. The blurb still says the summary is based on three reviews, which contradicts the body and the sources section. This lowers accuracy and fidelity by one step until Asaf answers.",
+    "q3 (personal details): the editor added no new personal detail. But the text, from the rewrite stage, already holds details beyond the list in q3 and beyond the list in the sources section ('ומזכיר רק את...'). Paragraph 5: the difficult relationship with his mother, Leila, and that as a child he learned to hide his distress (a psychological description of a living person, attributed to Schroeder). Paragraph 36 (in the current numbering): besides 'דיכאון עמוק', which has already been escalated, 'התחיל להתקרב לילדיו באופן ישיר יותר' and 'ובראשה עמדה בתם'. Paragraph 34: deep grief and his inability to give a eulogy at Kay Graham's funeral. Paragraph 14: the months when his father was dying. Paragraph 33: a rumour that he was in hospital in serious condition. These should be added to q3 so Asaf decides on them together, and the list in the sources section should be updated to match his decision.",
+    "fidelity-04 and audio-08 are still open (escalated or rejected, minor) and still lower the fidelity and audio scores."
+  ],
+  "summary": "Every decision was applied correctly, every factual change matches the copy (and the derivatives change also matches the 2002 Berkshire letter), the front matter is unchanged and lint is clean. One new problem: applying coverage-02 removed a blank line and merged the terror/estate-tax paragraph with the derivatives paragraph, with no decision covering it. The fix is to restore the blank line."
+}

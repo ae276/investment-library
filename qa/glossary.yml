@@ -1450,8 +1450,8 @@ people:
     why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
   - en: "Burton Malkiel"
     he: "מלכיאל"
-    variants: ["מלקיאל"]
-    seen: [137, 0]
+    variants: ["מלקיאל", "מלקיל"]
+    seen: [137, 0, 0]
     status: approved
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026). אסף בחר \"מלכיאל\" (q3, pilot-12)"
   - en: "A Random Walk (concept and title)"
