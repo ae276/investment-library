@@ -18,17 +18,18 @@ argument-hint: "[answers <PR number>]"
    1. `node scripts/qa-state.mjs set <slug> in-review --run <run>`
    2. `mkdir -p qa/runs/<run>/<slug>` והעתק את `content/books/<slug>.md` ל-`before.md` שם.
    3. `node scripts/qa-lint.mjs <slug> --json > qa/runs/<run>/<slug>/lint.json`
-   4. **הפעל את חמשת הסוקרים במקביל, בהודעה אחת:** `qa-facts`, `qa-fidelity-risk`, `qa-coverage`, `qa-language`, `qa-audio`. לכל אחד: ה-slug, מזהה הסבב ונתיב התיקייה. אל תעביר לסוקר ממצאים של סוקר אחר.
-   5. **בדוק את הפלט:** כל אחד מחמשת הקבצים קיים, JSON תקין, ובכל ממצא יש `id`, `severity`, `location.quote` ו-`problem`. סוקר שנכשל מופעל שוב פעם אחת. אם נכשל שוב, עצור את הספר וסמן אותו `needs-decision` עם הסבר.
-   6. **עורך, סבב 1:** `qa-editor` עם `round: 1`.
-   7. **בודק, סבב 1:** `qa-verifier` עם `round: 1`. אם `fail`: `qa-editor` עם `round: 2`, ואז `qa-verifier` עם `round: 2`.
-   8. **סטטוס**, לפי `verify` האחרון (ראו `qa/rubric.md`):
+   4. **עותק של הספר.** בדוק אם ה-slug רשום ב-`qa/copies.json`. אם כן: הבא מתיקיית הדרייב של אסף (השדה `folder` באותו קובץ) את הקובץ שמסומן `primary`, ואם הוא מחולק ל-`.partN` את כל החלקים. שמור אותו ב-`/home/claude/book-copies/`, מחוץ לריפו, וחלץ ממנו טקסט ל-`/home/claude/book-copies/<slug>.txt`. קובץ שמסומן `scan` צריך OCR. העבר את הנתיב לכל אחד מהסוכנים בשלבים הבאים; כשיש עותק, ברירת המחדל היא לכתוב את הסיכום מחדש ממנו. אם העותק רשום ואי אפשר להביא אותו, עצור את הספר ושאל את אסף, ואל תמשיך ממקורות משניים. העותק, קטעים ארוכים ממנו וקישור אליו לא נכנסים לריפו.
+   5. **הפעל את חמשת הסוקרים במקביל, בהודעה אחת:** `qa-facts`, `qa-fidelity-risk`, `qa-coverage`, `qa-language`, `qa-audio`. לכל אחד: ה-slug, מזהה הסבב, נתיב התיקייה, ונתיב העותק אם יש. אל תעביר לסוקר ממצאים של סוקר אחר.
+   6. **בדוק את הפלט:** כל אחד מחמשת הקבצים קיים, JSON תקין, ובכל ממצא יש `id`, `severity`, `location.quote` ו-`problem`. סוקר שנכשל מופעל שוב פעם אחת. אם נכשל שוב, עצור את הספר וסמן אותו `needs-decision` עם הסבר.
+   7. **עורך, סבב 1:** `qa-editor` עם `round: 1`.
+   8. **בודק, סבב 1:** `qa-verifier` עם `round: 1`. אם `fail`: `qa-editor` עם `round: 2`, ואז `qa-verifier` עם `round: 2`.
+   9. **סטטוס**, לפי `verify` האחרון (ראו `qa/rubric.md`):
       - `needs-rewrite`: ממוצע משוקלל מתחת ל-3, או `coverage` 2 ומטה.
       - `needs-decision`: שער נכשל, או שיש שאלות ב-`decisions.json`, או שהבודק נכשל פעמיים, או ממוצע בין 3 ל-4, או ממד מתחת ל-3.
       - `approved-after-fixes`: כל השערים עוברים, ממוצע 4.0 ומעלה, אף ממד מתחת ל-3, והוחלו שינויים.
       - `approved`: כמו הקודם, בלי שינויים.
-   9. **רישום:** הוסף ל-front matter של הספר `qa_status: <status>` ו-`qa_date: <היום>` (שורות אחרונות לפני `---`). `node scripts/qa-state.mjs set <slug> <status> --run <run> --scores '<scores מה-verify>'`.
-   10. **דוח:** כתוב `qa/runs/<run>/<slug>/report.md` בעברית: סטטוס, טבלת ציונים ושערים, רשימת השינויים (מה היה, מה נהיה, למה, איזה סוקר), מה נדחה ולמה, השאלות לאסף.
+   10. **רישום:** הוסף ל-front matter של הספר `qa_status: <status>` ו-`qa_date: <היום>` (שורות אחרונות לפני `---`). `node scripts/qa-state.mjs set <slug> <status> --run <run> --scores '<scores מה-verify>'`.
+   11. **דוח:** כתוב `qa/runs/<run>/<slug>/report.md` בעברית: סטטוס, טבלת ציונים ושערים, רשימת השינויים (מה היה, מה נהיה, למה, איזה סוקר), מה נדחה ולמה, השאלות לאסף.
 5. **בנייה.** `npm run build`. אם נכשלה, תקן רק אם זו שגיאה שהסבב גרם לה, אחרת עצור ודווח.
 6. **Commit ו-PR.** הוסף את `content/books/`, `qa/runs/<run>/`, `qa/state.json`. שום קובץ קוד. PR לענף `main`, כותרת `בקרת איכות: <run>`. בגוף ה-PR:
    - טבלה: ספר, סטטוס, ממוצע משוקלל, שערים, מספר שינויים.
