@@ -1,6 +1,6 @@
 ---
 id: 536
-title: הבלוג Musings on Markets
+title: "Musings on Markets"
 title_he: הבלוג Musings on Markets
 author: Aswath Damodaran
 author_he: אסוואת' דמודרן

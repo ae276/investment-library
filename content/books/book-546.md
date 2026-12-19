@@ -1,6 +1,6 @@
 ---
 id: 546
-title: תשקיפים ודוחות תקופתיים (מאי"ה, מגנ"א)
+title: "Prospectuses and Periodic Reports (MAYA, MAGNA)"
 title_he: תשקיפים ודוחות תקופתיים (מאי"ה, מגנ"א)
 author: חברות ציבוריות
 author_he: חברות ציבוריות

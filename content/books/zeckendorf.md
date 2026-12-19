@@ -1,6 +1,6 @@
 ---
 id: 284
-title: "Zeckendorf: The Autobiography"
+title: "Zeckendorf: The Autobiography of William Zeckendorf"
 title_he: "צקנדורף: אוטוביוגרפיה"
 author: William Zeckendorf
 author_he: ויליאם צקנדורף

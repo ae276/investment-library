@@ -1,6 +1,6 @@
 ---
 id: 201
-title: The Lords of Finance
+title: "Lords of Finance"
 title_he: אדוני הכספים
 author: Liaquat Ahamed
 author_he: ליאקת אחמד

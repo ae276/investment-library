@@ -1,6 +1,6 @@
 ---
 id: 537
-title: מאמרי Counterpoint Global
+title: "Counterpoint Global Insights"
 title_he: מאמרי Counterpoint Global
 author: Michael Mauboussin
 author_he: מייקל מובוסין
