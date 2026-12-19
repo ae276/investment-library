@@ -1,6 +1,6 @@
 ---
 id: 545
-title: הוראות ניהול בנקאי תקין
+title: "Proper Conduct of Banking Business Directives"
 title_he: הוראות ניהול בנקאי תקין
 author: הפיקוח על הבנקים
 author_he: הפיקוח על הבנקים

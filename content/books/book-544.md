@@ -1,6 +1,6 @@
 ---
 id: 544
-title: דוח היציבות הפיננסית והסקירה השנתית של מערכת הבנקאות
+title: "Bank of Israel Financial Stability Report and Banking System Annual Survey"
 title_he: דוח היציבות הפיננסית והסקירה השנתית של מערכת הבנקאות
 author: בנק ישראל
 author_he: בנק ישראל

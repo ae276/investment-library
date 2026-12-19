@@ -1,6 +1,6 @@
 ---
 id: 237
-title: The Great Crash 1929
+title: "The Great Crash, 1929"
 title_he: המפולת הגדולה 1929
 author: John Kenneth Galbraith
 author_he: ג'ון קנת גלבריית

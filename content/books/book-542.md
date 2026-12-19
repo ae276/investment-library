@@ -1,6 +1,6 @@
 ---
 id: 542
-title: מסגרת באזל
+title: "The Basel Framework"
 title_he: מסגרת באזל
 author: ועדת באזל
 author_he: ועדת באזל
