@@ -180,7 +180,7 @@
    {"file": "intermarket-trading-strategies.pdf", "edition": "2009", "text": "text", "pages": 429, "primary": true, "checked": "2026-12-18"}
   ],
   "irrational-exuberance": [
-   {"file": "irrational-exuberance-3e.pdf", "edition": "3rd edition, 2016", "text": "text", "pages": 393, "primary": true, "checked": "2026-12-18"},
+   {"file": "irrational-exuberance-3e.pdf", "edition": "3rd edition, 2015", "text": "text", "pages": 393, "primary": true, "checked": "2026-12-18"},
    {"file": "irrational-exuberance-1e.pdf", "edition": "1st edition, 2000", "text": "text", "pages": 319, "checked": "2026-12-18"},
    {"file": "irrational-exuberance-2e.epub", "edition": "2nd edition, 2006", "text": "ebook", "checked": "2026-12-18"}
   ],
@@ -201,7 +201,7 @@
    {"file": "margin-of-safety.pdf", "primary": true, "checked": null}
   ],
   "market-wizards-jack-schwager": [
-   {"file": "market-wizards-jack-schwager.pdf", "edition": "2012", "text": "text", "pages": 215, "primary": true, "checked": "2026-12-18"}
+   {"file": "market-wizards-jack-schwager.pdf", "edition": "HarperBusiness printing of the 1989 text", "text": "text", "pages": 215, "primary": true, "checked": "2026-12-18"}
   ],
   "mastering-the-trade": [
    {"file": "mastering-the-trade-2e.pdf", "edition": "2nd edition, 2012", "text": "text", "pages": 525, "primary": true, "checked": "2026-12-18"},
@@ -300,7 +300,7 @@
    {"file": "the-art-and-science-of-technical-analysis-adam-grimes.pdf", "edition": "2012", "text": "text", "pages": 481, "primary": true, "checked": "2026-12-18"}
   ],
   "the-big-short-michael-lewis": [
-   {"file": "the-big-short-michael-lewis.epub", "edition": "2011", "text": "ebook", "primary": true, "checked": "2026-12-18"}
+   {"file": "the-big-short-michael-lewis.epub", "edition": "2010, Norton e-book, ISBN 978-0-393-07819-0", "text": "ebook", "primary": true, "checked": "2026-12-18"}
   ],
   "the-black-swan": [
    {"file": "the-black-swan-2e.pdf", "edition": "2nd edition", "primary": true, "checked": null}
@@ -360,7 +360,7 @@
    {"file": "the-most-important-thing-illuminated.pdf", "primary": true, "checked": null}
   ],
   "the-new-market-wizards-jack-schwager": [
-   {"file": "the-new-market-wizards-jack-schwager.pdf", "edition": "1992", "text": "text", "pages": 191, "primary": true, "checked": "2026-12-18"}
+   {"file": "the-new-market-wizards-jack-schwager.pdf", "edition": "1992 text, HarperBusiness paperback (probably 1994)", "text": "text", "pages": 191, "primary": true, "checked": "2026-12-18"}
   ],
   "the-new-new-thing": [
    {"file": "the-new-new-thing.epub", "edition": "2014 printing", "text": "ebook", "primary": true, "checked": "2026-12-18"}
@@ -374,7 +374,7 @@
    {"file": "the-sensible-guide-to-forex.pdf", "edition": "2012", "text": "text", "pages": 367, "primary": true, "checked": "2026-12-18"}
   ],
   "the-snowball": [
-   {"file": "the-snowball.pdf", "edition": "2009", "text": "text", "pages": 641, "primary": true, "checked": "2026-12-18"}
+   {"file": "the-snowball.pdf", "edition": "Bantam, September 2008", "text": "text", "pages": 641, "primary": true, "checked": "2026-12-18"}
   ],
   "the-trend-following-bible": [
    {"file": "the-trend-following-bible.pdf", "edition": "2012", "text": "text", "pages": 210, "primary": true, "checked": "2026-12-18"}
