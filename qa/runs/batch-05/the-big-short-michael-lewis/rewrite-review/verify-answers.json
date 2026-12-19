@@ -1,0 +1,32 @@
+{
+  "book": "the-big-short-michael-lewis",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 5, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "git diff HEAD מראה ארבעה שינויים: title_he ו-blurb ב-front matter, ושתי החלפות בגוף. החלפת השם בפסקה 1 ('מכה גדולה' ל'השורט הגדול') תואמת את הכרעת answers ל-q2, ומשפט העין בפסקה 11 תואם את הכרעת answers ל-q4. השדות old ו-new זהים לטקסט. הכרעות q3 ו-later-editions אינן כוללות שינוי, ובפועל לא היה שינוי. אין שינוי בגוף בלי הכרעה.",
+    "front_matter": "title_he הפך ל'השורט הגדול', לפי התשובה של אסף ל-q2 (answer_option 1). ה-blurb זהה מילה במילה לאפשרות 0 של q1, ובשאלה מסומנים answered: true ו-answer_option: 0. לשאר השדות לא נגעו.",
+    "answers_compliance": {
+      "q2": "בגוף ובפרק המקורות לא נשאר שום מופע של 'מכה גדולה'. הסרט ושמו העברי לא מוזכרים. ערך המילון 'The Big Short (title in body)' כבר רשום כ'השורט הגדול'.",
+      "q4": "פסקת האספרגר (פסקה 37) והמשפט על מוזס לא השתנו. בפסקה 11 כתוב עכשיו 'מגיל שנתיים יש לו עין תותבת', בלי פרט הגידול, כמו שנדרש.",
+      "q3": "מנהל הסי די או נשאר בלי שם. בגוף אין 'Chau' ואין 'צ'או'."
+    },
+    "facts_vs_copy": [
+      { "finding": "q4", "evidence": { "url": "book-copy", "location": "שורות 285, 287", "quote": "When he was two years old ... the operation to remove the tumor had cost him his left eye. ... His glass eye" }, "ok": true }
+    ],
+    "later_editions": "ההמלצה היא none ולא נוסף דבר לגוף או לפרק המקורות, ולכן אין עובדה חדשה לאמת. המקור היחיד שמזכיר חומר חדש (NeoFeed, אחרית דבר בהוצאה הברזילאית על הסרט) לא נכנס לסיכום.",
+    "lint": "node scripts/qa-lint.mjs the-big-short-michael-lewis: 0 ממצאים, יציאה 0. בפלט --json: [].",
+    "tts": "שתי ההחלפות בגוף כתובות במילים, בלי ספרות ובלי אנגלית חדשה. ה-blurb אינו מוקרא (qa/tts-rules.md, שורה 9).",
+    "quotes": "7 ציטוטים מסומנים ב'בלשונו'. המגבלה היא 8.",
+    "blurb_risk": "ה-blurb תואם את הגוף: אייזמן, ברי, קורנוול קפיטל, חוזי הגנה, סי די או, דירוגים, והתמריצים מפסקה 1. אין בו לשון ציווי ואין המלצת השקעה. הוא באורך שני משפטים."
+  },
+  "open_items_affecting_scores": [
+    "language: הממצאים language-10 ו-language-12 נדחו. שניהם minor, ולכן הציון נשאר 4."
+  ],
+  "notes_for_orchestrator": [
+    "q5 (תיקון המהדורה ב-qa/copies.json ל-2010) התקבל לפי ההמלצה. מקומו ב-PR נפרד, והוא מחוץ לקובץ הספר."
+  ],
+  "summary": "ארבעת השינויים (title_he, blurb, שם הספר בפסקה 1 ומשפט העין בפסקה 11) תואמים את התשובות של אסף. משפט העין אומת מול העותק. ה-lint נקי, אין ממצא פתוח שמכשיל שער, והציון היחיד שעדיין מורד הוא language, בגלל שני ממצאי לשון minor שנדחו."
+}

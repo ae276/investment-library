@@ -1,0 +1,23 @@
+{
+  "book": "the-snowball",
+  "round": "answers-2",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 5, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "resolved_from_previous_check": ["vfa-01", "vfa-02", "vfa-03"],
+  "checked": {
+    "changes_vs_decisions": "נבנה מחדש הנוסח שנבדק בבדיקה הקודמת (HEAD עם /tmp/snow.diff). אחרי החזרת ארבעת ההחלפות של שלוש ההכרעות answers-2, הקובץ הנוכחי זהה לו תו בתו. כלומר הוחלו בדיוק ההכרעות vfa-01 (שתי החלפות), vfa-02 ו-vfa-03, כל אחת פעם אחת ובנוסח המדויק שבהכרעה, ושום דבר אחר לא השתנה מאז הבדיקה הקודמת, כולל ה-front matter.",
+    "vfa-01": "'הוא ניסח זאת כשאלה' ו'את התכונה הזאת ייחס לאביו'. בעותק השאלה היא 'would you rather be thought of as the world's greatest investor but in reality have the world's worst record?' (שורות 1020-1022), ובאפט מייחס את התכונה לאביו: 'Now my dad: He was a hundred percent Inner Scorecard' (שורה 1026). המשמעות נשמרה, ורק הזמן השתנה.",
+    "vfa-02": "'בשנת 1978, בעידודה של סוזי, עברה אסטריד מנקס לגור עם באפט באומהה.' העותק: 'By early 1978, with encouragement from Susie, Astrid Menks was coming to Farnam Street' (שורה 15024) ו-'In May she moved in with him' (שורות 15029-15030). המשפט מתאר עכשיו אירוע בעבר ואינו מציג את באפט כחי.",
+    "vfa-03": "'שמועה על אשפוזו של באפט עצמו' תואם את הגוף (פסקת שנת 2000) ואת העותק: 'Warren in Hospital—Critical' (שורה 22789). הדו-משמעות הוסרה.",
+    "buffett_alive_scan": "נקרא כל הגוף וה-blurb. לא נשאר ניסוח שמציג את באפט כחי היום. מה שנשאר בהווה הוא הווה ספרותי של סצנות בספר ('הוא יושב מאחורי שולחן העבודה' ב-2003, 'מניית ברקשייר מדשדשת' ב-1999) או דיווח על מה שכתוב בספר ('ובאפט עצמו מסביר את הדימוי', 'מאנגר מוסיף'), כפי שכבר נקבע בבדיקה הקודמת.",
+    "lint": "node scripts/qa-lint.mjs the-snowball: 0 findings (exit 0). גם --json מחזיר []. אין ממצא חדש לעומת lint.json."
+  },
+  "scoring_notes": "accuracy חוזר ל-5 כי vfa-01 ו-vfa-02 תוקנו ואין עוד ניסוח שמציג את באפט כחי. fidelity, coverage ו-structure נשארים 5. language נשאר 4 רק בגלל language-08 שנדחה (vfa-03 תוקן). audio נשאר 4 בגלל audio-08 שנדחה. אין ממצא critical פתוח, ולכן כל השערים עוברים.",
+  "open_items": [
+    "q2: qa/copies.json עדיין רושם edition 2009 לעותק, אבל העותק הוא מהדורת ספטמבר 2008. לפי התשובה, תיקון ב-PR נפרד.",
+    "qa_status בקובץ הספר עדיין needs-decision, והמתזמר צריך לעדכן אותו."
+  ],
+  "summary": "שלוש ההכרעות של answers-2 הוחלו בדיוק כפי שנכתבו ותואמות את העותק, ושום דבר אחר לא השתנה מאז הבדיקה הקודמת. אף ניסוח לא מציג עוד את באפט כחי, וה-lint נקי."
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "principles-life-and-work",
+  "copy_edition": "Principles: Life and Work, Simon & Schuster (Avid Reader Press), September 2017, first edition, ebook (ISBN 978-1-5011-2405-1; hardcover 978-1-5011-2402-0)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "בדף הספר באתר ההוצאה בארה\"ב מופיע תאריך הוצאה אחד בלבד, תשעה עשר בספטמבר אלפיים ושבע עשרה, בכריכה קשה, ספר אלקטרוני ושמע. אין אזכור למהדורה מעודכנת, מורחבת או חדשה, ולא להקדמה או אחרית דבר חדשות.",
+      "source_url": "https://www.simonandschuster.com/books/Principles/Ray-Dalio/9781501124020",
+      "evidence": "Product details: 'Publisher: Avid Reader Press/Simon & Schuster (September 19, 2017)'. Formats listed: Hardcover 9781501124020, eBook 9781501124051, audio download 9781508243250, CDs 9781508243243 and 9781797189710. No revised/updated edition mentioned."
+    },
+    {
+      "fact_he": "בדף הספר באתר ההוצאה בבריטניה מופיעים רק כריכה קשה, אחד ועשרים בספטמבר אלפיים ושבע עשרה, וספר אלקטרוני. אין כריכה רכה ואין מהדורה מעודכנת.",
+      "source_url": "https://www.simonandschuster.co.uk/books/Principles/Ray-Dalio/9781501124020",
+      "evidence": "'Publisher: Avid Reader Press/Simon & Schuster (September 21, 2017)'; only Hardcover and eBook formats listed."
+    },
+    {
+      "fact_he": "באתר הרשמי של דאליו הספר מוצג רק כזמין בכריכה קשה וכספר שמע, בלי אזכור למהדורה חדשה. היומן המודרך ועקרונות להצלחה מוצגים שם כספרים נפרדים.",
+      "source_url": "https://principles.com/",
+      "evidence": "'Principles: Life & Work by Ray Dalio now available in hardcover and as an audiobook.' Separate listings for Principles for Success, Principles: Your Guided Journal and others."
+    },
+    {
+      "fact_he": "רשומת הספרייה בוורלדקאט מתארת את המהדורה כמהדורת הכריכה הקשה הראשונה של סיימון אנד שוסטר, אלפיים ושבע עשרה.",
+      "source_url": "https://search.worldcat.org/title/1127479694",
+      "evidence": "Edition statement: 'First Simon & Schuster hardcover edition'; Simon and Schuster, New York, 2017."
+    },
+    {
+      "fact_he": "באופן לייבררי מופיעות תחת היצירה מהדורות משנת אלפיים ושבע עשרה, היומן המודרך משנת אלפיים עשרים ושתיים, ורשומה משנת אלפיים ושמונה עשרה בשם Principles בלי הצהרת מהדורה מעודכנת. לא נמצא מקור אמין שמתאר תוכן חדש באף אחת מהן.",
+      "source_url": "https://openlibrary.org/works/OL18147675W/Principles",
+      "evidence": "Edition list: 'Principles', Simon & Schuster, 2018, ISBN 9781982112387, no format or edition statement; no edition marked revised/updated/expanded."
+    },
+    {
+      "fact_he": "הודעת ההוצאה ממרץ אלפיים ושבע עשרה מתארת את הספר עצמו כגרסה מורחבת ומעודכנת של מסמך העקרונות שפורסם ברשת בשנת אלפיים ואחת עשרה, כלומר המהדורה של העותק היא כבר הגרסה המורחבת.",
+      "source_url": "https://prnewswire.com/news-releases/simon--schuster-to-publish-an-expanded-and-updated-version-of-ray-dalios-principles-in-september-300422563.html",
+      "evidence": "Headline: 'Simon & Schuster To Publish An Expanded And Updated Version Of Ray Dalio's Principles In September'; body refers to the PDF 'posted online in 2011'."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "No later edition of Principles: Life and Work with new material was found in reliable sources: the US and UK Simon & Schuster pages, Dalio's official site and WorldCat list only the September 2017 edition (hardcover, ebook, audio). The 2017 book is itself the 'expanded and updated' version of the 2011 online PDF, so the copy is already that version. Open Library lists a 2018 Simon & Schuster record titled 'Principles' (ISBN 9781982112387) with no format or edition statement. It is probably an export or paperback printing, but I could not reach a publisher page or catalog record that describes it, so it is not counted as a later edition with new content. The second CD ISBN on the US page (9781797189710) looks like an audio reissue; nothing says it has new content. Excluded as separate books, per the task: Principles for Success (illustrated, 2019), Principles: Your Guided Journal (2022, ISBN 9781668010198), Big Debt Crises, The Changing World Order and How Countries Go Broke. Spelling: qa/glossary.yml has 'Ray Dalio' as he 'דאליו', with 'דליו' as a variant. The current summary body uses 'דליו' throughout, so the editor should align it with the glossary."
+}

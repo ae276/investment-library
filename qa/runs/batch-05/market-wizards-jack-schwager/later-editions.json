@@ -1,0 +1,57 @@
+{
+  "slug": "market-wizards-jack-schwager",
+  "copy_edition": "HarperBusiness printing of the original text, The Market Wizards: Conversations with America's Top Traders, preface dated May 1989, 215 pages; printing year and ISBN not shown in the copy",
+  "later_editions": [
+    {
+      "edition": "Hardcover edition (same text as the original; no new front or back matter in the publisher's TOC)",
+      "year": 2006,
+      "publisher": "Marketplace Books",
+      "isbn": "9781592802975",
+      "source_url": "https://catalogimages.wiley.com/images/db/pdf/9781592802975.toc.pdf"
+    },
+    {
+      "edition": "Market Wizards, Updated: Interviews with Top Traders (paperback, listed by the publisher as 1st edition, February 2012), with a new 'Preface to the Paperback Edition' and a new closing chapter 'What I Believe 22 Years Later'",
+      "year": 2012,
+      "publisher": "John Wiley & Sons",
+      "isbn": "9781118273050 (paperback); 9781118286357 (e-book)",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/market-wizards-978-1-118-27305-0"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "מהדורת וויילי יצאה בפברואר 2012, בכריכה רכה, 512 עמודים, ISBN 9781118273050.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/market-wizards-978-1-118-27305-0",
+      "evidence": "Edition block on the Wiley-VCH product page: \"1. Edition February 2012\", \"512 Pages, Softcover\", \"ISBN: 978-1-118-27305-0\"."
+    },
+    {
+      "fact_he": "לפי דף ההוצאה, המהדורה החדשה כוללת הקדמה ואחרית דבר חדשות של המחבר, שלא פורסמו קודם.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/market-wizards-978-1-118-27305-0",
+      "evidence": "Description: \"is back with a brand new, never-before-seen Preface and Afterword from the author!\""
+    },
+    {
+      "fact_he": "בתוכן העניינים של מהדורת 2012 נוספו בפתח 'הקדמה למהדורה בכריכה רכה', ובסוף, אחרי המילה האחרונה, פרק בשם 'מה אני מאמין עשרים ושתיים שנה אחר כך'. אחריו באים שני הנספחים, מילון מונחים וקטע בשם 'Excerpt: Edward Thorp'.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/market-wizards-978-1-118-27305-0",
+      "evidence": "TOC: \"Preface to the Paperback Edition ix\" ... \"Final Word 439\", \"What I Believe 22 Years Later 441\", appendices 453/455, \"Glossary 461\", \"Excerpt: Edward Thorp 473\"."
+    },
+    {
+      "fact_he": "שבעה עשר הראיונות וחמשת החלקים זהים בשמותיהם ובסדרם לעותק: ממרקוס ועד תארפ, ואחריהם העסקה, נספח החלומות והמילה האחרונה. דף ההוצאה אינו אומר שהראיונות עודכנו או שנוסף ראיון חדש.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/market-wizards-978-1-118-27305-0",
+      "evidence": "TOC Parts I-V list the same 17 chapters (Marcus, Kovner, Dennis, Jones, Bielfeldt, Seykota, Hite; Steinhardt, O'Neil, Ryan, Schwartz; Rogers, Weinstein; Gelber, Baldwin, Saliba; Tharp), then The Trade, Postscript: Dreams and Trading, Final Word. No new interview listed."
+    },
+    {
+      "fact_he": "רשומת הספרייה של מהדורת וויילי 2012 מציינת שמהדורה בכריכה קשה יצאה בהוצאת מרקטפלייס בוקס ב-2006; 25 ועוד 480 עמודים.",
+      "source_url": "https://library.usi.edu/record/461880",
+      "evidence": "Catalog record: Hoboken, N.J., Wiley, 2012; xxv, 480 p.; ISBN 9781118273050, 9781118286357; note \"Hardcover edition published by Marketplace Books in 2006.\""
+    },
+    {
+      "fact_he": "בתוכן העניינים של מהדורת מרקטפלייס בוקס 2006 אין הקדמה חדשה, אחרית דבר או עדכונים: אותם פרקים כמו במקור, ועוד מילון מונחים.",
+      "source_url": "https://catalogimages.wiley.com/images/db/pdf/9781592802975.toc.pdf",
+      "evidence": "Wiley-hosted TOC for ISBN 9781592802975: Preface, Acknowledgments, Prologue, My Own Story, Parts I-V, The Trade, Postscript, Final Word, two appendices, Glossary. No new-edition preface or afterword."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "No change to the audio body. Optional: one bibliographic sentence in the sources section (non-audio), see notes.",
+  "sources_md": "- [Wiley-VCH, Market Wizards: Interviews with Top Traders (Updated), February 2012, ISBN 978-1-118-27305-0: description and table of contents](https://www.wiley-vch.de/en/areas-interest/finance-economics-law/market-wizards-978-1-118-27305-0)\n- [University of Southern Indiana library catalog record, Market wizards (Wiley, 2012)](https://library.usi.edu/record/461880)",
+  "notes": "Result: there is a later edition that adds material. Wiley's 2012 'Market Wizards, Updated' paperback adds a new 'Preface to the Paperback Edition' and a new closing chapter, 'What I Believe 22 Years Later', plus an 'Excerpt: Edward Thorp' at the end. The interviews are the same 17 under the same titles. I recommend not adding anything to the audio body because no allowed source says what the new preface or the 22-years-later chapter actually says. The publisher's page only says they exist. The listener would hear only that a chapter exists, with no content, and nothing in the summary becomes wrong or out of date: the summary already says the numbers are as given in 1988-89. If the editor wants a pointer, a non-audio sentence for the sources section could read: 'במהדורה המעודכנת של וויילי משנת 2012 נוספו, לפי דף ההוצאה, הקדמה חדשה ופרק סיכום בשם What I Believe 22 Years Later; הראיונות עצמם זהים בשמותיהם, ותוכן התוספות לא נבדק.' Not verified: (1) the content of the new preface and afterword. I did not try to obtain the text, and the O'Reilly pages that host the book text were deliberately not opened. (2) Where the Edward Thorp excerpt comes from. It is presumably a teaser from Schwager's Hedge Fund Market Wizards (Wiley, 2012), but no page I fetched says so. (3) Open Library lists a 2016 Wiley entry (ISBN 9781118538715, 480 pages) with no description. It is probably a reprint or another format, not a new edition, but this is unverified. (4) The wiley.com product page and the Wiley TOC PDF for 9781118273050 could not be fetched because they were not on the session allowlist. The Wiley-VCH page is Wiley's own catalog and gives the same data. (5) The original 1989 New York Institute of Finance hardcover and the HarperBusiness paperback printings were not researched as 'later' editions. The 2006 Marketplace Books TOC shows the same structure as the original, so those printings probably carry the original text unchanged. Retail pages (B&N, Powell's, AbeBooks) appeared in searches and were not used as sources."
+}

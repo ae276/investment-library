@@ -1,0 +1,21 @@
+{
+  "book": "market-wizards-jack-schwager",
+  "round": "answers",
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_match_decisions": "ב-git diff HEAD יש ארבעה שינויים, וכולם מכוסים. (1) ה-blurb ב-front matter: זהה מילה במילה לנוסח המוצע ב-q1, ו-answer_option 0 (א) ב-../decisions.json. את השינוי עשה המתזמר, ולכן אין לו רשומת answers. (2) ניקוד חלקי 'טוני סָלִיבָּה' בהופעה הראשונה בלבד (פסקה 111): הכרעת answers ל-q3, לפי update_19_12 ולפי /home/claude/rank/b5/ans/market-wizards-jack-schwager.md. שתי ההופעות שאחריה נשארו 'סליבה'. (3) המשפט בפרק המקורות על מהדורת 2012, ו-(4) הקישור ל-Wiley-VCH: הכרעת answers ל-q2. כל old ו-new בהכרעות תואמים את ה-diff. אין שינוי אחר בגוף.",
+    "ans_instructions": "ריאן: בגוף שלוש הופעות של 'ריאן'. שתי ההופעות של 'ראיין' (פסקאות 115 ו-121) הן הפועל, 'תארפ ראיין אותו', ולא השם. סייקוטה: 13 הופעות, כולן כמילה אחת. ב-qa/glossary.yml הערך של David Ryan כבר 'דייוויד ריאן'. later-editions: לפי ההנחיה מוסיפים פסקה רק כשיש תוספת מהימנה. שום מקור מותר לא מתאר את התוכן של ההקדמה החדשה או של What I Believe 22 Years Later, וההמלצה ב-later-editions.json היא none. לכן ההחלטה שלא להוסיף פסקה לגוף המוקרא, ולהסתפק במשפט ביבליוגרפי בפרק המקורות שאינו מוקרא, סבירה ותואמת את ההנחיה.",
+    "facts_vs_copy": "השם Tony Saliba מופיע בעותק 24 פעמים (פרק 'Tony Saliba-\"One-Lot\" Triumphs', שורה 9046). ה-blurb: 'more to do with attitude than approach' (ההקדמה, שורה 88). משמעת, שליטה בסיכון, סבלנות וההבנה שהפסד הוא חלק מהמשחק מופיעים ב-Final Word (שורות 10239-10250). גם פסקה 127 בגוף אומרת 'יחס ולא שיטה'. שמות שבעה עשר הראיונות בעותק (שורות 40-60) זהים לתוכן העניינים של מהדורת 2012.",
+    "later_editions": "פתחתי ב-WebFetch את דף Wiley-VCH, וכל פרט במשפט ובקישור אומת: '1. Edition February 2012', ISBN 978-1-118-27305-0, התיאור 'brand new, never-before-seen Preface and Afterword', בתוכן העניינים 'Preface to the Paperback Edition ix' ו-'What I Believe 22 Years Later 441', ואותם שבעה עשר ראיונות באותם שמות. המשפט מיוחס ל'דף ההוצאה', אומר במפורש שתוכן התוספות לא נבדק ואינו נכלל בסיכום, ואינו מציג את עצמו כמידע מהעותק. כל הפרטים מופיעים בממצאים של later-editions.json.",
+    "lint_tts": "node scripts/qa-lint.mjs market-wizards-jack-schwager --json מחזיר [] (exit 0). הניקוד החלקי של שם לועזי שעלול להיקרא כמילה אחרת תואם את כלל 10. המשפט החדש, עם הספרות והאנגלית, נמצא בפרק המקורות, שלפי qa/tts-rules.md (שורה 9) אינו מוקרא. לא נוספו ציטוטים.",
+    "blurb_risk": "ה-blurb תואם את הגוף: פסקאות 21-31 ו-127, ואת ההצגה של תארפ כפסיכולוג. הוא בנוי משני משפטים, אין בו ציווי ואין בו עצת השקעה, והטענה 'מה שמשותף... יחס ולא שיטה' מיוחסת לשוואגר."
+  },
+  "open_items": [
+    "למתזמר, מחוץ לקובץ הספר: ההמלצה שהתקבלה ב-q2 (אפשרות א) היא לתקן ב-qa/copies.json את התווית edition \"2012\" ל-HarperBusiness printing of the 1989 text. בבדיקה הקובץ עדיין מסמן \"2012\" (שורה 204)."
+  ],
+  "summary": "ארבעת השינויים (ה-blurb לפי q1, הניקוד של סָלִיבָּה לפי q3, והמשפט והקישור על מהדורת 2012 לפי q2) תואמים את תשובות אסף ואת ההנחיות. הם אומתו מול העותק ומול דף Wiley-VCH, וה-lint נקי. כל השאלות נענו, ולא נשארו ממצאים פתוחים מלבד הערות סגנון שנדחו. נשארה רק תווית המהדורה ב-qa/copies.json, שאינה בקובץ הספר."
+}

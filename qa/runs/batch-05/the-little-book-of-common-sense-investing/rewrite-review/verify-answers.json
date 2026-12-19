@@ -1,0 +1,27 @@
+{
+  "book": "the-little-book-of-common-sense-investing",
+  "round": "answers",
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 5, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "decisions_match": "git diff HEAD מראה ארבעה שינויים, וכולם מכוסים. (1) שלושת המופעים של 'וולס פרגו' הוחלפו ב'וולס פארגו': הכרעת answers על q4/rewrite-glossary, תואם את qa/glossary.yml (Wells Fargo → וולס פארגו) ואת ההנחיה ב-ans. (2) פסקת המהדורות לפני פסקת הסיום, עדכון המשפט בפרק המקורות וארבעה מקורות חדשים: הכרעת answers על q3/rewrite-edition, תואם בדיוק את ה-old/new ואת added_sources, ואת תשובת אסף ל-q3. (3) ה-blurb: זהה מילה במילה לאפשרות 0 של q2 (answer_option 0). (4) הסרת provenance: unverified: אפשרות 0 של q1 (answer_option 0). ההכרעה buffett-status (reject) לא שינתה דבר, וזה נכון: שמונה האזכורים של באפט בגוף מתארים דברים שאמר או כתב בעבר, או דברים שבוגל מביא ממנו, ואף אחד מהם לא מציג אותו כחי או פעיל היום. אין שינוי בלי הכרעה.",
+    "facts_vs_copy": "Wells Fargo מופיע בעותק בשורות 1287 (Wells Fargo Equity Index Fund, ינואר 1984), 1289 (99,100 דולר) ו-1295 (cash cow). השינוי הוא שינוי איות בלבד. נוסח ה-blurb 'יוצר קרן המדד הראשונה לציבור' נשען על העותק, שורה 281: 'the world's first index mutual fund in 1975'. ציון הזמן לבאפט: נבדק מול גוף הסיכום, ולא נדרש שינוי.",
+    "later_editions": "כל עובדה בפסקה החדשה מופיעה ב-findings של later-editions.json ונבדקה ב-WebFetch. ב-Apple Books (מוכר: John Wiley & Sons, מהדורת יום השנה העשירי, 20.9.2017) מופיעים 'includes updated data and new information' ו-'two new chapters... one on asset allocation, the other on retirement investing'. ב-O'Reilly (Wiley, אוקטובר 2017) מופיעים הכותרת 'Updated and Revised' ו-'Introduction to the 10th Anniversary Edition' בתוכן העניינים. ב-Open Library מופיעים '10th anniversary edition, updated & revised', Wiley, 2017. בטקסט, הפסקה מיוחסת ל'תיאור ההוצאה' ול'תוכן העניינים שלה', ואומרת במפורש שהסיכום נכתב מהמהדורה הראשונה ואינו מתאר את המהדורה החדשה. כל מה שהסוקר גזר רק מכותרות של פרקים הושמט. ארבעת המקורות נוספו לפרק המקורות. הערה קטנה שאינה בעיה: השנה והכינוי 'מעודכנת ומתוקנת' באים מרשומות הקטלוג (O'Reilly ו-Open Library), שגם הן ברשימת המקורות.",
+    "lint_tts_quotes": "node scripts/qa-lint.mjs מחזיר 0 ממצאים (exit 0, ‏--json מחזיר []). בפסקה החדשה אין ספרות, אותיות לטיניות או סוגריים, והמספרים כתובים במילים. יש בסיכום שמונה ציטוטים מסומנים ('בלשונו'), בדיוק במגבלה של שמונה, ולא נוסף אף ציטוט.",
+    "blurb_risk": "ה-blurb תואם את הגוף: עלויות, תזמון ורגשות, החזקת כל השוק בזול, ריבית דריבית. יש בו שני משפטים. הפעלים בשם הפועל ('להחזיק', 'לא לזוז', 'ולתת') מתארים את 'המתכון שלו', כלומר את העמדה של בוגל, ואינם פנייה למאזין או ייעוץ השקעות. המילה 'מראה' במקום 'מוכיח' סוגרת את fidelity-05. הגרש אחיד ושגיאת הכתיב 'ולתן' תוקנה.",
+    "front_matter": "השתנו רק blurb (q2) ו-provenance (q1), שניהם לפי התשובות. qa_status, qa_date, audio ושאר השדות זהים."
+  },
+  "score_notes": {
+    "accuracy": "ללא שינוי. אין ממצא פתוח. העובדות על המהדורה המאוחרת אומתו במקורות שלהן.",
+    "fidelity": "עלה מ-4 ל-5: fidelity-05 ('מוכיח במספרים') תוקן ב-blurb, והסתירה בין provenance: unverified לפרק המקורות הוסרה. לא נדחה אף ממצא נאמנות.",
+    "coverage": "ללא שינוי. פסקת המהדורות משלימה מידע ואינה נכנסת לגוף הסיכום של 2007.",
+    "structure": "ללא שינוי. הפסקה החדשה נמצאת לפני הסיום, והסיום של בוגל וההסתייגות נשארו אחרונים.",
+    "language": "נשאר 4: language-04, 08 ו-14 נדחו ועדיין מורידים. שגיאת הכתיב והגרש ב-blurb (q2) תוקנו.",
+    "audio": "ללא שינוי. ה-lint נקי, והאיות של וולס פארגו תואם עכשיו את המילון."
+  },
+  "open_questions": [],
+  "summary": "כל שינויי סבב התשובות תואמים את תשובות אסף ואת ההכרעות: איות וולס פארגו, פסקת מהדורת 2017 (אומתה ב-Apple Books, ב-O'Reilly וב-Open Library), ה-blurb המתוקן והסרת provenance. אין צורך בציון זמן לבאפט. ה-lint נקי ויש שמונה ציטוטים, בדיוק במגבלה. אין בעיה חדשה, וכל השערים עוברים."
+}

@@ -814,17 +814,15 @@ people:
   - en: "David Swensen"
     he: "דייוויד סוונסן"
     variants: []
-    scope: [capital-allocators]
     seen: [9]
-    status: draft
-    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-05, 19.12.2026)."
   - en: "Warren Buffett"
     he: "וורן באפט"
     variants: []
-    scope: [capital-allocators]
     seen: [50]
-    status: draft
-    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-05, 19.12.2026)."
   - en: "Harriman House"
     he: "הארימן האוס"
     variants: []
@@ -905,10 +903,9 @@ people:
   - en: "Vanguard"
     he: "ואנגארד"
     variants: []
-    scope: [capital-allocators]
     seen: [22]
-    status: draft
-    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-05, 19.12.2026)."
   - en: "Charley Ellis"
     he: "צ'רלי אליס"
     variants: []
@@ -919,7 +916,7 @@ people:
   - en: "Michael Mauboussin"
     he: "מייקל מובוסן"
     variants: []
-    scope: [capital-allocators]
+    scope: ["capital-allocators", "the-warren-buffett-way"]
     seen: [3]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
@@ -933,10 +930,9 @@ people:
   - en: "S&P 500"
     he: "אס אנד פי חמש מאות"
     variants: []
-    scope: [capital-allocators]
     seen: [11]
-    status: draft
-    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-05, 19.12.2026)."
   - en: "CNBC"
     he: "סי אן בי סי"
     variants: []
@@ -1297,7 +1293,7 @@ people:
   - en: "MIT"
     he: "אם איי טי"
     variants: []
-    scope: [capital-allocators]
+    scope: ["capital-allocators", "market-wizards-jack-schwager"]
     seen: [3]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
@@ -1464,14 +1460,14 @@ people:
   - en: "Robert Shiller"
     he: "שילר"
     variants: []
-    scope: [a-random-walk-down-wall-street]
+    scope: ["a-random-walk-down-wall-street", "irrational-exuberance"]
     seen: [35]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
   - en: "Eugene Fama"
     he: "פאמה"
     variants: ["פמה"]
-    scope: [a-random-walk-down-wall-street]
+    scope: ["a-random-walk-down-wall-street", "irrational-exuberance"]
     seen: [8, 0]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
@@ -1485,7 +1481,7 @@ people:
   - en: "Amos Tversky"
     he: "טברסקי"
     variants: []
-    scope: [a-random-walk-down-wall-street]
+    scope: ["a-random-walk-down-wall-street", "irrational-exuberance"]
     seen: [21]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
@@ -1541,10 +1537,10 @@ people:
   - en: "Charles Mackay"
     he: "מקאי"
     variants: ["מקיי"]
-    scope: [a-random-walk-down-wall-street]
+    scope: ["a-random-walk-down-wall-street", "extraordinary-popular-delusions"]
     seen: [1, 30]
-    status: draft
-    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-05, 19.12.2026)."
   - en: "Peter Garber"
     he: "גרבר"
     variants: []
@@ -1569,7 +1565,7 @@ people:
   - en: "Solomon Asch"
     he: "אש"
     variants: []
-    scope: [a-random-walk-down-wall-street]
+    scope: ["a-random-walk-down-wall-street", "irrational-exuberance"]
     seen: [16]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026). Always with the first name סולומון, since אש alone reads as 'fire'."
@@ -1581,12 +1577,11 @@ people:
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
   - en: "Ray Dalio"
-    he: "דליו"
-    variants: ["דאליו"]
-    scope: [a-random-walk-down-wall-street]
-    seen: [65, 0]
-    status: draft
-    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+    he: "דאליו"
+    variants: ["דליו"]
+    seen: [0, 0]
+    status: approved
+    why: "אסף בחר בצורה \"דאליו\" בכל הספרייה (batch-05, 19.12.2026): תואמת את author_he, ו\"דליו\" עלול להיקרא \"דַּלְיוֹ\"."
   - en: "Bridgewater"
     he: "ברידג'ווטר"
     variants: []
@@ -1604,10 +1599,9 @@ people:
   - en: "John Bogle"
     he: "בוגל"
     variants: []
-    scope: [a-random-walk-down-wall-street]
     seen: [207]
-    status: draft
-    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-05, 19.12.2026)."
   - en: "Wealthfront"
     he: "וולת'פרונט"
     variants: []
@@ -1631,24 +1625,23 @@ people:
   - en: "David Dodd"
     he: "דוד"
     variants: []
-    scope: [a-random-walk-down-wall-street]
+    scope: ["a-random-walk-down-wall-street", "irrational-exuberance", "the-warren-buffett-way"]
     seen: [17]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026). Possible reading ambiguity with the Hebrew name דוד; first name always given in the body."
   - en: "John Burr Williams"
     he: "ויליאמס"
     variants: ["וויליאמס"]
-    scope: [a-random-walk-down-wall-street]
+    scope: ["a-random-walk-down-wall-street", "the-warren-buffett-way"]
     seen: [34, 0]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
   - en: "Nifty Fifty"
     he: "ניפטי פיפטי"
     variants: []
-    scope: [a-random-walk-down-wall-street]
     seen: [2]
-    status: draft
-    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
+    status: approved
+    why: "אסף אישר את ההמלצה (batch-05, 19.12.2026)."
   - en: "NASDAQ"
     he: "נאסדק"
     variants: ["נאסד\"ק"]
@@ -1659,7 +1652,7 @@ people:
   - en: "Nikkei"
     he: "ניקיי"
     variants: []
-    scope: [a-random-walk-down-wall-street]
+    scope: ["a-random-walk-down-wall-street", "irrational-exuberance"]
     seen: [1]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026)."
@@ -1926,7 +1919,7 @@ people:
   - en: "George Soros"
     he: "סורוס"
     variants: []
-    scope: [fooled-by-randomness-nassim-taleb]
+    scope: ["fooled-by-randomness-nassim-taleb", "market-wizards-jack-schwager"]
     seen: [55]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -1989,7 +1982,7 @@ people:
   - en: "Long-Term Capital Management"
     he: "לונג טרם קפיטל מנג'מנט"
     variants: []
-    scope: [fooled-by-randomness-nassim-taleb]
+    scope: ["fooled-by-randomness-nassim-taleb", "the-snowball"]
     seen: [18]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -2024,14 +2017,14 @@ people:
   - en: "See's Candies"
     he: "סיז קנדיז"
     variants: []
-    scope: [poor-charlies-almanack]
+    scope: ["poor-charlies-almanack", "the-snowball", "the-warren-buffett-way"]
     seen: [4]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
   - en: "GEICO"
     he: "גייקו"
     variants: []
-    scope: [poor-charlies-almanack]
+    scope: ["poor-charlies-almanack", "the-snowball", "the-warren-buffett-way"]
     seen: [7]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -2374,7 +2367,7 @@ people:
   - en: "John Wiley & Sons"
     he: "ויילי"
     variants: []
-    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    scope: ["reminiscences-of-a-stock-operator-edwin-lefevre", "the-little-book-that-still-beats-the-market"]
     seen: [13]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -2385,6 +2378,1687 @@ people:
     seen: [0]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
+  # --- batch-05 (19.12.2026) ---
+  - en: "John Law"
+    he: "ג'ון לו"
+    variants: []
+    scope: ["extraordinary-popular-delusions"]
+    seen: [0]
+    status: draft
+    why: "After the first mention, לו alone; ambiguous as a Hebrew word, the context decides. May need a pronunciation note for the engine. (נוסף מ-batch-05, extraordinary-popular-delusions)"
+  - en: "Duke of Orleans (the Regent)"
+    he: "דוכס אורליאן"
+    variants: []
+    scope: ["extraordinary-popular-delusions"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, extraordinary-popular-delusions)"
+  - en: "Rue Quincampoix"
+    he: "רחוב קנקמפואה"
+    variants: []
+    scope: ["extraordinary-popular-delusions"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, extraordinary-popular-delusions)"
+  - en: "Robert Walpole"
+    he: "וולפול"
+    variants: []
+    scope: ["extraordinary-popular-delusions"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, extraordinary-popular-delusions)"
+  - en: "Sir John Blunt"
+    he: "סר ג'ון בלאנט"
+    variants: []
+    scope: ["extraordinary-popular-delusions"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, extraordinary-popular-delusions)"
+  - en: "Aislabie"
+    he: "אייזלבי"
+    variants: []
+    scope: ["extraordinary-popular-delusions"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, extraordinary-popular-delusions)"
+  - en: "Exchange Alley"
+    he: "סמטת אקסצ'יינג'"
+    variants: []
+    scope: ["extraordinary-popular-delusions"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, extraordinary-popular-delusions)"
+  - en: "Semper Augustus"
+    he: "סמפר אוגוסטוס"
+    variants: []
+    scope: ["extraordinary-popular-delusions"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, extraordinary-popular-delusions)"
+  - en: "Mesmer"
+    he: "מסמר"
+    variants: []
+    scope: ["extraordinary-popular-delusions"]
+    seen: [0]
+    status: draft
+    why: "Reads as the Hebrew word for 'nail'; consider partial vowel marks or a pronunciation note. (נוסף מ-batch-05, extraordinary-popular-delusions)"
+  - en: "Bailly"
+    he: "באיי"
+    variants: []
+    scope: ["extraordinary-popular-delusions"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, extraordinary-popular-delusions)"
+  - en: "Cagliostro"
+    he: "קליוסטרו"
+    variants: []
+    scope: ["extraordinary-popular-delusions"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, extraordinary-popular-delusions)"
+  - en: "Paracelsus"
+    he: "פרצלסוס"
+    variants: []
+    scope: ["extraordinary-popular-delusions"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, extraordinary-popular-delusions)"
+  - en: "Masaniello"
+    he: "מסניילו"
+    variants: []
+    scope: ["extraordinary-popular-delusions"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, extraordinary-popular-delusions)"
+  - en: "Sleeman"
+    he: "סלימן"
+    variants: []
+    scope: ["extraordinary-popular-delusions"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, extraordinary-popular-delusions)"
+  - en: "Alan Greenspan"
+    he: "גרינספן"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "John Campbell"
+    he: "ג'ון קמפבל"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Karl Case"
+    he: "קרל קייס"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "also in 'מדדי קייס שילר' (נוסף מ-batch-05, irrational-exuberance)"
+  - en: "CAPE"
+    he: "קייפ"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "first mention explained as 'מכפיל רווח מתואם מחזור' (נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Charles Ponzi / Ponzi scheme"
+    he: "צ'רלס פונזי / תוכנית פונזי"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "George Akerlof"
+    he: "ג'ורג' אקרלוף"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Bill Gross"
+    he: "ביל גרוס"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Herengracht"
+    he: "הרנגרכט"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Washington Mutual"
+    he: "וושינגטון מיוצ'ואל"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Countrywide"
+    he: "קאנטריווייד"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Kerry Killinger"
+    he: "קרי קילינגר"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Angelo Mozilo"
+    he: "אנג'לו מוזילו"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "John Bates Clark"
+    he: "ג'ון בייטס קלארק"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Stanley Milgram"
+    he: "סטנלי מילגרם"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Edgar Lawrence Smith"
+    he: "אדגר לורנס סמית'"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Palm / 3Com"
+    he: "פאלם / תרי קום"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Business Week"
+    he: "ביזנס וויק"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Wall Street Journal"
+    he: "הוול סטריט ג'ורנל"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Robert E. Lucas"
+    he: "רוברט לוקאס"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Irrational Exuberance (concept)"
+    he: "התלהבות לא רציונלית"
+    variants: []
+    scope: ["irrational-exuberance"]
+    seen: [0]
+    status: draft
+    why: "depends on q3 (נוסף מ-batch-05, irrational-exuberance)"
+  - en: "Michael Marcus"
+    he: "מייקל מרקוס"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Bruce Kovner"
+    he: "ברוס קובנר"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Richard Dennis"
+    he: "ריצ'רד דניס"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Paul Tudor Jones"
+    he: "פול טודור ג'ונס"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Gary Bielfeldt"
+    he: "גארי בילפלדט"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Ed Seykota"
+    he: "סייקוטה"
+    variants: []
+    scope: ["market-wizards-jack-schwager", "stock-market-wizards-jack-schwager", "the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "previous summary had 'סֵיי קוֹטָה'; pronunciation not verified (נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Larry Hite"
+    he: "לארי הייט"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Michael Steinhardt"
+    he: "מייקל שטיינהרדט"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "William O'Neil"
+    he: "ויליאם אוניל"
+    variants: []
+    scope: ["market-wizards-jack-schwager", "the-new-market-wizards-jack-schwager", "stock-market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "David Ryan"
+    he: "דייוויד ריאן"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Marty Schwartz"
+    he: "מרטי שוורץ"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Jim Rogers"
+    he: "ג'ים רוג'רס"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Mark Weinstein"
+    he: "מארק ויינשטיין"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Brian Gelber"
+    he: "בריאן גלבר"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Tom Baldwin"
+    he: "טום בולדווין"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Tony Saliba"
+    he: "סליבה"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Van K. Tharp"
+    he: "ואן תארפ"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "th as ת without geresh, per the Thorp rule (נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Eli Tullis"
+    he: "אלי טאליס"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Commodities Corporation"
+    he: "קומודיטיז קורפוריישן"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Steve Chronowitz"
+    he: "סטיב כרונוביץ"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Peter Borish"
+    he: "פיטר בוריש"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Mint (Mint Investment Management)"
+    he: "מינט"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Peter Matthews / Michael Delman"
+    he: "פיטר מתיוס / מייקל דלמן"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Bob Zoellner"
+    he: "בוב זולנר"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Leigh Stevens"
+    he: "לי סטיבנס"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "CANSLIM"
+    he: "קאנסלים"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Investor's Daily"
+    he: "אינבסטורס דיילי"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Quantum Fund"
+    he: "קוונטום"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Genentech"
+    he: "ג'נטק"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Teledyne"
+    he: "טלדיין"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "HarperBusiness"
+    he: "הארפר ביזנס"
+    variants: []
+    scope: ["market-wizards-jack-schwager"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
+  - en: "Bob Prince"
+    he: "בוב פרינס"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Greg Jensen"
+    he: "גרג ג'נסן"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Giselle Wagner"
+    he: "ז'יזל וגנר"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Dan Bernstein"
+    he: "דן ברנשטיין"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Ross Waller"
+    he: "רוס וולר"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "David McCormick"
+    he: "דייוויד מקורמיק"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Eileen Murray"
+    he: "איילין מאריי"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Paul Volcker"
+    he: "פול וולקר"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Bunker Hunt"
+    he: "בנקר האנט"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Hilda Ochoa"
+    he: "הילדה אוצ'ואה"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Mario Draghi"
+    he: "מריו דראגי"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Wang Qishan"
+    he: "וואנג צ'ישאן"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Joseph Campbell"
+    he: "ג'וזף קמפבל"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Robert Kegan"
+    he: "רוברט קיגן"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Charles Duhigg"
+    he: "צ'רלס דוהיג"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Jim Collins"
+    he: "ג'ים קולינס"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Elon Musk"
+    he: "אילון מאסק"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Myers-Briggs"
+    he: "מאיירס בריגס"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Pure Alpha"
+    he: "פיור אלפא"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "All Weather"
+    he: "אול ווד'ר"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Northeast Airlines"
+    he: "נורת'איסט איירליינס"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Lane Processing"
+    he: "ליין פרוססינג"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Bear Stearns"
+    he: "בר סטרנס"
+    variants: []
+    scope: ["principles-life-and-work", "the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Dot Collector"
+    he: "אספן הנקודות"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Baseball Cards"
+    he: "כרטיסי בייסבול"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Issue Log"
+    he: "יומן הבעיות"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Pain Button"
+    he: "כפתור הכאב"
+    variants: []
+    scope: ["principles-life-and-work"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, principles-life-and-work)"
+  - en: "Steve Eisman"
+    he: "סטיב אייזמן"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Michael Burry"
+    he: "מייקל ברי"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "pronounced 'Berry'; ברי may be read 'bari'. Consider partial niqqud בֶּרִי if the recording engine misreads it (נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Greg Lippmann"
+    he: "גרג ליפמן"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Charlie Ledley"
+    he: "צ'רלי לדלי"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Jamie Mai"
+    he: "ג'יימי מאי"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Ben Hockett"
+    he: "בן הוקט"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Vincent Daniel (Vinny)"
+    he: "וינסנט דניאל, ויני"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Danny Moses"
+    he: "דני מוזס"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Porter Collins"
+    he: "פורטר קולינס"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Howie Hubler"
+    he: "האווי הובלר"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Gene Park"
+    he: "ג'ין פארק"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Joe Cassano"
+    he: "ג'ו קסאנו"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Meredith Whitney"
+    he: "מרדית' ויטני"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "John Paulson"
+    he: "ג'ון פולסון"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "John Gutfreund"
+    he: "גוטפרוינד"
+    variants: []
+    scope: ["the-big-short-michael-lewis", "the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Joel Greenblatt"
+    he: "ג'ואל גרינבלט"
+    variants: []
+    scope: ["the-big-short-michael-lewis", "the-little-book-that-still-beats-the-market"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Ivy Zelman"
+    he: "אייבי זלמן"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Eugene Xu"
+    he: "יוג'ין שו"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "David Burt"
+    he: "דייוויד ברט"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Ray McDaniel"
+    he: "ריי מקדניאל"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "John Mack"
+    he: "ג'ון מאק"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Ben Bernanke"
+    he: "בן ברננקי"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Salomon Brothers"
+    he: "סלומון ברדרס"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Oppenheimer"
+    he: "אופנהיימר"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Household Finance"
+    he: "האוסהולד פייננס"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "HSBC"
+    he: "אייץ' אס בי סי"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "FrontPoint Partners"
+    he: "פרונטפוינט"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Morgan Stanley"
+    he: "מורגן סטנלי"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Goldman Sachs"
+    he: "גולדמן זאקס"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "AIG"
+    he: "איי איי ג'י"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Moody's"
+    he: "מודי'ס"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Standard & Poor's"
+    he: "אס אנד פי"
+    variants: []
+    scope: ["the-big-short-michael-lewis", "the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Scion Capital"
+    he: "סאיון קפיטל"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Gotham Capital"
+    he: "גותם קפיטל"
+    variants: []
+    scope: ["the-big-short-michael-lewis", "the-little-book-that-still-beats-the-market"]
+    seen: [0]
+    status: draft
+    why: "th as ת without geresh, as in the approved תורפ rule (נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Cornwall Capital"
+    he: "קורנוול קפיטל"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Capital One"
+    he: "קפיטל וואן"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Merrill Lynch"
+    he: "מריל לינץ'"
+    variants: []
+    scope: ["the-big-short-michael-lewis", "the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "UBS"
+    he: "יו בי אס"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Wachovia"
+    he: "ווקוביה"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Citigroup"
+    he: "סיטיגרופ"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Option One"
+    he: "אופשן וואן"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "Pine Mountain (CDO)"
+    he: "פיין מאונטן"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "credit default swap (CDS)"
+    he: "חוזה החלפת סיכון אשראי, סי די אס"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "collateralized debt obligation (CDO)"
+    he: "סי די או"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "subprime"
+    he: "סאבפריים"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "front matter note uses סאב-פריים; body uses סאבפריים without hyphen for reading (נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "triple-A / double-A / triple-B"
+    he: "טריפל איי / דאבל איי / טריפל בי"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
+  - en: "The Big Short (title in body)"
+    he: "השורט הגדול"
+    variants: []
+    scope: ["the-big-short-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "אסף בחר 'השורט הגדול' (q2, batch-05)"
+  - en: "Gotrocks family"
+    he: "משפחת גוטרוקס"
+    variants: []
+    scope: ["the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
+  - en: "Paul Samuelson"
+    he: "פול סמואלסון"
+    variants: []
+    scope: ["the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
+  - en: "Louis Brandeis"
+    he: "לואיס ברנדייס"
+    variants: []
+    scope: ["the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
+  - en: "Upton Sinclair"
+    he: "אפטון סינקלר"
+    variants: []
+    scope: ["the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
+  - en: "Roger Martin"
+    he: "רוג'ר מרטין"
+    variants: []
+    scope: ["the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
+  - en: "Wilshire 5000 / Total Stock Market Index"
+    he: "ווילשייר חמשת אלפים / מדד שוק המניות הכולל"
+    variants: []
+    scope: ["the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
+  - en: "Mark Hulbert"
+    he: "מארק הולברט"
+    variants: []
+    scope: ["the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
+  - en: "Bill Miller / Legg Mason Value Trust"
+    he: "ביל מילר / לג מייסון ואליו טראסט"
+    variants: []
+    scope: ["the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
+  - en: "Fidelity Magellan"
+    he: "מגלן של פידליטי"
+    variants: []
+    scope: ["the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
+  - en: "Wells Fargo"
+    he: "וולס פארגו"
+    variants: []
+    scope: ["the-little-book-of-common-sense-investing", "the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
+  - en: "Nathan Most / SPDR"
+    he: "נתן מוסט / ספיידר"
+    variants: []
+    scope: ["the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
+  - en: "Clausewitz"
+    he: "קלאוזביץ"
+    variants: []
+    scope: ["the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
+  - en: "Thomas Paine"
+    he: "תומס פיין"
+    variants: []
+    scope: ["the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
+  - en: "fundamental indexing"
+    he: "מדדי יסודות"
+    variants: []
+    scope: ["the-little-book-of-common-sense-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
+  - en: "Andrew Tobias"
+    he: "אנדרו טוביאס"
+    variants: []
+    scope: ["the-little-book-that-still-beats-the-market"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-that-still-beats-the-market)"
+  - en: "Compustat"
+    he: "קומפוסטאט"
+    variants: []
+    scope: ["the-little-book-that-still-beats-the-market"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-that-still-beats-the-market)"
+  - en: "Joseph Piotroski"
+    he: "ג'וזף פיוטרוסקי"
+    variants: []
+    scope: ["the-little-book-that-still-beats-the-market"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-that-still-beats-the-market)"
+  - en: "Robert Haugen"
+    he: "רוברט האוגן"
+    variants: []
+    scope: ["the-little-book-that-still-beats-the-market"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-that-still-beats-the-market)"
+  - en: "Nardin Baker"
+    he: "נרדין בייקר"
+    variants: []
+    scope: ["the-little-book-that-still-beats-the-market"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-that-still-beats-the-market)"
+  - en: "Artemus Ward"
+    he: "ארטמוס וורד"
+    variants: []
+    scope: ["the-little-book-that-still-beats-the-market"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-that-still-beats-the-market)"
+  - en: "Mr. Miyagi"
+    he: "מר מיאגי"
+    variants: []
+    scope: ["the-little-book-that-still-beats-the-market"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-that-still-beats-the-market)"
+  - en: "Jimbo / Just Broccoli"
+    he: "ג'ימבו / רק ברוקולי"
+    variants: []
+    scope: ["the-little-book-that-still-beats-the-market"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-little-book-that-still-beats-the-market)"
+  - en: "General Electric / General Motors / IBM"
+    he: "ג'נרל אלקטריק / ג'נרל מוטורס / איי בי אם"
+    variants: []
+    scope: ["the-little-book-that-still-beats-the-market"]
+    seen: [0]
+    status: draft
+    why: "existing entries scoped to competitive-strategy; used here in the same form (נוסף מ-batch-05, the-little-book-that-still-beats-the-market)"
+  - en: "Bill Lipschutz"
+    he: "ליפשוץ"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Randy McKay"
+    he: "מקיי"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "William Eckhardt"
+    he: "אקהרט"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Monroe Trout"
+    he: "טראוט"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Al Weiss"
+    he: "וייס"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Stanley Druckenmiller"
+    he: "דרוקנמילר"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Richard Driehaus"
+    he: "דריהאוס"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "previous text had 'דְרִי הָאוּס' as two words (נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Gil Blake"
+    he: "גיל בלייק"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Victor Sperandeo"
+    he: "ספרנדאו"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Tom Basso"
+    he: "באסו"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Linda Bradford Raschke"
+    he: "ראשקי"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Mark Ritchie / Joe Ritchie"
+    he: "ריצ'י"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Blair Hull"
+    he: "האל"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Jeff Yass"
+    he: "יאס"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Susquehanna"
+    he: "סאסקווהאנה"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Charles Faulkner"
+    he: "צ'רלס פוקנר"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Robert Krausz"
+    he: "קראוס"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "common surname; scope required (נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "CRT (Chicago Research and Trading)"
+    he: "סי אר טי"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "NLP"
+    he: "אן אל פי"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Andy Krieger"
+    he: "אנדי קריגר"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Tom Strauss"
+    he: "טום סטראוס"
+    variants: []
+    scope: ["the-new-market-wizards-jack-schwager"]
+    seen: [0]
+    status: approved
+    why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
+  - en: "Katharine (Kay) Graham"
+    he: "קתרין גרהם, קיי גרהם"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Salomon"
+    he: "סלומון"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Paul Mozer"
+    he: "פול מוזר"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Deryck Maughan"
+    he: "דריק מוהן"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "pronunciation 'Mawn'; verify (נוסף מ-batch-05, the-snowball)"
+  - en: "Lorimer Davidson"
+    he: "לורימר דייווידסון"
+    variants: []
+    scope: ["the-snowball", "the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Seabury Stanton"
+    he: "סיברי סטנטון"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Ken Chace"
+    he: "קן צ'ייס"
+    variants: []
+    scope: ["the-snowball", "the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Jack Ringwalt"
+    he: "ג'ק רינגוולט"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "National Indemnity"
+    he: "נשיונל אינדמניטי"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Blue Chip Stamps"
+    he: "בלו צ'יפ סטמפס"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Rose Blumkin"
+    he: "רוז בלומקין"
+    variants: []
+    scope: ["the-snowball", "the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Nebraska Furniture Mart"
+    he: "נברסקה פרניצ'ר מארט"
+    variants: []
+    scope: ["the-snowball", "the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Hochschild-Kohn"
+    he: "הוכשילד קון"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Dempster Mill"
+    he: "דמפסטר"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Beatrice, Nebraska"
+    he: "ביאטריס"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Sanborn Map"
+    he: "סנבורן מאפ"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Rockwood"
+    he: "רוקווד"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Graham-Newman"
+    he: "גרהם ניומן"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Tino De Angelis"
+    he: "טינו דה אנג'ליס"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Jack Byrne"
+    he: "ג'ק בירן"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Scott Fetzer"
+    he: "סקוט פצר"
+    variants: []
+    scope: ["the-snowball", "the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Capital Cities"
+    he: "קפיטל סיטיז"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "General Re"
+    he: "ג'נרל רי"
+    variants: []
+    scope: ["the-snowball", "the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Ajit Jain"
+    he: "אג'יט ג'יין"
+    variants: []
+    scope: ["the-snowball", "the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Iscar"
+    he: "ישקר"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Astrid Menks"
+    he: "אסטריד מנקס"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Sun Valley"
+    he: "סאן ואלי"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Allen & Co."
+    he: "אלן אנד קומפני"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Kiewit Plaza"
+    he: "קיוויט פלאזה"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Nicholas Brady"
+    he: "ניקולס בריידי"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Gerald Corrigan"
+    he: "ג'רי קוריגן"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Ovarian Lottery"
+    he: "לוטו השחלות"
+    variants: []
+    scope: ["the-snowball"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-snowball)"
+  - en: "Roberto Goizueta"
+    he: "רוברטו גויסואטה"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "not yet in the library; pronounced Goy-SWEH-tah (נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "float"
+    he: "פלוֹט"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "as proposed in batch-04 (נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "scuttlebutt"
+    he: "סקאטלבאט"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Legg Mason"
+    he: "לג מייסון"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Kenneth L. Fisher"
+    he: "קנת פישר"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Gillette"
+    he: "ג'ילט"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "American Express"
+    he: "אמריקן אקספרס"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Katharine Graham"
+    he: "קתרין גרהם"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "as in the-snowball (נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Clayton Homes / Kevin Clayton"
+    he: "קלייטון הומס / קווין קלייטון"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "McLane"
+    he: "מקליין"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "The Pampered Chef / Doris Christopher"
+    he: "פמפרד שף / דוריס כריסטופר"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Justin Industries / Acme"
+    he: "ג'סטין אינדסטריז / אקמי"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Shaw Industries / Bob Shaw"
+    he: "שו אינדסטריז / בוב שו"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Fruit of the Loom / William Farley / John Holland"
+    he: "פרוט אוף דה לום / ויליאם פארלי / ג'ון הולנד"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Shearson Lehman / James Robinson / Harvey Golub"
+    he: "שירסון ליהמן / ג'יימס רובינסון / הארווי גולוב"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Larson-Juhl"
+    he: "לרסון ג'ול"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "RJR Nabisco"
+    he: "אר ג'יי אר נביסקו"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Level 3"
+    he: "לֶבֶל שלוש"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "MidAmerican"
+    he: "מידאמריקן"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Sequoia Fund / Bill Ruane"
+    he: "קרן סקויה / ביל רואן"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Lou Simpson"
+    he: "לו סימפסון"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "as in concentrated-investing (נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Buffettville"
+    he: "באפטוויל"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Harry Markowitz / Bill Sharpe / Eugene Fama"
+    he: "הארי מרקוביץ / ביל שארפ / יוג'ין פאמה"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "existing drafts scoped to other books (נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "Justin Green (Villanova)"
+    he: "ג'סטין גרין"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
+  - en: "O'Reilly"
+    he: "אוריילי"
+    variants: []
+    scope: ["the-warren-buffett-way"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-05, the-warren-buffett-way)"
 terms:
   - en: hedge fund
     he: קרן גידור

@@ -27,7 +27,10 @@
         "C. Supply a copy of the 1852 edition (it is in the public domain) and rewrite from it"
       ],
       "recommendation": "A. The summary is faithful to the copy, and the 1841 year matches it. If the 1852 framing matters to you, B is cheap, but it needs a source URL from the orchestrator, because I was not allowed to fetch on my own in this round.",
-      "update_19_12": "לפי הערת העורך ב-Econlib (https://www.econlib.org/library/Mackay/macEx.html), במהדורה הראשונה מ-1841 שם הספר היה Memoirs of Extraordinary Popular Delusions, וב-1852 יצאה מהדורה שנייה מתוקנת בשני כרכים. בעותק שלנו חסרה הקדמה מאפריל 1841. באפשרות A נמחק מפרק המקורות המשפט \"האתר מציג את מהדורת 1852\". באפשרות B המשפט ינוסח מחדש ו-Econlib יתווסף כמקור."
+      "update_19_12": "לפי הערת העורך ב-Econlib (https://www.econlib.org/library/Mackay/macEx.html), במהדורה הראשונה מ-1841 שם הספר היה Memoirs of Extraordinary Popular Delusions, וב-1852 יצאה מהדורה שנייה מתוקנת בשני כרכים. בעותק שלנו חסרה הקדמה מאפריל 1841. באפשרות A נמחק מפרק המקורות המשפט \"האתר מציג את מהדורת 1852\". באפשרות B המשפט ינוסח מחדש ו-Econlib יתווסף כמקור.",
+      "answer": "אסף: \"ההמלצה לגבי שנת המהדורה מתקבלת.\" ובנוסף: אסף (19.12.2026): \"אם יש מידע מהימן על מהדורות חדשות יותר, שיכול לשפר את הסקירה, אתה רשאי להשתמש בו כדי לשפר.\"",
+      "answer_option": 0,
+      "answered": true
     },
     {
       "id": "q2",
@@ -39,7 +42,10 @@
         "A. blurb: \"צ'רלס מקאי, בשנת 1841, על שיגעונות ההמונים: תוכנית המיסיסיפי של ג'ון לו, בועת הים הדרומי ומאניית הצבעונים, ולצידן נבואות, מסעות הצלב, ציד המכשפות, אלכימיה ומגנטיזם. אוסף סיפורים על הרגע שבו קהילה שלמה נתפסת ברעיון אחד ומפסיקה לבדוק אותו.\" note: \"מיסיסיפי, ים דרומי, צבעונים\"",
         "B. Keep the current blurb and note"
       ],
-      "recommendation": "A. It matches the book and the body, keeps to two sentences, and uses the glossary spelling. If you choose to keep 1852 in q1, drop the words 'בשנת 1841' from the blurb."
+      "recommendation": "A. It matches the book and the body, keeps to two sentences, and uses the glossary spelling. If you choose to keep 1852 in q1, drop the words 'בשנת 1841' from the blurb.",
+      "answer": "לא נענתה במפורש. אסף ענה על השאלות שדרשו שיקול דעת ולא העיר על ההמלצות השגרתיות, ולכן הוחלה ההמלצה.",
+      "answer_option": 0,
+      "answered": true
     },
     {
       "id": "q3",
@@ -51,7 +57,10 @@
         "A. Keep it (it is the same book)",
         "B. Change it to a cover of an older or neutral edition"
       ],
-      "recommendation": "A. It does not mislead about the content. The sources section no longer refers to it."
+      "recommendation": "A. It does not mislead about the content. The sources section no longer refers to it.",
+      "answer": "לא נענתה במפורש. אסף ענה על השאלות שדרשו שיקול דעת ולא העיר על ההמלצות השגרתיות, ולכן הוחלה ההמלצה.",
+      "answer_option": 0,
+      "answered": true
     },
     {
       "id": "q4",
@@ -64,7 +73,10 @@
         "B. Leave only the general caveat"
       ],
       "recommendation": "A. In an investment library, a listener may take the tulip story as established fact. The rules allow one or two such sentences exactly in this kind of case.",
-      "update_19_12": "אם תבחר ב-A, אפשר להוסיף משפט רקע דומה גם לפרק התאגים. שני מקורות מאומתים: ביקורת של סנג'אי סוברהמניאם ב-LRB (https://www.lrb.co.uk/v31/n23/sanjay-subrahmanyam/who-were-they), ודף ספרו של קים וגנר (Palgrave 2007, https://www.powells.com/book/thuggee-9780230547179). בינתיים הפסקה מוצגת מתוך הספר בלבד, כתיאור הבריטי מזמנו של מקאי. לפרק הצבעונים יאומת מקור אקדמי בנפרד לפני ההחלה."
+      "update_19_12": "אם תבחר ב-A, אפשר להוסיף משפט רקע דומה גם לפרק התאגים. שני מקורות מאומתים: ביקורת של סנג'אי סוברהמניאם ב-LRB (https://www.lrb.co.uk/v31/n23/sanjay-subrahmanyam/who-were-they), ודף ספרו של קים וגנר (Palgrave 2007, https://www.powells.com/book/thuggee-9780230547179). בינתיים הפסקה מוצגת מתוך הספר בלבד, כתיאור הבריטי מזמנו של מקאי. לפרק הצבעונים יאומת מקור אקדמי בנפרד לפני ההחלה.",
+      "answer": "אסף: \"לגבי הרקע ההיסטורי של בעלת הצבעונים אל תוסיף פקפוק.\"",
+      "answer_option": 1,
+      "answered": true
     },
     {
       "id": "q5",
@@ -77,7 +89,10 @@
         "B. Leave it as it is"
       ],
       "recommendation": "A. It matches author_he. Mesmer may need partial vowel marks, because מסמר reads as the Hebrew word for 'nail'.",
-      "update_19_12": "שמות נוספים למילון: \"ג'ון לו\", שבגוף כתוב כך בכל מקום שעלול להתפרש לא נכון; \"מֶסְמֶר\", בניקוד חלקי בגוף; \"ג'ון דִּי\", מנוקד בהופעה הראשונה; ו\"פטר הגדול\"."
+      "update_19_12": "שמות נוספים למילון: \"ג'ון לו\", שבגוף כתוב כך בכל מקום שעלול להתפרש לא נכון; \"מֶסְמֶר\", בניקוד חלקי בגוף; \"ג'ון דִּי\", מנוקד בהופעה הראשונה; ו\"פטר הגדול\".",
+      "answer": "לא נענתה במפורש. אסף ענה על השאלות שדרשו שיקול דעת ולא העיר על ההמלצות השגרתיות, ולכן הוחלה ההמלצה.",
+      "answer_option": 0,
+      "answered": true
     }
   ],
   "summary": "Rewrite round: 1 decision (accept, full rewrite from the 1841 copy), 5 questions to Asaf: the edition and the year, the blurb and note, the cover, a background sentence on the tulips, the glossary."

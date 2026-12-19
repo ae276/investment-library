@@ -1,0 +1,9 @@
+{
+  "book": "principles-life-and-work",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 4, "structure": 5, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "השינויים מאז HEAD הם רק שניים. הראשון: כל 109 ההופעות של דליו בגוף הוחלפו בדאליו, וזה תואם את q4 ואת המילון. השני: ה-blurb הוחלף בנוסח של q1 אפשרות 0, ותואם אותו תו בתו. כשמחילים את שני השינויים על HEAD מתקבל קובץ זהה לקובץ הנוכחי, ולא נשארה אף הופעה של דליו. המשפט על פול לא השתנה (q3), לא נוספה שכבת ביקורת (q2), ולא נוסף דבר ממהדורות מאוחרות (ההמלצה ב-later-editions היא none). כל רכיב ב-blurb נבדק מול העותק ומופיע גם בגוף: 1979–1982, humility, Pain + Reflection = Progress, 5-Step Process, Radical Truth and Radical Transparency, believability-weighted, Organization as a Machine. אין בו צורת ציווי ואין ייעוץ השקעות. ה-lint נקי, ומספר הציטוטים לא השתנה. ציון fidelity עלה ל-5 כי fidelity-01 נסגר. ציון audio נשאר 4 בגלל audio-03, וכדאי לבדוק בהקלטה את מלון. ציון language נשאר 4 בגלל language-06, 07 ו-19, וציון coverage נשאר 4 בגלל coverage-01."
+}

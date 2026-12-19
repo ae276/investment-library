@@ -285,6 +285,35 @@
       "findings": ["structure-04"],
       "decision": "reject",
       "reason": "שדה chapters נקבע רק אחרי ההקלטה, וכותרות פרקים בגוף אסורות (כלל 8). נקודות הפתיחה שהסוקר הציע יכולות לשמש בשלב ההקלטה."
+    },
+    {
+      "round": "answers",
+      "source": "asaf",
+      "findings": ["rewrite-glossary", "audio-06"],
+      "question": "q3",
+      "decision": "accept",
+      "reason": "q3, ההמלצה הוחלה (\"לא נענתה במפורש. אסף ענה על השאלות שדרשו שיקול דעת ולא העיר על ההמלצות השגרתיות, ולכן הוחלה ההמלצה\"), לפי update_19_12 ולפי הנחיות המתזמר. Tony Saliba: ניקוד חלקי בהופעה הראשונה בלבד (כלל 10), כדי שלא ייקרא כמו המילה סליבה. שתי ההופעות שאחריה נשארו 'סליבה'. השם אומת בעותק (Tony Saliba). David Ryan: נבדק, ובגוף כתוב 'ריאן' בשתי ההופעות (פסקאות ריאן), ואין צורך בשינוי. Ed Seykota: נבדק, ובגוף כתוב 'סייקוטה' כמילה אחת בכל ההופעות, ואין צורך בשינוי. למתזמר: ב-qa/glossary.yml הערך של David Ryan הוא עדיין 'דייוויד ראיין', וזה סותר את הגוף ואת update_19_12. צריך לתקן ל'דייוויד ריאן'. לא תיקנתי, כי הקובץ מחוץ לתחום העריכה בסבב הזה.",
+      "applied": true,
+      "change": { "old": "טוני סליבה הגיע לבורסת", "new": "טוני סָלִיבָּה הגיע לבורסת" }
+    },
+    {
+      "round": "answers",
+      "source": "asaf",
+      "findings": ["rewrite-edition", "later-editions"],
+      "question": "q2",
+      "decision": "accept",
+      "reason": "q2 ותשובת אסף (19.12.2026): \"אם יש מידע מהימן על מהדורות חדשות יותר, שיכול לשפר את הסקירה, אתה רשאי להשתמש בו כדי לשפר.\" ב-later-editions.json ההמלצה היא none. דף ההוצאה מוכיח רק שההקדמה החדשה ופרק What I Believe 22 Years Later קיימים, ולא אומר מה כתוב בהם. לכן לא הוספתי פסקה לגוף המוקרא. בפרק המקורות, שאינו מוקרא, הוספתי משפט אחד שמבהיר את היקף הסיכום, כפי שמציע שדה notes, והוספתי גם את מקור ההוצאה. אימתתי מחדש את דף Wiley-VCH ב-19.12.2026: \"1. Edition February 2012\", ההקדמה החדשה והאחרית החדשה, ובתוכן העניינים \"Preface to the Paperback Edition\" ו-\"What I Believe 22 Years Later 441\". הרשומה של USI לא נוספה, כי היא רק משכפלת את פרטי ההוצאה.",
+      "applied": true,
+      "changes": [
+        {
+          "old": "שאינו מעיד על המהדורה שממנה נכתב הסיכום.\n\n<div class=\"sources\" dir=\"ltr\">",
+          "new": "שאינו מעיד על המהדורה שממנה נכתב הסיכום. במהדורה המעודכנת של Wiley משנת 2012 נוספו, לפי דף ההוצאה, הקדמה חדשה ופרק סיכום בשם What I Believe 22 Years Later. הראיונות עצמם זהים בשמותיהם, ותוכן התוספות לא נבדק ואינו נכלל בסיכום.\n\n<div class=\"sources\" dir=\"ltr\">"
+        },
+        {
+          "old": "- [AbeBooks, original-hardcover stock cover photo (cover image source only)]",
+          "new": "- [Wiley-VCH, Market Wizards: Interviews with Top Traders (Updated), February 2012, ISBN 978-1-118-27305-0: description and table of contents (later edition, not used for the body)](https://www.wiley-vch.de/en/areas-interest/finance-economics-law/market-wizards-978-1-118-27305-0)\n- [AbeBooks, original-hardcover stock cover photo (cover image source only)]"
+        }
+      ]
     }
   ],
   "questions": [],

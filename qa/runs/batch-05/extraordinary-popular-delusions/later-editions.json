@@ -1,0 +1,65 @@
+{
+  "slug": "extraordinary-popular-delusions",
+  "copy_edition": "נוסח המהדורה הראשונה, 1841, בשלושה כרכים (אשליות לאומיות; שיגעונות מיוחדים; אשליות פילוסופיות), 19 פרקים, מהדורה דיגיטלית של Litrix Reading Room, 2001",
+  "later_editions": [
+    {
+      "edition": "Second edition, substantially revised, two volumes; title: Memoirs of Extraordinary Popular Delusions and the Madness of Crowds",
+      "year": 1852,
+      "publisher": "Office of the National Illustrated Library, 227 Strand, London",
+      "isbn": "",
+      "source_url": "https://www.econlib.org/library/Mackay/macEx.html"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה הראשונה יצאה בלונדון בשנת 1841 בהוצאת ריצ'רד בנטלי, בשלושה כרכים, בשם Memoirs of Extraordinary Popular Delusions (בלי 'and the Madness of Crowds').",
+      "source_url": "https://openlibrary.org/books/OL16853775M",
+      "evidence": "Open Library record: title 'Memoirs of extraordinary popular delusions', London, R. Bentley, 1841, '3 v.'. Econlib editor's note: 'first published in 1841 (London: Richard Bentley, New Burlington Street...)'."
+    },
+    {
+      "fact_he": "בשנת 1852 יצאה מהדורה שנייה, מתוקנת במידה ניכרת, בשני כרכים, בהוצאת Office of the National Illustrated Library בלונדון.",
+      "source_url": "https://www.econlib.org/library/Mackay/macEx.html",
+      "evidence": "Econlib editor's note (Lauren Landsburg, 1999): 'substantially revised, two-volume second edition' published in 1852 by the Office of the National Illustrated Library, 227 Strand."
+    },
+    {
+      "fact_he": "שם המהדורה השנייה הוא Memoirs of Extraordinary Popular Delusions and the Madness of Crowds, כלומר המילים 'ושיגעון ההמונים' נוספו לשם ב-1852.",
+      "source_url": "https://search.worldcat.org/oclc/14840417",
+      "evidence": "WorldCat OCLC 14840417: title 'Memoirs of extraordinary popular delusions and the madness of crowds', Second edition, London, Office of the National Illustrated Library, 1852. Compare the 1841 Open Library record title."
+    },
+    {
+      "fact_he": "במהדורת 1852 יש שישה עשר פרקים (בלי מספור במקור); כרך א' כולל את הפרקים שמסומנים היום 1 עד 8, וכרך ב' נפתח במסעות הצלב.",
+      "source_url": "https://www.econlib.org/library/Mackay/macEx.html",
+      "evidence": "Econlib editor's note: the two-volume set did not number its chapters; Volume I covered what are now Chapters 1-8, and Volume II began with 'The Crusades'. Econlib table of contents lists Ch. 1-16."
+    },
+    {
+      "fact_he": "סדר הפרקים ב-1852: מיסיסיפי, ים דרומי, צבעונים, אלכימאים, נבואות מודרניות, קריאת עתידות, מגנטיזרים, שיער וזקן; ואחר כך מסעות הצלב, שיגעון המכשפות, המרעילים האטיים, בתים רדופים, שיגעונות עממיים בערים הגדולות, הערצת גנבים גדולים, דו קרבות ומבחני האל, שרידים.",
+      "source_url": "https://www.econlib.org/library/Mackay/macEx.html",
+      "evidence": "Econlib table of contents: Ch. 1 Money Mania: The Mississippi Scheme ... Ch. 8 Hair and Beard; Ch. 9 The Crusades ... Ch. 16 Relics."
+    },
+    {
+      "fact_he": "שלושה פרקים שיש בעותק של 1841 אינם בתוכן העניינים של מהדורת 1852: אהבת המופלא וחוסר האמון באמת, שיגעון המחירים הישנים (O.P. Mania), והתאגים.",
+      "source_url": "https://www.econlib.org/library/Mackay/macEx.html",
+      "evidence": "Derived by comparing the Econlib 16-chapter table of contents (1852) with the copy's 19 chapters as described in the summary (paragraphs on אהבת המופלא, שיגעון המחירים הישנים, התאגים). Econlib does not itself state that they were removed."
+    },
+    {
+      "fact_he": "מהדורת 1852 נפתחת ב'הקדמה למהדורת 1852', שמתחילה במילים 'In reading the history of nations' וכוללת את המשפט 'Men, it has been well said, think in herds'. בעותק של 1841 המילים האלה פותחות את הכרך הראשון, אשליות לאומיות.",
+      "source_url": "https://www.econlib.org/library/Mackay/macEx.html?to_print=true",
+      "evidence": "Econlib print view: heading 'PREFACE to the Edition of 1852', begins 'IN READING THE HISTORY OF NATIONS, we find that, like individuals, they have their whims'; contains 'Men, it has been well said, think in herds'. The 1841 placement is from the summary (paragraph 2), not from a web source."
+    },
+    {
+      "fact_he": "באתר Econlib מופיעה גם 'הקדמה למהדורה הראשונה', חתומה בלונדון, 23 באפריל 1841; היא אינה בעותק של Litrix.",
+      "source_url": "https://www.econlib.org/library/Mackay/macEx.html?to_print=true",
+      "evidence": "Econlib print view: 'PREFACE to the first edition', begins 'THE OBJECT OF THE AUTHOR in the following pages...', ends 'London, April 23rd, 1841.'"
+    },
+    {
+      "fact_he": "מהדורת 1852 יצאה בשני כרכים (רשומת כרך ב' בספרייה של אוניברסיטת דרום פלורידה, 348 עמודים).",
+      "source_url": "https://digitalcommons.usf.edu/rare_book_collection/14",
+      "evidence": "USF Rare Book Collection record: 'Memoirs of Extraordinary Popular Delusions and the Madness of Crowds, Volume 2', 1852, Office of the National Illustrated Library, 348 pages."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "במהדורה השנייה של הספר, משנת אלף שמונה מאות חמישים ושתיים, לפי הערת העורך באתר הספרייה הכלכלית Econlib ולפי רשומות קטלוג של ספריות, השתנו השם והמבנה. המהדורה הראשונה, שממנה נכתב הסיכום, יצאה בלונדון בשנת אלף שמונה מאות ארבעים ואחת בהוצאת ריצ'רד בנטלי, בשלושה כרכים, ושמה היה Memoirs of Extraordinary Popular Delusions, זיכרונות על אשליות עממיות יוצאות דופן. אחת עשרה שנים אחר כך יצאה בלונדון מהדורה שנייה, מתוקנת במידה ניכרת, בשני כרכים בלבד. לשמה נוספו המילים and the Madness of Crowds, ושיגעון ההמונים, וזה השם שבו הספר מוכר עד היום.\n\nבמהדורה השנייה שישה עשר פרקים, ולא תשעה עשר. שלושה פרקים שתוארו כאן אינם בתוכן העניינים שלה: אהבת המופלא וחוסר האמון באמת, שיגעון המחירים הישנים בתיאטרון, והפרק על התאגים. גם הסדר השתנה. הכרך הראשון של המהדורה השנייה פותח בשלושת הפרקים הפיננסיים, ומיד אחריהם באים האלכימאים, הנבואות, קריאת העתידות, המגנטיזרים והשיער והזקן. הכרך השני נפתח במסעות הצלב, ובסופו באים השיגעונות בערים הגדולות, הערצת הגנבים, הדו קרבות והשרידים. ועוד שינוי אחד: המילים שפותחות כאן את הכרך הראשון, על אומות שיש להן גחמות כמו ליחידים, ועל אנשים שחושבים בעדרים, מופיעות במהדורה השנייה בהקדמה שנכתבה לה.",
+  "placement": "פסקה חדשה (שתי פסקאות) אחרי הפסקה האחרונה של הגוף, זו שנפתחת ב'זה סוף הספר. מקאי אינו מנסח בו תיאוריה של התנהגות המונים', ולפני '## מקורות והיקף הסקירה'.",
+  "sources_md": "- [Memoirs of Extraordinary Popular Delusions and the Madness of Crowds: editor's note and contents of the 1852 edition (Econlib)](https://www.econlib.org/library/Mackay/macEx.html)\n- [Memoirs of Extraordinary Popular Delusions, London: R. Bentley, 1841, 3 vols. (Open Library record)](https://openlibrary.org/books/OL16853775M)\n- [Memoirs of Extraordinary Popular Delusions and the Madness of Crowds, 2nd ed., London: Office of the National Illustrated Library, 1852 (WorldCat record)](https://search.worldcat.org/oclc/14840417)",
+  "notes": "1) If the paragraphs are added, two existing sentences contradict them and should be adjusted in the same edit: in the opening paragraph 'ואינו מתאר שינויים שנעשו במהדורות מאוחרות' (suggest: 'ובסופו מתואר בקצרה מה השתנה במהדורה השנייה'), and in the sources section 'האתר מציג את מהדורת 1852' (obsolete since year is now 1841; delete) plus 'ואינו מתאר את השינויים שנעשו במהדורות מאוחרות, כי לא נבדקו בסבב הזה מול מקור מאומת' (suggest: 'השינויים במהדורה השנייה מ-1852 מתוארים בפסקה האחרונה לפי הערת העורך ב-Econlib ורשומות קטלוג'). The sources section also says 'לא נעשה שימוש במקורות משניים, ואין בגוף הסיכום מידע מחוץ לספר' – must change if added. 2) The three removed chapters are inferred by comparing Econlib's 1852 table of contents with the copy; no fetched source states explicitly 'these chapters were removed', and the proposed text says only that they are not in its table of contents. 3) Econlib says the 1852 edition was 'substantially revised' but does not say what was revised inside chapters; nothing about textual changes was proposed. 4) The move of the 'In reading the history of nations ... think in herds' opening into the 1852 preface is verified on the Econlib side; that it opens vol. I in 1841 rests on the copy as summarized (paragraph 2), not on a web source. 5) WebFetch reported Econlib page metadata showing 'First Pub. Date 1848', conflicting with the editor's note (1841); ignored, as the note and the Open Library record agree on 1841. 6) Econlib also prints the 1841 first-edition preface dated 23 April 1841, which the Litrix copy lacks (already noted in q1). 7) Later 20th-century reprints (with modern forewords) were not researched; they reproduce Mackay's text and are not content changes by the author. 8) Per Asaf's instruction, no sentence about the historical accuracy of Mackay's stories (tulips etc.) was proposed. 9) econlib.org is blocked for curl in this session; all facts were verified via WebFetch. ECU catalog pages returned 'Request Blocked' and were not used."
+}

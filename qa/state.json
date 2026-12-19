@@ -508,18 +508,18 @@
       "state": "pending"
     },
     "extraordinary-popular-delusions": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-05",
       "scores": {
-        "accuracy": 4,
-        "fidelity": 3,
+        "accuracy": 5,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 4,
         "language": 4,
         "audio": 5
       },
-      "weighted": 4.1
+      "weighted": 4.8
     },
     "family-wealth": {
       "state": "pending"
@@ -709,18 +709,18 @@
       "state": "pending"
     },
     "irrational-exuberance": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-05",
       "scores": {
         "accuracy": 5,
-        "fidelity": 3,
+        "fidelity": 4,
         "coverage": 5,
         "structure": 5,
         "language": 4,
         "audio": 4
       },
-      "weighted": 4.4
+      "weighted": 4.6
     },
     "israel-and-the-world-economy": {
       "state": "pending"
@@ -790,18 +790,18 @@
       "weighted": 4.8
     },
     "market-wizards-jack-schwager": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-05",
       "scores": {
         "accuracy": 5,
-        "fidelity": 4,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 5,
-        "language": 4,
-        "audio": 4
+        "language": 5,
+        "audio": 5
       },
-      "weighted": 4.6
+      "weighted": 5
     },
     "mastering-the-market-cycle": {
       "state": "pending"
@@ -963,18 +963,18 @@
       "state": "pending"
     },
     "principles-life-and-work": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-05",
       "scores": {
         "accuracy": 5,
-        "fidelity": 3,
+        "fidelity": 5,
         "coverage": 4,
         "structure": 5,
         "language": 4,
         "audio": 4
       },
-      "weighted": 4.2
+      "weighted": 4.6
     },
     "principles-of-corporate-finance": {
       "state": "approved-after-fixes",
@@ -1172,18 +1172,18 @@
       "state": "pending"
     },
     "the-big-short-michael-lewis": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-05",
       "scores": {
         "accuracy": 5,
-        "fidelity": 4,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 5,
         "language": 4,
         "audio": 5
       },
-      "weighted": 4.7
+      "weighted": 4.9
     },
     "the-bitcoin-standard": {
       "state": "pending"
@@ -1399,18 +1399,18 @@
       "state": "pending"
     },
     "the-little-book-of-common-sense-investing": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-05",
       "scores": {
         "accuracy": 5,
-        "fidelity": 4,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 5,
         "language": 4,
         "audio": 5
       },
-      "weighted": 4.7
+      "weighted": 4.9
     },
     "the-little-book-of-valuation": {
       "state": "pending"
@@ -1430,18 +1430,18 @@
       "weighted": 4.9
     },
     "the-little-book-that-still-beats-the-market": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-05",
       "scores": {
         "accuracy": 5,
-        "fidelity": 4,
-        "coverage": 4,
+        "fidelity": 5,
+        "coverage": 5,
         "structure": 5,
         "language": 4,
         "audio": 4
       },
-      "weighted": 4.4
+      "weighted": 4.8
     },
     "the-lords-of-easy-money": {
       "state": "pending"
@@ -1494,18 +1494,18 @@
       "state": "pending"
     },
     "the-new-market-wizards-jack-schwager": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-05",
       "scores": {
         "accuracy": 5,
-        "fidelity": 3,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 5,
         "language": 5,
-        "audio": 4
+        "audio": 5
       },
-      "weighted": 4.5
+      "weighted": 5
     },
     "the-new-tycoons": {
       "state": "pending"
@@ -1571,18 +1571,18 @@
       "state": "pending"
     },
     "the-snowball": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-05",
       "scores": {
-        "accuracy": 4,
-        "fidelity": 4,
-        "coverage": 4,
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
         "structure": 5,
         "language": 4,
         "audio": 4
       },
-      "weighted": 4.1
+      "weighted": 4.8
     },
     "the-success-equation-michael-mauboussin": {
       "state": "pending"
@@ -1600,18 +1600,18 @@
       "state": "pending"
     },
     "the-warren-buffett-way": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-19",
       "run": "batch-05",
       "scores": {
-        "accuracy": 4,
-        "fidelity": 4,
+        "accuracy": 5,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 5,
         "language": 5,
         "audio": 5
       },
-      "weighted": 4.5
+      "weighted": 5
     },
     "the-wizard-of-lies": {
       "state": "pending"
