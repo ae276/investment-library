@@ -1,0 +1,238 @@
+{
+  "book": "flash-boys-michael-lewis",
+  "reviewer": "audio",
+  "round": "rewrite-review",
+  "scores": {
+    "audio": 4
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "0 ממצאי lint בנוסח החדש (שלושת הממצאים ב-lint.json שבתיקייה העליונה שייכים לנוסח הישן ונסגרו בכתיבה מחדש). 9 ממצאים נוספים: 2 major, 6 minor, 1 style. הבולט: 'צבועים' (צבועים כחיות מול צבועים) ו-'תור' אחרי תחילית. יחידות הזמן הזעירות, המספרים, ראשי התיבות (איי אי אקס, איי אם די, יו בי אס, האף בי איי) וסימון הציטוטים תקינים. השער עובר: ה-major הם מכלל 11.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "paragraph": 39,
+        "quote": "ודימה אותן לצבועים ולנשרים בסוואנה"
+      },
+      "problem": "'צבועים' (hyenas) נכתב כמו 'צְבוּעִים' (hypocrites או צבועים בצבע). מנוע TTS עלול לקרוא 'tzvu'im', והדימוי לחיות הטרף הופך לגנאי.",
+      "confidence": 0.9,
+      "proposal": {
+        "old": "ודימה אותן לצבועים ולנשרים בסוואנה",
+        "new": "ודימה אותן לִצְבוֹעִים ולנשרים בסוואנה"
+      },
+      "evidence": [
+        {
+          "url": "book-copy",
+          "line": 696,
+          "quote": "On the savannah, are the hyenas and the vultures the bad guys?"
+        }
+      ]
+    },
+    {
+      "id": "audio-02",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "paragraph": 33,
+        "quote": "רישיון להשתמש בתור.",
+        "paragraphs": [
+          33,
+          26,
+          29,
+          29,
+          19
+        ]
+      },
+      "problem": "שם התוכנה 'תור' נשמע ונקרא כמו תוֹר. אחרי תחילית ב/מ המשמעות משתנה: 'להשתמש בתור' עלול להיקרא 'ba-tor' (בתוֹר), ו'מתור' נשמע 'מן התוֹר'. להוסיף 'התוכנה' לפני השם במקומות שבהם ההקשר לא מכריע.",
+      "confidence": 0.8,
+      "proposals": [
+        {
+          "old": "רישיון להשתמש בתור.",
+          "new": "רישיון להשתמש בתוכנת תור."
+        },
+        {
+          "old": "והבין מתור שמישהו מקדים",
+          "new": "והבין בעזרת תוכנת תור שמישהו מקדים"
+        },
+        {
+          "old": "נתקלה תור בתקרה",
+          "new": "נתקלה התוכנה תור בתקרה"
+        },
+        {
+          "old": "הציג את תור לרשות",
+          "new": "הציג את התוכנה תור לרשות"
+        },
+        {
+          "old": "הוא הסביר מדוע תור מצליחה",
+          "new": "הוא הסביר מדוע התוכנה תור מצליחה"
+        }
+      ]
+    },
+    {
+      "id": "audio-03",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 16,
+        "quote": "עובדים על אנשים, כי הם לא מסוגלים"
+      },
+      "problem": "'עובדים על אנשים' הוא סלנג ל'מרמים'. בהקראה, בלי הטון, זה נשמע כמו 'workers' או 'עובדים על אנשים' במובן של טיפול בהם.",
+      "confidence": 0.65,
+      "proposal": {
+        "old": "עובדים על אנשים, כי הם לא מסוגלים",
+        "new": "מרמים אנשים, כי הם לא מסוגלים"
+      }
+    },
+    {
+      "id": "audio-04",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 14,
+      "severity": "minor",
+      "location": {
+        "paragraph": 15,
+        "quote": "מצמוץ עין נמשך מאה."
+      },
+      "problem": "'מצמוץ עין נמשך מאה' משמיט את היחידה. המאזין צריך להשלים אותה מהמשפט הקודם, ו'מאה' לבדה יכולה להישמע כמאה שנים.",
+      "confidence": 0.75,
+      "proposal": {
+        "old": "מצמוץ עין נמשך מאה.",
+        "new": "מצמוץ עין נמשך מאה אלפיות השנייה."
+      },
+      "evidence": [
+        {
+          "url": "book-copy",
+          "line": 240,
+          "quote": "It took 100 milliseconds to blink your eyes"
+        }
+      ]
+    },
+    {
+      "id": "audio-05",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 41,
+        "quote": "הראשונה היא הקדמה אלקטרונית:"
+      },
+      "problem": "'הקדמה אלקטרונית' נשמע כמו מבוא אלקטרוני. כדאי להשתמש במונח המלא שכבר הוגדר, 'הקדמת הוראות'.",
+      "confidence": 0.75,
+      "proposal": {
+        "old": "הראשונה היא הקדמה אלקטרונית:",
+        "new": "הראשונה היא הקדמת הוראות אלקטרונית:"
+      }
+    },
+    {
+      "id": "audio-06",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "paragraph": 27,
+        "quote": "רג אן אם אס"
+      },
+      "problem": "'רג' (Reg) בלי ניקוד עלול להיקרא 'rag' או 'rog'.",
+      "confidence": 0.6,
+      "proposal": {
+        "old": "רג אן אם אס",
+        "new": "רֶג אן אם אס"
+      }
+    },
+    {
+      "id": "audio-07",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "paragraph": 12,
+        "quote": "על חברה בשם גטקו",
+        "paragraphs": [
+          12,
+          51,
+          25
+        ]
+      },
+      "problem": "שמות לועזיים שהכתיב לא מכריע את הגייתם: Getco עלול להיקרא 'גַטְקו'; Levine ('לווין') עלול להיקרא 'לַוְיָן' או 'לוויין'; Rowe ('רו') עלול להיקרא 'רוּ'. מספיק לנקד בהופעה הראשונה; מנוע שלא שומר הגייה יזדקק לכך בכל הופעה.",
+      "confidence": 0.55,
+      "proposals": [
+        {
+          "old": "על חברה בשם גטקו",
+          "new": "על חברה בשם גֶטְקוֹ"
+        },
+        {
+          "old": "רון מורגן ובריאן לווין",
+          "new": "רון מורגן ובריאן לֶוִוין"
+        },
+        {
+          "old": "טי רו פרייס",
+          "new": "טי רוֹ פרייס"
+        }
+      ]
+    },
+    {
+      "id": "audio-08",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 56,
+        "quote": "היו כנים, ומוסיף",
+        "paragraphs": [
+          56,
+          49
+        ]
+      },
+      "problem": "'כנים' ו'מוכר' נכתבים כמו 'כִּנִּים' ו'מוּכָּר'. ההקשר מכריע לאדם, פחות למנוע.",
+      "confidence": 0.45,
+      "proposals": [
+        {
+          "old": "היו כנים, ומוסיף",
+          "new": "היו כֵּנִים, ומוסיף"
+        },
+        {
+          "old": "כשמצאו מוכר גדול",
+          "new": "כשמצאו מוֹכֵר גדול"
+        }
+      ]
+    },
+    {
+      "id": "audio-09",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 14,
+      "severity": "style",
+      "location": {
+        "paragraph": 39,
+        "quote": "קיצור של בורסת המשקיעים."
+      },
+      "problem": "'איי אי אקס, קיצור של בורסת המשקיעים': ראשי התיבות לא תואמים את המילים העבריות, והמאזין לא יבין את הקשר.",
+      "confidence": 0.7,
+      "proposal": {
+        "old": "קיצור של בורסת המשקיעים.",
+        "new": "קיצור של השם האנגלי, שפירושו בורסת המשקיעים."
+      },
+      "evidence": [
+        {
+          "url": "book-copy",
+          "line": 698,
+          "quote": "They called it the Investors Exchange, which wound up being shortened to IEX."
+        }
+      ]
+    }
+  ]
+}

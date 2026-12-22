@@ -1,0 +1,233 @@
+{
+  "book": "flash-boys-michael-lewis",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית בהירה, טבעית ועקבית ברובה. השמות תואמים את סיכומי מייקל לואיס המאושרים, ואין סטייה מרשומה מאושרת במילון. נמצאו רק תיקונים נקודתיים: כמה משפטים שקשה להבין בהאזנה ראשונה, ומעט שגיאות התאמה וזמן.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "בתיאוריה, הלוך וחזור היה אמור להימשך" },
+      "problem": "לא ברור מה עושה הלוך וחזור. נושא המשפט חסר.",
+      "evidence": null,
+      "proposal": { "old": "בתיאוריה, הלוך וחזור היה אמור להימשך", "new": "בתיאוריה, מסע הלוך וחזור של האות היה אמור להימשך" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "מצמוץ עין נמשך מאה." },
+      "problem": "יחידת המידה הושמטה. בהאזנה המשפט נשמע קטוע.",
+      "evidence": { "url": "book-copy", "line": 240, "excerpt": "It took 100 milliseconds to blink your eyes" },
+      "proposal": { "old": "מצמוץ עין נמשך מאה.", "new": "מצמוץ עין נמשך מאה אלפיות." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "היא גילתה מאוחר מדי מה קרה להוראות שלה, וההצעות בשוק נעלמו לה." },
+      "problem": "משפט מגושם: לא ברור מהו 'מאוחר מדי', ו'ההצעות נעלמו לה' אינו טבעי.",
+      "evidence": { "url": "book-copy", "line": 286, "excerpt": "it took them too long to determine what happened to their orders" },
+      "proposal": { "old": "היא גילתה מאוחר מדי מה קרה להוראות שלה, וההצעות בשוק נעלמו לה.", "new": "לקח לה יותר מדי זמן לברר מה קרה להוראות שלה, ויותר ויותר ההצעות בשוק נעלמו כשניסתה לסחור בהן." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "הוא הרגיש כמו נהג המילוט" },
+      "problem": "ה' הידיעה מרמזת על נהג מסוים שלא הוזכר.",
+      "evidence": null,
+      "proposal": { "old": "הוא הרגיש כמו נהג המילוט", "new": "הוא הרגיש כמו נהג מילוט" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "המתווך חסך, והלקוח ירדוף אחרי המחיר." },
+      "problem": "ערבוב זמנים במשפט אחד (עבר ועתיד) בדוגמה שמתוארת בהווה ובעתיד.",
+      "evidence": null,
+      "proposal": { "old": "המתווך חסך, והלקוח ירדוף אחרי המחיר.", "new": "המתווך חוסך, והלקוח ירדוף אחרי המחיר." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 61, "quote": "נשיא של קרן בתשעה מיליארד דולר" },
+      "problem": "מילת יחס שגויה: 'קרן בתשעה מיליארד' נשמע כמו קרן שנמצאת בתוך הסכום.",
+      "evidence": null,
+      "proposal": { "old": "נשיא של קרן בתשעה מיליארד דולר", "new": "נשיא של קרן של תשעה מיליארד דולר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 63, "quote": "הרשות לניירות ערך האמריקאית" },
+      "problem": "סדר המילים בצירוף: התואר 'האמריקאית' מתייחס לרשות ובא אחרי 'ערך', ונשמע כאילו ניירות הערך אמריקאיים.",
+      "evidence": null,
+      "proposal": { "old": "הרשות לניירות ערך האמריקאית", "new": "הרשות האמריקאית לניירות ערך" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 81, "quote": "זה קרה לו רק אצל גולדמן זאקס, ביותר ממחצית הבדיקות" },
+      "problem": "בקריאה ראשונה נשמע כאילו יותר ממחצית כל הבדיקות היו אצל גולדמן. הכוונה: רק אצל גולדמן, ושם ביותר ממחצית הפעמים.",
+      "evidence": { "url": "book-copy", "line": 488, "excerpt": "In the Goldman dark pool, Sigma X, he got ripped off a bit more than half the time" },
+      "proposal": { "old": "זה קרה לו רק אצל גולדמן זאקס, ביותר ממחצית הבדיקות", "new": "זה קרה לו רק אצל גולדמן זאקס, ושם ביותר ממחצית הבדיקות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 83, "quote": "מה שהפתיע אותו היה התמימות" },
+      "problem": "התאמה במין: 'תמימות' נקבה.",
+      "evidence": null,
+      "proposal": { "old": "מה שהפתיע אותו היה התמימות", "new": "מה שהפתיע אותו הייתה התמימות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 95, "quote": "איי אי אקס, קיצור של בורסת המשקיעים" },
+      "problem": "השם הוא קיצור של השם האנגלי. מאזין בעברית לא יכול לגזור 'איי אי אקס' מ'בורסת המשקיעים'.",
+      "evidence": { "url": "book-copy", "line": 698, "excerpt": "They called it the Investors Exchange, which wound up being shortened to IEX." },
+      "proposal": { "old": "איי אי אקס, קיצור של בורסת המשקיעים", "new": "איי אי אקס, קיצור של שמה האנגלי, שפירושו בורסת המשקיעים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 103, "quote": "אלה דווקא הוראות של אנשים פרטיים שהיו היקרות ביותר" },
+      "problem": "תחביר מגושם, וה'דווקא' אינו צמוד למה שהוא מדגיש.",
+      "evidence": null,
+      "proposal": { "old": "אלה דווקא הוראות של אנשים פרטיים שהיו היקרות ביותר", "new": "דווקא ההוראות של אנשים פרטיים היו היקרות ביותר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 127, "quote": "מפני שהחוקים שבהם הואשם לא חלו על המקרה" },
+      "problem": "מילת יחס: מואשמים בעבירה, ולפי חוק.",
+      "evidence": null,
+      "proposal": { "old": "מפני שהחוקים שבהם הואשם", "new": "מפני שהחוקים שלפיהם הואשם" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 129, "quote": "עם חברות במועדון הרפתקאות לנשים" },
+      "problem": "'חברות' נקרא בהאזנה גם כ'פירמות' או 'ידידות', בייחוד בסיכום שמדבר הרבה על חברות.",
+      "evidence": null,
+      "proposal": { "old": "עם חברות במועדון הרפתקאות לנשים", "new": "עם נשים ממועדון הרפתקאות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 131, "quote": "במערכת שמטרתה הפכה למהירות" },
+      "problem": "ניסוח לא תקין: 'מטרתה הפכה למהירות'.",
+      "evidence": null,
+      "proposal": { "old": "במערכת שמטרתה הפכה למהירות", "new": "במערכת שהמהירות הפכה למטרתה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "מעטים שמעו אז על מסחר בתדירות גבוהה, כלומר" },
+      "problem": "בהמשך הסיכום משמש גם 'מסחר מהיר' לאותו דבר, בלי שנאמר שזה אותו מושג.",
+      "evidence": null,
+      "proposal": { "old": "מעטים שמעו אז על מסחר בתדירות גבוהה, כלומר", "new": "מעטים שמעו אז על מסחר בתדירות גבוהה, או מסחר מהיר, כלומר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 25, "quote": "כדי להעמיד שאלה אחת" },
+      "problem": "'להציב שאלה' טבעי יותר.",
+      "evidence": null,
+      "proposal": { "old": "כדי להעמיד שאלה אחת", "new": "כדי להציב שאלה אחת" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 31, "quote": "ועל הקו היה מקום למאתיים בלבד" },
+      "problem": "לא ברור אם זה חלק מהערכת היועץ. חיבור ב'ואילו' מבהיר שזה נתון נפרד.",
+      "evidence": null,
+      "proposal": { "old": "ועל הקו היה מקום למאתיים בלבד", "new": "ואילו על הקו היה מקום למאתיים בלבד" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 49, "quote": "עובדים על אנשים, כי הם לא מסוגלים" },
+      "problem": "'עובדים על' הוא משלב דיבורי, ונשמע בהאזנה גם כ'עובדים' (שכירים). אם משנים, לשמור על מובן ההונאה והפגיעה.",
+      "evidence": { "url": "book-copy", "line": 248, "excerpt": "People are getting screwed because they can't imagine a microsecond." },
+      "proposal": { "old": "עובדים על אנשים, כי הם לא מסוגלים", "new": "מרמים אנשים, כי הם לא מסוגלים" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 79, "quote": "החוק הדמיוני שלו מחייב להודיע לה על כל קנייה." },
+      "problem": "'שלו' אחרי 'חברה בשם הספסרים' מקשה לזהות בהאזנה את בעל החוק.",
+      "evidence": null,
+      "proposal": { "old": "החוק הדמיוני שלו מחייב להודיע לה על כל קנייה.", "new": "לפי חוק שהוא מדמיין, חייבים להודיע לה על כל קנייה." },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 99, "quote": "מכאן ניסחו שלוש צורות של ציד." },
+      "problem": "'לנסח צורות' אינו טבעי.",
+      "evidence": null,
+      "proposal": { "old": "מכאן ניסחו שלוש צורות של ציד.", "new": "מכאן הגדירו שלוש צורות של ציד." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 131, "quote": "לואיס עורך חשבון של עלות ותועלת." },
+      "problem": "'עורך חשבון' נשמע בהאזנה כמו תואר מקצועי.",
+      "evidence": null,
+      "proposal": { "old": "לואיס עורך חשבון של עלות ותועלת.", "new": "לואיס שוקל את העלות מול התועלת." },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Brad Katsuyama", "he": "בראד קטסויאמה", "variants": [] },
+    { "en": "Ronan Ryan", "he": "רונאן ריאן", "variants": [] },
+    { "en": "Rob Park", "he": "רוב פארק", "variants": [] },
+    { "en": "John Schwall", "he": "ג'ון שוואל", "variants": [] },
+    { "en": "Sergey Aleynikov", "he": "סרגיי אלייניקוב", "variants": [] },
+    { "en": "IEX", "he": "איי אי אקס", "variants": [] },
+    { "en": "BATS", "he": "באטס", "variants": [] },
+    { "en": "Thor", "he": "תור", "variants": [] },
+    { "en": "Spread Networks", "he": "ספרד נטוורקס", "variants": [] },
+    { "en": "Dan Spivey", "he": "דן ספייבי", "variants": [] },
+    { "en": "Zoran Perkov", "he": "זוראן פרקוב", "variants": [] },
+    { "en": "Don Bollerman", "he": "דון בולרמן", "variants": [] },
+    { "en": "Goldman Sachs", "he": "גולדמן זאקס", "variants": [] }
+  ]
+}

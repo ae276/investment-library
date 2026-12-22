@@ -1,0 +1,48 @@
+{
+  "book": "flash-boys-michael-lewis",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "העותק נקרא כולו, וכל 59 הפסקאות נבדקו מולו: מספרים, שעות, תאריכים, שמות, תפקידים, סדר האירועים ושמונת הציטוטים. נבדקו כ-280 טענות (הערכה, לא ספירה מכנית). 3 מהן אינן מדויקות, כולן minor, וכל השאר אומתו. אין טענה שלא ניתן לאמת, ולא נשארו טענות לא בדוקות. גם פרטי המהדורה וה-ISBN בפרק המקורות תואמים לעמוד הזכויות. לא נעשה חיפוש ברשת, כי אין בגוף הסיכום מידע מחוץ לספר.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "המחיר נקבע, לדברי מי שמכר אותו, בניחוש: עשרה מיליון ושש מאות אלף דולר מראש, לחמש שנים." },
+      "problem": "המחיר שנקבע בניחוש היה 300,000 דולר לחודש. 10.6 מיליון הוא מחיר ההנחה למאתיים הראשונים ששילמו מראש וחתמו לחמש שנים. הסיכום מציג את מחיר ההנחה כאילו הוא עצמו היה הניחוש.",
+      "evidence": { "url": "book-copy", "location": "פרק 1, שורה 92", "excerpt": "The number they came up with was $300,000 a month, roughly ten times the price of the existing telecom lines." },
+      "proposal": {
+        "old": "בניחוש: עשרה מיליון ושש מאות אלף דולר מראש, לחמש שנים.",
+        "new": "בניחוש: שלוש מאות אלף דולר לחודש. מי ששילם מראש לחמש שנים קיבל הנחה, ושילם עשרה מיליון ושש מאות אלף דולר."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "סוחר אחד שילם כדי להזיז את המחשב שלו בתוך החדר" },
+      "problem": "לפי הספר הסוחר היה מוכן לשלם כדי להזיז את המחשב. לא כתוב שם ששילם או שהמחשב הוזז.",
+      "evidence": { "url": "book-copy", "location": "פרק 3, שורה 292", "excerpt": "He was willing to pay to move his computer that sent orders into the stock market as close as possible to the pipe" },
+      "proposal": {
+        "old": "סוחר אחד שילם כדי להזיז",
+        "new": "סוחר אחד היה מוכן לשלם כדי להזיז"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "מכונית בתנועה היא מורכבת" },
+      "problem": "זה ציטוט של פרקוב, ובמקור מדובר במכונית בתוך תנועת כלי הרכב בכביש. בעברית \"מכונית בתנועה\" נשמעת כמו מכונית נוסעת, וכך הולכת לאיבוד הנקודה שלו: המורכבות באה מן האינטראקציה עם אחרים.",
+      "evidence": { "url": "book-copy", "location": "פרק 7, שורה 934", "excerpt": "A car key is simple. A car is complicated. A car in traffic is complex." },
+      "proposal": {
+        "old": "מכונית בתנועה היא מורכבת",
+        "new": "מכונית בתוך התנועה בכביש היא מורכבת"
+      },
+      "confidence": 0.8
+    }
+  ]
+}
