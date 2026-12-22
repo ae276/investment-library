@@ -1,0 +1,57 @@
+{
+  "book": "liars-poker-michael-lewis",
+  "run": "batch-07",
+  "round": 1,
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "fail",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 5, "language": 4, "audio": 3 },
+  "weighted_average": 4.5,
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [
+    {
+      "id": "verify-01",
+      "severity": "major",
+      "dimension": "audio",
+      "caused_by": ["language-06"],
+      "location": "פסקה 27 (\"היה גם מזל\"), המשפט על הפרויקטים שעל סף כישלון",
+      "text": "משום שבמקרה של כישלון פרעה הממשלה את כל ההלוואה, לפי הערבות שנתנה",
+      "problem": "כלל 11. התיקון הכניס את המילה \"פרעה\" (שילמה), שבלי ניקוד צפויה להיקרא כשם המלך המצרי. המשפט שמסביר למה כדאי היה לקנות פרויקטים כושלים מאבד את משמעותו באוזן. בנוסח הקודם המילה לא הופיעה. הטענה עצמה נכונה לעותק (שורות 4112-4117).",
+      "action": "להחליף את המילה \"פרעה\" ב\"החזירה\": \"משום שבמקרה של כישלון החזירה הממשלה את כל ההלוואה, לפי הערבות שנתנה\". אין צורך בשינוי אחר."
+    }
+  ],
+  "checks": {
+    "changes_vs_decisions": "56 הכרעות: 40 accept, 13 modify, 3 reject. כל ההכרעות להחלה הוחלו, וכל ההבדלים בין before.md לקובץ הנוכחי מכוסים בהכרעה, כולל העדכון בפרק המקורות (later-editions, fidelity-07).",
+    "facts_vs_copy": [
+      { "finding": "facts-01", "evidence": { "url": "book-copy", "page": "9-10", "excerpt": "To some, they were crude, rude, and socially unacceptable." } },
+      { "finding": "facts-02", "evidence": { "url": "book-copy", "page": "שורות 1195-1197", "excerpt": "landing a good job was one part luck, one part \"presence,\" and one part" } },
+      { "finding": "facts-04", "evidence": { "url": "book-copy", "page": "68-69", "excerpt": "Matty arrived the next morning to find Michael Mortara" } },
+      { "finding": "facts-05, fidelity-02", "evidence": { "url": "book-copy", "page": "156", "excerpt": "I had just jammed bonds, albeit unknowingly, for the first time. I had lost my innocence." } },
+      { "finding": "facts-06, fidelity-01, coverage-01", "evidence": { "url": "book-copy", "page": "206", "excerpt": "Ranieri's objection served only to discredit Salomon's junk bond department and drive the thrifts into the arms of Drexel" } },
+      { "finding": "facts-07", "evidence": { "url": "book-copy", "page": "שורות 2595-2596", "excerpt": "So had thirty-five others. In the end, five were chosen." } },
+      { "finding": "fidelity-03", "evidence": { "url": "book-copy", "page": "132-133", "excerpt": "\"just put them [the bonds, the IOPOs] in his drawer. We didn't know he owned them.\"" } },
+      { "finding": "fidelity-04", "evidence": { "url": "book-copy", "page": "96", "excerpt": "The executive committee said I couldn't trade whole loans. So I just went out and did it anyway." } },
+      { "finding": "language-01", "evidence": { "url": "book-copy", "page": "שורות 8097-8098", "excerpt": "Milken, and others on Wall Street, saw that this simply was not true." } },
+      { "finding": "language-22", "evidence": { "url": "book-copy", "page": "הערת שוליים, שורות 9041-9044", "excerpt": "the firm incurred a $79 million pre-tax loss" } }
+    ],
+    "later_edition_paragraph": "שני המקורות נפתחו ב-WebFetch, והפסקה אינה אומרת יותר מהם. דף ההוצאה: \"now in a twenty-fifth-anniversary edition with a new afterword by the author\", נורטון, אוקטובר 2014. סלון: המראיין מקריא את השורה מאחרית הדבר, ובה ניגוד בין טיפוס רועש וגלוי לטיפוס שקט שמסתיר. לואיס אומר שהמגמות שהתחילו בסלומון \"swept over Wall Street\" ומונה בדיוק את שלוש הדוגמאות שבפסקה. הדברים מיוחסים לריאיון ולא לאחרית הדבר, ונאמר שאחרית הדבר לא נקראה.",
+    "real_people": "נבדקו מול העותק הטענות על רניירי, רובין, גוטפרוינד, מריוותר ומילקן. כולן מיוחסות ללואיס או למי שהוא מצטט, ואינן חזקות מן הספר. ברובין מובאות שתי הגרסאות. נקמת מילקן מוצגת כאחת משתי אפשרויות. ההשערה שגוטפרוינד הדליף מוצגת כהשערה חלשה של עמית.",
+    "meaning_preserved": "תיקוני הלשון וההקראה לא שינו טענה. 8 ציטוטים מסומנים, הארוך ביותר 24 מילים.",
+    "front_matter": "לא השתנה.",
+    "lint": "[] כמו ב-lint.json. 60 פסקאות, הארוכה ביותר 140 מילים.",
+    "open_questions": "q1 (blurb) ו-q2 (כתיב ב-note) פתוחות אצל אסף."
+  },
+  "score_basis": {
+    "accuracy": "כל שבעת הממצאים תוקנו ואומתו מול העותק.",
+    "fidelity": "כל הממצאים תוקנו. יורד בגלל q1: ה-blurb מבטיח הבחנה מול ביקורת והיסטוריה מאוחרת, תוכן שכבר אינו בגוף. minor פתוח.",
+    "coverage": "coverage-01 תוקן, ואין ממצא פתוח.",
+    "structure": "structure-01 תוקן. structure-02 נדחה, והוא style.",
+    "language": "כל הממצאים תוקנו. יורד בגלל q2: \"סלומון בראדרס\" ב-note מול \"סלומון ברדרס\" בגוף. minor פתוח.",
+    "audio": "ממצאי ה-major הקודמים תוקנו, אבל verify-01 הוא major חדש. נדחו audio-15 (פיברו) ו-audio-16 (ווט), שניהם minor. אחרי תיקון verify-01 הציון יהיה 4."
+  },
+  "notes": [
+    "לא חוסם: בפסקה 35 (רובין), המילה \"שם\" ב\"פשוט שם את הניירות במגירה\" יכולה להיקרא כתואר הפועל. ההקשר מכריע, ולכן זה אינו ממצא. כדאי להקשיב למשפט בהקלטה.",
+    "לפני ההקלטה כדאי לבדוק את ההגייה של פיברו ושל ווט, כפי שהעורך ציין."
+  ],
+  "summary": "כל ההכרעות הוחלו, אין שינוי בלי הכרעה, והשינויים העובדתיים ופסקת מהדורת 2014 אומתו. נמצאה בעיה חדשה אחת: המילה \"פרעה\" בפסקה 27, שנוספה בתיקון language-06, צפויה להיקרא כשם המלך המצרי. נדרש תיקון של מילה אחת."
+}
