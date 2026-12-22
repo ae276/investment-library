@@ -1,0 +1,49 @@
+{
+  "book": "dual-momentum-investing",
+  "run": "batch-07",
+  "round": 1,
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "weighted_average": 4.3,
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "43 ממצאים ב-37 הכרעות: 22 accept, 13 modify, 2 reject. הרצה חוזרת של ההכרעות על before.md נותנת בגוף הסיכום בדיוק את הקובץ הנוכחי. ההבדלים שנותרו הם רק בפרק המקורות (facts-02, facts-05), ונבדקו ידנית מול ההכרעות. אין שינוי בלי הכרעה ואין הכרעה שלא הוחלה.",
+    "facts_vs_sources": [
+      { "finding": "facts-05", "evidence": { "url": "https://worthylab.org/wp-content/uploads/2020/12/grove-et-al_2000.pdf", "excerpt": "In seven of the eight studies, the clinicians received more data than the mechanical prediction." }, "note": "המאמר נפתח בסבב הזה, והתיקון נכון. בעותק (שורה 1623) כתוב all of these. 'ברוב המחקרים האלה' נכון לפי המאמר ואינו סותר את הספר, והפער מוסבר בפרק המקורות." },
+      { "finding": "facts-01, facts-02, fidelity-05", "evidence": { "url": "https://www.mheducation.com/highered/mhp/product/dual-momentum-investing-innovative-strategy-higher-returns-lower-risk.html", "excerpt": "© 2015 Published October 10, 2014" }, "note": "בדף O'Reilly כתוב November 2014. 'בסוף 2014' מתיישב עם שניהם." },
+      { "finding": "facts-03, language-01", "evidence": { "url": "book-copy", "location": "שורה 1789; טבלה B.4, t0158-01.jpg" }, "note": "13.45 מול 50.65 במדד המניות: קיטון של כ-73 אחוזים. מול התיק הרגיל (29.32) הקיטון הוא כ-54 אחוזים, ולכן ההבהרה 'מזו של המדד' נכונה." },
+      { "finding": "facts-04", "evidence": { "url": "book-copy", "location": "טבלה 9.1, t0123-01.jpg" }, "note": "ירידה מרבית 23.26 בממוצע הנע מול 29.58 במומנטום המוחלט." },
+      { "finding": "facts-06", "evidence": { "url": "book-copy", "location": "שורה 885", "excerpt": "over 80% of large-blend mutual funds underperformed their benchmarks" } },
+      { "finding": "coverage-01, language-10", "evidence": { "url": "book-copy", "location": "שורות 1273, 1347; טבלאות 8.5 (t0105-01.jpg) ו-8.9 (t0111-01.jpg)" }, "note": "בתקופות של 3, 6, 9 ו-12 חודשים שארפ 0.65 עד 0.87 מול 0.22, וירידה מרבית 18.98 עד 23.51 מול 60.21. האלפא 5.30, 5.94 ו-5.80, עם t בין 2.67 ל-3.25." },
+      { "finding": "language-02, language-03", "evidence": { "url": "book-copy", "location": "טבלה 8.3, t0099-01.jpg" }, "note": "מומנטום יחסי 14.41 מול 8.85. ירידה מרבית במומנטום מוחלט 23.76 מול 60.21: קיטון של כ-60.5 אחוזים." },
+      { "finding": "language-17", "evidence": { "url": "book-copy", "location": "טבלה 9.4, t0130-01.jpg" }, "note": "שארפ 0.98 מול 0.49. ירידה מרבית 16.83 מול 32.54." },
+      { "finding": "language-11", "evidence": { "url": "book-copy", "location": "שורה 1483; טבלה 9.2, t0125-01.jpg", "excerpt": "would have put it at a disadvantage to the Russell 1000 index on a risk-adjusted basis" } },
+      { "finding": "fidelity-01", "evidence": { "url": "book-copy", "location": "שורות 715, 1373, 1895", "excerpt": "Risk in leveraged portfolios has many facets, such as kurtosis (fat tails), illiquidity" } },
+      { "finding": "fidelity-02", "evidence": { "url": "book-copy", "location": "שורה 1247", "excerpt": "transaction costs for index switching would have been negligible" } },
+      { "finding": "fidelity-03", "evidence": { "url": "book-copy", "location": "שורות 503, 507", "excerpt": "these financial crises were due in large part to institutions using derivative models without exercising proper judgment" } },
+      { "finding": "fidelity-04", "evidence": { "url": "book-copy", "location": "שורות 421, 423", "excerpt": "They therefore miss the potential risk-reducing benefits of cross-asset diversification." } },
+      { "finding": "fidelity-08", "evidence": { "url": "book-copy", "location": "שורה 1523", "excerpt": "two proprietary models I developed that utilize dual momentum" } },
+      { "finding": "language-07", "evidence": { "url": "book-copy", "location": "שורה 281" } },
+      { "finding": "language-09", "evidence": { "url": "book-copy", "location": "שורה 1199" } }
+    ],
+    "meaning_preserved": "תיקוני הלשון וההקראה לא שינו טענה.",
+    "front_matter": "לא השתנה.",
+    "lint": "[] כמו ב-lint.json.",
+    "open_questions": "q1 (blurb), q2 (subtitle ושנה), q3 (כתיב השם הפרטי) ו-q4 (מילון) פתוחות אצל אסף."
+  },
+  "score_basis": {
+    "accuracy": "כל ממצאי העובדות תוקנו. יורד בגלל q2 (שנה והערת מהדורה), minor פתוח.",
+    "fidelity": "כל הממצאים תוקנו. יורד בגלל q1: ה-blurb אומר שהספר לא נקרא במלואו, בניגוד לגוף.",
+    "coverage": "coverage-01 תוקן, ואין ממצא פתוח.",
+    "structure": "יורד בגלל structure-01 (minor), שנדחה.",
+    "language": "כל הממצאים תוקנו. יורד בגלל q3 (גרי מול גארי) ובגלל שגיאות הכתיב ב-blurb (q1).",
+    "audio": "כל הממצאים תוקנו, ו-lint נקי."
+  },
+  "notes": [
+    "לא חוסם: בקובץ decisions.json של הכתיבה מחדש, שאלה q2 והאפשרות הראשונה בה עדיין אומרות 'נובמבר 2014'. לפני שהשאלה מוצגת לאסף יש לעדכן ל'סוף 2014', כפי שהעורך הציע ב-updates_to_existing_questions."
+  ],
+  "summary": "כל ההכרעות הוחלו, ואין שינוי בלי הכרעה. נתוני הביצועים ששונו תואמים לתמונות הטבלאות, ותיקון הפרט על סקירת גרוב נכון לפי המאמר המקורי. ה-front matter לא השתנה, lint נקי ולא נמצאה בעיה חדשה. q1 עד q4 פתוחות אצל אסף."
+}

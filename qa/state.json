@@ -192,7 +192,18 @@
       "state": "pending"
     },
     "algorithmic-trading": {
-      "state": "pending"
+      "state": "needs-decision",
+      "date": "2026-12-22",
+      "run": "batch-07",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.8
     },
     "all-about-asset-allocation": {
       "state": "pending"
@@ -477,7 +488,18 @@
       "state": "pending"
     },
     "dual-momentum-investing": {
-      "state": "pending"
+      "state": "needs-decision",
+      "date": "2026-12-22",
+      "run": "batch-07",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.3
     },
     "early-retirement-extreme": {
       "state": "pending"
@@ -571,7 +593,18 @@
       "state": "pending"
     },
     "flash-boys-michael-lewis": {
-      "state": "pending"
+      "state": "needs-decision",
+      "date": "2026-12-22",
+      "run": "batch-07",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.8
     },
     "flash-crash-liam-vaughan": {
       "state": "pending"
@@ -1766,7 +1799,18 @@
       "state": "pending"
     },
     "trend-following-michael-covel": {
-      "state": "pending"
+      "state": "needs-decision",
+      "date": "2026-12-22",
+      "run": "batch-07",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.5
     },
     "trillions": {
       "state": "pending"

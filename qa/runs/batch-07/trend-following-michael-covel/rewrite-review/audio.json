@@ -1,0 +1,230 @@
+{
+  "book": "trend-following-michael-covel",
+  "reviewer": "audio",
+  "round": "rewrite",
+  "scores": {
+    "audio": 4
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "ממצא lint אחד (לפי ריצה חוזרת של qa-lint), ושגוי: פטריק ולטון אינו סם וולטון. נוספו 11 ממצאים: 1 major ו-10 minor. הבולט: 'כשהשוק נע לטובתו, הוסיף' לא נשמע כהגדלת פוזיציה. מספרים ואחוזים כתובים במילים (חוץ מיחידה חסרה אצל פרקר), ואין סימנים, סוגריים או לטינית מעבר לשם הספר.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 9,
+      "severity": "minor",
+      "location": {
+        "paragraph": 6,
+        "quote": "פטריק ולטון"
+      },
+      "problem": "ממצא lint-01 שגוי: מדובר בפטריק ולטון (Welton) ולא בסם וולטון שבמילון. אין להחיל את התיקון כניסוחו.",
+      "confidence": 1,
+      "lint_ref": "lint-01",
+      "lint_false_positive": true
+    },
+    {
+      "id": "audio-02",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "paragraph": 16,
+        "quote": "כשהשוק נע לטובתו, הוסיף."
+      },
+      "problem": "'הוסיף' נשמע כ'הוסיף ואמר', והמשפט נשמע קטוע. בספר הכוונה שהוא הגדיל את הפוזיציה בעוד שליש, ובקריאה בקול המשמעות אובדת.",
+      "confidence": 0.95,
+      "proposal": {
+        "old": "כשהשוק נע לטובתו, הוסיף.",
+        "new": "כשהשוק נע לטובתו, הגדיל את הפוזיציה בעוד שליש."
+      },
+      "evidence": [
+        {
+          "url": "book-copy",
+          "line": 3790,
+          "quote": "when the market swung his way, he’d add another third"
+        }
+      ]
+    },
+    {
+      "id": "audio-03",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 1,
+      "severity": "minor",
+      "location": {
+        "paragraph": 18,
+        "quote": "נע בדרך כלל בין שנים עשר לארבעה עשר"
+      },
+      "problem": "חסרה יחידה. אחרי 'שישים ושניים אחוז' המשפט נגמר בלי לומר מה נע בין שנים עשר לארבעה עשר, והמאזין לא יודע שמדובר בתשואה באחוזים.",
+      "confidence": 0.95,
+      "proposal": {
+        "old": "בין שנים עשר לארבעה עשר.",
+        "new": "בין שנים עשר לארבעה עשר אחוז."
+      },
+      "evidence": [
+        {
+          "url": "book-copy",
+          "line": 4337,
+          "quote": "12–14 percent return range today"
+        }
+      ]
+    },
+    {
+      "id": "audio-04",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 28,
+        "quote": "אלף דולר מתחילת ספטמבר נעשו עד עשרים וארבעה באוקטובר"
+      },
+      "problem": "'נעשו עד עשרים וארבעה' נשמע בתחילה כסכום ('עד עשרים וארבעה'), והמספר הבא מתנגש בתאריך. קשה לפענוח באוזן.",
+      "confidence": 0.85,
+      "proposal": {
+        "old": "אצל אברהם, אלף דולר מתחילת ספטמבר נעשו עד עשרים וארבעה באוקטובר לאלף מאה שלושים ושבעה בערך.",
+        "new": "אצל אברהם, אלף דולר שהושקעו בתחילת ספטמבר היו שווים בעשרים וארבעה באוקטובר אלף מאה שלושים ושבעה דולר בערך."
+      }
+    },
+    {
+      "id": "audio-05",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 13,
+        "quote": "למד לגדר מחירי יבולים"
+      },
+      "problem": "'לגדר' בלי ניקוד עלול להיקרא 'לַגָּדֵר'.",
+      "confidence": 0.7,
+      "proposal": {
+        "old": "למד לגדר מחירי",
+        "new": "למד לְגַדֵּר מחירי"
+      }
+    },
+    {
+      "id": "audio-06",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 47,
+        "quote": "מפסידנים ממצעים הפסדים"
+      },
+      "problem": "'ממצעים' היא מילה נדירה בצורה הזאת, ומנוע עלול לקרוא אותה מלשון 'מצע'. זהו לב הציטוט.",
+      "confidence": 0.6,
+      "proposal": {
+        "old": "ממצעים הפסדים",
+        "new": "מְמַצְּעִים הפסדים"
+      }
+    },
+    {
+      "id": "audio-07",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 18,
+        "quote": "ממפטמות בקר"
+      },
+      "problem": "'בקר' עלול להיקרא 'בֹּקֶר'.",
+      "confidence": 0.45,
+      "proposal": {
+        "old": "ממפטמות בקר",
+        "new": "ממפטמות בָּקָר"
+      }
+    },
+    {
+      "id": "audio-08",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 59,
+        "quote": "הסבו הפסד לאורך חייהן"
+      },
+      "problem": "'הסבו' עלול להיקרא 'הִסֵּבּוּ' (ישבו מסביב, שינו כיוון) ולא 'הֵסֵבּוּ'.",
+      "confidence": 0.6,
+      "proposal": {
+        "old": "הסבו הפסד לאורך חייהן",
+        "new": "גרמו להפסד לאורך חייהן"
+      }
+    },
+    {
+      "id": "audio-09",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 1,
+        "quote": "בהוצאת אף טי פרס"
+      },
+      "problem": "'פרס' ייקרא כמעט בוודאות 'פְּרָס' (prize) ולא Press.",
+      "confidence": 0.85,
+      "proposal": {
+        "old": "אף טי פרס",
+        "new": "אף טי פְּרֶס"
+      }
+    },
+    {
+      "id": "audio-10",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "paragraph": 6,
+        "quote": "פטריק ולטון"
+      },
+      "problem": "שם לועזי: 'ולטון' עלול להיקרא 'וַלטון'. השם הוא Welton.",
+      "confidence": 0.75,
+      "proposal": {
+        "old": "פטריק ולטון",
+        "new": "פטריק וֶולטון"
+      }
+    },
+    {
+      "id": "audio-11",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "paragraph": 54,
+        "quote": "שליאו מלמד"
+      },
+      "problem": "שם לועזי: 'מלמד' ייקרא 'מְלַמֵּד' ולא Melamed.",
+      "confidence": 0.8,
+      "proposal": {
+        "old": "שליאו מלמד",
+        "new": "שליאו מֶלָמֶד"
+      }
+    },
+    {
+      "id": "audio-12",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "paragraph": 56,
+        "quote": "בחברת ההשקעות לג מייסון"
+      },
+      "problem": "'לג' עלול להיקרא 'לַג'. השם הוא Legg.",
+      "confidence": 0.6,
+      "proposal": {
+        "old": "ההשקעות לג מייסון",
+        "new": "ההשקעות לֶג מייסון"
+      }
+    }
+  ]
+}

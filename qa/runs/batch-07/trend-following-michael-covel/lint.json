@@ -1,0 +1,19 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 6,
+    "severity": "minor",
+    "location": {
+      "paragraph": 14,
+      "quote": "מנג׳מנט"
+    },
+    "problem": "גרש עברי ׳ במקום אפוסטרוף '",
+    "proposal": {
+      "old": "׳",
+      "new": "'"
+    },
+    "confidence": 1
+  }
+]
