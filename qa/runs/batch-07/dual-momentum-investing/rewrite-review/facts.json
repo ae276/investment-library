@@ -1,0 +1,109 @@
+{
+  "book": "dual-momentum-investing",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-215 טענות (ספירה משוערת) מול העותק המלא, וכל נתוני הביצועים גם מול תמונות הטבלאות 8.1 עד 8.8, 8.10, 9.1 עד 9.5, B.2, B.4, B.5 ו-B.6 (מ-B.6 נבדק החלק של כל התקופה). כ-210 אומתו, 5 קיבלו ממצא, ואין טענה שלא ניתן היה לאמת. שני ממצאי major: מועד היציאה לאור, שבו מקורות אמינים סותרים זה את זה, וירידה מרבית של תיק שישים ארבעים, שנשמעת כאילו נמדדה מול אותו תיק ולא מול מדד המניות. כל שאר נתוני התשואה, התנודתיות, שארפ והירידה המרבית תואמים לטבלאות. ממצא facts-02 הוא תיקון נלווה בפרק המקורות. ה-front matter לא נבדק מחדש (q1 עד q3 ב-decisions.json).",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 1, "quote": "בנובמבר אלפיים וארבע עשרה" },
+      "problem": "שני מקורות אמינים סותרים זה את זה לגבי חודש היציאה לאור. דף הספר באתר ההוצאה, McGraw Hill, נותן 10 באוקטובר 2014. דף הספר באתר O'Reilly, שעליו הסיכום נשען, נותן November 2014. ראיות נוספות: ב-Barnes and Noble רשום 11/21/2014 למהדורה הדיגיטלית, וביקורת באתר Alpha Architect מ-18 באוקטובר 2014 כבר כותבת שהספר יצא. איני מכריע. ההצעה נכונה לפי שני המקורות. הממצא נוגע גם לשאלה q2 ב-decisions.json: האפשרות המומלצת שם כוללת 'נובמבר 2014'.",
+      "evidence": {
+        "url": "https://www.mheducation.com/highered/mhp/product/dual-momentum-investing-innovative-strategy-higher-returns-lower-risk.html",
+        "excerpt": "Published October 10, 2014",
+        "conflicting_url": "https://www.oreilly.com/library/view/dual-momentum-investing/9780071849449/contents.html",
+        "conflicting_excerpt": "November 2014"
+      },
+      "proposal": { "old": "בנובמבר אלפיים וארבע עשרה", "new": "בסתיו אלפיים וארבע עשרה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "הוא מועד היציאה לאור, נובמבר 2014, לפי דף הספר באתר O'Reilly." },
+      "problem": "תיקון נלווה ל-facts-01, בפרק המקורות (לא מוקרא): מופיע שם רק המועד של O'Reilly, בלי המועד שבאתר ההוצאה. אם התיקון מתקבל, יש להוסיף לרשימת המקורות גם את הקישור לדף הספר באתר McGraw Hill.",
+      "evidence": {
+        "url": "https://www.mheducation.com/highered/mhp/product/dual-momentum-investing-innovative-strategy-higher-returns-lower-risk.html",
+        "excerpt": "Published October 10, 2014"
+      },
+      "proposal": {
+        "old": "הוא מועד היציאה לאור, נובמבר 2014, לפי דף הספר באתר O'Reilly.",
+        "new": "הוא מועד היציאה לאור: 10 באוקטובר 2014 לפי דף הספר באתר McGraw Hill, ונובמבר 2014 לפי דף הספר באתר O'Reilly."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 53, "quote": "והירידה המרבית קטנה ביותר משבעים אחוזים" },
+      "problem": "המשפט פותח ב'עם מומנטום מוחלט, אותו תיק', ולכן המאזין עלול להבין שהירידה המרבית קטנה ביותר משבעים אחוזים לעומת אותו תיק בלי מומנטום. לפי טבלה B.4 זה נכון רק מול מדד המניות: 13.45 לעומת 50.65, קיטון של כ-73 אחוזים. מול תיק שישים ארבעים רגיל, 13.45 לעומת 29.32, הקיטון הוא כ-54 אחוזים בלבד. גם המשפט בספר (שורה 1789) אינו מפרש את בסיס ההשוואה, והטבלה מכריעה.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "Appendix B, line 1789; Table B.4 (image t0158-01.jpg), Max. Drawdown: 60/40 w/abs mom -13.45, 60/40 no mom -29.32, MSCI US no mom -50.65",
+        "excerpt": "retains the same return as the normal MSCI US Index, but with only half the volatility. The maximum drawdown drops by more than 70%."
+      },
+      "proposal": {
+        "old": "והירידה המרבית קטנה ביותר משבעים אחוזים",
+        "new": "והירידה המרבית שלו הייתה קטנה ביותר משבעים אחוזים מזו של המדד"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "נתן תוצאות דומות מאוד. אבל הוא דרש" },
+      "problem": "הניסוח נאמן לטקסט של הספר, אבל טבלה 9.1 מראה שבירידה המרבית היה הבדל של יותר משש נקודות אחוז, לטובת הממוצע הנע: 23.26 לעומת 29.58 במומנטום המוחלט. התשואה (14.16 לעומת 14.38) ומדד שארפ (0.68 לעומת 0.69) אכן כמעט זהים. בלי הפרט הזה ההשוואה נשמעת חד-צדדית לטובת השיטה של המחבר.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "Chapter 9, line 1455; Table 9.1 (image t0123-01.jpg), columns: 12-month absolute momentum, 10-month moving average, 12-month moving average, S&P 500",
+        "excerpt": "Max drawdown –29.58 –23.26 –23.26 –50.95"
+      },
+      "proposal": {
+        "old": "נתן תוצאות דומות מאוד. אבל הוא דרש",
+        "new": "נתן תוצאות דומות מאוד, ואפילו ירידה מרבית קטנה יותר. אבל הוא דרש"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "ובכל השמונה היה להם מידע שלא היה למודל" },
+      "problem": "כך כתוב בספר (שורה 1623), אבל המאמר המקורי של גרוב ועמיתיו אומר שבשבעה מהשמונה, ולא בכולם, קיבלו המומחים יותר נתונים מהמודל. הסיכום מציג את הפרט כממצא של הסקירה עצמה, ולכן הטעות של הספר עוברת הלאה. ההצעה נכונה גם לפי הספר וגם לפי המאמר.",
+      "evidence": {
+        "url": "https://worthylab.org/wp-content/uploads/2020/12/grove-et-al_2000.pdf",
+        "excerpt": "In seven of the eight studies, the clinicians received more data than the mechanical prediction.",
+        "book_copy_line": 1623,
+        "book_copy_excerpt": "all of these had access to information not available to the quantitative models"
+      },
+      "proposal": {
+        "old": "ובכל השמונה היה להם מידע שלא היה למודל",
+        "new": "וברוב המחקרים האלה היה להם מידע שלא היה למודל"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "מקרנות המניות של חברות גדולות פיגרו" },
+      "problem": "הנתון של מורנינגסטאר בספר מתייחס לקטגוריה אחת, large-blend, כלומר קרנות של חברות גדולות בסגנון שמשלב ערך וצמיחה. הסיכום מרחיב אותו לכל קרנות המניות של חברות גדולות. המסקנה אינה משתנה.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "Chapter 5, line 885",
+        "excerpt": "over 80% of large-blend mutual funds underperformed their benchmarks over the past 3, 5, 10, and 15 years"
+      },
+      "proposal": {
+        "old": "מקרנות המניות של חברות גדולות פיגרו",
+        "new": "מקרנות המניות של חברות גדולות, בסגנון שמשלב ערך וצמיחה, פיגרו"
+      },
+      "confidence": 0.7
+    }
+  ]
+}

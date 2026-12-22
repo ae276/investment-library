@@ -1,0 +1,22 @@
+{
+  "slug": "dual-momentum-investing",
+  "copy_edition": "McGraw-Hill Education, first edition, copyright 2015 (released October 2014). Copy: dual-momentum-investing.epub, e-ISBN 9780071849456, print ISBN 9780071849449.",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "דף הספר באתר ההוצאה, McGraw Hill, מציג מהדורה ראשונה בלבד: זכויות יוצרים 2015, יצא לאור ב-10 באוקטובר 2014. אין בדף אזכור של מהדורה חדשה או מתוקנת.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/dual-momentum-investing-innovative-strategy-higher-returns-lower-risk.html",
+      "evidence": "\"1st Edition\"; \"© 2015 Published October 10, 2014\"; print ISBN 9780071849449, eBook ISBN 9780071849456 (the same ISBNs as in the copy); ten chapters and two appendices."
+    },
+    {
+      "fact_he": "באתר הרשמי של המחבר, בדף שפורסם באוקטובר 2018 ועודכן לאחרונה בפברואר 2024, הספר מתואר כספר שיצא ב-2014, בלי אזכור של מהדורה נוספת. באותו דף המחבר מאריך את בדיקת העבר של מודל GEM אחורה עד ינואר 1950, לעומת 1974 עד 2013 בספר. זה חומר מהאתר, לא מהדורה של הספר.",
+      "source_url": "https://www.optimalmomentum.com/extended-backtest-of-global-equities-momentum/",
+      "evidence": "\"results went from 1974 through 2013\" (the book); \"So GEM results will begin in January 1950\" (the page)."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "No later edition found; two targeted searches for a second, revised or updated edition returned only the 2015 McGraw-Hill edition. This is absence of evidence from a short search (10 web calls), not a statement by the publisher that none exists. Not verified: the Texas A&M catalog record (https://libcat.library.tamu.edu/Record/in00003491802, McGraw-Hill Education, 2015) says there is one other version but the fetched page does not name it; it may be the e-book, but this was not checked. The author's FAQ page (optimalmomentum.com/faq/) could not be fetched in this session. Translations were not checked. Optional for the editor, outside the later-edition scope: the author's extended GEM backtest from 1950 is his own, on his own site, and is not independent confirmation; the current summary explicitly keeps later site material separate from the book, so it is not proposed here."
+}

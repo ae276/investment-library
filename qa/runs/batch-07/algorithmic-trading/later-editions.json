@@ -1,0 +1,27 @@
+{
+  "slug": "algorithmic-trading",
+  "copy_edition": "Wiley, 2013, first edition, print ISBN 9781118460146 (copy algorithmic-trading.pdf, 225 pages, per qa/copies.json; copyright page: Copyright 2013 by Ernest P. Chan)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "דף הספר ב-O'Reilly, שמפיצה את הגרסה הדיגיטלית של Wiley, מציג מאי 2013, ISBN 9781118746912, שמונה פרקים ומסקנות, בלי ציון מהדורה ובלי אזכור של מהדורה חדשה יותר.",
+      "source_url": "https://oreilly.com/library/view/algorithmic-trading-winning/9781118746912",
+      "evidence": "Book page: publisher Wiley, May 2013; contents list chapters 1-8 and Conclusion; no edition statement and no newer edition of this title."
+    },
+    {
+      "fact_he": "רשומת הקטלוג של ספריית האוניברסיטה הטכנית של מינכן: Wiley, 2013, ללא הצהרת מהדורה. הספר האלקטרוני מבוסס על הגרסה המודפסת, ולכן הוא פורמט נוסף ולא מהדורה חדשה.",
+      "source_url": "https://search.ub.tum.de/vufind/Record/ZDB-30-ORH-047542071",
+      "evidence": "Record: John Wiley & Sons, [2013]; xv, 207 pages; no edition statement; note 'Print version record'; e-ISBNs 9781118746912, 9781118659557, 9781118676998; print 9781118460146."
+    },
+    {
+      "fact_he": "בעמוד על המחבר במהדורה השנייה של ספרו האחר, Quantitative Trading, הספר מוזכר בשמו בלבד, בלי ציון מהדורה או שנה.",
+      "source_url": "https://www.oreilly.com/library/view/quantitative-trading-2nd/9781119800064/b03.xhtml",
+      "evidence": "About the author page: lists Algorithmic Trading: Winning Strategies and Their Rationale among his Wiley books, with no edition or year."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "No later edition of this book was found within a short search (10 web calls). This is absence of evidence, not a confirmation from Wiley or the author: the wiley.com product page and epchan.com could not be opened (blocked by the session's URL allowlist). Possible confusion: the book that does have a second edition is Chan's Quantitative Trading (ISBN 9781119800064). A retailer page (Booktopia, not a source for the summary) lists that hardcover as 2021 and a 'Revised Edition' paperback dated 13 March 2026, ISBN 9781394378043, still labelled second edition. It is a different book and should not be blended in. For the editor: when this file was written, content/books/algorithmic-trading.md was still the old text, which says it is based on reviews and not on a full reading of the book; no rewrite from the copy was found there."
+}

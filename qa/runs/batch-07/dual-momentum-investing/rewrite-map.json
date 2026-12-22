@@ -1,0 +1,224 @@
+{
+  "book": "dual-momentum-investing",
+  "round": "rewrite",
+  "primary_source": {
+    "copy": "/home/claude/book-copies/dual-momentum-investing.txt",
+    "edition": "McGraw-Hill Education eBook; copyright page: Copyright 2015 by Gary Antonacci; no edition number stated in the copy",
+    "year": 2015,
+    "isbn": "eISBN 978-0-07-184945-6; print ISBN 978-0-07-184944-9",
+    "page_marking": "no page numbers in the text copy (converted ebook)",
+    "line_references": "line numbers below refer to the text copy (4,381 lines)",
+    "limitation": "all tables and figures appear in the text copy only as [Image], so their contents could not be read. Every number in the summary comes from the running text, never from a table."
+  },
+  "reading_scope": {
+    "read_in_full": [
+      "Praise, copyright page, contents (lines 1-115)",
+      "Foreword by Wesley R. Gray, acknowledgments, preface (lines 117-179)",
+      "Chapters 1-10 in full, including the closing 'All Aboard' piece (lines 181-1649)",
+      "Appendix A heading (the content is images only) and Appendix B text in full (lines 1651-1919)",
+      "Endnotes (lines 1921-2191), glossary (lines 2193-2429), recommended reading (lines 2867-2909), about the author (lines 4373-4381)"
+    ],
+    "not_read_or_skimmed": [
+      "Bibliography (lines 2431-2865): passed over as a reference list, not checked item by item",
+      "Index (lines 2911-4371): not read, except its last entries",
+      "Contents of all tables and figures: images, not available in the text copy (including Appendix A, the monthly results)"
+    ]
+  },
+  "paragraphs": [
+    {"n": 1, "topic": "Opening: book, publisher, dates, central claim, scope and disclaimer", "lines": "51-56, 165-173, 1123, 1239-1255"},
+    {"n": 2, "topic": "Preface: buy and hold, Berkshire drawdowns, diversification no longer enough, need for a dynamic approach, research-practice gap", "lines": "161-171"},
+    {"n": 3, "topic": "Foreword and biography: Gray's initial skepticism, army medic, India, comedy magician, artist, Harvard MBA, Chicago PhD offer, 2012 Wagner award", "lines": "117-141, 171, 237, 1113, 4375-4381"},
+    {"n": 4, "topic": "Ch1: Bob Topol's story about his wife Dee's portfolio", "lines": "191-207, 217"},
+    {"n": 5, "topic": "Ch1: why it worked, three lessons, leaving the brokerage business", "lines": "209-229"},
+    {"n": 6, "topic": "Ch1: efficient market hypothesis, Bachelier, Samuelson, Buffett's 1988 letter, Munger and Fortune, Bogle", "lines": "233-257, 277-283"},
+    {"n": 7, "topic": "Ch1: derivatives fund, commodity pools, vanishing risk premium, behavioral finance", "lines": "261-291"},
+    {"n": 8, "topic": "Ch2: definition of momentum, Ricardo, Livermore, Wyckoff, Cowles and Jones 1937", "lines": "307-329"},
+    {"n": 9, "topic": "Ch2: Chestnutt, Dreyfus, Darvas, O'Neil, Driehaus, Donchian, Seykota, Dennis", "lines": "331-361"},
+    {"n": 10, "topic": "Ch2: Levy 1967, academic resistance, Shiller 1981, De Bondt-Thaler, 1987 crash", "lines": "363-379"},
+    {"n": 11, "topic": "Ch2: Jegadeesh and Titman 1993 and 2001, breadth of evidence, 1801, Fama and French", "lines": "381-411, 289"},
+    {"n": 12, "topic": "Ch2: existing products (DWA, AQR, iShares), costs, relative momentum does not cut risk, absolute momentum quote", "lines": "413-425, 1141"},
+    {"n": 13, "topic": "Ch3: Markowitz mean-variance optimization and its practical problems", "lines": "435-447, 539"},
+    {"n": 14, "topic": "Ch3: CAPM, factor models, 82 factors, Harvey et al., use as a general guide", "lines": "449-475, 485"},
+    {"n": 15, "topic": "Ch3: distribution and independence assumptions, Mandelbrot, Black-Scholes, portfolio insurance, Brady Report, judgment", "lines": "477-525"},
+    {"n": 16, "topic": "Ch3: four useful contributions of modern finance", "lines": "527-535"},
+    {"n": 17, "topic": "Ch4: 'we do not exactly know', reasons to study it, risk-based explanations and counter-evidence, two schools", "lines": "549-577"},
+    {"n": 18, "topic": "Ch4: Kahneman and Tversky, anchoring, confirmation bias", "lines": "583-615"},
+    {"n": 19, "topic": "Ch4: herding, physiology, cortisol, overconfidence and self-attribution, Hong and Stein", "lines": "617-637"},
+    {"n": 20, "topic": "Ch4: disposition effect, Odean, vagueness, Thaler quote, persistence of biases", "lines": "639-657"},
+    {"n": 21, "topic": "Ch5: risk premium, stock and bond real returns 1900-2013, bond drawdowns and correlation", "lines": "669-687"},
+    {"n": 22, "topic": "Ch5: bond yields at the time of writing, Buffett's 2012 letter, bonds only when stocks are weak, risk parity", "lines": "677, 697-717"},
+    {"n": 23, "topic": "Ch5: diversification and correlations, international stocks, emerging markets", "lines": "719-743"},
+    {"n": 24, "topic": "Ch5: passive commodity futures, roll yield, managed futures, CTA study, simple trend rule", "lines": "745-825"},
+    {"n": 25, "topic": "Ch5: hedge funds, Lack's estimate, private equity and venture capital", "lines": "827-869"},
+    {"n": 26, "topic": "Ch5: active mutual funds, Morningstar, Fama and French, Dalbar, individual investors", "lines": "871-933"},
+    {"n": 27, "topic": "Ch5: wind metaphor and conclusion on asset choice", "lines": "935-939"},
+    {"n": 28, "topic": "Ch6: smart beta definition, unicorns quote, factor exposure, PRF vs IWS, low volatility", "lines": "949-991"},
+    {"n": 29, "topic": "Ch6: when smart beta might help, short data, Vanguard study, five criteria, cap-weighted preference", "lines": "1005-1027"},
+    {"n": 30, "topic": "Ch6: size premium and value premium, Israel and Moskowitz, 28-year window, caveat on sophisticated value", "lines": "1029-1055"},
+    {"n": 31, "topic": "Ch6: momentum premium stable, before transaction costs", "lines": "1057-1061"},
+    {"n": 32, "topic": "Ch7: investor behavior gap, CGM Focus, need for modest volatility", "lines": "1071-1077"},
+    {"n": 33, "topic": "Ch7: definition of absolute momentum, difference from relative, time-series name", "lines": "1079-1091"},
+    {"n": 34, "topic": "Ch7: advantages, Moskowitz et al., Hurst et al. 1903, Antonacci's 2012 paper", "lines": "1093-1117"},
+    {"n": 35, "topic": "Ch7: dual momentum procedure; alpha, Sharpe ratio, maximum drawdown and their limits", "lines": "1119-1149"},
+    {"n": 36, "topic": "Ch8: model structure, dynamic allocation, correlations, 12-month look-back, indexes not stocks", "lines": "1159-1175"},
+    {"n": 37, "topic": "Ch8: absolute momentum on the S&P 500, 1974-2013", "lines": "1177-1201"},
+    {"n": 38, "topic": "Ch8: relative vs absolute momentum on the ACWI, complementary roles", "lines": "1203-1235"},
+    {"n": 39, "topic": "Ch8: GEM name and rules, two descriptions of the absolute signal, Treasury bills as yardstick only", "lines": "1217, 1237-1245, 1357"},
+    {"n": 40, "topic": "Ch8: GEM backtest results, time in each asset, switches, robustness by decade and by look-back", "lines": "1247-1273"},
+    {"n": 41, "topic": "Ch8: when GEM lagged, patience in bull markets", "lines": "1267, 1285-1299"},
+    {"n": 42, "topic": "Ch8: simplicity quote, single parameter, implementation with ETFs, tax, conservative and leveraged versions", "lines": "1349-1373"},
+    {"n": 43, "topic": "Ch9: data snooping, Bangladesh butter, overfitting, López de Prado, 15-year samples", "lines": "1393-1421"},
+    {"n": 44, "topic": "Ch9: mixed evidence on technical analysis, Brock et al. and retest, 7,846 rules, 93 indicators", "lines": "1423-1435"},
+    {"n": 45, "topic": "Ch9: moving averages vs absolute momentum, CAPE", "lines": "1439-1467"},
+    {"n": 46, "topic": "Ch9: AQR Momentum Index vs Russell 1000 and absolute momentum, momentum with value", "lines": "1469-1495"},
+    {"n": 47, "topic": "Ch9: four possible enhancements", "lines": "1497-1519"},
+    {"n": 48, "topic": "Ch9: Global Balanced Momentum and Dual Momentum Sector Rotation, preference for the simple model", "lines": "1521-1565"},
+    {"n": 49, "topic": "Ch10: old and new investment paradigms", "lines": "1585-1609"},
+    {"n": 50, "topic": "Ch10: will momentum persist, active funds, underperformance quote, tinkering", "lines": "1611-1621"},
+    {"n": 51, "topic": "Ch10: Grove et al., Simons, 'no match' quote", "lines": "1623-1627"},
+    {"n": 52, "topic": "Appendices: monthly results; absolute momentum paper, eight assets, 12 months", "lines": "1651-1739"},
+    {"n": 53, "topic": "Appendix B: 60/40 and parity portfolios, conclusions", "lines": "1779-1821, 1907-1919"},
+    {"n": 54, "topic": "Closing summary and disclaimer", "lines": "549, 1123, 1267, 1287, 1353, 1613, 1621"}
+  ],
+  "quotes": [
+    {"he": "הנטייה של השקעות להתמיד בביצועים שלהן", "source": "Ch2 (line 307)", "en_words": 9},
+    {"he": "המומנטום המוחלט שואף להכות את השוק בכך שהוא נמנע מהמכות", "source": "Ch2 (line 425)", "en_words": 11},
+    {"he": "התשובה שביסוד העניין היא עדיין שאיננו יודעים בדיוק", "source": "Ch4 (line 549)", "en_words": 11},
+    {"he": "זו בחירה בין לטעות במדויק לבין לצדוק במעורפל", "source": "Ch4, Richard Thaler as quoted in the book (line 655)", "en_words": 10},
+    {"he": "הבעיה הראשונה בבטא חכמה היא שכמו חדי קרן, אין דבר כזה", "source": "Ch6 (line 957)", "en_words": 15},
+    {"he": "שיטות שעברו אופטימיזציה רבה הן לעיתים קרובות מורכבות, שבריריות ומועדות לכישלון", "source": "Ch8 (line 1353)", "en_words": 11},
+    {"he": "אין ספק שיהיו תקופות שבהן המומנטום הכפול יפגר אחרי מדדי הייחוס שלו", "source": "Ch10 (line 1621)", "en_words": 11},
+    {"he": "הגעתי להכיר בכך שאיני יריב שקול למומנטום הכפול", "source": "Ch10 (line 1627)", "en_words": 14}
+  ],
+  "proportions": {
+    "method": "lines of running text in the copy vs body paragraphs (no page numbers in the copy)",
+    "foreword_and_preface": "2-3 (2)",
+    "ch1": "4-7 (4)",
+    "ch2": "8-12 (5)",
+    "ch3": "13-16 (4)",
+    "ch4": "17-20 (4)",
+    "ch5": "21-27 (7)",
+    "ch6": "28-31 (4)",
+    "ch7": "32-35 (4)",
+    "ch8": "36-42 (7)",
+    "ch9": "43-48 (6)",
+    "ch10": "49-51 (3)",
+    "appendices": "52-53 (2)",
+    "opening_and_closing": "1, 54",
+    "notes": "Ch5 is the longest chapter; ch8 gets the same weight because it holds the author's model. Appendix B is condensed because it overlaps with chs 7-8."
+  },
+  "background_sources": [
+    {
+      "claim": "Release date November 2014 (paragraph 1); full subtitle (sources section only)",
+      "url": "https://www.oreilly.com/library/view/dual-momentum-investing/9780071849449/contents.html",
+      "status": "fetched 2026-12-22: 'Release date: November 2014', publisher McGraw-Hill, ISBN 9780071849449. The title page in the copy is an image, so the subtitle cannot be read there."
+    },
+    {
+      "claim": "Edition/year details at VitalSource and LibroWorld",
+      "url": "https://www.vitalsource.com/en-au/products/dual-momentum-investing-an-innovative-strategy-antonacci-gary-v9780071849449 ; https://www.libroworld.com/9780071849449/",
+      "status": "blocked (not on the session allowlist); not used"
+    },
+    {
+      "claim": "Warren Buffett's death, 1 December 2026",
+      "url": "https://abc7.com/story/warren-buffett-legendary-investor-philanthropist-dies-age-96/20108246/",
+      "status": "blocked (not on the session allowlist) when tried in this round, so neither the link nor the fact was added to the sources section. The body needs no such sentence: both mentions of Buffett are in the past tense and tied to what he wrote. If the orchestrator wants the note that other books carry, it can be added to the sources section from the already verified link."
+    }
+  ],
+  "advice_risk_handling": [
+    "Opening and closing paragraphs state that the summary describes what Antonacci wrote, is not investment advice, recommends no security or fund, and that the results are historical tests.",
+    "The author's promotional tone ('Can there be any reason not to use GEM?', 'All stock market investors ... would do well') was not carried over; strong claims are attributed ('לטענתו', 'לדבריו', 'אנטונאצ'י מכנה').",
+    "No second-person address. Rules of the model are described as the book's rules, not as instructions.",
+    "Brokers, ETF tickers and the charting website named in the implementation section were left out.",
+    "Tax remark is limited to the US conditions the author describes.",
+    "The author's own limits are kept: reason unknown, lag in recoveries and bull markets, need for patience, possible erosion of any anomaly, value caveat, managed-futures caveat.",
+    "Living persons: no negative claim about an individual. Hedge fund and mutual fund criticism is about the industry and attributed to the book or to the study it cites. CGM Focus is described with the book's figures only, without naming a manager.",
+    "The jokes about women and an ex-wife, the Madoff joke and the 'All Aboard' parody were left out."
+  ],
+  "conflicts_with_previous_summary": [
+    {
+      "previous": "'הספר המקורי לא נקרא במלואו' and framing through reviewers (Foulke, Jubin, Carlson, LeCompte, Longmore)",
+      "book": "The full text is available and was read.",
+      "resolution": "Rewritten from the copy; reviewer material removed, following the approved practice of earlier rounds."
+    },
+    {
+      "previous": "בגרסה הזאת, מצב השוק האמריקאי משמש לאות המוחלט ... זה אינו בהכרח אותו כלל כמו בדיקת המנצח היחסי מול רף קצר (presented as a clarification by reviewers and the author's site)",
+      "book": "Ch8 itself has both: the signal is taken from the S&P 500 (lines 1217, 1239), while the step-by-step rule checks the selected index against Treasury bills (line 1245) and the how-to section picks the highest of three (line 1357).",
+      "resolution": "Paragraph 39 gives the steps as the book lists them and says that elsewhere in the chapter the signal is taken from the S&P 500, with the author's reason."
+    },
+    {
+      "previous": "הביצועים ... אינם משקפים דמי ניהול, עלויות מסחר, מסים והוצאות אחרות (LeCompte)",
+      "book": "The author says index-switching costs 'would have been negligible' at 1.35 switches a year (line 1247), says Table 9.1 excludes costs (line 1455), and deducts 20 basis points per switch in Appendix B (line 1699). He does not say that fund fees are included.",
+      "resolution": "Paragraphs 40, 46 and 52 report what the book says about costs in each test; the reviewer's statement was removed."
+    },
+    {
+      "previous": "הבדיקה חלה בשנים של ירידת ריבית, as a reviewer's warning about the backtest",
+      "book": "The author does not raise it about GEM, but warns that the 30-year bond bull market may mislead investors and that bonds could lose half their value (lines 697-711).",
+      "resolution": "The reviewer's inference was removed; the author's own bond warning is in paragraph 22."
+    },
+    {
+      "previous": "The model is named 'ג'י אי אם' and the strategy 'מומנטום דואלי'",
+      "book": "The author puns on the acronym: 'It truly is a gem' (line 1239). The site title is 'השקעה במומנטום כפול'.",
+      "resolution": "'ג'ם' with the meaning explained once, and 'מומנטום כפול' throughout, as in title_he."
+    }
+  ],
+  "confirmed_from_previous_summary": [
+    "Ten chapters and two appendices; Appendix A monthly results, Appendix B absolute momentum (lines 83-105).",
+    "Dual momentum combines relative and absolute momentum (lines 425, 1123).",
+    "Absolute momentum is measured against Treasury bills, while the holding asset is a bond index (lines 1089, 1179, 1245).",
+    "12-month look-back with monthly review (lines 1173, 1245).",
+    "GEM uses US stocks, non-US stocks and aggregate bonds (line 173).",
+    "Trend following lags in sharp rebounds (lines 1267, 1287).",
+    "The book warns against data mining and prefers simple rules (lines 1353, 1393-1421).",
+    "The author's criticism of smart beta (ch6).",
+    "Foreword by Wesley Gray (lines 117-141).",
+    "Release in late 2014 with a 2015 copyright (O'Reilly page; line 51)."
+  ],
+  "book_internal_notes": [
+    "Foreword calls Fama 'the 2014 corecipient' of the Nobel Prize (line 119); the prize was awarded in 2013. Not used.",
+    "Ricardo is quoted as speaking 'in 1838' (line 313), after his death in 1823. The year was left out.",
+    "Jegadeesh and Titman's 1993 finding is described as what Cowles and Jones found '30 years earlier' (line 383); the paper is from 1937. Not used.",
+    "Park and Irwin: 95 studies, but the breakdown given is 56 + 29 + 19 = 104 (line 1427). Not used.",
+    "Absolute momentum: 31 trades over 40 years is given as 0.83 a year (line 1455), which does not match. Only the number of trades is used.",
+    "The 6.5 percent for US stocks is called a premium over the risk-free rate (line 671) and also a real return (line 675). The summary uses the real-return statement. Long-run real returns also vary between 6.6/3.6 (line 687) and 6.7/3.8 (line 937).",
+    "'60% to 80% less than the market return' for fund investors (line 887) does not follow from the numbers before it. Not used.",
+    "A box is said to bound 75% of returns as an interquartile range (line 1333). Not used.",
+    "Emerging markets are given as 10% of ACWI (line 1205) and 14% of the non-US index (line 743). The summary says 'a small part'.",
+    "Grove et al.: the book says models 'beat' experts 94% of the time (line 1623). The Aronson summary in this library describes a related 136-study review as 'equalled or beat'. The summary here uses only the statement that experts won in eight studies.",
+    "GEM backtest period is 1974-2013 in headings but 'through October 2013' in one sentence (line 1247).",
+    "AQR index comparison starts January 1980 and is called a 33-year period (line 1483). The summary gives only the start date.",
+    "Preface follows the foreword in the book; the summary puts the preface first because it states the problem."
+  ],
+  "glossary_candidates": [
+    {"en": "Gary Antonacci", "he": "גארי אנטונאצ'י", "note": "author; see q3 about author_he"},
+    {"en": "dual momentum", "he": "מומנטום כפול", "note": "term; as in title_he. content/books/quantitative-momentum.md uses 'מומנטום דואלי' (lines 23, 101)"},
+    {"en": "relative momentum / absolute momentum", "he": "מומנטום יחסי / מומנטום מוחלט", "note": "term"},
+    {"en": "look-back period", "he": "תקופת המבט לאחור", "note": "term"},
+    {"en": "maximum drawdown", "he": "ירידה מרבית", "note": "term; already used in other summaries"},
+    {"en": "Global Equities Momentum (GEM)", "he": "מומנטום המניות העולמי, ג'ם"},
+    {"en": "Global Balanced Momentum", "he": "מומנטום מאוזן עולמי"},
+    {"en": "Wesley Gray", "he": "וסלי גריי"},
+    {"en": "Bob Topol / Dee", "he": "בוב טופול / דִי", "note": "partial niqqud so that the name is not read as the word 'enough'"},
+    {"en": "Smith Barney", "he": "סמית' בארני"},
+    {"en": "Louis Bachelier", "he": "לואי בשלייה"},
+    {"en": "David Ricardo", "he": "דייוויד ריקרדו"},
+    {"en": "Herbert E. Jones", "he": "הרברט ג'ונס"},
+    {"en": "George Chestnutt", "he": "ג'ורג' צ'סנאט"},
+    {"en": "Robert A. Levy", "he": "רוברט לוי"},
+    {"en": "Dorsey Wright", "he": "דורסי רייט"},
+    {"en": "AQR", "he": "איי קיו אר"},
+    {"en": "Mark Carhart", "he": "מארק קארהרט"},
+    {"en": "Campbell Harvey", "he": "קמפבל הארווי"},
+    {"en": "Benoit Mandelbrot", "he": "בנואה מנדלברוט"},
+    {"en": "Ronen Israel", "he": "רונן ישראל"},
+    {"en": "Tobias Moskowitz", "he": "טוביאס מוסקוביץ"},
+    {"en": "Simon Lack", "he": "סיימון לאק"},
+    {"en": "CGM Focus", "he": "סי ג'י אם פוקוס"},
+    {"en": "MSCI", "he": "אם אס סי איי"},
+    {"en": "Barclays", "he": "ברקליס", "note": "already used in other summaries"},
+    {"en": "Russell 1000", "he": "ראסל אלף"},
+    {"en": "Marcos López de Prado", "he": "מרקוס לופז דה פראדו"},
+    {"en": "Grove", "he": "גרוב"},
+    {"en": "Renaissance Technologies", "he": "רנסנס טכנולוגיות"}
+  ],
+  "word_count_estimate": 5700
+}

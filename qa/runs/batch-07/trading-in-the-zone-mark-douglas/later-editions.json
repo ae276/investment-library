@@ -1,0 +1,47 @@
+{
+  "slug": "trading-in-the-zone-mark-douglas",
+  "copy_edition": "Prentice Hall 2000, ISBN 0-7352-0144-7 (לפי הגדרת המשימה; ב-qa/copies.json רשום 2000)",
+  "later_editions": [
+    {
+      "edition": "ספר שמע, נגן דיגיטלי טעון מראש (שינוי פורמט, לא מהדורה מעודכנת)",
+      "year": 2012,
+      "publisher": "Recorded Books",
+      "isbn": "9781464016882",
+      "source_url": "https://openlibrary.org/books/OL38568278M"
+    },
+    {
+      "edition": "ספר שמע בקריינות Kaleo Griffith (שינוי פורמט, לא מהדורה מעודכנת)",
+      "year": 2018,
+      "publisher": "Penguin Random House (לפי דף הספר באתר)",
+      "isbn": "",
+      "source_url": "https://www.penguinrandomhouse.com/books/350665/trading-in-the-zone-by-mark-douglas/"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "דף ההוצאה נותן לכריכה הקשה ולספר האלקטרוני את התאריך 1 בינואר 2001, 240 עמודים, ואינו מציין מהדורה מתוקנת, מעודכנת או הקדמה חדשה.",
+      "source_url": "https://www.penguinrandomhouse.com/books/350665/trading-in-the-zone-by-mark-douglas/",
+      "evidence": "Published Jan 01, 2001 | 240 Pages; Prentice Hall Press; ISBN 9780735201446"
+    },
+    {
+      "fact_he": "סימול ספריית הקונגרס של הספר, כפי שהוא מופיע ב-Open Library, נושא את השנה 2000. ברשומה מצוין שמקורה בין השאר ברשומת MARC של ספריית הקונגרס.",
+      "source_url": "https://openlibrary.org/books/OL18321146M",
+      "evidence": "HG6041 .D59 2000; LCCN 00045251; xxii, 216 p.; ISBN 0735201447"
+    },
+    {
+      "fact_he": "קטלוג ספריית אוניברסיטת UMT במלזיה רושם: ניו יורק, New York Institute of Finance, שנת 2000.",
+      "source_url": "https://psnz.umt.edu.my/seal/Record/0000017544/Similar",
+      "evidence": "רשומת הספר בדף הקטלוג: מקום, מו\"ל ושנה"
+    },
+    {
+      "fact_he": "רשומות אחרות ב-Open Library לאותו ISBN חלוקות: אחת נותנת 2 בינואר 2001, ואחת 1 באפריל 2000.",
+      "source_url": "https://openlibrary.org/books/OL7889437M/Trading_in_the_Zone",
+      "evidence": "January 2, 2001, Prentice Hall Press; April 1st,2000, Prentice Hall Press"
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "תוכן: לא נמצאה מהדורה מאוחרת עם תוכן שונה; החיפוש היה קצר (10 קריאות רשת), והיעדר ממצא אינו הוכחה מוחלטת. רשומת 2025 ב-Open Library (OL18321146M) אינה ראיה למהדורה חדשה: היא נושאת את אותו ISBN, אותו LCCN ואותו סימול 2000, ומופיע בה גם 'Published in Pakistan'. סביר שזו עריכת משתמש שגויה או הדפסה מקומית; לא אומת. שנה: המקורות חלוקים. סימול ספריית הקונגרס וקטלוג UMT נותנים 2000, ודף ההוצאה נותן 1.1.2001. המלצה לעורך: year: 2000, כשנת המהדורה שבעותק, לאחר בדיקת דף זכויות היוצרים בעותק (לא נפתח במשימה זו). אם משנים, יש לתקן גם את פתיחת הסיכום ('משנת אלפיים ואחת') ואת המשפט בסעיף המקורות שלפיו אזכורי 2000 אינם גוברים על פרטי המו\"ל. מגבלות: קטלוג ספריית הקונגרס ו-WorldCat לא נבדקו ישירות, אלא רק דרך Open Library. התאריך 1 באפריל 2000 לא אומת במקור נוסף, ואין להשתמש בו."
+}

@@ -1,0 +1,174 @@
+{
+  "book": "dual-momentum-investing",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית בהירה, במשלב אחיד ומתאים להקראה, ובלי חריגות מהתעתיק המאושר. נדרשים תיקונים נקודתיים: כמה משפטים דו-משמעיים בשמיעה (בעיקר בתיאור ירידה מרבית ובהליך של המודל) ומעט תרגום שאילה מאנגלית.",
+  "glossary_candidates": [
+    { "en": "Gary Antonacci", "he": "גארי אנטונאצ'י", "variants": ["גרי אנטונאצ'י"] },
+    { "en": "dual momentum", "he": "מומנטום כפול", "variants": ["מומנטום דואלי"] },
+    { "en": "Global Equities Momentum (GEM)", "he": "ג'ם", "variants": ["ג'י אי אם"] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "והירידה המרבית קטנה ביותר משבעים אחוזים" },
+      "problem": "בשמיעה \"קטנה ביותר\" נקלט כ\"הקטנה מכולן\", והמשפט מתבהר רק בסופו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 1789: The maximum drawdown drops by more than 70%." },
+      "proposal": { "old": "והירידה המרבית קטנה ביותר משבעים אחוזים", "new": "והירידה המרבית הצטמצמה בלמעלה משבעים אחוזים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "וצמצם את הירידה המרבית ביותר משישים אחוזים" },
+      "problem": "\"הירידה המרבית ביותר\" נשמע כצירוף אחד.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 1227: more than a 60% reduction in maximum drawdown" },
+      "proposal": { "old": "וצמצם את הירידה המרבית ביותר משישים אחוזים", "new": "וצמצם בלמעלה משישים אחוזים את הירידה המרבית" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "הוא הוסיף לתשואה השנתית של המדד העולמי" },
+      "problem": "הכינוי \"הוא\" אינו ברור: אפשר להבין שמדובר באנטונאצ'י או במדד.",
+      "proposal": { "old": "הוא הוסיף לתשואה השנתית של המדד העולמי", "new": "המומנטום היחסי הוסיף לתשואה השנתית של המדד העולמי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "קודם בוחרים במומנטום יחסי את הנכס שהצטיין" },
+      "problem": "\"בוחרים במומנטום יחסי\" נשמע כ\"מעדיפים את המומנטום היחסי\", ורק בהמשך מתברר שהנבחר הוא הנכס.",
+      "proposal": { "old": "קודם בוחרים במומנטום יחסי את הנכס", "new": "קודם בוחרים, בעזרת מומנטום יחסי, את הנכס" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "שתיקנו את הבדיקות להטיה של כריית נתונים" },
+      "problem": "תרגום שאילה של adjusted for. \"תיקנו להטיה\" נשמע כאילו הבדיקות שונו כך שייווצר בהן הטיה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 473: a significance deflation adjustment for data mining bias" },
+      "proposal": { "old": "שתיקנו את הבדיקות להטיה של כריית נתונים", "new": "שתיקנו את הבדיקות כדי לנטרל הטיה של כריית נתונים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "ובכך אנטונאצ'י רואה שתי בעיות" },
+      "problem": "\"ובכך\" בראש הצלע נקרא כ\"ועל ידי כך\", והמשפט אינו ברור בקריאה ראשונה.",
+      "proposal": { "old": "ובכך אנטונאצ'י רואה שתי בעיות", "new": "ואנטונאצ'י רואה בזה שתי בעיות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "ובאותו זמן, מאמר שלו היה ההשראה" },
+      "problem": "\"באותו זמן\" ו\"שלו\" אינם ברורים אחרי משפט על המגזין פורצ'ן.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 281: Samuelson’s 1974 paper ... is what inspired John Bogle" },
+      "proposal": { "old": "ובאותו זמן, מאמר שלו היה ההשראה", "new": "ועוד דבר: מאמר של סמואלסון היה ההשראה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "בשנת אלף ותשע מאות את המחירים" },
+      "problem": "ו' החיבור מיותרת בשם המספר 1900, ואינה תואמת את שאר הטקסט (\"מאז אלף תשע מאות\").",
+      "proposal": { "old": "בשנת אלף ותשע מאות את המחירים", "new": "בשנת אלף תשע מאות את המחירים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "אלא שיש לה גם כלל מובנה לחזרה לשוק" },
+      "problem": "\"אלא ש\" מכין את השומע לחיסרון, אבל זה יתרון לעומת פקודה שמגבילה הפסד.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 1199: unlike an actual stop loss, absolute momentum has an inherent way to reenter" },
+      "proposal": { "old": "אלא שיש לה גם כלל מובנה לחזרה לשוק", "new": "אבל בשונה מפקודה כזאת, יש לה גם כלל מובנה לחזרה לשוק" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "כך היה בתקופה כולה גם כשתקופת המבט לאחור הייתה קצרה יותר, עד שלושה חודשים" },
+      "problem": "\"תקופה כולה\" ו\"תקופת המבט\" סמוכות, ו\"קצרה יותר, עד שלושה חודשים\" קשה להבנה בהקראה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 1273: look-back values ranging from 3 to 12 months" },
+      "proposal": { "old": "כך היה בתקופה כולה גם כשתקופת המבט לאחור הייתה קצרה יותר, עד שלושה חודשים", "new": "על פני כל השנים יחד, היתרון הזה נשמר גם בתקופות מבט לאחור קצרות יותר, משלושה חודשים ומעלה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הוא היה בנחיתות ביחס לסיכון" },
+      "problem": "\"בנחיתות ביחס לסיכון\" נשמע כאילו המדד נחות לעומת הסיכון, וחסר למי הוא נחות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 1483: disadvantage to the Russell 1000 index on a risk-adjusted basis" },
+      "proposal": { "old": "הוא היה בנחיתות ביחס לסיכון", "new": "הוא היה נחות ממדד ראסל אלף בתשואה ביחס לסיכון" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "השקעה במומנטום כפול מחבר בין תולדות של רעיון" },
+      "problem": "אי-התאמה נשמעת במין: \"השקעה ... מחבר\". חסרה המילה \"הספר\".",
+      "proposal": { "old": "השקעה במומנטום כפול מחבר בין", "new": "הספר השקעה במומנטום כפול מחבר בין" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "אולי מציעים יותר מהטיה לגורם מוכר" },
+      "problem": "\"יותר מהטיה\" נשמע כ\"יותר מה-הטיה\", ואפשר להבין שהשיטות מגבירות את ההטיה.",
+      "proposal": { "old": "אולי מציעים יותר מהטיה לגורם מוכר", "new": "אולי מציעים משהו מעבר להטיה לגורם מוכר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "ושתנודות גדולות באות בצברים" },
+      "problem": "\"בצברים\" בהקראה עלול להישמע כצמח או ככינוי לילידי הארץ.",
+      "proposal": { "old": "ושתנודות גדולות באות בצברים", "new": "ושתנודות גדולות נוטות להתקבץ יחד" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "הראיות על ניתוח טכני, הוא כותב, מעורבות" },
+      "problem": "\"ראיות מעורבות\" הוא תרגום שאילה של mixed evidence.",
+      "proposal": { "old": "הראיות על ניתוח טכני, הוא כותב, מעורבות", "new": "הראיות על ניתוח טכני, הוא כותב, אינן חד משמעיות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 11, "quote": "בכאחוז אחד בחודש" },
+      "problem": "הצירוף \"בכאחוז\" מסורבל בהקראה.",
+      "proposal": { "old": "בכאחוז אחד בחודש", "new": "בערך באחוז אחד בחודש" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 48, "quote": "היה למודל מדד שארפ כפול" },
+      "problem": "\"מדד כפול\" עלול להישמע כשני מדדים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 1531: GBM has twice the Sharpe ratio" },
+      "proposal": { "old": "היה למודל מדד שארפ כפול", "new": "היה למודל מדד שארפ גבוה פי שניים" },
+      "confidence": 0.85
+    }
+  ]
+}

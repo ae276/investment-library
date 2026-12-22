@@ -1,0 +1,39 @@
+{
+  "book": "algorithmic-trading",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-200 טענות (אומדן, לא ספירה מכנית) ב-50 הפסקאות, כולן מול עותק הספר: שנים, תקופות בדיקה, תשואות, יחסי שארפ, שמות, אירועים ו-8 הציטוטים. כולן אומתו מלבד שלוש אי-התאמות קטנות: שם חוקר שגוי שמקורו בטעות של הספר עצמו, הגזמה בתיאור ירידת התשואה בימי תנודתיות גבוהה, וגבול תקופה לא מדויק. לא נמצאו טענות שאינן ניתנות לאימות ולא נשארו טענות לא בדוקות. מחוץ לספר נבדק רק שם החוקר (חיפוש אחד). אי-ההתאמה של ה-blurb כבר פתוחה כשאלה q1 ולא נפתח עליה ממצא.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "בעקבות מאמר של מוסקוביץ, יאו ופדרסן" },
+      "problem": "שם המשפחה של המחבר השני הוא Ooi (Yao Hua Ooi), ו-Yao הוא שמו הפרטי. הטעות מקורה בספר: בגוף הטקסט כתוב Moskowitz, Yao, and Pedersen (שורות 6292-6294 בעותק) ובביבליוגרפיה Hua Ooi Yao (שורה 8712). הסיכום נאמן לספר אבל חוזר על השם השגוי. ההצעה עוקפת גם את שאלת התעתיק של Ooi. קשור לשאלה q2: ב-glossary_candidates של rewrite-map.json מופיע 'מוסקוביץ, יאו ופדרסן', ולא כדאי להכניס את הצורה הזאת למילון.",
+      "evidence": { "url": "https://ideas.repec.org/a/eee/jfinec/v104y2012i2p228-250.html", "excerpt": "Moskowitz, Tobias J. & Ooi, Yao Hua & Pedersen, Lasse Heje, 2012." },
+      "proposal": { "old": "מוסקוביץ, יאו ופדרסן", "new": "מוסקוביץ ועמיתיו" },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "ואילו באסטרטגיית פער הפתיחה בחוזה האירופי התשואה כמעט נעלמה" },
+      "problem": "לפי הספר התשואה השנתית ירדה מכ-13 אחוזים ל-2.6 אחוזים, כלומר לכחמישית, ולא כמעט נעלמה. יחס שארפ הוא שירד כמעט לאפס (0.16).",
+      "evidence": { "url": "book-copy", "excerpt": "annualized average return drops to 2.6 percent and the Sharpe ratio to 0.16", "location": "פרק 8, עמוד 184, שורות 8366-8369" },
+      "proposal": { "old": "התשואה כמעט נעלמה", "new": "התשואה ירדה לכחמישית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 31, "quote": "לפני מאי אלפיים ושמונה ומאוגוסט אותה שנה" },
+      "problem": "הספר מגדיר את המשטר הראשון מ-2004 עד מאי 2008, כולל מאי, ולא 'לפני מאי'. המשמעות אינה משתנה.",
+      "evidence": { "url": "book-copy", "excerpt": "two main regimes, 2004 to May 2008 and August 2008 to 2012", "location": "פרק 5, עמוד 129, שורות 5978-5979" },
+      "proposal": { "old": "לפני מאי אלפיים ושמונה ומאוגוסט אותה שנה", "new": "עד מאי אלפיים ושמונה ומאוגוסט אותה שנה" },
+      "confidence": 0.8
+    }
+  ]
+}
