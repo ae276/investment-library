@@ -192,7 +192,9 @@
       "state": "pending"
     },
     "algorithmic-trading": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-22",
+      "run": "batch-07"
     },
     "all-about-asset-allocation": {
       "state": "pending"
@@ -284,7 +286,9 @@
       "state": "pending"
     },
     "boomerang-michael-lewis": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-22",
+      "run": "batch-07"
     },
     "buffett-the-making-of-an-american-capitalist": {
       "state": "approved-after-fixes",
@@ -477,7 +481,9 @@
       "state": "pending"
     },
     "dual-momentum-investing": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-22",
+      "run": "batch-07"
     },
     "early-retirement-extreme": {
       "state": "pending"
@@ -571,7 +577,9 @@
       "state": "pending"
     },
     "flash-boys-michael-lewis": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-22",
+      "run": "batch-07"
     },
     "flash-crash-liam-vaughan": {
       "state": "pending"
@@ -780,7 +788,9 @@
       "state": "pending"
     },
     "liars-poker-michael-lewis": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-22",
+      "run": "batch-07"
     },
     "lifecycle-investing": {
       "state": "pending"
@@ -1763,10 +1773,14 @@
       "state": "pending"
     },
     "trading-in-the-zone-mark-douglas": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-22",
+      "run": "batch-07"
     },
     "trend-following-michael-covel": {
-      "state": "pending"
+      "state": "in-review",
+      "date": "2026-12-22",
+      "run": "batch-07"
     },
     "trillions": {
       "state": "pending"
