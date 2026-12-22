@@ -1,0 +1,219 @@
+{
+  "book": "trend-following-michael-covel",
+  "run": "batch-07",
+  "round": 1,
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 4,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "weighted_average": 4.5,
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "56 הכרעות ל-66 ממצאים: 34 accept, 20 modify, 2 reject. הרצה חוזרת של ההכרעות על before.md נותנת בגוף הסיכום בדיוק את הקובץ הנוכחי. ההבדלים שנותרו הם רק בפרק המקורות (פסקה על המקורות החיצוניים ושישה קישורים), והם מכוסים ב-facts-01, facts-05, facts-06, facts-08, coverage-03 וב-notes של העורך. אין ממצא בלי הכרעה.",
+    "facts_vs_sources": [
+      {
+        "finding": "fidelity-05, fidelity-06 (Harding)",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 11757-11765; 18326-18350",
+          "excerpt": "In October 1997, David Harding launched the Winton Futures Fund"
+        },
+        "note": "החישוב מהטבלה השנתית אושר: כ-19.4 אחוז בשנה (11.25 שנים)."
+      },
+      {
+        "finding": "fidelity-07 (Parker)",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 4336-4337; 17427-17431",
+          "excerpt": "he is generally in the 12–14 percent return range today"
+        },
+        "note": "בנספח: 4.84, 1.14 שלילי, 10.88, 2.33. כל ארבע השנים נמוכות מהטווח."
+      },
+      {
+        "finding": "fidelity-08 (Dennis)",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 4902-4921",
+          "excerpt": "compounded annual return of 26.9 percent (after fees)"
+        }
+      },
+      {
+        "finding": "fidelity-11 (Campbell)",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 4262-4291",
+          "excerpt": "January 1980–November 2003 (estimates). Source: Campbell and Co."
+        }
+      },
+      {
+        "finding": "fidelity-02, 03, 04, language-15 (Blackstar)",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 15251-15254; 15575-15587; 16415-16458",
+          "excerpt": "an expectancy of approximately 15.2 percent with an average holding period of 305 calendar days"
+        },
+        "note": "גם 1991-2008, 15.5 מול 7.9, וירידה מרבית 29.3 נכונים."
+      },
+      {
+        "finding": "fidelity-15 (המערכת לדוגמה)",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 18940-18942; 19037-19046",
+          "excerpt": "Compound Annual ROI 21.02% ... Max Drawdown % 23.05%"
+        }
+      },
+      {
+        "finding": "facts-04 (Dunn 2000)",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 5832-5835; 7516-7524",
+          "excerpt": "beginning in September 1999 and extending through September 2000"
+        }
+      },
+      {
+        "finding": "facts-03, fidelity-01 (Soros)",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 6348-6352; 6403",
+          "excerpt": "The fact that Soros is a player in the market does not establish him as a destroyer of lives."
+        },
+        "note": "המשפט בסיכום אומר בדיוק את זה, ואינו מציג את קובל כמי שמגן על סורוס."
+      },
+      {
+        "finding": "facts-02, fidelity-12",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 5978-5980",
+          "excerpt": "you can't eliminate catastrophic risk, much less drawdowns"
+        }
+      },
+      {
+        "finding": "fidelity-09",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 8001-8002; 8494-8506",
+          "excerpt": "the crucial points Jerry Parker made when he differentiated his firm from LTCM"
+        }
+      },
+      {
+        "finding": "fidelity-10",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 8963-8984",
+          "excerpt": "More recently Asia is another example"
+        }
+      },
+      {
+        "finding": "coverage-01, language-24",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 14486-14497; 14606-14611",
+          "excerpt": "markets are both efficient and inefficient, some more than others"
+        }
+      },
+      {
+        "finding": "coverage-02",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 18647-18656",
+          "excerpt": "can be likened to paying a finite premium for an option"
+        }
+      },
+      {
+        "finding": "structure-01",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 11949-11953",
+          "excerpt": "the single biggest proponent of buy-and-hold"
+        }
+      },
+      {
+        "finding": "audio-02",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 3787-3791",
+          "excerpt": "he'd add another third"
+        }
+      },
+      {
+        "finding": "facts-01 (Barings)",
+        "evidence": {
+          "url": "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html",
+          "excerpt": "cumulative losses incurred on BFS's unauthorised trading totalled £927 million"
+        },
+        "note": "הסכום אינו בטקסט המוקרא. פרק המקורות מביא נכון את 2.2 מיליארד הדולר שבספר (שורה 8824) ואת 927 מיליון הליש\"ט."
+      },
+      {
+        "finding": "facts-05 (LTCM)",
+        "evidence": {
+          "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure",
+          "excerpt": "fourteen firms put up $3.625 billion in capital"
+        },
+        "note": "הבנק המרכזי תיאם ולא סיכן כסף משלו. בספר, שורות 8109-8110."
+      },
+      {
+        "finding": "facts-06, facts-07 (Dunn)",
+        "evidence": {
+          "url": "https://reason.org/commentary/in-memoriam-bill-dunn/",
+          "excerpt": "passed away on April 1, 2025, at the age of 90"
+        }
+      },
+      {
+        "finding": "facts-08, fidelity-14 (Simons)",
+        "evidence": {
+          "url": "https://www.simonsfoundation.org/2024/05/10/simons-foundation-co-founder-mathematician-and-investor-jim-simons-dies-at-86",
+          "excerpt": "on May 10, 2024, at the age of 86"
+        }
+      },
+      {
+        "finding": "coverage-03 (מהדורת 2017)",
+        "evidence": {
+          "url": "https://www.oreilly.com/library/view/trend-following-5th/9781119371878/c19.xhtml",
+          "excerpt": "a simple characterization of trend following using roughly 800 years of financial data"
+        },
+        "note": "גם שבעת הראיונות, סייקוטה, חלק המחקר, הנתונים הגסים, הספקות באמינות וההטיות נמצאים בשני דפי O'Reilly. הפסקה אינה אומרת יותר מהם, ומסומנת בקול כמידע שאינו מהעותק ושלא נקרא."
+      }
+    ],
+    "web_method": "דפי הרשת נקראו דרך כלי שמחלץ מהם טקסט, בחלקם מעותק שמור. דף ABC על באפט, שהיה בפרק המקורות עוד לפני העורך, לא נפתח בסבב הזה כי הקישור נחסם לכלי. תאריך הפטירה של באפט לא אומת כאן מחדש.",
+    "deceased_people": "כל המשפטים על דאן, סיימונס ובאפט נבדקו. אין משפט שמציג אותם כחיים או כפעילים היום.",
+    "quotations": "8 ציטוטים מסומנים בקול, כולם מתחת ל-25 מילים.",
+    "meaning_preserved": "תיקוני הלשון וההקראה לא שינו טענה.",
+    "readability": "62 פסקאות, כ-6,700 מילים, אף פסקה אינה עוברת 150 מילים. אין משפט שבור ואין חזרה חדשה על תוכן.",
+    "front_matter": "לא השתנה.",
+    "lint": "0 ממצאים. לפני העריכה היה אחד (lint-01, התרעת שווא)."
+  },
+  "score_basis": {
+    "accuracy": "כל ממצאי העובדות תוקנו ואומתו. יורד בגלל q2: ליד שנת 2004 אין הערת מהדורה, אף שהסיכום לפי מהדורת 2009. minor פתוח.",
+    "fidelity": "כל הממצאים תוקנו. יורד בגלל q1: ה-blurb אומר שהסיכום מבוסס על ביקורות, בניגוד לגוף. minor פתוח.",
+    "coverage": "שלושת הממצאים טופלו.",
+    "structure": "structure-01 תוקן. structure-02 נדחה, והוא style.",
+    "language": "כל הממצאים טופלו.",
+    "audio": "כל הממצאים טופלו, ו-lint נקי."
+  },
+  "notes_non_blocking": [
+    {
+      "severity": "style",
+      "location": "הפסקה על ג'רי פרקר",
+      "note": "המשפט על הנספח מזכיר את 2004 עד 2007 ונכון. באותה טבלה מופיעה גם 2008, עם 15.43 אחוז, מעל הטווח. להגינות מלאה כלפי אדם חי אפשר להוסיף אותה. לא חובה."
+    },
+    {
+      "severity": "style",
+      "location": "הפסקה על הנספחים",
+      "note": "'נספח אחר' פותח שני משפטים באותה פסקה. אפשר להחליף את השני ב'נספח קצר'. לא חובה."
+    }
+  ],
+  "summary": "כל ההכרעות הוחלו, אין שינוי בלי הכרעה, והתקופות וההסתייגויות שנוספו לטענות הביצועים נכונות מול העותק. לא נמצאה בעיה חדשה. q1 (blurb) ו-q2 (הערת מהדורה) פתוחות אצל אסף ומורידות את הנאמנות ואת הדיוק ל-4."
+}

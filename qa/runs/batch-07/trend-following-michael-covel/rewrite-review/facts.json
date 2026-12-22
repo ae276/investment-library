@@ -1,0 +1,89 @@
+{
+  "book": "trend-following-michael-covel",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 61 הפסקאות נבדקו מול העותק: כ-300 טענות (הערכה, לא ספירה מדויקת). שמונה ממצאים: major אחד ושבעה minor. שלושה סותרים את העותק (הסדר של ירידות וסיכון אסון, ההגנה על סורוס, תקופת הירידה של דאן ב-2000). שניים תואמים את העותק אבל סותרים מקור רשמי ונאמרים בלי ייחוס (גודל ההפסד של ברינגס, מי מימן את חילוץ LTCM). שלושה הם לשון הווה על אנשים שנפטרו (דאן פעמיים, סיימונס). כל שאר הטענות אומתו, ולא נמצאה טענה שאי אפשר לאמת. אף נתון בטקסט המוקרא אינו נשען על מקום משובש בעותק: הנתונים שבאים מטבלאות או מגרפים (טבלה 3.1, המתאמים, אברהם מול המדד בתרשים 4.13, טבלאות 1987 ו-1993, נספחים א, ב ו-ו) קריאים שם. אם יתקבלו ממצאים שנשענים על מקור מחוץ לספר, צריך להוסיף את המקורות לפרק המקורות ולתקן בו את המשפט שלפיו באפט הוא הפרט היחיד מחוץ לספר.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 34, "quote": "והבנק הפסיד יותר משני מיליארד דולר וקרס" },
+      "problem": "הסכום נאמר כעובדה ובלי ייחוס, ושני מקורות סותרים זה את זה. בעותק (שורות 8822-8824) ההפסד הוא 2.2 מיליארד דולר. לפי הבנק המרכזי של אוסטרליה, ההפסדים שלא דווחו הגיעו ל-827 מיליון ליש\"ט עד 27 בפברואר 1995, וההפסד המצטבר הכולל היה 927 מיליון ליש\"ט. שר האוצר הבריטי נקב בפרלמנט ב-827 מיליון (https://api.parliament.uk/historic-hansard/commons/1995/jul/18/barings). בשער של אז זה בערך 1.3 עד 1.5 מיליארד דולר (חישוב שלי, לא נתון מהמקורות). איני מכריע. ההצעה מייחסת את המספר לספר; אפשרות אחרת היא להשמיט את הסכום ולכתוב שההפסד מוטט את הבנק.",
+      "evidence": { "url": "https://www.rba.gov.au/publications/bulletin/1995/nov/1.html", "excerpt": "cumulative unreported losses grew almost threefold, reaching £827 million by 27 February 1995" },
+      "proposal": { "old": "והבנק הפסיד יותר משני מיליארד דולר וקרס", "new": "והבנק קרס, אחרי הפסד שהספר מעריך ביותר משני מיליארד דולר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "קובל מודה שאי אפשר לסלק ירידות כאלה, ועוד פחות מזה סיכון של אסון" },
+      "problem": "הסדר הפוך. בספר סיכון האסון הוא מה שאי אפשר לסלק, והירידות על אחת כמה וכמה. בסיכום יוצא שדווקא את סיכון האסון קשה יותר לסלק.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 5978-5980: you can't eliminate catastrophic risk, much less drawdowns, from your trading" },
+      "proposal": { "old": "קובל מודה שאי אפשר לסלק ירידות כאלה, ועוד פחות מזה סיכון של אסון", "new": "קובל מודה שאי אפשר לסלק סיכון של אסון, ועל אחת כמה וכמה לא ירידות כאלה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "אבל מגן עליו מפני מי שהאשימו אותו בהרס כלכלות" },
+      "problem": "קובל כותב במפורש שאינו מגן על סורוס. מה שהוא עושה הוא לדחות את הטענה שעצם ההשתתפות בשוק הופכת את סורוס להורס חיים וכלכלות (שורות 6343-6352).",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 6403: Although it might appear that I am defending Soros, I am not." },
+      "proposal": { "old": "אבל מגן עליו מפני מי שהאשימו אותו בהרס כלכלות", "new": "אבל דוחה את ההאשמה שסורוס הורס חיים וכלכלות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "דאן, שירד בארבעים אחוז עד ספטמבר, סיים" },
+      "problem": "אחרי המשפט על הנרי, שמדבר על תשעת החודשים הראשונים של אלפיים, נשמע שדאן הפסיד ארבעים אחוז באותה שנה. בספר הירידה התחילה בספטמבר 1999. גם החשבון מראה זאת: עלייה של 75.5 אחוז ברבעון האחרון ו-17.3 אחוז בשנה כולה פירושן ירידה של כשליש בתשעת החודשים, לא ארבעים אחוז (חישוב שלי משורות 7516-7527).",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 5832-5835: The eighth such loss equaled 40 percent, beginning in September 1999 and extending through September 2000." },
+      "proposal": { "old": "דאן, שירד בארבעים אחוז עד ספטמבר, סיים", "new": "דאן, שירד בארבעים אחוז מספטמבר של השנה הקודמת ועד ספטמבר אותה שנה, סיים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "בסוף חילצו אותה הבנק המרכזי האמריקאי ובנקים גדולים" },
+      "problem": "הניסוח תואם את הספר (שורות 8109-8110), אבל נאמר כעובדה ומשתמע ממנו שהבנק המרכזי שילם. לפי אתר ההיסטוריה של הפדרל ריזרב, קבוצה של ארבעה עשר בנקים ובתי השקעות מימנה את החילוץ, והבנק המרכזי תיאם ולא סיכן כסף משלו.",
+      "evidence": { "url": "https://www.federalreservehistory.org/essays/ltcm-near-failure", "excerpt": "a group of fourteen banks and brokerage firms invested $3.6 billion in Long-Term Capital Management L.P." },
+      "proposal": { "old": "בסוף חילצו אותה הבנק המרכזי האמריקאי ובנקים גדולים", "new": "בסוף חילצה אותה קבוצה של בנקים גדולים, בתיאום הבנק המרכזי האמריקאי" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "ככל ששוק תנודתי יותר, דאן מחזיק בו פחות" },
+      "problem": "ביל דאן נפטר ב-1 באפריל 2025, והמשפט מציג אותו כמי שסוחר היום. שאר הפסקה, כמו דמי הניהול, כבר בלשון עבר.",
+      "evidence": { "url": "https://reason.org/commentary/in-memoriam-bill-dunn/", "excerpt": "passed away on April 1, 2025, at the age of 90" },
+      "proposal": { "old": "ככל ששוק תנודתי יותר, דאן מחזיק בו פחות", "new": "ככל ששוק היה תנודתי יותר, דאן החזיק בו פחות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "לדאן אין יעד רווח שנתי" },
+      "problem": "אותה בעיה כמו ב-facts-06: לשון הווה על דאן, שנפטר ב-1 באפריל 2025.",
+      "evidence": { "url": "https://reason.org/commentary/in-memoriam-bill-dunn/", "excerpt": "passed away on April 1, 2025, at the age of 90" },
+      "proposal": { "old": "לדאן אין יעד רווח שנתי", "new": "לדאן לא היה יעד רווח שנתי" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "מנגד עומדים מקצוענים" },
+      "problem": "ג'ים סיימונס נפטר ב-10 במאי 2024, והמשפט מציג אותו כמי שמתחרה היום בסוחרים היומיים. התוכן עצמו תואם את הספר (שורות 13794-13797); חסר רק עוגן זמן.",
+      "evidence": { "url": "https://www.simonsfoundation.org/2024/05/10/simons-foundation-co-founder-mathematician-and-investor-jim-simons-dies-at-86", "excerpt": "It is with great sadness that the Simons Foundation announces the death of its co-founder and chair emeritus" },
+      "proposal": { "old": "מנגד עומדים מקצוענים", "new": "מנגד עמדו, כשנכתב הספר, מקצוענים" },
+      "confidence": 0.8
+    }
+  ]
+}

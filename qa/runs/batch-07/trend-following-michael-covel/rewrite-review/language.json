@@ -1,0 +1,246 @@
+{
+  "book": "trend-following-michael-covel",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, טבעית ועקבית, והתעתיק תואם ברובו את המילון ואת הסיכום המאושר של סוחר הצבים השלם. נמצאו תיקונים נקודתיים בלבד: כמה משפטים שעלולים להישמע דו-משמעיים בהקראה וכמה פגמי דקדוק וניסוח. ממצא ה-lint על \"ולטון\" בפסקה 6 הוא התרעת שווא בזיהוי: מדובר בפטריק ולטון (Patrick Welton, שורה 1564 בעותק), לא בסם וולטון. עם זאת הכתיב עצמו עלול להיקרא \"ו-לטון\", ולכן מוצע תיקון ב-language-01.",
+  "lint_review": [
+    {
+      "id": "lint-01",
+      "verdict": "false-positive",
+      "reason": "Patrick Welton ולא Sam Walton. כדאי להגביל ב-scope את הווריאנט \"ולטון\" של Sam Walton במילון, או להוסיף רשומה ל-Welton. ראו language-01."
+    }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "פטריק ולטון" },
+      "problem": "זה Patrick Welton, לא Sam Walton, ולכן הנימוק של lint-01 אינו חל. אבל \"ולטון\" בלי ניקוד עלול להיקרא \"ו-לטון\" (פטריק ולטון כשני אנשים) או \"וַלטון\".",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 1564: \"Patrick Welton saw that\"" },
+      "proposal": { "old": "פטריק ולטון", "new": "פטריק וֶולטון" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "נע בדרך כלל בין שנים עשר לארבעה עשר" },
+      "problem": "למשפט אין נושא ואין יחידה: לא ברור מה נע, ושנים עשר עד ארבעה עשר של מה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4336-4337: \"generally in the 12–14 percent return range today\"" },
+      "proposal": { "old": "אבל כשנכתב הספר, לפי קובל, נע בדרך כלל בין שנים עשר לארבעה עשר.", "new": "אבל כשנכתב הספר, לפי קובל, התשואה שלו נעה בדרך כלל בין שנים עשר לארבעה עשר אחוז." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "להפסיק לקנות ולהחזיק, למכור בחסר, לנטוש קרנות נאמנות" },
+      "problem": "בהקראה אפשר להבין שהפועל \"להפסיק\" חל על כל הרשימה, כלומר להפסיק גם למכור בחסר. זו משמעות הפוכה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 14014: \"People would start trading long and short\"" },
+      "proposal": { "old": "להפסיק לקנות ולהחזיק, למכור בחסר, לנטוש קרנות נאמנות", "new": "להפסיק לקנות ולהחזיק, להתחיל למכור בחסר, לנטוש קרנות נאמנות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "צריך לערוך חשבון אישי" },
+      "problem": "\"חשבון אישי\" נשמע כמו חשבון מסחר או חשבון בנק. הכוונה לבדיקה עצמית.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 12812: \"complete a personal inventory by asking\"" },
+      "proposal": { "old": "צריך לערוך חשבון אישי", "new": "צריך לערוך בדיקה עצמית" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "תלמיד אחד שלו סיפר על מורה שמוצא מהר" },
+      "problem": "\"סיפר על מורה\" נשמע כאילו מדובר במורה אחר. הכוונה לסייקוטה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3987-3988: \"If you have a personality weakness, he finds it—fast\"" },
+      "proposal": { "old": "תלמיד אחד שלו סיפר על מורה שמוצא מהר את החולשה באישיות של מי שעובד איתו.", "new": "תלמיד אחד שלו סיפר שסייקוטה מוצא מהר את החולשה באישיות של מי שעובד איתו." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "ביקר נידרהופר את מעקב המגמה" },
+      "problem": "\"ביקר את מעקב המגמה\" נקרא בקלות כביקור, ובלי ניקוד גם מנוע ההקראה עלול לטעות.",
+      "proposal": { "old": "ביקר נידרהופר את מעקב המגמה", "new": "מתח נידרהופר ביקורת על מעקב המגמה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "עשרת אלפים הסיבובים האחרונים" },
+      "problem": "שגיאת סמיכות: לפני שם עצם מיודע באה צורת הנסמך \"אלפי\".",
+      "proposal": { "old": "עשרת אלפים הסיבובים", "new": "עשרת אלפי הסיבובים" },
+      "confidence": 0.97
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "מכוון בכוונה לתשואה" },
+      "problem": "כפילות \"מכוון בכוונה\".",
+      "proposal": { "old": "פרקר, למשל, מכוון בכוונה לתשואה נמוכה יותר", "new": "פרקר, למשל, שואף בכוונה לתשואה נמוכה יותר" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "בין כאחד עשר לכשלושים ואחד אחוז" },
+      "problem": "התחילית \"כ\" אחרי \"בין\" ואחרי \"ל\" מסורבלת וקשה להקראה.",
+      "proposal": { "old": "נעה בין כאחד עשר לכשלושים ואחד אחוז", "new": "נעה, בקירוב, בין אחד עשר לשלושים ואחד אחוז" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "שהוא הכי לא אוהב" },
+      "problem": "\"הכי לא אוהב\" הוא משלב דיבורי.",
+      "proposal": { "old": "הן אלה שהוא הכי לא אוהב", "new": "הן אלה שהוא אוהב פחות מכולן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "ועוד פחות מזה סיכון של אסון" },
+      "problem": "תרגום שאילה של let alone. קשה להבנה בשמיעה ראשונה.",
+      "proposal": { "old": "ועוד פחות מזה סיכון של אסון", "new": "ובוודאי שלא את הסיכון לאסון" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "עד למגבלה המותרת" },
+      "problem": "\"מגבלה מותרת\" היא כפילות, ולא ברור שמדובר בתקרת העלייה היומית בבורסה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 1781: \"the market was closing limit up\"" },
+      "proposal": { "old": "עד למגבלה המותרת", "new": "עד לתקרת העלייה היומית" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "את המשפטים שהמועמדים סימנו כנכונים או לא נכונים" },
+      "problem": "\"המשפטים שהמועמדים סימנו כנכונים או לא נכונים\" נשמע כאילו הספר מביא את תשובותיהם. אלה המשפטים שהתבקשו לסמן.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 4729: \"The following true/false questions were sent out\"" },
+      "proposal": { "old": "שהמועמדים סימנו כנכונים או לא נכונים", "new": "שהמועמדים התבקשו לסמן כנכונים או לא נכונים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "אצל אברהם, אלף דולר מתחילת ספטמבר נעשו עד עשרים וארבעה באוקטובר" },
+      "problem": "\"אלף דולר מתחילת ספטמבר נעשו עד...\" מגושם וקשה למעקב בהקראה.",
+      "proposal": { "old": "אצל אברהם, אלף דולר מתחילת ספטמבר נעשו עד עשרים וארבעה באוקטובר לאלף מאה שלושים ושבעה בערך.", "new": "אלף דולר שהושקעו אצל אברהם בתחילת ספטמבר היו שווים בעשרים וארבעה באוקטובר בערך אלף מאה שלושים ושבעה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 58, "quote": "גדול יותר מפי שניים וחצי מההפסד הממוצע" },
+      "problem": "מבנה ההשוואה \"גדול יותר מפי ... מ\" אינו תקין ומבלבל.",
+      "proposal": { "old": "הרווח הממוצע היה גדול יותר מפי שניים וחצי מההפסד הממוצע", "new": "הרווח הממוצע היה גדול פי יותר משניים וחצי מההפסד הממוצע" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 61, "quote": "להפסיד מעט והרבה פעמים" },
+      "problem": "\"מעט והרבה פעמים\" נשמע בהקראה כסתירה.",
+      "proposal": { "old": "להפסיד מעט והרבה פעמים", "new": "לספוג הרבה הפסדים קטנים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "מנהל השקעות שאמר על אנרון שקנה את המניה כל הדרך למטה" },
+      "problem": "\"שאמר על אנרון שקנה\" קשה לפענוח בקריאה ראשונה, ו\"כל הדרך למטה\" הוא תרגום שאילה.",
+      "proposal": { "old": "מנהל השקעות שאמר על אנרון שקנה את המניה כל הדרך למטה", "new": "מנהל השקעות שאמר שהמשיך לקנות את מניית אנרון לאורך כל הירידה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "יוצרות חום של עשרה" },
+      "problem": "חסרה היחידה: עשרה אחוזים.",
+      "proposal": { "old": "יוצרות חום של עשרה.", "new": "יוצרות חום של עשרה אחוזים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "סיילם אברהם, שהכיר את פרקר" },
+      "problem": "בסיכום המאושר של סוחר הצבים השלם האזכור הראשון מנוקד, \"אֵייבְּרַהַם\", כדי שלא ייקרא אברהם. כאן אין ניקוד.",
+      "proposal": { "old": "סיילם אברהם, שהכיר את פרקר", "new": "סיילם אֵייבְּרַהַם, שהכיר את פרקר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 5, "quote": "לכן לעולם אין נכנסים בו בתחתית המדויקת" },
+      "problem": "\"לעולם אין נכנסים בו... או יוצאים\" מסורבל.",
+      "proposal": { "old": "לכן לעולם אין נכנסים בו בתחתית המדויקת או יוצאים בפסגה המדויקת", "new": "לכן בשיטה הזאת לא נכנסים אף פעם בתחתית המדויקת ולא יוצאים בפסגה המדויקת" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 35, "quote": "קובל קורא את זהות המנצחים בטבלת הביצועים" },
+      "problem": "\"קורא את זהות המנצחים\" הוא ניסוח לא טבעי.",
+      "proposal": { "old": "קובל קורא את זהות המנצחים בטבלת הביצועים.", "new": "קובל לומד מטבלת הביצועים מי היו המנצחים." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 36, "quote": "בפוטבול, הוא מדמה" },
+      "problem": "\"הוא מדמה\" אינו ברור כאן.",
+      "proposal": { "old": "בפוטבול, הוא מדמה,", "new": "הוא משווה זאת לפוטבול:" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 37, "quote": "ליזם יש שיעור עלוב" },
+      "problem": "\"שיעור עלוב\" בלי \"הצלחה\" נשמע קטוע.",
+      "proposal": { "old": "ליזם יש שיעור עלוב:", "new": "ליזם יש שיעור הצלחה עלוב:" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 57, "quote": "לדעתו, הבלבול בא מתרבות מסחר" },
+      "problem": "\"הבלבול\" מופיע בלי שנאמר קודם איזה בלבול.",
+      "proposal": { "old": "לדעתו, הבלבול בא מתרבות מסחר", "new": "לדעתו, הביקורת נובעת מבלבול שמקורו בתרבות מסחר" },
+      "confidence": 0.65
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Patrick Welton", "he": "וֶולטון", "variants": [] },
+    { "en": "Bill Dunn", "he": "ביל דאן", "variants": [] },
+    { "en": "John W. Henry", "he": "ג'ון הנרי", "variants": ["גון הנרי"] },
+    { "en": "David Harding", "he": "דייוויד הרדינג", "variants": [] },
+    { "en": "Ed Seykota", "he": "סייקוטה", "variants": [] },
+    { "en": "Salem Abraham", "he": "סיילם אברהם", "variants": [] }
+  ]
+}

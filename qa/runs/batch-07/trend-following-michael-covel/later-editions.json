@@ -1,0 +1,65 @@
+{
+  "slug": "trend-following-michael-covel",
+  "copy_edition": "Trend Following (Updated Edition): Learn to Make Millions in Up or Down Markets, FT Press (Pearson), first printing February 2009, ISBN 9780137020188 (qa/copies.json: 2009 edition, 467 pages)",
+  "later_editions": [
+    {
+      "edition": "Fifth edition, revised; new subtitle 'How to Make a Fortune in Bull, Bear and Black Swan Markets'; foreword by Barry L. Ritholtz; 688 pages",
+      "year": 2017,
+      "publisher": "John Wiley & Sons (Wiley Trading)",
+      "isbn": "9781119371878",
+      "source_url": "https://www.oreilly.com/library/view/trend-following-5th/9781119371878"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה החמישית יצאה ב-2017 ב-Wiley. עמוד זכויות היוצרים שלה מציין שהמהדורה הרביעית היא זו של FT Press מ-2009, כלומר העותק שלנו הוא המהדורה שקדמה לה.",
+      "source_url": "https://download.e-bookshelf.de/download/0009/7798/39/L-X-0009779839-0035214467.XHTML/index.xhtml",
+      "evidence": "Copyright page in the front-matter excerpt: copyright 2017 Michael W. Covel, John Wiley & Sons; fourth edition published by FT Press in 2009; ISBN 9781119371878 (hardback)."
+    },
+    {
+      "fact_he": "תיאור הספר מכריז על שבעה ראיונות חדשים ועל חומר מחקרי.",
+      "source_url": "https://www.oreilly.com/library/view/trend-following-5th/9781119371878",
+      "evidence": "Description: \"with 7 brand new interviews and research proof from his one of kind network\""
+    },
+    {
+      "fact_he": "הספר מחולק לשלושה חלקים: עקרונות (פרקים 1 עד 11), ראיונות (12 עד 18) ומחקר (19 עד 28). אחד עשר הפרקים הראשונים מקבילים בנושאיהם לאחד עשר פרקי העותק; חלקי הראיונות והמחקר אינם בתוכן העניינים של העותק.",
+      "source_url": "https://www.oreilly.com/library/view/-/9781119371878/",
+      "evidence": "Table of contents: Section I Trend Following Principles, Section II Interviews, Section III Research. Compared with the contents pages of the copy (PDF pages 10-13)."
+    },
+    {
+      "fact_he": "שבעת המרואיינים: אד סייקוטה, מרטין לואק, ז'אן-פיליפ בושו, יואן קירק, אלכס גרייזרמן, קמפבל הארווי ולאסה הייה פדרסן.",
+      "source_url": "https://www.oreilly.com/library/view/trend-following-5th/9781119371878",
+      "evidence": "Chapters 12-18 are titled by interviewee: Ed Seykota, Martin Lueck, Jean-Philippe Bouchaud, Ewan Kirk, Alex Greyserman, Campbell Harvey, Lasse Heje Pedersen."
+    },
+    {
+      "fact_he": "פרק 19, מאת אלכס גרייזרמן וקתרין קמינסקי, בוחן אפיון פשוט של מעקב מגמה על פני כ-800 שנות נתונים. הכותבים עצמם מסייגים את איכות הנתונים ומזכירים הטיות.",
+      "source_url": "https://www.oreilly.com/library/view/trend-following-5th/9781119371878/c19.xhtml",
+      "evidence": "\"This chapter examines a simple characterization of trend following using roughly 800 years of financial data.\" The preview also calls the data \"crude\"."
+    },
+    {
+      "fact_he": "פרק 20 בוחן מגמות על פני מאתיים שנה, כולל חוזים עתידיים מאז 1960.",
+      "source_url": "https://www.oreilly.com/library/view/trend-following-5th/9781119371878",
+      "evidence": "Chapter 20 'Two Centuries of Trend Following'; sub-headings 'Trend Following on Futures since 1960' and 'Trend over Two Centuries'."
+    },
+    {
+      "fact_he": "פרק 22 עוסק בהערכת אסטרטגיות מסחר: בדיקות מרובות, תגליות שווא, הפחתת יחס שארפ ובדיקה מחוץ למדגם. זה נוגע ישירות לביקורת על בחירה בדיעבד.",
+      "source_url": "https://www.oreilly.com/library/view/trend-following-5th/9781119371878",
+      "evidence": "Chapter 22 'Evaluating Trading Strategies'; sub-headings 'Two Views of Multiple Testing', 'False Discoveries and Missed Discoveries', 'Haircutting Sharpe Ratios', 'In Sample and Out of Sample'."
+    },
+    {
+      "fact_he": "פרקי מחקר נוספים עוסקים בניהול סיכונים, בקרנות חוזים מנוהלות ובשילוב של מגמה עם תשואת החזקה (carry).",
+      "source_url": "https://www.oreilly.com/library/view/trend-following-5th/9781119371878",
+      "evidence": "Chapter 24 'Risk Management'; chapter 26 'Why Tactical Macro Investing Still Makes Sense' (sub-heading 'Managed Futures'); chapter 27 'Carry and Trend in Lots of Places'."
+    },
+    {
+      "fact_he": "ההקדמה של בארי ריטהולץ חדשה במהדורה זו.",
+      "source_url": "https://www.oreilly.com/library/view/trend-following-5th/9781119371878/b_05.xhtml",
+      "evidence": "Acknowledgments: \"For this 5th edition a big thank you goes out to Barry Ritholtz for his new foreword contribution.\""
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "במהדורה החמישית, שיצאה בשנת אלפיים ושבע עשרה בהוצאת וויילי, הספר התרחב מאוד. לפי תיאור הספר ותוכן העניינים שלו, נוספו שבעה ראיונות חדשים, ובהם שיחות עם אד סייקוטה, עם מרטין לואק ועם החוקר קמפבל הארווי, וגם חלק שלם של פרקי מחקר. אחד מהם, של אלכס גרייזרמן וקתרין קמינסקי, בוחן כלל פשוט של מעקב מגמה על פני כשמונה מאות שנות נתונים. הכותבים עצמם מזהירים שהנתונים גסים ושיש בהם הטיות אפשריות.\n\nפרק אחר עוסק בשאלה איך להעריך אסטרטגיית מסחר אחרי שנבדקו רעיונות רבים, וכמה מן ההצלחה שנמצאה עלולה להיות תגלית שווא. זו שאלה שחשוב לשאול גם על הנתונים במהדורה שעליה מבוססת הסקירה. הפרקים החדשים לא נקראו לצורך הסקירה, ולכן היא מציינת את נושאיהם ולא את מסקנותיהם.",
+  "placement": "Immediately before the heading '## מקורות והיקף הסקירה', after the summary's last paragraph. In the text now on disk that paragraph opens 'בסיום, טרנד פולואינג מבקש ללמד'; if the rewrite has a closing paragraph, the addition may read better just before it.",
+  "sources_md": "- [Trend Following, 5th Edition, Wiley, 2017: description and table of contents (O'Reilly)](https://www.oreilly.com/library/view/trend-following-5th/9781119371878)\n- [Trend Following, 5th Edition, chapter 19 preview: A Multicentennial View of Trend Following](https://www.oreilly.com/library/view/trend-following-5th/9781119371878/c19.xhtml)",
+  "notes": "SOURCES: wiley.com itself was not opened. The description and contents come from O'Reilly, which distributes the Wiley e-book, and the front matter from an e-book distributor's excerpt. The author's editions page (trendfollowing.com/translations/) was refused by the session's URL allowlist. LATER THAN 2017: two searches surfaced no sixth or later edition; this is absence of evidence, not confirmation. EDITION COUNT: the fifth edition's copyright page calls the 2009 FT Press book the fourth edition, while the copy's own afterword calls itself the third edition since 2004. Safer to say 'the 2009 updated edition' and not number it. NOT NEW, do not present as additions: the 1987 crash is a separate event in the fifth edition's chapter 4 (Black Monday), but the copy already discusses it in chapter 4 (charts 4.43-4.44); Ed Seykota is already profiled in the copy, only the interview is new. NOT VERIFIED: which chapters the publisher regards as new (inferred by comparing the two tables of contents); how far performance data in chapters 1-11 was updated; whether the copy's appendices (stocks research, performance tables) were kept; authors of chapters 20-28, which the pages opened do not name. DATED CLAIMS: performance tables in the copy end in 2008, so any performance claim in the summary should be dated to that point. SPELLING: O'Reilly's page text gives 'Kathryn Kaminsky'; check the spelling. Hebrew forms of Lueck, Greyserman, Kaminsky, Harvey and Ritholtz were not found in this book's glossary scope and need a decision; סייקוטה follows qa/glossary.yml. STATE OF THE SUMMARY: when this was written, content/books/trend-following-michael-covel.md was still the old text based on reviews (it says the book was not read in full), so placement must be checked against the rewrite. Web calls used: 12 of 12."
+}
