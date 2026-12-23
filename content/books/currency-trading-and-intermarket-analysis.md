@@ -4,11 +4,12 @@ title: Currency Trading and Intermarket Analysis
 title_he: מסחר במטבעות וניתוח בין-שוקי
 author: Ashraf Laïdi
 author_he: אשרף לאידי
-year: 2008
+year: 2009
 category: macro-central-banks
 status: planned
+blurb: "אשרף לאידי מסביר איך מטבעות קשורים לזהב, לנפט, לריבית, לבורסות ולגירעונות של ארצות הברית, ומתי הקשרים האלה נשברו. הוא עובר על תולדות הדולר מסוף הסכם ברטון וודס ועד 2008, ומציג כלים כמו מדדים של תיאבון לסיכון, עקום התשואות והיחס בין הזהב לנפט. הנתונים והתחזיות בספר הם מאמצע 2008 או קודם לכן."
 note: מטבעות מול ריביות, סחורות ומניות
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-23
 ---
 

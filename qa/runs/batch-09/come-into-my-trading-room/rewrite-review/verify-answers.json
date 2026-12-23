@@ -1,0 +1,53 @@
+{
+  "book": "come-into-my-trading-room",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "resolved_problems": [
+    {
+      "severity": "major",
+      "check": "answer_not_applied",
+      "location": "qa/glossary.yml:6225-6281 וגם רשומות terms של הספר",
+      "entry": "scope: [\"come-into-my-trading-room\"]",
+      "body": null,
+      "problem": "אסף קיבל ב-q2 את ההמלצה להוסיף את המונחים עם scope לשני ספרי אלדר, זה וגם the-new-trading-for-a-living. בכל הרשומות החדשות רשום רק הספר הזה.",
+      "action": "להוסיף \"the-new-trading-for-a-living\" ל-scope של הרשומות החדשות מהספר הזה שמופיעות ב-glossary_candidates (המסך המשולש, מדד הכוח, שיטת האימפולס, אזור הבטיחות, זנב הקנגורו, כלל שני האחוזים, כלל ששת האחוזים והשאר). אם זה נדחה בכוונה כי הסיכום השני מוחזק, לרשום זאת ב-why ולדווח לאסף."
+    },
+    {
+      "severity": "minor",
+      "check": "glossary",
+      "location": "qa/glossary.yml:6225 (en: \"Alexander Elder\")",
+      "entry": "אלכסנדר אלדר",
+      "body": "אלכסנדר אֶלְדֶר (פעם אחת, בפתיחה; בהמשך \"אלדר\" בלי ניקוד)",
+      "problem": "הצורה במילון אינה זהה לצורה בגוף הסיכום.",
+      "action": "לשנות ל-he: \"אלכסנדר אֶלְדֶר\", או להשאיר במודע: ה-why כבר מתעד את הניקוד באזכור הראשון."
+    }
+  ],
+  "checks": {
+    "body": "גוף הסיכום זהה תו בתו ל-HEAD. אין בסבב הזה שינוי בגוף, ולכן אין הכרעות עם round: answers.",
+    "lint": "node scripts/qa-lint.mjs: ‏0 ממצאים, קוד יציאה 0.",
+    "later_editions": "לא נוסף מידע ממהדורות מאוחרות בסבב הזה, ולכן לא נפתחו מקורות מחדש.",
+    "front_matter": "נוסף blurb בלבד, זהה לנוסח שאושר ב-q1. שאר השדות לא השתנו.",
+    "blurb": "נכון מול העותק: שרפרף של שלוש רגליים, המסך המשולש, כלל שני האחוזים לעסקה וכלל ששת האחוזים לחודש, ויומן מסחר. \"אין אינדיקטור מושלם\": בעותק There is no perfect or ultimate indicator. \"רוב הסוחרים מפסידים\": בעותק the majority, by definition, must lose. בלי ציווי ובלי ייעוץ השקעות.",
+    "macd": "הרשומה MACD אושרה בצורה המלאה, והיא זהה לגוף.",
+    "glossary_recheck": "כל הרשומות החדשות מהספר קיבלו גם את ה-scope של the-new-trading-for-a-living, כמו שאושר ב-q2, ושם המחבר מנוקד כמו בפתיחה. כל הרשומות החדשות ב-scope של הספר נבדקו שוב מול הגוף, כולל הניקוד, ואין פער. lint נקי."
+  },
+  "notes": [
+    "רשומות קיימות שה-scope שלהן הורחב, והגוף מנקד אותן: ג'רלד אפל (בגוף אָפֵּל), לונג טרם קפיטל מנג'מנט (בגוף טֶרְם), צ'אק לבו (בגוף לֶבּוֹ). האותיות זהות, והעורך השאיר במודע את הכתיב שבמילון."
+  ],
+  "summary": "הסיכום, ה-front matter וה-blurb תקינים ונכונים מול העותק. פערי המילון שנמצאו בבדיקה הראשונה תוקנו ואומתו: כל הרשומות החדשות מהספר קיבלו גם את ה-scope של the-new-trading-for-a-living, כמו שאושר ב-q2, ושם המחבר מנוקד כמו בפתיחה. לא נשארה בעיה פתוחה."
+}

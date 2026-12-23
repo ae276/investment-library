@@ -1,0 +1,45 @@
+{
+  "book": "japanese-candlestick-charting-techniques",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "בדיקה חוזרת אחרי תיקון המילון: נבדק qa/glossary.yml בלבד. lint של הספר נקי, גם עם --include-draft.",
+    "MACD: בגוף היו שני אזכורים ולא אחד, כפי שהעורך תיעד. השם המלא תואם ל-Moving Average Convergence-Divergence (שורה 16780 בעותק), והקדמת ענן כהה מכסה בכמעט שבוע תואמת לשורות 16957-16959. לא נשאר בגוף 'אם איי סי די'.",
+    "דברי הסיום: 'עשוי להיות חשוב בעיניו יותר' תואם ל-may be more important (18769-18771).",
+    "blurb ו-note זהים מילה במילה לנוסחים שאסף אישר ב-q1 וב-q2. ב-blurb אין ציווי או המלצה, ו'אינם נותנים יעדי מחיר' נתמך בשורות 883-884 בעותק. שנת 1991 נתמכת בשורות 747-748.",
+    "later-editions.json: ההמלצה היא none ולא נוסף מידע, ולכן לא נדרשה בדיקת מקור ברשת.",
+    "לא חוסם: ב-q3 צוין שהגיית השם Nison לא אומתה. ההערה אינה ברשומה Steve Nison במילון, וכדאי להוסיף אותה ל-why כדי שיאזינו לדגימה לפני ההקלטה."
+  ],
+  "summary": "שני השינויים בגוף מכוסים בהכרעות ונאמנים לעותק, וה-front matter תואם לתשובות אסף. שתי הבעיות שנמצאו במילון, ה-scope והניקוד, תוקנו ונבדקו שוב. אין בעיה פתוחה.",
+  "resolved_problems": [
+    {
+      "severity": "major",
+      "location": "qa/glossary.yml, כל הרשומות החדשות מ-batch-09 של הספר (לא כולל MACD)",
+      "problem": "תשובת אסף ל-q3 הוחלה חלקית. ההמלצה שהתקבלה היא scope רחב, לספר הזה ולספרי הנרות האחרים שברשימה, אבל בכל הרשומות החדשות ה-scope הוא הספר הזה בלבד. זו האפשרות השנייה בשאלה, שלא נבחרה.",
+      "action": "המתזמר: להוסיף ל-scope של שמות התבניות והמונחים את beyond-candlesticks, the-candlestick-course, candlestick-charting-explained, candlestick-charting-for-dummies, getting-started-in-candlestick-charting, candlestick-and-pivot-point-trading-triggers. לדוג'י, ענן כהה מכסה, כוכב ערב וכוכב בוקר להוסיף גם את technical-analysis-of-the-financial-markets-john-murphy, שבו הן כבר מופיעות. אם הצמצום מכוון, צריך אישור של אסף.",
+      "resolution": "תוקן ונבדק: בכל הרשומות החדשות ה-scope כולל את הספר ואת ששת ספרי הנרות האחרים, ול-doji, dark-cloud cover, evening star ו-morning star נוסף הסיכום של מרפי."
+    },
+    {
+      "severity": "minor",
+      "location": "qa/glossary.yml, הרשומות dark-cloud cover, harami, harami cross, Seiki Shimizu, Munehisa Homma",
+      "problem": "הצורה במילון אינה זהה לגוף בניקוד. בגוף: ענן כהה מְכַסֶּה (בכל 4 האזכורים), הָרָאמִי וצלב הָרָאמִי (בשני האזכורים, ולא רק בראשון כפי שכתוב ב-why), סֵייקִי שימיזו (האזכור היחיד), מוּנֶהִיסָה הוֹמָא (באזכור הראשון, ובהמשך הומא). במילון כולן בלי ניקוד, ורק ברשומות של הראמי יש הערה על הניקוד.",
+      "action": "המתזמר: לכתוב ב-he את ארבע הצורות הראשונות בניקוד שבגוף, ולתקן את ה-why של הראמי. למונהיסה הומא: לכתוב מוּנֶהִיסָה הוֹמָא, ולציין ב-why שהניקוד באזכור הראשון בלבד. אין לשנות את הגוף.",
+      "resolution": "תוקן ונבדק: חמש הצורות זהות לגוף, כולל הניקוד, וההערות על הניקוד ברשומות של הומא ושל הראמי נכונות."
+    }
+  ]
+}

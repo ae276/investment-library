@@ -1981,7 +1981,7 @@
       "weighted": 5
     },
     "come-into-my-trading-room": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-23",
       "run": "batch-09",
       "scores": {
@@ -1989,69 +1989,13 @@
         "fidelity": 5,
         "coverage": 5,
         "structure": 5,
-        "language": 4,
+        "language": 5,
         "audio": 5
       },
-      "weighted": 4.9
+      "weighted": 5
     },
     "currency-trading-and-intermarket-analysis": {
-      "state": "needs-decision",
-      "date": "2026-12-23",
-      "run": "batch-09",
-      "scores": {
-        "accuracy": 4,
-        "fidelity": 4,
-        "coverage": 5,
-        "structure": 5,
-        "language": 5,
-        "audio": 4
-      },
-      "weighted": 4.4
-    },
-    "fixed-income-securities-and-derivatives-handbook": {
-      "state": "needs-decision",
-      "date": "2026-12-23",
-      "run": "batch-09",
-      "scores": {
-        "accuracy": 5,
-        "fidelity": 4,
-        "coverage": 5,
-        "structure": 5,
-        "language": 4,
-        "audio": 4
-      },
-      "weighted": 4.6
-    },
-    "japanese-candlestick-charting-techniques": {
-      "state": "needs-decision",
-      "date": "2026-12-23",
-      "run": "batch-09",
-      "scores": {
-        "accuracy": 5,
-        "fidelity": 4,
-        "coverage": 5,
-        "structure": 4,
-        "language": 4,
-        "audio": 4
-      },
-      "weighted": 4.5
-    },
-    "mastering-the-trade": {
-      "state": "needs-decision",
-      "date": "2026-12-23",
-      "run": "batch-09",
-      "scores": {
-        "accuracy": 5,
-        "fidelity": 5,
-        "coverage": 5,
-        "structure": 4,
-        "language": 4,
-        "audio": 4
-      },
-      "weighted": 4.7
-    },
-    "moneyball": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-23",
       "run": "batch-09",
       "scores": {
@@ -2060,54 +2004,110 @@
         "coverage": 5,
         "structure": 5,
         "language": 5,
-        "audio": 4
-      },
-      "weighted": 4.9
-    },
-    "technical-analysis-explained": {
-      "state": "needs-decision",
-      "date": "2026-12-23",
-      "run": "batch-09",
-      "scores": {
-        "accuracy": 5,
-        "fidelity": 5,
-        "coverage": 5,
-        "structure": 5,
-        "language": 5,
-        "audio": 4
-      },
-      "weighted": 4.9
-    },
-    "technical-analysis-of-stock-trends": {
-      "state": "needs-decision",
-      "date": "2026-12-23",
-      "run": "batch-09",
-      "scores": {
-        "accuracy": 4,
-        "fidelity": 5,
-        "coverage": 5,
-        "structure": 5,
-        "language": 4,
-        "audio": 4
-      },
-      "weighted": 4.5
-    },
-    "the-visual-investor": {
-      "state": "needs-decision",
-      "date": "2026-12-23",
-      "run": "batch-09",
-      "scores": {
-        "accuracy": 5,
-        "fidelity": 5,
-        "coverage": 5,
-        "structure": 5,
-        "language": 4,
         "audio": 5
       },
-      "weighted": 4.9
+      "weighted": 5
+    },
+    "fixed-income-securities-and-derivatives-handbook": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-09",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "japanese-candlestick-charting-techniques": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-09",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "mastering-the-trade": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-09",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "moneyball": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-09",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "technical-analysis-explained": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-09",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "technical-analysis-of-stock-trends": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-09",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "the-visual-investor": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-09",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
     },
     "university-of-berkshire-hathaway": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-23",
       "run": "batch-09",
       "scores": {
@@ -2115,10 +2115,10 @@
         "fidelity": 4,
         "coverage": 5,
         "structure": 4,
-        "language": 4,
-        "audio": 4
+        "language": 5,
+        "audio": 5
       },
-      "weighted": 4.5
+      "weighted": 4.7
     }
   }
 }

@@ -1,0 +1,43 @@
+{
+  "book": "the-visual-investor",
+  "round": "answers",
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "ג'רלד אפל (בגוף אַפֶּל) וויקס (בגוף וִיקְס): רשומות קיימות בלי ניקוד, והאותיות זהות. אין להסיר את הניקוד מהגוף.",
+    "\"רוטציה ענפית\", הצורה השנייה ברשומה sector rotation, אינה בגוף. לא חוסם."
+  ],
+  "checks": {
+    "body": "זהה ל-HEAD, תו אחר תו, כולל פרק המקורות. 45 פסקאות.",
+    "front_matter": "נוסף רק blurb, זהה לנוסח שאסף אישר ב-q1. note ו-author_he לא השתנו, לפי ההמלצה.",
+    "blurb": "תואם לעותק ולגוף: קהל רחב בלי ניסיון בתרשימים (שורה 1161), מהדורה שנייה (58), קשרים בין שווקים (1155), קרנות סל (1302), וההתמקדות בתקופה שסביב 2007 כמו בגוף. בלי ציווי ובלי ייעוץ השקעות.",
+    "glossary": "כל הנקודות מהבדיקה הראשונה נסגרו. פירוט ב-recheck.",
+    "decisions_json": "נוספו רק answered ו-answer.",
+    "lint": "0 ממצאים, גם עם --include-draft. הורץ שוב אחרי תיקון המילון."
+  },
+  "summary": "הגוף לא השתנה, ה-blurb מדויק, ושתי הנקודות במילון נסגרו.",
+  "recheck": {
+    "scope": "qa/glossary.yml, מצב הקובץ מ-17:23",
+    "previous_result": "fail",
+    "closed": [
+      "הרשומה \"מוצרי צריכה לא חיוניים\" נוספה, עם scope לשני ספרי מרפי.",
+      "Charles Dow, RSI, advance-decline line ו-Japanese yen כוללות עכשיו את הספר הגדול של מרפי ב-scope.",
+      "סם סטוֹבָל ושרמן ומריאן מַקְלֶלָן מנוקדים במילון כמו בגוף."
+    ]
+  }
+}
