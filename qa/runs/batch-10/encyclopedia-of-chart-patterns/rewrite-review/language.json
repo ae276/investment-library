@@ -1,0 +1,167 @@
+{
+  "book": "encyclopedia-of-chart-patterns",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, טבעית להקראה ואחידה, והמונחים המשותפים עם visual-guide-to-chart-patterns זהים. ממצא major אחד: \"בשיא המשולש\" נשמע כקודקוד של משולש ולא כתבנית. שאר הממצאים הם יחידות שהושמטו, משפטים קצרים שאינם מובנים בהקשבה ראשונה ושני אנשים בשם בוב.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 31, "quote": "בשיא המשולש הוא מביא עלייה מרשימה" },
+      "problem": "\"בשיא המשולש\" נשמע כ\"בנקודה הגבוהה של המשולש\". הכוונה לתבנית השיא המשולש (triple top) שהכזיבה. התבנית לא הוזכרה קודם בסיכום.",
+      "evidence": { "url": "book-copy", "line": "23292-23295", "excerpt": "If you find a triple top in which price drops less than 5% before shooting upward, buy it." },
+      "proposal": { "old": "בשיא המשולש הוא מביא עלייה מרשימה", "new": "בתבנית של שלוש פסגות באותו גובה, שנקראת שיא משולש, הוא מביא עלייה מרשימה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "תבנית ראש וכתפיים עובדת רוב הזמן" },
+      "problem": "אי התאמה במספר: המשפט ביחיד, והציטוט שאחריו ממשיך ברבים (\"שהן מצליחות\"). בספר הנושא ברבים.",
+      "evidence": { "url": "book-copy", "line": "169", "excerpt": "Does it mean they are successful 51% of the time or 90%" },
+      "proposal": { "old": "תבנית ראש וכתפיים עובדת רוב הזמן", "new": "תבניות ראש וכתפיים עובדות רוב הזמן" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ומיד אחר כך מכפיל את עצמו" },
+      "problem": "לא נאמר ביחס לאיזה רף השיעור קופץ ומוכפל, וקשה לעקוב בהקשבה.",
+      "evidence": { "url": "book-copy", "line": "2316-2319", "excerpt": "23% fail to decline more than 10% ... This nearly doubles again, to 45%" },
+      "proposal": { "old": "שיעור הכישלון קופץ בערך פי שלושה, ומיד אחר כך מכפיל את עצמו", "new": "שיעור הכישלון קופץ בערך פי שלושה כשהרף עולה מחמישה לעשרה אחוזים, ומוכפל שוב כשהוא עולה לחמישה עשר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "בולקובסקי מתיר להקדים" },
+      "problem": "\"להקדים\" בלי מושא: לא ברור מה מקדימים.",
+      "evidence": { "url": "book-copy", "line": "11421-11423", "excerpt": "there is no need to wait for confirmation ... before placing a trade" },
+      "proposal": { "old": "בולקובסקי מתיר להקדים, אבל רק למי שבטוח בזיהוי", "new": "בולקובסקי מתיר לקנות עוד לפני האישור, אבל רק למי שבטוח בזיהוי" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "ומכאן גם פיתוי אחד, תבנית שהכזיבה" },
+      "problem": "משפט מקוטע: לא ברור מהו הפיתוי ומה הקשר שלו לתבנית שהכזיבה.",
+      "proposal": { "old": "ומכאן גם פיתוי אחד, תבנית שהכזיבה. המחיר זז", "new": "ומכאן גם הפיתוי שבתבנית שהכזיבה. בתבנית כזאת המחיר זז" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "הגדול מוכר את השאר" },
+      "problem": "\"הגדול\" לבדו אינו מובן בהקשבה. הכוונה למשקיע הגדול.",
+      "proposal": { "old": "הגדול מוכר את השאר", "new": "המשקיע הגדול מוכר את השאר" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "מניה מכפילה כמעט את מחירה" },
+      "problem": "סדר מילים מגושם: \"כמעט\" צריך לבוא לפני הפועל.",
+      "proposal": { "old": "מניה מכפילה כמעט את מחירה", "new": "מניה כמעט מכפילה את מחירה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "הגיעה לארבעים וחמישה" },
+      "problem": "חסרה היחידה \"אחוזים\".",
+      "proposal": { "old": "הגיעה לארבעים וחמישה.", "new": "הגיעה לארבעים וחמישה אחוזים." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "בשנייה היא כבר אינה נחשבת, משום" },
+      "problem": "\"אינה נחשבת\" בלי השלמה נשמע כאילו הפריצה אינה נספרת כלל. הכוונה שאינה נחשבת כישלון.",
+      "proposal": { "old": "בשנייה היא כבר אינה נחשבת, משום", "new": "בשנייה היא כבר אינה נחשבת כך, משום" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "בהפסד של ארבע מאות ושלושים" },
+      "problem": "חסרה היחידה \"דולר\", והמספר נשאר תלוי.",
+      "proposal": { "old": "בהפסד של ארבע מאות ושלושים.", "new": "בהפסד של ארבע מאות ושלושים דולר." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "ושיעור הכישלון עשרה" },
+      "problem": "חסרה היחידה \"אחוזים\".",
+      "proposal": { "old": "ושיעור הכישלון עשרה.", "new": "ושיעור הכישלון עשרה אחוזים." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "בשמונה עשר דולר ורבע" },
+      "problem": "סדר לא טבעי של מספר, שבר ויחידה.",
+      "proposal": { "old": "בשמונה עשר דולר ורבע", "new": "בשמונה עשר ורבע דולר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "ולהרחיק את העצירה מהשפל של היום בפי אחד וחצי מזה או יותר" },
+      "problem": "\"להרחיק ... בפי אחד וחצי מזה\" מגושם וקשה להבנה בקריאה ראשונה.",
+      "proposal": { "old": "ולהרחיק את העצירה מהשפל של היום בפי אחד וחצי מזה או יותר", "new": "ולמקם את העצירה מתחת לשפל של היום, במרחק של פי אחד וחצי מהתנודה הזאת לפחות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "גם לו זה קרה" },
+      "problem": "לא ברור למי ומה קרה: המשפט הקודם עוסק בחמדנות של סקוט, והדוגמה שאחריו הפוכה (יציאה מוקדמת בעצירה). \"לו\" נשמע גם כמילת תנאי.",
+      "evidence": { "url": "book-copy", "line": "5879-5880", "excerpt": "a stop-loss order sold my position in Rohm & Haas for a $113 profit" },
+      "proposal": { "old": "גם לו זה קרה:", "new": "והמחבר מספר גם על החמצה משלו:" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "הסיפור של בוב מראה למה" },
+      "problem": "בפסקה 2 בוב הוא שותפו של המחבר לחדר. כאן בוב הוא דמות אחרת מסיפורי העסקאות, והשומע יחשוב שזה אותו אדם.",
+      "proposal": { "old": "הסיפור של בוב מראה למה.", "new": "סיפור על סוחר אחר, גם הוא בשם בוב, מראה למה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 16, "quote": "אבל לתוצאות יש לכך מחיר" },
+      "problem": "סדר מילים מסורבל.",
+      "proposal": { "old": "אבל לתוצאות יש לכך מחיר", "new": "אבל התוצאות משלמות על כך מחיר" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 29, "quote": "התהפך אחד הסימנים להצלחה לגמרי" },
+      "problem": "\"לגמרי\" רחוק מהפועל.",
+      "proposal": { "old": "התהפך אחד הסימנים להצלחה לגמרי", "new": "התהפך לגמרי אחד הסימנים להצלחה" },
+      "confidence": 0.8
+    }
+  ],
+  "glossary_candidates": []
+}

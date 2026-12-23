@@ -1,0 +1,169 @@
+{
+  "book": "trading-price-action-trends",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: גרף נקי שנקרא נר אחר נר מראה מה עושים המוסדות, ומי שמבחין בין מגמה לדשדוש, שוקל סיכוי, רווח והפסד ומקבל את אי הוודאות יכול להצטרף אליהם. הסיכום מציג אותה נכון, עם ההסתייגויות של ברוקס (ההסברים הם דעה, היתרון קטן, גם תבניות אמינות נכשלות). אין תוכן מומצא, אין ייעוץ השקעות ואין קידום של שירותי המחבר. התיקונים קטנים: ארבעה מקומות צמודים ללשון הספר בלי סימון, כשהמכסה של 8 ציטוטים כבר מלאה, כמה טענות בלי ייחוס, ושלושה אי-דיוקים בניסוח של כלל או מסקנה.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "קודם צריכה להישבר מגמת הירידה, ולהופיע תבנית." },
+      "problem": "ברוקס דורש שבירה של קו המגמה היורדת, לא של המגמה עצמה. פסקה 32 מסבירה ששבירת הקו עוד אינה היפוך, ולכן הניסוח כאן משנה את הכלל וסותר אותה.",
+      "evidence": { "url": "book-copy", "line": "14450-14451", "excerpt": "it must include a prior break of the bear trend line" },
+      "proposal": { "old": "קודם צריכה להישבר מגמת הירידה, ולהופיע תבנית.", "new": "קודם המחיר צריך לשבור את קו המגמה היורדת, ואחר כך צריכה להופיע תבנית." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "בני דור הבייבי בום ראו ארבעים אחוז מהחיסכון נעלמים רגע לפני הפנסיה, וניצלו כל עלייה כדי לברוח, בלי קשר לערך." },
+      "problem": "בספר המכירה בכל עלייה היא תחזית בלשון עתיד, והסיכום מוסר אותה כעובדה שקרתה. גם הנתון על ארבעים אחוז הוא של ברוקס, בלי מקור, ונאמר כאן בקול הסיכום.",
+      "evidence": { "url": "book-copy", "line": "14383-14386", "excerpt": "So what will they do? They will continue to sell every rally" },
+      "proposal": { "old": "בני דור הבייבי בום ראו ארבעים אחוז מהחיסכון נעלמים רגע לפני הפנסיה, וניצלו כל עלייה כדי לברוח, בלי קשר לערך.", "new": "לפי תיאורו, בני דור הבייבי בום ראו ארבעים אחוז מהחיסכון נעלמים רגע לפני הפנסיה, והוא צפה שימכרו בכל עלייה, בלי קשר לערך." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "ואחרי החזרה הזאת, הוא מדגיש, התבנית כבר אינה אומרת דבר על ההמשך." },
+      "problem": "נשמט שלב. לפי ברוקס החזרה לתחילת התעלה מביאה בדרך כלל תנועה חלקית בכיוון המקורי, ורק אחריה נגמר כוח הניבוי של התבנית. בשורות 16350-16352 הוא מסייג שאחרי הבדיקה ייתכנו דשדוש או מגמה לכל כיוון, ולכן זו השמטה ולא טעות מהותית.",
+      "evidence": { "url": "book-copy", "line": "16386-16388, 16211-16212", "excerpt": "After the bounce, traders should begin to look for other patterns" },
+      "proposal": { "old": "ואחרי החזרה הזאת, הוא מדגיש, התבנית כבר אינה אומרת דבר על ההמשך.", "new": "אחרי החזרה הזאת הוא מצפה לרוב לתנועה חלקית בכיוון המקורי, ומשם והלאה התבנית כבר אינה עוזרת לדעת מה יבוא." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "את ההבדל קבעו המקום והרצף, ולא הצורה." },
+      "problem": "מסקנה של הסיכום בלי ייחוס, והיא לא מדויקת: הנימוק הראשון של ברוקס לעדיפות הנר המאוחר הוא גוף הנר, שהוא חלק מהצורה. גם המשפט שלפניה מזכיר גוף ממשי.",
+      "evidence": { "url": "book-copy", "line": "7964-7986", "excerpt": "much better reversal bar setup because it had a decent-size bull body and it was the second attempt" },
+      "proposal": { "old": "את ההבדל קבעו המקום והרצף, ולא הצורה.", "new": "לפי ברוקס הכריעו המקום, הרצף וגוף הנר, ולא השם של הצורה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "את החזקים והחלשים מבחין ברוקס לפי המקום שבו הם פועלים." },
+      "problem": "ברוקס מגדיר את החזקים כסוחרים מוסדיים. מקום הפעולה הוא ההתנהגות שלהם, לא ההגדרה. בלי זה המאזין לא יודע מי הם החזקים, מושג שחוזר עד סוף הסיכום.",
+      "evidence": { "url": "book-copy", "line": "4751", "excerpt": "Strong bulls and bears are institutional traders" },
+      "proposal": { "old": "את החזקים והחלשים מבחין ברוקס לפי המקום שבו הם פועלים.", "new": "החזקים הם אצל ברוקס המוסדות, והם נבדלים מהחלשים במקום שבו הם פועלים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "מצליח לדבריו כמעט תמיד יותר מהראשון." },
+      "problem": "בהאזנה זה נשמע כאילו הניסיון השני מצליח כמעט תמיד. ברוקס אומר רק שהסיכוי שלו גבוה כמעט תמיד מזה של הראשון.",
+      "evidence": { "url": "book-copy", "line": "9665-9666", "excerpt": "almost always more likely to result in a profitable trade than a first entry" },
+      "proposal": { "old": "מצליח לדבריו כמעט תמיד יותר מהראשון.", "new": "הסיכוי שלו להצליח גבוה כמעט תמיד, לדבריו, מזה של הראשון." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "זו הגרסה המקובלת, הוא כותב, ולא חשוב אם היא נכונה." },
+      "problem": "שני משפטים רצופים שהם כמעט תרגום מילולי, בלי סימון כציטוט. בסיכום כבר יש 8 ציטוטים מסומנים, וזו המכסה, ולכן נדרש ניסוח עצמאי.",
+      "evidence": { "url": "book-copy", "line": "10958-10960", "excerpt": "That is the conventional logic and it is not important whether it is true." },
+      "proposal": { "old": "זו הגרסה המקובלת, הוא כותב, ולא חשוב אם היא נכונה. בשוק ענק, שמוסדות שולטים בו ורוב המסחר בו כנראה ממוחשב, הוא משער שהיא אינה גורם משמעותי.", "new": "הוא מביא אותו כהסבר הרווח, ואינו טורח לברר אם הוא נכון. לדעתו סביר שהלחץ הרגשי הזה שולי, כשרוב הפעילות באה ממוסדות וממחשבים." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "בשבילם, לפי ברוקס, אין מחיר נוח יותר מזה שנוצר כשהאופטימיות בשיאה." },
+      "problem": "כמעט תרגום מילולי של משפט בולט בספר, בלי סימון כציטוט ומעבר למכסה.",
+      "evidence": { "url": "book-copy", "line": "11336", "excerpt": "there is no better price to short than at the point of maximum bullishness" },
+      "proposal": { "old": "בשבילם, לפי ברוקס, אין מחיר נוח יותר מזה שנוצר כשהאופטימיות בשיאה.", "new": "ברוקס מסביר שדווקא ההתלהבות של הקונים נותנת להם מחיר מכירה טוב במיוחד." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "תמיד, הוא כותב, נשאר סיכוי של כארבעים אחוז להפך הגמור." },
+      "problem": "צמוד ללשון הספר ומוצג במילים 'הוא כותב', בלי הסימון שמשמש לשאר הציטוטים.",
+      "evidence": { "url": "book-copy", "line": "20748-20749", "excerpt": "there is always about a 40 percent chance that the exact opposite can happen" },
+      "proposal": { "old": "תמיד, הוא כותב, נשאר סיכוי של כארבעים אחוז להפך הגמור.", "new": "גם ביום שנראה ברור מראש, הוא מעריך את הסיכוי לתוצאה ההפוכה בערך בארבעים אחוז." },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "אנשים כמעט לא קופצים מאופטימיות לפסימיות בבת אחת, אלא אם קרה אירוע דרמטי ונדיר." },
+      "problem": "טענה של ברוקס על התנהגות סוחרים נאמרת בקול הסיכום כעובדה, ובמבנה שעוקב אחרי משפטי הספר.",
+      "evidence": { "url": "book-copy", "line": "14081-14083", "excerpt": "There is a gradual transition. A trader becomes less bullish, then neutral, and then bearish." },
+      "proposal": { "old": "אנשים כמעט לא קופצים מאופטימיות לפסימיות בבת אחת, אלא אם קרה אירוע דרמטי ונדיר. קודם הם מתלהבים פחות, ואחר כך אין להם דעה.", "new": "לפי ברוקס, מצב הרוח של הסוחרים מתחלף לרוב בהדרגה, ועובר דרך תקופה של היסוס. רק ידיעה חריגה במיוחד מקצרת את הדרך הזאת." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "הם מפסידים בין שלושים לשבעים אחוז מהעסקאות, וזו פשוט אחת מהן." },
+      "problem": "נתון גורף על כלל המוסדות נאמר כעובדה. בספר זו קביעה של ברוקס בלי מקור.",
+      "evidence": { "url": "book-copy", "line": "11008-11009", "excerpt": "all lose money on 30 to 70 percent of their trades" },
+      "proposal": { "old": "הם מפסידים בין שלושים לשבעים אחוז מהעסקאות, וזו פשוט אחת מהן.", "new": "לפי ברוקס, כל המוסדות מפסידים בין שלושים לשבעים אחוז מהעסקאות, וזו פשוט אחת מהן." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "אם המרחק גדול פי שלושה מהרגיל, קונים שליש, והסכום שבסיכון נשאר כשהיה." },
+      "problem": "כלל מסחר בלשון סתמית נשמע כהוראה של הסיכום. בספר זה תיאור של מה שעושים סוחרים מנוסים. אין כאן ממצא סיכון, כי המשפט הקודם מייחס את הפתרון לברוקס.",
+      "evidence": { "url": "book-copy", "line": "15363-15366", "excerpt": "If their risk is three times normal, they will buy only one-third of their usual size" },
+      "proposal": { "old": "אם המרחק גדול פי שלושה מהרגיל, קונים שליש, והסכום שבסיכון נשאר כשהיה.", "new": "הסוחרים המנוסים שהוא מתאר מסתפקים בשליש מהכמות כשהמרחק גדול פי שלושה מהרגיל, וכך הסכום שבסיכון נשאר כשהיה." },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "ויש גם סכנה הפוכה, מסחר צפוף." },
+      "problem": "ברוקס מייחס את המונח ואת ההסבר לסוחרי מניות, ובמקום אחר מסייג שזה רק גורם אחד מרבים. כאן שניהם נאמרים כעובדה.",
+      "evidence": { "url": "book-copy", "line": "15883-15884, 16392-16397", "excerpt": "Stock traders would describe this bull channel up to yesterday's high as a crowded trade." },
+      "proposal": { "old": "ויש גם סכנה הפוכה, מסחר צפוף.", "new": "ויש גם סכנה הפוכה, שסוחרי מניות קוראים לה מסחר צפוף." },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 61, "quote": "מה שנשאר מהכרך הראשון הוא בעיקר סדר של בדיקות." },
+      "problem": "סדר הבדיקות בן שלושת השלבים הוא סיכום של הכותב (במפת הכתיבה: synthesis), ואינו מופיע כך בספר. המאזין עלול לחשוב שזו רשימה של ברוקס.",
+      "evidence": { "url": "book-copy", "line": "21001-21102", "excerpt": "הפרק האחרון מסתיים בניתוח גרפים ואחריו דף המחבר; אין בו רשימת בדיקות מסכמת" },
+      "proposal": { "old": "מה שנשאר מהכרך הראשון הוא בעיקר סדר של בדיקות.", "new": "את הכרך הראשון אפשר לסכם, בניסוח שלנו ולא של ברוקס, כסדר של בדיקות." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 25, "quote": "הדוגמה הברורה ביותר לפרדוקס היא יום" },
+      "problem": "דירוג שאינו בספר. ברוקס מביא את היום הזה כדוגמה אחת, ודוגמה דומה נוספת בפרק 19.",
+      "evidence": { "url": "book-copy", "line": "6945-6961, 15801-15843", "excerpt": "The weak signal bars are an important ingredient in strong trends." },
+      "proposal": { "old": "הדוגמה הברורה ביותר לפרדוקס היא יום", "new": "דוגמה אחת לפרדוקס היא יום" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 6, "quote": "בפועל הוא עובד עם מסך אחד." },
+      "problem": "בספר מדובר בגרף אחד, לא במסך אחד. ההבדל חשוב כי הנקודה היא ויתור על גרפים ומדדים נוספים.",
+      "evidence": { "url": "book-copy", "line": "2030-2031", "excerpt": "All I need is a single chart on my laptop computer" },
+      "proposal": { "old": "בפועל הוא עובד עם מסך אחד.", "new": "בפועל הוא עובד עם גרף אחד." },
+      "confidence": 0.7
+    }
+  ]
+}

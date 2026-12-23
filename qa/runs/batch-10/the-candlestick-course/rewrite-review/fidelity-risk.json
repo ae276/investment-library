@@ -1,0 +1,129 @@
+{
+  "book": "the-candlestick-course",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: נר מקבל את משמעותו מהמגמה ומהמקום שבו הופיע, ואות נרות הוא כלי לשקילת סיכון מול סיכוי ולא סיבה מספקת לעסקה. הסיכום מציג אותה נכון ומייחס את הכללים לניסון. כל הדוגמאות שנבדקו מול העותק נמצאו בו, ששת הציטוטים מסומנים וקצרים, ואין ייעוץ, קידום שירותים או טענה פוגענית. הממצאים הם סייגים וקריטריונים שנשמטו, וכמה משפטי סוקר שאינם מסומנים בקול.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "ניסון אינו מכנה את הצירוף תבנית חדירה." },
+      "problem": "ניסון שולל רק את התואר תבנית חדירה קלאסית. ההגדרה בפרק השלישי אומרת שחציית האמצע רצויה, וכך גם פסקה 9 בסיכום. בניסוח הנוכחי שתי הפסקאות סותרות זו את זו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6098-6100: this was not a classic piercing pattern; שורות 2875-2876: preferably more than one-half of the black body's length" },
+      "proposal": { "old": "ניסון אינו מכנה את הצירוף תבנית חדירה.", "new": "ניסון אינו רואה בצירוף תבנית חדירה קלאסית." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "זו התקפת נגד שורית." },
+      "problem": "נשמט תנאי שהמחבר מדגיש: בהתקפת נגד הפתיחה צריכה להיות נמוכה בהרבה. באחת התשובות הוא פוסל שלוש מארבע דוגמאות רק בגלל התנאי הזה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3510-3511: It's important that the market initially opens deeply under the lows of the preceding session; וגם שורות 3638-3643" },
+      "proposal": { "old": "זו התקפת נגד שורית.", "new": "זו התקפת נגד שורית, ובה ניסון דורש שהפתיחה תהיה נמוכה בהרבה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "וצל תחתון שאורכו פי שניים מהגוף או יותר." },
+      "problem": "חסר הקריטריון השלישי לצורת הפטיש: בלי צל עליון, או עם צל עליון קצר מאוד. המחבר פוסל בגללו נר באחד התרגילים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 1886: It should have no, or a very short, upper shadow; שורות 2017-2018: scenario 2 has an upper shadow that is too long" },
+      "proposal": { "old": "וצל תחתון שאורכו פי שניים מהגוף או יותר.", "new": "צל תחתון שאורכו פי שניים מהגוף או יותר, וכמעט אין לו צל עליון." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "ניסון מחכה ליום הבא, לסגירה נמוכה יותר שתאשר את החולשה." },
+      "problem": "המחבר מציע לשקול המתנה, ומביא סגירה נמוכה יותר כאפשרות אחת לאישור. הסיכום מציג זאת ככלל קבוע שלו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2900-2901: consider waiting for bearish confirmation on the following session. This could be a lower close" },
+      "proposal": { "old": "ניסון מחכה ליום הבא, לסגירה נמוכה יותר שתאשר את החולשה.", "new": "ניסון מציע לשקול המתנה ליום הבא, למשל לסגירה נמוכה יותר שתאשר את החולשה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "אות היפוך מצדיק פוזיציה חדשה רק בכיוון המגמה הראשית" },
+      "problem": "כלל מסחר שנשמע בקול הסיכום, ובלשון חזקה מהמקור. בספר האות הוא סיבה לשקול פוזיציה, לא הצדקה לה. הניסוח גם מתנגש עם המסר של פסקה 12, שאות לבדו אינו מספיק.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 5401-5403: consider initiating a new position only if that signal is in the direction of the major trend" },
+      "proposal": { "old": "אות היפוך מצדיק פוזיציה חדשה רק בכיוון המגמה הראשית", "new": "לפי הרשימה, אות היפוך הוא סיבה לשקול פוזיציה חדשה רק אם הוא בכיוון המגמה הראשית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "מול אותן שתי רמות" },
+      "problem": "אחרי קרב החלונות המאזין יבין ששני החלונות האלה נשארים הרמות הקובעות עד סוף התרגיל. בספר הרמות מתחלפות: החלון העולה נשבר כבר בהמשך, ובמקומו באים חלון אחר, קווי מגמה ושיאים קודמים. מה שנשאר קבוע הוא השאלות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6092-6093: The close under the support at rising window 2 now means that the next potential support area is at rising window 1" },
+      "proposal": { "old": "מול אותן שתי רמות", "new": "מול אותן שתי שאלות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "זיהוי נכון ועסקה מוצלחת הם אפוא שני דברים נפרדים, והקורס מלמד בעיקר את הראשון, ומתרגל את השיקולים שלפני השני." },
+      "problem": "הערכה של הסוקר על מה שהקורס מלמד, שבאה מיד אחרי דברי ניסון ונשמעת כמו המשך שלהם. אין בספר משפט כזה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6362-6364: My goal is getting you comfortable with recognizing the patterns—even if they don't work as forecast" },
+      "proposal": { "old": "זיהוי נכון ועסקה מוצלחת הם אפוא שני דברים נפרדים, והקורס מלמד", "new": "ההתרשמות של הסיכום היא שזיהוי נכון ועסקה מוצלחת הם שני דברים נפרדים, ושהקורס מלמד" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "מהתשובות של ניסון עולות שלוש שאלות שכדאי לזכור יחד." },
+      "problem": "שלוש השאלות הן סידור של הסוקר. פרק המקורות אומר זאת, אבל הוא אינו מוקלט, והמאזין ישמע רשימה של ניסון.",
+      "evidence": { "url": "book-copy", "excerpt": "הסיכום של הספר, שורות 7473-7511, אינו כולל רשימת שאלות כזו; פרק המקורות בקובץ מציין שזה סידור של הסוקר" },
+      "proposal": { "old": "מהתשובות של ניסון עולות שלוש שאלות שכדאי לזכור יחד.", "new": "אפשר לסדר את התשובות של ניסון סביב שלוש שאלות. הסידור הוא של הסיכום, לא של הספר." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "והערה שאינה מהספר: ניסון מלמד דרך דוגמאות, ואינו מביא נתונים על שיעורי ההצלחה של התבניות." },
+      "problem": "הסיכום מביא רק את הסייגים הצנועים של ניסון, ולא את הטענות החזקות שלו לטובת הנרות: אותות אמינים ומוקדמים יותר מגרף עמודות, ושיעור גבוה יותר של עסקאות מוצלחות. בלי הטענה, המחבר נשמע זהיר משהוא, וההערה על היעדר נתונים מאבדת את ההקשר שלה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 269-271: when utilized correctly, can help preserve capital while increasing the percentage of successful trades; וגם שורות 478-480" },
+      "proposal": { "old": "והערה שאינה מהספר: ניסון מלמד דרך דוגמאות, ואינו מביא נתונים על שיעורי ההצלחה של התבניות.", "new": "במבוא ניסון טוען ששימוש נכון בנרות יכול לעזור להגדיל את שיעור העסקאות המוצלחות. והערה שאינה מהספר: הוא מלמד דרך דוגמאות, ואינו מביא נתונים שתומכים בטענה הזאת." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "פרט להערה המסומנת בפסקה האחרונה, לא נוספו לגוף הסיכום משפטים מחוץ לספר." },
+      "problem": "ההצהרה בפרק המקורות אינה מדויקת. יש בגוף גם משפטי הכללה של הסוקר, למשל בסוף פסקאות 9, 25, 26 ו-27.",
+      "evidence": { "url": "book-copy", "excerpt": "אין בעותק מקבילה למשפטי הסיום של הפסקאות האלה; בפסקה 25 המקור הוא רק שורות 6180-6183 ו-6250-6255" },
+      "proposal": { "old": "פרט להערה המסומנת בפסקה האחרונה, לא נוספו לגוף הסיכום משפטים מחוץ לספר.", "new": "פרט להערה המסומנת בפסקה האחרונה ולמשפטי הכללה של הסוקר בסוף כמה פסקאות, גוף הסיכום נשען על הספר בלבד." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 17, "quote": "נר שחור ארוך שנפתח בשיא היום, שנקרא אחיזת החגורה," },
+      "problem": "ההגדרה חלקית: הנר נפתח בשיא או סמוך לו, ונסגר בשפל או סמוך לו. הסגירה הנמוכה היא מה שהופך אותו לאישור.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2748-2749: opens at the high of the session and closes at or near the low of the session" },
+      "proposal": { "old": "נר שחור ארוך שנפתח בשיא היום, שנקרא אחיזת החגורה,", "new": "נר שחור ארוך שנפתח סמוך לשיא היום ונסגר סמוך לשפל, שנקרא אחיזת החגורה," },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 22, "quote": "גם השכיחות משנה." },
+      "problem": "ההערה על ריבוי נרות דוג'י באה מהפרק השני. כאן היא נשמעת כחלק מהסייג שניסון צירף לרשימת הכללים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2137-2138: If numerous doji have formed on a particular chart, do not view the development of a new doji as meaningful" },
+      "proposal": { "old": "גם השכיחות משנה.", "new": "בפרק השני הוא מוסיף שגם השכיחות משנה." },
+      "confidence": 0.8
+    }
+  ]
+}

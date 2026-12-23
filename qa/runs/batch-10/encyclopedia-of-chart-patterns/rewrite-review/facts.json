@@ -1,0 +1,92 @@
+{
+  "book": "encyclopedia-of-chart-patterns",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-370 טענות ב-46 הפסקאות (ספירה משוערת), כולן מול העותק עצמו ולא רק מול הערות הקוראים: כל אחוז נבדק עם מצב השוק (עולה או יורד) וכיוון הפריצה, וכן שמונת הציטוטים, התאריכים והדירוגים. לא נמצא מספר שגוי בטקסט המוקרא. חמישה אי-דיוקים קטנים בטקסט המוקרא ואחד בפרק המקורות, כולם minor; אין טענות שלא ניתנות לאימות. הציון 4 והשער מתייחסים לקובץ הסיכום. בנוסף נבדק הטקסט שהוצע ב-later-editions.json, שעדיין אינו בסיכום: העובדות עצמן מאומתות מול דף ההוצאה ואתר המחבר, אבל ההשוואה של הדגל הגבוה והצר מטעה, כי כלל הפריצה השתנה (facts-07, major על ההצעה בלבד). הנוסח שם טעון תיקון לפני שמכניסים אותו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "הסקרנות לגבי הגרפים הובילה אותו לספרייה" },
+      "problem": "לפי ההקדמה, מה שהביא אותו לספרייה היה תסכול מביצועי המניות שבחר, ולא סקרנות. הסקרנות מוזכרת בהקדמה בהקשר אחר: מדוע בתי ההשקעות שוכרים אנליסטים טכניים (שורה 151).",
+      "evidence": { "url": "book-copy", "line": "166-167", "excerpt": "I eventually got so frustrated with the performance of my stock selections that I decided to do my own research on technical analysis." },
+      "proposal": { "old": "הסקרנות לגבי הגרפים הובילה אותו לספרייה", "new": "התסכול מהמניות שבחר הוביל אותו לספרייה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "הסיפור של בוב מראה למה" },
+      "problem": "בוב שבפסקה 44 (פרק 24, אלסקה אייר) הוא עובד מפעל רכב בסיפור לדוגמה, ולא בוב של פסקה 2, השותף למשרד מההקדמה. בלי הבחנה המאזין יחשוב שזה אותו אדם.",
+      "evidence": { "url": "book-copy", "line": "11450-11451", "excerpt": "Employed as a blue collar worker in a nearby auto plant, he is happy" },
+      "proposal": { "old": "הסיפור של בוב מראה למה", "new": "סיפור לדוגמה על משקיע אחר, שגם שמו בוב, מראה למה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "שנים אחר כך הוא רואה מדפים ריקים ומוכר" },
+      "problem": "במשל טום אינו רואה מדפים ריקים. הוא מראיין לקוחות, והם מתלוננים שהסחורה שפורסמה אינה על המדפים. אחר כך הוא בודק ומגלה בעיית הפצה.",
+      "evidence": { "url": "book-copy", "line": "307-309", "excerpt": "they are all complaining about the same thing: The advertised goods are not on the shelves." },
+      "proposal": { "old": "הוא רואה מדפים ריקים ומוכר", "new": "הוא שומע מלקוחות על מדפים ריקים, מגלה בעיית הפצה ומוכר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "בין התבניות היורדות בשוק עולה זו המדורגת ראשונה" },
+      "problem": "הדירוג נכון (1 מתוך 21, שוק עולה, פריצה כלפי מטה), אבל המקום הראשון משותף: בטבלת הדירוג גם תחתית היהלום בפריצה כלפי מטה מקבלת 1.",
+      "evidence": { "url": "book-copy", "line": "28562-28563", "excerpt": "Diamond Bottoms, down | breakout | 3 | 8 | 4 | 1" },
+      "proposal": { "old": "זו המדורגת ראשונה", "new": "זו המדורגת ראשונה, יחד עם תחתית היהלום" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "שותפו לחדר, בוב" },
+      "problem": "בוב היה שותפו למשרד בעבודה. שותף לחדר נשמע כמו שותף לדירה.",
+      "evidence": { "url": "book-copy", "line": "118", "excerpt": "Bob, my office mate, used the same newspaper to select his stocks." },
+      "proposal": { "old": "שותפו לחדר, בוב", "new": "שותפו למשרד, בוב" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "הם מבוססים על מניות אמריקאיות מאמצע 1991 עד 2004" },
+      "problem": "בפרק המקורות (לא מוקרא). התקופה נכונה לרוב הספר, אבל פרק 55, שממנו באה פסקה 35, נשען על נתונים מינואר 1988, ובקבוצת הזינוקים של 10% מסוף 1987.",
+      "evidence": { "url": "book-copy", "line": "25060-25061; 25094-25095", "excerpt": "I used about 250 stocks to collect the data from as early as January 1988 to June 2004." },
+      "proposal": { "old": "מאמצע 1991 עד 2004", "new": "מאמצע 1991 עד 2004 (בפרק על זינוקים חדים ביום אחד, מ-1987 או 1988)" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": null, "quote": "later-editions.json, השדה proposed_he, פסקה שנייה: הדגל הגבוה וההדוק" },
+      "problem": "חל על הטקסט המוצע בלבד, ולא על קובץ הסיכום. המספרים נכונים (אתר: מקום 30 מ-39, כישלון 15%, עלייה 39%; עותק, שורות 10336-10351: מקום 1 מ-23, 0%, 69%), אבל ההשוואה מטעה: בעותק די בסגירה מעל קו המגמה של הדגל או מעל השיא, הנמוך מביניהם (שורות 10459-10461), והאתר דורש סגירה מעל השיא ואומר שזה שונה ממה שכתוב בספר. חלק מהירידה הוא תוצאה של שינוי ההגדרה. בעותק עצמו: 4% מעל השיא מול 21% מעל הקו (שורה 10495). עוד שלושה תיקונים באותו נוסח: (א) הדירוגים הם מתוך 36 ו-39, מול 21 ו-23 בעותק, ולכן אינם ברי השוואה ויש להשמיטם או לומר זאת; (ב) \"נכשלות היום\": המחקר מסתיים ב-2008, ולדף אין תאריך; (ג) שמות התבניות בסיכום הם \"הדגל הגבוה והצר\" ו\"ראש וכתפיים\", ולא \"הגבוה וההדוק\" ו\"ראש וכתפיים בפסגה\".",
+      "evidence": { "url": "https://thepatternsite.com/htf.html", "excerpt": "Only buy when price closes above the highest peak in the chart pattern" },
+      "proposal": {
+        "old": null,
+        "new": "נוסח מתוקן לשדה proposed_he, אם יוחלט להוסיף אותו: \"הסיכום הזה נכתב מתוך המהדורה השנייה, משנת אלפיים וחמש. במהדורה השלישית, שיצאה בשנת אלפיים עשרים ואחת, עודכנו לפי דף ההוצאה הנתונים של שבעים וחמש תבניות, ובהן עשרים ושלוש חדשות. המדגם גדל כמעט פי ארבעה, ונוספו טבלאות על ביצועי התבניות לאורך העשורים. החלק על תבניות אירוע אינו מופיע ברשימת הפרקים שההוצאה מפרסמת.\n\nגם באתר של בולקובסקי יש נתונים חדשים יותר לשוק עולה, שעודכנו בשנת אלפיים ועשרים, והם צנועים יותר. בתבנית ראש וכתפיים שיעור הכישלון הוא תשעה עשר אחוזים, לעומת ארבעה במהדורה השנייה. בדגל הגבוה והצר העלייה הממוצעת היא שלושים ותשעה אחוזים, לעומת שישים ותשעה. אבל כאן השתנתה גם ההגדרה: באתר פריצה היא רק סגירה מעל שיא התבנית, ולכן אין זו השוואה נקייה.\n\nבמחקר נפרד באתר בדק בולקובסקי כמעט ארבעה עשר אלף תבניות, משנת אלף תשע מאות תשעים ואחת עד אלפיים ושמונה. מסקנתו הייתה שבסוף התקופה הן נכשלו לעיתים קרובות יותר מבתחילתה. לכן כדאי לשמוע את המספרים שבסיכום כתמונה של תקופתם.\""
+      },
+      "confidence": 0.85
+    }
+  ],
+  "later_editions_check": [
+    { "claim": "מהדורה שלישית, יוני 2021, 1,312 עמודים, ISBN 978-1-119-73968-5", "status": "verified", "url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/encyclopedia-of-chart-patterns-978-1-119-73968-5" },
+    { "claim": "75 תבניות, מהן 23 חדשות; מדגם כמעט פי ארבעה; טבלאות על פקודות עצירה, תבניות שהכזיבו וביצועים לאורך העשורים", "status": "verified", "url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/encyclopedia-of-chart-patterns-978-1-119-73968-5" },
+    { "claim": "אין פרקים על תבניות אירוע ברשימת הפרקים", "status": "verified", "url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/encyclopedia-of-chart-patterns-978-1-119-73968-5" },
+    { "claim": "ראש וכתפיים באתר, שוק עולה: 9 מ-36, 19%, 16%, עודכן 26.8.2020", "status": "verified", "url": "https://thepatternsite.com/hst.html" },
+    { "claim": "הדגל הגבוה והצר באתר, שוק עולה: 30 מ-39, 15%, 39%, 1,028 עסקאות", "status": "verified, אבל ההשוואה למהדורה השנייה מטעה (facts-07)", "url": "https://thepatternsite.com/htf.html" },
+    { "claim": "13,932 תבניות, 1991 עד 2008; פריצות מעלה שלא הגיעו ל-10%: 14% בשנות התשעים, 28% ב-2003 עד 2007", "status": "verified", "url": "https://thepatternsite.com/FailureRates.html" },
+    { "claim": "פרש מעבודתו כשכיר בגיל 36, יותר מארבעים שנות ניסיון", "status": "verified", "url": "https://thepatternsite.com/about.html" },
+    { "claim": "כותב בבלוג ב-2026", "status": "verified חלקית: בעותק השמור של הדף הרשומות האחרונות הן ממרץ 2026; הרשומה מ-7.5.2026 לא נראתה. לא נכלל בטקסט המוצע", "url": "https://www.thepatternsite.com/Blog.html" }
+  ]
+}

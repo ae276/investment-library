@@ -1,0 +1,43 @@
+{
+  "book": "understanding-price-action",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-150 טענות (ספירה משוערת) מול העותק, בכל 44 הפסקאות: תאריכים, מספרים, חישובים, דוגמאות, שעות ושבעת הציטוטים. שתיים אינן מדויקות (minor), השאר אומתו, ואין טענות שלא ניתנות לאימות. שנת הספר, פרטי המחבר, חישובי הריבית דריבית (17,000, 52,000 וכ-426 דולר), 132 ימי המסחר ושתי הדוגמאות המפורטות (תרשימים 3.5 ו-5.1) תואמים לעותק. הטענה שאין בספר טבלת הצלחות נבדקה בחיפוש מילים ובקריאת ההקדמה לפרק 9, ולא בקריאה של כל הגרפים. לא נדרש חיפוש ברשת.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "ונכנס רק כשהקבוצה הקטנה נפרצת" },
+      "problem": "הניסוח מוחלט מדי. קבוצה של כמה נרות היא המצב השכיח והמועדף אצל וולמן, אבל כניסת היפוך הנסיגה הרגילה שלו מתירה גם היפוך של נר בודד. כך גם בשורות 2433-2437: לפעמים די בנר היפוך אחד בממוצע.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "שורות 5595-5599, פרק 5",
+        "excerpt": "This bar may represent the high or low of the pullback itself (one-bar turnaround), but probably more common is"
+      },
+      "proposal": {
+        "old": "ונכנס רק כשהקבוצה הקטנה נפרצת",
+        "new": "ונכנס בדרך כלל כשהקבוצה הקטנה נפרצת"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "אלא שבחזרות האלה טמון גם פיתוי." },
+      "problem": "המילים \"בחזרות האלה\" קושרות את האזהרה ואת הציטוט שאחריה לדוגמאות החוזים העתידיים שבסוף הספר (פרק 11). בספר הם מופיעים בסוף פרק 8, בסיכום של החלק הראשון, על גרף של האירו מול הדולר (תרשים 8.14). המשמעות נכונה, המיקום לא.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "שורות 10671-10673, פרק 8",
+        "excerpt": "One of the major traps of price technical repetition is that it may lead a trader to believe that all of it can be predicted."
+      },
+      "proposal": {
+        "old": "אלא שבחזרות האלה טמון גם פיתוי.",
+        "new": "אלא שבחזרות כאלה, כפי שהעיר כבר בסוף החלק הראשון, טמון גם פיתוי."
+      },
+      "confidence": 0.8
+    }
+  ]
+}

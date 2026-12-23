@@ -1,0 +1,88 @@
+{
+ "slug": "understanding-price-action",
+ "run": "batch-10",
+ "reviewer": "qa-audio",
+ "round": "rewrite",
+ "scores": {
+  "audio": 5
+ },
+ "gates": {
+  "audio": "pass"
+ },
+ "summary": "lint: 0 ממצאים. נוספו 6: חמישה minor (קריאה דו-משמעית והגייה) ואחד style. אין מכשול הקראה.",
+ "findings": [
+  {
+   "id": "audio-01",
+   "severity": "minor",
+   "rule": 11,
+   "location": "דוגמת המשולש, ציטוט",
+   "description": "\"בשוק זה\" נשמע כ\"בַּשוק הזה\" או כ\"בשוק, זה\". פסיק ומילת הפניה מפרידים.",
+   "proposal": {
+    "old": "בלשונו: בשוק זה אף פעם לא המחיר",
+    "new": "בלשונו: בשוק, זה אף פעם לא המחיר"
+   }
+  },
+  {
+   "id": "audio-02",
+   "severity": "minor",
+   "rule": 10,
+   "location": "אזכור ראשון של וולמן, פתיחה",
+   "description": "שם המחבר עלול להיקרא \"וַלמן\". ניקוד באזכור הראשון, ולהאזין לדגימה לפני ההקלטה.",
+   "proposal": {
+    "old": "מאת בוב וולמן.",
+    "new": "מאת בוב ווֹלְמן."
+   }
+  },
+  {
+   "id": "audio-03",
+   "severity": "minor",
+   "rule": 11,
+   "location": "היפוך הנסיגה",
+   "description": "\"ספרות המסחר\" עלול להיקרא סְפָרוֹת. ניקוד למילה אחת.",
+   "proposal": {
+    "old": "ספרות המסחר מהללת",
+    "new": "סִפרות המסחר מהללת"
+   }
+  },
+  {
+   "id": "audio-04",
+   "severity": "minor",
+   "rule": 11,
+   "location": "כלל האצבע על הממוצע",
+   "description": "\"שהטה\" קשה לקריאה בלי ניקוד.",
+   "proposal": {
+    "old": "שהטה בעצמו",
+    "new": "שהִטה בעצמו"
+   }
+  },
+  {
+   "id": "audio-05",
+   "severity": "minor",
+   "rule": 10,
+   "location": "מונחי היסוד",
+   "description": "\"פיפ\" עלול להיקרא ברפה.",
+   "proposal": {
+    "old": "או פיפ בשפת",
+    "new": "או פִּיפּ בשפת"
+   }
+  },
+  {
+   "id": "audio-06",
+   "severity": "style",
+   "rule": null,
+   "location": "שעות היום",
+   "description": "\"בשתיים וחצי\" נשמע בלי ציון חלק היום. בספר 14:30.",
+   "proposal": {
+    "old": "לרוב בשתיים וחצי,",
+    "new": "לרוב בשתיים וחצי אחר הצוהריים,"
+   },
+   "evidence": [
+    {
+     "url": "book-copy",
+     "location": "line 5511",
+     "quote": "at 14:30 CET, which is the time of major US"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "book": "understanding-price-action",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "בבדיקה הראשונה של סבב התשובות התוצאה הייתה fail בגלל ערכים ב-qa/glossary.yml: squeeze; inside bar; Bob Volman. כולם תוקנו ונבדקו שוב מול הגוף.",
+    "pip רשום \"פיפ, ובהמשך נקודה\": שתי הצורות מופיעות בגוף, המחרוזת השלמה לא."
+  ],
+  "summary": "הגוף זהה תו בתו למצב שב-HEAD, lint נקי, ואין ב-blurb ציווי או ייעוץ. ה-blurb זהה לנוסח המתוקן שאושר ב-q1, ולכן fidelity-09 נסגר. הוא תואם לעותק: סוחר עצמאי (24139), שבעה עקרונות (472), אירו מול דולר בגרף חמש דקות (1664), ופרק 7 על ויתור על עסקאות (148-150). ערכי המילון שחסרו או לא תאמו תוקנו, והם תואמים לגוף ול-scope שאסף אישר."
+}

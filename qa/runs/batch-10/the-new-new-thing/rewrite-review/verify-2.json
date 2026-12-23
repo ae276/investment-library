@@ -1,0 +1,21 @@
+{
+  "book": "the-new-new-thing",
+  "round": 2,
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 4,
+    "coverage": 4,
+    "structure": 5,
+    "language": 4,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "שתי ההחלפות (פסקאות 6 ו-36) הוחלו כלשונן, מתועדות ב-decisions.json, והמשמעות נשמרה. שחזור מ-before.md לפי ההכרעות מראה שלא השתנה דבר נוסף מאז סבב 1. ה-front matter זהה ו-lint ריק. ציוני הכיסוי, הנאמנות, העברית וההקראה נשארו 4 בגלל השאלות הפתוחות לאסף: q1 (blurb), q2 (פסקת מולר, הנוסח כבר עודכן) ו-q3 (שמות)."
+}

@@ -1,0 +1,185 @@
+{
+ "book": "the-new-new-thing",
+ "reviewer": "audio",
+ "scores": {
+  "audio": 3
+ },
+ "gates": {
+  "audio": "pass"
+ },
+ "summary": "בדיקת ה-lint ריקה (0 ממצאים). נוספו 10 ממצאים, 5 major ו-5 minor. הבולט: מילים ושם שקריאה בלי ניקוד משנה את משמעותם (ובלן, בואש, אפשר, ממשקי, ולו). אין ממצא מכללים 1, 2, 4 או 8.",
+ "findings": [
+  {
+   "id": "audio-01",
+   "dimension": "audio",
+   "severity": "major",
+   "location": {
+    "paragraph": 27,
+    "quote": "מה אפשר בכלל קריירה כזאת"
+   },
+   "problem": "כלל 11: 'אפשר' ייקרא 'אֶפְשָׁר' ולא 'אִפְשֵׁר', והמשפט נשמע חסר פשר.",
+   "proposal": {
+    "old": "מה אפשר בכלל קריירה כזאת",
+    "new": "איך התאפשרה בכלל קריירה כזאת"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "audio-02",
+   "dimension": "audio",
+   "severity": "major",
+   "location": {
+    "paragraph": 9,
+    "quote": "הבריח בואש למסיבת ריקודים"
+   },
+   "problem": "כלל 11: 'בואש' עלול להיקרא 'בו אש', ואחרי הפצצה באוטובוס המאזין ישמע שהוכנסה אש למסיבה.",
+   "evidence": {
+    "url": "book-copy",
+    "excerpt": "שורה 304: smuggled a skunk, inside a horn case, into a school dance"
+   },
+   "proposal": {
+    "old": "הבריח בואש",
+    "new": "הבריח בּוֹאֵשׁ"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "audio-03",
+   "dimension": "audio",
+   "severity": "major",
+   "location": {
+    "paragraph": 15,
+    "quote": "ממשקי הבית האמריקאיים"
+   },
+   "problem": "כלל 11: בהקשר של מחשבים 'ממשקי הבית' עלול להיקרא 'מִמְשְׁקֵי הבית' (ממשקים).",
+   "proposal": {
+    "old": "לתשעים וחמישה אחוזים ממשקי הבית האמריקאיים הייתה אז טלוויזיה, ורק לאחד מכל עשרה היה מחשב",
+    "new": "בתשעים וחמישה אחוזים מן הבתים בארצות הברית הייתה אז טלוויזיה, ורק באחד מכל עשרה היה מחשב"
+   },
+   "confidence": 0.75
+  },
+  {
+   "id": "audio-04",
+   "dimension": "audio",
+   "severity": "major",
+   "location": {
+    "paragraph": 45,
+    "quote": "ולו לרגע קצר"
+   },
+   "problem": "כלל 11: 'ולו' עלול להיקרא 've-lo' (ולא או וְלוֹ), והמשמעות מתהפכת.",
+   "proposal": {
+    "old": "ולו לרגע קצר",
+    "new": "ולוּ לרגע קצר"
+   },
+   "confidence": 0.8
+  },
+  {
+   "id": "audio-05",
+   "dimension": "audio",
+   "severity": "major",
+   "location": {
+    "paragraph": 6,
+    "quote": "על תורסטיין ובלן"
+   },
+   "problem": "כללים 10 ו-11: השם Veblen פותח ב-ו ונקרא כ'ו' החיבור ('u-Blan'). מנוקדים בכל שלוש ההופעות.",
+   "evidence": {
+    "url": "book-copy",
+    "excerpt": "שורה 184: Clark about Veblen"
+   },
+   "proposals": [
+    {
+     "old": "תורסטיין ובלן",
+     "new": "תורסטיין וֶבְּלֶן"
+    },
+    {
+     "old": "ההיגיון של ובלן",
+     "new": "ההיגיון של וֶבְּלֶן"
+    },
+    {
+     "old": "לצד ובלן",
+     "new": "לצד וֶבְּלֶן"
+    }
+   ],
+   "confidence": 0.85
+  },
+  {
+   "id": "audio-06",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 1,
+    "quote": "והלתיאון, ותוך כדי כך"
+   },
+   "problem": "כלל 10: 'הלתיאון' (Healtheon) עלול להיקרא עם ה' הידיעה. מנקדים בהופעה הראשונה ומאזינים לדגימה. קשור ל-q3.",
+   "proposal": {
+    "old": "והלתיאון, ותוך כדי כך",
+    "new": "והֶלְתִיאוֹן, ותוך כדי כך"
+   },
+   "confidence": 0.6
+  },
+  {
+   "id": "audio-07",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 3,
+    "quote": "לרעיון שבשל לשוק"
+   },
+   "problem": "כלל 11: 'שבשל' עלול להיקרא 'שֶׁבְּשֶׁל'.",
+   "proposal": {
+    "old": "שבשל לשוק",
+    "new": "שבָּשֵׁל לשוק"
+   },
+   "confidence": 0.8
+  },
+  {
+   "id": "audio-08",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 25,
+    "quote": "במבחני כיתה ז'"
+   },
+   "problem": "אות עם גרש כמספר כיתה עלולה להיקרא כצליל 'ז' צרפתי ולא כ'זין'.",
+   "evidence": {
+    "url": "book-copy",
+    "excerpt": "שורה 842: in the seventh grade"
+   },
+   "proposal": {
+    "old": "במבחני כיתה ז'",
+    "new": "במבחני הכיתה השביעית"
+   },
+   "confidence": 0.6
+  },
+  {
+   "id": "audio-09",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 29,
+    "quote": "שדובר איתו על עשרים מיליון דולר"
+   },
+   "problem": "כלל 11: 'שדובר' עלול להיקרא 'שדוֹבֵר', כלומר דובר של הלקוח.",
+   "proposal": {
+    "old": "שדובר איתו",
+    "new": "שדֻּבַּר איתו"
+   },
+   "confidence": 0.65
+  },
+  {
+   "id": "audio-10",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 37,
+    "quote": "ציור של קלוד מונה"
+   },
+   "problem": "שם לועזי: 'מונה' עלול להיקרא 'מוֹנֶה' בסגול או 'מוּנֶה', בפרט 'מָנָה'. ניקוד חלקי.",
+   "proposal": {
+    "old": "קלוד מונה",
+    "new": "קלוד מוֹנֶה"
+   },
+   "confidence": 0.45
+  }
+ ]
+}

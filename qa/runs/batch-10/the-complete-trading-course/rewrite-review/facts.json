@@ -1,0 +1,39 @@
+{
+  "book": "the-complete-trading-course",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 53 הפסקאות נבדקו מול העותק: כ-230 טענות (תאריכים, מחירים, יחסים, שמות, כיווני תנועה ו-8 הציטוטים). אין סתירה בעובדה מרכזית, ואין טענה שלא ניתנת לאימות מול הספר. 3 ממצאי minor: סף נסיגה שנוסח חזק מהמקור, תוצאת רולטה שהספר עצמו מעגל, וכיוון עסקה שלא נאמר. כל השאר אומת. שמונת הציטוטים נמצאו בעותק. מחירי המניות ותוצאות העסקאות נבדקו מול הספר בלבד, ולא מול נתוני שוק. לא נעשה חיפוש ברשת, כי הטקסט המוקרא אינו כולל מידע מחוץ לספר.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "וגם נסיגה שמוחקת הרבה יותר ממחצית המוט מחלישה בעיניו את הסיכוי" },
+      "problem": "הסף בספר הוא 61.8 אחוז מהמהלך הראשון, ולא \"הרבה יותר ממחצית\". הניסוח מרחיק את הסף: נסיגה של כשני שלישים כבר מחלישה את התבנית לפי המחבר.",
+      "evidence": { "url": "book-copy", "line": "4024-4025", "excerpt": "If price retraces greater than 61.8 percent of the initial impulse, then that deeper-than-usual retracement reduces the odds" },
+      "proposal": { "old": "הרבה יותר ממחצית המוט", "new": "יותר מכשישים ושניים אחוזים מהמוט" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "הוא יסיים בהפסד של שש מאות דולר" },
+      "problem": "המספר תואם לספר, אבל הוא תוצאה של עיגול: המחבר סופר 47 זכיות ו-53 הפסדים. לפי הסיכויים שהסיכום עצמו מתאר (18 תאים אדומים מתוך 38) ההפסד הצפוי הוא כ-526 דולר. הסיכום מציג את 600 כתוצאה המדויקת \"לפי הסיכויים\". מומלץ לייחס את החישוב לספר. קשור להערה הפנימית ב-rewrite-map.json על שורות 5869-5870.",
+      "evidence": { "url": "book-copy", "line": "5901-5902", "excerpt": "The gambler will have won 47 times, resulting in a gain of $4,700.00, but lost 53 times, losing $5,300.00." },
+      "proposal": { "old": "הוא יסיים בהפסד של שש מאות דולר", "new": "הוא יסיים, לפי החישוב המעוגל שבספר, בהפסד של שש מאות דולר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "החצייה הייתה בשבעים ושבעה דולר" },
+      "problem": "המחירים נכונים, אבל כיוון העסקה חסר. בספר זו עריסה יורדת ומכירה בחסר. בלי זה המאזין שומע ירידה משבעים ושבעה לשישים, ועלול להבין אותה כהפסד ולא כרווח.",
+      "evidence": { "url": "book-copy", "line": "8223-8224", "excerpt": "giving aggressive traders an immediate entry, executing their short-sale position as close to $77.00 as possible" },
+      "proposal": { "old": "החצייה הייתה בשבעים ושבעה דולר", "new": "החצייה הייתה כלפי מטה, בשבעים ושבעה דולר, והעסקה הייתה מכירה בחסר" },
+      "confidence": 0.85
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "book": "understanding-price-action",
+  "reviewer": "coverage",
+  "scores": { "coverage": 5, "structure": 4 },
+  "summary": "מקור מבנה הספר: תוכן העניינים בעותק (שורות 44-253): 12 פרקים בשני חלקים. הרעיונות המרכזיים וכולם מכוסים: גרף נקי וחזרתיות (פסקאות 1-3); שבעת העקרונות (5-15) ודוגמה משלבת (16); הוראות יעד והגנה ושליטה רגשית (17-18); שלושה תנאי כניסה ונר איתות (19); חמש תבניות הכניסה (20-24, 27), כולל הרמוניה, דגל ותבנית Ww (24-26); יציאות ידניות וקבלת הפסד (28-31); ויתור על עסקאות ומסחר יתר (32-35); חצי שנה של גרפים (36-38); גודל עסקה (39-40); תנודתיות נמוכה (41-42); סיום (43-44). הפרופורציות סבירות ולא נמצאה חזרה שמצדיקה מחיקה. 44 פסקאות. בהנחיה לא נמסרה ספירת מילים מכנית ו-lint.json ריק; הערכת העורך ב-rewrite-map היא כ-4,550 מילים, בתוך הטווח.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "style",
+      "location": { "paragraph": 30, "quote": "מציירים בגרף צורה של שתי פסגות, או בתמונת ראי שתי תחתיות." },
+      "problem": "הספר מציג את שתי הצורות האלה ככלי חוזר גם לכניסה וגם ליציאה. בסיכום הן מופיעות בנפרד (בפסקה 26 ככניסה, כאן כיציאה) בלי שייאמר שמדובר באותה משפחה. תוספת רשות.",
+      "evidence": { "url": "book-copy", "excerpt": "W and M-patterns come in many different shapes and sizes and they can serve a very useful purpose in both entry and exit technique. (שורות 2098-2100, פרק 3)" },
+      "proposal": { "old": "מציירים בגרף צורה של שתי פסגות, או בתמונת ראי שתי תחתיות.", "new": "מציירים בגרף צורה של שתי פסגות, או בתמונת ראי שתי תחתיות. צורות כאלה משמשות אותו לאורך הספר, גם בכניסה וגם ביציאה." },
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "וכאן נכנס מושג ההרמוניה." },
+      "problem": "המונח הרמוניה מוצג בלי הסבר, וחוזר בפסקה 25. מאזין לא יודע שהכוונה לפרופורציה. המילה פרופורציה מופיעה רק בפסקה 26 ואינה קשורה למונח.",
+      "evidence": { "url": "book-copy", "excerpt": "the virtues of proportion in the trend/ pullback relation. We can refer to it as the harmony principle. (שורות 5627-5629, פרק 5)" },
+      "proposal": { "old": "וכאן נכנס מושג ההרמוניה.", "new": "וכאן נכנס מושג ההרמוניה, כלומר פרופורציה בין המהלך לבין התיקון." },
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "לצורה אחת הוא נותן מקום של כבוד," },
+      "problem": "הפסקה נמצאת בין התבנית הרביעית לחמישית ונפתחת בלי קישור. מאזין שסופר חמש תבניות יכול לחשוב שזו אחת מהן. בספר היא מוצגת בפרק 7 כצורת פריצה, לא כאחת מחמש התבניות.",
+      "evidence": { "url": "book-copy", "excerpt": "This chart is selected to explore a very potent chart pattern of which there are many variations (שורות 8796-8797, פרק 7)" },
+      "proposal": { "old": "לצורה אחת הוא נותן מקום של כבוד,", "new": "מלבד חמש התבניות, לצורה אחת של פריצה הוא נותן מקום של כבוד," },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 3, "quote": "ובכל טווח זמן, עם התאמות קטנות." },
+      "problem": "אין בפתיחה מפת דרכים. שני חלקי הספר לא מוזכרים עד פסקה 36, שמתחילה במילים \"החלק השני של הספר\".",
+      "evidence": { "url": "book-copy", "excerpt": "Part I lays out the principles of price action and discusses entry and exit techniques (שורות 323-324, הקדמה)" },
+      "proposal": { "old": "ובכל טווח זמן, עם התאמות קטנות.", "new": "ובכל טווח זמן, עם התאמות קטנות. הספר בנוי משני חלקים: הראשון מסביר את העקרונות ואת טכניקת הכניסה והיציאה, והשני בוחן אותם על רצף ארוך של ימי מסחר." },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הספר הפעם הוא להבין את תנועת המחיר" },
+      "problem": "הסיכום ארוך מ-4,000 מילים (לפי הערכת העורך). הצעה לחלוקה לפרקים; את זמני ההתחלה קובעים אחרי ההקלטה.",
+      "evidence": { "url": "book-copy", "excerpt": "Part 1: Practical Analysis ... Part 2: Evaluation and Management (תוכן העניינים, שורות 52 ו-208)" },
+      "proposal": {
+        "chapters": [
+          { "title": "הגרף הנקי ומונחי יסוד", "paragraph": 1 },
+          { "title": "לחץ כפול, הצטברות ושליטה", "paragraph": 5 },
+          { "title": "פריצות, נסיגות ומגנטים", "paragraph": 9 },
+          { "title": "דוגמה מחברת, יעד והגנה", "paragraph": 16 },
+          { "title": "חמש תבניות הכניסה", "paragraph": 19 },
+          { "title": "יציאות ידניות והפסדים", "paragraph": 28 },
+          { "title": "העסקאות שלא עושים", "paragraph": 32 },
+          { "title": "חצי שנה של גרפים, גודל עסקה ושוק רדום", "paragraph": 36 }
+        ]
+      },
+      "confidence": 0.7
+    }
+  ]
+}

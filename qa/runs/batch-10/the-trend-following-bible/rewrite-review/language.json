@@ -1,0 +1,158 @@
+{
+  "book": "the-trend-following-bible",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, טבעית להקראה ועקבית במונחים ובשמות מול המילון והסיכומים המאושרים. נמצאו רק תיקונים קטנים: כמה הפניות לא ברורות, ניסוחים מגושמים ומקומות שבהם חסרה מילה. \"עקיבת\" מול \"מעקב\" כבר נשאל ב-q2 ולא נפתח שוב.",
+  "findings": [
+    {
+      "id": "language-01", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 18, "quote": "לגישה יש אב מייסד, ריצ'רד דונצ'יאן" },
+      "problem": "הפסקה הקודמת מסתיימת בקנייה והחזקה, \"הגישה שהוא מבקר\". \"לגישה\" בפתח הפסקה הבאה עלול להישמע כמתייחס אליה.",
+      "proposal": { "old": "לגישה יש אב מייסד", "new": "למעקב המגמה יש אב מייסד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 21, "quote": "חלק מהמנהלים יצאו מאותו ניסוי." },
+      "problem": "\"אותו ניסוי\" מפנה לניסוי שלא הוזכר קודם.",
+      "proposal": { "old": "חלק מהמנהלים יצאו מאותו ניסוי.", "new": "חלק מהמנהלים יצאו מניסוי מפורסם אחד." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 4, "quote": "מי היה הלקוח המצליח ביותר של הברוקר?" },
+      "problem": "\"הברוקר\" לא הוצג כאדם, ובפסקה הקודמת \"לקוח מצליח\" הוא בעל חברת הברוקרים עצמו, שהיה לקוח של רואה החשבון. המאזין עלול לבלבל ביניהם.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 807-808: The most successful client of the brokerage was a dentist." },
+      "proposal": { "old": "מי היה הלקוח המצליח ביותר של הברוקר?", "new": "ומי היה הלקוח המצליח ביותר של אותה חברת ברוקרים?" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 4, "quote": "את ההבדל אברהם תולה ביכולת" },
+      "problem": "לא ברור איזה הבדל. לא הוזכר קודם הבדל.",
+      "proposal": { "old": "את ההבדל אברהם תולה ביכולת", "new": "את ההבדל בינו לבין אחרים אברהם תולה ביכולת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 2, "quote": "שאברהם הוא לקוח שלו ומציג אותו בהמשך הספר" },
+      "problem": "משפט זיקה כפול שקשה לעקוב אחריו: לא ברור בקריאה ראשונה מי מציג את מי.",
+      "proposal": { "old": "שאברהם הוא לקוח שלו ומציג אותו בהמשך הספר", "new": "שאברהם הוא לקוח שלו, ושמוצג בהמשך הספר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 9, "quote": "למניות המינימום שלו הוא עשרת אלפים דולר" },
+      "problem": "\"למניות המינימום\" נקרא בתחילה כצירוף סמיכות (\"מניות מינימום\").",
+      "proposal": { "old": "למניות המינימום שלו הוא עשרת אלפים דולר", "new": "במניות, המינימום שלו הוא עשרת אלפים דולר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 30, "quote": "מחמישים החזקות של העיתון אינבסטורס ביזנס דיילי" },
+      "problem": "\"חמישים החזקות\" בלי שם עצם נשמע כמו \"החזקות\" (אחזקות), והמניות אינן \"של העיתון\".",
+      "proposal": { "old": "מחמישים החזקות של העיתון אינבסטורס ביזנס דיילי", "new": "מרשימת חמישים המניות החזקות של העיתון אינבסטורס ביזנס דיילי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 23, "quote": "שתי כניסות של אברהם עצמו" },
+      "problem": "בספר הזה \"כניסה\" היא כניסה לעסקה. כאן מדובר בהשקעות אצל שני מנהלים.",
+      "proposal": { "old": "שתי כניסות של אברהם עצמו", "new": "שתי השקעות של אברהם עצמו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 22, "quote": "אברהם מביא את פרקר, בלשונו:" },
+      "problem": "\"מביא את פרקר\" מגושם. הכוונה לציטוט דבריו.",
+      "proposal": { "old": "אברהם מביא את פרקר, בלשונו:", "new": "אברהם מצטט את פרקר, בלשונו:" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 38, "quote": "אברהם מביא את אקהרט, בלשונו:" },
+      "problem": "כמו ב-language-09.",
+      "proposal": { "old": "אברהם מביא את אקהרט, בלשונו:", "new": "אברהם מצטט את אקהרט, בלשונו:" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 38, "quote": "השנה ההיא הייתה בסוף מהרווחיות שלו." },
+      "problem": "\"בסוף מהרווחיות\" אינו תקני ומובן בקושי (\"מהרווחיות\" נשמע כמו \"מן הרווחיות\").",
+      "proposal": { "old": "השנה ההיא הייתה בסוף מהרווחיות שלו.", "new": "ובסופו של דבר, השנה ההיא הייתה אחת הרווחיות ביותר שלו." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-12", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 19, "quote": "בנתון אחד הוא מסרב לראות תקרה, הירידה העמוקה ביותר שנמדדה עד היום." },
+      "problem": "תמורה בסוף המשפט: קשה להבין בקריאה ראשונה מהו הנתון.",
+      "proposal": { "old": "בנתון אחד הוא מסרב לראות תקרה, הירידה העמוקה ביותר שנמדדה עד היום.", "new": "את הירידה העמוקה ביותר שנמדדה עד היום הוא מסרב לראות כתקרה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 43, "quote": "ההפסד הגדול בסדרה הזאת היה אחוז ושש עשיריות" },
+      "problem": "חסר \"ביותר\". \"ההפסד הגדול בסדרה\" נשמע כאילו היה בה הפסד גדול אחד, והמשמעות היא שגם הגדול בהם היה קטן.",
+      "evidence": { "url": "book-copy", "excerpt": "line 7370: The losses were kept small, ranging from –.1 to –1.6" },
+      "proposal": { "old": "ההפסד הגדול בסדרה הזאת היה", "new": "ההפסד הגדול ביותר בסדרה הזאת היה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-14", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 41, "quote": "והפסיד יותר מאחד עשר באלפיים ואחת עשרה" },
+      "problem": "המילה \"אחוזים\" חסרה, ו\"אחד עשר באלפיים ואחת עשרה\" נשמע כרצף מספרים אחד.",
+      "proposal": { "old": "והפסיד יותר מאחד עשר באלפיים ואחת עשרה", "new": "והפסיד יותר מאחד עשר אחוזים באלפיים ואחת עשרה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-15", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 29, "quote": "אגרות חוב לכמה תקופות" },
+      "problem": "\"לכמה תקופות\" לא מובן. הכוונה לאגרות חוב בתקופות פירעון שונות.",
+      "proposal": { "old": "אגרות חוב לכמה תקופות", "new": "אגרות חוב לתקופות פירעון שונות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-16", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 10, "quote": "הייתה במרחק של כשבעים אחוז מהשיא" },
+      "problem": "\"במרחק אחוזים מהשיא\" מגושם ולא אומר באיזה כיוון.",
+      "proposal": { "old": "הייתה במרחק של כשבעים אחוז מהשיא", "new": "הייתה נמוכה מהשיא בכשבעים אחוז" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 18, "quote": "אחד המורים של אברהם עצמו למד אצל סייקוטה, וכך גם דרוז." },
+      "problem": "\"אחד המורים של אברהם עצמו למד\" אפשר להבנה בשתי דרכים בהקראה.",
+      "proposal": { "old": "אחד המורים של אברהם עצמו למד אצל סייקוטה, וכך גם דרוז.", "new": "אצל סייקוטה למדו גם דרוז ואחד המורים של אברהם." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-18", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 20, "quote": "שם המשפחה זהה, אך הספר אינו מזכיר קרבה." },
+      "problem": "לא נאמר למי שם המשפחה זהה.",
+      "proposal": { "old": "שם המשפחה זהה, אך הספר אינו מזכיר קרבה.", "new": "שם המשפחה שלו זהה לזה של המחבר, אך הספר אינו מזכיר קרבה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 46, "quote": "ונשען בעיקר על עשרות השנים של דונצ'יאן" },
+      "problem": "\"עשרות השנים של דונצ'יאן\" קטוע.",
+      "proposal": { "old": "על עשרות השנים של דונצ'יאן", "new": "על עשרות שנות המסחר של דונצ'יאן" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-20", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 1, "quote": "וזכויות היוצרים שלו רשומות משנת אלפיים ושלוש עשרה" },
+      "problem": "\"זכויות היוצרים שלו רשומות משנת\" מסורבל.",
+      "proposal": { "old": "וזכויות היוצרים שלו רשומות משנת אלפיים ושלוש עשרה", "new": "ושנת זכויות היוצרים הרשומה בו היא אלפיים ושלוש עשרה" },
+      "confidence": 0.6
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "David Druz", "he": "דייוויד דרוז", "variants": [] },
+    { "en": "Julian Robertson", "he": "ג'וליאן רוברטסון", "variants": [] },
+    { "en": "Blackwater Capital Management", "he": "בלקווטר", "variants": [] },
+    { "en": "core equity", "he": "הון הליבה", "variants": [] },
+    { "en": "hard stop", "he": "עצירה קבועה", "variants": [] },
+    { "en": "trailing stop", "he": "עצירה נגררת", "variants": [] }
+  ]
+}

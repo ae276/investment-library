@@ -1,0 +1,24 @@
+{
+  "book": "the-candlestick-course",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "box range רשום \"קופסה, טווח דשדוש\": שתי הצורות מופיעות בגוף, המחרוזת השלמה לא. לא חוסם."
+  ],
+  "summary": "הגוף זהה תו בתו למצב שב-HEAD, lint נקי, ואין ב-blurb ציווי או ייעוץ. ה-blurb זהה לנוסח שאושר ב-q1 ותואם לעותק: גרף יומי של חמישה חודשים בפרק החמישי (377) ו-44 חלקים (5441-5443). high wave candle ו-H and R Block נוספו בצורה שבגוף, וה-scope של Bollinger bands ושל American Express הורחב לספר; מונחי הנרות מ-batch-09 כבר כוללים אותו."
+}

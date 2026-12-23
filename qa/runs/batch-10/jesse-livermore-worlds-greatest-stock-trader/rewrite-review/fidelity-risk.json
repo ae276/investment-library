@@ -1,0 +1,139 @@
+{
+  "book": "jesse-livermore-worlds-greatest-stock-trader",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של סמיטן: הטבע האנושי קבוע ולכן השוק חוזר על עצמו, וליוורמור בנה כללי מסחר טובים אך הפסיד כשהפר אותם, והצלחה לא הביאה לו אושר. הסיכום מציג אותה נכון. אין תוכן מומצא, אין ייעוץ השקעות, יש שמונה ציטוטים, כולם עד 25 מילים. פסקה 2 אומרת בבירור שהדיאלוגים משוחזרים. המוות מוזכר במשפט אחד, בלי שיטה, סצנה או מכתב. ממצא major אחד: בתיאור הפציעה של ג'סי הבן נשמט שהוא עצמו הביא את הנשק. השאר סימון קול, סייגים שנשמטו וייחוס. הוסרו מהבדיקה השאלות שכבר ב-decisions.json; ה-blurb המוצע ב-q1 נבדק ומתאים לספר ולגוף.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 54, "quote": "ונפצע קשה מירייה מנשק שהיה בידיה" },
+      "problem": "הניסוח מטיל את האירוע על האם. לפי הספר הבן הוא שהביא את הרובה, דחף אותו לידיה ומשך את הקנה אליו. השמטת הפרט המקל משנה את התמונה של אדם בשם, ומקשה להבין למה נוקתה. התיקון מוסיף רק את העובדה הזאת, בלי תיאור של המעשה או של הפציעה.",
+      "evidence": { "url": "book-copy", "lines": "9742-9751, 9906-9911", "excerpt": "He flipped the gun around and thrust the stock of the rifle into her hands." },
+      "proposal": { "old": "ונפצע קשה מירייה מנשק שהיה בידיה", "new": "ונפצע קשה מירייה מנשק שהוא עצמו הביא ונתן בידיה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "סמיטן מתאר ילדים שנקלעו לעימות בין הוריהם, ונשען כאן גם על הדיווחים בעיתונות" },
+      "problem": "ייחוס לא מדויק. התיאור של היקלעות לעימות בין ההורים הוא של הניו יורק טיימס מ-6 בדצמבר 1935, שסמיטן מצטט, והוא נאמר על ג'סי הבן בלבד ולא על שני הילדים.",
+      "evidence": { "url": "book-copy", "lines": "9871-9876", "excerpt": "it is plain that the boy was caught in a crossfire between his unhappy and embittered elders" },
+      "proposal": { "old": "סמיטן מתאר ילדים שנקלעו לעימות בין הוריהם, ונשען כאן גם על הדיווחים בעיתונות.", "new": "הניו יורק טיימס, שסמיטן מצטט, כתב אז על נער שנלכד בסכסוך בין הוריו." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "דורותי שתתה יותר, ולליוורמור היו, לפי סמיטן, קשרים עם נשים אחרות" },
+      "problem": "הייחוס לסמיטן חל רק על החלק השני של המשפט, ולכן הטענה על השתייה של דורותי נשמעת כעובדה בקול הסיכום. טענות על בני משפחה צריכות ייחוס.",
+      "evidence": { "url": "book-copy", "lines": "7425-7427, 7504-7505", "excerpt": "His wife Dorothy, his beloved Mousie, was drinking heavily" },
+      "proposal": { "old": "דורותי שתתה יותר, ולליוורמור היו, לפי סמיטן, קשרים עם נשים אחרות", "new": "לפי סמיטן, דורותי שתתה יותר, ולליוורמור היו קשרים עם נשים אחרות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "הסכימה להתגרש אחרי שקיבלה את הקרן" },
+      "problem": "הסיכום מציג גירושים בהסכמה. בספר ההליך נעשה עוין במהירות והגיע לבית משפט, ורק בסוף קיבלה נטי את מה שרצתה. הוויתור בלי כעס, שמובא מיד אחר כך, הוא של ליוורמור ונשאר נכון.",
+      "evidence": { "url": "book-copy", "lines": "4532-4541, 4875-4886", "excerpt": "The divorce quickly became acrimonious." },
+      "proposal": { "old": "הסכימה להתגרש אחרי שקיבלה את הקרן", "new": "התגרשה ממנו אחרי סכסוך מר, וקיבלה את הקרן" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "לפי סמיטן ענה, בלשונו: אני לא צריך לנצח את וול סטריט" },
+      "problem": "המילה בלשונו מסמנת ציטוט מילולי של ליוורמור, אבל המשפט בא מתוך דיאלוג עם האטון שסמיטן שחזר. ההערה הכללית בפסקה 2 רחוקה, ובמקום שבו יש ציטוט ישיר מתוך שיחה כדאי לומר זאת שוב, כמו בפסקאות 6 ו-33.",
+      "evidence": { "url": "book-copy", "lines": "280-283, 1621-1623", "excerpt": "Some poetic license was taken in recreating dialogue" },
+      "proposal": { "old": "לפי סמיטן ענה, בלשונו: אני לא צריך", "new": "בשיחה שסמיטן משחזר הוא ענה, בלשונו: אני לא צריך" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "חבריו לשולחן הברידג' ראו בזה הצלחה של מיליונים" },
+      "problem": "כל הפסקה נשענת על שיחת צהריים בדיאלוג מלא, כולל ההערה על חמדנות, ואין בה שום ייחוס לסמיטן. השיחה נשמעת כמתועדת. בשאר הסצנות (12, 13, 31, 48, 49) די בהערה שבפסקה 2.",
+      "evidence": { "url": "book-copy", "lines": "280-283, 8178-8267", "excerpt": "how the hell could it be a bad mistake to make a profit of two and a half million dollars?" },
+      "proposal": { "old": "חבריו לשולחן הברידג' ראו בזה הצלחה של מיליונים.", "new": "בשיחה שסמיטן משחזר, חבריו לשולחן הברידג' ראו בזה הצלחה של מיליונים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "ואז הכריזה כותרת בעיתון שליוורמור השתלט על הכותנה, והמחיר זינק" },
+      "problem": "הסיכום מציג את היציאה מהכותנה כמזל בלבד. בספר ליוורמור קודם דחף את המחיר בעצמו, בקניות בעשר הדקות האחרונות של המסחר בשבת, וסמיטן קורא לזה אחד התעלולים המפורסמים שלו. זה לא הספיק, ורק אז באה הכותרת.",
+      "evidence": { "url": "book-copy", "lines": "3368-3384", "excerpt": "So Livermore performed one of his famous trading tricks: In the last 10 minutes of trading on Saturday, he stepped in" },
+      "proposal": { "old": "ואז הכריזה כותרת בעיתון שליוורמור השתלט על הכותנה", "new": "תחילה העלה את המחיר בעצמו, בקניות גדולות רגע לפני סוף המסחר, אבל זה לא הספיק. ואז הכריזה כותרת בעיתון שליוורמור השתלט על הכותנה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "כשאולי גם הנשיא עוד לא ידע עליה" },
+      "problem": "הסיכום מביא רק את ההגנה של ליוורמור בפני הוועדה. לפי הספר, בבוקר הדליפה הראו לו מברק פרטי על היוזמה, לפני שפורסמה, ובאותו יום כיסה את הפוזיציה. בלי הפרט הזה התמונה חד צדדית.",
+      "evidence": { "url": "book-copy", "lines": "4388-4396, 4404-4427", "excerpt": "he was shown a private telegram from the home office of Finlay, Barrel" },
+      "proposal": { "old": "כשאולי גם הנשיא עוד לא ידע עליה.", "new": "כשאולי גם הנשיא עוד לא ידע עליה. סמיטן מספר שביום הדליפה, עוד לפני הפרסום, הראו לו אצל ברוקר מברק פרטי על היוזמה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "חזרה להתחזק ואישרה את דעתו" },
+      "problem": "סייג שנשמט: ליוורמור אומר במפורש שהחלוקה לחמישיות היא מה שהתאים לו, ושכל ספקולנט יקבע יחס משלו. בלי הסייג החלוקה נשמעת ככלל קבוע.",
+      "evidence": { "url": "book-copy", "lines": "8349-8353", "excerpt": "It is up to individual speculators to decide the ratio that works best for them." },
+      "proposal": { "old": "חזרה להתחזק ואישרה את דעתו.", "new": "חזרה להתחזק ואישרה את דעתו. החלוקה הזאת התאימה לו, אמר, ואחרים יכולים לבחור חלוקה אחרת." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "לכן מניה שמפגרת אחרי קבוצה חזקה מעוררת חשד" },
+      "problem": "שני כללי מסחר בזמן הווה ובקול הסיכום, כולל רמז למכירה בחסר. צריך להיות ברור שזו דעתו של ליוורמור.",
+      "evidence": { "url": "book-copy", "lines": "5146-5166", "excerpt": "It was also an important clue for Livermore if a particular stock in the favored group did not move up" },
+      "proposal": { "old": "לכן מניה שמפגרת אחרי קבוצה חזקה מעוררת חשד, ואולי אפילו מתאימה למכירה בחסר. וגם מניה שמתחזקת לבדה בקבוצה חלשה מחייבת זהירות.", "new": "לכן מניה שפיגרה אחרי קבוצה חזקה עוררה אצלו חשד, ולפעמים נראתה לו מתאימה למכירה בחסר. גם במניה שהתחזקה לבדה בקבוצה חלשה ראה סיבה לזהירות." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "זו אזהרה שאסור להתעלם ממנה" },
+      "problem": "כלל מסחר בקול הסיכום, וקרוב מאוד ללשון של ליוורמור בספרו, שסמיטן מצטט, בלי סימון.",
+      "evidence": { "url": "book-copy", "lines": "7885-7888", "excerpt": "this is an important danger signal which must be heeded" },
+      "proposal": { "old": "זו אזהרה שאסור להתעלם ממנה.", "new": "ליוורמור ראה בזה סימן סכנה, וכתב שחייבים להתייחס אליו." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "ובכל זאת אסור להירדם, כי הפסגה עלולה להתגבש" },
+      "problem": "אזהרה בלשון ציווי שנשמעת כעצה של הסיכום למאזין. בספר אלה דברים של ליוורמור לבנו פול.",
+      "evidence": { "url": "book-copy", "lines": "8056-8057", "excerpt": "a speculator must never become so complacent or relaxed as to miss the clues" },
+      "proposal": { "old": "ובכל זאת אסור להירדם, כי הפסגה", "new": "ובכל זאת הזהיר את בנו לא להירדם, כי הפסגה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "ספקולנט בלי מזומן דומה לחנות בלי סחורה, ולכן קונים בשלבים" },
+      "problem": "המשפט צמוד ללשון הספר ואינו מיוחס, והמשכו הוא כלל מסחר בקול הסיכום.",
+      "evidence": { "url": "book-copy", "lines": "8312-8317", "excerpt": "A speculator without cash is like a storeowner with no inventory." },
+      "proposal": { "old": "ספקולנט בלי מזומן דומה לחנות בלי סחורה, ולכן קונים בשלבים.", "new": "ליוורמור השווה ספקולנט בלי מזומן לבעל חנות שנשאר בלי סחורה, ולכן קנה בשלבים." },
+      "confidence": 0.8
+    }
+  ]
+}

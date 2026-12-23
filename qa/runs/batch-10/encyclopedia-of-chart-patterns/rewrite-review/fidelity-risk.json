@@ -1,0 +1,169 @@
+{
+  "book": "encyclopedia-of-chart-patterns",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: אפשר להחליף את ההבטחה שתבניות גרף עובדות רוב הזמן בספירה של יותר מ-38,500 דוגמאות, והמספרים, שהם ממוצעים של עסקאות מושלמות, נועדו להשוות בין תבניות ולא לנבא רווח. הסיכום מציג אותה נכון, והסייגים המרכזיים (עסקאות מושלמות, בלי עמלות, שוק יורד אחד, מדגמים קטנים) נשמרו בפסקאות 1, 6, 7, 8, 31 ו-46. שני ממצאי major: משפט הסיום מייחס למחבר עמדה זהירה מזו שבספר, והעליות שאחרי סוף המהלך (פסקה 20) מובאות בלי ההסתייגות שלו. אין ממצאי סיכון: אין המלצה על נייר ערך מסוים, 8 ציטוטים מסומנים וקצרים, ואין טענה פוגענית על אדם חי.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 46, "quote": "בולקובסקי אינו מבטיח יותר מזה." },
+      "problem": "לא מדויק. מיד אחרי המשפט המצוטט כאן כותב המחבר שהכלים הם אמצעי לעושר גדול יותר, ובמקום אחר במבוא שמי שמשחק במספרים מספיק זמן ינצח. הציטוט נקטע לפני ההמשך, והסיכום מציג את המחבר כזהיר יותר ממה שהוא.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 366-367: But they are instruments to greater wealth. Use them wisely. שורות 487-488: If you play the numbers long enough, you will win out." },
+      "proposal": { "old": "בולקובסקי אינו מבטיח יותר מזה.", "new": "בולקובסקי עצמו אופטימי יותר, וסבור שהכלים יכולים לעזור למשקיע, אבל גם הוא מסייג." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 20, "quote": "אחרי שבירות כלפי מטה באו עליות של ארבעים עד שישים אחוזים בערך." },
+      "problem": "המספרים הגדולים האלה, וגם העלייה של יותר מחמישים אחוזים אחרי תבנית שהכזיבה, נמדדו מהשפל הסופי עצמו. המחבר מסייג אותם במפורש: אי אפשר לתפוס את שני הקצוות בעקביות. ההגדרה של עסקה מושלמת בפסקה 7 מתחילה בפריצה ואינה מכסה את המדידה הזאת, ולכן כאן המספר נשמע כהזדמנות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 25698-25699: you have to short at the exact peak and cover at the exact bottom, which is impossible to do consistently. ראו גם 744-745, 16940-16941, 26620-26623" },
+      "proposal": { "old": "אחרי שבירות כלפי מטה באו עליות של ארבעים עד שישים אחוזים בערך.", "new": "אחרי שבירות כלפי מטה באו עליות של ארבעים עד שישים אחוזים בערך. גם המספרים האלה נמדדו מקצה לקצה, ובולקובסקי מעיר שאי אפשר לתפוס את שני הקצוות בעקביות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "יציאה בדיוק בקצה המהלך, ובלי עמלות." },
+      "problem": "חסר סייג שיטתי. הפסקה אומרת שפריצה מוכרת רק במחיר סגירה, והמאזין יבין שהכניסה מחושבת במחיר הזה. לפי פרק המונחים החישוב משתמש במחיר הנמוך של יום הפריצה בעלייה ובגבוה בירידה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 28869-28870: use the intraday low (upward breakouts) or high (downward breakouts) from the breakout day in the computation" },
+      "proposal": { "old": "יציאה בדיוק בקצה המהלך, ובלי עמלות.", "new": "יציאה בדיוק בקצה המהלך, ובלי עמלות. לפי פרק המונחים, מחיר הפריצה בחישוב הוא המחיר הנמוך של אותו יום בפריצה כלפי מעלה, והגבוה בשבירה כלפי מטה, ולא מחיר הסגירה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "מלבן שנוצר אחרי ירידה ונפרץ בשוק עולה הניב ארבעים ושישה אחוזים בממוצע, וראש וכתפיים הפוך רק שלושים ושמונה." },
+      "problem": "הפועל הניב מציג עלייה ממוצעת של עסקאות מושלמות כתשואה שהתקבלה, בניגוד לאזהרה בפסקה 8. חסר גם כיוון הפריצה: כלפי מטה התוצאה היא ירידה של ארבעה עשר אחוזים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 16769: Average rise 46%. שורות 28717-28718: do not expect your trades to perform as well as the average statistics in this book" },
+      "proposal": { "old": "מלבן שנוצר אחרי ירידה ונפרץ בשוק עולה הניב ארבעים ושישה אחוזים בממוצע, וראש וכתפיים הפוך רק שלושים ושמונה.", "new": "אחרי מלבן שנוצר בעקבות ירידה ונפרץ כלפי מעלה בשוק עולה, עלה המחיר בממוצע בארבעים ושישה אחוזים, ואחרי ראש וכתפיים הפוך רק בשלושים ושמונה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "ראינו שמלבן שנוצר אחרי ירידה הניב ארבעים ושישה אחוזים כשנפרץ כלפי מעלה בשוק עולה." },
+      "problem": "כמו fidelity-04: הניב נשמע כתשואה בפועל. זו עלייה ממוצעת מהפריצה עד השיא הסופי.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 28860-28862: The rise from the breakout price to the ultimate high" },
+      "proposal": { "old": "ראינו שמלבן שנוצר אחרי ירידה הניב ארבעים ושישה אחוזים כשנפרץ כלפי מעלה בשוק עולה.", "new": "ראינו שאחרי מלבן כזה, שנפרץ כלפי מעלה בשוק עולה, עלה המחיר בממוצע בארבעים ושישה אחוזים." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "פריצות במחזור קל הניבו חמישים ושלושה אחוזים בממוצע, ופריצות במחזור כבד שלושים ושמונה." },
+      "problem": "כמו fidelity-04: ממוצע של עסקאות מושלמות מוצג כתשואה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 20939-20941: patterns with light volume soar 53%. Those with heavy breakout volume climb just 38%" },
+      "proposal": { "old": "פריצות במחזור קל הניבו חמישים ושלושה אחוזים בממוצע, ופריצות במחזור כבד שלושים ושמונה.", "new": "אחרי פריצות במחזור קל עלה המחיר בממוצע בחמישים ושלושה אחוזים, ואחרי פריצות במחזור כבד בשלושים ושמונה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "הסיפור של בוב מראה למה." },
+      "problem": "בוב היחיד שהמאזין מכיר הוא שותפו למשרד של המחבר מפסקה 2, אדם אמיתי. כאן מדובר בדמות אחרת מסיפורי העסקאות, פועל במפעל רכב. בלי הבהרה סיפור שרוב בני סוגו בדיוניים ייוחס לאדם מההקדמה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 118: Bob, my office mate. שורות 11450-11451: Employed as a blue collar worker in a nearby auto plant" },
+      "proposal": { "old": "הסיפור של בוב מראה למה.", "new": "הסיפור על בוב, דמות מסיפורי העסקאות ולא השותף למשרד, מראה למה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "הוא קונה מניה של חברת תעופה בשישה עשר דולר, בלי תוכנית יציאה." },
+      "problem": "הספר אינו אומר שלבוב לא הייתה תוכנית יציאה. זו פרשנות (גם בהערות הקורא היא מסומנת ככזאת), והיא מוצגת כפרט מהסיפור. מה שאפשר לומר הוא שפקודת עצירה אינה מוזכרת.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 11462-11464: Should he sell and take a loss or hang on because he knew it was going higher? He decided to tough it out" },
+      "proposal": { "old": "הוא קונה מניה של חברת תעופה בשישה עשר דולר, בלי תוכנית יציאה.", "new": "הוא קונה מניה של חברת תעופה בשישה עשר דולר, והספר אינו מזכיר פקודת עצירה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "מספרים עגולים כדאי לעקוף, כי מתחילים רבים מציבים בהם את העצירה" },
+      "problem": "כלל מסחר בקול הסיכום. זו המלצה של המחבר, והוא מוסיף לה סייג: לפעמים עצירה מתחת למספר העגול מגדילה את ההפסד.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 19776-19780: Place the stop a few cents below the low (for long trades), preferably on an oddball number; Sometimes though, this strategy will cause a larger loss" },
+      "proposal": { "old": "מספרים עגולים כדאי לעקוף, כי מתחילים", "new": "מספרים עגולים הוא ממליץ לעקוף, כי מתחילים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "וזה עובד לו בערך בשני שלישים מהמקרים" },
+      "problem": "שיעור הצלחה אישי שהמחבר מדווח על עצמו, בלי נתונים. צריך לסמן שזו עדות שלו ולא מדידה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 26681-26682: I have found that they work for me about two-thirds of the time" },
+      "proposal": { "old": "וזה עובד לו בערך", "new": "ולדבריו זה עובד לו בערך" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "הורדת דירוג מגיעה לרוב מאוחר." },
+      "problem": "הכללה על בתי השקעות בקול הסיכום. זו מסקנה מהמדגם של המחבר, שכולל רק הורדות שפורסמו בעיתונות ובטלוויזיה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 27655-27656: Chances are you would be selling near the bottom. שורות 27694-27695: only those downgrades that made the newspapers or television" },
+      "proposal": { "old": "הורדת דירוג מגיעה לרוב מאוחר.", "new": "לפי הנתונים שאסף בולקובסקי, הורדת דירוג מגיעה לרוב מאוחר." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "מה שמייחד את הספר הוא הנכונות של המחבר לתקן את עצמו." },
+      "problem": "הערכה של הסיכום שמוצגת כעובדה. המחבר עצמו מייחס את הייחוד של הספר לממצאים, ולא לתיקונים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 542: Findings like these are what make this book unique" },
+      "proposal": { "old": "מה שמייחד את הספר הוא הנכונות של המחבר לתקן את עצמו.", "new": "לאורך הספר בולקובסקי גם מתקן את עצמו." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "בין התבניות היורדות בשוק עולה זו המדורגת ראשונה, עם ירידה ממוצעת של עשרים ושניים אחוזים." },
+      "problem": "המקום הראשון משותף: בטבלת הדירוג גם תחתית היהלום שנשברת כלפי מטה מדורגת 1.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 28562-28563: Head-and-Shoulders Tops, down breakout, Overall Rank 1; Diamond Bottoms, down breakout, 1" },
+      "proposal": { "old": "בין התבניות היורדות בשוק עולה זו המדורגת ראשונה, עם ירידה ממוצעת של עשרים ושניים אחוזים.", "new": "בין התבניות היורדות בשוק עולה היא חולקת את המקום הראשון עם תחתית היהלום, והירידה הממוצעת אחריה היא עשרים ושניים אחוזים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "אלא רק שתי גומות בגרף" },
+      "problem": "הדימוי מיוחס למחבר (מבחינתו) ואינו בספר. הוא כותב על שני עמקים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 6476: Are they double bottoms or just twin valley patterns?" },
+      "proposal": { "old": "אלא רק שתי גומות בגרף", "new": "אלא רק שני עמקים בגרף" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "הם מבוססים על מניות אמריקאיות מאמצע 1991 עד 2004" },
+      "problem": "פרק המקורות, לא מוקרא. הטווח אינו נכון לכל המספרים: מחקר הזינוקים ביום אחד (פסקה 35) משתמש בנתונים מינואר 1988.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 25060-25061: I used about 250 stocks to collect the data from as early as January 1988 to June 2004" },
+      "proposal": { "old": "מאמצע 1991 עד 2004", "new": "מאמצע 1991 עד 2004 (מחקר הזינוקים ביום אחד מתחיל ב-1988)" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 28, "quote": "במקום האחרון בשוק עולה, בשני הכיוונים, נמצאת תבנית האי." },
+      "problem": "בפריצות כלפי מעלה המקום האחרון משותף עם התבנית המתרחבת ישרת הזווית היורדת.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 28596-28599: Broadening Formations, Right-Angled and Descending, up breakout, 23; Island Reversals, up breakout, 23" },
+      "proposal": { "old": "במקום האחרון בשוק עולה, בשני הכיוונים, נמצאת תבנית האי.", "new": "במקום האחרון בשוק עולה, בשני הכיוונים, נמצאת תבנית האי, ובפריצות כלפי מעלה היא חולקת אותו עם תבנית נוספת." },
+      "confidence": 0.85
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "book": "the-commitments-of-traders-bible",
+  "round": 1,
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 4,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "כל השינויים בקובץ תואמים ל-decisions.json וכל ההכרעות הוחלו; ה-front matter לא השתנה. שני ממצאי ה-major נסגרו: נשארו רק דברי בריז, והם אומתו מול העותק. פסקת העדכון על 2009 ו-2010 אומתה מול שלושת דפי ה-CFTC ומסומנת בקול. שני הכלים מפרקים 5 ו-10, הסייגים שהוחזרו והמשפטים שנוסחו מחדש נאמנים לספר. 8 ציטוטים, 45 פסקאות תקינות. ב-lint נשאר רק ממצא התנ\"ך, שהיה קודם ונדחה בכוונה. עברית 4: כתיב השמות והמונחים (q2) עדיין פתוח אצל אסף. הקראה 4: ממצא ה-lint שנדחה נשאר, וההגייה של Briese, Hartzmark ו-Wang לא אומתה. גם q1 (blurb) פתוחה."
+}

@@ -1,0 +1,174 @@
+{
+  "book": "the-commitments-of-traders-bible",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, טבעית ואחידה במשלב, והשמות שבמילון המאושר (קיינס, שוואגר, קרן גידור) כתובים נכון. נמצאו רק תיקונים קטנים: הפניות לא ברורות, כמה צירופים שקשה להבין בשמיעה ראשונה, ותעתיק Wang שעלול להיקרא כ\"ו-אנג\".",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "החוקר צ'אנגיון ואנג בדק" },
+      "problem": "\"ואנג\" אחרי שם פרטי נשמע כמו ו' החיבור (\"צ'אנגיון ו-אנג\"). במילון שם משפחה זה כתוב \"וואנג\" (וואנג צ'ישאן, ספר אחר). אם מתקבל, לעדכן גם את glossary_candidates ב-rewrite-map (שאלה q2).",
+      "proposal": { "old": "החוקר צ'אנגיון ואנג בדק", "new": "החוקר צ'אנגיון וואנג בדק" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "המבחן של ואנג" },
+      "problem": "אחידות התעתיק, ראו language-01.",
+      "proposal": { "old": "המבחן של ואנג", "new": "המבחן של וואנג" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "ואנג עצמו לא ראה" },
+      "problem": "אחידות התעתיק. בראש משפט \"ואנג\" נשמע כמו \"ואנג\" עם ו' החיבור.",
+      "proposal": { "old": "ואנג עצמו לא ראה", "new": "וואנג עצמו לא ראה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "והפרמיה היא הנחה" },
+      "problem": "\"הנחה\" נקראת בשמיעה ראשונה גם כ\"השערה\" (assumption), והכוונה ל-discount.",
+      "proposal": { "old": "והפרמיה היא הנחה: המחיר בחוזה", "new": "והפרמיה היא הנחה במחיר: המחיר בחוזה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "הסימן הטוב ביותר שיש לציבור לדעתם של אנשים" },
+      "problem": "\"לדעתם\" נשמע כ\"לפי דעתם\", והמשפט מובן רק בקריאה שנייה.",
+      "proposal": { "old": "שיש לציבור לדעתם של אנשים", "new": "שיש לציבור על מה שחושבים אנשים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "בריז מחפש אצלם רק נקודות קנייה" },
+      "problem": "למילה \"אצלם\" אין מושא ברור: המשפטים שלפניה עוסקים בשווקים ובאיתותים.",
+      "proposal": { "old": "בריז מחפש אצלם רק נקודות קנייה", "new": "בריז מחפש באיתותי הגופים המסחריים רק נקודות קנייה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "נחלש מיץ התפוזים, והם קנו בו כהרגלם" },
+      "problem": "\"נחלש מיץ התפוזים\" נשמע כאילו המשקה עצמו נחלש.",
+      "proposal": { "old": "נחלש מיץ התפוזים, והם קנו בו כהרגלם", "new": "נחלש שוק מיץ התפוזים, והם קנו בו כהרגלם" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "איבד המיץ שלושים וחמישה אחוזים" },
+      "problem": "קיצור של שפת מסחר: המחיר הוא שירד, לא המיץ.",
+      "proposal": { "old": "איבד המיץ שלושים וחמישה אחוזים", "new": "איבד מחיר המיץ שלושים וחמישה אחוזים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "היו כאלה יותר מפי שניים מכל שאר החוזים של הקרנות" },
+      "problem": "צירוף מגושם: \"היו כאלה יותר מפי שניים מ\" קשה להבנה בשמיעה.",
+      "proposal": { "old": "היו כאלה יותר מפי שניים מכל שאר החוזים של הקרנות", "new": "מספר החוזים בעסקאות כאלה היה יותר מפי שניים ממספר כל שאר החוזים של הקרנות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "השקעה פסיבית שמחקה מדד שלהן" },
+      "problem": "\"מדד שלהן\" נשמע כמדד של הקרנות עצמן. הכוונה למדד של סחורות.",
+      "proposal": { "old": "שמחקה מדד שלהן", "new": "שמחקה מדד סחורות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "שבוע אחר כך נבלם שיא חדש" },
+      "problem": "שיא אינו נבלם. המחיר נבלם בשיא.",
+      "proposal": { "old": "שבוע אחר כך נבלם שיא חדש", "new": "שבוע אחר כך נבלם המחיר בשיא חדש" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "התקרבה לקצה גבול הקנייה או המכירה שלה" },
+      "problem": "\"קצה גבול\" הוא כפל מסורבל.",
+      "proposal": { "old": "התקרבה לקצה גבול הקנייה או המכירה שלה", "new": "התקרבה לגבול הקנייה או המכירה שלה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "הוקטן בחצי" },
+      "problem": "מילת יחס: מקטינים לחצי.",
+      "proposal": { "old": "הוקטן בחצי", "new": "הוקטן לחצי" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 13, "quote": "והקו שלהם נראה כמעט ישר" },
+      "problem": "זו ההופעה הראשונה של \"הקו\", ולמאזין לא ברור שמדובר בקו בתרשים.",
+      "proposal": { "old": "והקו שלהם נראה כמעט ישר", "new": "והקו שלהם בתרשים נראה כמעט ישר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 22, "quote": "שהמדד כבר סתר אותו לא פעם" },
+      "problem": "\"המדד סתר אותו\" אינו ברור מיד (בספר: המדד לא פעם הוכיח שהמחבר טועה).",
+      "evidence": { "url": "book-copy", "excerpt": "line 5195: the index has frequently made a liar of me" },
+      "proposal": { "old": "שהמדד כבר סתר אותו לא פעם", "new": "שהמדד כבר הפריך את דבריו לא פעם" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 32, "quote": "ומגיע ממנו סייג חשוב" },
+      "problem": "\"מגיע ממנו סייג\" אינו טבעי.",
+      "proposal": { "old": "ומגיע ממנו סייג חשוב", "new": "ועולה ממנו סייג חשוב" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 24, "quote": "הכלל השלישי הוא שוב הכישלון" },
+      "problem": "הכללים שלפניו לא נמנו, והמאזין לא יודע מה היו הראשון והשני.",
+      "proposal": { "old": "הכלל השלישי הוא שוב הכישלון", "new": "כלל נוסף הוא שוב הכישלון" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 42, "quote": "גם המתכונת של הדוח מזכירה את מה שביקש האיגוד" },
+      "problem": "\"מזכירה את\" עלול להישמע כ\"מציינת את\".",
+      "proposal": { "old": "גם המתכונת של הדוח מזכירה את מה שביקש האיגוד", "new": "גם המתכונת של הדוח דומה למה שביקש האיגוד" },
+      "confidence": 0.6
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Changyun Wang", "he": "צ'אנגיון וואנג", "variants": ["צ'אנגיון ואנג"] }
+  ]
+}

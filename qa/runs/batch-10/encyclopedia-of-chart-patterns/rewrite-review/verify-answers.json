@@ -1,0 +1,25 @@
+{
+  "book": "encyclopedia-of-chart-patterns",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "בבדיקה הראשונה של סבב התשובות התוצאה הייתה fail בגלל ערכים ב-qa/glossary.yml: double top; Adam and Eve bottoms; upward breakout; breakdown (downward breakout); double bottom. כולם תוקנו ונבדקו שוב מול הגוף.",
+    "ה-why של Oxford Health Plans ושל Circuit City מכיל בטעות הערה על הניקוד של Dell. לא משפיע."
+  ],
+  "summary": "הגוף זהה תו בתו למצב שב-HEAD, lint נקי, ואין ב-blurb ציווי או ייעוץ. ה-blurb זהה לנוסח שאושר ב-q1 ותואם לעותק: יותר מ-38,500 דוגמאות (שורות 100, 392), ועסקאות מושלמות להשוואה ולא לתחזית (28713-28718). ערכי המילון שחסרו או לא תאמו תוקנו, והם תואמים לגוף ול-scope שאסף אישר. מבנה 4 בגלל structure-04 ו-structure-05 שנדחו."
+}

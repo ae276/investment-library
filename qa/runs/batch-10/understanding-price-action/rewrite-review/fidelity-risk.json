@@ -1,0 +1,109 @@
+{
+  "book": "understanding-price-action",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: השוק חוזר על עצמו, ולכן מי שלומד לקרוא גרף כמעט ריק ומחכה להצטברות בכיוון הצד השולט יכול לנצל את החזרות. הסיכום מציג אותה נאמנה, עם רוב הסייגים של המחבר ובייחוס ברור. לא נמצאו תוכן מומצא, ייעוץ השקעות, ציטוט ארוך או קידום של שירותי המחבר. תיקון מהותי אחד: תרגום שהופך מסחר מתוך ביטחון עצמי למסחר בטוח. השאר סייגים שנשמטו וניסוחים נקודתיים. הבדיקה נעשתה מול קטעי העותק שבמפת הכתיבה וסביבתם, ולא בקריאה רצופה של הספר כולו.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 3, "quote": "תלמיד מסור אמור להגיע בתוך זמן לא רב למסחר בטוח ורווחי" },
+      "problem": "בספר כתוב שהתלמיד יסחר מתוך ביטחון עצמי (confidently), לא שהמסחר עצמו בטוח. בעברית \"מסחר בטוח\" נשמע כמו מסחר בלי סיכון, והמחבר אינו מבטיח זאת.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 302-305: should be able to trade confidently and profitably from a clean chart" },
+      "proposal": { "old": "אמור להגיע בתוך זמן לא רב למסחר בטוח ורווחי", "new": "אמור בתוך זמן לא רב לסחור ברווח, ומתוך ביטחון עצמי" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "בשוק זה אף פעם לא המחיר, זה הכול עניין של לחץ" },
+      "problem": "ציטוט מסומן. בלי פסיק אחרי \"בשוק\" הוא נשמע כמו \"בשוק הזה\", כלומר רק באירו מול הדולר. בספר זו אמירה כללית על השוק.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2562-2563: in the marketplace, it is never about price, it is all about pressure" },
+      "proposal": { "old": "בשוק זה אף פעם לא המחיר, זה הכול עניין של לחץ", "new": "בשוק, העניין הוא אף פעם לא המחיר, אלא תמיד הלחץ" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "בשוק שנע הלוך ושוב בתוך טווח הוא מוותר עליה." },
+      "problem": "נשמט סייג: המחבר מגדיר את התבנית הזאת כמתקדמת יותר, ומציע לגשת אליה רק אחרי ניסיון מוצק בפריצות. בסיכום היא מוצגת כשווה לארבע הקודמות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4636-4638: is best explored with solid breakout experience under the belt; שורות 3396-3397: slightly more advanced trade-for-failure setup" },
+      "proposal": { "old": "בשוק שנע הלוך ושוב בתוך טווח הוא מוותר עליה.", "new": "בשוק שנע הלוך ושוב בתוך טווח הוא מוותר עליה. ובכל מקרה, הוא מציע להשאיר אותה למי שכבר צבר ניסיון בפריצות רגילות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "ושפריצות מסוגה נכשלות לעיתים קרובות לפני עשרים נקודות" },
+      "problem": "ההערה מובאת כדוגמה לוויתור, אבל המשפט הבא בה נשמט: המחבר מתיר את הכניסה למי שמשתמש ביציאת ההיפוך.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 13157-13160: Accept only if the reversal exit option is part of operating tactics" },
+      "proposal": { "old": "ושפריצות מסוגה נכשלות לעיתים קרובות לפני עשרים נקודות.", "new": "ושפריצות מסוגה נכשלות לעיתים קרובות לפני עשרים נקודות. הוא מתיר אותה רק למי שמוכן לצאת ידנית כשנבנה היפוך." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "בין אחוז אחד לשניים, ולא יותר." },
+      "problem": "נשמט סייג זהיר: למי שרק התחיל להרוויח המחבר מציע להתחיל בסיכון של חצי אחוז ולעלות בהדרגה. בלי זה נשמע שאחוז אחד הוא הרצפה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 22278-22282: start out with, say, a 0.5 percent risk per trade and then gradually work up" },
+      "proposal": { "old": "בין אחוז אחד לשניים, ולא יותר.", "new": "בין אחוז אחד לשניים, ולא יותר. מי שרק התחיל להרוויח יכול לדעתו להתחיל בחצי אחוז, ולעלות בהדרגה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "סמוך לשפל דובים לוקחים רווחים, דובים אחרים נשארים בחוץ, ושוורים עשויים להופיע בכל רגע." },
+      "problem": "המשפט צמוד למקור איבר אחר איבר, בלי סימון ציטוט ובלי ייחוס במשפט עצמו. מוצע ניסוח עצמאי ומיוחס.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 5847-5849: bears take profits, sideline bears stay away and contrarian bulls might come in any moment" },
+      "proposal": { "old": "סמוך לשפל דובים לוקחים רווחים, דובים אחרים נשארים בחוץ, ושוורים עשויים להופיע בכל רגע.", "new": "ליד השפל, הוא מסביר, מי שהרוויח מהירידה כבר נוטה לצאת, מוכרים חדשים מהססים, וקונים עלולים לחזור בהפתעה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "הזזה של ההגנה ברגע האחרון, מתוך תקווה, מצילה לפעמים עסקה אחת, ולאורך זמן מפסידה." },
+      "problem": "כלל מסחר שנאמר בקול הסיכום, כעובדה. זו קביעה של המחבר, והיא גם צמודה לניסוח שלו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3763-3766: may occasionally save a trade from annihilation, but it is a terrible practice" },
+      "proposal": { "old": "הזזה של ההגנה ברגע האחרון, מתוך תקווה, מצילה לפעמים עסקה אחת, ולאורך זמן מפסידה.", "new": "מי שמרחיק את ההגנה ברגע האחרון, מתוך תקווה, יציל אולי עסקה אחת, אבל וולמן משוכנע שלאורך זמן הוא יפסיד." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "ללמוד כמות עצומה של גרפים, אולי אלפים" },
+      "problem": "הגזמה קלה: המחבר מדבר על מאות גרפים, ואולי אלפים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 24118-24119: study price action on hundreds, if not thousands of charts" },
+      "proposal": { "old": "ללמוד כמות עצומה של גרפים, אולי אלפים", "new": "ללמוד מאות גרפים, ואולי אלפים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 0, "quote": "" },
+      "problem": "מידע חדש לשאלה q1 ב-decisions.json (הנוסח המוצע ל-blurb), לא שאלה חדשה. \"חלק גדול מהספר מוקדש לעסקאות שהוא מוותר עליהן\" מפריז: לוויתורים מוקדש פרק אחד מתוך שנים עשר, ורוב נפח הספר הוא גרפים רצופים. גם גוף הסיכום אומר \"פרק שלם\" (פסקה 32).",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 148-150, 7739-7741: Chapter 7: Skipping Trades and Trading Breaks for Failure; שורה 10751: close to 400 charts" },
+      "proposal": "אם אסף יאשר את ה-blurb, להחליף בנוסח שב-q1 את \"חלק גדול מהספר מוקדש לעסקאות שהוא מוותר עליהן, ולסיבות לכך\" ב-\"פרק שלם מוקדש לעסקאות שהוא מוותר עליהן, ולסיבות לכך\". אין מחרוזת להחלפה בקובץ הסיכום.",
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 22, "quote": "החמצה, לפי וולמן, אינה דבר שצריך לתקן." },
+      "problem": "המחבר מסייג שהחמצה חוזרת של כניסות תפגע בסוחר לאורך זמן. בלי הסייג נשמע שלהחמצות אין מחיר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 5445-5446: In the long run, of course, missing our breaks will surely backfire" },
+      "proposal": { "old": "החמצה, לפי וולמן, אינה דבר שצריך לתקן.", "new": "החמצות חוזרות יעלו ביוקר לאורך זמן, אבל החמצה אחת, לפי וולמן, אינה דבר שצריך לתקן." },
+      "confidence": 0.7
+    }
+  ]
+}

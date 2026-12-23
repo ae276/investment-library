@@ -1,0 +1,180 @@
+{
+  "book": "visual-guide-to-chart-patterns",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, במשלב אחיד, ושמות התבניות עקביים. ממצא אחד major (\"שלמד מספר\" ייקרא כ\"מִספָּר\"), והשאר ניסוחים נקודתיים. המונחים החדשים: \"חזרה מלמעלה\" ו\"חזרה מלמטה\" ברורים אחרי הגדרה, ורצוי להוסיף להגדרה את ההסבר לכיוון; \"תבנית שהכזיבה\" טבעי וברור, ובלבד שמשתמשים בפועל ולא בשם \"הכזבה\". שלושתם מתאימים גם לאנציקלופדיה.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 32, "quote": "שלמד מספר של סטן ויינשטיין" },
+      "problem": "\"מספר\" ייקרא ויישמע כ\"מִספָּר\", כאילו למד מִספָּר מסוים, ולא \"מִסֵּפֶר\".",
+      "proposal": { "old": "שלמד מספר של סטן ויינשטיין", "new": "שלמד מתוך ספר של סטן ויינשטיין" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "אלא רק ניחוש" },
+      "problem": "משפט שבור: \"אין לו נתונים שמראים... אלא רק ניחוש\" אומר שאין לו נתונים אלא ניחוש.",
+      "proposal": { "old": "שזה היחס גם במציאות, אלא רק ניחוש.", "new": "שזה היחס גם במציאות, ושזה ניחוש בלבד." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "נקרא לתופעה חזרה מלמעלה, וכשהייתה כלפי מטה, חזרה מלמטה" },
+      "problem": "המונחים החדשים אינם מוסברים מצד הכיוון. מאזין עלול להבין \"מלמטה\" כתנועה כלפי מטה. הסבר קצר אחד פותר זאת גם לשאר הסיכום.",
+      "proposal": { "old": "נקרא לתופעה חזרה מלמעלה, וכשהייתה כלפי מטה, חזרה מלמטה.", "new": "נקרא לתופעה חזרה מלמעלה, כי המחיר שב אל נקודת הפריצה מלמעלה. כשהייתה כלפי מטה, נקרא לה חזרה מלמטה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ובארבעת הימים הבאים מחזיר את הדרך" },
+      "problem": "\"מחזיר את הדרך\" אינו צירוף טבעי.",
+      "proposal": { "old": "ובארבעת הימים הבאים מחזיר את הדרך", "new": "ובארבעת הימים הבאים עושה את הדרך בחזרה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "הוא מגיע לנושא כמי שסופר" },
+      "problem": "\"כמי שסופר\" נשמע בקריאה ראשונה כ\"כמי שהוא סוֹפֵר\", ולא כמי שמונה ובודק.",
+      "proposal": { "old": "הוא מגיע לנושא כמי שסופר:", "new": "את הנושא הוא בוחן בעזרת ספירה:" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "המספר נולד כשבולקובסקי כתב תוכנה" },
+      "problem": "\"המספר\" מרוחק מ\"חמישה ימים\" ויכול להישמע כ\"המְסַפֵּר\".",
+      "proposal": { "old": "המספר נולד כשבולקובסקי כתב תוכנה", "new": "המספר חמישה נולד כשבולקובסקי כתב תוכנה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "הוא הופיע עם רווח ממוצע גבוה יותר" },
+      "problem": "\"פער הופיע עם רווח\" הוא צירוף מתורגם וקשה להבנה.",
+      "proposal": { "old": "הוא הופיע עם רווח ממוצע גבוה יותר, ובמשולשים עולים דווקא עם רווח נמוך יותר", "new": "הרווח הממוצע כשהופיע פער היה גבוה יותר, ובמשולשים עולים דווקא נמוך יותר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "את הגבול, שלושה שבועות" },
+      "problem": "לא נאמר של מה הגבול. הכוונה לאורך המרבי של דגל ודגלון.",
+      "proposal": { "old": "את הגבול, שלושה שבועות,", "new": "את גבול האורך שלהם, שלושה שבועות," },
+      "evidence": { "url": "book-copy", "excerpt": "line 7112: Flags and pennants are short, no longer than three weeks. This is an arbitrary value." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "והיא נפתחת ככל שהמחיר מתרומם" },
+      "problem": "\"תחתית נפתחת\" אינו ברור. הכוונה שהתחתית הולכת ומתרחבת.",
+      "proposal": { "old": "והיא נפתחת ככל שהמחיר מתרומם", "new": "והיא הולכת ומתרחבת ככל שהמחיר מתרומם" },
+      "evidence": { "url": "book-copy", "excerpt": "line 7879: Eve bottoms tend to be wide and widen out as price climbs." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "יכול כמעט להכפיל את עצמו בין צירוף אחד לאחר" },
+      "problem": "ניסוח מתורגם ומגושם.",
+      "proposal": { "old": "שיעור הכישלונות יכול כמעט להכפיל את עצמו בין צירוף אחד לאחר", "new": "שיעור הכישלונות בצירוף אחד יכול להיות כמעט כפול מאשר בצירוף אחר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "הסיפור שמאחורי הפסגה הוא של כסף חכם" },
+      "problem": "\"הפסגה\" אינה מזוהה: קודם נזכרו כמה פסגות, ו\"פסגה כפולה\" היא גם שם של תבנית אחרת. הכוונה לראש וכתפיים בפסגה.",
+      "proposal": { "old": "הסיפור שמאחורי הפסגה הוא של כסף חכם", "new": "הסיפור שמאחורי ראש וכתפיים בפסגה הוא של כסף חכם" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "שלושת המשולשים נעו בין שישים ותשעה לשבעים וארבעה" },
+      "problem": "חסרה היחידה, ומאזין אינו יודע אם אלה אחוזים.",
+      "proposal": { "old": "בין שישים ותשעה לשבעים וארבעה.", "new": "בין שישים ותשעה לשבעים וארבעה אחוזים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "אבל הפסד אחד הגיע לחמישים ושלושה" },
+      "problem": "חסרה היחידה בסוף המשפט.",
+      "proposal": { "old": "אבל הפסד אחד הגיע לחמישים ושלושה.", "new": "אבל הפסד אחד הגיע לחמישים ושלושה אחוזים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "וההפסד הממוצע אחד עשר" },
+      "problem": "חסרה היחידה בסוף המשפט.",
+      "proposal": { "old": "וההפסד הממוצע אחד עשר.", "new": "וההפסד הממוצע אחד עשר אחוזים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "תבניות שבנויות מגבעות מכזיבות אפוא פחות" },
+      "problem": "\"גבעות\" לא הוסברו, והמאזין אינו יודע שהכוונה לתבניות של פסגות, כמו שיאים כפולים וראש וכתפיים.",
+      "proposal": { "old": "תבניות שבנויות מגבעות מכזיבות", "new": "תבניות שבנויות מפסגות בולטות מכזיבות" },
+      "evidence": { "url": "book-copy", "excerpt": "line 15913: Chart patterns made of bumps (double and triple tops, head-and-shoulders tops) bust less often." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "כשמצרפים גם את ההכזבות הכפולות והמשולשות" },
+      "problem": "\"הכזבות\" הוא שם פעולה נדיר שקשה לקלוט בשמיעה. הפועל \"הכזיבה\" טבעי יותר, וכדאי להקפיד עליו גם באנציקלופדיה.",
+      "proposal": { "old": "כשמצרפים גם את ההכזבות הכפולות והמשולשות", "new": "כשמצרפים גם את התבניות שהכזיבו פעמיים ושלוש" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 14, "quote": "יש על הגרף רק קשקוש" },
+      "problem": "\"קשקוש\" נשמע בדיבור כ\"שטויות\". אפשר \"רק קו מקושקש\".",
+      "proposal": { "old": "יש על הגרף רק קשקוש", "new": "יש על הגרף רק קו מקושקש" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 30, "quote": "בקלורוקס השיא הכפול רמז" },
+      "problem": "מאזין שאינו מכיר את השם לא ידע שזו מניה.",
+      "proposal": { "old": "בקלורוקס השיא הכפול רמז", "new": "במניית קלורוקס השיא הכפול רמז" },
+      "confidence": 0.6
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Thomas N. Bulkowski", "he": "תומס בולקובסקי", "variants": [] },
+    { "en": "Stan Weinstein", "he": "סטן ויינשטיין", "variants": [] },
+    { "en": "throwback", "he": "חזרה מלמעלה", "variants": [] },
+    { "en": "pullback", "he": "חזרה מלמטה", "variants": [] },
+    { "en": "busted pattern", "he": "תבנית שהכזיבה", "variants": ["הכזבה"] }
+  ]
+}
