@@ -1,0 +1,263 @@
+{
+  "book": "moneyball",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, טבעית להקראה ועקבית ברוב השמות. יש שני ממצאים מהותיים, שניהם בפסקה 16: 'חבטות' במקום ניסיונות חבטה בכלל ההליכות, ו'הוא' שאינו ברור. השאר תיקונים נקודתיים: מונחי בייסבול (חבטה, ליגות המשנה, בית), משפטים דו-משמעיים והצירוף 'בכ-'. ההשוואה למילון ולסיכומי לואיס האחרים לא העלתה סתירה בשמות ('מאניבול' זהה גם ב-the-undoing-project).",
+  "glossary_candidates": [
+    { "en": "Billy Beane", "he": "בילי בִּין", "variants": ["בילי בין", "בילי ביין"], "note": "רשומת draft קיימת; להוסיף את moneyball ל-scope. אותו דבר לגבי ביל ג'יימס, ג'ון הנרי ופול וולקר" },
+    { "en": "Paul DePodesta", "he": "פול דה פודסטה", "variants": ["דפודסטה", "דה-פודסטה"] },
+    { "en": "Sandy Alderson", "he": "סנדי אלדרסון", "variants": [] },
+    { "en": "Scott Hatteberg", "he": "סקוט האטברג", "variants": ["הטברג"] },
+    { "en": "Voros McCracken", "he": "ווֹרוס מקראקן", "variants": ["וורוס מקרקן"] },
+    { "en": "Chad Bradford", "he": "צ'אד ברדפורד", "variants": [] },
+    { "en": "New York Mets", "he": "ניו יורק מֶטס", "variants": [] },
+    { "en": "Oakland Athletics", "he": "אוקלנד אתלטיקס", "variants": [] },
+    { "en": "on-base percentage", "he": "אחוז ההגעה לבסיס", "variants": ["שיעור ההגעה לבסיס"] },
+    { "en": "slugging percentage", "he": "ממוצע העוצמה", "variants": ["אחוז העוצמה"] },
+    { "en": "minor leagues", "he": "ליגות המשנה", "variants": ["הקבוצות הצעירות", "קבוצת משנה"] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 16, "quote": "שחקן שלא השיג הליכה אחת בכל עשר חבטות לא קודם" },
+      "problem": "'חבטות' משמש בסיכום לחבטות מוצלחות (hits), והליכה אינה יכולה להימנות ביניהן. בספר מדובר בעשרה ניסיונות חבטה. בנוסף, 'לא קודם' עלול להיקרא 'לא לפני כן'.",
+      "evidence": { "url": "book-copy", "excerpt": "line 349: unless he had at least one walk in every ten bats" },
+      "proposal": { "old": "שחקן שלא השיג הליכה אחת בכל עשר חבטות לא קודם.", "new": "שחקן שלא השיג לפחות הליכה אחת בכל עשרה ניסיונות חבטה לא עלה בדרגה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 16, "quote": "ולפי לואיס מצא בה גם הסבר לעצמו. הוא היה אחת האשליות" },
+      "problem": "'הוא' נשמע כמוסב על ההסבר. הכוונה היא שבִּין עצמו היה אחת האשליות.",
+      "evidence": { "url": "book-copy", "excerpt": "line 357: Billy Beane had himself been one of those illusions." },
+      "proposal": { "old": "ולפי לואיס מצא בה גם הסבר לעצמו. הוא היה אחת האשליות שהמסורת יצרה.", "new": "ולפי לואיס מצא בה גם הסבר לעצמו. בִּין עצמו היה אחת האשליות שהמסורת יצרה." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הוא מנסה כל הזמן לשנות שחקנים" },
+      "problem": "בהקשר של משחק, 'לשנות שחקנים' נשמע כמו החלפות. הכוונה לניסיון לשנות את התנהגותם.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1084: He claims there is no point in trying to change people" },
+      "proposal": { "old": "הוא מנסה כל הזמן לשנות שחקנים.", "new": "הוא מנסה כל הזמן לשנות את ההתנהגות של השחקנים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "וקיבל חצי מיליון דולר" },
+      "problem": "מיד אחרי הזכייה בתואר, 'וקיבל' נשמע כמו פרס כספי. מדובר בשכרו.",
+      "evidence": { "url": "book-copy", "excerpt": "line 166: $500,000 in 2002 (when he would win the Cy Young Award" },
+      "proposal": { "old": "וקיבל חצי מיליון דולר", "new": "ושכרו היה חצי מיליון דולר" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "היה שהסקאוטים לגלגו עליו" },
+      "problem": "'עליו' בא אחרי שמו של דה פודסטה, ונשמע כאילו לגלגו עליו. הכוונה לברדפורד.",
+      "proposal": { "old": "היה שהסקאוטים לגלגו עליו", "new": "היה שהסקאוטים לגלגו על ברדפורד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "מחברים חבטות והליכות" },
+      "problem": "בנוסחה הכוונה לחבטות מוצלחות. 'חבטות' לבדה עלולה להישמע ככל ניסיון.",
+      "proposal": { "old": "מחברים חבטות והליכות", "new": "מחברים חבטות מוצלחות והליכות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "שצבר שלוש מאות חבטות ומאתיים הליכות" },
+      "problem": "אותו עניין: המונח בסיכום הוא 'חבטה מוצלחת'.",
+      "evidence": { "url": "book-copy", "excerpt": "line 243: three hundred hits and two hundred walks" },
+      "proposal": { "old": "שצבר שלוש מאות חבטות ומאתיים הליכות", "new": "שצבר שלוש מאות חבטות מוצלחות ומאתיים הליכות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "לוקחים מגיש קצת טוב מן הממוצע" },
+      "problem": "'קצת טוב מן' נשמע כמו שגיאה בהקראה.",
+      "proposal": { "old": "מגיש קצת טוב מן הממוצע", "new": "מגיש קצת יותר טוב מן הממוצע" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "קרא לזה סטייה מן הכלל" },
+      "problem": "'סטייה מן הכלל' אינו ביטוי מקובל (ערבוב עם 'יוצא מן הכלל').",
+      "evidence": { "url": "book-copy", "excerpt": "line 101: calling the Oakland A's success “an aberration,”" },
+      "proposal": { "old": "קרא לזה סטייה מן הכלל", "new": "קרא לזה תופעה חריגה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "ניצחה בשנים שקדמו לספר ביותר משחקי עונה רגילה מכל קבוצה אחרת" },
+      "problem": "'ניצחה ביותר משחקי' נשמע תחילה כ'ביותר'. קשה להבין בשמיעה ראשונה.",
+      "proposal": { "old": "ניצחה בשנים שקדמו לספר ביותר משחקי עונה רגילה מכל קבוצה אחרת, חוץ מאטלנטה", "new": "ניצחה בשנים שקדמו לספר במספר גדול יותר של משחקי עונה רגילה מכל קבוצה אחרת, חוץ מאטלנטה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "ותנצח בכארבעים ותשעה משחקים" },
+      "problem": "הצירוף 'בכ-' מגושם ונקרא קשה.",
+      "proposal": { "old": "ותנצח בכארבעים ותשעה משחקים", "new": "ותנצח בערך בארבעים ותשעה משחקים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "רק אם הוא מצליח בכשבעים אחוזים מן הפעמים" },
+      "problem": "אותו צירוף 'בכ-'.",
+      "proposal": { "old": "מצליח בכשבעים אחוזים מן הפעמים", "new": "מצליח בערך בשבעים אחוזים מן הפעמים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "בכחמישה עשר אחוזים מן המקרים" },
+      "problem": "אותו צירוף 'בכ-'.",
+      "proposal": { "old": "בכחמישה עשר אחוזים מן המקרים", "new": "בערך בחמישה עשר אחוזים מן המקרים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "בתוך ארבע שנים כמעט שילש את עצמו השכר הממוצע בליגה" },
+      "problem": "סדר מילים מגושם, ולא ברור אם ארבע השנים קדמו לשנת 1980 או באו אחריה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 111: Inside of four years, the average big league salary had nearly tripled" },
+      "proposal": { "old": "בתוך ארבע שנים כמעט שילש את עצמו השכר הממוצע בליגה, והתקרב", "new": "בארבע השנים שקדמו לכך השכר הממוצע בליגה כמעט שולש, והתקרב" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "עדיף לבחון את המשחק בעזרת נתונים מאשר לסמוך" },
+      "problem": "'עדיף... מאשר' אינו תקני. הצורה היא 'על פני'.",
+      "proposal": { "old": "עדיף לבחון את המשחק בעזרת נתונים מאשר לסמוך על החוכמה של ותיקי הענף", "new": "עדיף לבחון את המשחק בעזרת נתונים, ולא לסמוך על החוכמה של ותיקי הענף" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "בקבוצות הצעירות של המועדון" },
+      "problem": "אותן ליגות נקראות 'הקבוצות הצעירות', 'קבוצת משנה' ו'ליגת המשנה' (פסקאות 16, 43, 45, 46, 51). כדאי לקבוע מונח אחד, לפחות בפסקה הראשונה שבה הוא מופיע.",
+      "proposal": { "old": "בקבוצות הצעירות של המועדון", "new": "בקבוצות המשנה של המועדון" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "במחוז של אוקלנד" },
+      "problem": "בעברית של ספורט division הוא 'בית', לא 'מחוז'.",
+      "proposal": { "old": "במחוז של אוקלנד", "new": "בבית של אוקלנד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "והאטברג הרגיש טוב יותר ממה שהיה" },
+      "problem": "נשמע כ'הרגשתו השתפרה'. הכוונה שחש שהוא שחקן טוב יותר מכפי שהיה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 720: to make him feel better than he was" },
+      "proposal": { "old": "והאטברג הרגיש טוב יותר ממה שהיה", "new": "והאטברג הרגיש שהוא טוב יותר משהיה באמת" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "אבל ביחד עם שני שחקנים נוספים שהיה צריך להחליף, עמד הממוצע" },
+      "problem": "'ביחד עם' תלוי בלי נושא ברור.",
+      "proposal": { "old": "אבל ביחד עם שני שחקנים נוספים שהיה צריך להחליף, עמד הממוצע על", "new": "אבל הממוצע שלו ושל שני שחקנים נוספים שהיה צריך להחליף עמד על" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "על דף מודפס רשום בכמה מן הזריקות" },
+      "problem": "'רשום בכמה מן' נשמע תחילה כ'בכמה זריקות'.",
+      "proposal": { "old": "על דף מודפס רשום בכמה מן הזריקות שמחוץ לאזור מנסה כל שחקן לחבוט", "new": "דף מודפס מראה איזה שיעור מן הזריקות שמחוץ לאזור מנסה כל שחקן לחבוט" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "שלהתרשמותו הביקוש נחלש" },
+      "problem": "'שלהתרשמותו' קשה להגייה ולהבנה.",
+      "proposal": { "old": "שלהתרשמותו הביקוש נחלש", "new": "שלפי התרשמותו הביקוש נחלש" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "ולדבריו לא עליו אלא על בילי בִּין" },
+      "problem": "'לדבריו לא עליו' מבלבל: לא ברור על מי.",
+      "proposal": { "old": "ולדבריו לא עליו אלא על בילי בִּין", "new": "ולדבריו לא על המחבר אלא על בילי בִּין" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "ואז הפסידה את הסדרה בחמישה" },
+      "problem": "חסר שם העצם: 'בחמישה' משחקים.",
+      "proposal": { "old": "ואז הפסידה את הסדרה בחמישה.", "new": "ואז הפסידה את הסדרה אחרי חמישה משחקים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 33, "quote": "הדבר החשוב הוא לא לשחזר את היחיד" },
+      "problem": "'את היחיד' עלול להישמע כ'את האחד והיחיד'. זה ציטוט מתורגם, ולכן ההצעה לשיקול העורך.",
+      "proposal": { "old": "הדבר החשוב הוא לא לשחזר את היחיד.", "new": "הדבר החשוב הוא לא לשחזר את השחקן הבודד." },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 18, "quote": "חובט שחבטתו הכניסה שחקן אחר לנקודה" },
+      "problem": "'הכניסה לנקודה' אינו טבעי.",
+      "proposal": { "old": "חובט שחבטתו הכניסה שחקן אחר לנקודה", "new": "חובט שחבטתו אפשרה לשחקן אחר להשיג נקודה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 32, "quote": "או לאבד רעב אחרי שכבר התעשר" },
+      "problem": "ניסוח שאולה מאנגלית.",
+      "proposal": { "old": "או לאבד רעב אחרי שכבר התעשר", "new": "או לאבד את הרעב להצליח אחרי שכבר התעשר" },
+      "confidence": 0.65
+    }
+  ]
+}

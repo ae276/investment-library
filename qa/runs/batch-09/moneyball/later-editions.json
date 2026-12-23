@@ -1,0 +1,40 @@
+{
+  "slug": "moneyball",
+  "copy_edition": "W. W. Norton, copyright 2004, 2003; 'First published as a Norton 2004'; includes the Postscript 'Inside Baseball's Religious War' (from the copy)",
+  "later_editions": [
+    {
+      "edition": "Film tie-in edition",
+      "year": 2011,
+      "publisher": "W. W. Norton",
+      "isbn": "9780393338393",
+      "source_url": "https://obd.swanlibraries.net/Record/a1948346"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "מהדורת הסרט משנת 2011 כוללת אחרית דבר, לפי רשומת ספרייה. הרשומה אינה אומרת אם היא חדשה.",
+      "source_url": "https://obd.swanlibraries.net/Record/a1948346",
+      "evidence": "SWAN Libraries catalog, general notes: \"Includes afterword.\" and \"Film tie-in\". xv, 317 pages."
+    },
+    {
+      "fact_he": "ברשומה של Open Library למהדורת 2011 אין הערה על תוכן חדש.",
+      "source_url": "https://openlibrary.org/books/OL24983172M",
+      "evidence": "Open Library record: W.W. Norton, 2011, 317 pages, no edition note or contents."
+    },
+    {
+      "fact_he": "דף ההוצאה של מהדורת הכריכה הרכה, מיולי 2004, אינו מזכיר תוספת.",
+      "source_url": "https://wwnorton.co.uk/books/9780393324815-moneyball",
+      "evidence": "Norton UK page: 13 July 2004, ISBN 9780393324815, 336 pages. No afterword or postscript mentioned."
+    },
+    {
+      "fact_he": "מייקל לואיס פעיל: הוא התראיין בדצמבר 2026 על ספרו החדש Blockers.",
+      "source_url": "https://www.theringer.com/podcasts/plain-english-with-derek-thompson/2026/12/04/michael-lewis-on-the-dark-side-of-moneyball-the-future-of-media-and-elon-musk",
+      "evidence": "The Ringer, 4 December 2026, interview by Derek Thompson."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "TERM: the copy calls its added text a Postscript ('Inside Baseball's Religious War'), not an Afterword; the draft summary already covers it as 'אחרית הדבר', which is fine in Hebrew. 2011 EDITION: whether its afterword is the same 2004 text or a new one could not be verified, so nothing should be said about it. No source describes changed content in any later printing. The copy prints ISBN 978-0-393-06740-8, which matches none of the pages opened. AUTHOR: alive and active. Web calls: 8 of 8."
+}

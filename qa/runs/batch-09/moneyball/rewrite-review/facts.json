@@ -1,0 +1,72 @@
+{
+  "book": "moneyball",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 55 הפסקאות נבדקו מול עותק הספר, שנקרא כולו: כ-290 טענות (הערכה, לא ספירה מכנית). שש דורשות תיקון: אחת major (יחס ההליכות לחבטות אצל אלדרסון) וחמש minor. כל השאר אומתו, כולל כל השנים, השכר, הסטטיסטיקות, סדר האירועים ושמונת הציטוטים. לא נמצאה טענה על הספר שאינה ניתנת לאימות. הסברי הכללים הבסיסיים בפסקה 2 אינם מן הספר; הם נבדקו מול ידע כללי של חוקי המשחק, בלי מקור חיצוני, ונמצאו נכונים. לא בוצעו חיפושי רשת.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 16, "quote": "הליכה אחת בכל עשר חבטות" },
+      "problem": "הדרישה של אלדרסון הייתה הליכה אחת לכל עשרה ניסיונות חבטה (at bats), ולא לכל עשר חבטות. בסיכום המילה חבטות פירושה חבטות מוצלחות (פסקאות 11 ו-19), ולכן המאזין שומע יחס אחר לגמרי, קל בהרבה להשגה. המילה ניסיונות כבר משמשת בסיכום למונח הזה בפסקאות 14 ו-19.",
+      "evidence": { "url": "book-copy", "location": "פרק 3, שורה 349", "excerpt": "unless he had at least one walk in every ten bats" },
+      "proposal": { "old": "הליכה אחת בכל עשר חבטות", "new": "הליכה אחת לפחות בכל עשרה ניסיונות חבטה" },
+      "confidence": 0.88
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "עשויה לצבור מעט מאוד" },
+      "problem": "הספר אומר הרבה פחות מאינסוף, לא מעט מאוד. הדוגמה שלו היא נקודה אחת בתור התקפה שלם, וזה קצב גבוה: כתשע נקודות במשחק של תשעה תורות, לעומת 4.9 שאוקלנד צברה בממוצע (שורה 1216). המסקנה, שההגעה לבסיס חשובה יותר, אינה משתנה.",
+      "evidence": { "url": "book-copy", "location": "פרק 6, שורה 565", "excerpt": "it would typically be a lot less than an infinite number" },
+      "proposal": { "old": "עשויה לצבור מעט מאוד", "new": "תצבור בדרך כלל הרבה פחות, ולפעמים רק נקודה אחת בתור התקפה שלם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "שלוש זריקות שהחמיץ" },
+      "problem": "הסבר חלקי של פסילה בסטרייקים. סטרייק נרשם גם כשהחובט אינו מנסה לחבוט בזריקה טובה, ולא רק כשהוא מחמיץ. הספר עצמו מתאר פסילה כזאת אצל דייוויד ג'סטיס.",
+      "evidence": { "url": "book-copy", "location": "פרק 7, שורה 639", "excerpt": "Justice sits and watches a replay of himself being called out on strikes." },
+      "proposal": { "old": "שלוש זריקות שהחמיץ", "new": "שלוש זריקות שהחמיץ, או שהיו טובות והוא לא ניסה לחבוט בהן" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "קל ממצבים רבים אחרים" },
+      "problem": "לואיס אינו אומר שמצב ההצלה קל יותר, אלא שהוא מכריע פחות את המשחק. זה הנימוק שלו לכך שסוגרים מתומחרים ביוקר.",
+      "evidence": { "url": "book-copy", "location": "פרק 6, שורה 559", "excerpt": "was clearly far less critical than a lot of other situations pitchers faced" },
+      "proposal": { "old": "קל ממצבים רבים אחרים", "new": "מכריע פחות ממצבים רבים אחרים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "מכל מי שנבחרו באותו דראפט" },
+      "problem": "הניסוח נשמע כאילו מדובר בכל הנבחרים של כל הקבוצות. הספר מדבר על הנבחרים של אוקלנד: בילי בין הזמין רק את בראון מתוכם, והמשפט הבא בספר מונה את שאר בחירות אוקלנד.",
+      "evidence": { "url": "book-copy", "location": "אפילוג, שורה 1241", "excerpt": "the only player from the 2002 draft so honored. Every other player in the Oakland A’s 2002 draft" },
+      "proposal": { "old": "מכל מי שנבחרו באותו דראפט", "new": "מכל השחקנים שאוקלנד בחרה באותו דראפט" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "למה אוקלנד אינה מצטיינת בה יותר" },
+      "problem": "השאלה שלואיס עונה עליה היא מדוע אוקלנד אינה צוברת יותר נקודות. העובדה שאחוז ההגעה לבסיס שלה כבר אינו גבוה היא חלק מן התשובה, ולא השאלה.",
+      "evidence": { "url": "book-copy", "location": "אחרית דבר, שורות 1260-1261", "excerpt": "how come the A’s don’t score more runs?" },
+      "proposal": {
+        "old": "למה אוקלנד אינה מצטיינת בה יותר? לואיס משיב שהשוק השתנה",
+        "new": "למה אוקלנד אינה צוברת יותר נקודות? לואיס משיב שאחוז ההגעה שלה כבר אינו גבוה במיוחד, כי השוק השתנה"
+      },
+      "confidence": 0.8
+    }
+  ]
+}
