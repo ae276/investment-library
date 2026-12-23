@@ -1,7 +1,7 @@
 ---
 id: 508
 title: "Jesse Livermore: Boy Plunger"
-title_he: "ג'סי ליברמור: הצללן הצעיר"
+title_he: "ג'סי ליוורמור: הצללן הצעיר"
 author: Tom Rubython
 author_he: טום רוביתון
 year: 2015
