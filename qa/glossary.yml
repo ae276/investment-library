@@ -807,7 +807,7 @@ people:
   - en: "Ted Seides"
     he: "טד סיידס"
     variants: []
-    scope: [capital-allocators]
+    scope: ["berkshire-hathaway", "capital-allocators"]
     seen: [3]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
@@ -833,7 +833,7 @@ people:
   - en: "Protégé Partners"
     he: "פרוטז'ה פרטנרס"
     variants: []
-    scope: [capital-allocators]
+    scope: ["berkshire-hathaway", "capital-allocators"]
     seen: [2]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
@@ -1006,7 +1006,7 @@ people:
   - en: "Institutional Investor"
     he: "אינסטיטושנל אינווסטור"
     variants: []
-    scope: [capital-allocators]
+    scope: ["capital-allocators", "security-analysis"]
     seen: [1]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
@@ -1623,12 +1623,12 @@ people:
     status: approved
     why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026). אסף אישר לכל הספרייה (batch-04, q2 של the-little-book-that-builds-wealth, 19.12.2026): האלף מבטיחה שהשם ייקרא 'סטאר'."
   - en: "David Dodd"
-    he: "דוד"
+    he: "דוֹד"
     variants: []
-    scope: ["a-random-walk-down-wall-street", "irrational-exuberance", "the-warren-buffett-way"]
+    scope: ["a-random-walk-down-wall-street", "irrational-exuberance", "margin-of-safety", "security-analysis", "the-warren-buffett-way"]
     seen: [17]
-    status: draft
-    why: "נוסף מסבב הכתיבה מחדש של a-random-walk-down-wall-street (12.12.2026). Possible reading ambiguity with the Hebrew name דוד; first name always given in the body."
+    status: approved
+    why: "אסף אישר (batch-08, 23.12.2026): בטקסט המוקרא תמיד \"דוֹד\" בניקוד, בכל הספרייה, כדי שלא ייקרא כמו השם דָּוִד. ב-author_he נשאר \"דוד\". סיכומים שכתוב בהם \"דוד\" יתוקנו כשיגיעו לסבב או להקלטה."
   - en: "John Burr Williams"
     he: "ויליאמס"
     variants: ["וויליאמס"]
@@ -1730,7 +1730,7 @@ people:
   - en: "Frederick Macaulay"
     he: "מַקוֹלִי"
     variants: []
-    scope: [inside-the-yield-book]
+    scope: ["inside-the-yield-book", "options-futures-and-other-derivatives"]
     seen: [4]
     status: approved
     why: "אסף אישר את ההמלצה (batch-04, 19.12.2026): ניקוד חלקי מונע את הקריאה מְקוּלִי."
@@ -1765,7 +1765,7 @@ people:
   - en: "General Electric"
     he: "ג'נרל אלקטריק"
     variants: []
-    scope: [competitive-strategy]
+    scope: ["competitive-strategy", "security-analysis"]
     seen: [14]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -1982,7 +1982,7 @@ people:
   - en: "Long-Term Capital Management"
     he: "לונג טרם קפיטל מנג'מנט"
     variants: []
-    scope: ["algorithmic-trading", "fooled-by-randomness-nassim-taleb", "the-snowball", "way-of-the-turtle-curtis-faith"]
+    scope: ["algorithmic-trading", "fooled-by-randomness-nassim-taleb", "options-futures-and-other-derivatives", "the-snowball", "way-of-the-turtle-curtis-faith"]
     seen: [18]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -2017,14 +2017,14 @@ people:
   - en: "See's Candies"
     he: "סיז קנדיז"
     variants: []
-    scope: ["poor-charlies-almanack", "the-snowball", "the-warren-buffett-way"]
+    scope: ["berkshire-hathaway", "poor-charlies-almanack", "the-snowball", "the-warren-buffett-way"]
     seen: [4]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
   - en: "GEICO"
     he: "גייקו"
     variants: []
-    scope: ["poor-charlies-almanack", "the-snowball", "the-warren-buffett-way"]
+    scope: ["berkshire-hathaway", "poor-charlies-almanack", "the-snowball", "the-warren-buffett-way"]
     seen: [7]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -2157,14 +2157,14 @@ people:
   - en: "moat"
     he: "חפיר"
     variants: []
-    scope: [poor-charlies-almanack]
+    scope: ["berkshire-hathaway", "poor-charlies-almanack"]
     seen: [140]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
   - en: "circle of competence"
     he: "מעגל הכשירות"
     variants: []
-    scope: [poor-charlies-almanack]
+    scope: ["berkshire-hathaway", "poor-charlies-almanack"]
     seen: [4]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -2346,7 +2346,7 @@ people:
   - en: "U.S. Steel"
     he: "יו אס סטיל"
     variants: []
-    scope: [reminiscences-of-a-stock-operator-edwin-lefevre]
+    scope: ["reminiscences-of-a-stock-operator-edwin-lefevre", "security-analysis"]
     seen: [2]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -2578,7 +2578,7 @@ people:
   - en: "Edgar Lawrence Smith"
     he: "אדגר לורנס סמית'"
     variants: []
-    scope: ["irrational-exuberance"]
+    scope: ["berkshire-hathaway", "irrational-exuberance", "security-analysis"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, irrational-exuberance)"
@@ -3313,7 +3313,7 @@ people:
   - en: "credit default swap (CDS)"
     he: "חוזה החלפת סיכון אשראי, סי די אס"
     variants: []
-    scope: ["the-big-short-michael-lewis"]
+    scope: ["options-futures-and-other-derivatives", "the-big-short-michael-lewis"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
@@ -3348,7 +3348,7 @@ people:
   - en: "Gotrocks family"
     he: "משפחת גוטרוקס"
     variants: []
-    scope: ["the-little-book-of-common-sense-investing"]
+    scope: ["berkshire-hathaway", "the-little-book-of-common-sense-investing"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
@@ -3411,7 +3411,7 @@ people:
   - en: "Wells Fargo"
     he: "וולס פארגו"
     variants: []
-    scope: ["the-little-book-of-common-sense-investing", "the-warren-buffett-way"]
+    scope: ["berkshire-hathaway", "the-little-book-of-common-sense-investing", "the-warren-buffett-way"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-little-book-of-common-sense-investing)"
@@ -3684,14 +3684,14 @@ people:
   - en: "Lorimer Davidson"
     he: "לורימר דייווידסון"
     variants: []
-    scope: ["the-snowball", "the-warren-buffett-way"]
+    scope: ["berkshire-hathaway", "the-snowball", "the-warren-buffett-way"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-snowball)"
   - en: "Seabury Stanton"
     he: "סיברי סטנטון"
     variants: []
-    scope: ["the-snowball"]
+    scope: ["berkshire-hathaway", "the-snowball"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-snowball)"
@@ -3712,7 +3712,7 @@ people:
   - en: "National Indemnity"
     he: "נשיונל אינדמניטי"
     variants: []
-    scope: ["the-snowball"]
+    scope: ["berkshire-hathaway", "the-snowball"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-snowball)"
@@ -3726,14 +3726,14 @@ people:
   - en: "Rose Blumkin"
     he: "רוז בלומקין"
     variants: []
-    scope: ["the-snowball", "the-warren-buffett-way"]
+    scope: ["berkshire-hathaway", "the-snowball", "the-warren-buffett-way"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-snowball)"
   - en: "Nebraska Furniture Mart"
     he: "נברסקה פרניצ'ר מארט"
     variants: []
-    scope: ["the-snowball", "the-warren-buffett-way"]
+    scope: ["berkshire-hathaway", "the-snowball", "the-warren-buffett-way"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-snowball)"
@@ -3803,28 +3803,28 @@ people:
   - en: "Capital Cities"
     he: "קפיטל סיטיז"
     variants: []
-    scope: ["the-snowball"]
+    scope: ["berkshire-hathaway", "the-snowball"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-snowball)"
   - en: "General Re"
     he: "ג'נרל רי"
     variants: []
-    scope: ["the-snowball", "the-warren-buffett-way"]
+    scope: ["berkshire-hathaway", "the-snowball", "the-warren-buffett-way"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-snowball)"
   - en: "Ajit Jain"
     he: "אג'יט ג'יין"
     variants: []
-    scope: ["the-snowball", "the-warren-buffett-way"]
+    scope: ["berkshire-hathaway", "the-snowball", "the-warren-buffett-way"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-snowball)"
   - en: "Iscar"
-    he: "ישקר"
+    he: "יִשְׂקָר"
     variants: []
-    scope: ["the-snowball"]
+    scope: ["berkshire-hathaway", "the-snowball"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-snowball)"
@@ -3887,7 +3887,7 @@ people:
   - en: "float"
     he: "פלוֹט"
     variants: []
-    scope: ["the-warren-buffett-way"]
+    scope: ["berkshire-hathaway", "the-warren-buffett-way"]
     seen: [0]
     status: draft
     why: "as proposed in batch-04 (נוסף מ-batch-05, the-warren-buffett-way)"
@@ -3915,7 +3915,7 @@ people:
   - en: "Gillette"
     he: "ג'ילט"
     variants: []
-    scope: ["the-warren-buffett-way"]
+    scope: ["berkshire-hathaway", "the-warren-buffett-way"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-warren-buffett-way)"
@@ -4091,7 +4091,7 @@ people:
   - en: "Cities Service"
     he: "סיטיז סרוויס"
     variants: []
-    scope: ["buffett-the-making-of-an-american-capitalist", "stock-market-wizards-jack-schwager"]
+    scope: ["berkshire-hathaway", "buffett-the-making-of-an-american-capitalist", "stock-market-wizards-jack-schwager"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-06, buffett-the-making-of-an-american-capitalist)"
@@ -4336,7 +4336,7 @@ people:
   - en: "McGraw-Hill"
     he: "מקגרו היל"
     variants: []
-    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    scope: ["how-to-make-money-in-stocks-william-oneil", "security-analysis"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
@@ -4602,7 +4602,7 @@ people:
   - en: "Kidder Peabody"
     he: "קידר פיבודי"
     variants: []
-    scope: ["stock-market-wizards-jack-schwager"]
+    scope: ["options-futures-and-other-derivatives", "stock-market-wizards-jack-schwager"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
@@ -5057,7 +5057,7 @@ people:
   - en: "Procter & Gamble"
     he: "פרוקטר אנד גמבל"
     variants: []
-    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    scope: ["options-futures-and-other-derivatives", "the-art-and-science-of-technical-analysis-adam-grimes"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
@@ -5866,14 +5866,14 @@ people:
   - en: "Metallgesellschaft"
     he: "מטאלגזלשאפט"
     variants: []
-    scope: ["trend-following-michael-covel"]
+    scope: ["options-futures-and-other-derivatives", "trend-following-michael-covel"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-07, trend-following-michael-covel)"
   - en: "Barings"
     he: "ברינגס"
     variants: []
-    scope: ["trend-following-michael-covel"]
+    scope: ["options-futures-and-other-derivatives", "trend-following-michael-covel"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-07, trend-following-michael-covel)"
@@ -5926,6 +5926,301 @@ people:
     seen: [0]
     status: draft
     why: "ניקוד חלקי כדי שלא ייקרא \"ו-לטון\". אינו סם וולטון (Sam Walton). (נוסף מ-batch-07, trend-following-michael-covel)"
+  # --- batch-08 (23.12.2026) ---
+  - en: "Clayton Homes"
+    he: "קלייטון"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "Union Pacific"
+    he: "יוניון פסיפיק"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "Greg Abel"
+    he: "גרג אייבל"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "Waumbec Mills"
+    he: "ווֹמבֶּק"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "Burlington Industries"
+    he: "ברלינגטון"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "Burlington Northern Santa Fe (BNSF)"
+    he: "ברלינגטון נורת'רן סנטה פֵה"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "Dexter Shoe"
+    he: "דקסטר"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "FlightSafety"
+    he: "פלייט סייפטי"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "same form as in warren-buffett-interpretation-financial-statements (נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "Precision Castparts"
+    he: "פרסיז'ן קאסטפרטס"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "USAir"
+    he: "יו אס אייר"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "Fannie Mae"
+    he: "פאני מיי"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "ConocoPhillips"
+    he: "קונוקו פיליפס"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "Eitan Wertheimer"
+    he: "איתן ורטהיימר"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "Jack Bogle"
+    he: "ג'ק בוגל"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "Aesop"
+    he: "איזופוס"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "Great Atlantic and Pacific Tea (A&P)"
+    he: "גרייט אטלנטיק אנד פסיפיק"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "Studebaker"
+    he: "סטודבייקר"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "S. H. Kress"
+    he: "אס אייץ' קְרֶס"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "New. Partial niqqud, because the word is also read 'collapsed'. (נוסף מ-batch-08, security-analysis)"
+  - en: "White Motor, Hupp Motor, Hudson Motors"
+    he: "וייט מוטור, הַאפּ, הדסון"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "Northern Pipe Line"
+    he: "נורתרן פייפליין"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "As in dear-chairman. (נוסף מ-batch-08, security-analysis)"
+  - en: "Rock Island"
+    he: "רוק איילנד"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "Interborough"
+    he: "אינטרבורו"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "Wright Aeronautical, J. I. Case"
+    he: "רייט אירונוטיקל, קייס"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "Pepperell, Hamilton Woolen, Manhattan Shirt"
+    he: "פֶּפֶּרֶל, המילטון ווּלֶן, מנהטן שירט"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "American and Foreign Power, Electric Bond and Share"
+    he: "אמריקן אנד פוריין פאואר, אלקטריק בונד אנד שייר"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "James Grant"
+    he: "ג'יימס גרנט"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "As in money-of-the-mind. (נוסף מ-batch-08, security-analysis)"
+  - en: "J. Ezra Merkin"
+    he: "עזרא מרקין"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "Bruce Berkowitz"
+    he: "ברוס ברקוביץ'"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "Glenn Greenberg"
+    he: "גלן גרינברג"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "Bruce Greenwald"
+    he: "ברוס גרינוולד"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "As in the-most-important-thing. (נוסף מ-batch-08, security-analysis)"
+  - en: "David Abrams"
+    he: "דייוויד אברמס"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "Thomas Russo"
+    he: "תומס רוסו"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "John C. Hull"
+    he: "הַאְל"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "בלי ניקוד נקרא \"האל\". בגוף פעם אחת בניקוד, ובהמשך \"המחבר\". להאזין לדגימה לפני ההקלטה; אם נשמע \"האל\", לכתוב \"הַל\". Blair Hull הוא אדם אחר. (נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "Nick Leeson"
+    he: "ניק ליסון"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "as in rogue-trader (נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "Jerome Kerviel"
+    he: "ז'רום קרוויאל"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "Societe Generale"
+    he: "סוסייטה ז'נרל"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "as in flash-crash (נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "Northern Rock"
+    he: "נורתרן רוק"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "as in the-alchemists; th without geresh (נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "Bankers Trust"
+    he: "בנקרס טראסט"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "Hammersmith and Fulham"
+    he: "המרסמית ופולהאם"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "Orange County"
+    he: "מחוז אורנג'"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "Enron"
+    he: "אנרון"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "Mark Rubinstein"
+    he: "מארק רובינשטיין"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -6228,3 +6523,214 @@ terms:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  # --- batch-08 (23.12.2026) ---
+  - en: "look-through earnings"
+    he: "רווחים שקופים"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "owner earnings"
+    he: "רווחי הבעלים"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "institutional imperative"
+    he: "הציווי המוסדי"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "economic franchise"
+    he: "זיכיון כלכלי"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "American Tailwind"
+    he: "רוח הגב האמריקאית"
+    variants: []
+    scope: ["berkshire-hathaway"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, berkshire-hathaway)"
+  - en: "Security Analysis (title)"
+    he: "ניתוח ניירות ערך"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "As in title_he and in other summaries. (נוסף מ-batch-08, security-analysis)"
+  - en: "margin of safety"
+    he: "מרווח ביטחון"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "As across the library. (נוסף מ-batch-08, security-analysis)"
+  - en: "intrinsic value"
+    he: "ערך פנימי"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "As across the library. (נוסף מ-batch-08, security-analysis)"
+  - en: "liquidating value"
+    he: "ערך פירוק"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "As in margin-of-safety. (נוסף מ-batch-08, security-analysis)"
+  - en: "earning power"
+    he: "כושר רווח"
+    variants: []
+    scope: ["security-analysis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, security-analysis)"
+  - en: "LIBOR"
+    he: "ליבור"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "Black-Scholes-Merton"
+    he: "בלאק, שולס ומרטון"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "draft entry 'בלאק' exists with another scope; 'בלק ושולס' appears in stock-market-wizards (נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "call option / put option"
+    he: "אופציית רכש / אופציית מכר"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "strike price"
+    he: "מחיר המימוש"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "forward contract"
+    he: "חוזה אקדמה"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "futures contract"
+    he: "חוזה עתידי"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "swap"
+    he: "עסקת החלף"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "put-call parity"
+    he: "שוויון הרכש והמכר"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "risk-neutral valuation"
+    he: "הערכה ניטרלית לסיכון"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "implied volatility"
+    he: "תנודתיות גלומה"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "volatility smile"
+    he: "חיוך התנודתיות"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "delta / gamma / theta / vega"
+    he: "דלתא / גמא / תטא / וֶגָה"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "never put a ו prefix before וֶגָה (נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "value at risk"
+    he: "ערך בסיכון"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "Gaussian copula"
+    he: "קופולה גאוסיאנית"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "martingale"
+    he: "מרטינגל"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "Ito's lemma"
+    he: "הלמה של איטו"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "basis risk"
+    he: "סיכון בסיס"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "convenience yield"
+    he: "תשואת נוחות"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "straddle / butterfly / bull spread"
+    he: "אוכף / פרפר / מרווח שורי"
+    variants: []
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
+  - en: "range forward"
+    he: "עסקת צילינדר"
+    variants: ["חוזה טווח"]
+    scope: ["options-futures-and-other-derivatives"]
+    seen: [0, 0]
+    status: draft
+    why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
