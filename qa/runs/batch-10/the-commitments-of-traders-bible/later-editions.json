@@ -1,0 +1,52 @@
+{
+  "slug": "the-commitments-of-traders-bible",
+  "copy_edition": "John Wiley & Sons, 2008, ISBN 978-0-470-17842-3 (לפי העותק; הסיכום עוד לא נכתב)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "דף ההוצאה מציג את הספר כמהדורה ראשונה ממאי 2008, ואינו מזכיר מהדורה חדשה יותר.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/the-commitments-of-traders-bible-978-0-470-17842-3",
+      "evidence": "שדות הדף: 1st edition, May 2008, ISBN 978-0-470-17842-3, ‏320 עמודים."
+    },
+    {
+      "fact_he": "ב-4 בספטמבר 2009 התחיל ה-CFTC לפרסם דוח מפורט יותר, Disaggregated COT, תחילה ל-22 שווקים מרכזיים של סחורות פיזיות. שאר הסחורות הפיזיות נוספו ב-4 בדצמבר 2009.",
+      "source_url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/DisaggregatedExplanatoryNotes/index.htm",
+      "evidence": "\"began publishing a Disaggregated Commitments of Traders (Disaggregated COT) report on September 4, 2009.\""
+    },
+    {
+      "fact_he": "הדוח המפורט מפריד בין יצרנים, סוחרים, מעבדים ומשתמשים לבין סוחרי חוזי החלף, שבדוח הישן נספרו יחד כמסחריים. את הלא מסחריים הוא מחלק לכספים מנוהלים ולמדווחים אחרים.",
+      "source_url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/DisaggregatedExplanatoryNotes/index.htm",
+      "evidence": "הסבר הקטגוריות בדף. הדף קושר את השינוי להמלצה בדוח של צוות הנציבות מספטמבר 2008."
+    },
+    {
+      "fact_he": "הנתונים ההיסטוריים של הדוח המפורט מגיעים עד 13 ביוני 2006, אבל נשענים על סיווגים מאוחרים, ולכן הם פחות מדויקים ככל שחוזרים אחורה.",
+      "source_url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/DisaggregatedExplanatoryNotes/index.htm",
+      "evidence": "הדף מציין שהנציבות אינה שומרת היסטוריה של סיווגי הסוחרים."
+    },
+    {
+      "fact_he": "ב-22 ביולי 2010 הכריז ה-CFTC על דוח נפרד לחוזים פיננסיים, Traders in Financial Futures, עם ארבע קבוצות: דילרים, מנהלי נכסים ומוסדיים, קרנות ממונפות ומדווחים אחרים.",
+      "source_url": "https://www.cftc.gov/idc/groups/public/@commitmentsoftraders/documents/file/tfmexplanatorynotes.pdf",
+      "evidence": "\"announced by the Commodity Futures Trading Commission (CFTC) on July 22, 2010\"."
+    },
+    {
+      "fact_he": "הדוח הישן, שמחלק למסחריים וללא מסחריים, עדיין מתפרסם בשם Legacy, לצד הדוחות החדשים.",
+      "source_url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "evidence": "דף הדוחות, כפי שנשמר ב-23.12.2026, מציג דוחות נוכחיים מארבעת הסוגים."
+    },
+    {
+      "fact_he": "הדוח המשלים על סוחרי מדדים כולל היום 13 חוזים חקלאיים, לעומת 12 בספר. קמח סויה נוסף אליו באפריל 2013.",
+      "source_url": "https://www.cftc.gov/MarketReports/CommitmentsOfTraders/index.htm",
+      "evidence": "\"The Supplemental report includes 13 select agricultural commodity contracts\". התוספת מ-2013 מופיעה בדף https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm"
+    },
+    {
+      "fact_he": "ביולי 2008, אחרי צאת הספר, העביר ה-CFTC חלק מהפוזיציות באנרגיה ממסחריות ללא מסחריות, ותיקן את הנתונים ההיסטוריים מ-3 ביולי 2007 ואילך.",
+      "source_url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/HistoricalSpecialAnnouncements/index.htm",
+      "evidence": "הודעות מ-18 ומ-25 ביולי 2008."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "אין מהדורה מאוחרת, ולכן none לפי הכללים. אבל הספר מיושן בנקודה מהותית, וכדאי שהעורך ישקול משפט עדכון שמבוסס על אתר ה-CFTC בלבד. בעותק (סוף פרק 1) כתוב שיש שלוש גרסאות לדוח: חוזים בלבד, חוזים עם אופציות, ודוח משלים לסוחרי מדדים. בריז מתלונן שם שסוחרי חוזי החלף נספרים יחד עם המגדרים האמיתיים ומטשטשים את התמונה, ושהדוח המשלים מכסה רק 12 שווקים חקלאיים. מאז 2009 הדוח המפורט מפריד ביניהם בכל הסחורות הפיזיות. נוסח אפשרי, אם העורך יחליט להוסיף: 'מאז צאת הספר הדוח עצמו השתנה. לפי אתר הנציבות למסחר בחוזים עתידיים, מספטמבר אלפיים ותשע מתפרסם גם דוח מפורט יותר, שמפריד בסחורות הפיזיות בין היצרנים והמשתמשים לבין סוחרי חוזי החלף. בריז מתלונן בספר על הערבוב ביניהם. הדוח הישן, שעליו בנויה השיטה שלו, ממשיך להתפרסם.' אין לכתוב שהשינוי נעשה בזכות הספר, ואין לכתוב שהשיטה של בריז נבדקה על הדוחות החדשים. אין לכתוב 'שלוש גרסאות' בלשון הווה. המחבר: לא נמצאה ידיעה על מותו של סטיבן בריז, וגם לא מקור עדכני שמראה שהוא עדיין מפרסם את Bullish Review. הביוגרפיה בדף ויילי היא מזמן הספר, ולכן יש לכתוב 'כשיצא הספר ערך את Bullish Review'. את האתר שהספר מפנה אליו, CommitmentsOfTraders.ORG, לא בדקתי, ואין להפנות אליו מאזינים."
+}

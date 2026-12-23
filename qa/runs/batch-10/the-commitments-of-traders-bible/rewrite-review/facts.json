@@ -1,0 +1,61 @@
+{
+  "book": "the-commitments-of-traders-bible",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו מול העותק כ-170 טענות ב-44 הפסקאות (ספירה משוערת): שנים, מספרים, שמות, כיווני תנועה, תוצאות מסחר ושמונת הציטוטים. כולן אומתו חוץ מאחת, אי-דיוק קטן בפסקה 36. אין טענה שלא ניתנת לאימות. תיאורי התרשימים נבדקו מול ההסברים של המחבר בלבד, כי התרשימים אינם נראים בעותק. העדכון המוצע ב-later-editions.json על הדוחות שנוספו ב-2009 וב-2010 אומת מול cftc.gov, ונוסח מתוקן מוצע ב-facts-02. facts-03 ו-facts-04 הם התאמות נלוות, שנדרשות רק אם facts-02 מתקבל.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "הסיפור ששכנע אותו להיכנס לתחום" },
+      "problem": "לפי הספר, ביצועי המדד במפולת של 1987 שכנעו את בריז לקנות מארנולד את העלון, המדד, המחקר והנתונים. הם לא הכניסו אותו לתחום: הוא סוחר בסחורות מ-1973 ומנוי על הדוח מ-1974, כפי שהסיכום עצמו אומר בפסקה 2.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 8780-8783: \"this performance through the 1987 crash that convinced me to buy\". שורה 16323: \"began trading commodities in 1973\"" },
+      "proposal": { "old": "הסיפור ששכנע אותו להיכנס לתחום", "new": "הסיפור ששכנע אותו לקנות את המדד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "כלי משני, שכדאי לעקוב אחריו אם יתחיל להשתנות." },
+      "problem": "העדכון המוצע ב-later-editions.json (notes): אומת מול cftc.gov. (1) הדוח המפורט, Disaggregated COT, מתפרסם מ-4 בספטמבר 2009, תחילה ל-22 שווקים של סחורות פיזיות; השאר נוספו ב-4 בדצמבר 2009. (2) הוא מפצל את המסחריים ליצרנים, סוחרים, מעבדים ומשתמשים מצד אחד, ולסוחרי הסוואפ מצד שני. (3) ב-22 ביולי 2010 הודיעה הרשות על דוח נפרד לחוזים פיננסיים, Traders in Financial Futures. (4) הדוח הישן עדיין מופיע כדוח נוכחי בשם Legacy (עותק הדף מ-23.12.2026). שלושה דיוקים לנוסח שבהערות: הכיסוי של כל הסחורות הפיזיות הוא מדצמבר 2009 ולא מספטמבר; הרשות מציינת שסוחרי סוואפ וסוחרי מדדים אינם אותה קבוצה, ולכן אין לכתוב שהדוח מפריד את סוחרי המדדים; והדוח הפיננסי אינו פירוק של הדוח הישן. בנוסף, הסיכום משתמש ב'הרשות' וב'סוחרי הסוואפ', ולא ב'נציבות' וב'חוזי החלף'. הסיכום כיום אינו שגוי, כי הוא מעגן הכול ב-2008. ההחלטה אם להוסיף היא של העורך. ההצעה מוסיפה פסקה חדשה אחרי פסקה 42.",
+      "evidence": {
+        "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/DisaggregatedExplanatoryNotes/index.htm",
+        "excerpt": "began publishing a Disaggregated Commitments of Traders (Disaggregated COT) report on September 4, 2009.",
+        "additional": [
+          { "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/DisaggregatedExplanatoryNotes/index.htm", "excerpt": "on December 4, 2009, the remaining physical commodity markets were included." },
+          { "url": "https://www.cftc.gov/PressRoom/PressReleases/5857-10", "excerpt": "it will begin publishing a new report that adds further transparency to the financial futures markets" },
+          { "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm", "excerpt": "The Legacy reports are broken down by exchange." },
+          { "url": "book-copy", "excerpt": "שורות 2163-2164: \"Intermixing their market positions with the trade's positions fogs our view of the true insiders.\"" }
+        ]
+      },
+      "proposal": {
+        "old": "כלי משני, שכדאי לעקוב אחריו אם יתחיל להשתנות.",
+        "new": "כלי משני, שכדאי לעקוב אחריו אם יתחיל להשתנות.\n\nכאן נדרש עדכון קצר, ממידע שאינו בספר. לפי אתר הרשות, בספטמבר אלפיים ותשע החל להתפרסם גם דוח מפורט יותר, תחילה על עשרים ושניים שווקים. בדצמבר של אותה שנה נוספו אליו שאר הסחורות הפיזיות. הדוח הזה מפריד בין היצרנים, הסוחרים והמשתמשים לבין סוחרי הסוואפ, והערבוב ביניהם הוא מה שבריז מתלונן עליו. סוחרי הסוואפ אינם בדיוק אותה קבוצה כמו סוחרי מדדי הסחורות. ביולי אלפיים ועשר הודיעה הרשות על דוח נפרד לחוזים פיננסיים. נכון לדצמבר אלפיים עשרים ושש, הדוח הישן, שעליו בנויה השיטה של בריז, ממשיך להתפרסם לצידם."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "הסיכום אינו בודק מה השתנה מאז." },
+      "problem": "רק אם facts-02 מתקבל: המשפט יסתור את פסקת העדכון. אם facts-02 נדחה, המשפט נכון ואין לשנות אותו.",
+      "evidence": { "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/DisaggregatedExplanatoryNotes/index.htm", "excerpt": "The first iteration of the report covered 22 major physical commodity markets." },
+      "proposal": { "old": "הסיכום אינו בודק מה השתנה מאז.", "new": "לקראת הסוף יובא עדכון אחד, על הדוחות שנוספו מאז. מעבר לו, הסיכום אינו בודק מה השתנה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": null, "quote": "ולא נבדק מה השתנה מאז. לא נוסף לגוף הסיכום מידע מחוץ לספר." },
+      "problem": "רק אם facts-02 מתקבל: פרק המקורות (אינו מוקרא) צריך לציין את המידע החיצוני, ולהוסיף לרשימת המקורות את שלושת דפי ה-CFTC שב-evidence של facts-02.",
+      "evidence": { "url": "https://www.cftc.gov/PressRoom/PressReleases/5857-10", "excerpt": "The TFF report will be published concurrently with the legacy COT." },
+      "proposal": { "old": "ולא נבדק מה השתנה מאז. לא נוסף לגוף הסיכום מידע מחוץ לספר.", "new": "ולא נבדק מה השתנה מאז, חוץ מהדוחות שנוספו ב-2009 וב-2010. פסקת העדכון עליהם היא המידע היחיד בגוף הסיכום שאינו מהספר, והיא נשענת על אתר ה-CFTC." },
+      "confidence": 0.9
+    }
+  ]
+}

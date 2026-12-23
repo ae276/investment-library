@@ -1,0 +1,90 @@
+{
+  "book": "the-commitments-of-traders-bible",
+  "reviewer": "audio",
+  "run": "batch-10",
+  "round": "rewrite-review",
+  "scores": {
+    "audio": 5
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "ממצא lint אחד, והוא שגוי (התנ\"ך נקרא נכון ויכול להישאר). נוספו 3 ממצאים קלים של הגייה: מנוסה, בושל, ואנג. אין מכשול הקראה: מספרים במילים, ציטוטים מסומנים בקול, אין סימנים או אותיות לטיניות מעבר לשם הספר. ההגייה של Briese, Hartzmark ו-Wang לא אומתה (ראו q2).",
+  "findings": [
+    {
+      "id": "audio-01",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 5,
+      "severity": "minor",
+      "location": {
+        "paragraph": 1,
+        "quote": "התנ\"ך"
+      },
+      "problem": "ממצא lint lint-01 שגוי: 'התנ\"ך' נקרא 'התנך' כמילה מוכרת, והוא חלק מהשם העברי של הספר (title_he). להשאיר כמות שהוא.",
+      "confidence": 0.95,
+      "lint_false_positive": true
+    },
+    {
+      "id": "audio-02",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 19,
+        "quote": "סביר לצפות למנוסה"
+      },
+      "problem": "'למנוסה' עלול להיקרא 'למנוּסה' (בעל ניסיון) ולא 'למנוסה' במובן בריחה. ההקשר מסייע, אבל מנוע TTS עלול לטעות.",
+      "confidence": 0.6,
+      "proposal": {
+        "old": "לצפות למנוסה",
+        "new": "לצפות לִמְנוּסָה"
+      }
+    },
+    {
+      "id": "audio-03",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 14,
+        "quote": "והבושל נעשה זול יותר"
+      },
+      "problem": "'והבושל' עלול להיקרא 'והבָּשֵׁל' או 'והבוּשָׁל' ולא כיחידת הנפח בּוּשֶׁל.",
+      "confidence": 0.6,
+      "proposal": {
+        "old": "והבושל נעשה",
+        "new": "והבּוּשֶׁל נעשה"
+      }
+    },
+    {
+      "id": "audio-04",
+      "reviewer": "audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 28,
+        "quote": "ואנג עצמו לא ראה"
+      },
+      "problem": "השם 'ואנג' נכתב בוו אחת, ועלול להיקרא 'ו-אנג' (וו החיבור), בעיקר בתחילת משפט. 'וואנג' מתאים גם לכתיב שבמילון לשם Wang אחר.",
+      "confidence": 0.7,
+      "proposals": [
+        {
+          "old": "צ'אנגיון ואנג",
+          "new": "צ'אנגיון וואנג"
+        },
+        {
+          "old": "המבחן של ואנג",
+          "new": "המבחן של וואנג"
+        },
+        {
+          "old": "ואנג עצמו",
+          "new": "וואנג עצמו"
+        }
+      ]
+    }
+  ]
+}
