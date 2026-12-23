@@ -1,0 +1,21 @@
+{
+  "book": "jesse-livermore-worlds-greatest-stock-trader",
+  "round": 1,
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 4,
+    "structure": 4,
+    "language": 4,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "החלת כל ההכרעות על before.md משחזרת בדיוק את הקובץ הנוכחי, בלי שינוי נוסף ובלי משפט שנערך למחצה. השינויים העובדתיים המרכזיים, הפסקה החדשה ופסקת הפציעה נבדקו מול העותק, וההבדלים מול זיכרונותיו של ספקולנט תואמים לסיכום המאושר ולעותק של לפבר. ה-front matter לא השתנה ואין ממצאי lint. מורידים ציון: ממצא structure-04 שנדחה, blurb חסר והכתיב ליברמור ב-front matter, שממתינים לאסף."
+}

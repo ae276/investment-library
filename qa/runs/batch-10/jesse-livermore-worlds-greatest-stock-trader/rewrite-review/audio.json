@@ -1,0 +1,214 @@
+{
+  "book": "jesse-livermore-worlds-greatest-stock-trader",
+  "reviewer": "audio",
+  "scores": {
+    "audio": 3
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "אין ממצאי lint. נוספו 13 ממצאים, ובהם 6 major מכלל 11 או משם שנשמע כשתי מילים. הבולטים: 'לפול', 'צד מציאות', 'פרסי תומאס', 'ברוויות' ו'שערכו'. הציטוטים מסומנים במילים.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 11,
+        "quote": "סוג שלישי צד מציאות"
+      },
+      "problem": "כלל 11: 'צד מציאות' עלול להיקרא 'צַד מְצִיאוּת' (צד של המציאות) במקום 'צָד מְצִיאוֹת'.",
+      "proposal": {
+        "old": "סוג שלישי צד מציאות",
+        "new": "סוג שלישי מחפש מציאות"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "audio-02",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 31,
+        "quote": "לפול אמר פעם"
+      },
+      "problem": "כלל 11: 'לפול' נקרא כפועל 'לִפּוֹל' ולא כשם 'לְפּוֹל'. כך גם ב'שמר לפול' (פסקה 34).",
+      "proposals": [
+        {
+          "old": "לפול אמר פעם",
+          "new": "לבנו פול אמר פעם"
+        },
+        {
+          "old": "סיפור אחר שמר לפול.",
+          "new": "סיפור אחר שמר לבנו פול."
+        }
+      ],
+      "confidence": 0.85
+    },
+    {
+      "id": "audio-03",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 20,
+        "quote": "את פרסי תומאס"
+      },
+      "problem": "כלל 11: 'את פרסי תומאס' נשמע כ'את פְּרָסֵי תומאס'. ניקוד לשם הפרטי.",
+      "proposal": {
+        "old": "את פרסי תומאס",
+        "new": "את פֶּרְסִי תומאס"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "audio-04",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 26,
+        "quote": "את דורותי ונדט"
+      },
+      "problem": "השם 'ונדט' בלי ניקוד עלול להיקרא כו' החיבור ואחריה שם נוסף ('דורותי ו...'), כאילו מדובר בשני אנשים.",
+      "proposal": {
+        "old": "דורותי ונדט",
+        "new": "דורותי וֶנְדְט"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "audio-05",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 26,
+        "quote": "ברוויות של זיגפלד"
+      },
+      "problem": "כלל 11: 'רוויות' (ריוויו) נקרא 'רְוָיוֹת', והמשפט מאבד את משמעותו.",
+      "proposal": {
+        "old": "שהופיעה ברוויות של זיגפלד",
+        "new": "שהופיעה במופעי הבידור של זיגפלד"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "audio-06",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 35,
+        "quote": "בשוד שערכו כמאה אלף דולר"
+      },
+      "problem": "כלל 11: 'שערכו' נשמע 'שֶׁעָרְכוּ' (שביצעו), ולא 'שֶׁעֶרְכּוֹ'.",
+      "proposal": {
+        "old": "בשוד שערכו כמאה אלף דולר",
+        "new": "בשוד, ושוויו של השלל היה כמאה אלף דולר"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "audio-07",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 51,
+        "quote": "קרנות נאמנות ותיק מניות"
+      },
+      "problem": "'ותיק' עלול להיקרא 'וָתִיק'.",
+      "proposal": {
+        "old": "קרנות נאמנות ותיק מניות",
+        "new": "קרנות נאמנות, וגם תיק מניות"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "audio-08",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 33,
+        "quote": "פיגלי ויגלי"
+      },
+      "problem": "'ויגלי' עלול להיקרא 'וְיִגְלִי'. ניקוד בהופעה הראשונה.",
+      "proposal": {
+        "old": "רשת המכולת פיגלי ויגלי",
+        "new": "רשת המכולת פִּיגְלִי וִיגְלִי"
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "audio-09",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 34,
+        "quote": "טיפוט דום"
+      },
+      "problem": "'טיפוט' נקרא 'טִיפוּט' או נשמע כמו 'טיפ'. צריך 'טִי-פּוֹט'.",
+      "proposal": {
+        "old": "טיפוט דום",
+        "new": "טִיפּוֹט דוֹם"
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "audio-10",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 18,
+        "quote": "וארתור קאטן"
+      },
+      "problem": "Cutten: 'קאטן' עלול להיקרא 'קָטָן'. ניקוד בהופעה הראשונה.",
+      "proposal": {
+        "old": "וארתור קאטן",
+        "new": "וארתור קַאטֶן"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "audio-11",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 26,
+        "quote": "נטי, שממנה חי בנפרד"
+      },
+      "problem": "השם נוקד רק בהופעה הראשונה (פסקה 9). כאן, בתחילת משפט ואחרי הפסקה ארוכה, עלול להיקרא 'נָטִי'.",
+      "proposal": {
+        "old": "נטי, שממנה חי בנפרד",
+        "new": "נֶטִי, שממנה חי בנפרד"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "audio-12",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 5,
+        "quote": "באנגלית באקט שופ"
+      },
+      "problem": "'באקט' עלול להיקרא 'בְּאַקְט', עם ב' היחס.",
+      "proposal": {
+        "old": "באנגלית באקט שופ",
+        "new": "באנגלית בָּאקֶט שופ"
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "audio-13",
+      "dimension": "audio",
+      "severity": "style",
+      "location": {
+        "paragraph": 28,
+        "quote": "חילקה לשכנים בירה מבית"
+      },
+      "problem": "'בירה מבית' נשמע כ'בירה מִבַּיִת'. 'בירה ביתית' ברור יותר.",
+      "proposal": {
+        "old": "אף חילקה לשכנים בירה מבית",
+        "new": "אף חילקה לשכנים בירה ביתית"
+      },
+      "confidence": 0.6
+    }
+  ]
+}

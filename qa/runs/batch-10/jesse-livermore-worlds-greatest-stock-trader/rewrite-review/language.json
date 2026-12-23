@@ -1,0 +1,170 @@
+{
+  "book": "jesse-livermore-worlds-greatest-stock-trader",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה וטבעית, והשמות תואמים למילון ולסיכום של זיכרונותיו של ספקולנט. ליקוי מהותי אחד: בפסקה 21 אפשר להבין שהדיכאון הוא של סמיטן. השאר ניסוחים מקומיים. כתיב השם ליברמור ב-front matter כבר נמצא בשאלה q2.",
+  "glossary_candidates": [
+    { "en": "Richard Smitten", "he": "ריצ'רד סמיטן", "variants": [] },
+    { "en": "Ed Hutton", "he": "אד הַאטוֹן", "variants": ["האטון"] },
+    { "en": "Arthur Cutten", "he": "ארתור קאטן", "variants": [] },
+    { "en": "Ed Bradley", "he": "אד ברדלי", "variants": [] },
+    { "en": "Dorothy Wendt", "he": "דורותי ונדט", "variants": [] },
+    { "en": "Clarence Saunders", "he": "קלרנס סונדרס", "variants": [] },
+    { "en": "Piggly Wiggly", "he": "פיגלי ויגלי", "variants": [] },
+    { "en": "Teapot Dome", "he": "טִי פּוֹט דוֹם", "variants": ["טיפוט דום"] }
+  ],
+  "findings": [
+    {
+      "id": "language-01", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 21, "quote": "סמיטן, שכותב כי התקפי דיכאון ליוו אותו כל חייו" },
+      "problem": "'אותו' ו'חייו' נקראים כמוסבים על סמיטן, שהוא נושא המשפט. הכוונה לליוורמור.",
+      "evidence": { "url": "book-copy", "excerpt": "line 236: from great bouts of depression throughout his life" },
+      "proposal": { "old": "התקפי דיכאון ליוו אותו כל חייו", "new": "התקפי דיכאון ליוו את ליוורמור כל חייו" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 4, "quote": "בלילות שחזר מהזיכרון את המספרים" },
+      "problem": "'בלילות שחזר' נקרא בקריאה ראשונה 'בלילות שבהם חזר'.",
+      "proposal": { "old": "בלילות שחזר מהזיכרון", "new": "בלילות הוא שיחזר מהזיכרון" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 6, "quote": "בתי ההימורים בבוסטון השיבו כמו קזינו" },
+      "problem": "'השיבו' פירושו ענו או החזירו. הכוונה 'הגיבו'.",
+      "proposal": { "old": "בבוסטון השיבו כמו קזינו", "new": "בבוסטון הגיבו כמו קזינו" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-04", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 7, "quote": "לפי סמיטן ענה, בלשונו" },
+      "problem": "הנושא חסר אחרי משפט שנושאו האטון, ולא ברור מיד מי ענה.",
+      "proposal": { "old": "לפי סמיטן ענה, בלשונו", "new": "לפי סמיטן ענה ליוורמור, בלשונו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 11, "quote": "הוא מיין גם את המפסידים, ולא פטר את עצמו" },
+      "problem": "'לא פטר את עצמו' סתום, ואפשר להבין 'לא פיטר'. הכוונה שלא הוציא את עצמו מהמיון.",
+      "proposal": { "old": "ולא פטר את עצמו.", "new": "ולא הוציא את עצמו מן הכלל." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 15, "quote": "שלח ליוורמור את הבדיקות האלה לכיוון ההפוך" },
+      "problem": "'הבדיקות האלה' בלי מושא קודם: בפסקה הקודמת לא נזכרו בדיקות, אלא כניסה בשלבים שנמשלה לסיור.",
+      "proposal": { "old": "שלח ליוורמור את הבדיקות האלה לכיוון ההפוך", "new": "הפעיל ליוורמור את אותה שיטה בכיוון ההפוך" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 16, "quote": "ובאותו יום עבר לראשונה רווח של מיליון דולר" },
+      "problem": "'עבר רווח' משתבש בקריאה: לא ברור אם ליוורמור עבר את הרף או שהרווח עבר.",
+      "proposal": { "old": "עבר לראשונה רווח של מיליון דולר", "new": "חצה לראשונה רווח של מיליון דולר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-08", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 22, "quote": "מכר בשקט את האחזקות העצומות שלו" },
+      "problem": "'שלו' יכול להתייחס לבית הברוקרים או לגיס.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3936: was liquidating his brother-in-law's estate" },
+      "proposal": { "old": "מכר בשקט את האחזקות העצומות שלו", "new": "מכר בשקט את האחזקות העצומות של הגיס" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 23, "quote": "מאלף תשע מאות ועשר עברו ארבע שנים רעות" },
+      "problem": "'מאלף ... עברו' אינו צירוף תקין.",
+      "proposal": { "old": "מאלף תשע מאות ועשר עברו ארבע שנים רעות", "new": "החל מאלף תשע מאות ועשר עברו עליו ארבע שנים רעות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 25, "quote": "הוא השיב שמכר שבועות לפני היוזמה" },
+      "problem": "לא נאמר שנשאל, ו'הוא' בא אחרי משפט שנושאו הוועדה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 4433: Livermore, on the other hand, explained to the committee" },
+      "proposal": { "old": "הוא השיב שמכר שבועות לפני היוזמה", "new": "ליוורמור הסביר לה שמכר שבועות לפני היוזמה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 26, "quote": "שהופיעה ברוויות של זיגפלד" },
+      "problem": "צורת הרבים 'רוויות' נקראת כמו 'רְווּיוֹת'.",
+      "proposal": { "old": "ברוויות של זיגפלד", "new": "במופעי הרֶוְיוּ של זיגפלד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 28, "quote": "חילקה לשכנים בירה מבית, וצ'רלי צ'פלין היה בין המזמינים" },
+      "problem": "'בירה מבית' אינו צירוף ברור, ו'המזמינים' בלי משלים יכול להתפרש כמי שמזמינים אורחים.",
+      "evidence": { "url": "book-copy", "excerpt": "line 5329: Charlie Chaplin, as they placed their beer orders" },
+      "proposal": { "old": "בירה מבית, וצ'רלי צ'פלין היה בין המזמינים", "new": "בירה ביתית, וצ'רלי צ'פלין היה בין מי שהזמינו ממנה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 29, "quote": "החריג הוא ענף שמניה אחת אחראית לחצי מהמכירות שלו או יותר" },
+      "problem": "מניה אינה אחראית למכירות. חברה אחראית להן.",
+      "evidence": { "url": "book-copy", "excerpt": "line 5167: a single stock makes up 50 percent or more of the total sales" },
+      "proposal": { "old": "ענף שמניה אחת אחראית לחצי מהמכירות שלו או יותר", "new": "ענף שבו חברה אחת אחראית לחצי מהמכירות או יותר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 34, "quote": "בפרשת שוחד ממשלתית, טיפוט דום" },
+      "problem": "'טיפוט' במילה אחת לא ייקרא Teapot.",
+      "proposal": { "old": "טיפוט דום", "new": "טִי פּוֹט דוֹם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-15", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 37, "quote": "שתבוא תפנית כבר האמין" },
+      "problem": "סדר מילים הפוך שקשה להבין בהקראה.",
+      "proposal": { "old": "שתבוא תפנית כבר האמין.", "new": "הוא כבר האמין שתבוא תפנית." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 42, "quote": "קודם שלח בדיקה קטנה" },
+      "problem": "'לשלוח בדיקה' אינו צירוף טבעי. קשור לממצא language-06.",
+      "proposal": { "old": "קודם שלח בדיקה קטנה", "new": "קודם עשה קנייה קטנה לבדיקה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-17", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 44, "quote": "אמרה שמזוהה איתו טוענת" },
+      "problem": "'אמרה שמזוהה' נקרא בקריאה ראשונה 'אָמְרָה שהוא מזוהה'.",
+      "proposal": { "old": "אמרה שמזוהה איתו טוענת", "new": "לפי אִמְרה שמזוהה עם ליוורמור," },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-18", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 51, "quote": "הלך במאה שישים ושמונה אלף" },
+      "problem": "'הלך ב-' במשמעות 'נמכר תמורת' הוא לשון דיבור.",
+      "proposal": { "old": "הלך במאה שישים ושמונה אלף", "new": "נמכר תמורת מאה שישים ושמונה אלף" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 52, "quote": "שילם בסוף הכול" },
+      "problem": "חסרה מילת המושא 'את'.",
+      "proposal": { "old": "שילם בסוף הכול", "new": "שילם בסוף את הכול" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-20", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 54, "quote": "יותר מחודש היה מצבו בסכנה" },
+      "problem": "'מצבו בסכנה' אינו צירוף תקין.",
+      "proposal": { "old": "היה מצבו בסכנה", "new": "היו חייו בסכנה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-21", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 2, "quote": "ועל כך הוא מזהיר בהקדמה" },
+      "problem": "'על כך' שמפנה קדימה מסרבל.",
+      "proposal": { "old": "ועל כך הוא מזהיר בהקדמה", "new": "והוא מזהיר בהקדמה" },
+      "confidence": 0.6
+    }
+  ]
+}

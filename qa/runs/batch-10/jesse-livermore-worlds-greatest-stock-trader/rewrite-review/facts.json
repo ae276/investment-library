@@ -1,0 +1,99 @@
+{
+  "book": "jesse-livermore-worlds-greatest-stock-trader",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 58 הפסקאות נבדקו מול העותק, שנקרא כולו: כ-300 טענות (הערכה, לא ספירה מכנית). לא נמצאה אף טענה שסותרת את ספרו של סמיטן: התאריכים, הסכומים, השמות, כיווני המסחר ושמונת הציטוטים תואמים לו. תשעת הממצאים הם הבדלים מול מקורות אחרים: שבעה מול זיכרונותיו של ספקולנט (שנבדק בעותק שלו, מהדורת 2008), אחד על זהותו של קאטן ואחד על שנת הייסוד של בית הברוקרים של האטון. הציון 3 נובע רק מ-facts-01: שני סיכומים בספרייה מספרים על אותם אירועים בסכומים שונים, והמאזין לא מוזהר. אם facts-01 ו-facts-07 מתקבלים, facts-02 עד facts-06 הם רשות, ועדיף לא להעמיס לפי סמיטן בכל אחת מהפסקאות. מחוץ לספר נעשו ארבעה חיפושים. הערך של ליוורמור בוויקיפדיה לא נפתח, ומזיכרונותיו של קאטן נקרא רק חלק. לא נותרו טענות על תוכן הספר שלא נבדקו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 2, "quote": "בביוגרפיה שלבשה צורה של סיפור." },
+      "problem": "הפסקה מפנה את המאזין לזיכרונותיו של ספקולנט ואומרת שזה אותו אדם, אבל לא אומרת ששני הספרים חלוקים בסכומים ובפרטים של אותם אירועים. הסיכום המאושר של הספר ההוא נותן מספרים אחרים. דוגמה: ב-1907 סמיטן כותב על שלושה מיליון דולר במזומן בסוף היום שאחרי 24 באוקטובר (שורה 3023), ואצל לפבר המספר שווה יותר ממיליון בסוף 24 באוקטובר עצמו (עותק 2008, שורות 4638-4639). פירוט ב-facts-02 עד facts-07. אין כאן הכרעה מי מהם צודק. משפט אחד כאן סוגר את רוב ההבדלים.",
+      "evidence": { "url": "book-copy", "excerpt": "Reminiscences of a Stock Operator is the fictionalized biography of Livermore", "lines": "212-213", "second_source": { "url": "book-copy (reminiscences-of-a-stock-operator-edwin-lefevre, 2008)", "lines": "4638-4639", "excerpt": "I was worth over one million after the close of business that day" } },
+      "proposal": { "old": "בביוגרפיה שלבשה צורה של סיפור.", "new": "בביוגרפיה שלבשה צורה של סיפור. בסכומים ובפרטים שני הספרים לא תמיד מסכימים, וכאן מובאת הגרסה של סמיטן." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "ובסוף היום החזיק שלושה מיליון דולר במזומן" },
+      "problem": "תואם לסמיטן (שורות 3019-3024), ושונה מהסיכום המאושר של זיכרונותיו של ספקולנט, שם כתוב יותר ממיליון דולר. גם הסדר שונה. אצל סמיטן הכיסוי והקנייה הם בבוקר שאחרי הבקשה. אצל לפבר המספר כבר החל לכסות לפני שהבקשה הגיעה, וקנה מאה אלף מניות באותו יום (שורות 4590-4639). הסכום של סמיטן הוא הבסיס להפסד הכותנה בפסקה 20.",
+      "evidence": { "url": "book-copy", "excerpt": "he was worth $3 million—not in paper profits, but in cold, hard cash", "lines": "3023-3024", "second_source": { "url": "book-copy (reminiscences-of-a-stock-operator-edwin-lefevre, 2008)", "lines": "4638-4639", "excerpt": "I was worth over one million after the close of business that day" } },
+      "proposal": { "old": "ובסוף היום החזיק שלושה מיליון דולר במזומן", "new": "ולפי סמיטן, בסוף היום החזיק שלושה מיליון דולר במזומן" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "ליוורמור התרצה, מכר ויצא בלי רווח." },
+      "problem": "תואם לסמיטן (שורות 2567-2579): מכירה בלי רווח, והחמצה של חמישים אלף דולר. בזיכרונותיו של ספקולנט, ובסיכום המאושר שלו, אותו סיפור נגמר אחרת. המספר מכר, הוסיף מכירה בחסר של ארבעת אלפים מניות, הפסיד ארבעים אלף דולר, ואז קנה שוב והחזיר את ההפסד ועוד כחמישה עשר אלף (שורות 3076-3132).",
+      "evidence": { "url": "book-copy", "excerpt": "After commissions it was an even trade.", "lines": "2577", "second_source": { "url": "book-copy (reminiscences-of-a-stock-operator-edwin-lefevre, 2008)", "lines": "3119-3121", "excerpt": "Ed Harding's kindly intentioned interference cost me forty thousand dollars" } },
+      "proposal": { "old": "ליוורמור התרצה, מכר ויצא בלי רווח.", "new": "ליוורמור התרצה ומכר, ולפי סמיטן יצא בלי רווח." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "בגיל עשרים עבר לשוק האמיתי" },
+      "problem": "תואם לסמיטן (שורה 1483: בן עשרים). בזיכרונותיו של ספקולנט (שורה 618) ובסיכום המאושר שלו כתוב עשרים ואחת, וכך גם במגזין טיים מ-1940 (https://time.com/archive/6764404/business-boy-plunger). הסכום, אלפיים וחמש מאות דולר, זהה בכל המקורות.",
+      "evidence": { "url": "book-copy", "excerpt": "Livermore, 20 years old, was in New York with some cash in his pocket", "lines": "1483-1484", "second_source": { "url": "book-copy (reminiscences-of-a-stock-operator-edwin-lefevre, 2008)", "lines": "618-619", "excerpt": "came to New York at the age of 21, bringing with me all I had, twenty-five hundred dollars" } },
+      "proposal": { "old": "בגיל עשרים עבר לשוק האמיתי", "new": "לפי סמיטן, בגיל עשרים עבר לשוק האמיתי" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "האטון הלווה לו אלף דולר, וליוורמור חזר" },
+      "problem": "תואם לסמיטן (שורות 1507, 1553-1554). בזיכרונותיו של ספקולנט ובסיכום המאושר שלו ההלוואה היא חמש מאות דולר. גם שם הברוקר אחר, פולרטון. הסכום בסנט לואיס דווקא מתיישב: סמיטן כותב שהאלף גדל לשלושת אלפים ושמונה מאות, כלומר רווח של אלפיים ושמונה מאות, כמו בסיכום המאושר.",
+      "evidence": { "url": "book-copy", "excerpt": "And you leave with a borrowed thousand", "lines": "1553", "second_source": { "url": "book-copy (reminiscences-of-a-stock-operator-edwin-lefevre, 2008)", "lines": "783", "excerpt": "Say, A. R., lend me five hundred dollars." } },
+      "proposal": { "old": "האטון הלווה לו אלף דולר, וליוורמור חזר", "new": "לפי סמיטן, האטון הלווה לו אלף דולר, וליוורמור חזר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "ובסוף היה חייב יותר ממיליון דולר" },
+      "problem": "תואם לסמיטן (שורות 3758-3760), שמציב חוב של יותר ממיליון עוד לפני הנסיעה לשיקגו. בזיכרונותיו של ספקולנט החוב באותו שלב הוא יותר ממאה אלף דולר (שורות 6413-6414), והוא מגיע ליותר ממיליון רק לקראת פשיטת הרגל (שורות 6978-6980). כך גם בסיכום המאושר.",
+      "evidence": { "url": "book-copy", "excerpt": "He owed his brokers and creditors well over $1 million.", "lines": "3758-3759", "second_source": { "url": "book-copy (reminiscences-of-a-stock-operator-edwin-lefevre, 2008)", "lines": "6413-6414", "excerpt": "I was worse than broke, since I owed over one hundred thousand dollars" } },
+      "proposal": { "old": "ובסוף היה חייב יותר ממיליון דולר", "new": "ובסוף, לפי סמיטן, היה חייב יותר ממיליון דולר" },
+      "confidence": 0.88
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "בשלושה שבועות הגיע החשבון למאה וחמישים אלף" },
+      "problem": "הבדלים קטנים מול זיכרונותיו של ספקולנט, שכולם תואמים לסמיטן. (א) פסקה 22: חשבון של 150 אלף אחרי שלושה שבועות, מול רווח של 112 אלף על הלוואה של 25 אלף. (ב) פסקה 24: 150 אלף בסוף 1915 (שורות 4313-4314), מול כ-140 אלף (שורות 7247-7249). (ג) פסקה 8: מכירה 15 דולר מתחת למחיר המבוקש (שורות 1997-1999), מול 20 נקודות (שורות 1500-1501). (ד) פסקה 12: 5,000 מניות יוניון פסיפיק לפני הרעש ועוד 5,000 אחריו, מול 3,000 ואחר כך 5,000 ו-10,000 בסיכום המאושר. הרווח, 250 אלף, זהה. אין צורך לתקן בקול. מוצע לתעד בפרק המקורות, שאינו מוקרא, ולעדכן שם את המשפט שאומר שלא נעשתה השוואה.",
+      "evidence": { "url": "book-copy", "excerpt": "in three weeks the twenty-five thousand had grown to a hundred and fifty thousand", "lines": "3879-3881", "second_source": { "url": "book-copy (reminiscences-of-a-stock-operator-edwin-lefevre, 2008)", "lines": "6639-6641", "excerpt": "In three weeks' time I had made a profit of one hundred and twelve thousand dollars" } },
+      "proposal": { "old": "השנים, הסכומים והאירועים הם כפי שהם בספר, ולא נבדקו כאן מול מקורות אחרים.", "new": "השנים, הסכומים והאירועים הם כפי שהם בספר, ולא אומתו כאן באופן עצמאי. בהשוואה ל\"זיכרונותיו של ספקולנט\" נמצאו הבדלים, והסיכום מביא את הגרסה של סמיטן. למשל: ההון אחרי הבהלה של 1907 (3 מיליון דולר אצל סמיטן, יותר ממיליון אצל לפבר), תוצאת העסקה בסרטוגה, גיל ההגעה לניו יורק (20 מול 21), ההלוואה לפני סנט לואיס (1,000 דולר מול 500) וההון בסוף 1915 (150 אלף מול כ-140 אלף)." },
+      "confidence": 0.88
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "וארתור קאטן, סוחר תבואה מבריק משיקגו, ניסה להשתלט על השוק הזה" },
+      "problem": "תואם לסמיטן (שורות 3085-3086). הזיהוי של היריב כקאטן הוא של סמיטן: בזיכרונותיו של ספקולנט המספר אומר שהוא מסתיר את השם וקורא לו סטרטון, וכך גם בסיכום המאושר. לא נמצא מקור עצמאי שמאשר שזה היה קאטן. בזיכרונות של קאטן עצמו, בחלק שנקרא (100 אלף תווים מתוך 143 אלף), אין אזכור להשתלטות על התירס או על שיבולת השועל ב-1907, והוא מתאר שם פוזיציית קנייה בחיטה: https://www.trendfollowing.Com/pdfs//Story-of-a-Speculator-Arthur-Cutten.pdf. זה לא מפריך את סמיטן, אבל מצדיק ייחוס.",
+      "evidence": { "url": "book-copy", "excerpt": "Arthur Cutten, a brilliant trader, was running a corner on corn", "lines": "3085-3086", "second_source": { "url": "book-copy (reminiscences-of-a-stock-operator-edwin-lefevre, 2008)", "lines": "5225-5226", "excerpt": "the biggest of all the Chicago operators—I'll call him Stratton" } },
+      "proposal": { "old": "וארתור קאטן, סוחר תבואה מבריק משיקגו, ניסה להשתלט על השוק הזה", "new": "ולפי סמיטן, ארתור קאטן, סוחר תבואה מבריק משיקגו, ניסה להשתלט על השוק הזה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "ואצל הברוקר אד הַאטוֹן" },
+      "problem": "תואם לסמיטן (שורות 1485-1487), אבל נראה כמו אנכרוניזם של הספר. ליוורמור נולד ב-1877, ולכן גיל עשרים הוא 1897 או 1898, ובית הברוקרים E. F. Hutton נוסד לפי ויקיפדיה רק ב-1904. בזיכרונותיו של ספקולנט הברוקר בתקופה הזאת נקרא פולרטון. ב-rewrite-map האנכרוניזם מתועד, אבל בפרק המקורות אין לו זכר. אין צורך לשנות את הטקסט המוקרא.",
+      "evidence": { "url": "https://en.wikipedia.org/wiki/EF_Hutton", "excerpt": "E.F. Hutton & Co. was founded in San Francisco in 1904 by eponym Edward Francis Hutton", "second_source": { "url": "book-copy", "lines": "1485-1486", "excerpt": "He settled on working out of the offices of E. F. Hutton." } },
+      "proposal": { "old": "והסיכום הולך אחרי המקום שבו האירוע מתואר או נמנע מהפרט.", "new": "והסיכום הולך אחרי המקום שבו האירוע מתואר או נמנע מהפרט. סמיטן גם מציב את ליוורמור אצל E. F. Hutton כבר בסוף המאה ה-19, אף שבית הברוקרים הזה נוסד, לפי ויקיפדיה, ב-1904." },
+      "confidence": 0.75
+    }
+  ]
+}
