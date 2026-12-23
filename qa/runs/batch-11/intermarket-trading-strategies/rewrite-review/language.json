@@ -1,0 +1,192 @@
+{
+  "book": "intermarket-trading-strategies",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, במשלב אחיד ובתעתיק עקבי, בלי שגיאות התאמה של ממש. יש מקום אחד שבו הכתיב יוצר קריאה כפולה (\"שגאות\"), וכמה מקומות של תרגום צמוד מדי או ניסוח שקשה להבין בשמיעה ראשונה.",
+  "glossary_candidates": [
+    { "en": "Markos Katsanos", "he": "מרקוס קצאנוס", "variants": [] },
+    { "en": "FTSE", "he": "פוטסי", "variants": [] },
+    { "en": "CAC 40", "he": "קאק ארבעים", "variants": [] },
+    { "en": "Euro Stoxx 50", "he": "יורו סטוקס חמישים", "variants": [] },
+    { "en": "e-mini", "he": "אי מיני", "variants": [] },
+    { "en": "profit factor", "he": "מקדם הרווח", "variants": [] },
+    { "en": "congestion index", "he": "מדד הצפיפות", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 33, "quote": "וקצאנוס מזהיר שגאות מרימה את כל הסירות" },
+      "problem": "\"שגאות\" (ש + גאות) נראית ונקראת בקלות כמו \"שגיאות\". בקריאה ראשונה המשפט אינו מובן.",
+      "evidence": { "url": "book-copy", "excerpt": "line 15127: \"a rising tide floats all boats\"" },
+      "proposal": { "old": "וקצאנוס מזהיר שגאות מרימה את כל הסירות", "new": "וקצאנוס מזהיר כי גאות מרימה את כל הסירות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "את העתיד לא ניתן לייעל" },
+      "problem": "\"לייעל\" פירושו להפוך ליעיל. הכוונה כאן לאופטימיזציה, והסיכום משתמש במונח הזה בפסקה 22. כך הקשר בין הציטוט למונח אובד.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 14638-14639: \"the future cannot be optimized\"" },
+      "proposal": { "old": "את העתיד לא ניתן לייעל", "new": "על העתיד אי אפשר לעשות אופטימיזציה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "כשהוא בדק את הסימנים במועד מוגדר" },
+      "problem": "\"מועד\" הוא נקודת זמן, ולכן \"במועד מוגדר\" על תקופה של כמעט שנתיים אינו מובן. בספר מדובר בתקופה נבחרת.",
+      "evidence": { "url": "book-copy", "excerpt": "line 5459-5460: \"It is useful to examine selected periods\"" },
+      "proposal": { "old": "במועד מוגדר, ממאי", "new": "בתקופה נבחרת, ממאי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "השניים שנשענים על סטיית תקן מניחים עקומת פעמון" },
+      "problem": "המאזין אינו יודע מי הם \"השניים\": בתיאור של הכלי השני (רצועות בולינגר) סטיית התקן לא נזכרת.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 9837, 10101: standard deviation and normality, in Bollinger Band divergence and Z-score divergence" },
+      "proposal": { "old": "השניים שנשענים על סטיית תקן", "new": "השני והרביעי, שנשענים על סטיית תקן," },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "הוא בוחר בשוקי עזר את מדד הדולר" },
+      "problem": "מילת יחס שגויה: \"בוחר בשוקי עזר את\" נשמע כאילו הוא בוחר בשוקי העזר עצמם, ואז בא מושא ישיר נוסף.",
+      "proposal": { "old": "הוא בוחר בשוקי עזר את מדד הדולר", "new": "הוא בוחר כשוקי עזר את מדד הדולר" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "לדעת לאן פניו של שוק אחד" },
+      "problem": "הביטוי קטוע. הצירוף המקובל הוא \"לאן פניו מועדות\".",
+      "proposal": { "old": "לדעת לאן פניו של שוק אחד,", "new": "לדעת לאן מועדות פניו של שוק אחד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "העתיד כמעט אינו חוזר במדויק על העבר" },
+      "problem": "תרגום צמוד: \"כמעט אינו חוזר\" נשמע כאילו העתיד כמעט לא חוזר בכלל.",
+      "proposal": { "old": "העתיד כמעט אינו חוזר במדויק על העבר", "new": "העתיד כמעט אף פעם אינו חוזר בדיוק על העבר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "קצאנוס מקווה ששוק קרוב יספק רמז מוקדם יותר" },
+      "problem": "\"שוק קרוב\" נשמע כקרבה גאוגרפית או כזמן. הכוונה לשוק קשור.",
+      "proposal": { "old": "ששוק קרוב יספק", "new": "ששוק קשור יספק" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "לפזר את הנתונים על תרשים" },
+      "problem": "\"לפזר את הנתונים\" אינו ניסוח טבעי לשרטוט תרשים פיזור.",
+      "proposal": { "old": "לפזר את הנתונים על תרשים ולהסתכל בהם", "new": "להציג את הנתונים בתרשים פיזור ולהסתכל בהם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "לנוסחה מותר לכלול כמה שווקים" },
+      "problem": "\"לנוסחה מותר\" נשמע כמו תרגום. לנוסחה לא נותנים רשות.",
+      "proposal": { "old": "לנוסחה מותר לכלול כמה שווקים", "new": "אפשר לכלול בנוסחה כמה שווקים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "משפיע גם אורך התקופה שלאורכה מודדים שינוי" },
+      "problem": "\"אורך התקופה שלאורכה\" הוא כפל שמקשה על ההקשבה.",
+      "proposal": { "old": "משפיע גם אורך התקופה שלאורכה מודדים שינוי.", "new": "משפיע גם אורך פרק הזמן שבו מודדים את השינוי." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "ואחר כך כמעט התיישר" },
+      "problem": "מתאם לא \"מתיישר\". הכוונה שהעלייה כמעט נעצרה.",
+      "proposal": { "old": "ואחר כך כמעט התיישר", "new": "ואחר כך כמעט חדל לעלות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "קצאנוס פותר קודם אי הבנה אחת" },
+      "problem": "אי הבנה לא \"פותרים\" כאן אלא מבהירים או מתקנים.",
+      "proposal": { "old": "קצאנוס פותר קודם אי הבנה אחת", "new": "קצאנוס מתקן קודם אי הבנה אחת" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "שהיו מצליחות ביותר" },
+      "problem": "\"ביותר\" אחרי פועל אינו תקין בהקשר הזה. נשמע כמו \"מצליחות מאוד\".",
+      "proposal": { "old": "חיפוש ממוחשב של ההגדרות שהיו מצליחות ביותר", "new": "חיפוש ממוחשב אחר ההגדרות שהיו מצליחות יותר מכל האחרות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "פי שניים וחצי מהחלופה" },
+      "problem": "לא ברור מהי \"החלופה\". בפסקה זו ובאחרות ההשוואה היא לקנייה והחזקה.",
+      "proposal": { "old": "פי שניים וחצי מהחלופה", "new": "פי שניים וחצי מזה של קנייה והחזקה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "במדדי האיכות אף רשת לא עברה את הרגרסיה הפשוטה" },
+      "problem": "\"עברה את\" במובן \"עלתה על\" אינו טבעי, ונשמע כאילו מדובר במעבר של מבחן.",
+      "proposal": { "old": "אף רשת לא עברה את הרגרסיה הפשוטה", "new": "אף רשת לא עלתה על הרגרסיה הפשוטה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "מונה יתרונות, כמו מסחר סביב השעון ונזילות, ומייד גם את המחיר" },
+      "problem": "כתיב לא אחיד: \"ומייד\" כאן, \"מיד\" בשאר הסיכום.",
+      "proposal": { "old": "ומייד גם את המחיר", "new": "ומיד גם את המחיר" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 22, "quote": "כתב המחבר: הסכנה באופטימיזציה" },
+      "problem": "\"כתב המחבר\" לפני ציטוט אינו טבעי, ושונה מדרך הסימון בשאר הציטוטים.",
+      "proposal": { "old": "כתב המחבר: הסכנה", "new": "וכך הוא כותב: הסכנה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 18, "quote": "הפשוט שבהם הוא חוזק יחסי" },
+      "problem": "לאותו כלי (יחס בין שני מחירים) הטיוטה במילון וסיכום מאושר (מרפי) משתמשים ב\"עוצמה יחסית\". הרשומה אינה approved, ולכן זו הערה בלבד.",
+      "proposal": { "old": "הפשוט שבהם הוא חוזק יחסי", "new": "הפשוט שבהם הוא עוצמה יחסית" },
+      "confidence": 0.5
+    }
+  ]
+}

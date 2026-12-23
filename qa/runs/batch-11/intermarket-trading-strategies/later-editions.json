@@ -1,0 +1,47 @@
+{
+  "slug": "intermarket-trading-strategies",
+  "copy_edition": "מהדורה ראשונה, John Wiley & Sons, זכויות יוצרים 2008 (יצא בדצמבר 2008 או בתחילת 2009)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "הספר יצא במהדורה ראשונה. לא נמצאה מהדורה מאוחרת יותר.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/finance-investments-13fi/trading-13fi4/intermarket-trading-strategies-978-0-470-75810-6",
+      "evidence": "1st edition, December 2008, ISBN 978-0-470-75810-6, 428 עמודים."
+    },
+    {
+      "fact_he": "דף אחר של Wiley נותן את התאריך ינואר 2009 לאותו ISBN.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470758104,descCd-tableOfContents.html",
+      "evidence": "January 2009, 978-0-470-75810-6, תוכן עניינים של 18 פרקים."
+    },
+    {
+      "fact_he": "O'Reilly נותן פברואר 2009 לאותו ISBN, בלי ציון מהדורה.",
+      "source_url": "https://www.oreilly.com/library/view/intermarket-trading-strategies/9780470758106/",
+      "evidence": "February 2009, Wiley, 9780470758106."
+    },
+    {
+      "fact_he": "קצאנוס מוצג כמומחה לניתוח טכני ולמערכות מסחר וכממציא המדדים FVE ו-VFI. לא מיוחס לו תפקיד בחברה.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470758104,descCd-authorInfo.html",
+      "evidence": "דף המחבר ב-Wiley; סוחר מאז 1987."
+    },
+    {
+      "fact_he": "קצאנוס פעיל: מאמר שלו על בחירת קרנות סל התפרסם בגיליון אוקטובר 2026 של Technical Analysis of Stocks & Commodities.",
+      "source_url": "https://www.tradingview.com/scripts/katsanos/",
+      "evidence": "TASC 2026.10, המאמר 'Selecting Strong ETFs While Avoiding Sharp Overbought Reversals'."
+    },
+    {
+      "fact_he": "מאז 18.10.2010 נדרש בארה\"ב פיקדון של 2 אחוזים לפחות במטבעות העיקריים ו-5 אחוזים בשאר, כלומר מינוף של עד 50 ל-1 ועד 20 ל-1 ללקוחות קמעונאיים.",
+      "source_url": "https://www.cftc.gov/sites/default/files/idc/groups/public/@newsroom/documents/file/forexfinalrule_qa.pdf",
+      "evidence": "'a minimum 2 percent security deposit in the case of major currencies'; 'they became effective on October 18, 2010'. היחסים 50 ו-20 הם חישוב מהאחוזים."
+    },
+    {
+      "fact_he": "אותם שיעורים, 2 ו-5 אחוזים, מופיעים גם היום בכללי ה-NFA.",
+      "source_url": "https://www.nfa.futures.org/rulebooksql/rules.aspx?RuleID=SECTION+12&Section=7",
+      "evidence": "Section 12(a): 2% לעשרה מטבעות עיקריים, 5% לכל השאר; התיקון האחרון ברשימה נכנס לתוקף ב-18.3.2026."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "אין מהדורה חדשה, ולכן אין תוספת. ההבדל בין 2008 ל-2009 הוא בין שנת זכויות היוצרים לתאריכי ההפצה, לא בין מהדורות. לעורך: הנתונים והמתאמים בספר מגיעים עד אמצע 2008 בערך, ולכן יש להציג אותם כנתוני הספר ולא כמצב היום. העותק אומר שברוקרים רבים מציעים 'היום' מינוף של 100 ל-1 ואף 200 ל-1; זה נכון לזמן הספר ולא לארה\"ב מאז אוקטובר 2010. פעילות המחבר ב-2026 נלמדה מדף סקריפטים ב-TradingView שמצטט את כתב העת, ולא מאתר כתב העת עצמו. לא נמצא דיווח על פטירה."
+}

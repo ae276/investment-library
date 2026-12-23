@@ -1,0 +1,69 @@
+{
+  "book": "intermarket-trading-strategies",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-180 טענות (ספירה משוערת) בכל 44 הפסקאות מול עותק הספר, בקטעים שבמפת הכתיבה. כל התאריכים, הסכומים, מספרי העסקאות, התקופות ושבעת הציטוטים שנבדקו תואמים לעותק, פרט ל-6 ממצאים: 5 אי-התאמות ללשון הספר (אחת major, ארבע minor) וטענה אחת על מינוף שנכונה לזמן הספר וחסר בה עוגן זמן (major). אין טענה שלא ניתנת לאימות ואין critical. שנת הספר (2009 ב-front matter מול 2008 בעמוד הזכויות) כבר הועברה לאסף כ-q2, ולכן לא נפתח עליה ממצא. קובצי התרשימים אינם בעותק, ולכן מה שנשען עליהם נבדק רק מול הכיתובים.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 39, "quote": "ברוקרים מציעים מינוף של פי מאה ואפילו פי מאתיים." },
+      "problem": "המשפט בלשון הווה ונשמע כמצב היום. בספר ה-today הוא 2008. בארצות הברית נדרש מאז 18.10.2010 פיקדון של 2 אחוזים לפחות במטבעות העיקריים ו-5 אחוזים בשאר, כלומר מינוף של עד פי 50 (חישוב מהאחוזים), לפי מסמך ה-CFTC: https://www.cftc.gov/sites/default/files/idc/groups/public/@newsroom/documents/file/forexfinalrule_qa.pdf. צריך עוגן זמן. ראו גם later-editions.json.",
+      "evidence": { "url": "book-copy", "line": "18777-18778", "excerpt": "There are many brokers today that offer 100 to 1 (1 % margin) and even 200 to 1 leverage." },
+      "proposal": { "old": "ברוקרים מציעים מינוף של פי מאה ואפילו פי מאתיים.", "new": "כשנכתב הספר, ברוקרים רבים הציעו מינוף של פי מאה ואפילו פי מאתיים." },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 36, "quote": "ולפי המחבר הסיבה לא ניתנת לבירור, כי הכללים הפנימיים של הרשת סמויים." },
+      "problem": "המחבר אינו אומר שהסיבה לא ניתנת לבירור. הוא מציע הסבר: האינדיקטורים שהוסיף התנגשו בכללים הפנימיים של הרשת. מה שסמוי הוא הכללים עצמם. הוא אף מזכיר דרך לחלץ אותם בקירוב, בניתוח רגישות (שורות 16341-16344, 16749).",
+      "evidence": { "url": "book-copy", "line": "16336-16339", "excerpt": "This suggested that the choice of indicators was not the best as they conflicted with the internal unknown neural network rules." },
+      "proposal": { "old": "ולפי המחבר הסיבה לא ניתנת לבירור, כי הכללים הפנימיים של הרשת סמויים.", "new": "וההסבר של המחבר הוא שהם התנגשו כנראה בכללים הפנימיים של הרשת, שאותם הסוחר אינו יכול לראות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "מספר נמוך מעיד על שוק שמתנדנד במקום, ומספר גבוה על מגמה." },
+      "problem": "המדד נע בין מינוס 100 ל-100, והקובע הוא הערך המוחלט. מספר נמוך מאוד, כמו מינוס 80, מעיד על מגמת ירידה ולא על דשדוש.",
+      "evidence": { "url": "book-copy", "line": "10808-10812", "excerpt": "The larger the absolute value, the less congested the current market. Readings between +20 and −20 indicate congestion or oscillating mode." },
+      "proposal": { "old": "מספר נמוך מעיד על שוק שמתנדנד במקום, ומספר גבוה על מגמה.", "new": "מספר קרוב לאפס מעיד על שוק שמתנדנד במקום, ומספר שרחוק מאפס, לחיוב או לשלילה, מעיד על מגמה." },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "כבר לא הועילו, משום שהם חוזרים על מה שהאחרים סיפרו." },
+      "problem": "ההסבר של החזרה (מתאם גבוה עם שאר שוקי העזר) ניתן בספר למדד הסחורות בלבד. על היֶן נאמר רק שתרומתו קטנה מאוד.",
+      "evidence": { "url": "book-copy", "line": "10660-10662", "excerpt": "The CRB [...] has a very low standardized coefficient (0.085) because of its high cross correlation with the XAU and silver." },
+      "proposal": { "old": "כבר לא הועילו, משום שהם חוזרים על מה שהאחרים סיפרו.", "new": "כבר כמעט לא הועילו. מדד הסחורות, למשל, חוזר במידה רבה על מה שהאחרים סיפרו." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "לפי המחבר, העיקר הוא ההתחמקות" },
+      "problem": "בספר זה אחד היתרונות המרכזיים של תזמון, ולא העיקר.",
+      "evidence": { "url": "book-copy", "line": "14296-14297", "excerpt": "One of the major benefits from transaction timing is obtained by avoiding the price declines that occur during bear markets" },
+      "proposal": { "old": "לפי המחבר, העיקר הוא ההתחמקות", "new": "לפי המחבר, אחד היתרונות המרכזיים הוא ההתחמקות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "הן משפרות מערכת שיודעת להיכנס ואינה יודעת לצאת" },
+      "problem": "המחבר מדבר רק על כללי יציאה חלשים. התנאי שהמערכת יודעת להיכנס אינו בספר.",
+      "evidence": { "url": "book-copy", "line": "12572-12574", "excerpt": "stop-loss conditions improve systems with poor exit conditions but tend almost always to degrade the profitability of a system with good and timely exit conditions" },
+      "proposal": { "old": "הן משפרות מערכת שיודעת להיכנס ואינה יודעת לצאת", "new": "הן משפרות מערכת שכללי היציאה שלה חלשים" },
+      "confidence": 0.8
+    }
+  ]
+}

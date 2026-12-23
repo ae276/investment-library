@@ -1,0 +1,160 @@
+{
+  "book": "intermarket-trading-strategies",
+  "reviewer": "audio",
+  "scores": {
+    "audio": 3
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "0 ממצאי lint, 7 ממצאים נוספים (1 major, 6 minor), כולם מילים או צירופים שעלולים להיקרא לא נכון. הבולט: 'חברות שכורות זהב וכסף' בפסקה 16, שיישמע כ'שכורות' או 'שיכורות'. אין הפרה של כללים 1, 2, 4, 8, ולכן השער עובר. הציטוטים מוכרזים במילים ואין פנייה בגוף שני.",
+  "notes": {
+    "glossary": "שם המחבר מנוקד באזכור הראשון (קָצָאנוֹס). ההגייה לא אומתה: להאזין לדגימה לפני ההקלטה. כך גם 'קאק ארבעים'."
+  },
+  "findings": [
+    {
+      "id": "audio-01",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "paragraph": 16,
+        "quote": "מדד של חברות שכורות זהב וכסף"
+      },
+      "problem": "'שכורות' (כורות) ייקרא כמעט בוודאות 'שְׂכוּרוֹת' או 'שִׁכּוֹרוֹת', והמאזין ישמע חברות שכורות או שיכורות. הכוונה למדד XAU של חברות כרייה.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 5244-5246: 'companies involved in the gold and silver mining industry'"
+      },
+      "proposal": {
+        "old": "מדד של חברות שכורות זהב וכסף",
+        "new": "מדד של חברות לכריית זהב וכסף"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "audio-02",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 18,
+        "quote": "מחירו של נכס אחד חלקי מחירו של אחר"
+      },
+      "problem": "'חלקי' במובן של חילוק עלול להיקרא 'חֶלְקִי' (לא מלא), והמשפט מתפרק. אותו דבר בהגדרת מקדם הרווח בפסקה 24.",
+      "proposals": [
+        {
+          "old": "מחירו של נכס אחד חלקי מחירו של אחר",
+          "new": "מחירו של נכס אחד מחולק במחירו של אחר"
+        },
+        {
+          "old": "סך הרווחים חלקי סך ההפסדים",
+          "new": "סך הרווחים מחולק בסך ההפסדים"
+        }
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "audio-03",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 33,
+        "quote": "וקצאנוס מזהיר שגאות מרימה את כל הסירות"
+      },
+      "problem": "'שגאות' (ש' הזיקה וגאות) נקרא בקלות כמילה אחת, בדומה ל'שגיאות', והדימוי הולך לאיבוד.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 15127: 'a rising tide floats all boats'"
+      },
+      "proposal": {
+        "old": "וקצאנוס מזהיר שגאות מרימה את כל הסירות",
+        "new": "וקצאנוס מזהיר כי גאות מרימה את כל הסירות"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "audio-04",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 15,
+        "quote": "אבל באירו הוא דרך במקום"
+      },
+      "problem": "'דרך' כפועל עלול להיקרא 'דֶּרֶךְ' ('הוא דרך במקום'), ואז המשפט חסר פשר.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 8271: 'moved in a sideways range, finishing in April 2005 lower' (באירו)"
+      },
+      "proposal": {
+        "old": "אבל באירו הוא דרך במקום",
+        "new": "אבל באירו הוא כמעט לא התקדם"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "audio-05",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 17,
+        "quote": "לפני שוול סטריט נפתחת"
+      },
+      "problem": "רצף ש' ושתי ו' ('שוול') קשה לפענוח, ומנוע עלול לקרוא 'שוֹל' או 'שְׁבוֹל'.",
+      "proposal": {
+        "old": "לפני שוול סטריט נפתחת",
+        "new": "לפני הפתיחה בוול סטריט"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "audio-06",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 31,
+        "quote": "ובתקופה שבה המדד הוסיף שמונה אחוזים בשנה זה לא הפתיע אותו"
+      },
+      "problem": "בלי פיסוק נשמע 'בשנה זה', וגבול הפסוקית אובד באוזן.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 14316: 'the S&P advanced 8 % per year on average during the test period'"
+      },
+      "proposal": {
+        "old": "ובתקופה שבה המדד הוסיף שמונה אחוזים בשנה זה לא הפתיע אותו",
+        "new": "וזה לא הפתיע אותו, כי באותה תקופה המדד הוסיף שמונה אחוזים בשנה בממוצע"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "audio-07",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 36,
+        "quote": "קנייה והחזקה הניבה באותו זמן כשנים עשר אלף"
+      },
+      "problem": "'כשנים עשר' ו'בשנים עשר' עלולים להיקרא 'כְּשָׁנִים' או 'בַּשָּׁנִים' ואחריהם 'עשר', בעיקר בספר שמלא בטווחי שנים. מופיע בפסקאות 36 ו-42.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 21044-21048: 'the Australian dollar had already peaked, twelve days earlier'"
+      },
+      "proposals": [
+        {
+          "old": "באותו זמן כשנים עשר אלף",
+          "new": "באותו זמן בערך שנים עשר אלף"
+        },
+        {
+          "old": "היה זה המטבע שהקדים, בשנים עשר יום",
+          "new": "היה זה המטבע שהקדים את הזהב, בהפרש של שנים עשר ימים"
+        }
+      ],
+      "confidence": 0.65
+    }
+  ]
+}
