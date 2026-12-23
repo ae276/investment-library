@@ -135,5 +135,6 @@ rerecorded: 2026-12-20
 
 - Faith, Curtis M. Way of the Turtle. Foreword by Van K. Tharp. New York: McGraw-Hill, 2007. ISBN 0-07-148664-X (978-0-07-148664-4); eBook ISBN 0-07-150946-1.
 - [ABC7 News, "Warren Buffett, legendary investor and philanthropist, dies at 96", December 2026: Berkshire Hathaway announcement; background only, not used in the read-aloud text](https://abc7.com/story/warren-buffett-legendary-investor-philanthropist-dies-age-96/20108246/)
+- [Berkshire Hathaway press release via Business Wire, "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus", December 1, 2026](https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-announces-passing-warren-230100518.html)
 
 </div>
