@@ -1,0 +1,44 @@
+{
+  "book": "flash-boys-michael-lewis",
+  "run": "batch-07",
+  "round": "answers",
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 5, "language": 5, "audio": 4 },
+  "weighted_average": 4.9,
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "בסבב התשובות הגוף לא השתנה: הוא זהה ל-HEAD. ב-front matter השתנו רק blurb ו-note, והם זהים מילה במילה לאפשרויות שאסף קיבל ב-q1 וב-q2. הרצה חוזרת של כל ההכרעות (סבב 1 וסבב 2) על before.md נותנת את הגוף הנוכחי, מלבד ששת הקישורים בפרק המקורות, שמתוארים בהכרעה במילים.",
+    "round_2_edits": [
+      {
+        "location": "הפסקה שלפני פסקת הסיום, אלייניקוב",
+        "claim": "הרשעה באישום אחד מתוך שלושה, זיכוי באחד, ובאחד לא הגיעו המושבעים להכרעה",
+        "evidence": { "url": "https://www.nycourts.gov/reporter/3dseries/2018/2018_28254.htm", "excerpt": "the jury was unable to reach a unanimous verdict on count 1 ... a guilty verdict under count 2 and a not guilty verdict under count 3" },
+        "result": "נכון. באישומים 1 ו-2 נטען לשימוש שלא כדין בחומר מדעי סודי, ובאישום 3 לשכפול שלא כדין. גם ביטול ההרשעה בידי השופט, השבתה בערכאת הערעור והאישור פה אחד ב-Court of Appeals תואמים."
+      },
+      {
+        "location": "אותה פסקה, גזר הדין",
+        "evidence": { "url": "https://www.nycourts.gov/reporter/3dseries/2019/2019_07211.htm", "excerpt": "time served ... unanimously affirmed" },
+        "result": "נכון. פסק דין מ-23.10.2018, אושר ב-8.10.2019."
+      },
+      {
+        "location": "פרק המקורות, \"מלבד הפסקה שלפני פסקת הסיום\"",
+        "result": "נכון. זו הפסקה הלפני אחרונה בגוף, והיא מסומנת בקול כמידע שאינו מן הספר."
+      }
+    ],
+    "web_method": "שני פסקי הדין נקראו דרך כלי שמחלץ טקסט (WebFetch), ולא ישירות בדף המלא: הגישה הישירה לאתר נחסמה בהגדרות הרשת. הדף מ-2019 הוגש מעותק שמור מ-22.12.2026. לא נבדק אם היה הליך אחרי אוקטובר 2019, וכך גם כתוב בפרק המקורות.",
+    "blurb": "שלושה משפטים, בלי ציווי ובלי ייעוץ השקעות. תואם לגוף ולעותק, והטענה על רווח על חשבון המשקיעים מיוחסת ללואיס.",
+    "later_editions": "בסבב הזה לא נוסף דבר ממהדורות מאוחרות.",
+    "glossary": "35 ערכים עם scope לספר הזה, בלי כפילויות. הכתיב תואם לגוף (בכמה שמות ההבדל הוא רק ניקוד), מלבד סלומון ברדרס, שאינו מופיע בגוף.",
+    "quotations": "7 ציטוטים מסומנים בקול, ללא שינוי מאז verify-1.",
+    "lint": "0 ממצאים, קוד יציאה 0."
+  },
+  "notes_non_blocking": [
+    { "severity": "minor", "location": "הפסקה שלפני פסקת הסיום: \"באחד הוא זוכה\"", "note": "נכנס בסבב 2. אפשר להקריא זוֹכֶה במקום זוּכָּה. ההקשר מכריע לקורא, ולכן זו אינה הפרה של כלל 11, אבל מנוע הקראה עלול לטעות דווקא במילה שאומרת שאדם חי זוכה מאשמה. מומלץ לתקן לפני ההקלטה: \"משני האישומים האחרים, מאחד זיכו אותו המושבעים, ובאחד לא הגיעו להכרעה.\"" },
+    { "severity": "style", "location": "qa/glossary.yml, Salomon Brothers", "note": "ה-scope הורחב לספר הזה, אבל השם אינו מופיע בסיכום. לא מזיק; אפשר להסיר." },
+    { "severity": "style", "location": "qa/copies.json", "note": "עדיין רשום edition 2015, אבל העותק הוא המהדורה הראשונה, 2014. כבר צוין ב-later-editions.json." }
+  ],
+  "summary": "ה-blurb וה-note תואמים לתשובות אסף, ושתי העריכות מסבב 2 נכונות מול פסק הדין. אין בעיה חוסמת. ההקראה 4 בגלל המילה \"זוכה\", שכדאי לתקן לפני ההקלטה."
+}

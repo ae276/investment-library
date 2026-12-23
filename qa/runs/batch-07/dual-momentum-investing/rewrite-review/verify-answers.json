@@ -1,0 +1,39 @@
+{
+  "book": "dual-momentum-investing",
+  "run": "batch-07",
+  "round": "answers",
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 5, "audio": 5 },
+  "weighted_average": 4.9,
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "גוף הסיכום ופרק המקורות זהים ל-HEAD תו בתו. ב-front matter השתנו שלושה שדות בלבד: blurb (q1), subtitle (q2) ו-author_he (q3). שלושתם זהים לנוסח של האפשרות שאסף אישר. year נשאר 2015, לפי q2.",
+    "blurb_vs_copy": [
+      { "claim": "מומנטום יחסי בוחר את הנכס החזק מבין כמה, ומומנטום מוחלט בודק אם הנכס במגמת עלייה", "evidence": { "url": "book-copy", "location": "שורות 1083, 1089, 1103", "excerpt": "Relative strength momentum looks at the trend of one asset compared to another, while absolute momentum looks at the trend of an asset with respect to its own past." } },
+      { "claim": "ביקורת על סחורות, קרנות גידור ובטא חכמה", "evidence": { "url": "book-copy", "location": "שורות 785, 853, 957", "excerpt": "The first problem with smart beta is that, like unicorns, there is no such thing." } },
+      { "claim": "המודל עובר בין מניות אמריקאיות, מניות של שאר העולם ואיגרות חוב", "evidence": { "url": "book-copy", "location": "שורות 1239, 1245, 1247" } },
+      { "claim": "בדיקה היסטורית על השנים 1974 עד 2013, והמודל הקטין מאוד את הירידות", "evidence": { "url": "book-copy", "location": "שורות 1249 ו-1253, טבלה 8.4", "excerpt": "the maximum drawdown drops by nearly two-thirds" }, "note": "כותרת הטבלה: Momentum Performance by Decade, 1974–2013. הירידה המרבית של המודל היא 22.7 אחוזים." },
+      { "claim": "המודל נוטה לפגר כשהשוק מזנק אחרי ירידה עמוקה", "evidence": { "url": "book-copy", "location": "שורות 1267, 1287", "excerpt": "This is especially true when the market is rebounding sharply from deeply oversold bear market conditions" } }
+    ],
+    "blurb_vs_body": "ה-blurb תואם את הגוף, ומשפט 'הספר המקורי לא נקרא במלואו' שסתר אותו הוסר. שלושה משפטים, בלי ציווי ובלי המלצת השקעה. התוצאה מוצגת כבדיקה היסטורית, ולצידה המגבלה.",
+    "subtitle": "'בסוף 2014' תואם את דף ההוצאה (10 באוקטובר 2014) ואת O'Reilly (נובמבר 2014), כפי שנבדקו ב-verify-1. הדף לא נפתח שוב בסבב הזה, כי הרשת חסמה את הגישה.",
+    "glossary": "כל 30 המועמדים מ-rewrite-map.json נכנסו למילון באותו כתיב: 29 עם scope לספר הזה, ו-dual momentum בלי scope, לכל הספרייה, לפי q4. כל הצורות מופיעות בגוף. בשלייה, מנדלברוט וגרוב כתובים בגוף בניקוד חלקי, עם אותן אותיות. ב-GEM הצורה 'מומנטום המניות העולמי' והכינוי 'ג'ם' מופיעים בגוף בשני משפטים סמוכים. אין רשומות כפולות.",
+    "later_editions": "later-editions.json: לא נמצאה מהדורה מאוחרת, ולא נוסף תוכן.",
+    "lint": "0 ממצאים, גם עם --include-draft."
+  },
+  "score_basis": {
+    "accuracy": "q2 נסגרה, ואין ממצא פתוח.",
+    "fidelity": "q1 נסגרה, ואין ממצא פתוח.",
+    "coverage": "אין ממצא פתוח.",
+    "structure": "יורד בגלל structure-01 (minor), שנדחה.",
+    "language": "q1, q3 ו-q4 נסגרו, ואין ממצא פתוח.",
+    "audio": "אין ממצא פתוח, ו-lint נקי."
+  },
+  "notes": [
+    "לא חוסם: המונח 'מומנטום דואלי' ב-quantitative-momentum נתפס עכשיו ב-lint כ-minor. זה צפוי לפי q4, ויתוקן בסבב של הספר ההוא."
+  ],
+  "summary": "הגוף לא השתנה. ה-blurb, ה-subtitle ו-author_he זהים לתשובות של אסף, וכל טענה ב-blurb נמצאה בעותק, כולל הבדיקה על 1974 עד 2013. רשומות המילון של הספר תואמות לגוף, ו-lint נקי. לא נמצאה בעיה חדשה."
+}
