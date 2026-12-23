@@ -1,0 +1,50 @@
+{
+  "slug": "fixed-income-securities-and-derivatives-handbook",
+  "copy_edition": "1st edition, Bloomberg Press, 2005 (from the copy's copyright page)",
+  "later_editions": [
+    {
+      "edition": "Second edition",
+      "year": 2010,
+      "publisher": "Bloomberg Press / Wiley (August 2010)",
+      "isbn": "9781576603345 (print), 9780470911112 (online)",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-1576603342.html"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה השנייה עודכנה אחרי המשבר הפיננסי ודנה בהשפעתו על ניירות ערך בהכנסה קבועה ועל נגזרים.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-1576603342.html",
+      "evidence": "Wiley page, description and new-to-this-edition text. The O'Reilly page says the same."
+    },
+    {
+      "fact_he": "בפרק על איגוח נוסף סעיף על מאפייני המשבר הפיננסי של 2007 עד 2009.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-1576603342,descCd-tableOfContents.html",
+      "evidence": "Wiley table of contents, chapter 15: \"Securitization: Features of the 2007–2009 Financial Crisis\"."
+    },
+    {
+      "fact_he": "בפרק על CDO נוספה סקירה של השוק מאז 2005.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-1576603342,descCd-tableOfContents.html",
+      "evidence": "Wiley table of contents, chapter 16: \"CDO Market Overview Since 2005\"."
+    },
+    {
+      "fact_he": "נוסף פרק על ניתוח אשראי ומדידת שווי יחסי, ובו דירוגי אשראי וניתוח לפי ענף.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-1576603342,descCd-tableOfContents.html",
+      "evidence": "Wiley table of contents, chapter 19. The copy has 17 chapters and none on this topic."
+    },
+    {
+      "fact_he": "נוסף פרק על אג\"ח להמרה, ופרק נפרד על ניתוח מרווח מותאם אופציה.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-1576603342,descCd-tableOfContents.html",
+      "evidence": "Wiley table of contents, chapters 13 and 12. Neither is a chapter in the copy."
+    },
+    {
+      "fact_he": "לא נמצא דיווח על מותו של צ'ודרי. הוא מופיע כדירקטור חיצוני בלתי תלוי ב-SBUK בלונדון.",
+      "source_url": "https://btrm.org/events/postgraduate-certificate-in-commercial-banking-ccb/faculty/",
+      "evidence": "BTRM faculty page, last modified 18 May 2026: independent non-executive director, founder of the BTRM."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "המהדורה הראשונה יצאה לפני המשבר הפיננסי, ולכן מה שנאמר כאן על איגוח ועל סי די או מתאר את השוק כפי שנראה לפניו. המהדורה השנייה יצאה בשנת אלפיים ועשר, ולפי דף ההוצאה היא דנה גם בהשפעת המשבר על איגרות החוב ועל הנגזרים. לפי תוכן העניינים, נוספו בה סעיף על האיגוח במשבר של השנים אלפיים ושבע עד אלפיים ותשע, וסקירה של שוק הסי די או מאז אלפיים וחמש.\n\nבמהדורה השנייה נוסף גם פרק על ניתוח אשראי. הוא עוסק בין השאר בדירוגי אשראי, בניתוח לפי ענף ובקשר שבין מרווחי התשואה לשווי היחסי של איגרות החוב. במהדורה הראשונה אין פרק נפרד בנושא.",
+  "placement": "Both paragraphs right before the closing paragraph that opens 'ולסיכום. שני רעיונות חוזרים'. Alternative: paragraph 1 alone, right after the CDO paragraph that opens 'איך בודקים מבנה כזה? המחבר מתחיל'. If space is short, keep only paragraph 1.",
+  "sources_md": "- [Fixed-Income Securities and Derivatives Handbook, 2nd Edition, Wiley](https://gov.wiley.com/WileyCDA/WileyTitle/productCd-1576603342.html)\n- [Fixed-Income Securities and Derivatives Handbook, 2nd Edition, Wiley: contents](https://gov.wiley.com/WileyCDA/WileyTitle/productCd-1576603342,descCd-tableOfContents.html)",
+  "notes": "LIMITS: only the description and chapter/section titles were seen, so do not say what the second edition concludes about the crisis. COPY: it treats CDOs as a growing market and uses a 2004 sub-prime securitization as an example (chapter 14); the summary should date these passages. COVERED BONDS: Wiley's description says they were added, but the contents pages opened do not show them; left out. LIBOR: the copy refers to it often. It has since ended; see the FCA source in qa/runs/batch-08/options-futures-and-other-derivatives/later-editions.json (not reopened here). Anchor any LIBOR mention in time. TERM: uses 'סי די או', as in the summary. SOURCES PARAGRAPH: it now says that no secondary sources were used and that the body has no information from outside the book ('אין בגוף הסיכום מידע מחוץ לספר'); if this is added, that must be changed. The summary was drafted while this file was being prepared; placement was checked against that draft. The Hebrew sentence that the copy predates the crisis follows from its 2005 date. AUTHOR: no report of death found; active according to a page modified in May 2026. Web calls: 8 of 8."
+}
