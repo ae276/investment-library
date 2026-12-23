@@ -1,0 +1,119 @@
+{
+  "book": "flash-boys-michael-lewis",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: שוק המניות האמריקאי הפך למערכת מפוצלת ואטומה, שבה סוחרים מהירים מקדימים את המשקיעים, ובורסות ובנקים מרוויחים מכך; IEX היא ניסיון להראות שאפשר אחרת. הסיכום מציג אותה נכון. כל 59 הפסקאות נבדקו מול העותק: אין תוכן מומצא, ואין ממצאי סיכון. הטענות על גולדמן זאקס, על פרשת אלייניקוב ועל הבנקים והבורסות מיוחסות. בשלושה מקומות נשמט סייג שיש בספר, ולכן הטענה נשמעת חזקה יותר (fidelity-01, 02, 03). ציטוטים: 8 מסומנים בקול ועוד 2 בדיבור ישיר בלי סימון, יחד 10, מעל המגבלה של 8. הארוך שבהם 13 מילים בעברית, הרבה מתחת ל-25. ה-blurb הקיים אינו תואם לגוף, וזה מכוסה בשאלה q1.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "סיפר שההסכמים נסגרו בלחיצת יד, בארוחות, כדי שלא יישאר תיעוד" },
+      "problem": "הטענה על חברה מזוהה חזקה יותר מן הספר. הדובר אמר שרוב ההסכמים נסגרים כך, ובסיכום נשמע שכולם.",
+      "evidence": { "url": "book-copy", "excerpt": "line 764: 'Most of the deals tend to be handshake deals,' Nagy said." },
+      "proposal": { "old": "סיפר שההסכמים נסגרו בלחיצת יד", "new": "סיפר שרוב ההסכמים נסגרו בלחיצת יד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "אבל המלכודת פעלה בבאטס, אצל קרדיט סוויס ובמקומות נוספים." },
+      "problem": "שתי בעיות. המילה \"המלכודת\" עלולה להישמע כאילו הגופים הנזכרים טמנו אותה, והספר אומר רק שגייטס נפגע שם באותו אופן. וחסר סייג חשוב להגינות כלפי גולדמן זאקס וכלפי האחרים: גייטס אמר שאינו יודע מי עמד מן הצד השני, גם כשנשאל אם זו הייתה קבוצת המסחר של גולדמן.",
+      "evidence": { "url": "book-copy", "excerpt": "line 492: 'They don't tell you who took the other side of the trade'; line 496: 'he was able to get himself ripped off, in exactly the same way'" },
+      "proposal": { "old": "אבל המלכודת פעלה בבאטס, אצל קרדיט סוויס ובמקומות נוספים.", "new": "אבל אותו דבר קרה לו בבאטס, אצל קרדיט סוויס ובמקומות נוספים. גייטס אמר שאינו יודע מי עמד מן הצד השני של העסקאות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "יו בי אס גילה בטעות למשקיע אחד שלא העביר אליה אפילו הוראה אחת" },
+      "problem": "חסרה התקופה. בספר הדברים נאמרים על ששת השבועות הראשונים של הבורסה, ובסיכום הם נשמעים כמו סירוב בלי הגבלת זמן של בנק מזוהה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 996: 'After the first six weeks of IEX's life, UBS ... inadvertently disclosed to one big investor that it hadn't routed a single order'" },
+      "proposal": { "old": "שלא העביר אליה אפילו הוראה אחת", "new": "שבששת השבועות הראשונים לא העביר אליה אפילו הוראה אחת" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "אז הבנתי שהשווקים מוטים." },
+      "problem": "זה המשפט המרכזי של קטסויאמה, והתרגום מרכך אותו. המילה rigged פירושה שוק שתוצאתו נקבעה מראש, ואילו \"מוטים\" נשמע כמו נטייה בלבד. הציטוט מיוחס לדובר, ולכן נוסח מדויק אינו מוסיף סיכון.",
+      "evidence": { "url": "book-copy", "excerpt": "line 204: 'That's when I realized the markets are rigged.'" },
+      "proposal": { "old": "אז הבנתי שהשווקים מוטים.", "new": "אז הבנתי שהשווקים מכורים מראש." },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "מכונית בתנועה היא מורכבת." },
+      "problem": "ציטוט שתורגם לא נכון. in traffic פירושו בין מכוניות אחרות בכביש, ו\"מכונית בתנועה\" נשמע כמו מכונית נוסעת. ההבדל הוא עיקר הדוגמה: המורכבות באה מן האחרים שאי אפשר לחזות.",
+      "evidence": { "url": "book-copy", "excerpt": "line 934: 'A car key is simple. A car is complicated. A car in traffic is complex.'" },
+      "proposal": { "old": "מכונית בתנועה היא מורכבת.", "new": "מכונית בכביש עמוס היא מורכבת." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "באוגוסט שאל אותו איינהורן שאלה פשוטה: למה שלא נבחר כולנו באותה בורסה?" },
+      "problem": "דיבור ישיר של אדם מזוהה, בלי הסימון בקול שיש לשאר הציטוטים. יחד עם פסקה 52 הוא מביא את הסיכום ל-10 ציטוטים, והמגבלה היא 8. מעבר לדיבור עקיף פותר את שתי הבעיות.",
+      "evidence": { "url": "book-copy", "excerpt": "line 682: 'Einhorn asked him a simple question: Why aren't we all just picking the same exchange?'" },
+      "proposal": { "old": "באוגוסט שאל אותו איינהורן שאלה פשוטה: למה שלא נבחר כולנו באותה בורסה?", "new": "באוגוסט שאל אותו איינהורן מדוע המשקיעים אינם בוחרים כולם באותה בורסה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "משקיע אחד הרים את ידו ושאל: הם עשו זאת בתשעה עשר בדצמבר, ומה קרה אחר כך?" },
+      "problem": "הציטוט השני בלי סימון בקול. ראו fidelity-06. דיבור עקיף שומר על הסיום הפתוח של הפרק ומחזיר את הספירה ל-8.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1178: 'They did it on December nineteenth,' he asked. 'And then what?'" },
+      "proposal": { "old": "משקיע אחד הרים את ידו ושאל: הם עשו זאת בתשעה עשר בדצמבר, ומה קרה אחר כך?", "new": "משקיע אחד הרים את ידו ושאל מה קרה אחרי אותו יום." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "בסוף הספר התיק הזה עדיין פתוח." },
+      "problem": "המשפט נכון לספר ומעוגן בזמן. אבל מדובר באדם מזוהה, והמשך התיק שונה ממה שהמאזין יסיק מן הסיפור: אלייניקוב הורשע בניו יורק בפסק דין מאוקטובר 2018, נידון לתקופה שכבר ריצה, וערכאת ערעור במדינה אישרה זאת באוקטובר 2019. מוצע להוסיף משפט שמסומן בקול כמידע מאוחר לספר. later-editions.json מציין שסוף ההליך לא נבדק. אם ההצעה מתקבלת, צריך להוסיף את המקור לפרק המקורות ולתקן שם שני משפטים: \"אין בגוף הסיכום מידע מחוץ לספר\", והמשפט שלפיו מצבו המשפטי מתואר כפי שהיה כשהספר נכתב. הדף אינו אומר אם היה ערעור נוסף אחרי 2019, והוא נקרא דרך כלי שמחלץ ממנו טקסט.",
+      "evidence": { "url": "https://www.nycourts.gov/reporter/3dseries/2019/2019_07211.htm", "excerpt": "People v Aleynikov, 176 AD3d 444 (Oct. 8, 2019): judgment of Oct. 23, 2018, unlawful use of secret scientific material, sentence of time served, unanimously affirmed" },
+      "proposal": { "old": "בסוף הספר התיק הזה עדיין פתוח.", "new": "בסוף הספר התיק הזה עדיין פתוח. מידע שאינו מן הספר: בשנת אלפיים ושמונה עשרה הוא הורשע בניו יורק ונידון לתקופה שכבר ריצה, ושנה אחר כך אישרה זאת ערכאת ערעור במדינה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": "blurb", "quote": "כוללת ביקורת מקצועית על גודל הנזק, שפת ההוגנות, תפקיד הרגולציה וגבולות הפתרון." },
+      "problem": "ה-blurb מבטיח תוכן שאינו בגוף. זה כבר בשאלה q1, ואין כאן שאלה חדשה. מידע נוסף על הנוסח שמוצע שם: הוא אומר שהמחירים על המסך נעלמים, ובספר מה שנעלם הוא ההצעות, והמחיר זז.",
+      "evidence": { "url": "book-copy", "excerpt": "line 152: 'he pushed the button, the offers vanished'; line 172: 'The offerings would all disappear, and the stock would pop higher.'" },
+      "proposal": "לקבל את ההמלצה ב-q1, ובנוסח המוצע לכתוב \"שההצעות על המסך נעלמות ברגע שהוא מנסה לקנות\" במקום \"שהמחירים על המסך נעלמים ברגע שהוא מנסה לקנות\".",
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 18, "quote": "סליחה, רבותיי, אבל מה בדיוק אתם עושים בבנק?" },
+      "problem": "המילה \"בדיוק\" אינה בציטוט המקורי.",
+      "evidence": { "url": "book-copy", "excerpt": "line 298: 'Excuse me, sirs, but what are you doing in the bank?'" },
+      "proposal": { "old": "אבל מה בדיוק אתם עושים בבנק?", "new": "אבל מה אתם עושים בבנק?" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 59, "quote": "בעיניו, הבעיה אינה מחשבים מהירים או רוע מיוחד של מי שמפעיל אותם." },
+      "problem": "העמדה הסלחנית כלפי הסוחרים המהירים היא בעיקר של קטסויאמה. לואיס עצמו חריף יותר, וכותב שהשוק ביסודו מכור מראש. עדיף לייחס את המשפט לספר ולא ללואיס.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1078: 'This is not their fault ... The system has let down the investor' (Katsuyama); line 1104: 'The stock market at bottom was rigged.' (Lewis)" },
+      "proposal": { "old": "בעיניו, הבעיה אינה מחשבים מהירים", "new": "לפי הספר, הבעיה אינה מחשבים מהירים" },
+      "confidence": 0.55
+    }
+  ]
+}

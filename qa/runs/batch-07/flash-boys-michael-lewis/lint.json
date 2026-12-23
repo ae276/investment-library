@@ -1,0 +1,41 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 1,
+    "severity": "major",
+    "location": {
+      "paragraph": 1,
+      "quote": "2014."
+    },
+    "problem": "ספרות בטקסט המוקרא; לכתוב במילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 4,
+    "severity": "major",
+    "location": {
+      "paragraph": 12,
+      "quote": "Regulation NMS"
+    },
+    "problem": "אותיות לטיניות; לכתוב בעברית כפי שזה נשמע",
+    "confidence": 1
+  },
+  {
+    "id": "lint-03",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 1,
+    "severity": "major",
+    "location": {
+      "paragraph": 29,
+      "quote": "2014"
+    },
+    "problem": "ספרות בטקסט המוקרא; לכתוב במילים",
+    "confidence": 1
+  }
+]

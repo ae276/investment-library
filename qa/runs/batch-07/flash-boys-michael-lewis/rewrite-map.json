@@ -1,0 +1,211 @@
+{
+  "book": "flash-boys-michael-lewis",
+  "round": "rewrite",
+  "primary_source": {
+    "copy": "/home/claude/book-copies/flash-boys-michael-lewis.txt (text of the EPUB listed in qa/copies.json as primary)",
+    "title": "Flash Boys: A Wall Street Revolt, by Michael Lewis",
+    "edition": "W. W. Norton & Company, First Edition, Copyright 2014 (lines 1402-1437). ISBN 978-0-393-24466-3 (hardcover), 978-0-393-24467-0 (e-book).",
+    "edition_note": "The copy has no afterword. qa/copies.json lists the edition as 2015, but the copyright page of the copy says First Edition, 2014. The entry should be checked by the orchestrator; it was not changed here."
+  },
+  "reading_scope": {
+    "read_in_full": "The whole copy, lines 1-1446: contents, introduction, chapters 1-8 with all footnotes, epilogue, acknowledgments, the publisher's back matter and the copyright page.",
+    "not_read": "Nothing. The copy has no index, bibliography or notes section.",
+    "copy_quality": "Clean e-book text. No OCR problems."
+  },
+  "paragraphs": [
+    {"n": 1, "topic": "פתיחה: הספר, הטענה המרכזית, ייחוס, לא ייעוץ", "lines": "1-8, 54-56, 356-358, 382-434, 1402-1405"},
+    {"n": 2, "topic": "מבוא: השאלות על אלייניקוב, החדר במנהטן", "lines": "48-50"},
+    {"n": 3, "topic": "מבוא: התמונה המיושנת, הקופסאות השחורות", "lines": "52-56"},
+    {"n": 4, "topic": "פרק 1: החפירה והסודיות", "lines": "64-68"},
+    {"n": 5, "topic": "פרק 1: ספייבי והקו הישר", "lines": "70-74"},
+    {"n": 6, "topic": "פרק 1: המימון, הסלע, מגרש החניה", "lines": "82-84, 114-118"},
+    {"n": 7, "topic": "פרק 1: התמחור והמכירה", "lines": "88-92, 100-104, 120"},
+    {"n": 8, "topic": "פרק 1: תגובות הבנקים לחוזה", "lines": "106, 120"},
+    {"n": 9, "topic": "פרק 2: קטסויאמה", "lines": "130-142"},
+    {"n": 10, "topic": "פרק 2: ההצעות נעלמות", "lines": "144, 152-158"},
+    {"n": 11, "topic": "פרק 2: ההדגמה למפתחים, ההפסדים", "lines": "158-178"},
+    {"n": 12, "topic": "פרק 2: ריבוי הבורסות, שיטת התשלומים, גטקו", "lines": "180-190"},
+    {"n": 13, "topic": "פרק 2: הרצון לעזוב, הביקור אצל החבר, פארק", "lines": "198-212"},
+    {"n": 14, "topic": "פרק 2: הבריכה האפלה שבוטלה, הוראות פלאש", "lines": "212-222"},
+    {"n": 15, "topic": "פרק 2: הניסויים והתוכנה", "lines": "226-240"},
+    {"n": 16, "topic": "פרק 2: תור והמס", "lines": "240-250"},
+    {"n": 17, "topic": "פרק 3: ריאן, תקשורת, קנזס סיטי", "lines": "270-292"},
+    {"n": 18, "topic": "פרק 3: המרוץ על מקום בתוך הבורסות", "lines": "294-298"},
+    {"n": 19, "topic": "פרק 3: גיוס ריאן, הרשת, המפות", "lines": "306-326"},
+    {"n": 20, "topic": "פרק 3: הפיתיון של מאה מניות, טבלאות הזמן", "lines": "326-328"},
+    {"n": 21, "topic": "פרק 3: אלגוריתם ונתב", "lines": "330-338"},
+    {"n": 22, "topic": "פרק 3: הפגישות עם המשקיעים", "lines": "344-346, 352"},
+    {"n": 23, "topic": "פרק 3: הקריסה של מאי 2010", "lines": "354-360"},
+    {"n": 24, "topic": "פרק 3: הבורסה בשיקגו והקו המהיר", "lines": "362-368"},
+    {"n": 25, "topic": "פרק 3: נתוני הבריכות האפלות, הדירוג, השליחות", "lines": "372-380"},
+    {"n": 26, "topic": "פרק 4: שוואל", "lines": "388-412, 430-432"},
+    {"n": 27, "topic": "פרק 4: רג אן אם אס", "lines": "412-426"},
+    {"n": 28, "topic": "פרק 4: שרשרת הפרצות, ביטול התיווך", "lines": "428-434"},
+    {"n": 29, "topic": "פרק 4: התקרה של תור, הרשות לניירות ערך", "lines": "438-454"},
+    {"n": 30, "topic": "פרק 4: טיעון הנזילות והתשובה", "lines": "456, 462-464"},
+    {"n": 31, "topic": "פרק 4: חברת הספסרים", "lines": "458-460, 468-476"},
+    {"n": 32, "topic": "פרק 4: הבדיקות של גייטס", "lines": "480-496, 520"},
+    {"n": 33, "topic": "פרק 4: הרעיון לבורסה, חקירת קרדיט סוויס", "lines": "498-538"},
+    {"n": 34, "topic": "פרק 5: אלייניקוב עד גולדמן", "lines": "560-586"},
+    {"n": 35, "topic": "פרק 5: המערכת הישנה, קוד פתוח", "lines": "592-612"},
+    {"n": 36, "topic": "פרק 5: ההצעה, הקבצים", "lines": "620-626"},
+    {"n": 37, "topic": "פרק 5: המעצר, ההודאה, גזר הדין", "lines": "628-644"},
+    {"n": 38, "topic": "פרק 6: ההתפטרות, גיוס הכסף, השאלה של איינהורן", "lines": "652-684"},
+    {"n": 39, "topic": "פרק 6: השם, בולרמן, פותרי החידות", "lines": "688-730"},
+    {"n": 40, "topic": "פרק 6: סוגי ההוראות", "lines": "730-738"},
+    {"n": 41, "topic": "פרק 6: שלוש צורות הציד", "lines": "740-742"},
+    {"n": 42, "topic": "פרק 6: העיכוב וכללי הבורסה", "lines": "744-760"},
+    {"n": 43, "topic": "פרק 6: מכירת הוראות, תשעת הבנקים", "lines": "508, 762-772"},
+    {"n": 44, "topic": "פרק 6: הוויכוח על הפיקוח", "lines": "774-886"},
+    {"n": 45, "topic": "פרק 7: פרקוב ומורכבות", "lines": "910-938, 952-956"},
+    {"n": 46, "topic": "פרק 7: תקלות ואובדן אמון", "lines": "940-946"},
+    {"n": 47, "topic": "פרק 7: הפתיחה, השקיפות, תגובת הבנקים", "lines": "960-972, 986-1000"},
+    {"n": 48, "topic": "פרק 7: שישה עשר המשקיעים, תרשימי הזמן", "lines": "974-976, 1018-1028"},
+    {"n": 49, "topic": "פרק 7: התמונות של בלקברן, ההוראות הזעירות", "lines": "1030-1058"},
+    {"n": 50, "topic": "פרק 7: ארביטראז' של בריכות אפלות, היחס לסוחרים, המתווכים הטובים", "lines": "1062-1098, 1198"},
+    {"n": 51, "topic": "פרק 7: מורגן, לווין, 19 בדצמבר", "lines": "1126-1170"},
+    {"n": 52, "topic": "פרק 7: הנתונים והשאלה הפתוחה", "lines": "1170-1178"},
+    {"n": 53, "topic": "פרק 8: המשפט והמשפט השני", "lines": "1204-1212"},
+    {"n": 54, "topic": "פרק 8: מסקנות המומחים", "lines": "1218-1256"},
+    {"n": 55, "topic": "פרק 8: הערעור, המעצר השני, השלווה", "lines": "1258-1274"},
+    {"n": 56, "topic": "אפילוג: ההסבר לגולדמן", "lines": "1280-1298"},
+    {"n": 57, "topic": "אפילוג: עלות ותועלת", "lines": "1300-1302"},
+    {"n": 58, "topic": "אפילוג: מגדל המיקרוגל", "lines": "1304-1330"},
+    {"n": 59, "topic": "סיום", "lines": "synthesis of paragraphs 1-58"}
+  ],
+  "quotes": [
+    {"he": "האם תוכל להכפיל את המחיר", "source": "chapter 1, line 120 (the head of a big Wall Street firm, as told by Spivey)", "en_words": 5},
+    {"he": "אתם רואים, אני האירוע. אני החדשות", "source": "chapter 2, line 174 (Brad Katsuyama)", "en_words": 9},
+    {"he": "אז הבנתי שהשווקים מוטים", "source": "chapter 2, line 204 (Brad Katsuyama)", "en_words": 8},
+    {"he": "עובדים על אנשים, כי הם לא מסוגלים לדמיין מיליונית שנייה", "source": "chapter 2, line 248 (Brad Katsuyama)", "en_words": 10},
+    {"he": "סליחה, רבותיי, אבל מה בדיוק אתם עושים בבנק", "source": "chapter 3, line 298 (Ronan Ryan)", "en_words": 11},
+    {"he": "זה הרגיש כמו לנסוע מעל המהירות המותרת", "source": "chapter 5, line 626 (Sergey Aleynikov)", "en_words": 4},
+    {"he": "מפתח של מכונית הוא פשוט. מכונית היא מסובכת. מכונית בתנועה היא מורכבת", "source": "chapter 7, line 934 (Zoran Perkov)", "en_words": 15},
+    {"he": "כל מה שנדרש כדי לגלות את האמת על המגדל היה הרצון לדעת אותה", "source": "epilogue, line 1330 (Lewis)", "en_words": 17}
+  ],
+  "proportions": {
+    "note": "Paragraphs per part. Chapters 2, 3, 6 and 7 are the longest in the book and get the most paragraphs. Chapter 6 contains a long dialogue scene that is told in one paragraph.",
+    "opening_and_introduction": 3,
+    "chapter_1": 5,
+    "chapter_2": 8,
+    "chapter_3": 9,
+    "chapter_4": 8,
+    "chapter_5": 4,
+    "chapter_6": 7,
+    "chapter_7": 8,
+    "chapter_8": 3,
+    "epilogue": 3,
+    "closing": 1
+  },
+  "background_sources": [],
+  "background_sources_note": "None. No URLs were supplied for this book, and nothing from outside the book is in the body. Later events that a reader may ask about (what became of IEX, how the New York State case against Aleynikov ended, the later afterword) are not described. The body anchors them in time: 'בסוף הספר התיק הזה עדיין פתוח', 'הספר מסתיים לפני שידוע אם הצליחו'. If verified sources are found, a short later-editions paragraph can be added in the review round.",
+  "advice_risk_handling": [
+    "The opening and the closing say that the summary is not investment advice. No second-person address on investment matters.",
+    "Every claim about a named firm, exchange or person is attributed to Lewis, to the book or to the speaker. The opening says that Lewis himself notes in places that no data exist to prove the claims (lines 356-358).",
+    "Credit Suisse, Morgan Stanley and Goldman Sachs on the Spread contract (paragraph 8): attributed to the unnamed Spread employee the book quotes.",
+    "Gates's tests (paragraph 32): the reply of his Goldman broker, the later negative result at Goldman, and Lewis's own statement that the practice was legal are all included.",
+    "Credit Suisse (paragraph 33): the bank's position comes before Schwall's findings, and Katsuyama's inference keeps the book's 'probably' (line 534).",
+    "SEC staff (paragraph 29): both sides of the meeting are given; the study is identified as internal and unpublished.",
+    "Aleynikov (paragraphs 34-37, 53-55): the book's own reservation that it was not an entirely innocent act is included, the experts' disagreement on the value of the code is kept, and the second case is described as open at the end of the book.",
+    "The second trial (paragraph 53): the summary states that it was not a court and that Lewis chose the participants, among them IEX employees (line 1210).",
+    "The theory about a Goldman manager's motives (paragraph 54) is given as one hypothesis among several (line 1254).",
+    "Left unnamed: the CEO of the firm RBC bought, the FBI agent, the prosecutors, the expert witness, the former SEC official who moved to a trading firm, the ING manager and the TD Ameritrade executive.",
+    "Left out: the Credit Suisse manager who had worked for Madoff (the book says he was not charged, line 554), Schwall's account of a report on Merrill Lynch's dark pool (line 408, hearsay), the text exchange with a Bank of America employee (lines 1000-1016), the convicted trader in the footnote (line 262), the claims on Goldman and Greece (line 588), profanity, health details and descriptions of bodies."
+  ],
+  "conflicts_with_previous_summary": [
+    {
+      "previous": "ספר המקור לא נקרא במלואו; הסקירה מבוססת על ביקורות.",
+      "book": "A full copy is now available and was read in full.",
+      "resolution": "Rewritten from the copy. The reviews and their arguments (Salmon, Surowiecki, Lanchester, Adams, Ross, Tkacik, Dorf, Wah, Bailey) were dropped, following the standing decision not to add outside criticism."
+    },
+    {
+      "previous": "ריאן מסביר את פערי ההגעה, ובעקבות זאת הצוות מפתח את תור.",
+      "book": "Rob Park had the idea and Allen Zhang wrote the program before Ryan was hired. Ryan explained why it worked inconsistently, and helped to build the fiber network (lines 238-240, 306-326).",
+      "resolution": "Paragraphs 15-16 and 19 follow the book's order."
+    },
+    {
+      "previous": "תור היא תוצאה שימושית במערכת אחת, ולא ניסוי. אין תיאור של הבדיקות.",
+      "book": "RBC paid for months of trading experiments with a daily loss limit of 10,000 dollars (lines 228-240).",
+      "resolution": "Paragraph 15 describes the experiments. Lewis's own reservation that the evidence was indirect is in paragraph 16."
+    },
+    {
+      "previous": "שוואל: אין מכאן הוכחה שכל פיקוח נידון להיכשל; זו סיבה לבדוק כללים.",
+      "book": "Schwall concluded that there was zero chance that regulators would solve the problem (line 432).",
+      "resolution": "Paragraph 28 gives his conclusion, attributed to him."
+    },
+    {
+      "previous": "העיכוב מתואר ככלי ביקורתי כללי, באמצעות מסלול תקשורת נוסף.",
+      "book": "Thirty-eight miles of fiber were coiled in a compartment the size of a shoebox. The delay is 350 microseconds, rounded up from 320 (lines 750-754).",
+      "resolution": "Paragraph 42 explains what the delay does and what other rules came with it."
+    },
+    {
+      "previous": "הגעת ההוראות מגולדמן אינה מובטחת כשינוי, לפי סלמון.",
+      "book": "Lewis himself says that after December 19 the firm retreated a little, and offers questions instead of an explanation (line 1298).",
+      "resolution": "Paragraphs 52 and 56 give the book's own reservation."
+    },
+    {
+      "previous": "לפי הסקירות של הספר, ההרשעה הפדרלית בוטלה, אך לא הסתיימה כל ההתדיינות.",
+      "book": "The appeals court ordered his release on the day of the argument, in February 2012. Months later he was arrested on New York State charges for the same actions (lines 1266-1270).",
+      "resolution": "Paragraph 55."
+    },
+    {
+      "previous": "הסיפור מפגיש את אלייניקוב עם עמיתים, והביקורת על כך היא של האובזרבר.",
+      "book": "Lewis convened six people over two evenings; they were anonymous and some worked for IEX (line 1210).",
+      "resolution": "Paragraph 53 states these facts."
+    },
+    {
+      "previous": "אין פירוט של שלוש אסטרטגיות הציד, של סוגי ההוראות, של הבדיקות של גייטס או של ארביטראז' הבריכות האפלות.",
+      "book": "These are central to chapters 4, 6 and 7 (lines 480-496, 730-740, 1062-1070).",
+      "resolution": "Paragraphs 32, 40, 41 and 50."
+    }
+  ],
+  "confirmed_from_previous_summary": [
+    "Structure: introduction, eight chapters, epilogue (lines 18-41).",
+    "The delay is 350 microseconds, not milliseconds (line 750).",
+    "At launch IEX was technically a dark pool that planned to become a public exchange (line 986).",
+    "The epilogue returns to the cable and ends at a microwave tower (lines 1280-1330).",
+    "Schwall researched the history of the rules (lines 412-434)."
+  ],
+  "book_internal_notes": [
+    "The site title 'ילדי הפלאש' was checked. It is a literal rendering of the English title and does not conflict with the book, which never explains the title. The closest reference is 'flash orders' (line 222), now explained in paragraph 14. No change is proposed. The previous body called the book 'פלאש בויז'; the new body uses the site title.",
+    "The note field is raised as q2 in decisions.json.",
+    "The footnote on line 552 says nine banks but lists ten names. The summary gives no list.",
+    "Line 456 gives a high-frequency share of 65 percent by 2008; line 460 gives 26 to 52 percent for 2006-2008. The summary uses line 460.",
+    "Line 992 has thirteen public and forty-four private markets; line 986 has forty-five markets, forty-four besides IEX. The summary uses Katsuyama's count from line 986.",
+    "Thor: 465 microseconds is the fastest a trader could get from the first exchange to the next (line 320); 350 there is the arrival window that was aimed at (line 318). The 350 of IEX is a separate figure (line 750).",
+    "qa/copies.json lists the edition as 2015; see primary_source."
+  ],
+  "glossary_candidates": [
+    {"en": "Brad Katsuyama", "he": "בראד קטסויאמה", "why": "Main character. Same form as in the previous body, without niqqud."},
+    {"en": "Sergey Aleynikov", "he": "סרגיי אלייניקוב", "why": "Same form as in the blurb."},
+    {"en": "Ronan Ryan", "he": "רונאן ריאן", "why": "'רונן' would be read as the Hebrew name, and 'ראיין' as the verb."},
+    {"en": "John Schwall", "he": "ג'ון שוואל", "why": "New. Pronunciation unverified."},
+    {"en": "Rob Park", "he": "רוֹבּ פארק", "why": "Niqqud at first mention, because the bare word reads as 'rov'."},
+    {"en": "Dan Spivey", "he": "דן ספייבי", "why": "New."},
+    {"en": "Jim Barksdale", "he": "ג'ים ברקסדייל", "why": "New."},
+    {"en": "Rich Gates", "he": "ריץ' גייטס", "why": "New."},
+    {"en": "Don Bollerman", "he": "דון בולרמן", "why": "New."},
+    {"en": "Zoran Perkov", "he": "זוראן פרקוב", "why": "New."},
+    {"en": "Josh Blackburn", "he": "ג'וש בלקברן", "why": "New."},
+    {"en": "Ron Morgan", "he": "רון מורגן", "why": "New."},
+    {"en": "Brian Levine", "he": "בריאן לווין", "why": "New. Pronunciation unverified."},
+    {"en": "David Einhorn", "he": "דייוויד איינהורן", "why": "Same surname form as in fooling-some-of-the-people."},
+    {"en": "Bill Ackman", "he": "ביל אקמן", "why": "Same form as in confidence-game-christine-richard."},
+    {"en": "IEX", "he": "איי אי אקס", "why": "Spoken form."},
+    {"en": "Thor", "he": "תור", "why": "Feminine in the text (the program). The word for a queue is avoided nearby."},
+    {"en": "Spread Networks", "he": "סְפְּרֶד נטוורקס", "why": "Niqqud needed: without it the word reads as Spain."},
+    {"en": "dark pool", "he": "בריכה אפלה", "why": "Matches the site title of Dark Pools. The body of dark-pools-scott-patterson also uses 'זירות חשוכות'."},
+    {"en": "high-frequency trading", "he": "מסחר בתדירות גבוהה", "why": "As in algorithmic-trading and inside-the-black-box."},
+    {"en": "front-running", "he": "הקדמת הוראות", "why": "As in the previous body."},
+    {"en": "Reg NMS", "he": "רג אן אם אס", "why": "Spoken form."},
+    {"en": "Royal Bank of Canada", "he": "רויאל בנק אוף קנדה", "why": "New."},
+    {"en": "BATS", "he": "באטס", "why": "New."},
+    {"en": "Getco / Knight", "he": "גטקו / נייט", "why": "New."},
+    {"en": "Credit Suisse", "he": "קרדיט סוויס", "why": "As in fiasco-frank-partnoy."},
+    {"en": "T. Rowe Price", "he": "טי רו פרייס", "why": "New."},
+    {"en": "TD Ameritrade", "he": "טי די אמריטרייד", "why": "New."},
+    {"en": "Scalpers Inc.", "he": "הספסרים", "why": "A fictional firm in the book. Translated."},
+    {"en": "Goldman Sachs / Morgan Stanley / Merrill Lynch / UBS / Citigroup / Salomon Brothers", "he": "existing draft forms", "why": "Extend the scope to this book."}
+  ],
+  "word_count_estimate": 5500
+}

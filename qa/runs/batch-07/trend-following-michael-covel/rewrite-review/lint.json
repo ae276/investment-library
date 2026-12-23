@@ -1,0 +1,19 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 6,
+      "quote": "ולטון"
+    },
+    "problem": "\"ולטון\" במקום \"וולטון\" (Sam Walton)",
+    "proposal": {
+      "old": "ולטון",
+      "new": "וולטון"
+    },
+    "confidence": 1
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "book": "flash-boys-michael-lewis",
+  "run": "batch-07",
+  "round": 1,
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 5, "language": 5, "audio": 5 },
+  "weighted_average": 4.8,
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "הרצה חוזרת של ההכרעות על before.md נותנת בגוף הסיכום בדיוק את הקובץ הנוכחי. ההבדל היחיד שנותר הוא ששת הקישורים בפרק המקורות, שמתוארים בהכרעה במילים ולא כטקסט מילולי. אין שינוי בלי הכרעה ואין הכרעה שלא הוחלה. ה-front matter זהה.",
+    "facts_vs_sources": [
+      { "finding": "facts-01", "evidence": { "url": "book-copy", "page": "פרק 1, שורה 92", "excerpt": "The number they came up with was $300,000 a month ... $10.6 million for five years" }, "note": "המחיר החודשי, ההנחה לתשלום מראש לחמש שנים והעלות הכוללת (כ-14 מיליון) נכונים." },
+      { "finding": "פסקה 59, IEX", "evidence": { "url": "https://www.sec.gov/news/press-release/2016-123", "excerpt": "The staff guidance states that delays of less than one millisecond are at a de minimis level." }, "note": "התאריך (17.6.2016), האישור להירשם כבורסה לאומית והייחוס לצוות הרשות נכונים." },
+      { "finding": "פסקה 59, אלייניקוב, חבר המושבעים וביטול ההרשעה", "evidence": { "url": "https://www.nycourts.gov/reporter/3dseries/2018/2018_28254.htm" }, "note": "משפט ב-2015; הרשעה באישום השני, Unlawful use of secret scientific material; השופט ביטל ב-7.7.2015; ערכאת הערעור השיבה את ההרשעה ב-2017; ה-Court of Appeals אישר (31 NY3d 383, 2018). התאריך 3.5.2018 והחודש מאי 2015 אומתו ב-Washington Times." },
+      { "finding": "פסקה 59, אלייניקוב, גזר הדין והערעור", "evidence": { "url": "https://www.nycourts.gov/reporter/3dseries/2019/2019_07211.htm" }, "note": "פסק דין מ-23.10.2018, עונש time served, אושר פה אחד ב-8.10.2019 ב-Appellate Division, First Department. שם העבירה זהה." },
+      { "finding": "אחרית הדבר של 2015", "evidence": { "url": "https://www.marketplace.org/story/2015/03/23/americas-next-financial-crisis", "excerpt": "a new afterword for the paperback edition" }, "note": "פרק המקורות אומר במפורש שלא נקראה." },
+      { "finding": "facts-02, facts-03, fidelity-01 עד 07, 10, 11, structure-01, language-02, 03, 08, 10, 14, 18", "evidence": { "url": "book-copy", "page": "שורות 204, 240, 248, 286, 292, 298, 488, 492, 496, 682, 696, 698, 764, 934, 996, 1078, 1178, 1300, 1316" }, "note": "כולם תואמים לעותק." }
+    ],
+    "web_method": "דפי הרשת נקראו דרך כלי שמחלץ מהם טקסט, בחלקם מעותק שמור, ולא ישירות בדף המלא. לא נבדק אם היה הליך נוסף אחרי אוקטובר 2019, וכך גם כתוב בפרק המקורות.",
+    "quotations": "7 ציטוטים מסומנים בקול (פסקאות 7, 11, 13, 18, 36, 45, 58), כולם הרבה מתחת ל-25 מילים.",
+    "consistency": "הפתיחה (\"חוץ מפסקה קצרה אחת לקראת הסוף\"), פסקה 59 ופרק המקורות תואמים זה לזה. פסקה 55 (\"בסוף הספר התיק הזה עדיין פתוח\") מעוגנת בזמן ואינה סותרת.",
+    "lint": "0 ממצאים לפני ואחרי."
+  },
+  "notes_non_blocking": [
+    { "severity": "style", "location": "פסקה 59", "note": "הטקסט נכון, אבל אינו אומר שההרשעה הייתה באישום אחד מתוך שלושה: באחד זוכה, ובאחד לא הושגה הכרעה. אם רוצים הגינות מלאה כלפי אדם חי, אפשר לכתוב \"הרשיע אותו באלפיים וחמש עשרה באישום אחד מתוך שלושה, שימוש שלא כדין בחומר מדעי סודי\". לא חובה." },
+    { "severity": "style", "location": "פרק המקורות (לא מוקרא)", "note": "\"מלבד הפסקה הזאת\" מרוחק בכמה משפטים מן ההסבר על הפסקה. ברור יותר: \"מלבד הפסקה שלפני הסיום\". לא חובה." }
+  ],
+  "summary": "כל התיקונים הוחלו לפי ההכרעות, נכונים מול העותק והמקורות הרשמיים, ולא נוצרה בעיה חדשה. הנאמנות נשארת 4 כי ה-blurb עדיין מבטיח ביקורת מקצועית שאינה בגוף (q1 הפתוחה לאסף)."
+}

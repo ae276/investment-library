@@ -1,0 +1,109 @@
+{
+  "book": "algorithmic-trading",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: אסטרטגיית מסחר טובה מתחילה בהבנה של חוסר יעילות מסוים בשוק, ורק אחריה בא מודל פשוט ולינארי שנבדק בזהירות. הסיכום מציג אותה נכון. כל 50 הפסקאות נבדקו מול העותק: לא נמצא תוכן מומצא, המספרים והתקופות תואמים, 8 הציטוטים קצרים ונאמנים, ואין ניסוח של המלצת השקעה או טענה פוגענית על אדם חי. נמצאו רק אי-דיוקים קטנים בייחוס ובהיקף. לגבי שאלה q1 (blurb): ה-blurb הקיים אכן סותר את הגוף, והנוסח המוצע בה נבדק מול העותק ונמצא נאמן; לא נפתח ממצא כפול.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "אבל צ'אן מצביע על הנחה סמויה בהוכחה:" },
+      "problem": "בספר ההנחה הסמויה (הסתברות קבועה לסטייה נוספת) היא בהמחשה של צ'אן עצמו, לא בהוכחה של שונברג וקורווין. הנוסח מייחס לחוקרים פגם שצ'אן מצא בדוגמה שלו.",
+      "evidence": { "url": "book-copy", "line": "3621-3629", "excerpt": "Notice the implicit assumption made in my illustration: the probability of deviating to L2 before reverting to F is constant" },
+      "proposal": { "old": "אבל צ'אן מצביע על הנחה סמויה בהוכחה:", "new": "אבל צ'אן מצביע על הנחה סמויה בהמחשה שבה הוא מסביר את ההוכחה:" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "קנייה ומכירה מאולצות, וסובל אחרי משברים" },
+      "problem": "הסיכום הסוגר מכליל על כל המומנטום. לפי הספר החולשה אחרי משברים שייכת לטווח הארוך, ומומנטום תוך-יומי אינו סובל ממנה. זה גם סותר את פסקה 38.",
+      "evidence": { "url": "book-copy", "line": "7022-7024", "excerpt": "we describe short-term, intraday momentum strategies that do not suffer these drawbacks" },
+      "proposal": { "old": "קנייה ומכירה מאולצות, וסובל אחרי משברים", "new": "קנייה ומכירה מאולצות, ובטווחים הארוכים סובל אחרי משברים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "שהמכירה הזאת היא שהפיצה את משבר" },
+      "problem": "הנוסח מציג את המכירה כגורם היחיד. בספר היא מצוטטת כאחד הגורמים למשבר.",
+      "evidence": { "url": "book-copy", "line": "7763-7766", "excerpt": "this was cited as a cause of the August 2007 meltdown of quant funds" },
+      "proposal": { "old": "שהמכירה הזאת היא שהפיצה את משבר", "new": "שמכירה כזאת הייתה אחד הגורמים למשבר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "החיסרון נובע דווקא מהעקביות." },
+      "problem": "האבחנה שהעקביות מרדימה את הסוחר ומובילה לביטחון יתר ולמינוף גבוה מיוחסת בספר למחבר אחר, מייקל דוור (Michael Dever). בסיכום היא נשמעת כאבחנה של צ'אן.",
+      "evidence": { "url": "book-copy", "line": "3080-3082", "excerpt": "As Michael Dever pointed out, this high consistency often lulls traders into overconfidence and overleverage as a result" },
+      "proposal": { "old": "החיסרון נובע דווקא מהעקביות.", "new": "החיסרון, בעקבות אבחנה של מחבר אחר שצ'אן מצטט, נובע דווקא מהעקביות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "מאז, צ'אן כותב, הוא עבר את" },
+      "problem": "המילה מאז קושרת את משבר קיץ 2007 לתקופה שאחרי הספר הקודם, אבל הספר הקודם רשום בביבליוגרפיה בשנת 2009. בהקדמה צ'אן מונה את המשברים שעבר, בלי לומר שכולם באו אחרי הספר ההוא.",
+      "evidence": { "url": "book-copy", "line": "283-284, 8601-8602", "excerpt": "I have survived the 2007 summer quant funds meltdown, the 2008 financial crisis, the 2010 flash crash" },
+      "proposal": { "old": "מאז, צ'אן כותב, הוא עבר את", "new": "צ'אן כותב שעבר את" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "צ'אן מדגים במודל שקונה את המניה שירדה הכי הרבה אתמול." },
+      "problem": "חסר התנאי שעליו הדוגמה עומדת: המודל מחזיק במניה לתמיד. בלעדיו לא ברור למה פשיטת רגל עתידית פוגעת בתוצאה, והדוגמה נשמעת כמו האסטרטגיה היומית של פסקה 25.",
+      "evidence": { "url": "book-copy", "line": "744-749", "excerpt": "just buy the one stock that dropped the most in the previous day and hold it forever" },
+      "proposal": { "old": "צ'אן מדגים במודל שקונה את המניה שירדה הכי הרבה אתמול.", "new": "צ'אן מדגים במודל שקונה את המניה שירדה הכי הרבה אתמול ומחזיק בה לתמיד." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "מוסקוביץ, יאו ופדרסן" },
+      "problem": "הסיכום משחזר טעות של הספר בשם של חוקר: שם המשפחה הוא Ooi, ו-Yao Hua הוא השם הפרטי. קשור לשאלה q2: גם המועמד במילון (Moskowitz, Yao and Pedersen) צריך תיקון. אם מתקנים, כדאי לציין בפרק המקורות שבספר מופיע Yao.",
+      "evidence": { "url": "https://econpapers.repec.org/RePEc:eee:jfinec:v:104:y:2012:i:2:p:228-250", "excerpt": "Tobias J. Moskowitz, Yao Hua Ooi and Lasse Pedersen", "book_copy_line": "6292-6294, 8712" },
+      "proposal": { "old": "מוסקוביץ, יאו ופדרסן", "new": "מוסקוביץ, אואי ופדרסן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "ולפי צ'אן עדיין לא נעלמה" },
+      "problem": "לשון הווה בלי עוגן זמן: המאזין עלול להבין שהתופעה קיימת היום. צ'אן טוען זאת על נתונים עד 2011 ו-2012.",
+      "evidence": { "url": "book-copy", "line": "7132-7136", "excerpt": "What I will show in this section is that as recently as 2011 this strategy is still profitable" },
+      "proposal": { "old": "ולפי צ'אן עדיין לא נעלמה", "new": "ולפי צ'אן עדיין לא נעלמה כשנכתב הספר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "לפי צ'אן יש בכך סכנה, כי" },
+      "problem": "הפסקה מתארת הצבת פקודה גדולה וביטולה, והסכנה היחידה שנזכרת היא הפסד למי שמנסה. הספר מונה בפרק השישי מניפולציה של סוחרים מהירים בין גורמי המומנטום, וההקשר הזה (שמופיע רק בפסקה 32) חסר כאן. אין כאן המלצה או הוראה, ולכן זה אינו ממצא סיכון.",
+      "evidence": { "url": "book-copy", "line": "6074-6076, 7521-7534", "excerpt": "Market manipulation by high-frequency traders" },
+      "proposal": { "old": "לפי צ'אן יש בכך סכנה, כי", "new": "הפרק השישי כבר מנה מניפולציה של סוחרים מהירים בין גורמי המומנטום. לפי צ'אן יש בכך סכנה גם למי שמנסה, כי" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 47, "quote": "בכולם צריך לבדוק אם הם באמת" },
+      "problem": "בספר ההסתייגות נאמרת על הנכסים המסוכנים (אג\"ח בתשואה גבוהה והפסו), ואילו פער הריביות מוצג כמדד מקדים מקובל. הסיכום מחיל אותה על שלושתם.",
+      "evidence": { "url": "book-copy", "line": "8371-8372, 8384-8388", "excerpt": "There are other risky assets that at different times have served as risk indicators, though we would have to test them carefully" },
+      "proposal": { "old": "בכולם צריך לבדוק אם הם באמת", "new": "בשני האחרונים צריך לבדוק אם הם באמת" },
+      "confidence": 0.6
+    }
+  ]
+}

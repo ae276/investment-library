@@ -1933,7 +1933,7 @@ people:
   - en: "Victor Niederhoffer"
     he: "נידרהופר"
     variants: []
-    scope: [fooled-by-randomness-nassim-taleb]
+    scope: ["fooled-by-randomness-nassim-taleb", "trend-following-michael-covel"]
     seen: [16]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -1947,7 +1947,7 @@ people:
   - en: "Robert C. Merton"
     he: "מרטון"
     variants: []
-    scope: [fooled-by-randomness-nassim-taleb]
+    scope: ["fooled-by-randomness-nassim-taleb", "trend-following-michael-covel"]
     seen: [21]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -1982,7 +1982,7 @@ people:
   - en: "Long-Term Capital Management"
     he: "לונג טרם קפיטל מנג'מנט"
     variants: []
-    scope: ["fooled-by-randomness-nassim-taleb", "the-snowball", "way-of-the-turtle-curtis-faith"]
+    scope: ["algorithmic-trading", "fooled-by-randomness-nassim-taleb", "the-snowball", "way-of-the-turtle-curtis-faith"]
     seen: [18]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -2367,7 +2367,7 @@ people:
   - en: "John Wiley & Sons"
     he: "ויילי"
     variants: []
-    scope: ["reminiscences-of-a-stock-operator-edwin-lefevre", "the-art-and-science-of-technical-analysis-adam-grimes", "the-little-book-that-still-beats-the-market"]
+    scope: ["algorithmic-trading", "reminiscences-of-a-stock-operator-edwin-lefevre", "the-art-and-science-of-technical-analysis-adam-grimes", "the-little-book-that-still-beats-the-market"]
     seen: [13]
     status: draft
     why: "מועמד מסבב batch-04; אסף אישר את ההמלצה (batch-04, 19.12.2026): טיוטה עם scope לספר."
@@ -2634,7 +2634,7 @@ people:
   - en: "Richard Dennis"
     he: "ריצ'רד דניס"
     variants: []
-    scope: ["market-wizards-jack-schwager", "the-complete-turtletrader-michael-covel", "way-of-the-turtle-curtis-faith"]
+    scope: ["market-wizards-jack-schwager", "the-complete-turtletrader-michael-covel", "trend-following-michael-covel", "way-of-the-turtle-curtis-faith"]
     seen: [0]
     status: approved
     why: "אסף אישר את ההמלצה (batch-06, 20.12.2026)."
@@ -2655,14 +2655,14 @@ people:
   - en: "Ed Seykota"
     he: "סייקוטה"
     variants: []
-    scope: ["market-wizards-jack-schwager", "stock-market-wizards-jack-schwager", "the-new-market-wizards-jack-schwager"]
+    scope: ["market-wizards-jack-schwager", "stock-market-wizards-jack-schwager", "the-new-market-wizards-jack-schwager", "trend-following-michael-covel"]
     seen: [0]
     status: draft
     why: "previous summary had 'סֵיי קוֹטָה'; pronunciation not verified (נוסף מ-batch-05, market-wizards-jack-schwager)"
   - en: "Larry Hite"
     he: "לארי הייט"
     variants: []
-    scope: ["market-wizards-jack-schwager", "the-complete-turtletrader-michael-covel"]
+    scope: ["market-wizards-jack-schwager", "the-complete-turtletrader-michael-covel", "trend-following-michael-covel"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, market-wizards-jack-schwager)"
@@ -3124,7 +3124,7 @@ people:
   - en: "Joel Greenblatt"
     he: "ג'ואל גרינבלט"
     variants: []
-    scope: ["the-big-short-michael-lewis", "the-little-book-that-still-beats-the-market"]
+    scope: ["algorithmic-trading", "the-big-short-michael-lewis", "the-little-book-that-still-beats-the-market"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
@@ -3208,14 +3208,14 @@ people:
   - en: "Morgan Stanley"
     he: "מורגן סטנלי"
     variants: []
-    scope: ["the-big-short-michael-lewis"]
+    scope: ["flash-boys-michael-lewis", "the-big-short-michael-lewis"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
   - en: "Goldman Sachs"
     he: "גולדמן זאקס"
     variants: []
-    scope: ["the-big-short-michael-lewis"]
+    scope: ["flash-boys-michael-lewis", "the-big-short-michael-lewis"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
@@ -3271,14 +3271,14 @@ people:
   - en: "Merrill Lynch"
     he: "מריל לינץ'"
     variants: []
-    scope: ["technical-analysis-of-the-financial-markets-john-murphy", "the-big-short-michael-lewis", "the-little-book-of-common-sense-investing"]
+    scope: ["flash-boys-michael-lewis", "technical-analysis-of-the-financial-markets-john-murphy", "the-big-short-michael-lewis", "the-little-book-of-common-sense-investing"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
   - en: "UBS"
     he: "יו בי אס"
     variants: []
-    scope: ["the-big-short-michael-lewis"]
+    scope: ["flash-boys-michael-lewis", "the-big-short-michael-lewis"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
@@ -3292,7 +3292,7 @@ people:
   - en: "Citigroup"
     he: "סיטיגרופ"
     variants: []
-    scope: ["the-big-short-michael-lewis"]
+    scope: ["flash-boys-michael-lewis", "the-big-short-michael-lewis"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
@@ -3523,7 +3523,7 @@ people:
   - en: "William Eckhardt"
     he: "אקהרט"
     variants: []
-    scope: ["the-complete-turtletrader-michael-covel", "the-new-market-wizards-jack-schwager", "way-of-the-turtle-curtis-faith"]
+    scope: ["the-complete-turtletrader-michael-covel", "the-new-market-wizards-jack-schwager", "trend-following-michael-covel", "way-of-the-turtle-curtis-faith"]
     seen: [0]
     status: approved
     why: "אסף אישר את ההמלצה (batch-06, 20.12.2026)."
@@ -3614,7 +3614,7 @@ people:
   - en: "Charles Faulkner"
     he: "צ'רלס פוקנר"
     variants: []
-    scope: ["the-new-market-wizards-jack-schwager"]
+    scope: ["the-new-market-wizards-jack-schwager", "trend-following-michael-covel"]
     seen: [0]
     status: approved
     why: "(נוסף מ-batch-05, the-new-market-wizards-jack-schwager)"
@@ -4672,7 +4672,7 @@ people:
   - en: "Richard Donchian"
     he: "ריצ'רד דונצ'יאן"
     variants: []
-    scope: ["technical-analysis-of-the-financial-markets-john-murphy", "the-complete-turtletrader-michael-covel", "way-of-the-turtle-curtis-faith"]
+    scope: ["technical-analysis-of-the-financial-markets-john-murphy", "the-complete-turtletrader-michael-covel", "trend-following-michael-covel", "way-of-the-turtle-curtis-faith"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-06, technical-analysis-of-the-financial-markets-john-murphy)"
@@ -4987,7 +4987,7 @@ people:
   - en: "Bollinger bands"
     he: "רצועות בולינגר"
     variants: []
-    scope: ["technical-analysis-of-the-financial-markets-john-murphy", "the-art-and-science-of-technical-analysis-adam-grimes"]
+    scope: ["algorithmic-trading", "technical-analysis-of-the-financial-markets-john-murphy", "the-art-and-science-of-technical-analysis-adam-grimes"]
     seen: [0]
     status: draft
     why: "same spelling as technical-analysis-of-the-financial-markets-john-murphy (נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
@@ -5008,7 +5008,7 @@ people:
   - en: "Kelly criterion"
     he: "נוסחת קלי"
     variants: []
-    scope: ["the-art-and-science-of-technical-analysis-adam-grimes"]
+    scope: ["algorithmic-trading", "the-art-and-science-of-technical-analysis-adam-grimes"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-06, the-art-and-science-of-technical-analysis-adam-grimes)"
@@ -5071,7 +5071,7 @@ people:
   - en: "Jerry Parker"
     he: "ג'רי פרקר"
     variants: []
-    scope: ["the-complete-turtletrader-michael-covel"]
+    scope: ["the-complete-turtletrader-michael-covel", "trend-following-michael-covel"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
@@ -5139,12 +5139,12 @@ people:
     status: draft
     why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
   - en: "Salem Abraham"
-    he: "סיילם אברהם"
+    he: "סיילם אֵייבְּרַהַם"
     variants: []
-    scope: ["the-complete-turtletrader-michael-covel"]
+    scope: ["the-complete-turtletrader-michael-covel", "trend-following-michael-covel"]
     seen: [0]
     status: draft
-    why: "As in the previous version (נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
+    why: "As in the previous version (נוסף מ-batch-06, the-complete-turtletrader-michael-covel) בניקוד באזכור הראשון, ובהמשך \"אברהם\"."
   - en: "Tom Willis"
     he: "טום ויליס"
     variants: []
@@ -5162,7 +5162,7 @@ people:
   - en: "Chesapeake Capital"
     he: "צ'סאפיק קפיטל"
     variants: []
-    scope: ["the-complete-turtletrader-michael-covel"]
+    scope: ["the-complete-turtletrader-michael-covel", "trend-following-michael-covel"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-06, the-complete-turtletrader-michael-covel)"
@@ -5232,7 +5232,7 @@ people:
   - en: "John Meriwether"
     he: "מריוותר"
     variants: []
-    scope: ["when-genius-failed-roger-lowenstein"]
+    scope: ["trend-following-michael-covel", "when-genius-failed-roger-lowenstein"]
     seen: [0]
     status: draft
     why: "Double vav for W; the previous version used the same form. (נוסף מ-batch-06, when-genius-failed-roger-lowenstein)"
@@ -5379,6 +5379,553 @@ people:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-06, stock-market-wizards-jack-schwager)"
+  # --- batch-07 (23.12.2026) ---
+  - en: "Ernest Chan"
+    he: "צ'אן"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "Amir Khandani and Andrew Lo"
+    he: "חאנדאני ולו"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "Joshua Coval and Erik Stafford"
+    he: "קובל וסטפורד"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "ג'ושוע קובל הוא חוקר, ולא מייקל קובל (Michael Covel), שכתוב באותו כתיב. (נוסף מ-batch-07, algorithmic-trading)"
+  - en: "Daniel and Moskowitz"
+    he: "דניאל ומוסקוביץ"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "Moskowitz, Ooi and Pedersen"
+    he: "מוסקוביץ, אואי ופדרסן"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "בספר נדפס Yao בטעות; השם לפי המאמר עצמו. (נוסף מ-batch-07, algorithmic-trading)"
+  - en: "Simon and Campasano"
+    he: "סיימון וקמפסנו"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "Schoenberg and Corwin"
+    he: "שונברג וקורווין"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "Peter Hafez"
+    he: "האפז"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "לא \"חאפז\", שהיא מילת סלנג. (נוסף מ-batch-07, algorithmic-trading)"
+  - en: "Cheng and Madhavan"
+    he: "צ'נג ומדהבן"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "MATLAB"
+    he: "מאטלאב"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "Gary Antonacci"
+    he: "גארי אנטונאצ'י"
+    variants: ["גרי אנטונאצ'י"]
+    scope: ["dual-momentum-investing"]
+    seen: [0, 0]
+    status: approved
+    why: "אסף אישר (batch-07, 23.12.2026). (נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Wesley Gray"
+    he: "וסלי גריי"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Bob Topol / Dee"
+    he: "בוב טופול / דִי"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Smith Barney"
+    he: "סמית' בארני"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Louis Bachelier"
+    he: "לואי בשלייה"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "David Ricardo"
+    he: "דייוויד ריקרדו"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Herbert E. Jones"
+    he: "הרברט ג'ונס"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "George Chestnutt"
+    he: "ג'ורג' צ'סנאט"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Robert A. Levy"
+    he: "רוברט לוי"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Dorsey Wright"
+    he: "דורסי רייט"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "AQR"
+    he: "איי קיו אר"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Mark Carhart"
+    he: "מארק קארהרט"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Campbell Harvey"
+    he: "קמפבל הארווי"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Benoit Mandelbrot"
+    he: "בנואה מנדלברוט"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Ronen Israel"
+    he: "רונן ישראל"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Tobias Moskowitz"
+    he: "טוביאס מוסקוביץ"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Simon Lack"
+    he: "סיימון לאק"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "CGM Focus"
+    he: "סי ג'י אם פוקוס"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "MSCI"
+    he: "אם אס סי איי"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Barclays"
+    he: "ברקליס"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Russell 1000"
+    he: "ראסל אלף"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Marcos López de Prado"
+    he: "מרקוס לופז דה פראדו"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Grove"
+    he: "גרוב"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Renaissance Technologies"
+    he: "רנסנס טכנולוגיות"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Brad Katsuyama"
+    he: "בראד קטסויאמה"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Sergey Aleynikov"
+    he: "סרגיי אלייניקוב"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Ronan Ryan"
+    he: "רונאן ריאן"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "John Schwall"
+    he: "ג'ון שוואל"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Rob Park"
+    he: "רוֹבּ פארק"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Dan Spivey"
+    he: "דן ספייבי"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Jim Barksdale"
+    he: "ג'ים ברקסדייל"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Rich Gates"
+    he: "ריץ' גייטס"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Don Bollerman"
+    he: "דון בולרמן"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Zoran Perkov"
+    he: "זוראן פרקוב"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Josh Blackburn"
+    he: "ג'וש בלקברן"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Ron Morgan"
+    he: "רון מורגן"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Brian Levine"
+    he: "בריאן לווין"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "David Einhorn"
+    he: "דייוויד איינהורן"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Bill Ackman"
+    he: "ביל אקמן"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "IEX"
+    he: "איי אי אקס"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Thor"
+    he: "תור"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Spread Networks"
+    he: "סְפְּרֶד נטוורקס"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Reg NMS"
+    he: "רג אן אם אס"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Royal Bank of Canada"
+    he: "רויאל בנק אוף קנדה"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "BATS"
+    he: "באטס"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Getco / Knight"
+    he: "גטקו / נייט"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Credit Suisse"
+    he: "קרדיט סוויס"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "T. Rowe Price"
+    he: "טי רו פרייס"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "TD Ameritrade"
+    he: "טי די אמריטרייד"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Scalpers Inc."
+    he: "הספסרים"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Bill Dunn / Dunn Capital Management"
+    he: "ביל דאן / דאן"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "John W. Henry"
+    he: "ג'ון הנרי"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "David Harding / Winton Capital"
+    he: "דייוויד הרדינג / וינטון קפיטל"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Keith Campbell"
+    he: "קית קמפבל"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Amos Hostetter"
+    he: "איימוס הוסטטר"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Paul Mulvaney"
+    he: "פול מולוויני"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Superfund"
+    he: "סופרפאנד"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Michael Rulle"
+    he: "מייקל רול"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Justin Vandergrift"
+    he: "ג'סטין ונדרגריפט"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Metallgesellschaft"
+    he: "מטאלגזלשאפט"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Barings"
+    he: "ברינגס"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Billy Beane"
+    he: "בילי בִּין"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Bill James"
+    he: "ביל ג'יימס"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Daniel Goleman"
+    he: "דניאל גולמן"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Leo Melamed"
+    he: "ליאו מלמד"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Dickson Watts"
+    he: "דיקסון ווטס"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Clayton Christensen"
+    he: "קלייטון כריסטנסן"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "Patrick Welton"
+    he: "וֶולטון"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "ניקוד חלקי כדי שלא ייקרא \"ו-לטון\". אינו סם וולטון (Sam Walton). (נוסף מ-batch-07, trend-following-michael-covel)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -5499,3 +6046,185 @@ terms:
     seen: [0]
     status: draft
     why: "מונח בסיכום של כהנמן. אסף אישר את המונחים (q3, batch-03, 15.12.2026); טיוטה עד יישור מול התרגום העברי."
+  # --- batch-07 (23.12.2026) ---
+  - en: "Sharpe ratio"
+    he: "יחס שארפ"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "cointegration"
+    he: "קואינטגרציה"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "stationarity"
+    he: "סטציונריות"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "Dickey-Fuller test"
+    he: "מבחן דיקי פולר"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "Johansen test"
+    he: "מבחן יוהנסן"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "Hurst exponent"
+    he: "מעריך הרסט"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "Kalman filter"
+    he: "מסנן קלמן"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "roll return"
+    he: "תשואת הגלגול"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "backwardation / contango"
+    he: "בקוורדיישן / קונטנגו"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "VIX"
+    he: "ויקס"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "look-ahead bias"
+    he: "הטיית המבט קדימה"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "data-snooping bias"
+    he: "הטיית ההצצה בנתונים"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "survivorship bias"
+    he: "הטיית ההישרדות"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "constant proportion portfolio insurance"
+    he: "ביטוח תיק ביחס קבוע"
+    variants: []
+    scope: ["algorithmic-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, algorithmic-trading)"
+  - en: "dual momentum"
+    he: "מומנטום כפול"
+    variants: ["מומנטום דואלי"]
+    seen: [0, 0]
+    status: approved
+    why: "אסף אישר (batch-07, 23.12.2026): הצורה הזאת בכל הספרייה. quantitative-momentum יתוקן בסבב שלו. (נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "relative momentum / absolute momentum"
+    he: "מומנטום יחסי / מומנטום מוחלט"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "look-back period"
+    he: "תקופת המבט לאחור"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "maximum drawdown"
+    he: "ירידה מרבית"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Global Equities Momentum (GEM)"
+    he: "מומנטום המניות העולמי, ג'ם"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "Global Balanced Momentum"
+    he: "מומנטום מאוזן עולמי"
+    variants: []
+    scope: ["dual-momentum-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, dual-momentum-investing)"
+  - en: "dark pool"
+    he: "בריכה אפלה"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "high-frequency trading"
+    he: "מסחר בתדירות גבוהה"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "front-running"
+    he: "הקדמת הוראות"
+    variants: []
+    scope: ["flash-boys-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, flash-boys-michael-lewis)"
+  - en: "Trend Following (title)"
+    he: "מעקב מגמה"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "drawdown"
+    he: "ירידה מהשיא"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"
+  - en: "trend followers"
+    he: "עוקבי מגמה"
+    variants: []
+    scope: ["trend-following-michael-covel"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-07, trend-following-michael-covel)"

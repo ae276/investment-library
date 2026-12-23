@@ -1,0 +1,85 @@
+{
+  "book": "trend-following-michael-covel",
+  "run": "batch-07",
+  "round": "answers",
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "weighted_average": 5.0,
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "מול HEAD יש בגוף שני שינויים בלבד, ושניהם מכוסים בהכרעות עם round: answers. ב-front matter השתנו רק blurb ו-subtitle, מילה במילה לפי ההמלצות שאסף קיבל ב-q1 וב-q2.",
+    "facts_vs_sources": [
+      {
+        "finding": "verify-1/notes_non_blocking[0] (Parker 2008)",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 17420-17431 (עמוד 379 בעותק, 352 בספר); 4336-4337",
+          "excerpt": "Chesapeake Capital Corporation—Diversified Program ... 2008 15.43%"
+        },
+        "note": "הטבלה היא של Diversified Program של צ'סאפיק, החברה של פרקר. 2004: 4.84; 2005: 1.14 שלילי; 2006: 10.88; 2007: 2.33, כולן מתחת ל-12. 2008: 15.43, מעל 14. חישוב מצטבר של 12 החודשים בטבלה החודשית נותן 15.43, ולכן זו שנה מלאה."
+      },
+      {
+        "finding": "verify-1/notes_non_blocking[1] (נספח קצר)",
+        "evidence": {
+          "url": "book-copy",
+          "location": "תוכן העניינים; שורות 18601-18656",
+          "excerpt": "E Trend Following Models ... 381"
+        },
+        "note": "נספח E, עמודים 381 עד 383, רובו תרשימים. 'קצר' נכון, והמשמעות נשמרה."
+      },
+      {
+        "finding": "q1 (blurb)",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורות 1262-1268, 1877, 2573, 2361, 2960, 3623, 12782-12800; פרקים 2 עד 4 ונספח B",
+          "excerpt": "trend followers don't predict markets, they react"
+        },
+        "note": "כל טענה נמצאת בעותק ובגוף. טענת הרווח מיוחסת לקובל ('טוען'). שלושה משפטים, בלי ציווי ובלי המלצה."
+      },
+      {
+        "finding": "q2 (subtitle)",
+        "evidence": {
+          "url": "book-copy",
+          "location": "שורה 152",
+          "excerpt": "First Printing February 2009"
+        }
+      }
+    ],
+    "later_editions": "לא נוסף מידע ממהדורה מאוחרת בסבב הזה. הפסקה הקיימת על מהדורת 2017 מיוחסת בקול ומסומנת כמי שאינה מהעותק. דף פרק 19 ב-O'Reilly נבדק שוב דרך WebFetch (עותק שמור, תשובה בפרפרזה): כ-800 שנות נתונים, נתונים גסים, ספקות באמינות והטיות.",
+    "glossary": "נבדקו 33 הרשומות שה-scope שלהן כולל את הספר. 32 תואמות לגוף (ליאו מלמד מנוקד בגוף, באותן אותיות). אחת אינה תואמת: Salem Abraham, ראה notes_non_blocking.",
+    "quotations": "8 ציטוטים מסומנים בקול, בלי שינוי.",
+    "readability": "62 פסקאות, כ-6,740 מילים. הפסקאות שנערכו: 140 ו-144 מילים. המשפט הארוך בהן 27 מילים.",
+    "lint": "0 ממצאים."
+  },
+  "score_basis": {
+    "accuracy": "q2 נסגרה, ואין ממצא פתוח.",
+    "fidelity": "q1 נסגרה, וה-blurb תואם את הגוף.",
+    "coverage": "ללא שינוי.",
+    "structure": "הערת הסגנון על 'נספח אחר' טופלה.",
+    "language": "ללא ממצא פתוח בגוף.",
+    "audio": "lint נקי."
+  },
+  "notes_non_blocking": [
+    {
+      "severity": "minor",
+      "location": "qa/glossary.yml, Salem Abraham (שורה 5141)",
+      "note": "הרשומה היא 'סיילם אברהם', אבל האזכור הראשון בגוף הוא 'סיילם אֵייבְּרַהַם', עם שתי יודים, לפי הכרעה מ-round 1. כך גם בסוחר הצבים השלם, ששם הרשומה חלה. בהמשך שני הסיכומים כתוב 'אברהם'. התיקון במילון ולא בסיכום: לרשום 'סיילם אֵייבְּרַהַם' באזכור הראשון ו'אברהם' בהמשך. הרשומה בסטטוס draft ואינה נאכפת, ולכן זה לא חוסם."
+    }
+  ],
+  "summary": "שני השינויים בגוף, ה-blurb וה-subtitle מכוסים בהכרעות ונכונים מול העותק. אין בעיה חדשה בסיכום. רשומת מילון אחת (Salem Abraham) אינה תואמת לצורה שבגוף ודורשת תיקון במילון."
+}

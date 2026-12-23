@@ -1,0 +1,55 @@
+{
+  "slug": "flash-boys-michael-lewis",
+  "copy_edition": "W. W. Norton, First Edition, 2014 (ISBN 978-0-393-24466-3 בכריכה קשה, 978-0-393-24467-0 כספר אלקטרוני), לפי דף הזכויות בעותק. מבוא, שמונה פרקים ואפילוג, בלי אחרית דבר. הסקירה שבמאגר עדיין אינה מציינת עותק: היא זהה ל-before.md, ובסעיף המקורות כתוב שהספר לא נקרא במלואו.",
+  "later_editions": [
+    {
+      "edition": "כריכה רכה, עם אחרית דבר חדשה של המחבר",
+      "year": 2015,
+      "publisher": "W. W. Norton & Company",
+      "isbn": "9780393351590",
+      "source_url": "https://penguinrandomhouse.ca/books/400974/flash-boys-by-michael-lewis/9780393351590"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה בכריכה רכה כוללת אחרית דבר חדשה. דף המפיץ אינו מפרט מה כתוב בה ואינו מזכיר שינוי אחר.",
+      "source_url": "https://penguinrandomhouse.ca/books/400974/flash-boys-by-michael-lewis/9780393351590",
+      "evidence": "\"With a new Afterword\", בתיאור העמוד. המספר 9780393351590 מופיע בכתובת הדף"
+    },
+    {
+      "fact_he": "גם תיאור הספר האלקטרוני של נורטון מציין אחרית דבר חדשה, בלי לפרט את תוכנה.",
+      "source_url": "https://books.apple.com/us/book/id797683200",
+      "evidence": "\"With a new Afterword\", בשורה הראשונה של התיאור. התאריך בעמוד נשאר 31 במרץ 2014, כלומר תאריך ההוצאה המקורית"
+    },
+    {
+      "fact_he": "את אחרית הדבר כתב לואיס למהדורת הכריכה הרכה, והיא התפרסמה גם במגזין ואניטי פייר במרץ 2015.",
+      "source_url": "https://www.marketplace.org/story/2015/03/23/americas-next-financial-crisis",
+      "evidence": "נאמר בכתבה מ-23 במרץ 2015, בהצגת הריאיון עם לואיס"
+    },
+    {
+      "fact_he": "באותה כתבה אומר לואיס שלא התכוון לבדוק עד כמה הוא יכול להכעיס את עשירי וול סטריט, ושהוא תולה תקווה בשינוי שיבוא מן השוק בתוך חמש עד עשר שנים, ופחות במקורות אחרים. לא ברור אם המשפט הראשון לקוח מאחרית הדבר או מן הריאיון.",
+      "source_url": "https://www.marketplace.org/story/2015/03/23/americas-next-financial-crisis",
+      "evidence": "\"I don't hold a lot of hope of other sources of change\""
+    },
+    {
+      "fact_he": "בריאיון לסי בי אס באותו יום אמר לואיס שלא היה שינוי מבני אמיתי, שהתמריצים הרעים נשארו, וש-IEX עומדת להפוך לבורסה ציבורית בסתיו. הכתבה אינה מזכירה את אחרית הדבר.",
+      "source_url": "https://www.cbsnews.com/news/michael-lewis-flash-boys-impact-wall-street-one-year-later",
+      "evidence": "\"hasn't been real structural change\""
+    },
+    {
+      "fact_he": "ב-17 ביוני 2016 אישרה רשות ניירות הערך האמריקאית את בקשת IEX להירשם כבורסה לאומית לניירות ערך. זה מקור רשמי, מאוחר מן המהדורה של 2015 ולא חלק ממנה.",
+      "source_url": "https://www.sec.gov/news/press-release/2016-123",
+      "evidence": "\"approved Investors' Exchange LLC's (IEX) application to register as a national securities exchange\""
+    },
+    {
+      "fact_he": "באותה הודעה פרסמה הרשות פרשנות: השהיה קטנה אינה מונעת גישה הוגנת ויעילה למחירים, והשהיות של פחות מאלפית שנייה נחשבות זניחות.",
+      "source_url": "https://www.sec.gov/news/press-release/2016-123",
+      "evidence": "\"a small delay will not prevent investors from accessing stock prices in a fair and efficient manner\""
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "במהדורה בכריכה רכה, משנת אלפיים וחמש עשרה, נוספה לפי דף הספר אחרית דבר חדשה של לואיס. היא אינה חלק מן העותק שעליו נשענת הסקירה, ולכן איננו מסכמים אותה. בריאיון לרשת סי בי אס מאותה שנה אמר לואיס שלא חל שינוי מבני אמיתי ושהתמריצים הרעים נשארו במקומם.\n\nגם סיפורה של אַיי אִי אֶקְס נמשך אחרי הספר. ביוני אלפיים ושש עשרה הודיעה רשות ניירות הערך האמריקאית שאישרה לה להירשם כבורסה לאומית. באותה הודעה קבעה הרשות שהשהיה קטנה אינה מונעת מן המשקיעים גישה הוגנת ויעילה למחירים. האישור הסדיר את מעמדה של הזירה. הוא אינו פסק דין בוויכוח על טענות הספר.",
+  "placement": "אחרי הפסקה שמתחילה ב\"הספר מסתיים כשעתיד המיזם עדיין פתוח\", או כפסקאות האחרונות לפני סעיף המקורות. אם ההוספה מתקבלת, צריך לעדכן שלושה משפטים בנוסח הישן, אם יישארו בשכתוב: \"הסקירה נשארת באופק 2014\", \"גם התפתחות מאוחרת של זירת המסחר או של ההליך המשפטי אינה מוכנסת כאן\", ובסעיף המקורות \"ולא לפי מעמדה המאוחר\".",
+  "sources_md": "- [Flash Boys, paperback with a new afterword. Penguin Random House Canada.](https://penguinrandomhouse.ca/books/400974/flash-boys-by-michael-lewis/9780393351590)\n- [CBS News, interview with Michael Lewis, March 23 2015.](https://www.cbsnews.com/news/michael-lewis-flash-boys-impact-wall-street-one-year-later)\n- [U.S. Securities and Exchange Commission, press release 2016-123, June 17 2016.](https://www.sec.gov/news/press-release/2016-123)",
+  "notes": "1. אחרית הדבר לא נקראה ותוכנה לא אומת. המאמר בוואניטי פייר לא נפתח: הכתובת לא הייתה מותרת לגישה והחיפוש לא החזיר אותה. אם אסף ישלח קישור או עותק של מהדורת 2015, אפשר יהיה לסכם אותה. 2. שנת 2015 נשענת על הכתבה ב-Marketplace ממרץ 2015; בדפי הספר שנפתחו לא הופיע תאריך של הכריכה הרכה. 3. הדף שנפתח הוא של Penguin Random House Canada ואינו מציין את שם ההוצאה. נורטון מופיעה כמוציאה לאור בדף הספר האלקטרוני ב-Apple Books. דף של נורטון עצמה לא נפתח. 4. ב-qa/copies.json רשום לעותק edition 2015, אבל דף הזכויות אומר First Edition, 2014, והקבצים בתוך ה-EPUB מתוארכים ל-31 במרץ 2014. כדאי לתקן את הרשומה. 5. כבר בעותק כתוב ש-IEX תכננה להפוך לבורסה ציבורית כשהיקף המסחר יצדיק זאת, כך שאישור 2016 משלים את הסיפור ואינו סותר אותו. 6. דפי האינטרנט נקראו דרך כלי שמחלץ מהם טקסט, ולא ישירות בדף המלא. 7. נוצלו כל 12 פניות הרשת שהוקצו, ולכן לא נבדקו מצב IEX אחרי 2016, סוף ההליך של אלייניקוב ומהדורות נוספות."
+}

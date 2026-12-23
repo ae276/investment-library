@@ -1,0 +1,180 @@
+{
+  "book": "algorithmic-trading",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, במשלב אחיד ועקבית בתעתיק ובמונחים. ממצא major אחד: 'דוגמת הזהב והנפט' בפסקה 48 נשמעת כמו זוג אחר שנדון קודם. השאר תיקוני דקדוק קטנים וניסוחים דו-משמעיים או מגושמים.",
+  "glossary_candidates": [
+    { "en": "Ernest Chan", "he": "צ'אן", "variants": [] },
+    { "en": "cointegration", "he": "קואינטגרציה", "variants": ["קו אינטגרציה"] },
+    { "en": "roll return", "he": "תשואת הגלגול", "variants": [] },
+    { "en": "Daniel and Moskowitz", "he": "דניאל ומוסקוביץ", "variants": [] },
+    { "en": "Khandani and Lo", "he": "חאנדאני ולו", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 48, "quote": "לחזור לדוגמת הזהב והנפט" },
+      "problem": "'זוג של זהב ונפט' הוא בפסקאות 19 ו-20 הזוג GLD-USO, שאינו קשור בקואינטגרציה. כאן הכוונה לקרן הזהב מול קרן כורות הזהב (פסקה 24), שהנפט רק נוסף אליה. המאזין יבין שמדובר בדוגמה אחרת.",
+      "evidence": { "url": "book-copy", "excerpt": "Recall the ETF pair GLD versus GDX that stopped cointegrating in 2008 (שורות 8497-8502)" },
+      "proposal": { "old": "לחזור לדוגמת הזהב והנפט", "new": "לחזור לדוגמה של קרן הזהב וקרן כורות הזהב" },
+      "confidence": 0.93
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "מפרק את התשואה שלהם לשניים" },
+      "problem": "אי-התאמה במין: 'לשניים' (זכר) ואחריו 'האחת... והשנייה' (נקבה).",
+      "proposal": { "old": "מפרק את התשואה שלהם לשניים", "new": "מפרק את התשואה שלהם לשתיים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "עם אסטרטגיה אחת. ושהיא" },
+      "problem": "משפט קטוע שפותח ב'ושהיא' אחרי נקודה.",
+      "proposal": { "old": "עם אסטרטגיה אחת. ושהיא", "new": "עם אסטרטגיה אחת, ושהיא" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "והביצועים של אסטרטגיה עצמם נוטים לחזור לממוצע" },
+      "problem": "מיקום 'עצמם' מגושם ומקשה על ההבנה.",
+      "proposal": { "old": "והביצועים של אסטרטגיה עצמם נוטים לחזור לממוצע", "new": "וגם הביצועים של אסטרטגיה נוטים בעצמם לחזור לממוצע" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "לכן הוא קורא לאסטרטגיות אבות טיפוס" },
+      "problem": "בשמיעה 'קורא לאסטרטגיות אבות טיפוס' נשמע כצירוף סמיכות אחד, והמשמעות (הוא מכנה אותן כך) לא ברורה.",
+      "proposal": { "old": "לכן הוא קורא לאסטרטגיות אבות טיפוס", "new": "לכן הוא מכנה את האסטרטגיות אבות טיפוס" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "אפילו קרן סל מוכרת על מדד" },
+      "problem": "'מוכרת' בלי ניקוד עלולה להיקרא 'מוֹכֶרֶת' בהקשר של מכירה בחסר.",
+      "proposal": { "old": "אפילו קרן סל מוכרת על מדד", "new": "אפילו קרן סל נפוצה מאוד על מדד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "מוכר עד כדי כך שהפער כמעט נעלם" },
+      "problem": "'מוכר' עלול להיקרא 'מוֹכֵר' ('ארביטראז' בין מדד לחוזים שעליו מוכר'), והמשפט קשה להבנה בקריאה ראשונה.",
+      "proposal": { "old": "מוכר עד כדי כך שהפער כמעט נעלם", "new": "ידוע כל כך, עד שהפער כמעט נעלם" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "מסחר בזוגות מניות היה, לפי המסופר" },
+      "problem": "'הראשונה מסוג זה' בלי שנאמר איזה סוג. בספר: אסטרטגיית החזרה לממוצע האלגוריתמית הראשונה שהמציאו סוחרים מוסדיים.",
+      "evidence": { "url": "book-copy", "excerpt": "the first type of algorithmic mean reversion strategy institutional traders invented (שורות 4203-4204)" },
+      "proposal": { "old": "מסחר בזוגות מניות היה, לפי המסופר, האסטרטגיה האלגוריתמית הראשונה מסוג זה בקרב סוחרים מוסדיים, והומצא במורגן סטנלי.", "new": "מסחר בזוגות מניות היה האסטרטגיה האלגוריתמית הראשונה של חזרה לממוצע שהמציאו סוחרים מוסדיים, ולפי המסופר הוא נולד במורגן סטנלי." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "לקרוא את הבלוף ולבצע את הפקודה" },
+      "problem": "'לבצע את הפקודה' נשמע כאילו אותו אדם מבצע פקודה שלו. הכוונה שמישהו ימכור מול פקודת הקנייה וימלא אותה.",
+      "evidence": { "url": "book-copy", "excerpt": "somebody just might call our bluff and actually fill our large buy order (שורות 7533-7534)" },
+      "proposal": { "old": "לקרוא את הבלוף ולבצע את הפקודה", "new": "לקרוא את הבלוף ולמכור להם את מלוא הכמות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "ולפעמים אף ליצור את האשליה בעצמם" },
+      "problem": "'האשליה' מיודעת אף שלא הוזכרה אשליה לפני כן.",
+      "proposal": { "old": "ולפעמים אף ליצור את האשליה בעצמם", "new": "ולפעמים אף ליצור בעצמם אשליה של ביקוש" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "עד שאסטרטגיה מייצגת חזרה לשיא" },
+      "problem": "'אסטרטגיה מייצגת' נשמעת כפועל ('אסטרטגיה מייצגת חזרה').",
+      "proposal": { "old": "עד שאסטרטגיה מייצגת חזרה לשיא", "new": "עד שאסטרטגיית מומנטום טיפוסית חזרה לשיא" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "בודק אם הסטייה מחצי מובהקת" },
+      "problem": "'הסטייה מחצי' נשמעת כמו 'מחצית מ...' ואינה ברורה בהקראה.",
+      "proposal": { "old": "בודק אם הסטייה מחצי מובהקת", "new": "בודק אם הסטייה מהערך חצי מובהקת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "מודל ששרד בבדיקה תקופות לחץ אינו מצדיק, לדעתו, הורדת מינוף ערב משבר" },
+      "problem": "הניסוח 'מודל... אינו מצדיק הורדת מינוף' מגושם ודורש קריאה שנייה.",
+      "proposal": { "old": "מודל ששרד בבדיקה תקופות לחץ אינו מצדיק, לדעתו, הורדת מינוף ערב משבר", "new": "אם המודל שרד בבדיקה תקופות לחץ קודמות, אין לדעתו סיבה להוריד את המינוף ערב משבר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "אפשר אפילו לסכם את הדירוגים שלהן בכל גורם" },
+      "problem": "'לסכם' עלול להישמע כתקציר, ו'בכל גורם' לא ברור.",
+      "proposal": { "old": "אפשר אפילו לסכם את הדירוגים שלהן בכל גורם", "new": "אפשר אפילו פשוט לחבר את הדירוגים שלהן לפי כל אחד מהגורמים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "חלון החישוב נבחר כמעט אופטימלי" },
+      "problem": "שם תואר במקום תואר הפועל.",
+      "proposal": { "old": "חלון החישוב נבחר כמעט אופטימלי", "new": "חלון החישוב נבחר באופן כמעט אופטימלי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 7, "quote": "צ'אן מדגים במודל שקונה" },
+      "problem": "'מדגים' בלי מושא.",
+      "proposal": { "old": "צ'אן מדגים במודל שקונה", "new": "צ'אן מדגים זאת במודל שקונה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 11, "quote": "ושנתיים מתחת לשיא" },
+      "problem": "הצירוף קצר מדי. הכוונה לתקופה של שנתיים שבה ההון מתחת לשיא הקודם.",
+      "proposal": { "old": "ושנתיים מתחת לשיא", "new": "ותקופה של שנתיים מתחת לשיא" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 46, "quote": "באסטרטגיות של חזרה לממוצע היא נראית חסרת היגיון" },
+      "problem": "'היא' עלולה להתפרש כפקודת המכירה מהמשפט הקודם.",
+      "proposal": { "old": "באסטרטגיות של חזרה לממוצע היא נראית חסרת היגיון", "new": "באסטרטגיות של חזרה לממוצע עצירת הפסד נראית חסרת היגיון" },
+      "confidence": 0.7
+    }
+  ]
+}
