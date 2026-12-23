@@ -1,0 +1,16 @@
+{
+  "book": "candlestick-charting-explained",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checked": {
+    "note-01": "תוקן. \"בטבלה שמוריס קבע לגביה את הרף\" תואם לעותק (שורות 22926-22928, 22965-22966) ואינו דו-משמעי בהקראה.",
+    "note-02": "תוקן. \"אישור\" מוסבר בהופעתו הראשונה. ההסבר חוזר בקצרה בפסקה שאחריה, וזו הערת סגנון בלבד.",
+    "nothing_else_changed": "רשימת המשפטים שנוספו או שונו לעומת before.md הושוותה לרשימה מסבב 1: רק שני המשפטים האלה שונים. מספר המילים עלה בארבע, בדיוק התוספת של note-02, ומספר הפסקאות נשאר 38.",
+    "front_matter": "לא השתנה; גם פרק המקורות לא השתנה",
+    "lint": "0 ממצאים"
+  },
+  "summary": "שתי ההערות מסבב 1 תוקנו ולא נמצא שינוי נוסף. audio עולה ל-5. השאלות הפתוחות q1 (blurb) ו-q2 (מילון) מורידות את structure ואת language ל-4."
+}
