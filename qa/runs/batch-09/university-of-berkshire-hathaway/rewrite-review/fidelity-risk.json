@@ -1,0 +1,189 @@
+{
+  "book": "university-of-berkshire-hathaway",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "תזת הספר: האסיפות השנתיות של ברקשייר היו למחברים בית הספר הטוב ביותר להשקעות, וכדאי ללמוד מהן את דרך החשיבה ולא להעתיק את הפעולות. הסיכום מציג אותה נכון, אומר במפורש שהמקור הוא רשימות ולא תמליל, ומפריד ברוב המקרים בין באפט, מאנגר והמחברים. לא נמצא תוכן מומצא מהותי ולא ממצא סיכון. הבעיה החוזרת היא עוגני זמן: ביטויים כמו \"באותה אסיפה\" מצביעים לפעמים על שנה שגויה. מלבדם יש טענה אחת על הספר שהוא סותר, וכמה ייחוסים לא מדויקים.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 30, "quote": "באותה אסיפה אמר באפט שתשואה של ארבעה אחוזים בלבד בשנה" },
+      "problem": "הפסקה הקודמת נגמרת בשנת 2003, ולכן \"באותה אסיפה\" נשמע כמו 2003. הדברים נאמרו ב-1997. זו הערכה לעשור קדימה, ולכן השנה משנה את משמעותה.",
+      "evidence": { "url": "book-copy", "line": "869 (פרק 1997); הפסקה הקודמת: 1663-1667 (פרק 2003)", "excerpt": "it would not surprise him in the least if stocks averaged a 4% return over the next 10 years" },
+      "proposal": { "old": "באותה אסיפה אמר באפט שתשואה", "new": "בשנת אלף תשע מאות תשעים ושבע אמר באפט שתשואה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 60, "quote": "שנים רבות לפני המשבר, בלי לומר מתי יגיע." },
+      "problem": "הספר סותר את הטענה. ב-2003 נקב מאנגר בטווח של חמש שנים, וב-1993 דיבר באפט, לפי הרשימות של 1994, על העשור הקרוב. בפסקה שמעריכה את התחזיות זו טעות מהותית.",
+      "evidence": { "url": "book-copy", "line": "1651 (2003); גם 596 (1994)", "excerpt": "he would be amazed if he lives another five years and doesn’t see a significant blow up" },
+      "proposal": { "old": "שנים רבות לפני המשבר, בלי לומר מתי יגיע.", "new": "שנים רבות לפני המשבר, ולרוב בלי לומר מתי יגיע, אף שבשנת אלפיים ושלוש אמר מאנגר שיופתע אם יעברו חמש שנים בלי תקלה גדולה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "אי אפשר להרוויח אם מהמרים על כל מרוץ." },
+      "problem": "המשפט נשמע כהמשך דברי מאנגר, אבל לפי הרשימות באפט אמר אותו. הוא גם דיבר על הערכת כל סוס, ולא על הימור על כל מרוץ. דברי מאנגר הם רק ההימור שתומחר לא נכון.",
+      "evidence": { "url": "book-copy", "line": "547-548", "excerpt": "Buffett chimed in, saying that they would have no edge if they tried to evaluate every horse." },
+      "proposal": { "old": "אי אפשר להרוויח אם מהמרים על כל מרוץ. צריך לחכות למקרה הנדיר שבו התשלום גבוה ביחס לסיכוי. באפט הזהיר ממי שמסתמך רק על נתוני עבר.", "new": "הוא חיפש את המקרה הנדיר שבו התשלום גבוה ביחס לסיכוי. באפט הוסיף שלא היה להם יתרון אילו ניסו להעריך כל סוס, ולכן הם בוררים. הוא הזהיר גם ממי שמסתמך רק על נתוני עבר." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "הוא גם העריך שהמנצחים הגדולים יהיו דווקא הקונים." },
+      "problem": "הפסקה ממקמת את הדברים, ואת סיפור איי בי אם שאחריהם, באסיפה של ברקשייר. לפי הספר מאנגר אמר אותם באסיפה של וסקו. באותה שנה המחברים התחלקו: רן היה באומהה ופקו בפסדינה.",
+      "evidence": { "url": "book-copy", "line": "1208-1210; גם 1180", "excerpt": "At the Wesco Financial meeting, Munger claimed that the single biggest outcome of the Internet has been little understood: buyers are the winners." },
+      "proposal": { "old": "הוא גם העריך שהמנצחים הגדולים יהיו דווקא הקונים.", "new": "באסיפה נפרדת של וסקו, חברת בת של ברקשייר שהוא עמד בראשה, העריך מאנגר שהמנצחים הגדולים יהיו דווקא הקונים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 57, "quote": "שבצעירותו ראה בעצמו את הלקוח החשוב ביותר שלו." },
+      "problem": "הניסוח \"הלקוח החשוב ביותר\" אינו בעותק, אף שהוא מיוחס לרשימות של 2007. הספר אומר רק שמאנגר מכר לעצמו את השעה הטובה ביותר של היום. פרק המקורות מצהיר שאין בגוף הסיכום מידע מחוץ לספר.",
+      "evidence": { "url": "book-copy", "line": "2288-2289; חיפוש client בכל העותק לא העלה ניסוח כזה", "excerpt": "he would sell himself the best hour of the day to improving his own mind, and the world could buy the rest of his time" },
+      "proposal": { "old": "שבצעירותו ראה בעצמו את הלקוח החשוב ביותר שלו. לכן שמר ללימוד את השעה הטובה ביותר של היום.", "new": "שבצעירותו החליט למכור לעצמו את השעה הטובה ביותר של היום, וללמוד בה. את שאר הזמן יכלו אחרים לקנות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "התשובה שלהם הייתה עסקים מצוינים" },
+      "problem": "דחיית האפשרויות היא של באפט ומאנגר, אבל התשובה החיובית כתובה ברשימות בקולו של המחבר, בגוף ראשון רבים ובלי ציטוט. הסיכום מייחס אותה ישירות לשניים.",
+      "evidence": { "url": "book-copy", "line": "291-292", "excerpt": "The same thing that Buffett and Munger would do if there were no inflation. We’d buy great businesses with excellent management" },
+      "proposal": { "old": "התשובה שלהם הייתה עסקים מצוינים, שזקוקים למעט הון ויכולים להעלות מחירים.", "new": "את התשובה ניסח פֶּקוֹ ברוחם: עסקים מצוינים, שזקוקים למעט הון ויכולים להעלות מחירים." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "באותה שנה לא הבין באפט למה לתת לרעיון מספר שלושים ושבע" },
+      "problem": "הפסקה הקודמת נגמרת בשנת 2012, ולכן \"באותה שנה\" נשמע כמו 2012. הדברים נאמרו ב-1996.",
+      "evidence": { "url": "book-copy", "line": "811 (פרק 1996)", "excerpt": "To buy number one on your list equally with number 37 strikes us as madness." },
+      "proposal": { "old": "באותה שנה לא הבין באפט", "new": "בשנת אלף תשע מאות תשעים ושש לא הבין באפט" },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "גם על כוחם של מותגים דיבר באפט באותה אסיפה." },
+      "problem": "הפסקה הקודמת נגמרת בשנת 2007, ולכן \"באותה אסיפה\" מצביע על שנה שגויה. הדיון במותגים, במרלבורו ובג'ילט הוא מ-1993.",
+      "evidence": { "url": "book-copy", "line": "552-558 (פרק 1993)", "excerpt": "Philip Morris recently responded by dramatically cutting the price of Marlboro." },
+      "proposal": { "old": "גם על כוחם של מותגים דיבר באפט באותה אסיפה.", "new": "באסיפה של שנת אלף תשע מאות תשעים ושלוש דיבר באפט גם על כוחם של מותגים." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "הרבה ממחשבתו, סיפר אז באפט, הוקדש" },
+      "problem": "השנה האחרונה בפסקה הקודמת היא 2009, ולכן \"אז\" מצביע עליה. הדברים, וגם אלה שאחריהם על ההלוואות, הם מ-2004.",
+      "evidence": { "url": "book-copy", "line": "1774-1786 (פרק 2004)", "excerpt": "he spends a lot of time thinking about what could go wrong in big unexpected ways" },
+      "proposal": { "old": "הרבה ממחשבתו, סיפר אז באפט, הוקדש", "new": "הרבה ממחשבתו, סיפר באפט בשנת אלפיים וארבע, הוקדש" },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "כששאלו את השניים אם להתגונן מפניה" },
+      "problem": "השאלה מופיעה מיד אחרי שנת 1993 בלי שנה משלה, ונשמעת כחלק מאותה אסיפה. היא נשאלה ב-1988.",
+      "evidence": { "url": "book-copy", "line": "288-290 (פרק 1988)", "excerpt": "several people asked whether real estate, foreign currencies, leverage or hard assets should then be considered" },
+      "proposal": { "old": "כששאלו את השניים אם להתגונן מפניה", "new": "כבר בשנת אלף תשע מאות שמונים ושמונה, כששאלו את השניים אם להתגונן מפניה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 60, "quote": "וזו גם הסיבה שהמחברים ממליצים ללמוד את הנימוקים ולא את הפעולות." },
+      "problem": "המשפט קושר את המלצת המחברים להבחנה של מאנגר בין \"מה\" ל\"מתי\". הקשר הזה אינו בספר. הנימוק שלהם הוא הגודל והמעמד המיוחד של ברקשייר, שמופיע רק במשפט הבא.",
+      "evidence": { "url": "book-copy", "line": "154-155", "excerpt": "Unless you find yourself in the enviable position that Berkshire operates in, you would do well not to copy its moves." },
+      "proposal": { "old": "וזו גם הסיבה שהמחברים ממליצים ללמוד את הנימוקים ולא את הפעולות.", "new": "המחברים ממליצים ללמוד את הנימוקים ולא את הפעולות, בגלל מעמדה המיוחד של החברה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "לפי באפט, המנכ\"לים מעדיפים ליד השולחן" },
+      "problem": "הפסקה פותחת בשנת 2006, והדברים על הדירקטורים ועל קרן הפנסיה באים אחריה בלי שנה. שניהם מ-2004.",
+      "evidence": { "url": "book-copy", "line": "1709-1713, 1722-1723 (פרק 2004)", "excerpt": "They don’t look for Dobermans. They look for Chihuahuas that have been sedated." },
+      "proposal": { "old": "לפי באפט, המנכ\"לים מעדיפים ליד השולחן", "new": "לפי דברי באפט משנת אלפיים וארבע, המנכ\"לים מעדיפים ליד השולחן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "לסטודנטים, סיפר, היה נותן במבחן להעריך חברת אינטרנט" },
+      "problem": "הסיפור מופיע כהמשך של אסיפת 1999. בספר הוא מ-1998, מתוך מאמר של המחברים על עסקת ג'נרל רי.",
+      "evidence": { "url": "book-copy", "line": "1045 (פרק 1998)", "excerpt": "Our favorite comment from this year’s Berkshire annual meeting: When asked how he would teach business students" },
+      "proposal": { "old": "לסטודנטים, סיפר, היה נותן במבחן להעריך חברת אינטרנט, ומכשיל את מי שהיה מגיע למספר.", "new": "שנה קודם לכן סיפר שבמבחן לסטודנטים היה מבקש להעריך חברת אינטרנט, ומכשיל את מי שהיה מגיע למספר." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "מאנגר הוסיף הגנה משלו, והיא להסתפק במעט." },
+      "problem": "דברי מאנגר ותשובת באפט באים אחרי הדוגמה מ-2011 ונשמעים כחלק ממנה. שניהם מ-2004.",
+      "evidence": { "url": "book-copy", "line": "1705-1706 (פרק 2004)", "excerpt": "Munger suggested avoiding having “a lot of silly needs in life.”" },
+      "proposal": { "old": "מאנגר הוסיף הגנה משלו, והיא להסתפק במעט.", "new": "מאנגר הציע כבר בשנת אלפיים וארבע הגנה משלו, והיא להסתפק במעט." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "מאנגר רמז לו שזו חריגה, ושהוא פשוט נהנה ממנה." },
+      "problem": "ההערה מוצגת כחלק מאסיפת 2012, אבל היא מ-2013.",
+      "evidence": { "url": "book-copy", "line": "3550 (פרק 2013)", "excerpt": "I think I hear you saying that this is an exception, and you like doing it." },
+      "proposal": { "old": "מאנגר רמז לו שזו חריגה, ושהוא פשוט נהנה ממנה.", "new": "שנה אחר כך רמז לו מאנגר שזו חריגה, ושהוא פשוט נהנה ממנה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "מאנגר ייחס חלק מההצלחה לכך" },
+      "problem": "הסיכום מחליש את דברי מאנגר. לפי הרשימות זה היה המפתח להצלחה, ולא חלק ממנה.",
+      "evidence": { "url": "book-copy", "line": "257", "excerpt": "the key to his and Buffett’s success has been that “we’ve had a very low opinion of our abilities.”" },
+      "proposal": { "old": "מאנגר ייחס חלק מההצלחה לכך", "new": "מאנגר ראה את המפתח להצלחה בכך" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 7, "quote": "וענה שחשוב ללמוד מבאפט ולא לחקות אותו." },
+      "problem": "כמעט תרגום מילולי של משפט של פקו, בלי סימון. מכסת שמונת הציטוטים כבר מלאה, ולכן עדיף ניסוח עצמאי. הרעיון עצמו חוזר בסוף הפסקה.",
+      "evidence": { "url": "book-copy", "line": "225", "excerpt": "It is critical to learn from Buffett—not to mimic him." },
+      "proposal": { "old": "וענה שחשוב ללמוד מבאפט ולא לחקות אותו.", "new": "והזהיר מפני חיקוי." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 16, "quote": "סיז הייתה השיעור הראשון שלהם בזה." },
+      "problem": "הספר לא אומר שזה היה השיעור הראשון. באותו קטע הוא מזכיר גם לקחים כואבים מחנויות כלבו וממפעלים.",
+      "evidence": { "url": "book-copy", "line": "932-934", "excerpt": "came from painful lessons learned after owning third-level department stores and manufacturers of pumps and windmills" },
+      "proposal": { "old": "סיז הייתה השיעור הראשון שלהם בזה.", "new": "סיז הייתה שיעור חשוב בדרך לרעיון הזה." },
+      "confidence": 0.65
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "slug": "university-of-berkshire-hathaway",
+  "copy_edition": "מהדורת 2017 (ספר אלקטרוני), לפי qa/copies.json. בעותק עצמו: פתח הדבר מאפריל 2016, והרשימות מכסות את האספות של 1986 עד 2015.",
+  "later_editions": [
+    {
+      "edition": "Paperback",
+      "year": 2017,
+      "publisher": "Daniel Pecaut",
+      "isbn": "",
+      "source_url": "https://openlibrary.org/books/OL30099121M"
+    },
+    {
+      "edition": "Audiobook, MP3 CD",
+      "year": 2018,
+      "publisher": "Brilliance Audio",
+      "isbn": "",
+      "source_url": "https://openlibrary.org/books/OL30099121M"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "בקטלוג Open Library רשומות שלוש הוצאות: כריכה קשה ממרץ 2017, כריכה רכה מאוגוסט 2017 ותקליטור שמע מדצמבר 2018. אין רישום של מהדורה מעודכנת.",
+      "source_url": "https://openlibrary.org/books/OL30099121M",
+      "evidence": "רשימת המהדורות בדף: Pecaut and Company, Mar 22 2017, 378 pages; Daniel Pecaut, Aug 3 2017; Brilliance Audio, Dec 18 2018."
+    },
+    {
+      "fact_he": "גם דף הספר אצל Barnes & Noble אינו מזכיר מהדורה מעודכנת.",
+      "source_url": "https://www.barnesandnoble.com/w/university-of-berkshire-hathaway-daniel-pecaut/1126076193",
+      "evidence": "בדף: כריכה קשה, כריכה רכה וספר שמע; אין ציון של מהדורה חדשה או של חומר נוסף."
+    },
+    {
+      "fact_he": "וורן באפט פרש מתפקיד המנכ\"ל של ברקשייר ונשאר יושב ראש, וגרג אייבל החליף אותו. צ'ארלי מאנגר מת ב-2023 בגיל 99.",
+      "source_url": "https://www.opb.org/article/2026/01/02/warren-buffett-officially-retires-as-berkshire-hathaways-ceo/",
+      "evidence": "כתבה מ-2.1.2026: באפט 'stepped down on Wednesday' ונשאר chairman; Greg Abel מנהל את החברה; מאנגר מת ב-2023 בגיל 99."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "אין עדות למהדורה מאוחרת עם תוכן חדש, ולכן none. זהו היעדר עדות ולא הוכחה: לא נמצא תוכן עניינים של ההוצאות המאוחרות. חשוב לעורך, אף שזה לא בא ממהדורה מאוחרת: הספר עוסק בבאפט ובמאנגר ובשאלת הירושה, והעותק נעצר ב-2015. אין להציג את באפט כמנכ\"ל מכהן, ולא את מאנגר כמי שחי ומשתתף באספות. אפשרות למשפט אחד בסיכום, אם העורך רוצה: 'מאז שיצא הספר השתנתה התמונה. מאנגר מת בשנת אלפיים עשרים ושלוש, ובסוף אלפיים עשרים וחמש פרש באפט מתפקיד המנכ\"ל ונשאר יושב ראש. גרג אייבל מנהל היום את החברה.' מקור: https://www.opb.org/article/2026/01/02/warren-buffett-officially-retires-as-berkshire-hathaways-ceo/ . המחברים: לא מצאתי דיווח על מותם של דניאל פקו או של קורי רן. נעשו שני חיפושים, ולא נפתח דף שמאשר פעילות עדכנית שלהם, ולכן אין לקבוע שהם פעילים כיום. נוצלו 8 פניות לרשת."
+}

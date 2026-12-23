@@ -1,0 +1,244 @@
+{
+  "book": "university-of-berkshire-hathaway",
+  "reviewer": "audio",
+  "scores": {
+    "audio": 3
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "אין ממצאי lint. נוספו 14 ממצאים (4 major, 10 minor), כולם מקריאה בלי ניקוד או מבנה באוזן. הבולטים: 'למטה', 'קצרה ביותר מהסכום', 'ומחצה' ו'כשקל'. אין כשל בכללים 1, 2, 4 או 8, ולכן השער עובר, אבל כדאי לתקן את ארבעת ה-major לפני ההקלטה. ההגייה של Pecaut (כבר בשאלה q2) לא נבדקה.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 41,
+        "quote": "לא הגישו תקציבים למטה"
+      },
+      "problem": "כלל 11: 'למטה' בלי ניקוד נקרא בקלות 'לְמַטָּה' (כלפי מטה) ולא 'לַמַּטֶּה', והמשפט מקבל משמעות אחרת. בספר כתוב רק שהמנהלים לא מגישים תקציבים, ולכן אפשר להשמיט את המילה.",
+      "evidence": {
+        "url": "book-copy",
+        "line": 1903,
+        "excerpt": "At Berkshire, managers do not submit budgets."
+      },
+      "proposal": {
+        "old": "לא הגישו תקציבים למטה",
+        "new": "לא הגישו תקציבים"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "audio-02",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 46,
+        "quote": "אג\"ח ממשלתית קצרה ביותר מהסכום"
+      },
+      "problem": "כלל 11: 'קצרה ביותר' נשמע כ'הקצרה ביותר', והמאזין לא שומע שהאג\"ח נמכרה במחיר גבוה מערך הפדיון. זה לב הסיפור.",
+      "evidence": {
+        "url": "book-copy",
+        "line": 2528,
+        "excerpt": "sold a $5 million Treasury bill due in April of 2009 for more than its maturity value"
+      },
+      "proposal": {
+        "old": "ברקשייר מכרה אז אג\"ח ממשלתית קצרה ביותר מהסכום שישולם עליה בסופה",
+        "new": "ברקשייר מכרה אז אג\"ח ממשלתית לזמן קצר במחיר גבוה מהסכום שישולם עליה בסופה"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "audio-03",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 51,
+        "quote": "זינקה מניה של חברת רכבות"
+      },
+      "problem": "כלל 11: 'ביום אחד, ומחצה' נשמע 'יום אחד ומחצה', כלומר יום וחצי. כדאי גם לומר 'דולר', כדי ש'לאלף' לא יישמע כיחס.",
+      "evidence": {
+        "url": "book-copy",
+        "line": 3333,
+        "excerpt": "The stock went from 170 to 1,000 in one day, squeezing the shorts."
+      },
+      "proposal": {
+        "old": "ממאה ושבעים לאלף ביום אחד, ומחצה את מי שהימר על ירידה",
+        "new": "ממאה ושבעים דולר לאלף דולר ביום אחד, ופגעה קשות במי שהימר על ירידה"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "audio-04",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 31,
+        "quote": "כשקל למצוא את המחיר הזול"
+      },
+      "problem": "כלל 11: 'כשקל' עלול להיקרא 'כְּשֶׁקֶל' (כמו שקל), ובמיוחד במנוע TTS, והמשפט מתפרק.",
+      "proposal": {
+        "old": "כשקל למצוא את המחיר הזול",
+        "new": "כאשר קל למצוא את המחיר הזול"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "audio-05",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 14,
+        "quote": "אילו משקיעים היו צריכים רק ללמוד את העבר"
+      },
+      "problem": "כלל 11: 'אילו משקיעים' נקרא בקלות 'אֵילוּ משקיעים' (which). ניקוד למילה אחת.",
+      "proposal": {
+        "old": "אילו משקיעים היו צריכים",
+        "new": "אִלּוּ משקיעים היו צריכים"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "audio-06",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 9,
+        "quote": "כושר ההשתכרות של האדם עצמו"
+      },
+      "problem": "כלל 11: 'השתכרות' נכתבת כמו 'הִשְׁתַּכְּרוּת' (שתיית אלכוהול). ניסוח אחר מסיר את הספק.",
+      "proposal": {
+        "old": "כושר ההשתכרות של האדם עצמו",
+        "new": "היכולת של האדם עצמו להרוויח"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "audio-07",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 12,
+        "quote": "אל בעליה של רכבת נוסעים"
+      },
+      "problem": "כלל 11: 'בעליה' עלול להיקרא 'בַּעֲלִיָּה'.",
+      "proposal": {
+        "old": "אל בעליה של רכבת נוסעים",
+        "new": "אל הבעלים של רכבת נוסעים"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "audio-08",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 29,
+        "quote": "ושמס כלשהו מוצדק"
+      },
+      "problem": "כלל 11: 'ושמס' הוא צירוף נדיר, ו-TTS עלול לקרוא 'שַׁמָּס' או לבלוע את ה-ש.",
+      "proposal": {
+        "old": "ושמס כלשהו מוצדק",
+        "new": "ושיש הצדקה למס כלשהו"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "audio-09",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 13,
+        "quote": "אם הכלכלה כולה תגדל יפה, תהה"
+      },
+      "problem": "כלל 11: 'תהה' אחרי 'תגדל' עלול להיקרא 'תְּהֵה' (תהיה). כך גם בהמשך, ב'למי עוד, תהה'.",
+      "proposals": [
+        {
+          "old": "תגדל יפה, תהה, אולי",
+          "new": "תגדל יפה, שאל, אולי"
+        },
+        {
+          "old": "למי עוד, תהה, חשוב",
+          "new": "למי עוד, שאל, חשוב"
+        }
+      ],
+      "confidence": 0.65
+    },
+    {
+      "id": "audio-10",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 24,
+        "quote": "לא מגלים מי שחה עירום"
+      },
+      "problem": "כלל 11: 'שחה' בלי ניקוד עלול להיקרא 'שָׁחָה' (התכופף). ניקוד למילה אחת.",
+      "proposal": {
+        "old": "מי שחה עירום",
+        "new": "מי שָׂחָה עירום"
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "audio-11",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 28,
+        "quote": "קרן הגידור לונג טרם קפיטל מנג'מנט"
+      },
+      "problem": "כלל 10: 'טרם' נקרא 'טֶרֶם' (עוד לא). חלק מהספרים בספרייה כבר כותבים 'טֶרְם'; רשומת המילון היא טיוטה בלי ניקוד.",
+      "proposal": {
+        "old": "לונג טרם קפיטל",
+        "new": "לונג טֶרְם קפיטל"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "audio-12",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 53,
+        "quote": "שבו המטה כמעט אינו מתערב"
+      },
+      "problem": "כלל 11: 'המטה' עלול להיקרא 'הַמִּטָּה'.",
+      "proposal": {
+        "old": "שבו המטה כמעט אינו מתערב",
+        "new": "שבו ההנהלה הראשית כמעט אינה מתערבת"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "audio-13",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 44,
+        "quote": "אולם תיאטרון שעולה באש"
+      },
+      "problem": "כלל 11: 'אולם' בתחילת משפט נשמע כמו 'אבל', ו-TTS עלול להוסיף אחריו הפסקה.",
+      "proposal": {
+        "old": "אולם תיאטרון שעולה באש מתרוקן מהר",
+        "new": "תיאטרון שעולה באש מתרוקן מהר"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "audio-14",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 47,
+        "quote": "על חשבון התפקיד המועיל שלה"
+      },
+      "problem": "מבנה באוזן: 'שלה' חוזר אל 'וול סטריט' שנזכרה משפט קודם, אחרי 'אותו' שחוזר אל הקזינו. המאזין לא ידע של מי התפקיד.",
+      "proposal": {
+        "old": "על חשבון התפקיד המועיל שלה",
+        "new": "על חשבון התפקיד המועיל של וול סטריט"
+      },
+      "confidence": 0.7
+    }
+  ]
+}
