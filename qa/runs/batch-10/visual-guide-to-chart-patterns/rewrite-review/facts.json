@@ -1,0 +1,79 @@
+{
+  "book": "visual-guide-to-chart-patterns",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו מול העותק כ-270 טענות (ספירה ידנית משוערת) ב-35 הפסקאות: כל המספרים, התאריכים, השמות, כיווני התנועה, תוצאות המסחר וששת הציטוטים. לא נמצאו מספר, שם, תאריך או כיוון שגויים. 4 טענות אינן מדויקות מול לשון הספר (facts-01, 04, 05, 07). ב-3 מקומות העובדות נכונות אבל חסר ייחוס, תקופה או נתון משלים (facts-02, 03, 06). אין טענה שלא ניתנת לאימות, ולא נשארו טענות שלא נבדקו. שנת הספר: ראו שאלה q2 ב-decisions.json. הגוף נכון, כי הוא מציין במפורש שזו שנת זכויות היוצרים; לא נפתח ממצא.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "את המטרה הוא מתאר כבנייה" },
+      "problem": "בספר זו אחת ממטרותיו, לא המטרה היחידה. באותה הקדמה הוא מציג את הספר גם כמדריך לזיהוי תבניות ולהבנת הסיבות להן.",
+      "evidence": { "url": "book-copy", "location": "Introduction, lines 289, 298-300", "excerpt": "One goal of this book is to provide the knowledge so that you can create your own trading voice." },
+      "proposal": { "old": "את המטרה הוא מתאר כבנייה", "new": "אחת המטרות, כפי שהוא מתאר אותה, היא בנייה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "הוא אסף אלפי תבניות, ובדק מה עשה המחיר אחרי כל אחת מהן." },
+      "problem": "הטקסט המוקרא נותן תקופה רק לכמה בדיקות (פסקאות 19, 28 ו-33). הערה כללית על התקופה נמצאת רק בפרק המקורות, שאינו מוקרא. המאזין לא שומע שהנתונים האחרים, למשל על מלבנים, שיאים כפולים וראש וכתפיים הפוך, מגיעים עד 2011.",
+      "evidence": { "url": "book-copy", "location": "lines 3772-3774; also 17125-17126, 16295", "excerpt": "1,228 rectangles in a study I did using daily price data from 1991 to 2011" },
+      "proposal": { "old": "הוא אסף אלפי תבניות, ובדק מה עשה המחיר אחרי כל אחת מהן.", "new": "הוא אסף אלפי תבניות, ובדק מה עשה המחיר אחרי כל אחת מהן. רבות מהבדיקות שבספר מסתיימות בשנת אלפיים ואחת עשרה, והמספרים כאן הם המספרים שלו." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "הממוצע, על אלפי תבניות, נראה כך" },
+      "problem": "המספרים נכונים, אבל בכל הפסקה אין ייחוס לבולקובסקי או לספר, והם כתובים בהווה, כאילו הם כלל שתקף היום. אלה ממוצעים שהספר מציג.",
+      "evidence": { "url": "book-copy", "location": "lines 3484-3485", "excerpt": "Exhibit 6.3 shows averages of thousands of chart patterns, so each individual case may vary." },
+      "proposal": { "old": "הממוצע, על אלפי תבניות, נראה כך", "new": "הממוצע שבולקובסקי מציג, על אלפי תבניות, נראה כך" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "תחתית מסוג אדם היא דקירה דקה, שנמשכת לעיתים יום או יומיים." },
+      "problem": "הספר כותב often, כלומר לעיתים קרובות. \"לעיתים\" מחליש את סימן הזיהוי.",
+      "evidence": { "url": "book-copy", "location": "lines 7875-7876", "excerpt": "Adam bottoms are thin, narrow price spikes, often composed of a single day or two." },
+      "proposal": { "old": "שנמשכת לעיתים יום או יומיים", "new": "שנמשכת לעיתים קרובות יום או יומיים בלבד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "אם בתבנית ההפוכה הקו עולה בתלילות" },
+      "problem": "הכלל בספר חל על כל קו צוואר עולה, לא רק על קו תלול. התלילות היא ההסבר לכלל, לא התנאי שלו. בפסגה הסיכום מציג נכון את הכלל המקביל, לכל קו יורד.",
+      "evidence": { "url": "book-copy", "location": "lines 11097-11101; reason in 11032-11034", "excerpt": "If the neckline slopes upward from a head-and-shoulders bottom, use a close above the right armpit as confirmation" },
+      "proposal": { "old": "אם בתבנית ההפוכה הקו עולה בתלילות, המחיר עלול לרדוף אחריו ולא להגיע אליו לעולם. במקרה כזה הוא מסתפק בסגירה מעל השיא שבין הראש לכתף הימנית.", "new": "אם בתבנית ההפוכה הקו עולה, הוא מסתפק בסגירה מעל השיא שבין הראש לכתף הימנית. הסיבה היא שלקו תלול המחיר עלול לא להגיע לעולם." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "בשיאים כפולים, מי שמסתפק בחצי מהגובה מגיע לשבעים ושלושה אחוזים." },
+      "problem": "השאלה כללית (\"כמה פעמים היעד הזה באמת הושג\") והתשובה \"מצננת\", אבל כל שלושת הנתונים הם של שבירה כלפי מטה. בפריצה כלפי מעלה הספר נותן נתון גבוה בהרבה: 72 אחוזים במשולשים עולים. במשולשים סימטריים חודשיים הנתון הוא 81 אחוזים (שורות 16538-16540). בלי זה התמונה חד-צדדית.",
+      "evidence": { "url": "book-copy", "location": "lines 18177-18179", "excerpt": "The measure rule for ascending triangles works 72 percent of the time for upward breakouts." },
+      "proposal": { "old": "בשיאים כפולים, מי שמסתפק בחצי מהגובה מגיע לשבעים ושלושה אחוזים.", "new": "בשיאים כפולים, מי שמסתפק בחצי מהגובה מגיע לשבעים ושלושה אחוזים. אלה נתונים על שבירה כלפי מטה. במשולשים עולים שפרצו כלפי מעלה היעד המלא הושג בשבעים ושניים אחוזים מהמקרים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "סוחרים רבים מחכים שהמחיר יעבור" },
+      "problem": "הספר מייחס את ההרגל ל\"כמה סוחרים\" (some traders). המילה many מופיעה שם רק לגבי קוראים שהממצא עשוי להפתיע אותם. גם המשפט הקודם בסיכום, \"הרגל נפוץ\", חזק מעט מהמקור.",
+      "evidence": { "url": "book-copy", "location": "lines 20383-20385", "excerpt": "Some traders just assume that waiting for price to rise above the 200-day SMA will help performance." },
+      "proposal": { "old": "סוחרים רבים מחכים שהמחיר יעבור", "new": "יש סוחרים שמחכים שהמחיר יעבור" },
+      "confidence": 0.75
+    }
+  ]
+}

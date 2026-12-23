@@ -1,0 +1,32 @@
+{
+  "slug": "visual-guide-to-chart-patterns",
+  "copy_edition": "מהדורה ראשונה, Bloomberg Press / Wiley, יצאה בנובמבר 2012 (זכויות יוצרים 2013)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "הספר יצא בנובמבר 2012. לא נמצאה מהדורה מאוחרת יותר.",
+      "source_url": "https://www.oreilly.com/library/view/-/9781118421505/",
+      "evidence": "November 2012, Bloomberg Press, ISBN 9781118421505, בלי ציון מהדורה."
+    },
+    {
+      "fact_he": "באתר המחבר הספר מופיע בלי ציון מהדורה, ואילו האנציקלופדיה מופיעה כמהדורה שלישית.",
+      "source_url": "https://thepatternsite.com/favorbooks.html",
+      "evidence": "תיאור ה-Visual Guide, עם ארבעה סרטונים וחידונים; ליד האנציקלופדיה: 'third Edition'."
+    },
+    {
+      "fact_he": "האנציקלופדיה, שהספר הזה מפנה אליה במהדורתה השנייה, עודכנה במהדורה שלישית ב-2021.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/encyclopedia-of-chart-patterns-978-1-119-73968-5",
+      "evidence": "3. Edition, June 2021; 'revised statistics on 75 chart patterns including 23 new ones'"
+    },
+    {
+      "fact_he": "בולקובסקי פעיל: כותב את הבלוג באתר שלו גם ב-2026.",
+      "source_url": "https://www.thepatternsite.com/Blog.html",
+      "evidence": "רשומה מ-7.5.2026 חתומה Thomas Bulkowski."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "אין מהדורה חדשה של הספר הזה. האנציקלופדיה היא ספר אחר, ולכן אין כאן תוספת. לעורך: הנתונים בספר מבוססים על מחקרים עד 2011 (למשל מלבנים מ-1991 עד 2011), ואחוזים שמצוטטים מהם צריכים להופיע כנתוני הספר ולא כנתונים של היום. באתר המחבר יש נתונים חדשים יותר לחלק מהתבניות. דף הביוגרפיה בעותק מדבר על 30 שנות ניסיון ועל האנציקלופדיה במהדורה השנייה; באתר היום כתוב יותר מ-40 שנה. אם מזכירים את הניסיון, יש לכתוב 'בעת כתיבת הספר'. הדף של הספר ב-Wiley Online Library לא נפתח."
+}
