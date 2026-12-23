@@ -1,0 +1,289 @@
+{
+  "book": "technical-analysis-explained",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של פרינג: מחירים נעים במגמות שמשקפות פסיכולוגיה, ואפשר לזהות מפנה מוקדם יחסית רק מהצטברות ראיות שהמחיר עצמו מאשר. הסיכום מציג אותה נאמנה, עם רוב הסייגים, ובייחוס ברור. ממצא major אחד: הסיכום מייחס לפרינג אכזבה מכלל האינדיקטורים של מחזור המסחר, והספר משבח כמה מהם. ציטוטים מסומנים: 8 (פסקאות 3, 15, 16, 24, 36, 45, 49, 53), בדיוק במכסה. הארוך שבהם הוא 22 מילים באנגלית, וכולם תואמים לעותק. לכן אי אפשר לסמן ציטוט נוסף, ו-18 המקומות הקרובים מדי ללשון הספר (ממצאים 10 עד 27) דורשים ניסוח מחדש. סיכון: אין המלצה למאזין, אין הבטחת תשואה ואין טענה פוגענית על אדם חי. ההסתייגות מופיעה בפתיחה ובסיום. נבדקו מול העותק הקטעים שבמפת הכתיבה, ולא כל הספר ברצף.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 38, "quote": "בסקירת האינדיקטורים של מחזור המסחר הוא אינו מסתיר אכזבה." },
+      "problem": "ייחוס עמדה כוללת שאינה של פרינג. האכזבה בספר נוגעת לקו הנפח המאוזן בלבד. באותו פרק הוא כותב שמדד הביקוש מועיל מאוד בעיניו, ומשבח את היתרון של מדד צ'ייקין.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 15546-15547: I find this to be a very useful indicator. ראו גם 15628-15632; ההסתייגות מ-OBV בלבד: 15905-15907" },
+      "proposal": { "old": "בסקירת האינדיקטורים של מחזור המסחר הוא אינו מסתיר אכזבה.", "new": "כמה מהאינדיקטורים של מחזור המסחר מועילים מאוד בעיניו, אבל לא כולם." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "עמלות ומסים היו מקטינים את הרווח" },
+      "problem": "הסייג מובא בלי המסקנה של המחבר. פרינג כותב מיד אחריו שגם עם מרווח טעות רחב התורה הייתה עדיפה בהרבה על קנייה והחזקה בתקופה הזאת. בלי זה המאזין עלול לחשוב שהמחבר עצמו מפקפק בתוצאה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1661-1664: would still have been far superior to the results of a buy-and-hold strategy" },
+      "proposal": { "old": "עמלות ומסים היו מקטינים את הרווח, והאותות הם פרשנות אישית שלו, חלקם בחוכמה שבדיעבד.", "new": "עמלות ומסים היו מקטינים את הרווח, אם כי להערכתו התורה הייתה מנצחת גם אז. האותות עצמם הם פרשנות אישית שלו, חלקם בחוכמה שבדיעבד." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "באלף תשע מאות תשעים ושבע נפרדו המדדים" },
+      "problem": "לא ברור אילו מדדים. המשפט בא אחרי ממוצע השירותים הציבוריים, והמאזין יבין שמדובר בו. בספר הסטייה של 1997 היא בין ממוצע דאו למדד וילשייר 5000.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 12216-12220: The Wilshire 5000 is compared to the DJIA... We saw one develop in 1997" },
+      "proposal": { "old": "באלף תשע מאות תשעים ושבע נפרדו המדדים, ולא בא אחר כך שינוי מגמה.", "new": "באלף תשע מאות תשעים ושבע נפרד ממוצע דאו ממדד וילשייר, הרחב ממנו בהרבה, ולא בא אחר כך שינוי מגמה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "בסוף שנות השבעים, הוא מוסיף, נתנה השיטה אותות שווא רבים." },
+      "problem": "הובא רק חצי מההערכה. פרינג כותב שהשיטה עבדה סביר מאז 1967, ומסייג לגבי סוף שנות השבעים. אותות השווא היו במדד S&P, ולא בממוצע דאו שעליו נערכה הבדיקה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 12271-12273: This approach has worked reasonably well since 1967... crossovers of the S&P Composite resulted in many whipsaws" },
+      "proposal": { "old": "בסוף שנות השבעים, הוא מוסיף, נתנה השיטה אותות שווא רבים.", "new": "לדברי פרינג השיטה עבדה באופן סביר גם אחר כך, אבל בסוף שנות השבעים היא נתנה אותות שווא רבים במדד אס אנד פי חמש מאות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "הטבלה שלו כוללת מפולות כבדות" },
+      "problem": "שני ערבובים. המילה שלו נשמעת כמתייחסת לגולד, אבל את הטבלה מביא פרינג, והיא מגיעה עד 2001. בנוסף, דימוי ההנשמה מוצג כהמשך לכלל על העלאות ריבית, ובספר הוא עוסק בירידת ריבית ובשאלה מתי המניות מגיבות לה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 17530-17532 ו-17545 (הטבלה); 20623-20624: just as falling rates are good for equity prices" },
+      "proposal": { "old": "הטבלה שלו כוללת מפולות כבדות, וגם כמה מקרים שבהם הנזק היה אפסי. לכן הוא מחכה שהשוק יגיב, ומשווה אותו לטובע שמקבל הנשמה.", "new": "הטבלה שמביא פרינג כוללת מפולות כבדות, וגם כמה מקרים שבהם הנזק היה אפסי. גם כשהריבית יורדת הוא מחכה שהשוק יגיב, ומשווה אותו לטובע שמקבל הנשמה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "היחס בין אופציות מכר לאופציות רכש נתן אות שווא בסוף שנת אלפיים." },
+      "problem": "הכלי מופיע ברשימת הכלים שהתקלקלו, אבל פרינג אינו אומר זאת עליו. הוא כותב שהרישום שלו היה טוב בין 1993 ל-2000, ומציין אות שווא אחד.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 18545-18547: This approach had a good track record for the 1993-2000 period, but at the end of 2000 a false signal" },
+      "proposal": { "old": "היחס בין אופציות מכר לאופציות רכש נתן אות שווא בסוף שנת אלפיים.", "new": "היחס בין אופציות מכר לאופציות רכש דווקא עבד היטב משנת אלף תשע מאות תשעים ושלוש, ובסוף שנת אלפיים נתן גם הוא אות שווא." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "ולבסוף הרעיון נעשה עיקר אמונה שאיש אינו בודק" },
+      "problem": "מי אמר מה: הרעיון שהדעה הרווחת מתקשה לעיקר אמונה בזמן שהנחות היסוד שלה נחלשות הוא של ג'ון שולץ, במאמר בבארונ'ס, ופרינג מצטט אותו בשמו. בסיכום הוא מיוחס לפרינג או לניל. המשפט גם הולך אחרי לשון הספר שלב אחרי שלב.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 18722-18728: the majority opinion tends to solidfy into a dogma while its basic premises begin to lose their original validity" },
+      "proposal": { "old": "המחיר עולה, מצטרפים נוספים, ולבסוף הרעיון נעשה עיקר אמונה שאיש אינו בודק, גם כשהנחות היסוד שלו כבר נחלשות.", "new": "העלייה עצמה משכנעת מצטרפים חדשים. פרינג מאמץ כאן הגדרה של ג'ון שולץ: הסכנה מתחילה כשאיש כבר אינו מטיל ספק בדעה הרווחת, בזמן שהבסיס שלה מתערער." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "מהאחרונים בונה פרינג מודל של עונות." },
+      "problem": "פרינג מציין שהגישה הובאה לידיעתו על ידי איאן נוטלי. הניסוח בונה מודל מציג אותה כהמצאה שלו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 16728: This approach was first brought to my attention by Ian S. Notley" },
+      "proposal": { "old": "מהאחרונים בונה פרינג מודל של עונות.", "new": "מהאחרונים בונה פרינג מודל של עונות, לפי גישה שהכיר מהאנליסט איאן נוטלי." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "ביום תקין יש הרבה פעילות בעליות ומעט בירידות" },
+      "problem": "העיקרון בספר עוסק במגמה של מחזור המסחר ביחס לעבר הקרוב, ולא ביום בודד. פרינג מדגיש שהפעילות אינה גדלה בכל יום.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 14749-14751 ו-14771-14772: When we talk about volume rising or falling, then we are usually referring to its trend" },
+      "proposal": { "old": "ביום תקין יש הרבה פעילות בעליות ומעט בירידות", "new": "במצב תקין הפעילות גוברת בעליות ונחלשת בירידות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 6, "quote": "שנמשכת לרוב הרבה יותר מעשר שנים, ולעיתים קרובות עד עשרים וחמש." },
+      "problem": "כמעט מילולי ולא מסומן.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 945-946: usually lasting well over 10 years, and often as long as 25 years" },
+      "proposal": { "old": "שנמשכת לרוב הרבה יותר מעשר שנים, ולעיתים קרובות עד עשרים וחמש.", "new": "ומשך החיים שלה נמדד בעשורים: בדרך כלל הרבה יותר מעשור אחד, ולא פעם רבע מאה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "לכן הוא משתמש במודל כמסגרת לחשיבה, ולא ככלל קשיח." },
+      "problem": "כמעט מילולי ולא מסומן, כולל הניגוד בין מסגרת לכלל קשיח.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1530-1531: best used as a conceptual framework rather than an ironclad discipline" },
+      "proposal": { "old": "לכן הוא משתמש במודל כמסגרת לחשיבה, ולא ככלל קשיח.", "new": "לכן המודל עוזר לו להתמצא בתמונה הגדולה, והוא אינו מצפה שכל מחזור יציית לו." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "שהרשימו אותו יותר ככל שחקר אותן." },
+      "problem": "כמעט מילולי ולא מסומן.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4405-4406: the more I study these patterns, the more impressed I become" },
+      "proposal": { "old": "שהרשימו אותו יותר ככל שחקר אותן.", "new": "אחרי שהמחקר שלו שכנע אותו בערכן." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "לכן קו שנוגע בנקודה אחת בלבד אינו קו מגמה." },
+      "problem": "כמעט מילולי ולא מסומן.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 5207-5208, 5238: if it only touches one point, it is not a true trendline" },
+      "proposal": { "old": "לכן קו שנוגע בנקודה אחת בלבד אינו קו מגמה.", "new": "לכן פרינג דורש לפחות שתי נקודות מגע." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 19, "quote": "מאשר את המפנה באיחור מייסר" },
+      "problem": "צירוף ייחודי של המחבר, מתורגם ולא מסומן.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6087-6088: give an agonizingly slow confirmation of a change in trend" },
+      "proposal": { "old": "וממוצע ארוך מדי מאשר את המפנה באיחור מייסר.", "new": "וממוצע ארוך מדי מתעורר זמן רב אחרי המפנה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "מי שעוקב אחרי יותר מזה מתבלבל בדרך כלל." },
+      "problem": "כמעט מילולי ולא מסומן.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 7909: Following too many indicators usually leads to confusion" },
+      "proposal": { "old": "מי שעוקב אחרי יותר מזה מתבלבל בדרך כלל.", "new": "עומס של כלים רק מערפל לדעתו את התמונה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "רוב הזמן המדד אמין, כותב פרינג, אבל ברור שאינו דבר בטוח." },
+      "problem": "תרגום כמעט מלא של משפט שלם, עם כותב פרינג ובלי סימון של ציטוט.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 9024-9025: Most of the time the indicator is reliable, but you know that it's not a sure thing" },
+      "proposal": { "old": "רוב הזמן המדד אמין, כותב פרינג, אבל ברור שאינו דבר בטוח.", "new": "פרינג סומך עליו ברוב המקרים, והשם מזכיר שגם הכלי הזה עלול לטעות." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "שאין שיטה ידועה לחזות במדויק את גודל המגמה או את משכה." },
+      "problem": "תרגום כמעט מלא של עיקרון ממוסגר בספר, בלי סימון.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 10626-10628: There is no known method of predicting the exact magnitude or duration of a price trend" },
+      "proposal": { "old": "אבל בפתח הפרק הוא מדגיש שאין שיטה ידועה לחזות במדויק את גודל המגמה או את משכה.", "new": "אבל בפתח הפרק הוא מזהיר שאלה הערכות בלבד: איש עוד לא מצא דרך לדעת מראש עד היכן תגיע מגמה ומתי תיגמר." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "כשהראיות חלקיות, לדבריו, עדיף להתרחק מנייר הערך." },
+      "problem": "כמעט מילולי ולא מסומן. הניסוח המוצע גם מבהיר שזו ההעדפה של המחבר, ולא הנחיה למאזין.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 12018-12019: evidence of a trend reversal is incomplete, it is always better to avoid the security in question" },
+      "proposal": { "old": "כשהראיות חלקיות, לדבריו, עדיף להתרחק מנייר הערך.", "new": "במצב כזה פרינג מעדיף לוותר על העסקה ולא לנחש." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "פרינג מזכיר נהג זהיר, שאינו שופט את מצב המכונית לפי מד המהירות בלבד." },
+      "problem": "שני משפטים רצופים שמתרגמים משפט אחד בספר, חלק אחרי חלק, בלי סימון.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 717-724: a careful driver does not judge the performance of a car from the speedometer alone" },
+      "proposal": { "old": "פרינג מזכיר נהג זהיר, שאינו שופט את מצב המכונית לפי מד המהירות בלבד. כך גם הטכנאי מביט מעבר למדדים הפופולריים.", "new": "מד המהירות לבדו, מזכיר פרינג, אינו מגלה לנהג אם המכונית תקינה. באותה רוח הוא מחפש מה מתרחש מתחת לפני השטח של המדדים המוכרים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-20",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "הציבור אינו טועה תמיד, ואנשי המקצוע אינם צודקים תמיד." },
+      "problem": "כמעט מילולי ולא מסומן.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 17871-17872: not to suggest that members of the public are always wrong... and that professionals are always correct" },
+      "proposal": { "old": "הציבור אינו טועה תמיד, ואנשי המקצוע אינם צודקים תמיד.", "new": "בכל קבוצה יש יוצאים מן הכלל, וגם אנשי מקצוע טועים לפעמים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-21",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "כלי אחר, שהוא מכנה לא מדויק אבל חשוב מאוד, הוא תגובת השוק לחדשות." },
+      "problem": "המילים שהוא מכנה מציגות את התיאור כלשון המחבר, וזה למעשה ציטוט תשיעי מעבר למכסה. גם המשפט הבא קרוב מאוד ללשון הספר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 18607: extremely important, though imprecise; שורות 18643-18644: does not respond to news in the expected way, it is probably in the process of turning" },
+      "proposal": { "old": "כלי אחר, שהוא מכנה לא מדויק אבל חשוב מאוד, הוא תגובת השוק לחדשות. כשידיעה מצוינת אינה מעלה את המחיר, המחיר נמצא כנראה בתהליך של מפנה.", "new": "כלי אחר הוא תגובת השוק לחדשות. פרינג מייחס לו חשיבות רבה, אף שקשה למדוד אותו. ידיעה מצוינת שאינה מזיזה את המחיר כלפי מעלה מעוררת אצלו חשד שמפנה כבר בדרך." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-22",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "בקיצון כבר לא שואלים אם המגמה תימשך, אלא רק מתי ובכמה." },
+      "problem": "כמעט מילולי למשפט מודגש בספר, בלי סימון.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 19008-19009: the question is not usually whether, but when and by how much?" },
+      "proposal": { "old": "בקיצון כבר לא שואלים אם המגמה תימשך, אלא רק מתי ובכמה.", "new": "סימן ההיכר של הקיצון הוא ודאות: המשך המגמה נראה לכולם מובן מאליו, והוויכוח עוסק רק בפרטים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-23",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "אם השוק מתחיל לעלות דווקא על ידיעות רעות, הפסיכולוגיה כנראה השתנתה." },
+      "problem": "המשפט הזה והמשפט שאחריו, על שני מפנים שאינם זהים, קרובים מאוד ללשון הספר ואינם מסומנים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 19802-19803: if it starts to shrug off such news and actually rises, the psychology has probably changed; 19361: no two situations are exactly the same" },
+      "proposal": { "old": "אם השוק מתחיל לעלות דווקא על ידיעות רעות, הפסיכולוגיה כנראה השתנתה. פרינג מזכיר ששום שני מפנים אינם זהים, ושלא כל הסימנים מופיעים בכל פעם.", "new": "עלייה דווקא על ידיעות רעות היא אצלו רמז שמצב הרוח כבר התהפך. פרינג מזכיר שכל מפנה שונה מקודמיו, ושלא כל הסימנים מופיעים בכל פעם." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-24",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "המערכת קונה כשהיא מקבלת אות, גם אם החדשות איומות." },
+      "problem": "כמעט מילולי ולא מסומן.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 19885-19886: The news may be atrocious, but when the system moves into a positive mode, a purchase is automatically made" },
+      "proposal": { "old": "המערכת קונה כשהיא מקבלת אות, גם אם החדשות איומות.", "new": "המערכת פועלת לפי הכללים שלה גם ברגעים שבהם אדם היה נרתע מהכותרות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-25",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "כמעט בכל מצב, הוא מסכם, האותות הטובים ביותר באים בכיוון המגמה הראשית." },
+      "problem": "תרגום כמעט מלא של משפט, בלי סימון. בנוסף, הוא מסכם אינו מדויק: בספר זה משפט שפותח סעיף, לפני הדוגמה של הלירה ולפני הדיון במינוף.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 20208-20212: In virtually every situation the best signals invariably occur in the direction of the main trend" },
+      "proposal": { "old": "כמעט בכל מצב, הוא מסכם, האותות הטובים ביותר באים בכיוון המגמה הראשית.", "new": "גם במערכות ממוכנות הוא מעדיף אותות שהולכים עם המגמה הראשית." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-26",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "כשהתקשורת מלאה שבחים וכמעט כל מי שרצה לקנות כבר קנה, המניה מוחזקת יתר על המידה" },
+      "problem": "שני משפטים שהולכים אחרי הספר חלק אחרי חלק, בלי סימון.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 21159-21165: virtually everyone who wants to buy has already done so and the stock is said to be overowned" },
+      "proposal": { "old": "כשהתקשורת מלאה שבחים וכמעט כל מי שרצה לקנות כבר קנה, המניה מוחזקת יתר על המידה, כמו מניות הטכנולוגיה באביב אלפיים. כשהחדשות גרועות עד כדי דיבורים על פשיטת רגל, היא מוחזקת פחות מדי.", "new": "מניה מוחזקת יתר על המידה כשהסיפור החיובי שלה מוכר לכולם, ולא נותרו לה קונים חדשים. כזה היה לדעתו מצבן של מניות הטכנולוגיה באביב אלפיים. בקצה השני נמצאת מניה שהמשקיעים ויתרו עליה, עד שנדמה שהחברה לא תשרוד." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-27",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 53, "quote": "הענווה מתחילה בהבנה שהשוק כולו יודע יותר מכל אדם יחיד" },
+      "problem": "קרוב ללשון הספר ולא מסומן.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 21785-21786 ו-21794-21795: The knowledge of all market participants in the aggregate is... greater than that of any one individual" },
+      "proposal": { "old": "הענווה מתחילה בהבנה שהשוק כולו יודע יותר מכל אדם יחיד, ומי שטעה צריך להודות בכך ולשנות את דעתו.", "new": "ענווה פירושה לקבל את פסק הדין של השוק, שמרכז ידע של משתתפים רבים, ולתקן דעה שהתבררה כשגויה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-28",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 0, "quote": "" },
+      "problem": "מידע נוסף לשאלה q1 (ה-blurb המוצע ב-decisions.json; אין blurb בקובץ). הנוסח תואם לספר ולגוף הסיכום, אבל הקביעה שלכל כלי הוא מצרף את מגבלותיו גורפת מדי. בסעיף על מדד צ'ייקין, למשל, מובאים בעיקר יתרונות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 15585-15644, לדוגמה 15628-15630: What sets the Chaikin Money Flow indicator apart from the rest" },
+      "proposal": "בנוסח המוצע בשאלה q1 להחליף את המילים 'לכל כלי הוא מצרף את מגבלותיו' במילים 'לרוב הכלים הוא מצרף את מגבלותיהם'. ההחלטה של אסף.",
+      "confidence": 0.65
+    }
+  ]
+}

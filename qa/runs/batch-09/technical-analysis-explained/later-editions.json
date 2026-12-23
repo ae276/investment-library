@@ -1,0 +1,45 @@
+{
+  "slug": "technical-analysis-explained",
+  "copy_edition": "4th edition, McGraw-Hill, 2002 (from the copy's copyright page)",
+  "later_editions": [
+    {
+      "edition": "Fifth edition",
+      "year": 2014,
+      "publisher": "McGraw-Hill (published 23 December 2013, copyright 2014)",
+      "isbn": "9780071825177 (print, per StockCharts), 9780071826556 (per McGraw-Hill)",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/technical-analysis-explained-fifth-edition-successful-investor-s-guide-spotting-investment-trends-turning-points.html"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "במהדורה החמישית נוספו פרקים על מגמות ארוכות טווח ועל מדדים לאמון המשקיעים, והוצג בה המדד Special K של פרינג.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/technical-analysis-explained-fifth-edition-successful-investor-s-guide-spotting-investment-trends-turning-points.html",
+      "evidence": "McGraw-Hill page, overview: list of new material. The StockCharts store page gives the same list."
+    },
+    {
+      "fact_he": "הורחב הטיפול בקרנות סל בשווקים בינלאומיים, בענפים ובסחורות, ונוספו עצות להימנעות מאיתותי שווא בטווח הקצר.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/technical-analysis-explained-fifth-edition-successful-investor-s-guide-spotting-investment-trends-turning-points.html",
+      "evidence": "McGraw-Hill page, overview: list of new material."
+    },
+    {
+      "fact_he": "הדוגמאות, הטבלאות והגרפים עודכנו בכל פרק.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/technical-analysis-explained-fifth-edition-successful-investor-s-guide-spotting-investment-trends-turning-points.html",
+      "evidence": "McGraw-Hill page, overview: updated examples, tables and charts in every chapter."
+    },
+    {
+      "fact_he": "בחוברת הלימוד הנלווית למהדורה החמישית יש פרק על מגמות ארוכות טווח במניות, באג\"ח ובסחורות, ופרק על מדדים של אמון.",
+      "source_url": "https://www.oreilly.com/library/view/study-guide-for/9780071823982/",
+      "evidence": "O'Reilly table of contents of the Study Guide (McGraw-Hill, January 2014), chapters 23 and 28. This is the guide's list, not the book's."
+    },
+    {
+      "fact_he": "לא נמצא דיווח על מותו של פרינג. באתר StockCharts הוא מתואר בזמן הווה, ורשימת המאמרים בשמו מוצגת שם בלי תאריכים.",
+      "source_url": "https://articles.stockcharts.com/author/martin-pring",
+      "evidence": "Author page, stored copy retrieved 22 December 2026: President, Pring Research. No death or retirement notice. The biography page (https://stockcharts.com/articles/bios/martin-pring.html) also has none."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "WHY NONE: the publisher lists additions but does not say what they conclude, and shows no change of position. The fourth edition already explains the secular trend (chapter 1, p. 18, and the chapters on cycles and individual stocks), so the new chapter extends an existing topic. A paragraph would only be a list of topics. DATING: the fourth edition's market examples end around 2001 (chapter 17 covers 1990-2001); the summary should date them. OCR of the scanned copy found no mention of ETFs or of Special K. OCR is imperfect, so do not state this as a fact in the summary. The book's own fifth-edition table of contents was not found on an allowed page. AUTHOR: no report of death found. Web calls: 8 of 8."
+}
