@@ -1,0 +1,178 @@
+{
+  "book": "the-new-new-thing",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: דרך דמותו של ג'ים קלארק מראה לואיס איך נוצר העושר של עמק הסיליקון, כשהכוח עבר מאנשי ההון למהנדסים והבורסה התחילה לשלם על אפשרות ולא על רווח. הסיכום מציג אותה נכון, וכמעט כל שיפוט על אדם חי מיוחס ואינו חזק מן הספר. שני תיקונים מהותיים: בפסקה 19 פרט אישי שמסרה האלמנה נשמע כהסבר למעשה, ובפסקה 36 מיוחסת ללואיס הכללה על קלארק שחזקה מן הספר. ממד הסיכון נבדק: אין ייעוץ השקעות, אין ציטוט מעל 25 מילים, שמונה ציטוטים בסך הכול, והטענות נגד מיקרוסופט מיוחסות לנטסקייפ ומלוות בהכחשה. אין blurb בקובץ; הנוסח המוצע ב-q1 נבדק ותואם את הספר.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 19, "quote": "לואיס מביא את מה שסיפרה אשתו לעמיתיו, דבר שלא ידעו עליו: מולר סבל מפחד עז שאנשים מנסים להרוס לו את העסק." },
+      "problem": "מידע חדש לשאלה q2. הפסקה קצרה, עובדתית ואינה מתארת את האופן, וזה טוב. אבל המשפט הזה מוסר פרט על מצבו הנפשי של מולר שהגיע מאלמנתו, והסיפור אינו זקוק לו. בספר הוא מובא כהסבר שאנשים חיפשו כדי להירגע. הסיכום השמיט את המסגרת הזאת, ולכן, מיד אחרי המעשה, הפרט נשמע כסיבה. מומלץ להוריד אותו ולהשאיר את דברי האנשים שקלארק אינו אשם.",
+      "evidence": { "url": "book-copy", "location": "line 584, chapter 5", "excerpt": "to find an explanation that put their minds at rest" },
+      "proposal": {
+        "old": "לואיס מביא את מה שסיפרה אשתו לעמיתיו, דבר שלא ידעו עליו: מולר סבל מפחד עז שאנשים מנסים להרוס לו את העסק.",
+        "new": "הספר אינו קובע סיבה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "את הפרשה מסיים לואיס בהערה על המקום ולא על האיש." },
+      "problem": "שתי בעיות. הסדר שגוי: ההערה על העמק באה בספר לפני הפסקה על קלארק והשיר, והפרשה נגמרת בכך שקלארק ניסה לשכוח. וגם הניסוח: 'מחסלות' ו'הנשק' מיד אחרי התאבדות צורמים בהאזנה, אף שהדימוי הוא של לואיס. 'ולא על האיש' הוא פרשנות של הסיכום. קשור לשאלה q2.",
+      "evidence": { "url": "book-copy", "location": "lines 584-586, chapter 5", "excerpt": "The new companies often put the old ones out of business" },
+      "proposal": {
+        "old": "את הפרשה מסיים לואיס בהערה על המקום ולא על האיש. חברות חדשות בעמק מחסלות לא פעם את הוותיקות, הוא כותב, והטכנולוגיה היא הנשק.",
+        "new": "לואיס מזכיר כאן גם את המקום: בעמק, חברות חדשות דוחקות לא פעם את הוותיקות מן השוק."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 36, "quote": "לואיס מסביר שזה חלקו של כל מנכ\"ל אצל קלארק." },
+      "problem": "חזק מן הספר, ועל אדם חי. לואיס כותב כאן רק על ברקסדייל, ועל הרושם שההודעה יצרה: היא גרמה לו להיראות כמו שכיר. הסיכום הופך זאת לכלל על כל המנכ\"לים של קלארק, ולעובדה שמסתירים מהם מידע.",
+      "evidence": { "url": "book-copy", "location": "line 1634, chapter 14", "excerpt": "The e-mail made him seem like the hired help, who had been told only as much as he needed to know." },
+      "proposal": {
+        "old": "לואיס מסביר שזה חלקו של כל מנכ\"ל אצל קלארק. שוכרים אותו כדי להוסיף סדר וכבוד, ומספרים לו רק מה שהוא חייב לדעת.",
+        "new": "לואיס מסביר מדוע ההודעה פגעה בו. הוא נשכר כדי להוסיף לחברה סדר וכבוד, ובגללה נראה כמו שכיר שמוסרים לו רק את ההכרחי."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "שלדבריו לא ידע עליה בזמן אמת" },
+      "problem": "הושמט סייג שמשנה את התמונה: ההודעה נשלחה חמישה ימים לפני שברקסדייל התחיל לעבוד בנטסקייפ. בלי זה נשמע שקלארק הסתיר אותה ממנכ\"ל מכהן.",
+      "evidence": { "url": "book-copy", "location": "line 1604, chapter 14", "excerpt": "was written five days before Barksdale reported for work" },
+      "proposal": {
+        "old": "שלדבריו לא ידע עליה בזמן אמת",
+        "new": "שנכנס לתפקידו רק ימים אחדים אחרי שנשלחה, ולדבריו לא ידע עליה"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "קלארק הסיק שרימו אותו, ולא סלח." },
+      "problem": "הושמט סייג שהוגן כלפי מולר: קלארק היה מרוצה מן העסקה כשנחתמה, ושינה את דעתו כעבור כחצי שנה. בלי זה ההאשמה ברמייה נשמעת מבוססת יותר מאשר בספר, והיא מהדהדת בפסקה 19.",
+      "evidence": { "url": "book-copy", "location": "line 384, chapter 4", "excerpt": "He liked the deal when he made it; it took him about six months to change his mind." },
+      "proposal": {
+        "old": "קלארק הסיק שרימו אותו, ולא סלח.",
+        "new": "כשנחתמה העסקה היה קלארק מרוצה ממנה. כחצי שנה אחר כך הסיק שרימו אותו, ולא סלח."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "הביא מולר מנכ\"ל מנוסה, אד מקראקן" },
+      "problem": "מקראקן לא היה מנכ\"ל לפני כן. בספר הוא סמנכ\"ל מוערך בהיולט פקארד.",
+      "evidence": { "url": "book-copy", "location": "line 396, chapter 4", "excerpt": "a highly regarded vice president at Hewlett-Packard" },
+      "proposal": {
+        "old": "הביא מולר מנכ\"ל מנוסה, אד מקראקן, והבטיח לו שליטה מלאה.",
+        "new": "הביא מולר לתפקיד המנכ\"ל מנהל בכיר מחברת מחשבים גדולה, אד מקראקן, והבטיח לו שליטה מלאה."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 13, "quote": "לואיס הוגן גם כלפי מקראקן, וכותב" },
+      "problem": "שיפוט של הסיכום על המחבר, שאינו מסומן ככזה. בספר לואיס גם לועג לסגנון של מקראקן, ולכן 'הוגן' מטעה מעט. די לומר שהוא נותן לו קרדיט.",
+      "evidence": { "url": "book-copy", "location": "lines 400, 428, chapter 4", "excerpt": "the vaguely phony emotional postures" },
+      "proposal": {
+        "old": "לואיס הוגן גם כלפי מקראקן, וכותב",
+        "new": "לואיס נותן קרדיט גם למקראקן, וכותב"
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "אבל קלארק אינו מוכר ביטוח." },
+      "problem": "דימוי שאינו בספר, והוא עומד בין שני משפטים שמיוחסים ללואיס, ולכן נשמע כשלו.",
+      "evidence": { "url": "book-copy", "location": "line 156, chapter 1", "excerpt": "all Jim Clark ever guaranteed anyone was the chance to adapt" },
+      "proposal": {
+        "old": "אבל קלארק אינו מוכר ביטוח. לכל היותר, לפי לואיס, הוא נותן לאנשים סיכוי להסתגל לשינוי.",
+        "new": "לפי לואיס הם טועים. לכל היותר מקבלים אנשים מקלארק סיכוי להסתגל לשינוי."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "מן התיכון סולק אחרי שפוצץ פצצה קטנה באוטובוס" },
+      "problem": "פרטים שליליים על אדם חי בקול הסיכום. בספר המקור שלהם הוא גזיר מן העיתון המקומי שלואיס מצא בקופסה. כדאי לייחס.",
+      "evidence": { "url": "book-copy", "location": "line 304, chapter 3", "excerpt": "a yellowing clipping from the local newspaper in Plainview, Texas" },
+      "proposal": {
+        "old": "מן התיכון סולק אחרי שפוצץ פצצה קטנה באוטובוס",
+        "new": "לפי גזיר מן העיתון המקומי, הוא סולק מן התיכון אחרי שפוצץ פצצה קטנה באוטובוס"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "שוק המניות התאושש, וזה הספיק." },
+      "problem": "הושמט סייג מפורש. לואיס נותן לשוק משקל רב יותר, אבל כותב שגם הסיפור היה חשוב מאוד, ומזכיר שבינתיים הותקנה התוכנה אצל רופאים. 'וזה הספיק' חד מן הספר.",
+      "evidence": { "url": "book-copy", "location": "lines 1966, 1972, chapter 17", "excerpt": "but the story still mattered a lot" },
+      "proposal": {
+        "old": "שוק המניות התאושש, וזה הספיק.",
+        "new": "שוק המניות התאושש, ולדעתו זה שקל אפילו יותר מן הסיפור המשופר של החברה, שגם לו היה משקל."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "וכתוצאה מזה נשאר אצל הצופים הרושם שהשאלה הייתה סבירה." },
+      "problem": "רמז לכך שלונג, אדם חי, הטעה צופים, בקול הסיכום. זה שיפוט של לואיס, והוא כותב על רושם מעורפל בלבד. צריך לייחס ולרכך.",
+      "evidence": { "url": "book-copy", "location": "line 2020, chapter 17", "excerpt": "the vague impression that the question was not implausible" },
+      "proposal": {
+        "old": "וכתוצאה מזה נשאר אצל הצופים הרושם שהשאלה הייתה סבירה.",
+        "new": "ולפי לואיס יכלו הצופים להישאר ברושם מעורפל שהשאלה הייתה סבירה."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הוא מבקר לעיתים רחוקות, לרוב בלי הודעה מוקדמת" },
+      "problem": "חוסר איזון כלפי קלארק: הביקורים הנדירים נשארו, ומה שנתן למשפחה הושמט. לפי הספר אימו קנתה בית מאופציות שנתן לה, ומניות נטסקייפ שקיבלו ממנו הפכו אותן לעשירות.",
+      "evidence": { "url": "book-copy", "location": "lines 2156, 2160, chapter 19", "excerpt": "the shares in Netscape that Clark had given them had made them rich" },
+      "proposal": {
+        "old": "כשהמטוס שלו עובר מעל העיירה ועוצר לתדלק.",
+        "new": "כשהמטוס שלו עובר מעל העיירה ועוצר לתדלק. ועם זאת, מניות ואופציות שנתן לאימו ולאחותו הוציאו אותן מן העוני."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "וזמן קצר אחר כך הוא מפוטר, כי לא התאים לנהל צוות של יאכטה ממוחשבת." },
+      "problem": "סיבת הפיטורים של אדם פרטי מוצגת כעובדה אחת וברורה. לואיס כותב שלא הייתה סיבה יחידה, וחוסר ההתאמה הוא הערכה שלו.",
+      "evidence": { "url": "book-copy", "location": "line 2188, epilogue", "excerpt": "Clark had no one reason for replacing him." },
+      "proposal": {
+        "old": "וזמן קצר אחר כך הוא מפוטר, כי לא התאים לנהל צוות של יאכטה ממוחשבת.",
+        "new": "וזמן קצר אחר כך הוא מפוטר. לואיס אינו מצביע על סיבה יחידה, ומעריך שניהול צוות של יאכטה ממוחשבת לא התאים לו."
+      },
+      "confidence": 0.8
+    }
+  ]
+}

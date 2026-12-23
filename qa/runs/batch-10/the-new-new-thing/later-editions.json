@@ -1,0 +1,52 @@
+{
+  "slug": "the-new-new-thing",
+  "copy_edition": "W. W. Norton, כריכה רכה 2014, ISBN 978-0-393-34781-4 (לפי העותק ו-qa/copies.json); הספר יצא לראשונה ב-1999. הסיכום עוד לא נכתב",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "הכריכה הרכה של נורטון יצאה בפברואר 2014, ודף ההוצאה אינו מזכיר בה הקדמה או אחרית דבר חדשה. זו המהדורה של העותק עצמו.",
+      "source_url": "https://wwnorton.co.uk/books/9780393347814-the-new-new-thing",
+      "evidence": "שדות הדף: ISBN 9780393347814, ‏4 February 2014, ‏352 עמודים; אין אזכור לחומר חדש."
+    },
+    {
+      "fact_he": "הילתיאון התמזגה עם ובאמ-די בנובמבר 1999 ושינתה את שמה להילתיאון ובאמ-די.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001088917/000095014400004229/0000950144-00-004229.txt",
+      "evidence": "דוח שנתי ל-1999: \"In November 1999, we merged with WebMD, Inc., MedE America Corporation and Greenberg News Networks, Inc.\""
+    },
+    {
+      "fact_he": "ג'ים קלארק, מייסד הילתיאון, התפטר מדירקטוריון ובאמ-די ב-12 באוקטובר 2000.",
+      "source_url": "https://www.computerworld.com/article/1366033/webmd-founder-director-resigns.html",
+      "evidence": "הידיעה מדווחת שקלארק עזב את הדירקטוריון באותו יום שבו התפטר ג'ף ארנולד, מייסד ובאמ-די."
+    },
+    {
+      "fact_he": "בספטמבר 2002 הודיעה קבוצת BMO על רכישת חלק מנכסי myCFO, המיזם שבו מסתיים הספר, תמורת 30 מיליון דולר.",
+      "source_url": "https://www.bmo.com/bmo/files/2002-acquires-mycfo-assets1-FR.pdf",
+      "evidence": "הודעת החברה בצרפתית, 27.9.2002: \"certains éléments d'actif de myCFO\"."
+    },
+    {
+      "fact_he": "AOL השלימה את רכישת נטסקייפ ב-17 במרץ 1999.",
+      "source_url": "https://blog.mozilla.org/community/2013/04/29/milestone-aol-completes-acquisition-of-netscape/",
+      "evidence": "הכותרת בדף מציינת את התאריך ואת השלמת הרכישה."
+    },
+    {
+      "fact_he": "AOL הודיעה שהתמיכה בדפדפן נטסקייפ תיפסק אחרי 1 בפברואר 2008.",
+      "source_url": "https://www.infoworld.com/article/2332019/aol-to-end-support-for-netscape-browser-2.html",
+      "evidence": "ידיעה מ-28.12.2007."
+    },
+    {
+      "fact_he": "ג'ים קלארק מופיע בדירוג המיליארדרים של פורבס נכון ל-7 באוגוסט 2026, ואין בכתבה ציון שמת.",
+      "source_url": "https://www.forbesargentina.com/negocios/el-dia-cero-internet-netscape-burbuja-puntocom-fiebre-wall-street-ia-n95113",
+      "evidence": "כתבה מ-9.8.2026: הון של 8.3 מיליארד דולר, מקום 456 בעולם. לא מתואר בה תפקיד נוכחי."
+    },
+    {
+      "fact_he": "מייקל לואיס פעיל: ספרו Blockers יצא בנורטון ב-20 באוקטובר 2026.",
+      "source_url": "https://wwnorton.co.uk/books/9781324131656-blockers",
+      "evidence": "תאריך הפרסום ושם המחבר בדף ההוצאה."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "אין מהדורה מאוחרת מזו של העותק, ולכן none. הכריכה הרכה מ-2014 היא העותק עצמו. בתוכן העניינים שלו אין הקדמה או אחרית דבר מאוחרת, והאפילוג הוא חלק מהסיפור של 1999; לא השוויתי את הטקסט למהדורת 1999. חובה לעורך, כי הספר נעצר ב-1999: אין להציג את הילתיאון, נטסקייפ ו-myCFO כחברות של היום, ואין להציג את קלארק כמי שמנהל אותן. הספר מתאר תוכנית שלפיה myCFO תהיה תוך שנה חברה ציבורית ששווה יותר מהילתיאון; בפועל נמכר חלק מנכסיה ב-2002 ב-30 מיליון דולר. ההון של קלארק בספר, קצת יותר משלושה מיליארד דולר, נכון ל-1999. אם העורך רוצה משפט עדכון, העובדות על myCFO ועל ובאמ-די הן החזקות ביותר, ויש לומר שהן מידע מחוץ לספר ולא ממהדורה חדשה. תפקידים אחרים של קלארק: ויקיפדיה כותבת שהוא בדירקטוריון Ibotta, אבל הוא אינו ברשימת הדירקטורים בחלק שקראתי בהודעה לבעלי המניות מאפריל 2026, ולכן אין להזכיר זאת. את דף נורטון האמריקאי לא פתחתי, רק את הבריטי."
+}

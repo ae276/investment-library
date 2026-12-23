@@ -1,0 +1,128 @@
+{
+  "book": "the-new-new-thing",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, טבעית להקראה ואחידה בתעתיק ובניקוד. נמצאו שגיאת מין אחת, כמה צירופים שנקראים כתרגום מאנגלית וכמה הפניות כינוי לא ברורות. כולם תיקונים נקודתיים. הצורה 'ההון סיכון' חוזרת כמה פעמים ומופיעה גם בסיכומים אחרים, ולכן לא נפתח עליה ממצא.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "ושלושה וחצי טונות היטלטלו מצד לצד" },
+      "problem": "טונה היא שם עצם בלשון נקבה.",
+      "proposal": { "old": "ושלושה וחצי טונות", "new": "ושלוש וחצי טונות" },
+      "confidence": 0.99
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "התחילו אנשיו לערער ענפים שקודם לכן לא היה להם בהם מקום" },
+      "problem": "'לערער ענפים' אינו צירוף תקין. מערערים את היסודות או את המעמד, או מערערים על החלטה.",
+      "proposal": { "old": "לערער ענפים שקודם", "new": "לטלטל ענפים שקודם" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "במיקרוסופט הועברו כאלף עובדים מן הטלוויזיה אל התחרות בו" },
+      "problem": "לא ברור למי מתייחס 'בו'. בספר העובדים הועברו להתחרות בחברה החדשה של קלארק.",
+      "evidence": { "url": "book-copy", "excerpt": "line 574: were reassigned to compete with Jim Clark’s start-up" },
+      "proposal": { "old": "אל התחרות בו.", "new": "אל התחרות בחברה החדשה שלו." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "לואיס שואל מה אפשר בכלל קריירה כזאת" },
+      "problem": "בלי ניקוד 'מה אפשר' נקרא 'מה אֶפְשַׁר', והמשפט לא מובן בקריאה ראשונה וגם בהקראה.",
+      "proposal": { "old": "לואיס שואל מה אפשר בכלל קריירה כזאת", "new": "לואיס שואל איך התאפשרה בכלל קריירה כזאת" },
+      "confidence": 0.92
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "והציע לתת לו לבדו את כל עשרים המיליון" },
+      "problem": "'לתת לו לבדו' נשמע כאילו נותנים רק ללונג. הכוונה שקלארק יתן לבדו את כל הסכום.",
+      "proposal": { "old": "והציע לתת לו לבדו את כל עשרים המיליון", "new": "והציע לתת לבדו את כל עשרים המיליון" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "הוא טען שבביל גייטס אינו רוצה להתחרות" },
+      "problem": "'שבביל' קשה להגייה ולהבנה בהאזנה (נשמע כמו 'שביל' או 'בשביל').",
+      "proposal": { "old": "הוא טען שבביל גייטס אינו רוצה להתחרות", "new": "הוא טען שאינו רוצה להתחרות בביל גייטס" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "ודרשו מניות ומקום בדירקטוריון, ואם לא, ירסקו אותה" },
+      "problem": "המשפט שבור: אחרי 'דרשו' חסר פועל של איום, ו'אם לא' תלוי באוויר.",
+      "proposal": { "old": "ודרשו מניות ומקום בדירקטוריון, ואם לא, ירסקו אותה", "new": "ודרשו מניות ומקום בדירקטוריון, ואיימו שאם לא יקבלו אותם, ירסקו אותה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "לקח שלמד הוא שתוכניות עסקיות אינן עוזרות מול כאוס" },
+      "problem": "'לקח שלמד הוא' מגושם, ובהאזנה 'הוא' נשמע כנושא של 'למד'.",
+      "proposal": { "old": "לקח שלמד הוא שתוכניות", "new": "הוא למד שתוכניות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "וכשלואיס הזכיר אותו אחר כך, שאל אותו קלארק איך המטוס נראה" },
+      "problem": "'אותו' חוזר פעמיים בהפניה לשני דברים שונים, פעם למטוס ופעם ללואיס.",
+      "proposal": { "old": "וכשלואיס הזכיר אותו אחר כך, שאל אותו קלארק איך המטוס נראה", "new": "וכשלואיס הזכיר אחר כך את המטוס, שאל אותו קלארק איך הוא נראה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 16, "quote": "ככל שמכונה מרתקת יותר את המהנדסים, קטן הסיכוי" },
+      "problem": "במשלב כתוב 'ככל ש' נשלם ב'כך'.",
+      "proposal": { "old": "את המהנדסים, קטן הסיכוי", "new": "את המהנדסים, כך קטן הסיכוי" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 35, "quote": "מיקרוסופט הכחישה במשפט שהציקה לנטסקייפ באותה פגישה" },
+      "problem": "'הציקה' חלש ונשמע כמטרד. בספר מדובר בהתנהגות בריונית.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1590: Microsoft never bullied Netscape" },
+      "proposal": { "old": "שהציקה לנטסקייפ", "new": "שנהגה בבריונות כלפי נטסקייפ" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Jim Clark", "he": "ג'ים קלארק", "variants": [] },
+    { "en": "Netscape", "he": "נטסקייפ", "variants": [] },
+    { "en": "Silicon Graphics", "he": "סיליקון גרפיקס", "variants": [] },
+    { "en": "Healtheon", "he": "הלתיאון", "variants": [] },
+    { "en": "Hyperion", "he": "היפריון", "variants": [] },
+    { "en": "John Doerr", "he": "ג'ון דוֹר", "variants": ["ג'ון דואר"] },
+    { "en": "Kleiner Perkins", "he": "קליינר פרקינס", "variants": [] },
+    { "en": "Dick Kramlich", "he": "דיק קרמליך", "variants": [] },
+    { "en": "Ed McCracken", "he": "אד מקראקן", "variants": [] },
+    { "en": "Glenn Mueller", "he": "גלן מולר", "variants": [] },
+    { "en": "Marc Andreessen", "he": "מארק אנדריסן", "variants": [] },
+    { "en": "Pavan Nigam", "he": "פאוואן ניגאם", "variants": [] },
+    { "en": "Kittu Kolluri", "he": "קיטו קולורי", "variants": [] },
+    { "en": "Mike Long", "he": "מייק לונג", "variants": [] },
+    { "en": "Wolter Huisman", "he": "וולטר הויסמן", "variants": [] },
+    { "en": "Thorstein Veblen", "he": "תורסטיין ובלן", "variants": [] },
+    { "en": "Paul Romer", "he": "פול רומר", "variants": [] }
+  ]
+}

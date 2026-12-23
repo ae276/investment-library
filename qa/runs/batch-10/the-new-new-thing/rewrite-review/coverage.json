@@ -1,0 +1,119 @@
+{
+  "book": "the-new-new-thing",
+  "reviewer": "coverage",
+  "scores": { "coverage": 4, "structure": 4 },
+  "summary": "מקור מבנה הספר: תוכן העניינים בעותק (הקדמה, תשעה עשר פרקים, אפילוג, תודות). הרעיונות המרכזיים: המחפש והדבר החדש החדש (פסקה 3); מעבר הכוח למהנדסים, ובלן ותאוריית הצמיחה (6-7, 12, 18, 24); אופיו של קלארק בלי עבר ובתנועה (9-10, 45); סיליקון גרפיקס והמנהלים (11-14); הרס עצמי של מוצר (14); הטלקומפיוטר ועמדת הגבייה (15-17); נטסקייפ והכללים החדשים של ההנפקה (18-21); הלתיאון, שווי בלי רווחים ושוק ההון (23-34, 40-42); היאכטה כניסוי בחיים עם תוכנה (4-5, 22, 28-29, 37-39); מיקרוסופט (35-36, 42); myCFO והיעד שזז (43-45). כולם מכוסים ובפרופורציה טובה. חסרות שתי תוספות קטנות. 5,519 מילים (ספירה שנמסרה), בטווח. פתיחה וסיום קיימים, אין חזרות משמעותיות. ציר הזמן והאנשים ברורים ברוב המקומות, עם כמה עוגנים חסרים.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "קלארק הציע שוב לשלם הכול." },
+      "problem": "חסר שקלארק עצמו חשב אז שרוב מניות האינטרנט יקרות באופן מגוחך ושמיקרוסופט תיקח את רוב הרווחים, לא יכול היה לומר זאת בפומבי, ולא מכר. זה מרכזי להבנת השווי והסיפור בספר, ובמיוחד בספריית השקעות.",
+      "evidence": { "url": "book-copy", "excerpt": "he thought most Internet stocks were ridiculously overpriced (שורה 1356, פרק 13; שם גם: לא מכר, שורה 1358)" },
+      "proposal": { "old": "קלארק הציע שוב לשלם הכול.", "new": "באותם ימים, כותב לואיס, קלארק עצמו חשב שרוב מניות האינטרנט יקרות באופן מגוחך, ושמיקרוסופט תיקח את רוב הרווחים. בפומבי לא יכול היה לומר זאת בלי לפגוע בהלתיאון, ובכל זאת לא מכר את מניות נטסקייפ שלו.\n\nקלארק הציע שוב לשלם הכול." },
+      "confidence": 0.7
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "והגדולים שבהם הופיעו לכמה ימי צילום ולקחו חלק גדול מן התקציב." },
+      "problem": "חסר ההסבר של לואיס לכישרון של קלארק: איש פנים מכוח הנסיבות ואיש חוץ מכוח המזג, ולכן רואה את החברה אחרת. זה הסבר האופי שמשלים את שלוש הסיבות החיצוניות שבפסקה.",
+      "evidence": { "url": "book-copy", "excerpt": "Circumstance had made him an insider, but temperament kept him forever an outsider. (שורה 934, סוף פרק 8)" },
+      "proposal": { "old": "והגדולים שבהם הופיעו לכמה ימי צילום ולקחו חלק גדול מן התקציב.", "new": "והגדולים שבהם הופיעו לכמה ימי צילום ולקחו חלק גדול מן התקציב. ולזה מוסיף לואיס הסבר שנוגע לקלארק עצמו. הנסיבות עשו אותו איש פנים, אבל המזג השאיר אותו תמיד בחוץ. משום שלא היה ממש חלק מן החברה האנושית סביבו, ראה בה דברים שרוב אנשי העסקים לא ראו." },
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "יום אחד התרומם השולחן של הטבחית" },
+      "problem": "אין עוגן זמן ומקום. המאזין יניח שהתקרית קרתה בחציית האוקיינוס (המתוארת בפסקה 37 ואילך), אבל היא קרתה בדצמבר 1998 כשהיאכטה עוד עגנה בהולנד.",
+      "evidence": { "url": "book-copy", "excerpt": "one of the last the three young programmers had before Hyperion left its dock (שורה 980; פרק 9)" },
+      "proposal": { "old": "יום אחד התרומם השולחן של הטבחית", "new": "בדצמבר תשעים ושמונה, עוד לפני שהיאכטה עזבה את המזח בהולנד, התרומם השולחן של הטבחית" },
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "ג'ון דוֹר מצא אחד כזה, מייק לונג" },
+      "problem": "לא נאמר בשום מקום שלונג נעשה מנכ\"ל הלתיאון. הוא מוצג כ'מנהל', ואחר כך מופיע שוב ושוב (פסקאות 32-34, 41-42) והמאזין צריך לנחש את תפקידו.",
+      "evidence": { "url": "book-copy", "excerpt": "He asked Doerr to join Healtheon's board and to help him recruit a CEO. (שורה 1174)" },
+      "proposal": { "old": "ג'ון דוֹר מצא אחד כזה, מייק לונג, ולקח לו חצי שנה לשכנע אותו.", "new": "ג'ון דוֹר מצא אחד כזה, מייק לונג, ולקח לו חצי שנה לשכנע אותו לקבל את תפקיד המנכ\"ל." },
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "והתייעץ עם ג'ון דוֹר מקליינר פרקינס." },
+      "problem": "קליינר פרקינס ודוֹר, שמלווים את כל ההמשך, מוזכרים לראשונה בלי לומר שזו קרן הון סיכון.",
+      "evidence": { "url": "book-copy", "excerpt": "The venture capitalist John Doerr (שורה 186); His firm, Kleiner Perkins (שורה 580)" },
+      "proposal": { "old": "והתייעץ עם ג'ון דוֹר מקליינר פרקינס.", "new": "והתייעץ עם ג'ון דוֹר מקרן ההון סיכון קליינר פרקינס." },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "בפרק השנים עשר פותח קלארק חשבון" },
+      "problem": "הפסקה באה אחרי אירועי 1997 בלי שום ציון שנה, ורק בפסקה הבאה מופיע יוני 1998. גם 'בעשרת החודשים שקדמו לפגישה' אינו ניתן למיקום בלי עוגן.",
+      "evidence": { "url": "book-copy", "excerpt": "A bit more than a month after Clark visited the Swiss bank (שורה 1278; הביקור של הבנקאים ביוני 1998, שורה 1280)" },
+      "proposal": { "old": "בפרק השנים עשר פותח קלארק חשבון", "new": "בפרק השנים עשר, בשנת תשעים ושמונה, פותח קלארק חשבון" },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-05",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "את נטסקייפ ייצג על דוכן העדים ברקסדייל" },
+      "problem": "לא נאמר מתי התקיים המשפט. אחרי 'לתבוע רק באוקטובר תשעים ושבע' המאזין עלול לחשוב שהעדות הייתה אז. המשפט נפתח בסתיו 1998, אחרי ביטול ההנפקה של הלתיאון.",
+      "evidence": { "url": "book-copy", "excerpt": "a few days after Healtheon... canceled its IPO, the greatest antitrust trial of the era opened (שורה 1536)" },
+      "proposal": { "old": "את נטסקייפ ייצג על דוכן העדים ברקסדייל", "new": "המשפט נפתח בסתיו תשעים ושמונה. את נטסקייפ ייצג על דוכן העדים ברקסדייל" },
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-06",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "שמיקרוסופט תבלע את שוק הדפדפנים" },
+      "problem": "המונח 'דפדפן' מופיע כאן לראשונה בלי הסבר. ההסבר בא רק בפסקה 35.",
+      "evidence": { "url": "book-copy", "excerpt": "Mosaic, which permitted a user to browse the Internet (שורה 572)" },
+      "proposal": { "old": "שמיקרוסופט תבלע את שוק הדפדפנים,", "new": "שמיקרוסופט תבלע את שוק הדפדפנים, התוכנות לשיטוט באינטרנט," },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-07",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 22, "quote": "פריור ידע את זה היטב." },
+      "problem": "לא ברור בהאזנה למה מתייחס 'את זה'.",
+      "evidence": { "url": "book-copy", "excerpt": "And so he also knew that the computer software was aimed at him. (שורה 654)" },
+      "proposal": { "old": "פריור ידע את זה היטב.", "new": "פריור ידע היטב שהתוכנה נועדה להשגיח עליו." },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-08",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הספר הפעם הוא הדבר החדש החדש" },
+      "problem": "הסיכום ארוך מ-4,000 מילים. הצעה לחלוקה לפרקים.",
+      "evidence": { "url": "book-copy", "excerpt": "Contents: Preface, chapters 1-19, Epilogue (שורה 22)" },
+      "proposal": {
+        "chapters": [
+          { "title": "המחפש והיאכטה", "paragraph": 1 },
+          { "title": "המהנדסים והעבר בקופסאות", "paragraph": 6 },
+          { "title": "סיליקון גרפיקס", "paragraph": 11 },
+          { "title": "מהטלוויזיה לנטסקייפ", "paragraph": 15 },
+          { "title": "היאכטה והלתיאון", "paragraph": 22 },
+          { "title": "כסף, בנקאים ומשבר", "paragraph": 30 },
+          { "title": "מיקרוסופט והמסע בים", "paragraph": 35 },
+          { "title": "הדבר החדש הבא", "paragraph": 40 }
+        ]
+      },
+      "confidence": 0.6
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "book": "the-new-new-thing",
+  "reviewer": "facts",
+  "scores": { "accuracy": 2 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-290 טענות (ספירה משוערת), כולן מול העותק. כ-280 אומתו, תשע סותרות מקור, ואין טענה שלא ניתנת לאימות. מול העותק עצמו הסיכום מדויק מאוד: חמישה אי-דיוקים קטנים בלבד (facts-05 עד facts-09, ואחד מהם, facts-07, הוא של הספר). ארבעת ממצאי ה-major הם מספרים שהועתקו נכון מהספר אבל סותרים מקור רשמי או עיתונות מאותם ימים: מחיר הנפקת הלתיאון, ירידת המדדים ב-1998, עליית נאסדק והוצאות הבריאות. הציון 2 נקבע לפי הסולם (כמה ממצאי major). כולם נסגרים בתיקון נקודתי של ייחוס או השמטת מספר. מול מקורות חיצוניים נבדקו רק נתוני שוק, מחיר ההנפקה, הוצאות הבריאות וחוק מור; שאר הטענות נבדקו מול הספר בלבד. אם נשארים מספרים מהספר שסותרים מקור אחר, כדאי לציין זאת בפרק המקורות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "המניות נמכרו בשבעה דולרים" },
+      "problem": "שני מקורות סותרים. הספר (שורה 1960) נותן מחיר הנפקה של 7 דולרים. התשקיף הסופי ודוח 10-Q של הלתיאון ב-SEC נותנים 8 דולרים. הסיכום מוסר את המספר בלי ייחוס. לא הוכרע כאן; ההצעה מייחסת לספר. אפשרות אחרת: להשמיט את המחיר, כפי שנעשה בנטסקייפ.",
+      "evidence": {
+        "url": "https://www.sec.gov/Archives/edgar/data/0001009575/000089161899002291/0000891618-99-002291.txt",
+        "excerpt": "The initial public offering price was $8 per share for an aggregate initial public offering of $46,000,000.",
+        "additional": [
+          { "url": "https://www.sec.gov/Archives/edgar/data/0001009575/000104746999005587/0001047469-99-005587.txt", "excerpt": "PRICE $8 A SHARE" },
+          { "url": "book-copy", "excerpt": "line 1960: Healtheon’s shares had been offered at seven dollars apiece" }
+        ]
+      },
+      "proposal": { "old": "המניות נמכרו בשבעה דולרים.", "new": "לפי הספר, המניות נמכרו בשבעה דולרים." },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 33, "quote": "ובתוך שלושה חודשים איבד מדד דאו ג'ונס רבע מערכו, ונאסדק מחצית" },
+      "problem": "שני מקורות סותרים. הספר (שורה 1354) כותב שבין 1 ביולי ל-1 באוקטובר 1998 ירד הדאו ב-25 אחוזים, ונאסדק ירד מ-2900 ל-1450. לפי העיתונות מאותם ימים שיא נאסדק באותה שנה היה 2,014.25, והירידה ממנו עד 8 באוקטובר הייתה כמעט 32 אחוזים. הדאו ירד ברבעון השלישי ב-12.4 אחוזים. הסיכום מוסר את מספרי הספר כעובדה. ההצעה משמיטה את המספרים ואינה מכריעה.",
+      "evidence": {
+        "url": "https://money.cnn.com/1998/10/08/markets/markets130p/",
+        "excerpt": "falling almost 32 percent from its peak for the year, reached at 2,014.25 on July 20",
+        "additional": [
+          { "url": "https://mndaily.com/188448/uncategorized/dow-sinks-deeper-second-day-200-point-losses", "excerpt": "left the Dow with a 12.4 percent loss for the third quarter" },
+          { "url": "book-copy", "excerpt": "line 1354: The riskier Nasdaq composite [...] fell from 2900 to 1450, or 50 percent." }
+        ]
+      },
+      "proposal": { "old": "ובתוך שלושה חודשים איבד מדד דאו ג'ונס רבע מערכו, ונאסדק מחצית.", "new": "ובתוך שלושה חודשים ירד מדד דאו ג'ונס ירידה חדה, ונאסדק ירד עוד יותר ממנו." },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 27, "quote": "בין הנפקת נטסקייפ להשקת היאכטה גדל מדד נאסדק פי ארבעה" },
+      "problem": "שתי בעיות. א. הספר (שורה 922) מודד מ-the launching of Netscape, ולא כותב שהכוונה להנפקה. סביר יותר שהכוונה להקמה. ב. גם המספר סותר את נתוני המדד: כ-1,006 נקודות ביולי 1995, 752 בסוף 1994 ו-2,193 בסוף 1998. מההנפקה באוגוסט 1995 המדד קצת יותר מהוכפל, ומסוף 1994 הוא גדל בערך פי שלושה. ההצעה שומרת על הטיעון בלי המספר.",
+      "evidence": {
+        "url": "https://www.davemanuel.com/nasdaq-historical-data.php",
+        "excerpt": "1998 | 2,192.69",
+        "additional": [
+          { "url": "https://www.davemanuel.com/nasdaq-historical-data.php", "excerpt": "1994 | 751.96" },
+          { "url": "https://en.wikipedia.org/wiki/Closing_milestones_of_the_Nasdaq_Composite", "excerpt": "1,005.89 | July 17, 1995" },
+          { "url": "book-copy", "excerpt": "line 922: From the launching of Netscape to the launching of Hyperion [...] the Nasdaq stock exchange [...] quadrupled." }
+        ]
+      },
+      "proposal": { "old": "בין הנפקת נטסקייפ להשקת היאכטה גדל מדד נאסדק פי ארבעה, והציבור", "new": "בין הקמת נטסקייפ להשקת היאכטה עלה מדד נאסדק עלייה חדה, והציבור" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 23, "quote": "האמריקאים הוציאו על בריאות טריליון וחצי דולר בשנה, וכשליש מזה, כותב לואיס, היה בזבוז" },
+      "problem": "שני מקורות סותרים. הספר (שורה 706) כותב שבתחילת 1996 הוציאו האמריקאים 1.5 טריליון דולר בשנה על בריאות. לפי הנתונים הרשמיים ההוצאה ב-1996 הייתה 1.035 טריליון. במשפט הנוכחי הייחוס ללואיס נשמע כאילו הוא חל רק על השליש. ההצעה מעבירה אותו לתחילת המשפט, כך שיחול גם על הסכום. החישוב של קלארק נשען עליו.",
+      "evidence": {
+        "url": "https://www.cms.gov/files/document/1997fall-08pdf",
+        "excerpt": "NHE in 1996 reached $1.035 trillion, a modest increase of 4.4 percent from 1995 levels.",
+        "additional": [
+          { "url": "book-copy", "excerpt": "line 706: By early 1996 Americans were spending $1.5 trillion a year on their health care" }
+        ]
+      },
+      "proposal": { "old": "האמריקאים הוציאו על בריאות טריליון וחצי דולר בשנה, וכשליש מזה, כותב לואיס, היה בזבוז.", "new": "לפי לואיס, האמריקאים הוציאו על בריאות טריליון וחצי דולר בשנה, וכשליש מזה היה בזבוז." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "בינתיים הצטמצם חלקה של נטסקייפ בשוק הדפדפנים" },
+      "problem": "התקופה מטעה. 'בינתיים' בא אחרי ההחלטה לתבוע באוקטובר 1997, ולכן נשמע שהירידה מ-85 ל-45 אחוזים הושלמה עד אז. בספר הירידה נמדדת על פני שלוש שנים מן השיחה לעורך הדין ב-1995, כלומר עד 1998, ערב המשפט.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1534: In the three years since he phoned Gary Reback, Netscape’s share of the Internet browser market had fallen from 85 percent to 45 percent." },
+      "proposal": { "old": "בינתיים הצטמצם חלקה של נטסקייפ", "new": "בתוך שלוש שנים מאותה שיחה לעורך הדין הצטמצם חלקה של נטסקייפ" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "הביא מולר מנכ\"ל מנוסה, אד מקראקן" },
+      "problem": "התפקיד הקודם לא מדויק. לפי הספר היה מקראקן סגן נשיא מוערך בהיולט פקארד. הספר לא כותב שהיה מנכ\"ל לפני כן.",
+      "evidence": { "url": "book-copy", "excerpt": "line 396: His name was Ed McCracken, a highly regarded vice president at Hewlett-Packard." },
+      "proposal": { "old": "הביא מולר מנכ\"ל מנוסה, אד מקראקן, והבטיח לו שליטה מלאה.", "new": "הביא מולר מנכ\"ל חדש, אד מקראקן, סגן נשיא מוערך בהיולט פקארד, והבטיח לו שליטה מלאה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "לפי חוק מור, מחיר כוח המחשוב נחתך בחצי בכל שנה וחצי" },
+      "problem": "כך מנסח הספר את חוק מור (שורה 446), אבל החוק עצמו עוסק במספר הטרנזיסטורים, שמוכפל בערך כל שנתיים. שנה וחצי היא טעות נפוצה. די לייחס את הניסוח ללואיס.",
+      "evidence": {
+        "url": "https://en.wikipedia.org/wiki/Moore%27s_law",
+        "excerpt": "the number of transistors in an integrated circuit (IC) doubles about every two years",
+        "additional": [
+          { "url": "book-copy", "excerpt": "line 446: the price of computing power would fall by half every eighteen months" }
+        ]
+      },
+      "proposal": { "old": "לפי חוק מור, מחיר כוח המחשוב", "new": "לפי חוק מור, כפי שלואיס מנסח אותו, מחיר כוח המחשוב" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "וכעבור חודשיים הודיע שהכסף נגמר" },
+      "problem": "בספר הכסף עמד להיגמר, ועדיין לא נגמר.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1182: At the board meeting in September 1997 Mike Long announced he was running out of money." },
+      "proposal": { "old": "וכעבור חודשיים הודיע שהכסף נגמר.", "new": "וכעבור חודשיים הודיע שהכסף עומד להיגמר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "איך עזרה לו הרכישה של איי בי אם" },
+      "problem": "כיוון העסקה לא ברור. אפשר להבין שאיי בי אם קנתה את הלתיאון. בספר הטעות של המראיינת הפוכה, שהלתיאון קנתה את איי בי אם, וזו נקודת האבסורד של הסיפור.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2014: Now the company was being accused on the official cable channel of the speculating classes of having acquired IBM." },
+      "proposal": { "old": "איך עזרה לו הרכישה של איי בי אם.", "new": "איך עזר לו שהלתיאון קנתה את איי בי אם." },
+      "confidence": 0.85
+    }
+  ]
+}
