@@ -1,0 +1,59 @@
+{
+  "book": "sentiment-in-the-forex-market",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 45 הפסקאות נבדקו מול עותק הספר: כ-190 טענות (ספירה משוערת) של תאריכים, מספרים, שמות, כיווני תנועה וציטוטים. 4 אי-דיוקים קטנים מול העותק, והשמטה אחת של הקשר בין המחבר לברוקר שהמדד שלו מתואר. לא נמצאה טענה שאינה ניתנת לאימות. שאר הטענות תואמות את העותק, ובהן שבעת הציטוטים, מבחן המשרות, טבלת הממוצעים, נקודות הציר ושתי התחזיות. התרשימים אינם נראים בעותק הטקסט, ולכן טענות עליהם נבדקו רק מול ההסברים, הכיתובים והטבלאות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "ובשמונה עשר באפריל נקבע השפל של מדד הדולר" },
+      "problem": "בהערה לכותרת מה-1 באפריל 1995 הספר כותב על שפל רב-שנתי ב-18 באפריל, ואינו אומר שמדובר במדד הדולר. במקום אחר (שורות 3637-3638) הוא נותן את אותו תאריך לשפל של הדולר מול היֶן, ובשורה 3779 את ה-19 באפריל. השיוך למדד הדולר אינו מופיע בספר.",
+      "evidence": { "url": "book-copy", "location": "פרק 4, שורות 3782-3783; השוו 3637-3638, 3779", "excerpt": "Headline was published just two weeks before the multiyear low was formed on April 18th." },
+      "proposal": { "old": "נקבע השפל של מדד הדולר", "new": "נקבע לדולר שפל של כמה שנים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "עם ציור של מטוסי נייר מרוסקים" },
+      "problem": "הספר אומר רק שהמטוסים הופיעו על השער, ואינו אומר שזה ציור. 'תמונה' מתאימה גם לציור וגם לצילום.",
+      "evidence": { "url": "book-copy", "location": "פרק 3, שורות 2316-2317", "excerpt": "Crashed paper airplanes, made from stock certificates, were pictured on the cover." },
+      "proposal": { "old": "עם ציור של מטוסי נייר מרוסקים", "new": "עם תמונה של מטוסי נייר מרוסקים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "בפנים הגיליון צוטטו סוחרים שחזו שמונים סנט" },
+      "problem": "במאמר אין ציטוט של סוחרים. הכותב מדווח שיש סוחרים שחוזים ירידה לשמונים סנט.",
+      "evidence": { "url": "book-copy", "location": "פרק 3, שורות 2636-2637", "excerpt": "Some dealers predict that it could soon hit 80 cents" },
+      "proposal": { "old": "צוטטו סוחרים שחזו שמונים סנט", "new": "נכתב שיש סוחרים שחוזים שמונים סנט" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "באותו שבוע הוא קרא שתי ידיעות" },
+      "problem": "שתי הידיעות התפרסמו באותו שבוע, ביום שני וביום חמישי. הספר אינו אומר שסאטלי קרא אותן באותו שבוע, אלא שנתקל באחת מהן לאחרונה. בנוסח הנוכחי גם לא ברור לאיזה שבוע הכוונה.",
+      "evidence": { "url": "book-copy", "location": "פרק 6, שורות 5649-5659", "excerpt": "I recently came across an article from Reuters" },
+      "proposal": { "old": "באותו שבוע הוא קרא שתי ידיעות", "new": "הוא מביא שתי ידיעות מאותו שבוע" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "ברוקר בשם אף אקס סי אם פרסם אז" },
+      "problem": "הסיכום מציג את אף אקס סי אם כברוקר כלשהו, ובפסקה 2 מזכיר רק את דיילי אף אקס כמקום העבודה של המחבר. לפי דף המחבר באתר ויילי, סאטלי היה אסטרטג המטבעות הטכני של אותו ברוקר. זה הקשר שכדאי למאזין לדעת כשמתואר מדד של החברה. המידע אינו בעותק: אם מקבלים את ההצעה, יש להוסיף את דף ויילי לפרק המקורות ולתקן שם את המשפט 'לא נוסף לגוף הסיכום מידע מחוץ לספר'. טענת הספר שהברוקר אינו סוחר נגד לקוחותיו (שורות 5273-5274) אינה מופיעה בסיכום, וכך נכון להשאיר.",
+      "evidence": { "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470208236,descCd-authorInfo.html", "excerpt": "JAMIE SAETTELE is the Technical Currency strategist at Forex Capital Markets LLC (FXCM) in New York." },
+      "proposal": { "old": "ברוקר בשם אף אקס סי אם פרסם אז", "new": "הברוקר אף אקס סי אם, שסאטלי עבד בו כשיצא הספר, פרסם אז" },
+      "confidence": 0.85
+    }
+  ]
+}

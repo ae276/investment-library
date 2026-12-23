@@ -1,0 +1,9 @@
+{
+  "book": "sentiment-in-the-forex-market",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 5, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל השינויים בקובץ תואמים להכרעות, כולן הוחלו, ה-front matter זהה ו-lint נקי. השינויים העובדתיים אומתו מול העותק. הקשר של המחבר ל-FXCM נתמך בשני המקורות שנפתחו: דף המחבר של Wiley (אסטרטג המטבעות הטכני של FXCM) ו-Finance Magnates (DailyFX כזרוע המחקר של FXCM), והנוסח אינו חזק מהם. טענת הניטרליות של FXCM אינה מופיעה. מבנה 4 בגלל ה-blurb החסר (q1), הקראה 4 בגלל הגיית שם המחבר שלא אומתה (q2); שתי השאלות פתוחות אצל אסף."
+}

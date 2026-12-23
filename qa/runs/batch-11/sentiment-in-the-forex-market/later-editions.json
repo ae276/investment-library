@@ -1,0 +1,42 @@
+{
+  "slug": "sentiment-in-the-forex-market",
+  "copy_edition": "מהדורה ראשונה, John Wiley & Sons, 2008",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "הספר יצא באוגוסט 2008 במהדורה ראשונה. לא נמצאה מהדורה מאוחרת יותר.",
+      "source_url": "https://www.wiley-vch.de/en?isbn=9780470208236&option=com_eshop&title=Sentiment+in+the+Forex+Market&view=product",
+      "evidence": "1st edition, August 2008, ISBN 978-0-470-20823-6, 208 עמודים."
+    },
+    {
+      "fact_he": "דף אחר של Wiley מציג תאריך נובמבר 2017, אבל עם אותו ISBN, כהדפסה לפי הזמנה ובלי ציון מהדורה חדשה.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470208236.html",
+      "evidence": "November 2017, 978-0-470-20823-6, print-on-demand."
+    },
+    {
+      "fact_he": "בדף המחבר של הספר סאטלי מוצג כאסטרטג מטבעות טכני ב-FXCM. זה תפקיד מתקופת הספר.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470208236,descCd-authorInfo.html",
+      "evidence": "'Technical Currency strategist at Forex Capital Markets LLC (FXCM) in New York'"
+    },
+    {
+      "fact_he": "ב-2020 הוא מונה לאסטרטג טכני ראשי ב-Scandinavian Capital Markets.",
+      "source_url": "https://www.financemagnates.com/executives/moves/scandinavian-capital-markets-hires-ex-dailyfx-analyst-jamie-saettele/",
+      "evidence": "כתבה מ-27.4.2020: 'to assume the role of Chief Technical Strategist'"
+    },
+    {
+      "fact_he": "חברת Krilogy מציגה אותו כמנהל המחקר הטכני שלה, ומציינת שהוא מחבר הספר.",
+      "source_url": "https://www.krilogy.com/?p=8389",
+      "evidence": "'is Director of Technical Research at Krilogy'; הדף בלי תאריך."
+    },
+    {
+      "fact_he": "בפברואר 2017 קבעה ה-CFTC כי FXCM הונתה לקוחות קמעונאיים: הסתירה אינטרס בעושה שוק שלקח את הצד הנגדי לעסקאות רבות שלהם. החברה התחייבה לפרוש מהרישום ולשלם קנס של 7 מיליון דולר.",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/7528-17",
+      "evidence": "הודעה 7528-17 מ-6.2.2017; התקופה שבצו: 'between September 4, 2009 though at least 2014'."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "אין מהדורה חדשה, ולכן אין תוספת. חשוב לעורך: בפרק על מדד הסנטימנט של FXCM (SSI, עמוד 109 בקובץ) העותק אומר ש-FXCM ניטרלית ואינה סוחרת נגד לקוחותיה. אין להביא זאת כעובדה בקול המספר: או להשמיט, או לייחס לספר ולזמנו. הצו של ה-CFTC עוסק בתקופה שמ-2009, אחרי צאת הספר, ולכן אינו מוכיח שהמשפט היה שגוי ב-2008. סאטלי עבד אז ב-FXCM, וזה רקע רלוונטי למדד. תפקיד המחבר: לכתוב 'בעת כתיבת הספר'. לא נמצא דיווח על פטירה; הדף של Krilogy אינו מתוארך, ולכן לא אומת שהתפקיד בתוקף היום."
+}
