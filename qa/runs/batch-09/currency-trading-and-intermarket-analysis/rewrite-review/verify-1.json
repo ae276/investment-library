@@ -1,0 +1,9 @@
+{
+  "book": "currency-trading-and-intermarket-analysis",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 5, "structure": 5, "language": 5, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל ההכרעות שדרשו שינוי הוחלו, ואין שינוי בלי הכרעה. העובדות שהשתנו או נוספו נבדקו מול העותק ותואמות: תחזית הזהב (שורות 18416-18420), מניות מול סחורות (18157-18300), המתאמים עם הזהב (2229-2237) ושיא המניות אחרי ההיפוך (טבלה 6.1, 11996-12031). ה-front matter לא השתנה, ה-lint ריק, ויש 6 ציטוטים מסומנים. מה שעדיין מוריד ציון: השנה (q1) בדיוק, ה-blurb (q2, fidelity-16) בנאמנות, וההגייה של אינסָנָה שלא אומתה (q3) בהקראה."
+}

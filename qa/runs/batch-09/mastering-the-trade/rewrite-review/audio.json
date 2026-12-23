@@ -1,0 +1,364 @@
+{
+  "book": "mastering-the-trade",
+  "reviewer": "audio",
+  "scores": {
+    "audio": 3
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "lint נקי (0 ממצאים). נוספו 19 ממצאים: 8 major, 10 minor, 1 style. הבולט: מילים שמנוע ההקראה עלול לקרוא כמילה אחרת (מסכן, שם, עלו, לעלות, כלבנים, מאחר, אם אף). השער עובר כי אין major מכללים 1, 2, 4 או 8 ואין critical, אבל את ממצאי ה-major צריך לתקן לפני הקלטה.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "dimension": "audio",
+      "severity": "major",
+      "rule": 11,
+      "location": {
+        "paragraph": 6,
+        "quote": "מסכן כשלושה אחוזים"
+      },
+      "problem": "\"מסכן\" ו\"מסכנים\" (מלשון סיכון) עלולים להיקרא \"מִסְכֵּן\" ו\"מִסְכֵּנים\". שלוש הופעות.",
+      "proposals": [
+        {
+          "old": "מסכן כשלושה אחוזים",
+          "new": "מסַכֵּן כשלושה אחוזים"
+        },
+        {
+          "old": "לפני שמסכנים כסף",
+          "new": "לפני שמסַכְּנים כסף"
+        },
+        {
+          "old": "מסכנים שש נקודות",
+          "new": "מסַכְּנים שש נקודות"
+        }
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "audio-02",
+      "dimension": "audio",
+      "severity": "major",
+      "rule": 11,
+      "location": {
+        "paragraph": 10,
+        "quote": "את כל הכסף שם באופציות"
+      },
+      "problem": "הפועל \"שָׂם\" ייקרא \"שָׁם\" (במקום ההוא), והמשפט מאבד את הפועל.",
+      "proposals": [
+        {
+          "old": "את כל הכסף שם באופציות",
+          "new": "את כל הכסף השקיע באופציות"
+        },
+        {
+          "old": "את ההגנה הוא שם רחוק",
+          "new": "את ההגנה הוא מציב רחוק"
+        }
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "audio-03",
+      "dimension": "audio",
+      "severity": "major",
+      "rule": 11,
+      "location": {
+        "paragraph": 53,
+        "quote": "אלף מניות עלו כשבעים ותשעה אלף דולר"
+      },
+      "problem": "\"עלו\" בהקשר של מניות ואופציות נשמע כעליית ערך ולא כעלות קנייה, במיוחד כשהמשפט הבא מדבר על רווח של כשישה אלפים. המאזין יבין שהאופציות הרוויחו שישה אלפים ועוד לפני שנאמר הרווח.",
+      "evidence": {
+        "url": "book-copy",
+        "line": 9676,
+        "excerpt": "Buy 1,000 shares of EBAY stock at $79.28. Total cost is $79,280."
+      },
+      "proposals": [
+        {
+          "old": "אלף מניות עלו כשבעים ותשעה אלף דולר",
+          "new": "קניית אלף מניות דרשה כשבעים ותשעה אלף דולר"
+        },
+        {
+          "old": "ואופציות שכבר היה להן ערך ממשי עלו כשישה אלפים",
+          "new": "ולאופציות שכבר היה להן ערך ממשי נדרשו כשישה אלפים"
+        }
+      ],
+      "confidence": 0.85
+    },
+    {
+      "id": "audio-04",
+      "dimension": "audio",
+      "severity": "major",
+      "rule": 11,
+      "location": {
+        "paragraph": 62,
+        "quote": "פוזיציה אחת לא אמורה לעלות יותר משני אחוזים מהחשבון"
+      },
+      "problem": "\"לעלות\" נשמע כאן כעליית מחיר (פוזיציה שלא תעלה ביותר משני אחוזים), ולא כהפסד. בספר מדובר בתנועה נגד הסוחר.",
+      "evidence": {
+        "url": "book-copy",
+        "line": 11495,
+        "excerpt": "never let one position go against you by more than 2 percent of your account equity"
+      },
+      "proposal": {
+        "old": "פוזיציה אחת לא אמורה לעלות יותר משני אחוזים מהחשבון",
+        "new": "ההפסד בפוזיציה אחת לא אמור להיות גדול משני אחוזים מהחשבון"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "audio-05",
+      "dimension": "audio",
+      "severity": "major",
+      "rule": 11,
+      "location": {
+        "paragraph": 47,
+        "quote": "שמצוירת כלבנים, המחיר צריך לחצות את הלבנה השלישית אחורה"
+      },
+      "problem": "\"כלבנים\" עלול להיקרא ככלבים או כמילה חסרת מובן, ו\"הלבנה\" כ\"הַלְּבָנָה\" (ירח).",
+      "evidence": {
+        "url": "book-copy",
+        "line": 200,
+        "excerpt": "Using Bricks to Capture Intraday Reversals"
+      },
+      "proposal": {
+        "old": "שמצוירת כלבנים, המחיר צריך לחצות את הלבנה השלישית אחורה",
+        "new": "שמצוירת בצורת לְבֵנים, המחיר צריך לחצות את הלְבֵנה השלישית אחורה"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "audio-06",
+      "dimension": "audio",
+      "severity": "major",
+      "rule": 11,
+      "location": {
+        "paragraph": 37,
+        "quote": "אינדיקטור מאחר בהגדרה"
+      },
+      "problem": "\"מאחר\" ייקרא \"מֵאַחַר\" (כיוון ש), והטענה שאינדיקטור בא באיחור הולכת לאיבוד.",
+      "proposal": {
+        "old": "אינדיקטור מאחר בהגדרה",
+        "new": "אינדיקטור מְאַחֵר בהגדרה"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "audio-07",
+      "dimension": "audio",
+      "severity": "major",
+      "rule": 11,
+      "location": {
+        "paragraph": 24,
+        "quote": "קרס אם אף גלובל"
+      },
+      "problem": "שם הברוקר, ראשי התיבות MF, ייקרא \"אִם אַף\", והמאזין לא יזהה שם של חברה.",
+      "proposal": {
+        "old": "קרס אם אף גלובל",
+        "new": "קרסה חברת אֶם אֶף גלובל"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "audio-08",
+      "dimension": "audio",
+      "severity": "major",
+      "rule": 11,
+      "location": {
+        "paragraph": 60,
+        "quote": "ומוכר כשנורא, קרוב לתחתית"
+      },
+      "problem": "\"כשנורא\" עלול להיקרא \"כְּשֶׁנּוֹרָה\" (כשיורים), וגם בקריאה נכונה המשפט קטוע באוזן.",
+      "proposal": {
+        "old": "ומוכר כשנורא, קרוב לתחתית",
+        "new": "ומוכר כשההרגשה נוראה, קרוב לתחתית"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "audio-09",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 11,
+      "location": {
+        "paragraph": 32,
+        "quote": "קרנות גידור לוות מטבע זול כמו היֶן"
+      },
+      "problem": "\"לוות\" (לוקחות הלוואה) עלול להיקרא \"לְוַוֹת\" או \"לַוּוֹת\" (ללוות).",
+      "proposal": {
+        "old": "קרנות גידור לוות מטבע זול כמו היֶן",
+        "new": "קרנות גידור לוֹוֹת מטבע זול כמו היֶן"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "audio-10",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 11,
+      "location": {
+        "paragraph": 2,
+        "quote": "קרטר מתחיל בשיט רפטינג"
+      },
+      "problem": "\"בשיט\" בלי ניקוד עלול להיקרא לא נכון, במשפט הפתיחה של הסיפור.",
+      "proposal": {
+        "old": "קרטר מתחיל בשיט רפטינג",
+        "new": "קרטר מתחיל בשַׁיִט רפטינג"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "audio-11",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 11,
+      "location": {
+        "paragraph": 28,
+        "quote": "ממכירת אופציות מכר"
+      },
+      "problem": "\"מכר\" (אופציית מכר) עלול להיקרא \"מָכַר\".",
+      "proposals": [
+        {
+          "old": "ממכירת אופציות מכר",
+          "new": "ממכירת אופציות מֶכֶר"
+        },
+        {
+          "old": "יחס המכר לרכש",
+          "new": "יחס המֶכֶר לרכש"
+        }
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "audio-12",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 10,
+      "location": {
+        "paragraph": 1,
+        "quote": "בהוצאת מקגרו היל"
+      },
+      "problem": "McGraw ייקרא \"מקַגְרוּ\" או דומה.",
+      "proposal": {
+        "old": "בהוצאת מקגרו היל",
+        "new": "בהוצאת מֵקְגְרוֹ היל"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "audio-13",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 10,
+      "location": {
+        "paragraph": 12,
+        "quote": "הסוחר של בנק ברינגס"
+      },
+      "problem": "Barings עלול להיקרא \"בְּרינגס\", כמו המילה האנגלית bring.",
+      "proposal": {
+        "old": "הסוחר של בנק ברינגס",
+        "new": "הסוחר של בנק בֶּרינגס"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "audio-14",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 10,
+      "location": {
+        "paragraph": 7,
+        "quote": "מנגד עומדת ג'ואן,"
+      },
+      "problem": "\"ג'ואן\" עלול להיקרא \"ג'וּאָן\". מספיק לנקד בהופעה הראשונה, או בכל ההופעות בשלב ההקלטה.",
+      "proposal": {
+        "old": "מנגד עומדת ג'ואן,",
+        "new": "מנגד עומדת ג'וֹאָן,"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "audio-15",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 10,
+      "location": {
+        "paragraph": 20,
+        "quote": "שמע מפיטר בוריש"
+      },
+      "problem": "Borish עלול להיקרא \"בּוּריש\".",
+      "evidence": {
+        "url": "book-copy",
+        "line": 1785,
+        "excerpt": "I first heard from Peter Borish"
+      },
+      "proposal": {
+        "old": "שמע מפיטר בוריש",
+        "new": "שמע מפיטר בּוֹריש"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "audio-16",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 11,
+      "location": {
+        "paragraph": 8,
+        "quote": "בפרק הראשון יש גם מכתב ממריה, אשתו של קרטר."
+      },
+      "problem": "\"ממריה\" עלול להיקרא כמילה אחת לא מוכרת (\"מַמְרִיָה\") ולא כ\"מִמַּרְיָה\".",
+      "proposal": {
+        "old": "בפרק הראשון יש גם מכתב ממריה, אשתו של קרטר.",
+        "new": "בפרק הראשון יש גם מכתב מאת מריה, אשתו של קרטר."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "audio-17",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 10,
+      "location": {
+        "paragraph": 53,
+        "quote": "במניית איביי בשלוש דרכים"
+      },
+      "problem": "eBay בכתיב \"איביי\" לא מוביל להגייה \"אִי בֵּיי\". גם בהופעה השנייה (\"שאלה על איביי\") יש לכתוב כך.",
+      "proposal": {
+        "old": "במניית איביי בשלוש דרכים",
+        "new": "במניית אי־ביי בשלוש דרכים"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "audio-18",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 11,
+      "location": {
+        "paragraph": 58,
+        "quote": "אריק ניתוחי, ומוסיף תנאים"
+      },
+      "problem": "\"ניתוחי\" נשמע כעניין רפואי, והכוונה לאדם שנוטה לנתח.",
+      "proposal": {
+        "old": "אריק ניתוחי, ומוסיף תנאים",
+        "new": "אריק אנליטי, ומוסיף תנאים"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "audio-19",
+      "dimension": "audio",
+      "severity": "style",
+      "location": {
+        "paragraph": 22,
+        "quote": "השלושים חברות של דאו"
+      },
+      "problem": "צורת הדיבור \"השלושים חברות\" נשמעת משובשת בהקראה.",
+      "proposal": {
+        "old": "השלושים חברות של דאו",
+        "new": "שלושים החברות של דאו"
+      },
+      "confidence": 0.8
+    }
+  ]
+}

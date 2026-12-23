@@ -1,0 +1,127 @@
+{
+  "book": "fixed-income-securities-and-derivatives-handbook",
+  "reviewer": "coverage",
+  "scores": { "coverage": 4, "structure": 3 },
+  "summary": "מקור מבנה הספר: תוכן העניינים בעותק (שורות 99-438), שלושה חלקים ו-17 פרקים. הרעיונות המרכזיים והפסקה שבה הם מופיעים: מחיר כערך נוכחי ותשואה לפדיון (3-5); משך חיים, קמירות וגידור (6-9); ריביות מיידיות ועתידיות, עקום התשואות, מודלים והתאמת עקום (10-15); חוזים (16-17); עסקאות החלף (18-23); אופציות ומדדי הסיכון שלהן (24-30); נגזרי אשראי (31-33); אופציות מובנות (34-36); צמודות ומוצרים היברידיים (37-40); איגוח ו-CDO (41-48); תשואה אמיתית, strips, מסחר וגידור (49-54). כולם מכוסים, בפרופורציה סבירה ולפי סדר הספר. חסרים רק משכנתאות מסחריות (CMBS). אורך: לא נמסרה ספירה מכנית; ספירת אסימונים בקובץ כולו נותנת 5,969, כולל front matter ופרק המקורות, כך שהטקסט המוקרא הוא בערך 5,700 ובטווח. פתיחה וסיום קיימים, בלי חזרות ממשיות. המאזין יכול לעקוב בלי נוסחאות, אבל כמה מושגים משמשים לפני שהוסברו (ובראשם עקום התשואות), ופסקאות 26 ו-35 נשמעות כסותרות זו את זו. פסקת המהדורה השנייה מתאימה, מקוצרת, לפני פסקת הסיום (coverage-02).",
+  "findings": [
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "major",
+      "location": { "paragraph": 2, "quote": "מחיר, תשואה, סיכון ריבית ועקום התשואות" },
+      "problem": "עקום התשואות, מושג היסוד של פרקים 3-5 ו-17, לא מוסבר בשום מקום. המאזין שומע אחר כך שהעקום עולה, יורד, 'מתהפך' ומותאם, בלי לדעת שזה קו של תשואות לפי מועדי פדיון.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3459: The yield curve is a graph plotting the set of yields" },
+      "proposal": { "old": "מחיר, תשואה, סיכון ריבית ועקום התשואות.", "new": "מחיר, תשואה, סיכון ריבית ועקום התשואות. העקום הזה הוא קו שמראה איזו תשואה נותנת איגרת לכל מועד פדיון, מהקצר ועד הארוך." },
+      "confidence": 0.9
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "major",
+      "location": { "paragraph": 35, "quote": "השוק אינו מתמחר לפי הערך הצפוי" },
+      "problem": "בפסקה 26 נאמר שלפי בלאק ושולס המחיר ההוגן הוא התשלום הצפוי, מהוון להיום. בפסקה 35 נאמר שהשוק אינו מתמחר לפי הערך הצפוי. בלי הנוסחאות זה נשמע כסתירה. הספר מיישב אותה בתמחור ניטרלי לסיכון (שורות 8938-8940, 11700-11739), שהושמט מהסיכום.",
+      "evidence": { "url": "book-copy", "excerpt": "line 11701: the market does not price instruments using expected values, it is possible to derive risk-neutral probabilities" },
+      "proposal": { "old": "אם התוצאה זהה, גם המחיר חייב להיות זהה.", "new": "אם התוצאה זהה, גם המחיר חייב להיות זהה. אפשר גם להגיע לאותו מחיר בדרך אחרת: משנים את ההסתברויות של המסלולים כך שהממוצע המהוון ייתן את מחיר השוק. קוראים לזה תמחור ניטרלי לסיכון, וזה גם המובן של התשלום הצפוי במודל בלאק ושולס." },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "איגרות צמודות למדד ואיגרות מגובות משכנתאות. השלישי" },
+      "problem": "המילה 'נגזר', שבשם הספר, משמשת לכל אורכו (נגזרי אשראי, תמחור נגזרים) ולא מוסברת. להחיל יחד עם structure-01, שניהם בפסקה 2.",
+      "evidence": { "url": "book-copy", "excerpt": "Table of contents, Part Two: Selected Cash and Derivative Instruments" },
+      "proposal": { "old": "ואיגרות מגובות משכנתאות. השלישי", "new": "ואיגרות מגובות משכנתאות. נגזר, בשם הספר, הוא חוזה שערכו תלוי בנכס או בריבית שמחוצה לו. השלישי" },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "המחיר ההוגן של איגרת הוא סכום הערכים האלה." },
+      "problem": "לא נאמר שמחיר מצוטט לכל מאה של ערך נקוב. בפסקאות 6-7 המאזין שומע 'מחיר האיגרת הוא מאה', ו'ערך נקוב' מופיע בהמשך (34, 37, 39) בלי הסבר.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 645-646: Bond prices are expressed \"per 100 nominal\"—that is, as a percentage of the bond's face value." },
+      "proposal": { "old": "המחיר ההוגן של איגרת הוא סכום הערכים האלה.", "new": "המחיר ההוגן של איגרת הוא סכום הערכים האלה. נוהגים לצטט אותו לכל מאה דולר של ערך נקוב, הסכום שהמנפיק מתחייב להחזיר בפדיון." },
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-05",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "כשהתשואה שהמשקיעים דורשים עולה" },
+      "problem": "'תשואה' משמשת לפני שהוסברה. רק בפסקה 4 מוגדרת התשואה לפדיון.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 655-656: discount rate ... reflects where the bond is trading and how its return is perceived" },
+      "proposal": { "old": "כשהתשואה שהמשקיעים דורשים עולה,", "new": "כשהתשואה, הריבית השנתית שהמשקיעים דורשים על כספם, עולה," },
+      "confidence": 0.65
+    },
+    {
+      "id": "structure-06",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "אבל צריך לכייל אותו מחדש כל הזמן" },
+      "problem": "'כיול' משמש בפסקה 14 ומוסבר רק בפסקה 27.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 5325-5389, chapter 4: choosing a term-structure model and calibrating it" },
+      "proposal": { "old": "אבל צריך לכייל אותו מחדש כל הזמן", "new": "אבל צריך לכייל אותו, כלומר להתאים אותו לנתוני השוק, שוב ושוב" },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-07",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "איגרת אחת נזילה מאחרת" },
+      "problem": "'נזילה' לא מוסברת, והמאזין צריך אותה גם בפסקאות 38, 50 ו-53.",
+      "evidence": { "url": "book-copy", "excerpt": "chapter 5, lines 5450-5471: liquidity differences distort observed prices" },
+      "proposal": { "old": "איגרת אחת נזילה מאחרת,", "new": "איגרת אחת נזילה מאחרת, כלומר קל יותר לקנות ולמכור אותה," },
+      "confidence": 0.65
+    },
+    {
+      "id": "structure-08",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "מראים שהמתאם בין איגרות ממשלת ארה\"ב גבוה" },
+      "problem": "'מתאם' לא מוסבר, והגידור המתוקן נשען עליו.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 19066-19112, chapter 17: hedge analysis using correlation between yields" },
+      "proposal": { "old": "מראים שהמתאם בין איגרות ממשלת ארה\"ב גבוה", "new": "מראים שהמתאם, המידה שבה התשואות זזות יחד, בין איגרות ממשלת ארה\"ב גבוה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-09",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הספר הפעם הוא המדריך" },
+      "problem": "הטקסט ארוך מ-4,000 מילים. מוצעת חלוקה לפרקים.",
+      "evidence": { "url": "book-copy", "excerpt": "Table of contents: Part One, Part Two, Part Three" },
+      "proposal": { "chapters": [
+        { "title": "איגרת החוב: מחיר ותשואה", "paragraph": 1 },
+        { "title": "סיכון ריבית: משך חיים וקמירות", "paragraph": 6 },
+        { "title": "עקום התשואות", "paragraph": 10 },
+        { "title": "חוזים ועסקאות החלף", "paragraph": 16 },
+        { "title": "אופציות וניהול הסיכון שלהן", "paragraph": 24 },
+        { "title": "אשראי, אופציות מובנות ומוצרים מיוחדים", "paragraph": 31 },
+        { "title": "איגוח ו-CDO", "paragraph": 41 },
+        { "title": "שיקולי מסחר וסיכום", "paragraph": 49 }
+      ] },
+      "confidence": 0.8
+    },
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הפרק החמישה עשר לוקח" },
+      "problem": "איגרות מגובות משכנתאות מסחריות (CMBS), תת-פרק בפרק 14, לא מופיעות בגוף כלל, אף שבפרק המקורות נכתב שהן רק 'קוצרו'. הניגוד לפירעון המוקדם במשכנתאות למגורים מועיל למאזין. אם לא מוסיפים, לכתוב בפרק המקורות 'הושמטו'.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 15399-15403: many of them are balloon loans ... This makes CMBSs similar to plain vanilla, or bullet, bonds" },
+      "proposal": { "old": "הפרק החמישה עשר לוקח", "new": "יש גם איגרות שמגובות במשכנתאות על נכסים מסחריים. כאן הפירעון המוקדם מטריד פחות. בארצות הברית, לפי הספר, לווה מסחרי שפורע מוקדם נקנס, ולעיתים החוזה אוסר על כך לתקופה. ברבות מההלוואות האלה חלק גדול מהקרן נפרע בבת אחת, בתשלום בלון, ולכן האיגרות מתנהגות יותר כמו איגרת רגילה. השכבות נפרעות בדרך כלל לפי סדר הדירוג, מהגבוה לנמוך, והגבוה ביותר גם מוגן ביותר מהפסדים.\n\nהפרק החמישה עשר לוקח" },
+      "confidence": 0.75
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "style",
+      "location": { "paragraph": 55, "quote": "ולסיכום. שני רעיונות חוזרים לאורך הספר." },
+      "problem": "פסקת המהדורה השנייה (later-editions.json) מתאימה, כפסקה אחת מקוצרת אחרי פסקה 54 ולפני הסיום, ומסומנת בקול כמידע מחוץ לספר. לא אחרי פסקת ה-CDO (48): הפרק על ניתוח אשראי לא שייך שם והיא תקטע את המעבר לחלק השלישי. לא אחרי הסיום. אם מוסיפים, חובה לתקן בפרק המקורות את 'לא נעשה שימוש במקורות משניים, ואין בגוף הסיכום מידע מחוץ לספר' ולהוסיף את שני הקישורים מ-sources_md. דפי Wiley לא נפתחו מחדש בסבב זה.",
+      "evidence": { "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-1576603342,descCd-tableOfContents.html", "excerpt": "CDO Market Overview Since 2005 (as recorded in later-editions.json)" },
+      "proposal": { "old": "ולסיכום. שני רעיונות חוזרים לאורך הספר.", "new": "ומחוץ לספר: המהדורה שתוארה כאן יצאה לפני המשבר הפיננסי, ולכן מה שנאמר על איגוח ועל סי די או מתאר את השוק כפי שנראה לפניו. מהדורה שנייה יצאה בשנת אלפיים ועשר, ולפי דף ההוצאה היא דנה גם בהשפעת המשבר. לפי תוכן העניינים נוספו בה, בין השאר, סקירה של שוק הסי די או מאז אלפיים וחמש ופרק על ניתוח אשראי.\n\nולסיכום. שני רעיונות חוזרים לאורך הספר." },
+      "confidence": 0.7
+    }
+  ]
+}

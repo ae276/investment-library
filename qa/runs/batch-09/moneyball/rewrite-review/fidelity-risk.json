@@ -1,0 +1,370 @@
+{
+  "book": "moneyball",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של לואיס: שוק שחקני הבייסבול היה לא יעיל, ואוקלנד הענייה ניצחה כי מדדה מה באמת מביא ניצחון וקנתה אותו בזול. הסיכום מציג אותה נכון, כולל ההסתייגויות של לואיס, ולא נמצא בו תוכן מומצא. כל 55 הפסקאות נבדקו מול העותק. יש בדיוק 8 ציטוטים מסומנים (פסקאות 11, 22, 25, 26, 33, 34, 35, 39), שזו התקרה; הארוכים שבהם הם 25 מילים באנגלית, גם זה בדיוק בגבול. הבעיה העיקרית היא משפטים קרובים מאוד ללשון הספר שאינם מסומנים כציטוט. הממצא היחיד בחומרת major הוא בפסקה 25. ההשוואות לשוק ההון הן של לואיס או של דוברים בספר. אין ממצאי סיכון. השאלות q1 עד q3 נקראו, ואין עליהן מידע חדש.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 25, "quote": "מי שאינו מסוגל לדמיין אדם בתפקיד, רק מפני שלא ראה בו אדם שנראה כך" },
+      "problem": "המשפט הוא תרגום מקוצר של מה שבא בספר לפני הציטוט המסומן ואחריו. יחד עם הציטוט שצמוד אליו הוא משחזר כמעט את כל הקטע, ורק חלק ממנו מסומן כציטוט. כך הקטע חורג בפועל ממגבלת 25 המילים.",
+      "evidence": { "url": "book-copy", "excerpt": "line 530: 'The inability to envision a certain kind of person doing a certain kind of thing because you've never seen someone who looks like him do it'" },
+      "proposal": {
+        "old": "מי שאינו מסוגל לדמיין אדם בתפקיד, רק מפני שלא ראה בו אדם שנראה כך, מקטין את סיכוייו למצוא את המתאים ביותר.",
+        "new": "הצוחקים פסלו את בראון לפי גופו, ומי שבוחר כך מפסיד מועמדים טובים."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "אלדרסון תהה באיזה עסק אחר מפקידים את גורל הארגון בידי מנהל בדרג הביניים." },
+      "problem": "תרגום כמעט מילולי של ציטוט של אלדרסון, בלי סימון. למעשה זה ציטוט תשיעי, מעל תקרת 8 הציטוטים.",
+      "evidence": { "url": "book-copy", "excerpt": "line 352: 'In what other business… do you leave the fate of the organization to a middle manager?'" },
+      "proposal": {
+        "old": "אלדרסון תהה באיזה עסק אחר מפקידים את גורל הארגון בידי מנהל בדרג הביניים.",
+        "new": "אלדרסון ראה בזה היפוך של סדר ניהולי. בעיניו המאמן הוא מנהל ביניים, ולא מי שאמור לקבוע את דרכו של הארגון כולו."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "בעסק אחר, אמר, שיעור הצלחה של שניים מתוך חמישים לא היה נחשב להישג" },
+      "problem": "קרוב מאוד לציטוט ישיר של המנהל הכללי, ומוצג עם 'אמר' בלי סימון ציטוט.",
+      "evidence": { "url": "book-copy", "excerpt": "line 148: 'In what other business is two for fifty a success? If you did that in the stock market, you'd go broke.'" },
+      "proposal": {
+        "old": "בעסק אחר, אמר, שיעור הצלחה של שניים מתוך חמישים לא היה נחשב להישג, ובשוק המניות היה מוביל לפשיטת רגל.",
+        "new": "הוא לעג לענף ששמח כשרק שניים מחמישים נבחרים מצליחים, והעיר שמשקיע בבורסה לא היה שורד עם שיעור כזה."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "הנרי כתב שבשני התחומים אנשים פועלים לפי אמונות והטיות" },
+      "problem": "תרגום כמעט מילולי של שני משפטים ממכתב של ג'ון הנרי, בלי סימון.",
+      "evidence": { "url": "book-copy", "excerpt": "line 422: 'People in both fields operate with beliefs and biases. To the extent you can eliminate both and replace them with data, you gain a clear advantage.'" },
+      "proposal": {
+        "old": "הנרי כתב שבשני התחומים אנשים פועלים לפי אמונות והטיות, ומי שמחליף אותן בנתונים מקבל יתרון.",
+        "new": "הנרי ראה דמיון בין שני התחומים. לדעתו, מי שנשען על נתונים במקום על תחושה מקדים את האחרים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "הם מעדיפים מהלך שקשה להיכשל בו על פני מהלך יעיל יותר." },
+      "problem": "תרגום כמעט מילולי של ציטוט של פיט פאלמר, בלי סימון.",
+      "evidence": { "url": "book-copy", "excerpt": "line 398: 'Managers tend to pick a strategy that is least likely to fail rather than pick a strategy that is most efficient'" },
+      "proposal": {
+        "old": "הם מעדיפים מהלך שקשה להיכשל בו על פני מהלך יעיל יותר.",
+        "new": "החשש להיראות רע מוביל אותם לבחירות זהירות, גם כשיש טובות מהן."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "שחקני בייסבול עובדים לעיני שלושים אלף צופים ביציע" },
+      "problem": "שני משפטים שעוקבים אחרי שאלה של לואיס כמעט מילה במילה, כולל המספרים והסדר, בלי סימון. ההצעה נשענת גם על המשך הקטע, שבו לואיס מעריך שבמקצועות אחרים המדידה גרועה יותר.",
+      "evidence": { "url": "book-copy", "excerpt": "line 379: 'before a live audience of thirty thousand, and a television audience of millions more, what did that say about the measurement of performance in other lines of work?'" },
+      "proposal": {
+        "old": "שחקני בייסבול עובדים לעיני שלושים אלף צופים ביציע, ומיליונים בטלוויזיה, ובכל זאת אפשר לטעות מאוד בשוויים. מה זה אומר על האופן שבו מודדים אנשים במקצועות אחרים?",
+        "new": "אם טועים כל כך בהערכה של אנשים שקהל עצום צופה בעבודתם, סביר שהטעות גדולה עוד יותר במקצועות שאיש אינו צופה בהם."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "לוקחים מגיש קצת טוב מן הממוצע, נותנים לו לצבור הצלות, ונפרדים ממנו ברווח." },
+      "problem": "קרוב מאוד ללשון הספר, בלי סימון, ומיד אחרי משפט נוסף שצמוד למקור (קניית מניה, ניפוח ומכירה).",
+      "evidence": { "url": "book-copy", "excerpt": "line 559: 'take a slightly above average pitcher and drop him into the closer's role, let him accumulate some gaudy number of saves, and then sell him off'" },
+      "proposal": {
+        "old": "לוקחים מגיש קצת טוב מן הממוצע, נותנים לו לצבור הצלות, ונפרדים ממנו ברווח.",
+        "new": "גם מגיש שאינו יוצא דופן צובר הצלות אם נותנים לו את התפקיד. אז מחירו עולה, ואפשר להעביר אותו לקבוצה אחרת ברווח."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "התכונה החשובה ביותר הייתה גם זו שהיא יכלה להרשות לעצמה." },
+      "problem": "תרגום כמעט מילולי של משפט מפתח של לואיס, בלי סימון ובלי ייחוס במשפט עצמו.",
+      "evidence": { "url": "book-copy", "excerpt": "line 569: 'The one attribute most critical to the success of a baseball team was an attribute they could afford to buy.'" },
+      "proposal": {
+        "old": "התכונה החשובה ביותר הייתה גם זו שהיא יכלה להרשות לעצמה.",
+        "new": "כך גילתה, לפי לואיס, שדווקא מה שתורם לניצחון יותר מכול נמכר בזול."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "דה פודסטה הסביר ששחקנים מושלמים אינם מגיעים אליהם" },
+      "problem": "תרגום כמעט מילולי של ציטוט של דה פודסטה, בלי סימון, באותה פסקה שיש בה כבר ציטוט מסומן.",
+      "evidence": { "url": "book-copy", "excerpt": "line 603: 'We don't get the guys who are perfect… There has to be something wrong with them for them to get to us.'" },
+      "proposal": {
+        "old": "דה פודסטה הסביר ששחקנים מושלמים אינם מגיעים אליהם, ותמיד יהיה בהם פגם כלשהו.",
+        "new": "דה פודסטה לא הסתיר שאוקלנד מקבלת רק שחקנים שמשהו בהם הרתיע את האחרות."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "לשם כך קונים תכונות שהשוק מעריך פחות מדי, ומוכרים את אלה שהוא מעריך יותר מדי." },
+      "problem": "קרוב מאוד ללשון הספר, בלי סימון. בנוסף נשמטו המילים 'בשחקן בייסבול', ולכן המשפט נשמע ככלל השקעה כללי של קנייה ומכירה, ולא כתיאור של בניית קבוצה. אינו מגיע לממצא סיכון, כי הייחוס ללואיס ברור מן ההקשר.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1261: 'buy the qualities in a baseball player that the market undervalues, and sell the ones that the market overvalues'" },
+      "proposal": {
+        "old": "לשם כך קונים תכונות שהשוק מעריך פחות מדי, ומוכרים את אלה שהוא מעריך יותר מדי.",
+        "new": "לכן אוקלנד מחפשת בשחקנים יכולות שמחירן נמוך מתרומתן, ונפרדת משחקנים שמחירם גבוה מתרומתם."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "למה אוקלנד אינה מצטיינת בה יותר?" },
+      "problem": "השאלה שונתה. בספר שואלים מדוע אוקלנד אינה צוברת יותר נקודות, והתשובה היא שאחוז ההגעה לבסיס שלה ירד כי השוק השתנה. בסיכום חלק מן התשובה הפך לשאלה.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 1260-1261: 'how come the A's don't score more runs?'… 'their on-base percentage is not that great—much worse than it used to be'" },
+      "proposal": {
+        "old": "למה אוקלנד אינה מצטיינת בה יותר? לואיס משיב שהשוק השתנה, במידה רבה בגלל ההצלחה שלה.",
+        "new": "למה אוקלנד אינה צוברת יותר נקודות? לואיס משיב שהיא כבר אינה מצטיינת בהגעה לבסיס כמו פעם. הצלחתה שינתה את השוק, והתכונה הזאת התייקרה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "הוא מציע להבין את המהפכה גם כתיקון של עוול." },
+      "problem": "לואיס אינו מדבר על תיקון עוול. הוא מציע לראות במהפכה חיפוש אחר שחקנים שהשוק המעיט בערכם מסיבה לא הוגנת. המניע שהוא מתאר הוא ניצול של תמחור חסר, והניסוח בסיכום מייחס לו פרשנות מוסרית חזקה יותר.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1276: 'a search for less dramatic versions of Jackie Robinson—players who, for one unfair reason or another… had been maligned and undervalued by the market'" },
+      "proposal": {
+        "old": "הוא מציע להבין את המהפכה גם כתיקון של עוול. היא מחפשת את מי שהשוק תמחר בחסר בלי הצדקה, לא פעם רק מפני שלא נראו מתאימים.",
+        "new": "הוא מציע לראות במהפכה גם חיפוש אחר שחקנים שהשוק זלזל בהם בלי הצדקה, לא פעם בגלל המראה שלהם."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "הוא גם כותב שמעולם לא ראה בו גאון, אלא מעין סוחר מחונן, בלי כישרון למחקר." },
+      "problem": "תרגום כמעט מילולי של שיפוט על אדם חי, בלי סימון, ובהשמטת וול סטריט מן ההשוואה של לואיס.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1264: 'I'd never thought of Beane as a genius. He was more like a gifted Wall Street trader with no talent for research.'" },
+      "proposal": {
+        "old": "הוא גם כותב שמעולם לא ראה בו גאון, אלא מעין סוחר מחונן, בלי כישרון למחקר.",
+        "new": "לואיס דוחה גם את התואר גאון. הכישרון שהוא רואה בו הוא של סוחר בוול סטריט, ולא של חוקר."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "אם סילק את התקווה מן החישוב, או רק מצא לה כתובת חדשה" },
+      "problem": "משפט סיום של לואיס שמובא כמעט כלשונו, עם 'הוא כותב' ובלי סימון ציטוט.",
+      "evidence": { "url": "book-copy", "excerpt": "line 541: 'found a new way of fixing irrational hopes upon a young man, or if he had, as he hoped, eliminated hope from the equation'" },
+      "proposal": {
+        "old": "אם סילק את התקווה מן החישוב, או רק מצא לה כתובת חדשה",
+        "new": "אם השיטה שלו נקייה מתקוות שווא, או שגם היא תולה אותן בנערים"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "ההסבר שלו הוא נכונות לחשוב מחדש על הכול: איך מנהלים משחק, מי מתאים לשחק ולמה." },
+      "problem": "הרשימה עוקבת אחרי המשפט של לואיס לפי הסדר, בלי סימון.",
+      "evidence": { "url": "book-copy", "excerpt": "line 104: 'a willingness to rethink baseball: how it is managed, how it is played, who is best suited to play it, and why'" },
+      "proposal": {
+        "old": "ההסבר שלו הוא נכונות לחשוב מחדש על הכול: איך מנהלים משחק, מי מתאים לשחק ולמה.",
+        "new": "ההסבר שלו הוא שאוקלנד לא קיבלה שום הרגל של הענף כמובן מאליו, לא בניהול המשחק ולא בבחירת השחקנים."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "להציע השערה, לבדוק אותה, ולא לקבל דבר רק בזכות מי שאמר אותו" },
+      "problem": "שלושת חלקי המשפט עוקבים אחרי לשון הספר, בלי סימון.",
+      "evidence": { "url": "book-copy", "excerpt": "line 439: 'Hypothesize, test against the evidence… Don't believe a thing is true just because some famous baseball player says that it is true.'" },
+      "proposal": {
+        "old": "להציע השערה, לבדוק אותה, ולא לקבל דבר רק בזכות מי שאמר אותו",
+        "new": "לחשוב באופן עצמאי, ולהעמיד גם דעה מקובלת למבחן הנתונים"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "בקיץ מאבדות קבוצות חלשות תקווה, מבקשות לחסוך, ומוכרות שחקנים, והמחירים יורדים." },
+      "problem": "דחיסה של חמישה משפטים רצופים מן הספר לפי הסדר ובאותן מילים, בלי סימון.",
+      "evidence": { "url": "book-copy", "excerpt": "line 815: 'The bad teams lost hope. With the loss of hope came a desire to cut costs.'" },
+      "proposal": {
+        "old": "בקיץ מאבדות קבוצות חלשות תקווה, מבקשות לחסוך, ומוכרות שחקנים, והמחירים יורדים.",
+        "new": "באמצע העונה קבוצות שכבר אין להן סיכוי מעדיפות להוזיל עלויות, וההיצע הגדול של שחקנים מוריד את המחירים."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "לפי לואיס, מסחר בשחקנים אינו שונה ממסחר בניירות ערך" },
+      "problem": "המשפט מיוחס נכון ללואיס, אבל הוא תרגום כמעט מילולי של שני משפטים רצופים, בלי סימון.",
+      "evidence": { "url": "book-copy", "excerpt": "line 879: 'Trading players wasn't any different from trading stocks and bonds. A trader with better information could make a killing'" },
+      "proposal": {
+        "old": "לפי לואיס, מסחר בשחקנים אינו שונה ממסחר בניירות ערך: היתרון הוא של מי שיש לו מידע טוב יותר.",
+        "new": "לואיס רואה כאן מסחר כמו בבורסה, שבו הרווח בא ממה שהסוחר יודע והצד השני אינו יודע."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "שחקן שלא השיג הליכה אחת בכל עשר חבטות לא קודם." },
+      "problem": "בספר התנאי הוא הליכה אחת לכל עשר הופעות חבטה (at bats), ולא לכל עשר חבטות מוצלחות. בשאר הסיכום 'חבטות' פירושן חבטות מוצלחות (למשל שלוש מאות חבטות בפסקה 11), ולכן הכלל משתנה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 349: 'unless he had at least one walk in every ten bats'" },
+      "proposal": {
+        "old": "שחקן שלא השיג הליכה אחת בכל עשר חבטות לא קודם.",
+        "new": "שחקן שלא השיג לפחות הליכה אחת בכל עשרה ניסיונות חבטה לא קודם."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-20",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "המצב האופייני להצלה קל ממצבים רבים אחרים שמגישים נקלעים אליהם" },
+      "problem": "לואיס אומר שהמצב הזה מכריע פחות (less critical), לא שהוא קל יותר. הטיעון שלו הוא על חשיבות התרומה של הסוגר.",
+      "evidence": { "url": "book-copy", "excerpt": "line 559: 'clearly far less critical than a lot of other situations pitchers faced'" },
+      "proposal": {
+        "old": "המצב האופייני להצלה קל ממצבים רבים אחרים שמגישים נקלעים אליהם",
+        "new": "המצב האופייני להצלה מכריע הרבה פחות ממצבים אחרים שמגישים נקלעים אליהם"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-21",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "עשויה לצבור מעט מאוד" },
+      "problem": "בספר התוצאה היא הרבה פחות מאינסוף, והדוגמה היא נקודה אחת בתור התקפה. זה אינו מעט מאוד: נקודה בכל תור היא כתשע נקודות למשחק.",
+      "evidence": { "url": "book-copy", "excerpt": "line 565: 'it would typically be a lot less than an infinite number'… 'scored only one run in the inning'" },
+      "proposal": {
+        "old": "עשויה לצבור מעט מאוד",
+        "new": "תצבור הרבה פחות, ולפעמים רק נקודה אחת בתור התקפה"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-22",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "את קווין יוקיליס, שחקן מכללה כבד גוף, שהסקאוטים לא ראו טעם אפילו לנסוע אליו." },
+      "problem": "תיאור הגוף של אדם חי נאמר בקול הסיכום. בספר זו נקודת המבט של הסקאוטים שהתעלמו ממנו. פרק המקורות גם מצהיר שתיאורי גוף מעליבים הושמטו.",
+      "evidence": { "url": "book-copy", "excerpt": "line 154: 'What was the point of going to see that?'" },
+      "proposal": {
+        "old": "את קווין יוקיליס, שחקן מכללה כבד גוף, שהסקאוטים לא ראו טעם אפילו לנסוע אליו.",
+        "new": "את קווין יוקיליס, שחקן מכללה שהסקאוטים פסלו בגלל גופו, ולא ראו טעם אפילו לנסוע אליו."
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-23",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "היה שקוע במשבר של ביטחון עצמי" },
+      "problem": "קביעה על מצבו הנפשי של אדם חי, בלי ייחוס. בספר היא של לואיס, ונשענת על דברים שברדפורד אמר על עצמו.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 1107-1108: 'I have zero self-confidence'… 'a crisis of faith'" },
+      "proposal": {
+        "old": "היה שקוע במשבר של ביטחון עצמי",
+        "new": "היה, לפי לואיס, שקוע במשבר של ביטחון עצמי"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-24",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "אבל בסדרה של חמישה משחקים הקבוצה הגרועה ביותר תנצח" },
+      "problem": "אחרי 'לואיס מביא חישוב של פיט פאלמר' נתון חמישה עשר האחוזים נשמע כשל פאלמר. בספר לפאלמר מיוחס רק חישוב היכולת מול המזל, והנתון הזה הוא של לואיס.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1217: 'In a five-game series, the worst team in baseball will beat the best about 15 percent of the time'" },
+      "proposal": {
+        "old": "אבל בסדרה של חמישה משחקים הקבוצה הגרועה ביותר תנצח",
+        "new": "אבל בסדרה של חמישה משחקים, מוסיף לואיס, הקבוצה הגרועה ביותר תנצח"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-25",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "מכל מי שנבחרו באותו דראפט, רק הוא הוזמן" },
+      "problem": "נשמע ככל השחקנים שנבחרו בדראפט בכל הקבוצות. בספר מדובר בבחירות של אוקלנד בלבד.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1241: 'the only player from the 2002 draft so honored. Every other player in the Oakland A's 2002 draft'" },
+      "proposal": {
+        "old": "מכל מי שנבחרו באותו דראפט, רק הוא הוזמן",
+        "new": "מכל מי שאוקלנד בחרה באותו דראפט, רק הוא הוזמן"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-26",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "אחד מהם, דיק קריימר, בדק את האמונה" },
+      "problem": "הסיכום מציג את קריימר ואת פאלמר כחלק מקהילה שנוצרה סביב הספרים של ג'יימס. לפי הספר הם חקרו עוד לפניו, וג'יימס יצר להם קהל.",
+      "evidence": { "url": "book-copy", "excerpt": "line 395: 'the few hobbyists who had been active before James began writing his Abstracts'" },
+      "proposal": {
+        "old": "אחד מהם, דיק קריימר, בדק את האמונה",
+        "new": "דיק קריימר, שחקר את המשחק עוד לפני ג'יימס, בדק את האמונה"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-27",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "הוא בדק אילו חובטי מכללות הגיעו לליגה הבכירה ומדוע." },
+      "problem": "בספר דה פודסטה בדק חובטים חובבים (amateur hitters), ולא רק חובטי מכללות.",
+      "evidence": { "url": "book-copy", "excerpt": "line 244: 'studied which amateur hitters made it to the big leagues, and which did not, and why'" },
+      "proposal": {
+        "old": "הוא בדק אילו חובטי מכללות הגיעו לליגה הבכירה ומדוע.",
+        "new": "הוא בדק אילו חובטים צעירים הגיעו לליגה הבכירה, אילו לא, ומדוע."
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-28",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 42, "quote": "כאן, כותב לואיס, מתגלה פתאום ההבדל בין סחר בניירות ערך לסחר בבני אדם." },
+      "problem": "רשימת המשפטים הנוספים שקרובים ללשון הספר ואינם מסומנים. כולם מיוחסים או קצרים, ולכן אינם חובה: פסקה 4 (אוקלנד הייתה קונה את רוב המתחרות, שורה 103); 12 (שחקני מכללות משחקים יותר, מול יריבים חזקים יותר, 275); 17 (חבטה אחת בשבועיים, 371); 19 (הנוסחה טובה מכל מה שהיה בידי הקבוצות, 390); 24 (קבוצה רגילה הייתה מאושרת משלושה, 535); 25 (מסעדות צמחוניות ומכוניות חשמליות, 536); 28 (קניית מניה וניפוחה, 559); 29 (כפירה כהזדמנות, 568-569); 31 (מחיר לקבוצה עשירה, ייאוש של ענייה, 582); 34 (האיטי ביותר בקבוצה האיטית ביותר, 605); 36 (ההגעה לבסיס נשמרת עד סוף הקריירה, 647); 38 (תכונות שתומחרו כאילו אינן שוות דבר, 731); 39 (פתרונות קצרי טווח, 818); 40 (מדען ששובר מבחנות, 877); 42 (סחר בבני אדם ואי הנוחות, 934); 45 (אילו זרק מהר לא היו מוותרים עליו, 1055); 47 (הניסוי מסודר פחות, 1081); 48 (סדר הפוך לתקציבים, 1209); 50 (הסיבה היחידה שנשארה היא הכסף, וההחלטה על סטנפורד, 1230-1231); 52 (חוסר הצלחה מול חוסר נאמנות, 1249); 53 (אין להן מה ללמוד, 1268).",
+      "evidence": { "url": "book-copy", "excerpt": "line 934: 'there is a difference between trading stocks and bonds and trading human beings'" },
+      "proposal": "אם העורך רוצה להרחיק עוד את הטקסט מלשון הספר, להתחיל בפסקאות 25, 40, 42 ו-50, שבהן יש כמה משפטים קרובים ברצף. אין להוסיף סימוני ציטוט, כי הסיכום כבר בתקרה של 8.",
+      "confidence": 0.7
+    }
+  ]
+}

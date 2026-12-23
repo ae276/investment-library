@@ -1,0 +1,45 @@
+{
+  "book": "university-of-berkshire-hathaway",
+  "round": "answers",
+  "stage": "rewrite-review",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 4,
+    "coverage": 5,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "הגיית Pecaut עדיין לא אומתה. ה-why מורה להאזין לדגימה לפני ההקלטה.",
+    "ב-note כתוב \"מאספות\" ובגוף \"אסיפות\". לפי המתזמר, ה-note אושר כמו שהוא ולא ישתנה."
+  ],
+  "checks": {
+    "body": "זהה ל-HEAD, תו אחר תו, כולל פרק המקורות. 64 פסקאות.",
+    "front_matter": "נוסף רק blurb, זהה לנוסח שאסף אישר ב-q1. note ו-author_he לא השתנו.",
+    "blurb": "תואם לעותק ולגוף: רשימות מ-1986 עד 2015 (שורה 143), אינו תמליל (שורה 23), ונושאי ביטוח, תמריצים ובועות (871, 1787-1795). בלשון עבר על באפט ומאנגר, בלי ציווי ובלי ייעוץ השקעות.",
+    "buffett": "הודעת הפטירה של באפט, 1 בדצמבר 2026, בגיל 96, נפתחה (Yahoo Finance) ותואמת לפרק המקורות. זו נקודה שנשארה פתוחה ב-verify-1.",
+    "decisions_json": "נוספו רק answered ו-answer.",
+    "lint": "0 ממצאים, גם עם --include-draft. הורץ שוב אחרי תיקון המילון.",
+    "scores_kept": "fidelity ו-structure נשארו 4 מאותן סיבות כמו ב-verify-1 (משפט קרוב למקור, structure-02 שנדחה).",
+    "glossary": "כל הנקודות מהבדיקה הראשונה נסגרו. פירוט ב-recheck.",
+    "audio_score": "5. לפי הנחיית המתזמר, הגייה שתיבדק בהאזנה אינה מורידה ציון בסבב התשובות."
+  },
+  "summary": "הגוף לא השתנה, ה-blurb מדויק, ושתי הנקודות במילון נסגרו. fidelity ו-structure נשארו 4 מהסיבות שב-verify-1.",
+  "recheck": {
+    "scope": "qa/glossary.yml, מצב הקובץ מ-17:23",
+    "previous_result": "fail",
+    "closed": [
+      "הרשומה השגויה \"Wasco\" נמחקה, והספר נוסף ל-scope של \"Wesco Financial\".",
+      "הצורה הקצרה \"סאות'ווסט\" תועדה ב-why של Southwest Airlines."
+    ]
+  }
+}

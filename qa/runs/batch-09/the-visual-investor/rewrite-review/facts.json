@@ -1,0 +1,81 @@
+{
+  "book": "the-visual-investor",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-200 טענות (הערכה) ב-40 הפסקאות ובפרק המקורות מול העותק (מהדורה שנייה, 2009): ההגדרה של כל אינדיקטור ותבנית, האחוזים, הסכומים, השנים, השמות והתפקידים, ו-6 הציטוטים. לא נמצאה אף טענה שסותרת את הספר בעובדה מרכזית או משנית. 5 ממצאים, כולם minor: ניסוח אחד שחזק מהכתוב בספר (facts-02), ניסוח אחד בלי עוגן זמן (facts-03), טענה אחת על דוח חיצוני שכדאי לייחס למרפי (facts-01), ושני ממצאים על דיוק תאריך הפטירה בפרק המקורות (facts-04, facts-05). 0 טענות לא ניתנות לאימות. מגבלות: התרשימים עצמם אינם בעותק, ולכן נבדקו רק הכיתובים שלהם. מפרק 3 והלאה הטקסט נקרא בסינון ששמר את שורות הטקסט הרץ והשמיט מספרי צירים ושורות קצרות. קטע סוגי התרשימים בתחילת פרק 3 (שורות 3829-4416) לא נקרא, והסיכום אינו נשען עליו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "הדוח מצא שתבנית ראש וכתפיים הניבה רווחים מובהקים במסחר במטבעות" },
+      "problem": "המשפט נאמן לתיאור של מרפי (שורות 5317-5318), אבל הסיכום אומר אותו בקולו, כאילו הממצא חל על המסחר במטבעות בכלל. מחקר מאוחר של הפדרל ריזרב של ניו יורק (Staff Report 42) מתאר את עבודתם של אותם חוקרים, Chang ו-Osler 1997: מתוך שישה מטבעות התבנית הייתה רווחית רק מול המארק והין, וכללים טכניים אחרים עלו עליה. גם תקציר המאמר שלהם מ-1999 אומר שהכלל רווחי אבל נחות מכללים פשוטים יותר. את גוף הדוח מ-1995 לא היה אפשר לפתוח, ולכן זה אינו ממצא של סתירה. די בייחוס למרפי.",
+      "evidence": {
+        "url": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr42.pdf",
+        "excerpt": "profitable for two dollar-based exchange rates, those with the mark and the yen",
+        "additional": [
+          { "url": "book-copy", "line": "5317-5318", "excerpt": "pattern produces statistically and economically significant profits when applied to currency trading" },
+          { "url": "https://ideas.repec.org/a/ecj/econjl/v109y1999i458p636-61.html", "excerpt": "We find that the rule is profitable, but not efficient, since it is dominated by simpler trading rules." }
+        ]
+      },
+      "proposal": {
+        "old": "הדוח מצא שתבנית ראש וכתפיים הניבה רווחים מובהקים במסחר במטבעות",
+        "new": "לדברי מרפי, מסקנת הדוח היא שתבנית ראש וכתפיים הניבה רווחים מובהקים במסחר במטבעות"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "אזהרה חשובה עוד יותר היא סטייה" },
+      "problem": "הספר אינו מדרג את הסטייה מעל קניית יתר ומכירת יתר. הוא מציג אותה כמרכיב שני, בעל ערך רב, לצד הראשון (שורות 7382-7386, 7918-7919), וכאחת החוזקות הגדולות של המתנד (שורה 9144).",
+      "evidence": { "url": "book-copy", "line": "7382", "excerpt": "There’s a second element in oscillator analysis that is extremely valuable." },
+      "proposal": {
+        "old": "אזהרה חשובה עוד יותר היא סטייה",
+        "new": "אזהרה נוספת, חשובה מאוד, היא סטייה"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "ניתנו לדבריו מאז שנת אלפיים רק שלושה" },
+      "problem": "הספירה בספר מכסה את התקופה מתחילת 2000 עד תחילת 2008. בלי תאריך סיום המאזין עלול להבין שניתנו רק שלושה אותות עד היום.",
+      "evidence": { "url": "book-copy", "line": "9980-9982", "excerpt": "from the start of 2000 to early 2008. Only three monthly MACD crossings took place in those eight years" },
+      "proposal": {
+        "old": "ניתנו לדבריו מאז שנת אלפיים רק שלושה",
+        "new": "ניתנו לדבריו מתחילת שנת אלפיים ועד תחילת אלפיים ושמונה רק שלושה"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "section": "מקורות והיקף הסקירה", "quote": "הלך לעולמו בפברואר 2026, לפי דברי הזיכרון שפרסם האתר StockCharts" },
+      "problem": "החודש והשנה נכונים, אבל יש מקור ליום המדויק: דף הזיכרון של IFTA נותן 7 באוגוסט 1942 עד 7 בפברואר 2026. הדף של StockCharts, מ-6 במרץ 2026, אומר רק שנפטר בחודש שעבר. שני המקורות מתיישבים זה עם זה.",
+      "evidence": { "url": "https://ifta.memberclicks.net/murphy--john", "excerpt": "John J. Murphy August 7, 1942 – February 7, 2026" },
+      "proposal": {
+        "old": "הלך לעולמו בפברואר 2026, לפי דברי הזיכרון שפרסם האתר StockCharts",
+        "new": "הלך לעולמו ב-7 בפברואר 2026, לפי דף הזיכרון של IFTA. גם דברי הזיכרון באתר StockCharts, ממרץ 2026, מציינים שנפטר בחודש הקודם"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "section": "מקורות והיקף הסקירה", "quote": "(used only for the notice of his death)](https://articles.stockcharts.com/article/a-tribute-to-john-murphy-1942-2026/)" },
+      "problem": "משלים את facts-04: אם מוסיפים את היום המדויק, צריך להוסיף לרשימת המקורות את הדף של IFTA, שהוא המקור היחיד שנמצא ליום.",
+      "evidence": { "url": "https://ifta.memberclicks.net/murphy--john", "excerpt": "John J. Murphy August 7, 1942 – February 7, 2026" },
+      "proposal": {
+        "old": "(used only for the notice of his death)](https://articles.stockcharts.com/article/a-tribute-to-john-murphy-1942-2026/)",
+        "new": "(used only for the notice of his death)](https://articles.stockcharts.com/article/a-tribute-to-john-murphy-1942-2026/)\n- [IFTA: John J. Murphy, memorial page (used only for the dates of birth and death)](https://ifta.memberclicks.net/murphy--john)"
+      },
+      "confidence": 0.95
+    }
+  ]
+}

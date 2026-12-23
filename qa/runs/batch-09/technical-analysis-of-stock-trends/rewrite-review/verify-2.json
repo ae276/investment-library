@@ -1,0 +1,12 @@
+{
+  "book": "technical-analysis-of-stock-trends",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 5, "coverage": 5, "structure": 5, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "notes": [
+    "דיוק 4 ולשון 4 בגלל השאלות הפתוחות לאסף: note (הספר המייסד) ו-author_he. הקלטה 4 בגלל audio-17 שנדחה (הגיית בסטי ומגי, נקבעת במילון ההגייה)."
+  ],
+  "summary": "verify-01 נסגר. המשפט שלפני הציטוט בפסקה 3 מדבר על הסימנים הטכניים, ולכן בהם ושלהם ברורים. הקביעה על נוסחה מנצחת נאמנה לעותק (שורות 1116-1117) ואינה קרובה למילולי. הציטוט לא השתנה, ואין בקובץ שינוי אחר מאז סבב 1. ה-front matter זהה ו-lint נקי."
+}

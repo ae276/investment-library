@@ -1,0 +1,154 @@
+{
+  "book": "come-into-my-trading-room",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: מסחר מצליח נשען על נפש, שיטה וכסף, ומי שמחבר ביניהם הוא סוחר ממושמע שמתעד את עצמו ומגביל כל סיכון מראש. הסיכום מציג אותה נכון, עם הסייגים של אלדר ועם ייחוס ברור כמעט לכל אורכו. שני ממצאי major: דימוי הבניין בפסקה 41 מיוחס לאלדר ואינו בספר, וכלל הממוצע הנע מוצג בלי החריג המפורש שלו, שגם עסקת סיסקו שבסיכום נשענת עליו. סיכון: אין המלצה בקול הסיכום, שבעת הציטוטים מסומנים וקצרים מ-25 מילים, ואין טענה פוגענית על אדם חי מזוהה. נוסח ה-blurb המוצע (שאלה q1) נבדק מול העותק ונמצא נאמן.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 41, "quote": "רווח מרהיב הוא הקומה האחרונה של הבניין, ורק מעל רווח יציב. מתחילים, לדבריו, מנסים לבנות ממנה כלפי מטה." },
+      "problem": "דימוי הבניין והקומות אינו בספר (נבדק בחיפוש בעותק), והמילה \"לדבריו\" מייחסת אותו לאלדר. בספר יש רק סדר עדיפויות: הישרדות, רווח יציב, רווח מרהיב, ומתחילים הופכים אותו. הדימוי גם סותר את האמירה בפרק המקורות שלא נוסף לגוף הטקסט מידע מחוץ לספר.",
+      "evidence": { "url": "book-copy", "line": "9189-9192", "excerpt": "to survive, then to grind out steady gains, and finally, to make spectacular gains. Beginners tend to have those priorities reversed." },
+      "proposal": {
+        "old": "רווח מרהיב הוא הקומה האחרונה של הבניין, ורק מעל רווח יציב. מתחילים, לדבריו, מנסים לבנות ממנה כלפי מטה.",
+        "new": "אחריה בא רווח יציב, ורק בסוף רווח מרהיב. אצל מתחילים, לדבריו, סדר העדיפויות הפוך."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 21, "quote": "כשהממוצע יורד הוא מוכר בחסר, כלומר מהמר על ירידה, או ממתין." },
+      "problem": "הכלל מוצג כמוחלט, ואלדר קובע לו חריג מפורש: סטייה חיובית בין המחיר להיסטוגרמה גוברת על הממוצע. הוא חוזר על כך במסך הראשון (שורות 5345-5347). בלי החריג, עסקת סיסקו שבפסקה 55 נראית כהפרה של הכלל: המחיר היה הרחק מתחת לממוצע השבועי (שורות 11512-11515), והקנייה נשענה על סטייה.",
+      "evidence": { "url": "book-copy", "line": "3696-3698", "excerpt": "The only time when it is OK to override the message of a moving average is when trying to pick a bottom after a bullish divergence" },
+      "proposal": {
+        "old": "כשהממוצע יורד הוא מוכר בחסר, כלומר מהמר על ירידה, או ממתין.",
+        "new": "כשהממוצע יורד הוא מוכר בחסר, כלומר מהמר על ירידה, או ממתין. יש לו חריג אחד: סטייה בין המחיר להיסטוגרמה, אות שיוסבר בהמשך, מתירה לו לחפש תחתית נגד הממוצע, עם עצירה צמודה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "כלל שאינו זז" },
+      "problem": "הביטוי חזק מהמקור. אלדר קורא לזה כלל בסיסי (essential rule), ובהמשך הוא עצמו מתיר לקנות נגד המגמה אחרי סטייה חיובית. קשור ל-fidelity-02.",
+      "evidence": { "url": "book-copy", "line": "732-735", "excerpt": "The essential rule in any market is \"It's OK to buy cheap, but not OK to buy down.\"" },
+      "proposal": { "old": "כלל שאינו זז", "new": "כלל בסיסי" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "נראית לו צפופה מדי" },
+      "problem": "המאזין יבין שהעצירה קרובה מדי למחיר. הטענה של אלדר אחרת: המקום גלוי לכולם, ועצירות רבות מצטברות בו. הוא מציע להתרחק ממנו מעט לכל אחד משני הכיוונים, גם קרוב יותר.",
+      "evidence": { "url": "book-copy", "line": "6942-6944", "excerpt": "Placing stops at obvious levels is not a good idea. You are better off placing them a bit closer to protect capital or a bit farther" },
+      "proposal": { "old": "נראית לו צפופה מדי", "new": "נראית לו גלויה מדי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "האם כלל ששת האחוזים מאפשר עסקה? האם יש אות בגרף השבועי?" },
+      "problem": "ארבע השאלות עוקבות כמעט מילה במילה, ובאותו סדר, אחרי תרשים ההחלטות שבספר, בלי סימון ציטוט ובלי לומר שהתרשים של אלדר. המשפט שאחריהן (\"מוותרים\") נשמע כהוראה בקול הסיכום. זה המקום הבולט ביותר בטקסט של ניסוח קרוב למקור בלי סימון.",
+      "evidence": { "url": "book-copy", "line": "11117-11126", "excerpt": "Does the 6% Rule allow me to trade? ... Is the weekly chart giving a signal?" },
+      "proposal": {
+        "old": "את התוכנית אפשר להציג כעץ החלטות. האם כלל ששת האחוזים מאפשר עסקה? האם יש אות בגרף השבועי? האם הגרף היומי מסכים איתו? האם היחס בין היעד לעצירה משתלם? אם התשובה לאחת השאלות היא לא, מוותרים.",
+        "new": "אלדר מצייר את התוכנית גם כעץ החלטות. הענף הראשון הוא מגבלת ששת האחוזים, ואם היא כבר מוצתה הוא עוצר שם. משם הוא עובר לגרף השבועי, אחר כך ליומי, ולבסוף ליחס בין היעד לעצירה. כישלון באחד השלבים פוסל אצלו את העסקה."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "בסוף הפרק מסודרים הצעדים." },
+      "problem": "הפסקה נפתחת ברצף הוראות סתמיות (מודדים, מחשבים, קובעים), ואלדר אינו מוזכר עד אמצעה. בהאזנה זה נשמע כהנחיה של הסיכום.",
+      "evidence": { "url": "book-copy", "line": "9922-9933", "excerpt": "These are the steps of proper money management" },
+      "proposal": { "old": "בסוף הפרק מסודרים הצעדים.", "new": "בסוף הפרק אלדר מסדר את הצעדים שלו." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "תוכנית הפעולה נכתבת אחרי שעות המסחר, כשהשוק סגור, ולכל מניה יש בה שלוש שורות." },
+      "problem": "מבנה שלוש השורות הוא ההרגל האישי של אלדר, והטקסט מציג אותו ככלל סתמי. הייחוס מגיע רק כמה משפטים אחר כך.",
+      "evidence": { "url": "book-copy", "line": "10325-10326", "excerpt": "My preferred format includes three lines: Weekly, Daily, and To Do." },
+      "proposal": {
+        "old": "תוכנית הפעולה נכתבת אחרי שעות המסחר, כשהשוק סגור, ולכל מניה יש בה שלוש שורות.",
+        "new": "את תוכנית הפעולה אלדר מעדיף לכתוב אחרי שעות המסחר, כשהשוק סגור, ולכל מניה הוא מקצה בה שלוש שורות."
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": ", וטוען שהחופש" },
+      "problem": "לא ברור מי טוען: אלדר או דומינגז, שהוזכר מיד לפני כן. הטענה על הקשר בין הוצאות לחופש היא של אלדר עצמו.",
+      "evidence": { "url": "book-copy", "line": "10404-10415, 10478-10479", "excerpt": "The sooner you lower your expenses, the sooner you'll reach the moment of liberation." },
+      "proposal": { "old": ", וטוען שהחופש", "new": ". אלדר עצמו טוען שהחופש" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "גם היעדים שהוא מציב צנועים" },
+      "problem": "\"צנועים\" הוא שיפוט בקול הסיכום, והוא חל גם על עשרים אחוז בשנה. מאזין עלול להבין שתשואה כזאת קלה להשגה. אלדר אומר רק שהמספרים עשויים להיראות לקורא נמוכים.",
+      "evidence": { "url": "book-copy", "line": "11186-11188", "excerpt": "The numbers I'll give you may surprise you as low." },
+      "proposal": { "old": "גם היעדים שהוא מציב צנועים", "new": "היעדים שהוא מציב נמוכים ממה שסוחרים מצפים לשמוע" },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "הדרך שהוא מתאר היא להציג" },
+      "problem": "אלדר מונה למי שאין לו הון כמה דרכים, וניהול כסף של אחרים הוא השלישית. לחיסכון מעבודה נוספת, לצד מסחר על הנייר, הוא קורא אפשרות מציאותית יותר ממשרת סוחר. \"הדרך\" ביחיד מצמצמת את עמדתו.",
+      "evidence": { "url": "book-copy", "line": "11285-11289", "excerpt": "A more realistic option is to sharply cut expenses, get a moonlighting job, and save money as fast as you can" },
+      "proposal": { "old": "הדרך שהוא מתאר היא להציג", "new": "אפשר, לדבריו, לקצץ בהוצאות, לעבוד בעבודה נוספת ולחסוך. הדרך האחרת שהוא מתאר היא להציג" },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "בהימורים עצמם אלדר אינו מזלזל." },
+      "problem": "המשפט מרמז על יחס חיובי להימורים. אלדר מקבל הימור כבידור עם תקרה, וכותב שלמהמר מזדמן שמחפש רווח מהיר אין כמעט סיכוי.",
+      "evidence": { "url": "book-copy", "line": "631-640, 651-652", "excerpt": "has the same chance of success as an ice cube on a hot stove" },
+      "proposal": { "old": "בהימורים עצמם אלדר אינו מזלזל.", "new": "הימור לשם בידור אלדר אינו פוסל, כל עוד יש לו תקרה." },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 39, "quote": "מניה יכולה לעלות, לרדת או לדשדש, ומי שקונה אופציה מרוויח רק באחד משלושת המצבים." },
+      "problem": "המשפט קרוב מאוד לניסוח שבספר ואינו מסומן כציטוט. הייחוס לאלדר קיים במשפט שלפניו, ולכן זו הערת סגנון.",
+      "evidence": { "url": "book-copy", "line": "8430-8437", "excerpt": "A stock or a future can do one of three things: rise, fall, or stay flat." },
+      "proposal": {
+        "old": "מניה יכולה לעלות, לרדת או לדשדש, ומי שקונה אופציה מרוויח רק באחד משלושת המצבים.",
+        "new": "קונה האופציה צריך תנועה בכיוון שלו. גם תנועה הפוכה וגם שוק עומד יפסידו לו כסף, וכך שניים מתוך שלושה תרחישים פועלים נגדו."
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 14, "quote": "את המפנה בחייו הוא מתאר" },
+      "problem": "אלדר מדבר על מפנה בחיי המסחר שלו, לא בחייו בכלל.",
+      "evidence": { "url": "book-copy", "line": "2258", "excerpt": "Years ago I had an insight that changed my trading life forever." },
+      "proposal": { "old": "את המפנה בחייו הוא מתאר", "new": "את המפנה בדרכו כסוחר הוא מתאר" },
+      "confidence": 0.7
+    }
+  ]
+}

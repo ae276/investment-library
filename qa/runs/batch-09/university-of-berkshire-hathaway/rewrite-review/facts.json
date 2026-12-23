@@ -1,0 +1,139 @@
+{
+  "book": "university-of-berkshire-hathaway",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו מול העותק כל 61 הפסקאות, כ-300 טענות לפי הערכה (לא ספירה מדויקת). תשע טענות סותרות את העותק או מתוארכות לא נכון, ואחת אינה נמצאת בו בניסוח הזה. כל השאר אומתו, ובכלל זה כל המספרים, השמות ושמונת הציטוטים. לא נשארו טענות לא בדוקות. הממצא המהותי היחיד: הסיכום אומר שבאפט ומאנגר הזהירו מנגזרים בלי לומר מתי יגיע המשבר, אבל בשנת 2003 נקב מאנגר בחמש שנים. רוב שאר הממצאים הם ביטויים כמו 'באותה אסיפה' או 'אז', שבאים אחרי שנה מאוחרת יותר ולכן מצביעים בהאזנה על השנה הלא נכונה. מחוץ לעותק אומתו תאריכי הפטירה של מאנגר ושל באפט בפרק המקורות, מול המקורות שרשומים שם.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 60, "quote": "על נגזרים הזהירו השניים שנים רבות לפני המשבר, בלי לומר מתי יגיע." },
+      "problem": "לא מדויק: בשנת 2003 אמר מאנגר שיופתע אם יחיה עוד חמש שנים ולא יראה פיצוץ משמעותי. גם באפט דיבר על העשור הקרוב (שורה 596, על אסיפת 1993). הטענה 'בלי לומר מתי' היא חלק ממסקנת הסיום של הסיכום, ולכן החומרה major.",
+      "evidence": { "url": "book-copy", "line": 1651, "excerpt": "Munger stated that he would be amazed if he lives another five years and doesn’t see a significant blow up." },
+      "proposal": {
+        "old": "על נגזרים הזהירו השניים שנים רבות לפני המשבר, בלי לומר מתי יגיע.",
+        "new": "על נגזרים הזהירו השניים שנים רבות לפני המשבר. בשנת אלפיים ושלוש אמר מאנגר שיופתע אם לא יראה פיצוץ גדול בתוך חמש שנים, אבל בדרך כלל לא נקבו השניים במועד."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "גם על כוחם של מותגים דיבר באפט באותה אסיפה." },
+      "problem": "הדברים על מרלבורו, ג'ילט וקוקה קולה הם מאסיפת 1993. הפסקה הקודמת מסתיימת בשנת 2007, ולכן 'באותה אסיפה' נשמע כמו 2007.",
+      "evidence": { "url": "book-copy", "line": 555, "excerpt": "Philip Morris recently responded by dramatically cutting the price of Marlboro." },
+      "proposal": {
+        "old": "גם על כוחם של מותגים דיבר באפט באותה אסיפה.",
+        "new": "גם על כוחם של מותגים דיבר באפט, באסיפה של שנת אלף תשע מאות תשעים ושלוש."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "באותה שנה לא הבין באפט למה" },
+      "problem": "הדברים על הרעיון מספר 37 הם מאסיפת 1996. השנה האחרונה שנזכרה לפני כן היא 2012, ולכן 'באותה שנה' מצביע על שנה שגויה.",
+      "evidence": { "url": "book-copy", "line": 811, "excerpt": "To buy number one on your list equally with number 37 strikes us as madness." },
+      "proposal": {
+        "old": "באותה שנה לא הבין באפט למה",
+        "new": "בשנת אלף תשע מאות תשעים ושש לא הבין באפט למה"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "באותה אסיפה אמר באפט שתשואה" },
+      "problem": "ההערכה של ארבעה אחוזים בשנה לעשור נאמרה באסיפת 1997. הפסקה הקודמת מסתיימת באסיפת 2003, ולכן 'באותה אסיפה' מתארך את התחזית לשנה הלא נכונה.",
+      "evidence": { "url": "book-copy", "line": 869, "excerpt": "Buffett said it would not surprise him in the least if stocks averaged a 4% return over the next 10 years." },
+      "proposal": {
+        "old": "באותה אסיפה אמר באפט שתשואה",
+        "new": "בשנת אלף תשע מאות תשעים ושבע אמר באפט שתשואה"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "הרבה ממחשבתו, סיפר אז באפט, הוקדש" },
+      "problem": "הדברים הם מאסיפת 2004. השנה האחרונה בפסקה הקודמת היא 2009, ולכן 'אז' מצביע על 2009, אחרי המשבר ולא לפניו.",
+      "evidence": { "url": "book-copy", "line": 1774, "excerpt": "Buffett noted that he spends a lot of time thinking about what could go wrong in big unexpected ways." },
+      "proposal": {
+        "old": "הרבה ממחשבתו, סיפר אז באפט, הוקדש",
+        "new": "הרבה ממחשבתו, סיפר באפט בשנת אלפיים וארבע, הוקדש"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "מאנגר הוסיף הגנה משלו, והיא להסתפק במעט." },
+      "problem": "חילופי הדברים על הסתפקות במעט ועל המוצרים בחדר השני הם מאסיפת 2004. בסיכום הם באים אחרי הנתונים על סיז מאסיפת 2011, ולכן נשמעים כאילו נאמרו ב-2011.",
+      "evidence": { "url": "book-copy", "line": 1705, "excerpt": "As another line of defense, Munger suggested avoiding having “a lot of silly needs in life.”" },
+      "proposal": {
+        "old": "מאנגר הוסיף הגנה משלו, והיא להסתפק במעט.",
+        "new": "עוד באסיפה של שנת אלפיים וארבע הוסיף מאנגר הגנה משלו, והיא להסתפק במעט."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "מאנגר רמז לו שזו חריגה, ושהוא פשוט נהנה ממנה." },
+      "problem": "ההערה של מאנגר נרשמה באסיפת 2013, ולא ב-2012 כפי שעולה מרצף הפסקה.",
+      "evidence": { "url": "book-copy", "line": 3550, "excerpt": "Munger deadpanned, “I think I hear you saying that this is an exception, and you like doing it.”" },
+      "proposal": {
+        "old": "מאנגר רמז לו שזו חריגה, ושהוא פשוט נהנה ממנה.",
+        "new": "שנה אחר כך רמז לו מאנגר שזו חריגה, ושהוא פשוט נהנה ממנה."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "לסטודנטים, סיפר, היה נותן במבחן" },
+      "problem": "הדברים על המבחן לסטודנטים נאמרו באסיפת 1998 ומובאים במאמר של המחברים מאותה שנה. בסיכום הם מופיעים בתוך דברי 1999.",
+      "evidence": { "url": "book-copy", "line": 1045, "excerpt": "For the final exam, I would take an Internet company and say ‘How much is this worth?’" },
+      "proposal": {
+        "old": "לסטודנטים, סיפר, היה נותן במבחן",
+        "new": "לסטודנטים, סיפר כבר שנה קודם לכן, היה נותן במבחן"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "הוא גם העריך שהמנצחים הגדולים יהיו דווקא הקונים." },
+      "problem": "הפסקה נפתחת ב'באסיפה של שנת אלפיים', כלומר של ברקשייר. את הדברים על הקונים ועל כרטיסי הניקוב של איי בי אם אמר מאנגר באסיפה של וסקו באותה שנה.",
+      "evidence": { "url": "book-copy", "line": 1208, "excerpt": "At the Wesco Financial meeting, Munger claimed that the single biggest outcome of the Internet has been little understood: buyers are the winners." },
+      "proposal": {
+        "old": "הוא גם העריך שהמנצחים הגדולים יהיו דווקא הקונים.",
+        "new": "באסיפה של וסקו, חברה בשליטת ברקשייר, הוא העריך באותה שנה שהמנצחים הגדולים יהיו דווקא הקונים."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-10",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 57, "quote": "שבצעירותו ראה בעצמו את הלקוח החשוב ביותר שלו." },
+      "problem": "הניסוח 'הלקוח החשוב ביותר' אינו בעותק. לפי הרשימות החליט מאנגר למכור לעצמו את השעה הטובה ביותר של היום, ואת שאר הזמן למכור לעולם.",
+      "evidence": { "url": "book-copy", "line": 2288, "excerpt": "So he decided he would sell himself the best hour of the day to improving his own mind" },
+      "proposal": {
+        "old": "שבצעירותו ראה בעצמו את הלקוח החשוב ביותר שלו.",
+        "new": "שבצעירותו החליט למכור מזמנו קודם כול לעצמו, ורק את השאר לאחרים."
+      },
+      "confidence": 0.8
+    }
+  ]
+}

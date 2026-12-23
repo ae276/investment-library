@@ -1,0 +1,190 @@
+{
+  "book": "mastering-the-trade",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "עברית בהירה, במשפטים קצרים ובמשלב אחיד, והתעתיק של השמות שנבדקו עקבי. שני מקומות משנים משמעות: 'הוא נעצר פעמיים' נשמע כמעצר, ו'לא אמורה לעלות יותר משני אחוזים' נשמע כמגבלה על עלות הפוזיציה ולא על ההפסד. השאר תיקוני דקדוק וניסוח קטנים.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 62, "quote": "פוזיציה אחת לא אמורה לעלות יותר משני אחוזים מהחשבון" },
+      "problem": "'לעלות' נשמע כמחיר הרכישה של הפוזיציה. בספר הכוונה להפסד: פוזיציה לא תנוע נגד הסוחר ביותר משני אחוזים מההון.",
+      "evidence": { "url": "book-copy", "excerpt": "line 11495: never let one position go against you by more than 2 percent of your account equity" },
+      "proposal": { "old": "פוזיציה אחת לא אמורה לעלות יותר משני אחוזים מהחשבון", "new": "פוזיציה אחת לא אמורה להפסיד יותר משני אחוזים מהחשבון" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 52, "quote": "הוא נעצר פעמיים, אחת מהן אחרי ידיעה טובה על החברה" },
+      "problem": "'הוא נעצר' פירושו בעברית שהאדם נעצר. הכוונה היא שהגנת ההפסד הופעלה (stopped out).",
+      "proposal": { "old": "הוא נעצר פעמיים, אחת מהן", "new": "ההגנה הוציאה אותו פעמיים, אחת מהן" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "קרטר מתחיל בשיט רפטינג שהשתבש" },
+      "problem": "'מתחיל בשיט' מטעה בהאזנה: המילה 'בשיט' עלולה להיקרא לא נכון, והצירוף נשמע כאילו קרטר יוצא לשיט.",
+      "proposal": { "old": "קרטר מתחיל בשיט רפטינג שהשתבש", "new": "קרטר פותח בסיפור על רפטינג שהשתבש" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "רוב האנשים במצב הזה אינם יוצאים מתוך החלטה" },
+      "problem": "'יוצאים מתוך החלטה' נקרא בקריאה ראשונה כ'נובעים מהחלטה'.",
+      "proposal": { "old": "רוב האנשים במצב הזה אינם יוצאים מתוך החלטה", "new": "רוב האנשים במצב הזה לא מחליטים בעצמם לצאת" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "למשפחה שבקושי משלמת שכר דירה, אותו סיכון נראה לה אחרת לגמרי" },
+      "problem": "מבנה מסורבל: 'למשפחה ... נראה לה'. לא ברור מיד אם 'לה' היא מריה או המשפחה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 933-934: if you have three children, have a job that is barely paying the rent" },
+      "proposal": { "old": "למשפחה שבקושי משלמת שכר דירה, אותו סיכון נראה לה אחרת לגמרי", "new": "אצל משפחה שבקושי משלמת שכר דירה, אותו סיכון נראה בעיניה אחרת לגמרי" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "את כל הכסף שם באופציות שמרוויחות מירידה" },
+      "problem": "'שם' נקרא בקלות כ'שָׁם' ולא כפועל.",
+      "proposal": { "old": "את כל הכסף שם באופציות", "new": "את כל הכסף השקיע באופציות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "במסחר העקשנות הזאת מקבלת חשבון" },
+      "problem": "צירוף לא טבעי. 'מקבלת חשבון' לא אומר בעברית שמשלמים על העקשנות.",
+      "proposal": { "old": "במסחר העקשנות הזאת מקבלת חשבון", "new": "במסחר משלמים על העקשנות הזאת בכסף" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "להוסיף לעסקה מפסידה זה לתת העלאה לעובד שנתפס גונב" },
+      "problem": "חסרה מילת הדימוי, והמשפט נשמע כהגדרה מילולית.",
+      "proposal": { "old": "להוסיף לעסקה מפסידה זה לתת העלאה", "new": "להוסיף לעסקה מפסידה זה כמו לתת העלאה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "השלושים חברות של דאו נראות במבט אחד" },
+      "problem": "יידוע של מספר ושם: הצורה התקנית היא 'שלושים החברות'.",
+      "proposal": { "old": "השלושים חברות של דאו", "new": "שלושים החברות של דאו" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "שכבר יש לה ערך ממשי ושנעה לפחות שבעים סנט" },
+      "problem": "'ושנעה' קשה לקריאה בקול ועלול להיקרא לא נכון.",
+      "proposal": { "old": "ושנעה לפחות שבעים סנט", "new": "ומחירה זז לפחות בשבעים סנט" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "למחרת, אחרי שהמוכרים האלה נוקו, הגיע זינוק" },
+      "problem": "'נוקו' הוא תרגום מילולי של cleaned out ואינו מובן בעברית.",
+      "evidence": { "url": "book-copy", "excerpt": "line 9560: the naked put sellers were cleaned out" },
+      "proposal": { "old": "אחרי שהמוכרים האלה נוקו", "new": "אחרי שהמוכרים האלה נמחקו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "פרק שקרטר מחשיב לחשוב ביותר בספר" },
+      "problem": "'מחשיב לחשוב' הוא צירוף מגושם של אותו שורש.",
+      "proposal": { "old": "פרק שקרטר מחשיב לחשוב ביותר בספר", "new": "פרק שלדעת קרטר הוא החשוב ביותר בספר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "חצי מהעסקאות מספיק למי שמרוויח בהן פי שלושה" },
+      "problem": "'פי שלושה' בלי דבר להשוואה. בספר: הרווח הממוצע גדול פי שלושה מההפסד הממוצע.",
+      "evidence": { "url": "book-copy", "excerpt": "line 4208: Their winners are, on average, three times bigger than their losers." },
+      "proposal": { "old": "חצי מהעסקאות מספיק למי שמרוויח בהן פי שלושה", "new": "חצי מהעסקאות מספיק למי שהרווח הממוצע שלו גדול פי שלושה מההפסד הממוצע" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "כשהראשונות נכנסות אל תוך השנייה" },
+      "problem": "שני הצדדים הם 'רצועות' ברבים, ו'השנייה' ביחיד אינה מתאימה.",
+      "proposal": { "old": "כשהראשונות נכנסות אל תוך השנייה", "new": "כשהראשונות נכנסות אל תוך האחרות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "ואינו לוקח אות של דקות שסותר אותו" },
+      "problem": "'אות של דקות' אינו מובן. הכוונה לאות מגרף של דקות.",
+      "proposal": { "old": "ואינו לוקח אות של דקות שסותר אותו", "new": "ואינו לוקח אות מגרף של דקות אם הוא סותר אותו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "כאן חוזר הנושא של כלי העסקה" },
+      "problem": "'כלי העסקה' אינו ברור בקריאה ראשונה.",
+      "proposal": { "old": "כאן חוזר הנושא של כלי העסקה", "new": "כאן חוזרת השאלה באיזה מכשיר לבצע את העסקה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "ההבדל בין סוחר לדג זהב" },
+      "problem": "'סוחר לדג' נשמע בהאזנה כצירוף אחד (סוחר שהוא דַּיָּג, או סוחר בדגים).",
+      "proposal": { "old": "ההבדל בין סוחר לדג זהב", "new": "ההבדל בין סוחר לבין דג זהב" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 4, "quote": "סוחרים הושוו לפסיכופתים ויצאו גרוע מהם" },
+      "problem": "'יצאו גרוע' משלב דיבורי. אפשר: 'ותוצאותיהם היו גרועות משלהם'.",
+      "evidence": { "url": "book-copy", "excerpt": "line 606-607: the performance of the trading group was actually worse than that of the psychopaths" },
+      "proposal": { "old": "סוחרים הושוו לפסיכופתים ויצאו גרוע מהם", "new": "סוחרים הושוו לפסיכופתים, ותוצאותיהם היו גרועות משלהם" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 60, "quote": "ומוכר כשנורא, קרוב לתחתית" },
+      "problem": "'כשנורא' קטוע ונשמע כשגיאה בהאזנה.",
+      "proposal": { "old": "ומוכר כשנורא, קרוב לתחתית", "new": "ומוכר כשזה נורא, קרוב לתחתית" },
+      "confidence": 0.6
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Hubert Senters", "he": "יוברט סנטרס", "variants": ["הוברט סנטרס"] },
+    { "en": "Peter Borish", "he": "פיטר בוריש", "variants": [] },
+    { "en": "Eric Grywalski", "he": "אריק גריוולסקי", "variants": [] },
+    { "en": "MF Global", "he": "אם אף גלובל", "variants": [] }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "book": "technical-analysis-of-stock-trends",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: המחיר נקבע בהיצע ובביקוש ונע במגמות, ואת המפנה אפשר בדרך כלל לזהות בגרף, בהסתברות ולא בוודאות. הסיכום מציג אותה נאמנה, עם הסייגים והתקופה, ומפריד בין אדוארדס ומגי, מגי ובסטי. לא נמצאו עמדה הפוכה, תוכן מומצא או ייעוץ השקעות. נספרו 8 ציטוטים מסומנים (פסקאות 3, 5, 19, 35, 36, 45, 48, 50), בדיוק המכסה, וכולם מדויקים ובני 10 עד 22 מילים במקור. שתי אמרות וול סטריט (פסקאות 6 ו-17) מובאות כאמרות ולא נספרו. הבעיה העיקרית: משפטים רבים קרובים מאוד לתרגום מילולי בלי סימון. מאחר שהמכסה מלאה, הפתרון הוא ניסוח מחדש ולא סימון נוסף. בפסקאות 3 ו-36 המשפט הלא מסומן ממשיך ישירות ציטוט מסומן, ויחד הם ארוכים מ-25 מילים במקור. לכן הם major. הם לא סווגו כ-critical בממד הסיכון, כי ההמשך מובא בדיבור עקיף ומקוצר ולא כציטוט.",
+  "marked_quotes": {
+    "count": 8,
+    "limit": 8,
+    "longest_en_words": 22,
+    "paragraphs": [3, 5, 19, 35, 36, 45, 48, 50]
+  },
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 3, "quote": "שיטה בטוחה לנצח את השוק אינה קיימת, הוא כותב, וגם לא תהיה." },
+      "problem": "קרוב למילולי בלי סימון. שני המשפטים באים מיד אחרי ציטוט מסומן ומתרגמים את המשך אותה פסקה בהקדמה, כך שהקטע כולו משוחזר ברצף ועובר את תקרת 25 המילים.",
+      "evidence": { "url": "book-copy", "line": "1115-1120", "excerpt": "There is no such thing as a surefire method of \"beating the market\"; the authors have no hesitancy in saying that there never will be." },
+      "proposal": {
+        "old": "שיטה בטוחה לנצח את השוק אינה קיימת, הוא כותב, וגם לא תהיה. ובכל זאת הוא טוען שהידע הטכני, אם משתמשים בו בשיקול דעת, רווחי ובטוח יותר למשקיע הממוצע מכל גישה מקובלת אחרת.",
+        "new": "מי שמחפש כאן נוסחה שתנצח את השוק בכל פעם לא ימצא אותה, וגם בעתיד אדוארדס אינו מצפה לה. אף על פי כן הוא מעדיף את הניתוח הטכני, כשמשתמשים בו בשיקול דעת, על פני הדרכים המקובלות האחרות, ומייחס לו יתרון כפול למשקיע הרגיל: גם ברווח וגם בבטיחות."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 36, "quote": "הוא נמצא, הם ממשיכים, בהימנעות מהפסדים גדולים, ועם הקטנים צריך להשלים מהר." },
+      "problem": "קרוב למילולי בלי סימון, וממשיך ישירות ציטוט מסומן בן 20 מילים. יחד עם ההמשך זהו רצף של כ-40 מילים מהמקור.",
+      "evidence": { "url": "book-copy", "line": "21115-21127", "excerpt": "It is in the avoidance of large losses. (Small losses you will have to take, and as quickly as possible as warranted by the situation.)" },
+      "proposal": {
+        "old": "הוא נמצא, הם ממשיכים, בהימנעות מהפסדים גדולים, ועם הקטנים צריך להשלים מהר.",
+        "new": "מה שקובע בעיניהם הוא גודל ההפסדים: על הפסד קטן מוותרים מיד, כדי שלא יגדל."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "לדבריהם, הטעות היקרה מכולן היא לקנות מניות טובות בשלב המלהיב של שוק עולה, ולמכור אותן בשוק יורד." },
+      "problem": "קרוב למילולי בלי סימון. גם עוצמת הטענה (יותר מכל שאר הסיבות יחד) נעלמה.",
+      "evidence": { "url": "book-copy", "line": "21098-21101", "excerpt": "More money has been lost by buying perfectly good stocks in the later and most exciting phases of a Bull Market, and then selling them" },
+      "proposal": {
+        "old": "לדבריהם, הטעות היקרה מכולן היא לקנות מניות טובות בשלב המלהיב של שוק עולה, ולמכור אותן בשוק יורד.",
+        "new": "את עיקר הכסף, לטענתם, איבדו משקיעים בגלל תזמון ולא בגלל מניות גרועות: הם נכנסו למניות טובות מאוחר, כשההתלהבות בשיאה, ויצאו מהן כשמצב הרוח בשוק כבר היה ירוד."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "לדעתם, מי שמכיר את ההתנהגות הרגילה, ואינו מתפתה להאמין שהפעם יהיה אחרת, נמצא במצב טוב בהרבה ממי שמחפש את החריג." },
+      "problem": "שני משפטים רצופים קרובים למילולי בלי סימון. השני הוא המשפט הלא מסומן הארוך ביותר שנמצא. הוא מיוחס למחברים, אבל המבנה והדימויים שלהם.",
+      "evidence": { "url": "book-copy", "line": "9224-9230", "excerpt": "in the belief that \"this time will be different,\" will be far and away ahead of the fellow who looks for the exception" },
+      "proposal": {
+        "old": "אין שתי תבניות זהות, והעבר חוזר בשוק רק בקירוב. לדעתם, מי שמכיר את ההתנהגות הרגילה, ואינו מתפתה להאמין שהפעם יהיה אחרת, נמצא במצב טוב בהרבה ממי שמחפש את החריג.",
+        "new": "השוק דומה לעצמו, אבל אינו מעתיק את עצמו. המסקנה שלהם היא שעדיף להתבסס על מה שקורה ברוב המקרים, ולא להמר על המקרה יוצא הדופן, גם כשהוא מפתה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "פער כזה בין שווי משוער למחיר הוא בעיניהם הכלל, ולא היוצא מן הכלל." },
+      "problem": "קרוב למילולי בלי סימון.",
+      "evidence": { "url": "book-copy", "line": "1657-1658", "excerpt": "this wide divergence between presumed value and actual price, is not the exception; it is the rule." },
+      "proposal": {
+        "old": "פער כזה בין שווי משוער למחיר הוא בעיניהם הכלל, ולא היוצא מן הכלל.",
+        "new": "הדוגמה הזאת אינה חריגה בעיניהם, ומכאן הספק שלהם בכל ניסיון לקבוע למניה שווי."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "התבניות אינן חסינות מטעות, אבל הסיכויים, לדעתם, נוטים לטובתן." },
+      "problem": "קרוב למילולי בלי סימון, באותה פסקה שבה יש ציטוט מסומן מהקטע הסמוך.",
+      "evidence": { "url": "book-copy", "line": "1745-1746", "excerpt": "They are not infallible, it must be noted, but the odds are definitely in their favor." },
+      "proposal": {
+        "old": "התבניות אינן חסינות מטעות, אבל הסיכויים, לדעתם, נוטים לטובתן.",
+        "new": "לתבניות יש כישלונות, אבל לפי ניסיונם של המחברים הן צודקות יותר משהן טועות."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "הסגירה חשובה במיוחד, כי היא ההערכה האחרונה של השוק באותו יום, ורוב הסוחרים מתכננים לפיה את יום המחרת." },
+      "problem": "קרוב למילולי בלי סימון.",
+      "evidence": { "url": "book-copy", "line": "1897-1903", "excerpt": "the figure upon which a majority of prospective traders base their plans for the following day" },
+      "proposal": {
+        "old": "הסגירה חשובה במיוחד, כי היא ההערכה האחרונה של השוק באותו יום, ורוב הסוחרים מתכננים לפיה את יום המחרת.",
+        "new": "מכל מחירי היום הם מדגישים את הסגירה: בה מסתכם יום המסחר, ואליה מסתכלים רוב הסוחרים כשהם מחליטים מה לעשות מחר."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "הסיכוי להמשך גדול ביותר כשהמגמה מאושרת לראשונה, והוא הולך וקטן עם כל אישור נוסף." },
+      "problem": "קרוב למילולי בלי סימון.",
+      "evidence": { "url": "book-copy", "line": "2529-2536", "excerpt": "But as this Primary Trend carries on, the odds in favor of its further extension grow smaller." },
+      "proposal": {
+        "old": "הסיכוי להמשך גדול ביותר כשהמגמה מאושרת לראשונה, והוא הולך וקטן עם כל אישור נוסף.",
+        "new": "מגמה צעירה, שזה עתה אושרה, היא בעיניהם הבטוחה יותר, וכל אישור מאוחר שווה פחות מקודמו."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "ארבעת המרכיבים הכרחיים, והיעדר של אחד מהם מטיל ספק בתחזית." },
+      "problem": "קרוב למילולי בלי סימון, ובלי ייחוס במשפט עצמו.",
+      "evidence": { "url": "book-copy", "line": "4610-4612", "excerpt": "The lack of any one of them casts in doubt the forecasting value of the pattern." },
+      "proposal": {
+        "old": "ארבעת המרכיבים הכרחיים, והיעדר של אחד מהם מטיל ספק בתחזית.",
+        "new": "המחברים מתעקשים על כל ארבעת המרכיבים. תבנית שחסר בה אחד מהם אינה נחשבת אצלם בסיס אמין לתחזית."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "קנייה בשפל המדויק ומכירה בשיא המדויק הן בעיניהם מטרה שאף כלל לא השיג, ואף כלל לא ישיג." },
+      "problem": "קרוב למילולי בלי סימון.",
+      "evidence": { "url": "book-copy", "line": "7263-7264", "excerpt": "No rules or methods have ever been devised — or ever will be — to ensure buying within fractions of the Bottom" },
+      "proposal": {
+        "old": "קנייה בשפל המדויק ומכירה בשיא המדויק הן בעיניהם מטרה שאף כלל לא השיג, ואף כלל לא ישיג.",
+        "new": "לכן הם מציעים לוותר מראש על הניסיון לתפוס את השפל או את השיא עצמם."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "למה לא לחפש שיטה מהירה יותר? כי אין כזאת, עונים המחברים." },
+      "problem": "ייחוס רחב מדי. המחברים אינם אומרים שאין שיטה מהירה יותר. הם אומרים שהתבניות מאותתות בדרך כלל מוקדם יותר מתורת דאו, אבל שאף שיטה אינה תופסת את השיא או את השפל עצמם.",
+      "evidence": { "url": "book-copy", "line": "7234-7264", "excerpt": "usually \"sooner\" as compared with Dow Theory, but never at the absolute top or bottom price" },
+      "proposal": {
+        "old": "למה לא לחפש שיטה מהירה יותר? כי אין כזאת, עונים המחברים.",
+        "new": "למה לא לחפש שיטה שתתפוס את המפנה ברגע שהוא קורה? כי אין כזאת, עונים המחברים."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "שני הצדדים חובטים בכדור הלוך ושוב עד שאחד מתעייף, ולעיתים קרובות גם השחקנים עצמם אינם יודעים מי ינצח." },
+      "problem": "קרוב למילולי בלי סימון ובלי ייחוס. הדימוי הוא של המחברים, והמאזין לא יכול לדעת זאת.",
+      "evidence": { "url": "book-copy", "line": "9329-9333", "excerpt": "They bat the ball back and forth (up and down, that is) between them until ultimately, and usually quite suddenly, one team is exhausted" },
+      "proposal": {
+        "old": "שני הצדדים חובטים בכדור הלוך ושוב עד שאחד מתעייף, ולעיתים קרובות גם השחקנים עצמם אינם יודעים מי ינצח.",
+        "new": "המחברים מדמים זאת למשחק כדור בין שתי קבוצות שקולות: התוצאה מתבררת רק כשאחת מהן נשברת, ועד אז אי אפשר להמר עליה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "בדיעבד הן בולטות לעין, והחובב שוכח אלף מניות אחרות שלא יצרו פסגה כזאת" },
+      "problem": "קרוב למילולי בלי סימון.",
+      "evidence": { "url": "book-copy", "line": "9887-9892", "excerpt": "He neglects, for the moment, to consider the fact that a thousand other issues might have done the same thing, but didn't" },
+      "proposal": {
+        "old": "בדיעבד הן בולטות לעין, והחובב שוכח אלף מניות אחרות שלא יצרו פסגה כזאת, ואת אלה מביניהן שעברו את השיא הישן והמשיכו לעלות.",
+        "new": "מי שמדפדף בגרפים ישנים מוצא אותן בקלות, וכך נוצר רושם מוטעה. מניות רבות אחרות לא יצרו פסגה כזאת, וחלקן נראו בדרך אליה ואז פרצו לשיא חדש."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "אם המשולש הוא ספק והמלבן הוא עימות, התבנית המתרחבת מזכירה שוק שיצא משליטה." },
+      "problem": "שני משפטי הפתיחה עוקבים אחרי המשפט בספר, כולל ההשוואה המשולשת, בלי סימון ובלי ייחוס למחברים.",
+      "evidence": { "url": "book-copy", "line": "10861-10864", "excerpt": "the Broadening Formation may be said to suggest a market lacking intelligent sponsorship and out of control" },
+      "proposal": {
+        "old": "אם המשולש הוא ספק והמלבן הוא עימות, התבנית המתרחבת מזכירה שוק שיצא משליטה. התנודות גדלות, המחזור גבוה ולא סדיר, והציבור, בדרך כלל, נסער ונגרר אחרי שמועות.",
+        "new": "בתבנית המתרחבת התנודות הולכות וגדלות, והמחזור גבוה וקופצני. המחברים מזהים בה, ברוב המקרים, שוק שאיבד את הבלמים: הציבור הרחב מעורב בו ברגש, והשמועות מטלטלות אותו."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "לכן, הם כותבים, שיא מכירות אינו מסמן ברגיל את סוף השוק היורד." },
+      "problem": "המילה לכן מייחסת למחברים הסקה מהמקרה של 1929. הנימוק שלהם אחר: המחזיקים החלשים נפלטים בדרך כלל הרבה לפני סוף השוק היורד.",
+      "evidence": { "url": "book-copy", "line": "12740-12742", "excerpt": "weak holdings usually have been shaken out long before that stage is reached" },
+      "proposal": {
+        "old": "לכן, הם כותבים, שיא מכירות אינו מסמן ברגיל את סוף השוק היורד.",
+        "new": "שיא מכירות, הם מסבירים, אינו מגיע ברגיל בסוף השוק היורד, כי המחזיקים החלשים נפלטו מהשוק הרבה לפני כן."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "כבר בשנות השישים טענו המחברים שהפיקוח על הבורסה שינה מעט מאוד." },
+      "problem": "הסיכום הגדיר את המחברים כאדוארדס ומגי, אבל ההקדמה מדצמבר 1966 כבר מכנה את אדוארדס המנוח. הנוסח שמזכיר את 1966 אינו יכול להיות עמדה של שניהם באותן שנים.",
+      "evidence": { "url": "book-copy", "line": "957, 978, 14503-14504", "excerpt": "the late Robert D. Edwards; The chart student of 1907 would be quite at home with the charts of 1966." },
+      "proposal": {
+        "old": "כבר בשנות השישים טענו המחברים שהפיקוח על הבורסה שינה מעט מאוד.",
+        "new": "כבר בנוסח משנות השישים, אחרי מותו של אדוארדס, נטען בספר שהפיקוח על הבורסה שינה מעט מאוד."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "קווים אופקיים, כמו תקרה ורצפה, נראים לו יותר כמו אזורים, ולכן ייתכן שנדרש יותר שיקול דעת." },
+      "problem": "קרוב למילולי בלי סימון, וגם מצמצם: בסטי מדבר על קווי מגמה בכלל, ובמיוחד על האופקיים.",
+      "evidence": { "url": "book-copy", "line": "14521-14523", "excerpt": "Trend lines, especially horizontal lines seem to be more \"zones\" than hard and fast lines and more judgment might be necessary" },
+      "proposal": {
+        "old": "קווים אופקיים, כמו תקרה ורצפה, נראים לו יותר כמו אזורים, ולכן ייתכן שנדרש יותר שיקול דעת.",
+        "new": "גם בקווי מגמה, ובעיקר בקווים אופקיים, הוא מציע לראות תחום מחירים ולא גבול חד, ומשאיר לקורא יותר מקום לפרשנות."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "בפרק הזה המחברים גם מתוודים שלא מצאו אף כלל שהשוק אינו מפר אותו, ולו לעיתים נדירות." },
+      "problem": "קרוב למילולי בלי סימון.",
+      "evidence": { "url": "book-copy", "line": "15019-15021", "excerpt": "never been able to discover a rule of techniques to which the market did not, on rare occasion, produce an exception" },
+      "proposal": {
+        "old": "בפרק הזה המחברים גם מתוודים שלא מצאו אף כלל שהשוק אינו מפר אותו, ולו לעיתים נדירות.",
+        "new": "בפרק הזה יש גם וידוי: לכל כלל טכני שהמחברים מכירים נמצא, במוקדם או במאוחר, יוצא מן הכלל."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "שבירת קו היא אזהרה לא פחות מאות לפעולה, ולפעמים היא מבשרת רק תנועה הצידה." },
+      "problem": "קרוב למילולי בלי סימון.",
+      "evidence": { "url": "book-copy", "line": "19714-19717", "excerpt": "the breaking of a trendline is as much a warning as a signal to act" },
+      "proposal": {
+        "old": "שבירת קו היא אזהרה לא פחות מאות לפעולה, ולפעמים היא מבשרת רק תנועה הצידה.",
+        "new": "לא כל שבירה מחייבת פעולה, ויש שבירות שאחריהן השוק רק מדשדש."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-20",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "כאן הם משנים את דעתם, וכותבים שבתנאים של אמצע שנות החמישים הגרפים יכולים להועיל מאוד." },
+      "problem": "מי אמר מה. העדכון מתאר את תנאי 1956. אדוארדס פרש ב-1951, ובסטי כותב שקיבל את ההערות האלה ממגי. שינוי הדעה אינו של שני המחברים יחד.",
+      "evidence": { "url": "book-copy", "line": "901-902, 20045-20046, 20125-20129", "excerpt": "I discussed these subjects with Magee and received essentially the above comments which are here reproduced from the fifth edition." },
+      "proposal": {
+        "old": "כאן הם משנים את דעתם, וכותבים שבתנאים של אמצע שנות החמישים הגרפים יכולים להועיל מאוד.",
+        "new": "בעדכון מאמצע שנות החמישים, שבסטי מזהה בו את דעתו של מגי, העמדה משתנה: בתנאים של אותה תקופה, נכתב שם, הגרפים יכולים להועיל מאוד."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-21",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "מערכות מכניות אינן יודעות אם השוק נמצא במגמה." },
+      "problem": "קרוב למילולי בלי סימון, וצמוד לציטוט המסומן שאחריו. גם הסייג כמעט כל המערכות נשמט.",
+      "evidence": { "url": "book-copy", "line": "20330-20333", "excerpt": "like virtually all mechanical systems they don't know whether they are in a broadly trending market or not" },
+      "proposal": {
+        "old": "מערכות מכניות אינן יודעות אם השוק נמצא במגמה.",
+        "new": "הביקורת שלו נוגעת כמעט לכל המערכות המכניות: הן מצליחות כשיש מגמה רחבה, אבל אינן מבחינות מתי אין כזאת."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-22",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "המחשב, הוא כותב, הוא כלי חזק, אבל אינו מקבל החלטות: מחפר חופר, ואינו קובע איפה לחפור." },
+      "problem": "קרוב למילולי בלי סימון. המילים הוא כותב מחזקות את הרושם שזה ציטוט.",
+      "evidence": { "url": "book-copy", "line": "21315-21317", "excerpt": "We use a mechanical ditch digger to dig a ditch, but not to figure out where the ditch should be." },
+      "proposal": {
+        "old": "המחשב, הוא כותב, הוא כלי חזק, אבל אינו מקבל החלטות: מחפר חופר, ואינו קובע איפה לחפור.",
+        "new": "את ההחלטות הוא משאיר לאדם. המחשב דומה בעיניו למכונת חפירה: היא חוסכת עבודה, אבל מישהו אחר צריך לבחור את המקום."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-23",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "ההיגיון הוא שכל עוד התיקונים אינם מפילים את הסוחר, הוא יישאר ברגיל עם המגמה עד סופה." },
+      "problem": "קרוב למילולי בלי סימון.",
+      "evidence": { "url": "book-copy", "line": "27204-27206", "excerpt": "is not chased from his position by the corrective wave he will under normal circumstances ride the trend to its natural end" },
+      "proposal": {
+        "old": "ההיגיון הוא שכל עוד התיקונים אינם מפילים את הסוחר, הוא יישאר ברגיל עם המגמה עד סופה.",
+        "new": "ההיגיון הוא להציב את העצירה מתחת לתנודות הרגילות, כדי שהסוחר לא ייפלט מהמגמה באמצע הדרך."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-24",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "המחיר חוזר אז על ארבעים עד חמישים אחוז מהמהלך" },
+      "problem": "הניסוח חוזר על נשמע כאילו המחיר מוסיף עוד חלק מהמהלך באותו כיוון. בספר מדובר בתיקון שמבטל ארבעים עד חמישים אחוז ממנו.",
+      "evidence": { "url": "book-copy", "line": "28022-28030", "excerpt": "After a move to a new Minor Top, a stock may be expected to react: (1) about 40% to 50% of that move" },
+      "proposal": {
+        "old": "המחיר חוזר אז על ארבעים עד חמישים אחוז מהמהלך",
+        "new": "המחיר מבטל אז ארבעים עד חמישים אחוז מהמהלך"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-25",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "הגרף משקף את מה שידוע, ואינו יכול לחזות אירוע שאיש אינו יודע עליו." },
+      "problem": "קרוב למילולי בלי סימון.",
+      "evidence": { "url": "book-copy", "line": "36083-36088", "excerpt": "The chart does not and cannot forecast unforeseeable events, matters that are completely unknown to anybody." },
+      "proposal": {
+        "old": "הגרף משקף את מה שידוע, ואינו יכול לחזות אירוע שאיש אינו יודע עליו.",
+        "new": "הגרף מסכם מידע שכבר קיים בשוק, ולכן אירוע מפתיע באמת יפתיע גם את מי שקורא אותו."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-26",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "התמורה, לפי מגי, היא שקט נפשי: יהיו רווחים ויהיו הפסדים, וההחלטות כבר התקבלו." },
+      "problem": "קרוב למילולי בלי סימון, מיד אחרי ציטוט מסומן מאותו עמוד.",
+      "evidence": { "url": "book-copy", "line": "36115-36117", "excerpt": "All of this means that you will have peace of mind. You will take losses and you will make gains." },
+      "proposal": {
+        "old": "התמורה, לפי מגי, היא שקט נפשי: יהיו רווחים ויהיו הפסדים, וההחלטות כבר התקבלו.",
+        "new": "מי שעובד כך, לפי מגי, ישן טוב יותר: הוא קבע מראש מה יעשה בכל מצב, וגם הפסד אינו תופס אותו לא מוכן."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-27",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "כמו פרק 5.1, וכן פרק 23." },
+      "problem": "פרק המקורות מפרט את השכבה של בסטי, אבל לא מזכיר שלפי ההקדמה שלו הוא שכתב במידה רבה גם את פרקים 24 ו-42, שיושבים בתוך החלק של מגי. בלי זה קשה לדעת מי אמר מה.",
+      "evidence": { "url": "book-copy", "line": "397-400", "excerpt": "I have substantially rewritten Chapters 24 and 42 to reflect current ideas on portfolio management and risk management." },
+      "proposal": {
+        "old": "כמו פרק 5.1, וכן פרק 23.",
+        "new": "כמו פרק 5.1, וכן פרק 23. את פרקים 24 ו-42 שכתב בסטי מחדש במידה רבה."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-28",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "לא נוספו לגוף הסיכום משפטים מחוץ לספר." },
+      "problem": "לא מדויק. בגוף יש הערות של הסוקר עצמו, למשל בפסקה 3 (בלי נתונים לצידה), בפסקה 34 (לא בדיקה שיטתית) ובפסקה 36 (אינם מצרפים נתון). ההערות מוצדקות, אבל צריך לומר שהן של הסוקר.",
+      "evidence": { "url": "book-copy", "line": "1117-1120, 19887-19892", "excerpt": "hedging or exiting on these trend breaks proves to be the best strategy over and over again" },
+      "proposal": {
+        "old": "לא נוספו לגוף הסיכום משפטים מחוץ לספר.",
+        "new": "לא נוסף לגוף הסיכום מידע מחוץ לספר, פרט להערות קצרות של הסוקר על טענות שהובאו בלי נתונים או בלי בדיקה שיטתית."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-29",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 9, "quote": "הוא נגמר בדרך כלל לפני שכל החדשות הרעות התפרסמו." },
+      "problem": "משפט קצר שקרוב למילולי בלי סימון.",
+      "evidence": { "url": "book-copy", "line": "2322-2325", "excerpt": "it is usually over before all the bad news is \"out.\"" },
+      "proposal": {
+        "old": "הוא נגמר בדרך כלל לפני שכל החדשות הרעות התפרסמו.",
+        "new": "סופו מגיע לרוב כשעוד צפויות חדשות רעות."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-30",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 27, "quote": "דרישות ביטחונות גבוהות יותר לא מנעו פאניקות" },
+      "problem": "משפט קצר שקרוב למילולי בלי סימון.",
+      "evidence": { "url": "book-copy", "line": "14408", "excerpt": "Higher margins have not prevented Panic Collapses." },
+      "proposal": {
+        "old": "דרישות ביטחונות גבוהות יותר לא מנעו פאניקות",
+        "new": "הפאניקות נמשכו גם אחרי שהוחמרו דרישות הביטחונות"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-31",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 31, "quote": "נוסחה מדויקת אין, והסכנה הגדולה בעיניהם היא להמעיט בכוחה של ההתנגדות." },
+      "problem": "קרוב למילולי בלי סימון, בקיצור.",
+      "evidence": { "url": "book-copy", "line": "16280-16290", "excerpt": "The greatest danger in applying judgment to the measuring of these factors lies in underestimating the amount of Resistance to be expected." },
+      "proposal": {
+        "old": "נוסחה מדויקת אין, והסכנה הגדולה בעיניהם היא להמעיט בכוחה של ההתנגדות.",
+        "new": "את המשקל של כל גורם קובע שיקול הדעת, והמחברים מזהירים במיוחד מהערכת חסר של ההתנגדות."
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-32",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 43, "quote": "אין מרחק מושלם. עצירה קרובה מדי גורמת הפסדים מיותרים, ורחוקה מדי גורמת הפסדים גדולים." },
+      "problem": "קרוב למילולי בלי סימון, בקיצור.",
+      "evidence": { "url": "book-copy", "line": "26618-26623", "excerpt": "If the stop is too close, you will, of course, take unnecessary losses" },
+      "proposal": {
+        "old": "אין מרחק מושלם. עצירה קרובה מדי גורמת הפסדים מיותרים, ורחוקה מדי גורמת הפסדים גדולים.",
+        "new": "בבחירת המרחק יש תמיד פשרה בין יציאות מיותרות לבין הפסד גדול כשהמניה באמת נשברת."
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-33",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 50, "quote": "בסטי מוסיף שמי שמהמר בכסף של המשכנתה כמעט מבטיח לעצמו כישלון." },
+      "problem": "קרוב למילולי בלי סימון, בקיצור.",
+      "evidence": { "url": "book-copy", "line": "35155-35157", "excerpt": "gambling with the milk money or the mortgage payment, his failure is virtually assured" },
+      "proposal": {
+        "old": "בסטי מוסיף שמי שמהמר בכסף של המשכנתה כמעט מבטיח לעצמו כישלון.",
+        "new": "בסטי מוסיף אזהרה משלו: כסף שנועד למשכנתה אינו מתאים, בעיניו, לספקולציה."
+      },
+      "confidence": 0.65
+    }
+  ]
+}

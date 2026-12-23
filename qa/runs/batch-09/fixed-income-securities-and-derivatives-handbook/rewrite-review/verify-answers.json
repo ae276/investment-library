@@ -1,0 +1,44 @@
+{
+  "book": "fixed-income-securities-and-derivatives-handbook",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "resolved_problems": [
+    {
+      "severity": "minor",
+      "check": "glossary",
+      "location": "qa/glossary.yml:7635 (en: \"Cox, Ingersoll and Ross\")",
+      "entry": "קוקס, אינגרסול ורוס",
+      "body": "קוקס, אינגרסול וְרוֹס",
+      "problem": "הצורה במילון אינה זהה לצורה בגוף הסיכום.",
+      "action": "לשנות ל-he: \"קוקס, אינגרסול וְרוֹס\"."
+    }
+  ],
+  "checks": {
+    "body": "גוף הסיכום זהה תו בתו ל-HEAD. אין בסבב הזה שינוי בגוף, ולכן אין הכרעות עם round: answers.",
+    "lint": "node scripts/qa-lint.mjs: ‏0 ממצאים, קוד יציאה 0.",
+    "later_editions": "לא נוסף מידע ממהדורות מאוחרות בסבב הזה, ולכן לא נפתחו מקורות מחדש.",
+    "front_matter": "blurb, note ו-subtitle זהים לנוסחים שאושרו ב-q1 עד q3, ו-year נשאר 2005. בעותק: First edition published 2005.",
+    "blurb": "נכון מול העותק: בעמוד על המחבר Head of Treasury ב-KBC Financial Products, ולפני כן gilt-edged market maker. רשימת המכשירים תואמת את הגוף. המשפט \"מתי הוא נשבר\" ו\"בלי נוסחאות\" תואמים את הגוף. בלי ציווי ובלי ייעוץ השקעות.",
+    "glossary_recheck": "קוקס, אינגרסול וְרוֹס מנוקד כמו בגוף, והספר נוסף ל-scope של הרשומה המאושרת Frederick Macaulay. כל הרשומות החדשות ב-scope של הספר נבדקו שוב מול הגוף, כולל הניקוד, ואין פער. lint נקי."
+  },
+  "notes": [
+    "Black-Scholes: הספר אינו ב-scope של \"בלק ושולס\", וה-why מסביר שכאן כתוב \"בלאק ושולס\". זה תואם את הגוף.",
+    "לפי q4, להאזין לשם צ'ודרי בדגימה לפני ההקלטה."
+  ],
+  "summary": "הסיכום, ה-front matter וה-blurb תקינים ונכונים מול העותק. פערי המילון שנמצאו בבדיקה הראשונה תוקנו ואומתו: קוקס, אינגרסול וְרוֹס מנוקד כמו בגוף, והספר נוסף ל-scope של הרשומה המאושרת Frederick Macaulay. לא נשארה בעיה פתוחה."
+}

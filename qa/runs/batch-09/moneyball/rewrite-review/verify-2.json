@@ -1,0 +1,21 @@
+{
+  "book": "moneyball",
+  "round": 2,
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "שלוש הבעיות מ-verify-1.json תוקנו כלשון ההצעות, בארבעה שינויי טקסט (פסקאות 4, 31, 43 ו-52). השוואה לנוסח של סבב 1, ששוחזר מ-before.md ומההכרעות, מראה שאלה השינויים היחידים. ה-front matter ומספר הפסקאות לא השתנו, ו-lint נקי. הניסוחים החדשים תואמים את העותק (שורות 1025 ו-1254) ולא יצרו בעיה חדשה. audio נשאר 4 כי ההגייה של האטברג ושל מגננטה (audio-11, audio-12) פתוחה לדגימת ההאזנה שב-q3."
+}

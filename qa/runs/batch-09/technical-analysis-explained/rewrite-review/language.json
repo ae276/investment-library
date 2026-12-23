@@ -1,0 +1,242 @@
+{
+  "book": "technical-analysis-explained",
+  "reviewer": "language",
+  "scores": { "language": 2 },
+  "summary": "העברית בהירה וטבעית ברוב הטקסט, והמונחים והשמות תואמים את הסיכום המאושר של מרפי ואת המילון המאושר. הציון נקבע לפי ארבעה ממצאי major: מילים שבהקראה יובנו אחרת (מאות, מידע, ירד, ההקדמה). כולם נפתרים בתיקון נקודתי.",
+  "glossary_candidates": [
+    { "en": "Martin J. Pring", "he": "מרטין פרינג", "variants": [] },
+    { "en": "H. M. Gartley", "he": "גרטלי", "variants": [] },
+    { "en": "KST (Know Sure Thing)", "he": "קיי אס טי", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 32, "quote": "הרווח הממוצע מאות קנייה היה" },
+      "problem": "\"מאות קנייה\" (מ- ואות) נקרא בקלות כ\"מֵאוֹת קנייה\", כלומר מאות קניות.",
+      "proposal": { "old": "הרווח הממוצע מאות קנייה היה", "new": "הרווח הממוצע לכל אות קנייה היה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "ההקדמה הארוכה היא גם מלכודת." },
+      "problem": "\"ההקדמה\" נשמעת כהקדמה של הספר. הכוונה לפרק הזמן הארוך שבו קו העולות והיורדות מקדים את המדדים.",
+      "proposal": { "old": "ההקדמה הארוכה היא גם מלכודת.", "new": "הזמן הארוך שבו הקו מקדים את המדדים הוא גם מלכודת." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 29, "quote": "לא הוכחה שהמחיר ירד." },
+      "problem": "\"ירד\" ייקרא כעבר (המחיר כבר ירד). בספר הכוונה לעתיד: האות היחסי אינו מלמד שהמחיר יֵרד.",
+      "evidence": { "url": "book-copy", "excerpt": "line 11372: not an absolute sell signal—that is, one indicating that the price will go down" },
+      "proposal": { "old": "לא הוכחה שהמחיר ירד.", "new": "לא הוכחה שהמחיר עומד לרדת." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 53, "quote": "באחרית הדבר פרינג עובר מידע לפעולה" },
+      "problem": "\"מידע\" (מ- וידע) ייקרא כ\"מֵידָע\", והמשפט יישמע כ\"עובר מידע לפעולה\".",
+      "proposal": { "old": "פרינג עובר מידע לפעולה", "new": "פרינג עובר מן הידיעה אל המעשה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "בניגוד לדעה שהוא מביא, פרינג משייך לקבוצה המפגרת" },
+      "problem": "\"בניגוד לדעה שהוא מביא\" אינו מובן בקריאה ראשונה: לא ברור איזו דעה ומי מביא אותה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 13157: Some people believe that technology is a leading sector. However, this chart shows that this is not the case" },
+      "proposal": { "old": "גם את רוב מניות הטכנולוגיה, בניגוד לדעה שהוא מביא, פרינג משייך לקבוצה המפגרת.", "new": "יש הסוברים שהטכנולוגיה היא ענף מוביל, אבל פרינג משייך גם את רוב המניות שלה לקבוצה המפגרת." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "את המילה נטייה הוא מדגיש בכוונה." },
+      "problem": "המילה \"נטייה\" לא הופיעה בפסקה (רק \"נוטים\"), ולכן ההפניה אליה תלויה באוויר.",
+      "proposal": { "old": "את המילה נטייה הוא מדגיש בכוונה.", "new": "מדובר בנטייה בלבד, והוא מדגיש זאת." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "אותה קוטעות מגמות ביניים" },
+      "problem": "המבנה ההפוך \"אותה קוטעות... ואותן קוטעות\" קשה להבנה בשמיעה, ו\"אותן\" נשמע כ\"אותן מגמות\".",
+      "proposal": { "old": "אותה קוטעות מגמות ביניים, של שישה שבועות עד תשעה חודשים, ואותן קוטעות מגמות קצרות, של שבועיים עד ארבעה שבועות.", "new": "את המגמה הראשית קוטעות מגמות ביניים, של שישה שבועות עד תשעה חודשים, ואת אלה קוטעות מגמות קצרות, של שבועיים עד ארבעה שבועות." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "בכל מחזור השווקים מפגרים זה אחרי זה בזמן אחר" },
+      "problem": "\"בזמן אחר\" נשמע כ\"במועד אחר\". הכוונה שאורך הפיגור משתנה ממחזור למחזור.",
+      "proposal": { "old": "בכל מחזור השווקים מפגרים זה אחרי זה בזמן אחר", "new": "אורך הפיגור בין השווקים משתנה ממחזור למחזור" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "מהלך חזק נוטה להחזיר מעט" },
+      "problem": "\"להחזיר\" במובן של תיקון הוא תרגום שאילה, ובשמיעה לא ברור מה מוחזר ולמי.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2423: the smaller in magnitude the primary intermediate-term movement was, the larger the retracement tended to be" },
+      "proposal": { "old": "מהלך חזק נוטה להחזיר מעט, ומהלך חלש נוטה להחזיר הרבה.", "new": "אחרי מהלך חזק התיקון נוטה למחוק רק חלק קטן ממנו, ואחרי מהלך חלש, חלק גדול." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "זה לוקח לו ארבעה שבועות" },
+      "problem": "\"זה לוקח לו\" הוא משלב דיבורי.",
+      "proposal": { "old": "זה לוקח לו ארבעה שבועות עד שלושה חודשים", "new": "התיקון נמשך ארבעה שבועות עד שלושה חודשים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "משתתפים חזקים ומיודעים" },
+      "problem": "\"מיודעים\" אינו המילה המקובלת ל-informed, ונשמע כ\"מיודע\" במובן הדקדוקי או כ\"מיודענו\".",
+      "proposal": { "old": "משתתפים חזקים ומיודעים", "new": "משתתפים חזקים ובעלי ידע" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "קבוצות מיודעות יותר" },
+      "problem": "אותה מילה כמו ב-language-11.",
+      "proposal": { "old": "קבוצות מיודעות יותר", "new": "קבוצות שיודעות יותר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "חברת חשמל תנודתית הרבה פחות ממניית כרייה" },
+      "problem": "השוואה בין חברה לבין מניה.",
+      "proposal": { "old": "חברת חשמל תנודתית הרבה פחות ממניית כרייה", "new": "מניה של חברת חשמל תנודתית הרבה פחות ממניית כרייה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "להחזיק כמה תקופות" },
+      "problem": "\"להחזיק\" בלי מושא הוא תרגום שאילה של hold.",
+      "proposal": { "old": "להחזיק כמה תקופות", "new": "להחזיק מעמד כמה תקופות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "הקו היחסי רועש יותר מהמחיר, ולכן הוא מעדיף" },
+      "problem": "\"הוא\" נשמע כמתייחס לקו היחסי ולא לפרינג.",
+      "proposal": { "old": "הקו היחסי רועש יותר מהמחיר, ולכן הוא מעדיף", "new": "הקו היחסי רועש יותר מהמחיר, ולכן פרינג מעדיף" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "פרינג מזכיר נהג זהיר" },
+      "problem": "\"מזכיר נהג\" נשמע כאילו פרינג מזכיר משהו לנהג, או דומה לנהג. הכוונה לדימוי.",
+      "proposal": { "old": "פרינג מזכיר נהג זהיר, שאינו שופט", "new": "פרינג מביא דימוי של נהג זהיר, שאינו שופט" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "שהוא האמין מכולם" },
+      "problem": "\"האמין\" עלול להיקרא כפועל (הֶאֱמין).",
+      "proposal": { "old": "לדבריו אפשר לטעון שהוא האמין מכולם.", "new": "לדבריו אפשר לטעון שזה המחזור האמין ביותר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "ומשתנה עצמאי לגמרי מהמחיר" },
+      "problem": "\"ומשתנה\" נשמע כפועל, ו\"עצמאי מ\" הוא תרגום שאילה.",
+      "proposal": { "old": "ומשתנה עצמאי לגמרי מהמחיר", "new": "והוא משתנה שאינו תלוי כלל במחיר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "לדעת קהל מנוגדת מוקדש פרק משלה." },
+      "problem": "פתיחת פסקה ב\"לדעת קהל\" נשמעת תחילה כ\"לדעתו של קהל\" או כ\"לָדַעַת\".",
+      "proposal": { "old": "לדעת קהל מנוגדת מוקדש פרק משלה.", "new": "פרק נפרד מוקדש לדעת הקהל המנוגדת." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "מחקה את החשבון" },
+      "problem": "\"מחקה\" עלול להיקרא \"מְחַקָּה\" במקום \"מָחֲקָה\".",
+      "proposal": { "old": "מחקה את החשבון בתוך", "new": "חיסלה את החשבון בתוך" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "ענווה, עקשנות, מחשבה עצמאית" },
+      "problem": "\"עקשנות\" נושאת מטען שלילי. בספר העקרון הוא Tenacity: לא לשנות דעה כשהמצב הטכני לא השתנה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 21803: Tenacity... the technical position has not changed, the original opinion should not be changed either" },
+      "proposal": { "old": "ענווה, עקשנות, מחשבה עצמאית", "new": "ענווה, דבקות, מחשבה עצמאית" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "חלקם בחוכמה שבדיעבד" },
+      "problem": "חסר פועל, והצירוף קשה להבנה בשמיעה.",
+      "proposal": { "old": "חלקם בחוכמה שבדיעבד", "new": "שחלקה נעשה בחוכמה שבדיעבד" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 19, "quote": "הפיתוי הוא להריץ מחשב" },
+      "problem": "\"להריץ מחשב\" אינו צירוף מקובל.",
+      "proposal": { "old": "להריץ מחשב ולמצוא", "new": "להריץ בדיקות במחשב ולמצוא" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 22, "quote": "רוב מי שפותחים מתנד" },
+      "problem": "\"לפתוח מתנד\" אינו צירוף מקובל.",
+      "proposal": { "old": "רוב מי שפותחים מתנד", "new": "רוב מי שמסתכלים במתנד" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 47, "quote": "את אלף תשע מאות עשרים ותשע ואת אלף תשע מאות שישים ושש" },
+      "problem": "שנה בלי המילה \"שיא\" או \"שנת\" אחרי \"את\" נשמעת כמספר.",
+      "proposal": { "old": "הוא משייך את אלף תשע מאות עשרים ותשע ואת אלף תשע מאות שישים ושש", "new": "הוא משייך את השיאים של אלף תשע מאות עשרים ותשע ושל אלף תשע מאות שישים ושש" },
+      "confidence": 0.8
+    }
+  ]
+}

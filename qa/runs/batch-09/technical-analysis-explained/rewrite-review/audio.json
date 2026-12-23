@@ -1,0 +1,265 @@
+{
+ "book": "technical-analysis-explained",
+ "reviewer": "audio",
+ "scores": {
+  "audio": 4
+ },
+ "gates": {
+  "audio": "pass"
+ },
+ "summary": "ה-lint נקי (0 ממצאים). נוספו 15 ממצאים: 3 major ו-12 minor. הבעיה הבולטת: מילים דו-משמעיות בלי ניקוד, ובראשן \"מאות קנייה\", \"האמין מכולם\" ו\"מקבל הנשמה\". הציטוטים מסומנים בקול ושמות לועזיים תואמים למילון. אין ממצא מכללים 1, 2, 4 או 8.",
+ "findings": [
+  {
+   "id": "audio-01",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "major",
+   "location": {
+    "paragraph": 32,
+    "quote": "הרווח הממוצע מאות קנייה"
+   },
+   "problem": "\"מאות קנייה\" ייקרא מֵאוֹת (מאות, במספר) ולא מֵאוֹת (מהאות). המאזין ישמע \"מאות קניות\".",
+   "evidence": {
+    "url": "book-copy",
+    "excerpt": "line 12257: \"The average gain for all bull signals ... was 27 percent\""
+   },
+   "proposal": {
+    "old": "הרווח הממוצע מאות קנייה",
+    "new": "הרווח הממוצע לכל אות קנייה"
+   },
+   "confidence": 0.95
+  },
+  {
+   "id": "audio-02",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "major",
+   "location": {
+    "paragraph": 34,
+    "quote": "לדבריו אפשר לטעון שהוא האמין מכולם"
+   },
+   "problem": "\"הוא האמין מכולם\" ייקרא הֶאֱמִין (האמין בכולם או יותר מכולם) ולא הָאָמִין (המהימן).",
+   "evidence": {
+    "url": "book-copy",
+    "excerpt": "line 14100: \"arguably the most reliable of the cycles\""
+   },
+   "proposal": {
+    "old": "לדבריו אפשר לטעון שהוא האמין מכולם",
+    "new": "לדבריו אפשר לטעון שהוא המחזור שאפשר לסמוך עליו יותר מעל כל האחרים"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "audio-03",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "major",
+   "location": {
+    "paragraph": 42,
+    "quote": "לטובע שמקבל הנשמה"
+   },
+   "problem": "\"מקבל הנשמה\" עלול להיקרא הַנְּשָׁמָה (מקבל את הנשמה), והדימוי משתבש.",
+   "proposal": {
+    "old": "לטובע שמקבל הנשמה",
+    "new": "לטובע שעושים לו הַנְשָׁמָה"
+   },
+   "confidence": 0.7
+  },
+  {
+   "id": "audio-04",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 26,
+    "quote": "ביטוי שפירושו לדעת דבר בטוח"
+   },
+   "problem": "\"לדעת דבר בטוח\" עלול להיקרא לְדַעַת (לפי דעתו של), וזה פירוש שם המדד.",
+   "proposal": {
+    "old": "ביטוי שפירושו לדעת דבר בטוח",
+    "new": "ביטוי שפירושו לָדַעַת דבר בטוח"
+   },
+   "confidence": 0.65
+  },
+  {
+   "id": "audio-05",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 27,
+    "quote": "תרשימי נקודה וספרה"
+   },
+   "problem": "\"וספרה\" עלול להיקרא וְסִפְּרָה (ואמרה) או וְסָפְרָה. זה שם של סוג תרשים.",
+   "proposal": {
+    "old": "תרשימי נקודה וספרה",
+    "new": "תרשימי נקודה וְסִפְרָה"
+   },
+   "confidence": 0.7
+  },
+  {
+   "id": "audio-06",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 21,
+    "quote": "המתנדים נכשלים"
+   },
+   "problem": "זו ההופעה הראשונה של המונח \"מתנד\", ובלי ניקוד הוא עלול להיקרא מִתְנַדִּים.",
+   "proposal": {
+    "old": "המתנדים נכשלים",
+    "new": "הַמַּתְנֵדִים נכשלים"
+   },
+   "confidence": 0.55
+  },
+  {
+   "id": "audio-07",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 21,
+    "quote": "ומאט עוד לפני שהוא מתחיל ליפול"
+   },
+   "problem": "\"ומאט\" בלי ניקוד עלול להיקרא וּמַט (מט) ולא וּמֵאֵט.",
+   "proposal": {
+    "old": "ומאט עוד לפני שהוא מתחיל ליפול",
+    "new": "ומתחיל להאט עוד לפני שהוא נופל"
+   },
+   "confidence": 0.6
+  },
+  {
+   "id": "audio-08",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 11,
+    "quote": "התורה גם מאחרת."
+   },
+   "problem": "\"מאחרת\" עלול להיקרא מֵאַחֶרֶת (מתורה אחרת) ולא מְאַחֶרֶת.",
+   "proposal": {
+    "old": "התורה גם מאחרת.",
+    "new": "התורה גם מגיבה באיחור."
+   },
+   "confidence": 0.55
+  },
+  {
+   "id": "audio-09",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 4,
+    "quote": "כבר גילם אותה במחיר"
+   },
+   "problem": "\"גילם\" במשמעות priced in עלול להיקרא גִּילָם (הגיל שלהם) או גָּלַם.",
+   "proposal": {
+    "old": "כבר גילם אותה במחיר",
+    "new": "כבר הביא אותה בחשבון במחיר"
+   },
+   "confidence": 0.45
+  },
+  {
+   "id": "audio-10",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 6,
+    "quote": "אותה קוטעות מגמות ביניים, של שישה שבועות עד תשעה חודשים, ואותן קוטעות מגמות קצרות"
+   },
+   "problem": "סדר מושא לפני נושא עם \"אותה\" ו\"אותן\": באוזן קשה לדעת מי קוטע את מי.",
+   "proposal": {
+    "old": "אותה קוטעות מגמות ביניים, של שישה שבועות עד תשעה חודשים, ואותן קוטעות מגמות קצרות",
+    "new": "את המגמה הראשית קוטעות מגמות ביניים, של שישה שבועות עד תשעה חודשים, ואת אלה קוטעות מגמות קצרות"
+   },
+   "confidence": 0.75
+  },
+  {
+   "id": "audio-11",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 33,
+    "quote": "בניגוד לדעה שהוא מביא,"
+   },
+   "problem": "\"בניגוד לדעה שהוא מביא\" נשמע כאילו פרינג סותר את דעתו שלו. בספר זו דעה של אחרים.",
+   "evidence": {
+    "url": "book-copy",
+    "excerpt": "line 13157: \"Some people believe that technology is a leading sector. However, this chart shows that this is not the case\""
+   },
+   "proposal": {
+    "old": "בניגוד לדעה שהוא מביא,",
+    "new": "אף שיש הרואים בהן ענף מוביל,"
+   },
+   "confidence": 0.8
+  },
+  {
+   "id": "audio-12",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 33,
+    "quote": "פרינג משייך לקבוצה המפגרת"
+   },
+   "problem": "\"הקבוצה המפגרת\" נשמעת באוזן ככינוי פוגעני ולא כקבוצה שמגיבה באיחור.",
+   "proposal": {
+    "old": "פרינג משייך לקבוצה המפגרת",
+    "new": "פרינג משייך לקבוצת הענפים שמפגרים אחרי האחרים"
+   },
+   "confidence": 0.5
+  },
+  {
+   "id": "audio-13",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 28,
+    "quote": "מי שקנו באזור הזה והפסידו שמחים לצאת"
+   },
+   "problem": "בלי פסיק \"והפסידו שמחים\" נשמע ברצף אחד, כאילו הפסידו ושמחו.",
+   "proposal": {
+    "old": "מי שקנו באזור הזה והפסידו שמחים לצאת",
+    "new": "מי שקנו באזור הזה והפסידו, שמחים לצאת"
+   },
+   "confidence": 0.55
+  },
+  {
+   "id": "audio-14",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 42,
+    "quote": "הטבלה שלו כוללת"
+   },
+   "problem": "הפניה לטבלה שהמאזין אינו רואה, ושלא הוזכרה קודם.",
+   "proposal": {
+    "old": "הטבלה שלו כוללת",
+    "new": "הרשימה שלו כוללת"
+   },
+   "confidence": 0.7
+  },
+  {
+   "id": "audio-15",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 53,
+    "quote": "מציג את גלי אליוט"
+   },
+   "problem": "\"את גלי אליוט\" עלול להיקרא כשם של אדם, גָּלִי אליוט. זו ההופעה הראשונה בגוף.",
+   "proposal": {
+    "old": "מציג את גלי אליוט",
+    "new": "מציג את תורת הגלים של אליוט"
+   },
+   "confidence": 0.45
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "book": "moneyball",
+ "run": "batch-09",
+ "round": "rewrite-review",
+ "reviewer": "audio",
+ "scores": {
+  "audio": 4
+ },
+ "gates": {
+  "audio": "pass"
+ },
+ "summary": "0 ממצאי lint (גם עם רשומות טיוטה במילון). 13 ממצאים נוספים: 4 major, 9 minor. הבעיה הבולטת: הומוגרפים ש-TTS עלול לקרוא לא נכון ('לא קודם', 'הקשה', 'מאי הבנה', 'והתיש'). מספרים, ציטוטים ('בלשונו') ואורך משפטים תקינים, ו'בִּין' מנוקד בכל מקום. אין major מכללים 1, 2, 4 או 8, ולכן השער עובר.",
+ "findings": [
+  {
+   "id": "audio-01",
+   "reviewer": "audio",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "major",
+   "location": {
+    "paragraph": 16,
+    "quote": "לא קודם"
+   },
+   "problem": "'קודם' כאן הוא פועל (קֻדַּם), ומנוע יקרא כנראה 'קוֹדֶם' (לפני כן). המשפט מאבד את משמעותו.",
+   "proposal": {
+    "old": "לא קודם",
+    "new": "לא עלה בדרגה"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "audio-02",
+   "reviewer": "audio",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "major",
+   "location": {
+    "paragraph": 26,
+    "quote": "רק חבר אחד הקשה, פול וולקר"
+   },
+   "problem": "'הקשה' (הִקְשָׁה, שאל קושיה) ייקרא כנראה 'הַקָּשֶׁה': 'רק חבר אחד הקשה'.",
+   "proposal": {
+    "old": "רק חבר אחד הקשה, פול וולקר",
+    "new": "רק חבר אחד ערער על כך, פול וולקר"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "audio-03",
+   "reviewer": "audio",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "major",
+   "location": {
+    "paragraph": 29,
+    "quote": "באה מאי הבנה של"
+   },
+   "problem": "'מאי' עלול להישמע כחודש מאי, והמשפט לא מובן בהאזנה.",
+   "proposal": {
+    "old": "באה מאי הבנה של",
+    "new": "באה מחוסר הבנה של"
+   },
+   "confidence": 0.7
+  },
+  {
+   "id": "audio-04",
+   "reviewer": "audio",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "major",
+   "location": {
+    "paragraph": 38,
+    "quote": "והתיש מגישים"
+   },
+   "problem": "'והתיש' עלול להיקרא 'וְהַתַּיִשׁ' (העז הזכר) במקום 'וְהִתִּישׁ'.",
+   "proposal": {
+    "old": "והתיש מגישים",
+    "new": "והִתיש מגישים"
+   },
+   "confidence": 0.65
+  },
+  {
+   "id": "audio-05",
+   "reviewer": "audio",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 40,
+    "quote": "כמה שחקני הרכב"
+   },
+   "problem": "'הרכב' עלול להיקרא 'הָרֶכֶב' (מכונית).",
+   "proposal": {
+    "old": "כמה שחקני הרכב",
+    "new": "כמה שחקנים מן ההֶרכב"
+   },
+   "confidence": 0.55
+  },
+  {
+   "id": "audio-06",
+   "reviewer": "audio",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 35,
+    "quote": "מטה את הסיכויים"
+   },
+   "problem": "'מטה' עלול להיקרא 'מַטָּה' או 'מַטֵּה'.",
+   "proposal": {
+    "old": "מטה את הסיכויים",
+    "new": "מַטֶה את הסיכויים"
+   },
+   "confidence": 0.6
+  },
+  {
+   "id": "audio-07",
+   "reviewer": "audio",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 20,
+    "quote": "יקרבו את הגדרות במגרש"
+   },
+   "problem": "'הגדרות' עלול להיקרא 'הַגְדָּרוֹת' (definitions) במקום 'הַגְּדֵרוֹת'.",
+   "proposal": {
+    "old": "יקרבו את הגדרות במגרש",
+    "new": "יקרבו את הגְדֵרות במגרש"
+   },
+   "confidence": 0.6
+  },
+  {
+   "id": "audio-08",
+   "reviewer": "audio",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 22,
+    "quote": "לטעות מאוד בשוויים"
+   },
+   "problem": "'בשוויים' קשה להגייה ולהבנה בהאזנה, ועלול להיקרא כמילה אחרת.",
+   "proposal": {
+    "old": "לטעות מאוד בשוויים",
+    "new": "לטעות מאוד בהערכת השווי שלהם"
+   },
+   "confidence": 0.55
+  },
+  {
+   "id": "audio-09",
+   "reviewer": "audio",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 25,
+    "quote": "בצחוק הזה לקח"
+   },
+   "problem": "'לקח' עלול להיקרא 'לָקַח' (פועל).",
+   "proposal": {
+    "old": "בצחוק הזה לקח",
+    "new": "בצחוק הזה לֶקח"
+   },
+   "confidence": 0.5
+  },
+  {
+   "id": "audio-10",
+   "reviewer": "audio",
+   "dimension": "audio",
+   "rule": 10,
+   "severity": "minor",
+   "location": {
+    "paragraph": 36,
+    "quote": "היכן יעמוד ארט האו כדי"
+   },
+   "problem": "Art Howe נהגה 'הַאוּ'. 'האו' עלול להיקרא 'הָאוֹ' או 'הַאוֹ', והוא נשמע כמילה ולא כשם. לנקד גם בשני האזכורים האחרים ('בארט האו' בפסקה 16, 'ארט האו, לניו יורק' בפסקה 50).",
+   "proposal": {
+    "old": "היכן יעמוד ארט האו כדי",
+    "new": "היכן יעמוד ארט הַאוּ כדי"
+   },
+   "confidence": 0.7
+  },
+  {
+   "id": "audio-11",
+   "reviewer": "audio",
+   "dimension": "audio",
+   "rule": 10,
+   "severity": "minor",
+   "location": {
+    "paragraph": 37,
+    "quote": "שייך לסקוט האטברג"
+   },
+   "problem": "Hatteberg נהגה 'הָאטֶבֶּרְג'. 'האטברג' עלול להיקרא כה' הידיעה ואחריה 'אטברג'. כדאי לבדוק בדגימת הקלטה ולהחיל את אותה צורה בכל האזכורים.",
+   "proposal": {
+    "old": "שייך לסקוט האטברג",
+    "new": "שייך לסקוט הָאטברג"
+   },
+   "confidence": 0.5
+  },
+  {
+   "id": "audio-12",
+   "reviewer": "audio",
+   "dimension": "audio",
+   "rule": 10,
+   "severity": "minor",
+   "location": {
+    "paragraph": 42,
+    "quote": "מייק מגננטה"
+   },
+   "problem": "שם לועזי שאין לו קריאה מובנת מאליה ('מְגַנֶּנֶת', 'מָגָנַנְטָה'). ניקוד חלקי; את ההגייה המדויקת של Magnante לא אימתתי.",
+   "proposal": {
+    "old": "מייק מגננטה",
+    "new": "מייק מַגְננטה"
+   },
+   "confidence": 0.4
+  },
+  {
+   "id": "audio-13",
+   "reviewer": "audio",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 47,
+    "quote": "והגיע לארבעה עשר למיליון"
+   },
+   "problem": "סיכוי בצורת 'ארבעה עשר למיליון' קשה לקליטה בהאזנה.",
+   "proposal": {
+    "old": "והגיע לארבעה עשר למיליון",
+    "new": "והגיע לארבעה עשר מקרים מתוך מיליון"
+   },
+   "confidence": 0.4
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "technical-analysis-of-stock-trends",
+  "copy_edition": "9th edition, CRC Press / Taylor & Francis, 2007 (from the copy's copyright page)",
+  "later_editions": [
+    {
+      "edition": "Tenth edition",
+      "year": 2012,
+      "publisher": "CRC Press",
+      "isbn": "9781439898185",
+      "source_url": "https://www.schweitzer-online.de/en/buch/Edwards/Technical-Analysis-Stock-Trends/9781439898185/A14269268/"
+    },
+    {
+      "edition": "Eleventh edition",
+      "year": 2019,
+      "publisher": "CRC Press / Routledge (copyright 2019; a paperback release is dated 12 December 2021)",
+      "isbn": "9781138069411, 9781032241821",
+      "source_url": "https://www.routledge.com/Technical-Analysis-of-Stock-Trends/Edwards-Magee-Bassetti/p/book/9781138069411"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "דף ההוצאה מציג במהדורה האחת עשרה חלופה חדשה ופשוטה יותר לתורת דאו.",
+      "source_url": "https://www.routledge.com/Technical-Analysis-of-Stock-Trends/Edwards-Magee-Bassetti/p/book/9781032241821",
+      "evidence": "\"a newer, simpler, and more powerful alternative to Dow Theory is presented\""
+    },
+    {
+      "fact_he": "פרק 5 במהדורה האחת עשרה מוקדש להחלפת תורת דאו בשיטת נקודות הבסיס של מגי. בעותק אין פרק כזה: פרק 5 עוסק בחסרונות של תורת דאו, ופרק 5.1 מעדכן את תוצאותיה.",
+      "source_url": "https://www.routledge.com/Technical-Analysis-of-Stock-Trends/Edwards-Magee-Bassetti/p/book/9781032241821",
+      "evidence": "Routledge table of contents, chapter 5: \"Replacing Dow Theory with John Magee's Basing points Procedure\". Compared with the contents pages of the copy."
+    },
+    {
+      "fact_he": "גם בעותק נזכר שאפשר להחליף את תורת דאו בנקודות הבסיס או להשלים אותה בהן, אבל בכיתוב של איור ולא כפרק.",
+      "source_url": "https://www.routledge.com/Technical-Analysis-of-Stock-Trends/Edwards-Magee-Bassetti/p/book/9781032241821",
+      "evidence": "This is from the copy itself, not the web page: caption of figure 275, p. 574 (PDF p. 619). The method itself is in chapters 28 and 28.1 of the copy."
+    },
+    {
+      "fact_he": "המהדורה האחת עשרה הרחיבה את החומר על תורת התיקים הפרגמטית. הנושא כבר נמצא בעותק, בפרק 42.",
+      "source_url": "https://www.routledge.com/Technical-Analysis-of-Stock-Trends/Edwards-Magee-Bassetti/p/book/9781032241821",
+      "evidence": "\"Expanded material is also included on Pragmatic Portfolio Theory\". Copy: p. 602."
+    },
+    {
+      "fact_he": "במהדורה העשירית עודכן הרווח המצטבר לפי תורת דאו, הוסר חומר על שרטוט ידני, ונוספו פרקים על עצירות ונקודות בסיס וחומר על מערכות ממוצעים נעים ועל המודל של ראלף וינס.",
+      "source_url": "https://www.schweitzer-online.de/en/buch/Edwards/Technical-Analysis-Stock-Trends/9781439898185/A14269268/",
+      "evidence": "Bookseller page with the publisher's text, list of what is new. NOT a publisher page: see notes."
+    },
+    {
+      "fact_he": "ג'ון מגי מת ב-17 ביוני 1987.",
+      "source_url": "https://www.routledge.com/Technical-Analysis-of-Stock-Trends/Edwards-Magee-Bassetti/p/book/9781032241821",
+      "evidence": "This is from the copy itself, not the web page: 'In Memoriam', p. xxiii (PDF p. 24)."
+    },
+    {
+      "fact_he": "רוברט אדוארדס אינו בחיים. העותק מכנה אותו המנוח כבר בהקדמה למהדורה החמישית.",
+      "source_url": "https://www.routledge.com/Technical-Analysis-of-Stock-Trends/Edwards-Magee-Bassetti/p/book/9781032241821",
+      "evidence": "This is from the copy itself, not the web page: Preface to the Fifth Edition (PDF p. 30), \"the late Robert D. Edwards\"."
+    },
+    {
+      "fact_he": "לא נמצא דיווח על מותו של בסטי. דף המחבר בהוצאה מתאר אותו כמרצה באוניברסיטת גולדן גייט, אך אינו נושא תאריך.",
+      "source_url": "https://www.crcpress.com/authors/i425-whc-bassetti",
+      "evidence": "CRC Press author page, biography: adjunct professor, '1999-present'. No death notice and no page date."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "מאז המהדורה התשיעית, שעליה מבוסס הסיכום הזה, המשיך הספר להתעדכן, והיחס שלו לתורת דאו השתנה. במהדורה האחת עשרה, שזכויות היוצרים שלה משנת אלפיים ותשע עשרה, מוצגת לפי דף ההוצאה חלופה חדשה ופשוטה יותר לתורת דאו. אחד הפרקים הראשונים בה עוסק, לפי תוכן העניינים, בהחלפת התורה בשיטת נקודות הבסיס של ג'ון מגי. במהדורה התשיעית השיטה הזאת כבר מוסברת, אבל האפשרות שתבוא במקום תורת דאו נזכרת בה רק בקצרה.",
+  "placement": "Last paragraph before the sources section, or right after the passage on Dow Theory's record if the summary has one. The summary was not yet written when this file was prepared, so 'placement' is general.",
+  "sources_md": "- [Technical Analysis of Stock Trends, 11th Edition, Routledge](https://www.routledge.com/Technical-Analysis-of-Stock-Trends/Edwards-Magee-Bassetti/p/book/9781032241821)",
+  "notes": "DOW THEORY RECORD: the copy's figures ($100 in 1897 growing to $345,781.94) end on 31 December 2005. If the summary uses them, say so in the text; the updated figures were not found on any page. TENTH EDITION: the only page opened is a bookseller's (Schweitzer), which is not on the allowed list, so nothing from it is used in proposed_he. DEATHS: Magee and Edwards are dead according to the copy; the bookseller page still describes both as working consultants, which is outdated. Edwards's date of death was not found. Bassetti: two searches found no report of his death, but also no dated recent evidence that he is active, so do not describe him as active today. YEAR: the page gives copyright 2019; the exact first publication date was not verified. ISBN: the two Routledge pages mix the hardcover, paperback and ebook numbers. Three findings come from the copy; their source_url is only the comparison page. Web calls: 8 of 8."
+}

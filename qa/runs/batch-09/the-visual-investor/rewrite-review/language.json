@@ -1,0 +1,166 @@
+{
+  "book": "the-visual-investor",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, טבעית להקראה ועקבית במונחים עם הסיכום המאושר של ספר הלימוד של מרפי ועם הרשומות המאושרות במילון. נמצאו רק תיקונים נקודתיים: כמה צירופים שעלולים להיקרא לא נכון (\"שאלה\", \"זה הרכב\"), התאמות דקדוקיות קטנות וכמה ניסוחים מגושמים.",
+  "glossary_candidates": [
+    { "en": "Sam Stovall", "he": "סם סטובל", "variants": ["סם סטוול"] },
+    { "en": "Sherman and Marian McClellan", "he": "שרמן ומריאן מקללן", "variants": [] },
+    { "en": "Japanese yen", "he": "היֶן היפני", "variants": [] },
+    { "en": "VIX", "he": "ויקס", "variants": [] },
+    { "en": "advance-decline line", "he": "קו העולות והיורדות", "variants": [] },
+    { "en": "market breadth", "he": "רוחב השוק", "variants": [] },
+    { "en": "Bullish Percent Index", "he": "מדד האחוז השורי", "variants": [] },
+    { "en": "Federal Reserve", "he": "הפדרל ריזרב", "variants": ["הפד"] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "הוא מדגיש שאלה כלי סינון בלבד" },
+      "problem": "אחרי \"הוא מדגיש\" המילה \"שאלה\" (ש-אלה) נקראת בקלות כ\"שְׁאֵלָה\", והמשפט מתפרק בקריאה ראשונה.",
+      "proposal": { "old": "הוא מדגיש שאלה כלי סינון בלבד", "new": "הוא מדגיש שהכלים האלה משמשים לסינון בלבד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "זה הרכב שאופייני לסוף של התרחבות" },
+      "problem": "\"זה הרכב\" עלול להיקרא \"זה הָרֶכֶב\".",
+      "proposal": { "old": "זה הרכב שאופייני לסוף של התרחבות", "new": "זהו צירוף שאופייני לסוף של התרחבות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "ירוק יותר ככל שהוא חזק ואדום יותר ככל שהוא חלש" },
+      "problem": "מבנה \"יותר ככל ש... יותר\" חסר: אחרי \"ככל שהוא\" נדרש \"חזק יותר\" ו\"חלש יותר\".",
+      "proposal": { "old": "ירוק יותר ככל שהוא חזק ואדום יותר ככל שהוא חלש", "new": "ירוק יותר ככל שהוא חזק יותר ואדום יותר ככל שהוא חלש יותר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "רוב הסוחרים ומנהלי הכספים המצליחים" },
+      "problem": "\"מנהלי כספים\" בעברית הם סמנכ\"לי כספים או גזברים. בספר מדובר ב-money managers, כלומר מנהלי השקעות.",
+      "evidence": { "url": "book-copy", "excerpt": "most successful traders and money managers (line 1605)" },
+      "proposal": { "old": "ומנהלי הכספים המצליחים", "new": "ומנהלי ההשקעות המצליחים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "ומטילות סנקציות על מי שמנסה" },
+      "problem": "\"סנקציות\" היא מילה לועזית המזוהה בעיקר עם עיצומים בין מדינות, ונשמעת זרה בהקשר של קרן נאמנות.",
+      "evidence": { "url": "book-copy", "excerpt": "Mutual funds discourage frequent trading and penalize investors who (line 18940)" },
+      "proposal": { "old": "ומטילות סנקציות על מי שמנסה", "new": "ומענישות את מי שמנסה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "קרן של אג\"ח האוצר, שעולות בדרך כלל כשהמניות נופלות" },
+      "problem": "ברשימה של קרנות ביחיד בא \"שעולות\" ברבים. המאזין שומע אי התאמה בין \"קרן\" ל\"שעולות\".",
+      "proposal": { "old": "קרן של אג\"ח האוצר, שעולות בדרך כלל כשהמניות נופלות", "new": "קרן של אג\"ח האוצר, שמחיריהן עולים בדרך כלל כשהמניות נופלות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "וקו הארבעים אחוז מפריד בעיני מרפי" },
+      "problem": "סמיכות משובשת: \"קו הארבעים אחוז\".",
+      "proposal": { "old": "וקו הארבעים אחוז מפריד", "new": "וקו ארבעים האחוזים מפריד" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "ברבעון הזה ירד המדד הסופר מתחת לארבעים אחוז" },
+      "problem": "\"המדד הסופר\" הוא צירוף לא טבעי, וקשה להבין בקריאה ראשונה לאיזה מדד הכוונה.",
+      "proposal": { "old": "ברבעון הזה ירד המדד הסופר מתחת לארבעים אחוז", "new": "באותו רבעון ירד שיעור המניות שמעל הממוצע אל מתחת לארבעים אחוז" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "ברשימה של אלפיים ושבע הופיעו" },
+      "problem": "\"ברשימה\" מופיעה בלי שהוזכרה רשימה קודם, ו\"רשימה של אלפיים ושבע\" אינה מובנת בקריאה ראשונה.",
+      "evidence": { "url": "book-copy", "excerpt": "the five weakest market groups during the second half of 2007 (line 12671)" },
+      "proposal": { "old": "ברשימה של אלפיים ושבע הופיעו", "new": "ברשימת הקבוצות החלשות של אלפיים ושבע הופיעו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "יצואניות סחורות, כמו ברזיל, קנדה ורוסיה" },
+      "problem": "\"יצואניות\" בלי שם עצם נשמע כמו חברות. הצירוף \"מדינות שמייצאות סחורות\" ברור יותר להקראה.",
+      "proposal": { "old": "יצואניות סחורות, כמו ברזיל", "new": "מדינות שמייצאות סחורות, כמו ברזיל" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "כשהפד מוריד ריבית בחדות" },
+      "problem": "שאר הסיכום כותב \"הפדרל ריזרב\". הקיצור \"הפד\" הוא צורה שנייה לאותו שם, ועלול להיקרא לא נכון.",
+      "proposal": { "old": "כשהפד מוריד ריבית בחדות", "new": "כשהפדרל ריזרב מוריד ריבית בחדות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "בדברי הסיום מרפי גם התרעם על התקשורת הכלכלית" },
+      "problem": "זמן עבר בתוך רצף בהווה (\"היא מסבירה\", \"הוא מציע\"). בנוסף \"התרעם\" נשמע כמעט כמו \"התריע\".",
+      "proposal": { "old": "בדברי הסיום מרפי גם התרעם על התקשורת הכלכלית", "new": "בדברי הסיום מרפי גם מתלונן על התקשורת הכלכלית" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "היו החזקות ביותר באנרגיה בארבע שנים מצטברות" },
+      "problem": "\"בארבע שנים מצטברות\" הוא תרגום מילולי ולא טבעי.",
+      "evidence": { "url": "book-copy", "excerpt": "In the four years from the start of 2004 through the end of 2007 (line 15025)" },
+      "proposal": { "old": "באנרגיה בארבע שנים מצטברות", "new": "באנרגיה בסיכום של ארבע שנים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "מה שמייחד אותו הוא השאלה היכן להיות" },
+      "problem": "\"היכן להיות\" הוא תרגום מילולי של where to be, ולא ברור בקריאה ראשונה שמדובר בהשקעה.",
+      "proposal": { "old": "מה שמייחד אותו הוא השאלה היכן להיות", "new": "מה שמייחד אותו הוא העיסוק בשאלה היכן להיות מושקעים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 7, "quote": "ראש וכתפיים דומה לשיא משולש שהאמצעי בו גבוה מעט יותר" },
+      "problem": "משפט דחוס, ו\"שהאמצעי בו\" מקשה על ההבנה.",
+      "proposal": { "old": "ראש וכתפיים דומה לשיא משולש שהאמצעי בו גבוה מעט יותר", "new": "תבנית ראש וכתפיים דומה לשיא משולש, אלא שהשיא האמצעי גבוה מעט יותר" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 8, "quote": "הכלים שהוא מפעיל על המקרים האלה פשוטים, קו מגמה, ממוצע או שפל שנשבר" },
+      "problem": "לפני הפירוט חסרות נקודתיים. עם פסיק הרשימה נשמעת כהמשך של \"פשוטים\".",
+      "proposal": { "old": "על המקרים האלה פשוטים, קו מגמה", "new": "על המקרים האלה פשוטים: קו מגמה" },
+      "confidence": 0.8
+    }
+  ]
+}

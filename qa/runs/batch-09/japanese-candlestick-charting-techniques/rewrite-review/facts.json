@@ -1,0 +1,49 @@
+{
+  "book": "japanese-candlestick-charting-techniques",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-240 טענות (ספירה משוערת) ב-48 הפסקאות מול שורות 1-19947 בעותק. אף טענה לא סותרת את הספר ואף טענה לא נשארה בלי אימות. ארבע טענות מדויקות אבל חסרות או מנוסחות לא מדויק: 3 minor ו-1 style. הגדרות התבניות נבדקו אחת אחת (צבעים, סדר הנרות, מגמה קודמת, אישור) ונמצאו נכונות, פרט להשלמות שבממצאים. שבעת הציטוטים, התאריכים והמספרים תואמים לעותק. לא נדרש חיפוש ברשת, כי אין בגוף הטקסט טענות מחוץ לספר. ההשוואה נעשתה מול טקסט ה-OCR ולא מול תמונות הסריקה.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "ענן כהה מכסה הוא תבנית פסגה של שני נרות." },
+      "problem": "ההגדרה לא אומרת שהתבנית באה אחרי עלייה, ולא אומרת במפורש שהנר השני שחור. בשאר תבניות ההיפוך הסיכום כן מציין את המגמה הקודמת. לפי הספר היא באה אחרי מגמה עולה, ולפעמים בראש טווח דשדוש.",
+      "evidence": { "url": "book-copy", "location": "שורות 3228-3231, פרק 4 (וגם שורות 18918-18921 במילון)", "excerpt": "It is a dual-candle pattern that is a top reversal after an uptrend or, at times, at the top of a congestion band." },
+      "proposal": { "old": "ענן כהה מכסה הוא תבנית פסגה של שני נרות.", "new": "ענן כהה מכסה הוא תבנית פסגה של שני נרות, לבן ואחריו שחור, שמופיעה בדרך כלל אחרי עלייה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "היא נר ארוך שנפתח בקצה אחד של הטווח ונסגר סמוך לקצה השני" },
+      "problem": "ההגדרה נכונה אבל חסרים בה הצבע, הכיוון וההקשר, ולכן המאזין לא יודע מתי האות שורי ומתי הוא דובי. בספר: נר לבן שנפתח בשפל, ברמת מחיר נמוכה, הוא שורי; נר שחור שנפתח בשיא, ברמת מחיר גבוהה, הוא דובי.",
+      "evidence": { "url": "book-copy", "location": "שורות 6500-6508, פרק 6", "excerpt": "a strong white candle that opens on the low of the session (or with a very small lower shadow) and closes at, or near, the session highs" },
+      "proposal": { "old": "היא נר ארוך שנפתח בקצה אחד של הטווח ונסגר סמוך לקצה השני.", "new": "היא נר ארוך יחיד. הגרסה השורית היא נר לבן ברמת מחיר נמוכה, שנפתח בשפל היום ונסגר סמוך לשיא. הגרסה הדובית היא נר שחור ברמת מחיר גבוהה, שנפתח בשיא היום ונסגר סמוך לשפל." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "התחנה האחרונה היא תחתית החלון." },
+      "problem": "הכלל מנוסח ככלל לכל חלון גדול, אבל הוא נכון רק לחלון עולה. בחלון יורד הרמה הקובעת היא ראש החלון. המשפט הקודם לו בפסקה עוסק דווקא בחלון יורד, ולכן אפשר להתבלבל.",
+      "evidence": { "url": "book-copy", "location": "שורות 9789-9793, פרק 7", "excerpt": "the key support area for a rising window is the bottom of the window (for a falling window, the critical resistance is the top of the window)" },
+      "proposal": { "old": "התחנה האחרונה היא תחתית החלון.", "new": "בחלון עולה התחנה האחרונה היא תחתית החלון, ובחלון יורד ההתנגדות האחרונה היא ראש החלון." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 32, "quote": "נפתח ונסגר בשפל היום, אחרי שהמחיר עלה ונהדף" },
+      "problem": "סדר האירועים לא מדויק: מהניסוח משתמע שגם הפתיחה באה אחרי העלייה. בספר הפתיחה והסגירה בשפל, והעלייה קורית ביניהן.",
+      "evidence": { "url": "book-copy", "location": "שורות 12490-12498, פרק 8", "excerpt": "It develops when the open, low, and close are at the low of the day." },
+      "proposal": { "old": "נפתח ונסגר בשפל היום, אחרי שהמחיר עלה ונהדף", "new": "נפתח ונסגר בשפל היום, ובין הפתיחה לסגירה המחיר עלה ונהדף" },
+      "confidence": 0.75
+    }
+  ]
+}

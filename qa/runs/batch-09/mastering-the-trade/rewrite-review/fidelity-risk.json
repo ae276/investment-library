@@ -1,0 +1,308 @@
+{
+  "book": "mastering-the-trade",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: השווקים זזים בחדות כשסוחרים שנלכדו נאלצים לצאת, ומי שפועל לפי כללים קבועים ומכיר את הנפש שלו יכול לעמוד בצד השני. הסיכום מציג אותה נכון, וכל הפסקאות נבדקו מול השורות הממופות בעותק. לא נמצא תוכן מומצא, 8 הציטוטים המסומנים נאמנים וקצרים, ואין הפניה לשירותים של המחבר. הבעיה העיקרית: כמה כללי מסחר נאמרים בקול הסיכום בלי ייחוס, חלקם קרובים מאוד לנוסח הספר. ממד הסיכון: אין המלצה על נייר ערך מסוים, אין הבטחת תשואה מפורשת, אין ציטוט ארוך ואין טענה פוגענית לא מבוססת על אדם חי.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 62, "quote": "באופן כללי, פוזיציה אחת לא אמורה לעלות יותר משני אחוזים מהחשבון. עסקה יומית נשארת פתוחה בלילה רק אם תוכננה כך מראש." },
+      "problem": "שני כללי מסחר בקול הסיכום, בלי ייחוס, ובנוסח קרוב מאוד לעצות 22 ו-16 ברשימה של קרטר. בהאזנה זה נשמע כמו עצה למאזין. קרטר עצמו מבהיר שהרשימה נכתבה עבורו (שורה 11446). בנוסף, 'לעלות' בהקשר של פוזיציה נשמע כמו עליית מחיר, והכוונה היא להפסד. לא סומן כסיכון, כי אין כאן נייר ערך מסוים והפסקה פותחת בכך שאלה תזכורות שלו.",
+      "evidence": { "url": "book-copy", "line": "11495, 11480, 11446", "excerpt": "In general, you should never let one position go against you by more than 2 percent of your account equity." },
+      "proposal": {
+        "old": "באופן כללי, פוזיציה אחת לא אמורה לעלות יותר משני אחוזים מהחשבון. עסקה יומית נשארת פתוחה בלילה רק אם תוכננה כך מראש.",
+        "new": "את ההפסד בפוזיציה אחת הוא מגביל לעצמו, בדרך כלל, לשני אחוזים מהחשבון. עסקה שנפתחה כיומית הוא אינו משאיר ללילה, אלא אם החליט על כך עוד לפני הכניסה."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 43, "quote": "חזרה לממוצע נותנת הכנסה שוטפת, ודחיסה בטווחים ארוכים בונה הון." },
+      "problem": "המשפט נאמר כעובדה: שיטה אחת 'נותנת הכנסה' והאחרת 'בונה הון'. בספר זו חלוקת תפקידים של קרטר, למה הוא משתמש בכל שיטה, ולא תוצאה מובטחת. המשפט שלפניו מייחס לו את ההבחנה, אבל המשפט עצמו עלול להישמע כהבטחה.",
+      "evidence": { "url": "book-copy", "line": "5899-5900", "excerpt": "I like to use RTM trading for the creation of income ... and squeeze-type momentum trades on larger time frames for the creation of wealth" },
+      "proposal": {
+        "old": "חזרה לממוצע נותנת הכנסה שוטפת, ודחיסה בטווחים ארוכים בונה הון.",
+        "new": "בחזרה לממוצע הוא משתמש כדי לנסות לייצר הכנסה שוטפת, ובדחיסה בטווחים ארוכים כדי לנסות להגדיל את ההון."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "הכיוון נקבע לפי מד תנופה: מעל האפס קונים, מתחתיו מוכרים בחסר, ויוצאים כשהתנופה נחלשת." },
+      "problem": "כלל כניסה ויציאה בלשון סתמית ('קונים', 'מוכרים', 'יוצאים'), בלי לומר שזה הכלל של קרטר.",
+      "evidence": { "url": "book-copy", "line": "5961-5962", "excerpt": "If the oscillator is above zero when this happens, I go long; if it is below zero, I go short." },
+      "proposal": {
+        "old": "הכיוון נקבע לפי מד תנופה: מעל האפס קונים, מתחתיו מוכרים בחסר, ויוצאים כשהתנופה נחלשת.",
+        "new": "את הכיוון קובע קרטר לפי מד תנופה: מעל האפס הוא קונה, מתחתיו הוא מוכר בחסר, וכשהתנופה נחלשת הוא יוצא."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "כשהקצר עולה מעל הארוך יש מגמה, ואז קונים בנסיגה הראשונה אל הקצר." },
+      "problem": "כלל קנייה של מניות בלשון סתמית, בלי ייחוס. גם 'הראשונה' מצמצם: בספר הוא נכנס שוב בנסיגות הבאות כל עוד המגמה נמשכת (שורות 9664-9671).",
+      "evidence": { "url": "book-copy", "line": "9626-9627", "excerpt": "The specific setup I’m looking for ... is a pullback to the 8-period EMA." },
+      "proposal": {
+        "old": "כשהקצר עולה מעל הארוך יש מגמה, ואז קונים בנסיגה הראשונה אל הקצר.",
+        "new": "כשהקצר עולה מעל הארוך הוא רואה בכך מגמה, ומחכה לקנות בנסיגה של המחיר אל הקצר."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "במניית שבבים אחת, בקיץ אלפיים וארבע, הוא נעצר פעמיים, אחת מהן אחרי ידיעה טובה על החברה." },
+      "problem": "הפסקה מתארת רק קנייה, אבל בדוגמה הזאת (KLAC) קרטר מכר בחסר. בלי המידע הזה לא ברור למה ידיעה טובה גרמה לו הפסד.",
+      "evidence": { "url": "book-copy", "line": "9740-9749", "excerpt": "I’m back in short at 39.33 ... KLAC gaps up on positive news and rallies to my stop. I’m out for a 4 percent loss." },
+      "proposal": {
+        "old": "במניית שבבים אחת, בקיץ אלפיים וארבע, הוא נעצר פעמיים, אחת מהן אחרי ידיעה טובה על החברה.",
+        "new": "הוא משתמש בה גם בכיוון ההפוך. במניית שבבים אחת, בקיץ אלפיים וארבע, הימר כמה פעמים על ירידה ונעצר פעמיים בהפסד, אחת מהן אחרי ידיעה טובה על החברה."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "בדוגמה מגרף של אפל, הקונה צדק. המניה אכן עלתה בכעשרה דולר, והאופציה שלו פקעה חסרת ערך." },
+      "problem": "תרחיש היפותטי מוצג כאירוע שקרה. בספר מחירי האופציות אמיתיים, אבל העלייה עד הפקיעה היא הנחה ('Let’s say'). גם אין כאן גרף אלא טבלת מחירי אופציות.",
+      "evidence": { "url": "book-copy", "line": "3212-3217", "excerpt": "Let’s say it had a nice steady move into expiration, rallying just over $10.00 per share" },
+      "proposal": {
+        "old": "בדוגמה מגרף של אפל, הקונה צדק. המניה אכן עלתה בכעשרה דולר, והאופציה שלו פקעה חסרת ערך.",
+        "new": "הוא מדגים זאת במחירי אופציות של אפל, ומניח שהמניה תעלה בכעשרה דולר עד הפקיעה. הקונה צדק בכיוון, ובכל זאת האופציה שלו פוקעת חסרת ערך."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "במניה אחרת ההגנה הוציאה אותו רגע לפני זינוק גדול, וגם את זה הוא מראה." },
+      "problem": "הפסקה עוסקת בכישלון של האות, ולכן המשפט נשמע כמו הפסד. בספר העסקה הזאת הרוויחה כמעט 14 נקודות, ורק ההמשך הוחמץ.",
+      "evidence": { "url": "book-copy", "line": "8511-8513", "excerpt": "for a gain of nearly 14 points. On this play, we got stopped out just before the stock rocketed higher" },
+      "proposal": {
+        "old": "במניה אחרת ההגנה הוציאה אותו רגע לפני זינוק גדול, וגם את זה הוא מראה.",
+        "new": "במניה אחרת ההגנה סגרה לו עסקה מרוויחה רגע לפני זינוק גדול נוסף, וגם את זה הוא מראה."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "בזמן כתיבת הפרק שמע מכל עבר" },
+      "problem": "חסר עוגן זמן. המאזין יודע שהמהדורה יצאה ב-2012, ויבין שההתלהבות מנדל\"ן והתחזית הן מאותן שנים. הפרק נכתב באפריל 2005, לפני המשבר, וזה משנה את משמעות התחזית.",
+      "evidence": { "url": "book-copy", "line": "10293, 10342-10345", "excerpt": "Figure 23.15 is a chart from April 5, 2005, the day I’m writing this." },
+      "proposal": {
+        "old": "בזמן כתיבת הפרק שמע מכל עבר",
+        "new": "כשכתב את הפרק, באביב אלפיים וחמש, שמע מכל עבר"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "כשאמא שלו שאלה על איביי, הוא לא קנה, אלא הימר נגדה." },
+      "problem": "'נגדה' יכול להתפרש כהימור נגד האם. הושמט גם שאמר לה לחכות עם הקנייה, פרט שמשנה את התמונה של אדם חי.",
+      "evidence": { "url": "book-copy", "line": "10337-10339", "excerpt": "because it was my mother, I told her I would hold off on buying it for now. Then I shorted it." },
+      "proposal": {
+        "old": "כשאמא שלו שאלה על איביי, הוא לא קנה, אלא הימר נגדה.",
+        "new": "כשאמא שלו שאלה אם כדאי לקנות את מניית איביי, הוא הציע לה לחכות, ובעצמו הימר על ירידה של המניה."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "האחד הוא אופי שנמשך לסיכון." },
+      "problem": "הגורם הראשון הוחלף בניסוח אחר. קרטר לא מדבר כאן על משיכה לסיכון, אלא על תכונות שהוא מייחס בהומור לסוחרים ולפסיכופתים: אימפולסיביות, שיקול דעת לקוי וקושי ללמוד מניסיון.",
+      "evidence": { "url": "book-copy", "line": "609-610, 642", "excerpt": "First, anyone who is attracted to trading shares the same characteristics as a psychopath." },
+      "proposal": {
+        "old": "האחד הוא אופי שנמשך לסיכון.",
+        "new": "האחד הוא האופי: אימפולסיביות, שיקול דעת לקוי וקושי ללמוד מניסיון."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "בלשונו: האמת היא שאני לא סוחר בשווקים." },
+      "problem": "הציטוט מדויק, אבל המיקום אחרי קריסת הבזק מציג אותו כמסקנה ממנה. בספר הוא נאמר לפני כן, על כך שלא חשוב לו באיזה שוק התבנית מופיעה.",
+      "evidence": { "url": "book-copy", "line": "5560-5563", "excerpt": "the market you end up trading is irrelevant. In truth, I don’t trade markets; I trade setups and patterns." },
+      "proposal": {
+        "old": "בלשונו: האמת היא שאני לא סוחר בשווקים.",
+        "new": "ועל השאלה באיזה שוק לסחור הוא כותב, בלשונו: האמת היא שאני לא סוחר בשווקים."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 61, "quote": "מסחר נלמד לדעתו לצד אדם מנוסה, ובעיקר ממה שהוא אינו עושה." },
+      "problem": "הטענה מובאת כדעה ניטרלית, אבל באותו קטע קרטר מציע לקוראים להירשם לשבועות הדרכה במשרדו. הסיכום אינו מקדם את השירות, אבל בטקסט המוקרא אין אף גילוי על העניין העסקי שלו. הגילוי מופיע רק בפרק המקורות, שאינו מוקרא, ונוגע שם לאינדיקטורים בלבד.",
+      "evidence": { "url": "book-copy", "line": "11407-11408; ראו גם 6899-6902", "excerpt": "there are a few times a year when we will hold weeklong “mentorships” at my trading office" },
+      "proposal": {
+        "old": "מסחר נלמד לדעתו לצד אדם מנוסה, ובעיקר ממה שהוא אינו עושה.",
+        "new": "מסחר נלמד לדעתו לצד אדם מנוסה, ובעיקר ממה שהוא אינו עושה. יש לו בכך גם עניין עסקי, כי הוא עצמו מארח סוחרים להדרכה, וחלק מהכלים שבספר נמכרים באתר שלו."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 61, "quote": "כשישב ליד סוחרים כאלה ראה שהם לא התרגשו ממהלך שהחמיצו, ולא הרימו את הטלפון כשצלצל." },
+      "problem": "כמעט תרגום מילולי של שני משפטים רצופים, בלי סימון בקול. שמונה הציטוטים המותרים כבר נוצלו, ולכן עדיף לנסח מחדש ולא לסמן.",
+      "evidence": { "url": "book-copy", "line": "11404", "excerpt": "They weren’t getting upset if they missed a move. They weren’t answering the phone when it rang." },
+      "proposal": {
+        "old": "כשישב ליד סוחרים כאלה ראה שהם לא התרגשו ממהלך שהחמיצו, ולא הרימו את הטלפון כשצלצל.",
+        "new": "את רוב הלקחים, הוא מספר, קיבל מהשקט שלהם: הזדמנות שחלפה לא הוציאה אותם מאיזון, וטלפון מצלצל לא הסיט אותם מהמסך."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "רוב העבודה, לפי קרטר, היא המתנה. קודם מחכים לתבנית, ואז מחכים שהיציאה תגיע." },
+      "problem": "קרוב מאוד לנוסח הספר, באותו סדר, ומיד אחריו בא ציטוט מסומן מאותה פסקה. יחד הם משחזרים קטע.",
+      "evidence": { "url": "book-copy", "line": "1864-1868", "excerpt": "Most of trading involves waiting. First, it involves waiting for a setup." },
+      "proposal": {
+        "old": "רוב העבודה, לפי קרטר, היא המתנה. קודם מחכים לתבנית, ואז מחכים שהיציאה תגיע.",
+        "new": "סבלנות היא בעיני קרטר עיקר המקצוע. היא נדרשת לפני הכניסה, כשעוד אין תבנית, וגם אחריה, כשמתחשק לצאת מוקדם מדי."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "לקרטר יש ניסוח אחר למקצוע: תפקידו של הסוחר לספוג הפסדים קטנים, ולשמור על החשבון לימים הספורים בחודש שבהם השוק באמת נע." },
+      "problem": "'יש ניסוח אחר למקצוע' ונקודתיים מציגים את ההמשך כציטוט, אבל הוא חיבור של כמה משפטים. ההתחלה כמעט מילולית. צריך להיות ברור שזו פרפרזה.",
+      "evidence": { "url": "book-copy", "line": "1483-1487", "excerpt": "A professional trader’s job is to take small losses. Period." },
+      "proposal": {
+        "old": "לקרטר יש ניסוח אחר למקצוע: תפקידו של הסוחר לספוג הפסדים קטנים, ולשמור על החשבון לימים הספורים בחודש שבהם השוק באמת נע.",
+        "new": "קרטר מגדיר את המקצוע אחרת. הפסד קטן הוא בעיניו יום עבודה תקין, כל עוד החשבון נשאר שלם עד שיגיעו הימים המעטים בחודש שבהם השוק באמת נע."
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "בקופסה מסמנים שתי נגיעות למעלה ושתיים למטה, וקונים או מוכרים כשהמחיר יוצא מהגבול." },
+      "problem": "כלל מסחר בלשון סתמית, בלי ייחוס.",
+      "evidence": { "url": "book-copy", "line": "7959-7960", "excerpt": "I’m looking to buy a breakout of the box or sell a breakdown of the box." },
+      "proposal": {
+        "old": "בקופסה מסמנים שתי נגיעות למעלה ושתיים למטה, וקונים או מוכרים כשהמחיר יוצא מהגבול.",
+        "new": "בקופסה קרטר מסמן שתי נגיעות למעלה ושתיים למטה, ופועל בכיוון שבו המחיר פורץ את הגבול."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "באחת התבניות נכנסים מאוחר בלילה בכיוון המגמה היומית, מסכנים שש נקודות ומכוונים לשישים, והולכים לישון." },
+      "problem": "כלל מסחר בזהב, עם יחס רווח של אחד לעשר, בלשון סתמית שנשמעת כהוראה. הייחוס לסנטרס בא רק במשפט הבא, ורק לגבי אחוז ההצלחה.",
+      "evidence": { "url": "book-copy", "line": "8804-8816, 8842", "excerpt": "Use a 6-point stop loss and a 60-point target." },
+      "proposal": {
+        "old": "באחת התבניות נכנסים מאוחר בלילה בכיוון המגמה היומית, מסכנים שש נקודות ומכוונים לשישים, והולכים לישון.",
+        "new": "באחת התבניות שלו הוא נכנס מאוחר בלילה בכיוון המגמה היומית, מסכן שש נקודות ומכוון לשישים, והולך לישון."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 57, "quote": "להפסדים יש מדרגות." },
+      "problem": "ספי ההפסד (חמישה עשר, עשרים ושלושים אחוזים) הם הכללים בתוכנית האישית של קרטר. כאן הם נאמרים כאילו הם כלל מקובל.",
+      "evidence": { "url": "book-copy", "line": "10547-10548", "excerpt": "If I am down by 15 percent for the month, I will cut my position size in half for the rest of the month." },
+      "proposal": {
+        "old": "להפסדים יש מדרגות.",
+        "new": "להפסדים קבע קרטר לעצמו מדרגות."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "אולי אינו זקוק לשיטה חדשה אלא לשוק אחר" },
+      "problem": "עצה מהספר (לעבור מהמדדים לשוק אחר) נאמרת בקול הסיכום, בלי ייחוס.",
+      "evidence": { "url": "book-copy", "line": "8295-8296", "excerpt": "if you are buying breakouts in the S&Ps and getting killed, then give the currencies a try" },
+      "proposal": {
+        "old": "אולי אינו זקוק לשיטה חדשה אלא לשוק אחר",
+        "new": "אולי בחר, לפי קרטר, שוק שאינו מתאים לו, ולא שיטה גרועה"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-20",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "מי שעובד ביום יכול לבחור אחת מהן שמתאימה לו." },
+      "problem": "המשפט נשמע כמו עידוד של הסיכום למסחר במטבעות אחרי העבודה. זו טענה של קרטר, וצריך לייחס אותה.",
+      "evidence": { "url": "book-copy", "line": "2958-2959", "excerpt": "With the availability of these four opens, a trader can fit at least one of these times into any schedule." },
+      "proposal": {
+        "old": "מי שעובד ביום יכול לבחור אחת מהן שמתאימה לו.",
+        "new": "לכן, לטענת קרטר, גם מי שעובד ביום ימצא ביניהן שעה נוחה."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-21",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "הפיקדונות, הספים ותנאי השוק הם כפי שהופיעו בספר, ולא עודכנו." },
+      "problem": "פרק המקורות אינו מציין שיש מהדורה שלישית, ולכן קורא עלול לחשוב שהשנייה היא הנוסח האחרון של המחבר. המידע כבר נאסף ב-later-editions.json ואומת בדף ההוצאה, ולא נכנס לסיכום.",
+      "evidence": { "url": "https://www.mheducation.com/highered/mhp/product/mastering-trade-third-edition-proven-techniques-profiting-intraday-swing-trading-setups.html", "excerpt": "© 2019 Published November 27, 2018" },
+      "proposal": {
+        "old": "הפיקדונות, הספים ותנאי השוק הם כפי שהופיעו בספר, ולא עודכנו.",
+        "new": "הפיקדונות, הספים ותנאי השוק הם כפי שהופיעו בספר, ולא עודכנו. בנובמבר 2018 יצאה מהדורה שלישית, והיא לא נבדקה לצורך הסיכום."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-22",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 40, "quote": "לחזות את הקריסה, הוא כותב, לא היה אפשר. לראות שאין סיבה להחזיק בקנייה, היה אפשר." },
+      "problem": "מיוחס לקרטר, אבל שומר על מבנה השאלות והתשובות של הספר. אפשר להתרחק מהנוסח.",
+      "evidence": { "url": "book-copy", "line": "5631-5632", "excerpt": "Was there any way to tell that the “flash crash” was going to happen this day? Of course not." },
+      "proposal": {
+        "old": "לחזות את הקריסה, הוא כותב, לא היה אפשר. לראות שאין סיבה להחזיק בקנייה, היה אפשר.",
+        "new": "את הקריסה עצמה, הוא מודה, איש לא יכול היה לחזות מהנתון הזה. אבל לחץ המכירות נראה בו היטב, ומבחינתו זה הספיק כדי לא להיות בצד הקונה."
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-23",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 19, "quote": "מתחילים מחלק קטן מההון, למשל" },
+      "problem": "שיטת המדרגות מתוארת בלשון סתמית. כדאי להבהיר שהמספרים הם דוגמה היפותטית של קרטר, ולא תוצאה שהושגה.",
+      "evidence": { "url": "book-copy", "line": "1736-1737", "excerpt": "Let’s use a $10,000 hypothetical starting account." },
+      "proposal": {
+        "old": "מתחילים מחלק קטן מההון, למשל",
+        "new": "בדוגמה ההיפותטית שלו מתחילים מחלק קטן מההון, למשל"
+      },
+      "confidence": 0.7
+    }
+  ]
+}

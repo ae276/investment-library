@@ -1,0 +1,799 @@
+{
+  "book": "the-visual-investor",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 2 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של מרפי: משקיע רגיל יכול לראות בעצמו, בעזרת מעט כלים חזותיים, אילו שווקים עולים ואילו יורדים, ולהשתמש בקשרים בין שווקים, ברוחב השוק ובעוצמה יחסית כדי להחליט היכן להיות. הסיכום מציג אותה נכון, עם הסייגים של המחבר ועם הגילוי שהיה שותף באתר התרשימים. לא נמצאו ייחוס הפוך, תוכן מומצא, פגיעה באדם חי או ייעוץ השקעות. נספרו 6 ציטוטים מסומנים (פסקאות 3, 11, 14, 20, 25, 38; מותרים 8), כולם מדויקים וכולם עד 21 מילים באנגלית. הבעיה היא היקף המשפטים שקרובים לתרגום מילולי ואינם מסומנים, לפעמים שניים עד ארבעה ברצף, וחלקם כללי מסחר בקול הסיכום בלי ייחוס. נשאר מקום לשני ציטוטים מסומנים בלבד, ולכן ההצעות הן ניסוח מחדש. משפטי נתונים שמיוחסים לספר לא סומנו כשהדמיון נובע מהמספרים עצמם. ה-blurb המוצע בשאלה q1 וה-note תואמים לעותק. הפטירה של מרפי מאומתת במקור שבפרק המקורות (פברואר 2026, בלי יום מדויק).",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "במשך ארבעים שנה, הוא כותב, ניסה כמעט כל כלי טכני קיים, ומצא בכל אחד ערך מסוים." },
+      "problem": "'הוא כותב' יחד עם תרגום כמעט מילולי של ארבעה משפטים רצופים, בלי סימון. בספר ארבעים השנה הן הזמן שעבר מתחילת הקריירה, ולא משך הניסיון בכלים.",
+      "evidence": { "url": "book-copy", "location": "lines 1213-1221", "excerpt": "I studied and used virtually every one of them. And I found some value in each one of them." },
+      "proposal": { "old": "במשך ארבעים שנה, הוא כותב, ניסה כמעט כל כלי טכני קיים, ומצא בכל אחד ערך מסוים. כשהתחיל לעקוב אחרי שווקים בכל העולם, הבין שאין לו זמן לכל זה, וגם אין בכך צורך.", "new": "את דרכו התחיל כארבעים שנה לפני המהדורה השנייה, ובמהלכה עבר על רוב ארגז הכלים של התחום. ככל שהוסיף שווקים לעבודתו הוא צמצם את הכלים, והסתפק במעטים שנראו לו מועילים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "האחת היא שמרפי הציג בשידור תמונות של שווקים, כמו חזאי שמציג מפות מזג אוויר." },
+      "problem": "קרוב למילולי, עם אותו דימוי. הייחוס למרפי ברור.",
+      "evidence": { "url": "book-copy", "location": "lines 1168-1170", "excerpt": "pictures of markets in much the same way that meteorologists look at weather maps" },
+      "proposal": { "old": "האחת היא שמרפי הציג בשידור תמונות של שווקים, כמו חזאי שמציג מפות מזג אוויר.", "new": "האחת לקוחה מעולם התחזית: מרפי משווה את התרשימים שהראה בטלוויזיה למפות של חזאי." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "הרווח נשאר גם אצל מי שאינו יודע להסביר אותו, והסבר מצוין לירידה אינו מחזיר את הכסף שאבד." },
+      "problem": "עוקב אחרי שלושה משפטים של מרפי באותו סדר, בלי ייחוס ובלי סימון, מיד לפני ציטוט מסומן מאותה פסקה בספר.",
+      "evidence": { "url": "book-copy", "location": "lines 1557-1565", "excerpt": "if you can explain why it went down, they won't give you back your lost money" },
+      "proposal": { "old": "מניה עולה או יורדת, ולמי שמחזיק בה זה מה שקובע. הרווח נשאר גם אצל מי שאינו יודע להסביר אותו, והסבר מצוין לירידה אינו מחזיר את הכסף שאבד.", "new": "מבחינת המשקיע, טוען מרפי, הכיוון חשוב מהסיבה. מי שהרוויח בלי להבין למה עדיין הרוויח, ומי שהפסיד נשאר עם ההפסד, גם אם הוא מבין אותו היטב." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "הניתוח היסודי שואל מה המניה אמורה לעשות, והניתוח החזותי שואל מה היא עושה בפועל." },
+      "problem": "שלושה משפטים של מרפי, כמעט מילה במילה, ברצף ובלי סימון. ההבחנה בין שתי הגישות נאמרת בקול הסיכום.",
+      "evidence": { "url": "book-copy", "location": "lines 1595-1606", "excerpt": "helps determine what a stock should be doing. Market analysis tells us what the stock actually is doing." },
+      "proposal": { "old": "הוא מסכים שהיסודות הם שמזיזים מניה בסופו של דבר, ומציין שרוב הסוחרים ומנהלי הכספים המצליחים משלבים בין הגישות. ההבדל הוא בשאלה. הניתוח היסודי שואל מה המניה אמורה לעשות, והניתוח החזותי שואל מה היא עושה בפועל.", "new": "לנתוני החברה והכלכלה הוא מייחס את ההשפעה המכרעת, ולדבריו אנשי מקצוע מצליחים נעזרים בדרך כלל בשתי השיטות יחד. כל אחת מהן בודקת דבר אחר: האחת מנסה לקבוע מה מגיע למניה, והאחרת מתארת לאן המחיר הולך." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "במובן מסוים, כותב מרפי, קריאת תרשימים היא סוג של רמאות." },
+      "problem": "תרגום מילולי של משפט שלם עם 'כותב מרפי' ובלי סימון. חסרה גם החזרה שלו מהדברים באותו קטע, ולכן המאזין מקבל רק חצי מהעמדה.",
+      "evidence": { "url": "book-copy", "location": "lines 1655, 1662-1663, 1670", "excerpt": "It almost seems like cheating, but it really isn't. It's just smart." },
+      "proposal": { "old": "במובן מסוים, כותב מרפי, קריאת תרשימים היא סוג של רמאות. היא קיצור דרך: במקום לחקור את כל גורמי ההיצע והביקוש, מסתכלים על המחיר, שכבר משקף את דעת השוק עליהם.", "new": "מרפי משתעשע ברעיון שמי שקורא תרשימים קצת מרמה, ומיד חוזר בו: בעיניו זו פשוט דרך נבונה לקצר תהליך. אין צורך לחקור כל גורם של היצע וביקוש, כי דעת השוק על כולם כבר מגולמת במחיר." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "ולמי שטוען שהשוק עלה מהסיבות הלא נכונות הוא עונה שהשוק תמיד צודק." },
+      "problem": "שתי תשובות של מרפי כמעט מילה במילה, עם 'הוא עונה' ובלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 1796-1799, 1817-1822", "excerpt": "There's no such thing as a market moving for the wrong reasons. The market is always right." },
+      "proposal": { "old": "למבקרים שאומרים שאי אפשר לחזות את העתיד מנתוני עבר הוא עונה שנתונים אחרים אינם קיימים. ולמי שטוען שהשוק עלה מהסיבות הלא נכונות הוא עונה שהשוק תמיד צודק.", "new": "על הביקורת שהעבר אינו מלמד על העתיד הוא משיב שכל תחזית, גם כלכלית, נשענת על מה שכבר קרה. ומי שחולק על כיוון השוק הוא הטועה בעיניו, גם אם הנימוקים שלו טובים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "כשהוא יורד מתחת לשפל הקודם, זה בדרך כלל האישור שהמגמה התהפכה." },
+      "problem": "שני משפטים רצופים, כמעט מילה במילה, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 2044, 2227-2228", "excerpt": "Any downside violation of a prior low is usually a confirmation that a trend reversal has in fact taken place" },
+      "proposal": { "old": "כשהמחיר אינו מצליח לעבור את השיא הקודם, זו אזהרה מוקדמת. כשהוא יורד מתחת לשפל הקודם, זה בדרך כלל האישור שהמגמה התהפכה.", "new": "במגמת עלייה מרפי עוקב אחרי שתי הנקודות. עצירה ליד ההתנגדות מעוררת אצלו חשד ראשון, ושבירה של התמיכה מספיקה לו, ברוב המקרים, כדי לקבוע שהכיוון השתנה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "ככל שהקו ותיק יותר ונבחן יותר פעמים, שבירתו חשובה יותר." },
+      "problem": "קרוב למילולי ובלי ייחוס, וגם לא מדויק: על קווי מגמה הספר אומר שהקו עצמו משמעותי יותר. על חשיבות השבירה הוא מדבר ברמות תמיכה והתנגדות (שורות 2982-2986).",
+      "evidence": { "url": "book-copy", "location": "lines 3182-3187", "excerpt": "The more times a trendline is tested, the more significant it becomes." },
+      "proposal": { "old": "ככל שהקו ותיק יותר ונבחן יותר פעמים, שבירתו חשובה יותר.", "new": "קו שהחזיק זמן רב ועמד בכמה מבחנים נחשב אצלו למשמעותי יותר מקו חדש." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "לשקול מכירה של חלק ממניה שהכפילה את מחירה, ולשקול קנייה חלקית של מניה שאיבדה מחצית מערכה." },
+      "problem": "שני משפטים של מרפי, כמעט מילה במילה, בלי סימון. הייחוס קיים ('הוא מזכיר'), אבל צורת המקור ('לשקול מכירה', 'לשקול קנייה') נשמעת כהוראה למאזין. אין כאן נייר ערך מסוים, ולכן זה אינו ממצא סיכון.",
+      "evidence": { "url": "book-copy", "location": "lines 3625-3629, 3605-3606", "excerpt": "Consider selling at least a portion of a stock that has doubled in price." },
+      "proposal": { "old": "הוא מזכיר גם כלל אצבע: לשקול מכירה של חלק ממניה שהכפילה את מחירה, ולשקול קנייה חלקית של מניה שאיבדה מחצית מערכה.", "new": "הוא מתאר גם כלל אצבע, שלפיו הכפלה במחיר היא סימן שהמניה אולי התייקרה מדי, ונפילה בחצי היא סימן שאולי ירדה מדי. בעיניו אלה רגעים לבחון מימוש חלקי או קנייה חלקית." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "השבוע נפתח במכירות, המחיר שובר תמיכה, ואז מתהפך ונסגר מעל כל הטווח של השבוע הקודם." },
+      "problem": "קרוב למילולי ולא מסומן. הסיכום גם מציג את הגרסה השורית כאילו היא ההגדרה כולה, בלי לומר שהיא מופיעה בתוך ירידה ושיש תבנית הפוכה.",
+      "evidence": { "url": "book-copy", "location": "lines 3637-3643", "excerpt": "prices have turned dramatically upward and close above the previous week's price range" },
+      "proposal": { "old": "השבוע נפתח במכירות, המחיר שובר תמיכה, ואז מתהפך ונסגר מעל כל הטווח של השבוע הקודם.", "new": "בגרסה השורית שלו, בתוך ירידה, שבוע שהתחיל ברע ואף שבר תמיכה מסתיים בזינוק אל מעבר לטווח של השבוע שלפניו. יש גם גרסה דובית, הפוכה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 7, "quote": "עד אז, מדגיש מרפי, אי אפשר לדעת אם זו פסגה או סתם הפסקה." },
+      "problem": "קרוב למילולי. הייחוס ברור.",
+      "evidence": { "url": "book-copy", "location": "lines 4716-4717", "excerpt": "we never know for sure if that pullback is the beginning of a double top or just a natural hesitation" },
+      "proposal": { "old": "עד אז, מדגיש מרפי, אי אפשר לדעת אם זו פסגה או סתם הפסקה.", "new": "כל עוד זה לא קרה, מרפי מסרב להכריע אם לפניו פסגה או עצירה זמנית." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "בפריצה כלפי מעלה הוא צריך לגדול בבירור, אחרת הפריצה חשודה." },
+      "problem": "תרגום כמעט מילולי, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 4669-4671", "excerpt": "An upside breakout in any market that is not accompanied by a noticeable increase in trading activity is immediately suspect." },
+      "proposal": { "old": "בפריצה כלפי מעלה הוא צריך לגדול בבירור, אחרת הפריצה חשודה.", "new": "מרפי מצפה לראות מסחר ערני כשהמחיר פורץ למעלה, ומתייחס בזהירות לפריצה שקטה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "מרפי מודה שזיהוי תבניות הוא מהחלקים הסובייקטיביים ביותר בתחום." },
+      "problem": "תרגום כמעט מילולי עם 'מרפי מודה', בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 5726-5727", "excerpt": "Pattern recognition is one of the most subjective elements in visual analysis" },
+      "proposal": { "old": "מרפי מודה שזיהוי תבניות הוא מהחלקים הסובייקטיביים ביותר בתחום.", "new": "מרפי מודה שכאן, יותר מאשר בכלים אחרים, הרבה תלוי בעין של המסתכל." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "הדוח מצא שתבנית ראש וכתפיים הניבה רווחים מובהקים במסחר במטבעות." },
+      "problem": "המסקנה מוצגת כקביעה של הדוח, אבל הסיכום מכיר אותה רק מהתיאור של מרפי, והניסוח קרוב אליו. מדובר בדוח צוות (Staff Report), לא בעמדה של הבנק. להקשר בלבד: מחקר מאוחר יותר של אחת המחברות, מ-1998, מצא שהמסחר לפי אותה תבנית במניות אמריקאיות לא היה רווחי.",
+      "evidence": { "url": "book-copy", "location": "lines 5311-5318; also https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr42.html", "excerpt": "the head and shoulders pattern produces statistically and economically significant profits when applied to currency trading" },
+      "proposal": { "old": "לחיזוק הגישה הוא מביא דוח של הפדרל ריזרב של ניו יורק, משנת אלף תשע מאות תשעים וחמש. הדוח מצא שתבנית ראש וכתפיים הניבה רווחים מובהקים במסחר במטבעות.", "new": "לחיזוק הגישה הוא מביא דוח צוות של הפדרל ריזרב של ניו יורק, משנת אלף תשע מאות תשעים וחמש. לפי התיאור של מרפי, החוקרים בדקו את תבנית הראש והכתפיים בשוק המטבעות, והגיעו למסקנה שהיא כדאית." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "לדבריו, הם נבחרו כדי להראות מצבים אמיתיים מהשוק, ולא דוגמאות מושלמות של ספר לימוד." },
+      "problem": "תרגום כמעט מילולי עם 'לדבריו', בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 1308-1310", "excerpt": "They weren't chosen to depict perfect textbook examples, but to show real-life examples of visual principles at work" },
+      "proposal": { "old": "לדבריו, הם נבחרו כדי להראות מצבים אמיתיים מהשוק, ולא דוגמאות מושלמות של ספר לימוד.", "new": "מרפי מדגיש שלא חיפש מקרים נקיים במיוחד, אלא העדיף להראות איך הכלים מתנהגים בשוק של אותם ימים." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "כל עוד המחיר מעל הממוצע, והממוצע עצמו עולה, המגמה נחשבת עולה." },
+      "problem": "שני משפטים רצופים, כמעט מילה במילה, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 5935-5942", "excerpt": "The trend is considered to be up as long as the price of the market is above the moving average line and the line is rising." },
+      "proposal": { "old": "כל עוד המחיר מעל הממוצע, והממוצע עצמו עולה, המגמה נחשבת עולה. סגירה מתחת לממוצע של מאתיים יום נחשבת אות דובי מאוד.", "new": "כדי לדבר על מגמת עלייה מרפי דורש שני תנאים: ממוצע שמצביע למעלה ומחיר שנמצא מעליו. ירידה אל מתחת לקו של מאתיים יום היא בעיניו אזהרה חמורה, כי היא רומזת שהמגמה הראשית משתנה." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "הוא מפגר, מאשר מפנה רק בדיעבד, ואינו מועיל הרבה כשהשוק נע הצידה." },
+      "problem": "חיבור של שני משפטים כמעט מילה במילה, בלי ייחוס. 'החולשה של הכלי ידועה' נשמע כהערכה של הסיכום, ובספר זו ההסתייגות של מרפי.",
+      "evidence": { "url": "book-copy", "location": "lines 5811-5812, 6623-6625", "excerpt": "They confirm that a trend change has occurred, but only after the fact." },
+      "proposal": { "old": "החולשה של הכלי ידועה: הוא מפגר, מאשר מפנה רק בדיעבד, ואינו מועיל הרבה כשהשוק נע הצידה.", "new": "לכלי הזה יש לדבריו מחיר: מי שמסתמך עליו יזהה את המפנה באיחור, ובתקופה של דשדוש לא יקבל ממנו הרבה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ורצועות צרות במיוחד מבשרות בדרך כלל על תקופה סוערת יותר." },
+      "problem": "קרוב למילולי, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 6988-6994", "excerpt": "Unusually narrow bands (reflecting low volatility and a quiet market) are usually followed by a period of high volatility" },
+      "proposal": { "old": "רצועות בולינגר מתרחבות ומתכווצות לפי התנודתיות, ורצועות צרות במיוחד מבשרות בדרך כלל על תקופה סוערת יותר.", "new": "רוחבן של רצועות בולינגר משתנה עם התנודתיות, ומרפי מציע לשים לב כשהן מצטמצמות במידה חריגה, כי שקט כזה לרוב אינו נמשך." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "אזהרה חשובה עוד יותר היא סטייה" },
+      "problem": "הדירוג אינו בספר. מרפי קורא לסטייה מרכיב שני בעל ערך רב, ולא מציב אותה מעל קריאות הקיצון.",
+      "evidence": { "url": "book-copy", "location": "lines 7382-7386, 7918-7919", "excerpt": "There's a second element in oscillator analysis that is extremely valuable." },
+      "proposal": { "old": "אזהרה חשובה עוד יותר היא סטייה", "new": "אזהרה חשובה נוספת היא סטייה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-20",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "במגמה חזקה המתנד עשוי להישאר בקיצון שבועות, ומכירה רק בגלל זה עלולה להיות מוקדמת מדי." },
+      "problem": "חיבור של שני משפטים כמעט מילה במילה, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 7915-7918, 8062", "excerpt": "Sale of a rising stock at that point could prove to be premature." },
+      "proposal": { "old": "במגמה חזקה המתנד עשוי להישאר בקיצון שבועות, ומכירה רק בגלל זה עלולה להיות מוקדמת מדי.", "new": "כשהמגמה חזקה, קריאה קיצונית יכולה להימשך זמן רב, ומי שממהר למכור בגללה עלול לוותר על המשך העלייה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-21",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "כך קונים בירידות קצרות בתוך מגמה עולה." },
+      "problem": "כלל מסחר בקול הסיכום, בלי ייחוס במשפט עצמו, וקרוב למילולי. מובא רק הצד של הקנייה, אף שהמשפט בספר כולל גם מכירה בתוך מגמה יורדת.",
+      "evidence": { "url": "book-copy", "location": "lines 8527", "excerpt": "What you're doing then is buying dips in uptrends and selling rallies in downtrends." },
+      "proposal": { "old": "כך קונים בירידות קצרות בתוך מגמה עולה.", "new": "לפי השיטה הזאת של מרפי, חולשה זמנית במגמה עולה מתאימה לכניסה, והתאוששות זמנית במגמה יורדת מתאימה ליציאה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-22",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "ומבקש לא לשכוח את החודשיים, הנדירים והחשובים מכולם." },
+      "problem": "תרגום כמעט מילולי של שני משפטים, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 9979-9980", "excerpt": "Although monthly signals are infrequent, they are the most important of all." },
+      "proposal": { "old": "מרפי נשען בעיקר על האותות השבועיים, ומבקש לא לשכוח את החודשיים, הנדירים והחשובים מכולם.", "new": "מרפי נשען בעיקר על האותות השבועיים. לתרשים החודשי הוא נותן את המשקל הרב ביותר, אף שאות כזה מופיע בו רק פעם בכמה שנים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-23",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "ניתנו לדבריו מאז שנת אלפיים רק שלושה" },
+      "problem": "שתי בעיות. 'מאז שנת אלפיים' בלי נקודת סיום נשמע כאילו הספירה נמשכת עד היום, אבל הנתון בספר מגיע רק עד תחילת 2008. בנוסף, המשפט קרוב למילולי לכיתוב של תרשים 6.7.",
+      "evidence": { "url": "book-copy", "location": "lines 9980-9985, 10301-10303", "excerpt": "They include a sell signal in 2000, a buy in 2003, and a sell at the end of 2007." },
+      "proposal": { "old": "במדד אס אנד פי חמש מאות ניתנו לדבריו מאז שנת אלפיים רק שלושה: מכירה בשנת אלפיים, קנייה בשנת אלפיים ושלוש, ומכירה בסוף אלפיים ושבע.", "new": "בין שנת אלפיים לתחילת אלפיים ושמונה ספר מרפי במדד אס אנד פי חמש מאות שלושה אותות כאלה בלבד. שניים היו אותות מכירה, בשנת אלפיים ובסוף אלפיים ושבע, וביניהם ניתן אות קנייה אחד, בשנת אלפיים ושלוש." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-24",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "כשהקו עולה, השוק נמצא במגמה ומתאימים לו ממוצעים. כשהוא יורד, השוק מדשדש ומתאימים לו מתנדים." },
+      "problem": "שני משפטים כמעט מילה במילה, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 10164-10165, 10174-10175", "excerpt": "A rising ADX line favors moving averages; a falling ADX line favors oscillators." },
+      "proposal": { "old": "כשהקו עולה, השוק נמצא במגמה ומתאימים לו ממוצעים. כשהוא יורד, השוק מדשדש ומתאימים לו מתנדים.", "new": "הקו נועד לענות על שאלה אחת, אם יש בשוק מגמה. עלייה שלו היא בעיני מרפי הרגע להסתמך על ממוצעים, וירידה שלו היא הרגע לעבור למתנדים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-25",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 11, "quote": "לכן הוא מציע לשלב כמה מהם, ולחפש הסכמה ביניהם." },
+      "problem": "המשפט שבא בספר מיד אחרי הציטוט המסומן, כמעט מילה במילה. המאזין עלול לשמוע אותו כהמשך הציטוט.",
+      "evidence": { "url": "book-copy", "location": "lines 10427-10428", "excerpt": "Combining some of the better ones and ensuring that they agree with one another" },
+      "proposal": { "old": "לכן הוא מציע לשלב כמה מהם, ולחפש הסכמה ביניהם.", "new": "מסיבה זו הוא נותן אמון רב יותר באות שכמה כלים שונים תומכים בו." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-26",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "תנועה בשוק אחד מלמדת לעיתים קרובות משהו על שוק אחר." },
+      "problem": "תרגום כמעט מילולי, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 10509-10511", "excerpt": "Very often, chart action in one market will give you a clue about another." },
+      "proposal": { "old": "האחת היא רמז: תנועה בשוק אחד מלמדת לעיתים קרובות משהו על שוק אחר.", "new": "האחת היא רמז: מי שעוקב אחרי האג\"ח, למשל, יכול ללמוד מהן גם על המניות." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-27",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "פעם הבחירה הייתה בין מניות, אג\"ח ומזומן." },
+      "problem": "קרוב למילולי, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 10535-10537", "excerpt": "There was a time when investors' choices were limited to bonds, stocks, or cash." },
+      "proposal": { "old": "פעם הבחירה הייתה בין מניות, אג\"ח ומזומן.", "new": "מודלים ותיקים של חלוקת נכסים, כך מרפי, הכירו רק שלוש אפשרויות: מניות, אג\"ח ומזומן." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-28",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "הזהב, שסוחרים רואים בו לעיתים קרובות מעין מטבע חלופי, קשור לדולר יותר מכל סחורה אחרת." },
+      "problem": "שני משפטים של מרפי שחוברו כמעט מילה במילה, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 11319-11320", "excerpt": "Part of the reason is that traders often view gold as an alternate currency." },
+      "proposal": { "old": "הזהב, שסוחרים רואים בו לעיתים קרובות מעין מטבע חלופי, קשור לדולר יותר מכל סחורה אחרת.", "new": "הקשר ההדוק ביותר לדולר הוא לדעת מרפי של הזהב, ואחד ההסברים שלו הוא שבשוק מתייחסים אליו כמעט כאל כסף." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-29",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "היחס ירד, והמניות היו הנכס העדיף. בשנת אלפיים ושתיים הוא שבר קו מגמה יורד בן שני עשורים." },
+      "problem": "שני משפטים כמעט מילה במילה, בלי סימון ובלי ייחוס במשפטים עצמם.",
+      "evidence": { "url": "book-copy", "location": "lines 10613-10616", "excerpt": "During 2002, the CRB/S&P ratio broke a down trendline that had lasted for two decades." },
+      "proposal": { "old": "במשך עשרים שנה, מאלף תשע מאות ושמונים עד אלפיים, היחס ירד, והמניות היו הנכס העדיף. בשנת אלפיים ושתיים הוא שבר קו מגמה יורד בן שני עשורים.", "new": "בין אלף תשע מאות ושמונים לשנת אלפיים הקו נטה למטה, כלומר מי שהחזיק מניות יצא נשכר. המפנה שמרפי מסמן הוא שנת אלפיים ושתיים, כשהיחס חצה כלפי מעלה קו מגמה שהחזיק עשרים שנה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-30",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "לדבריו, רבות מהמגמות האלה, ובהן הירידה הגדולה בדולר והעלייה בסחורות, תוארו כבר בספרו הקודם" },
+      "problem": "תרגום כמעט מילולי של משפט ארוך ושל המשפט שאחריו, עם 'לדבריו' ובלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 12256-12260", "excerpt": "were actually described when that book was written during 2003" },
+      "proposal": { "old": "לדבריו, רבות מהמגמות האלה, ובהן הירידה הגדולה בדולר והעלייה בסחורות, תוארו כבר בספרו הקודם, שנכתב במהלך שנת אלפיים ושלוש, כשהן רק התחילו.", "new": "הוא מפנה לספר שכתב בשנת אלפיים ושלוש, וטוען שכבר שם הצביע על היחלשות הדולר ועל התחזקות הסחורות, בשלב מוקדם שלהן." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-31",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "ביולי המניות ירדו, ומחירי האג\"ח פנו מיד למעלה." },
+      "problem": "שני משפטים כמעט מילה במילה, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 11010-11012, 11024-11026", "excerpt": "Bond prices turned up immediately." },
+      "proposal": { "old": "בקיץ ההוא צפו לראשונה בעיות הסאבפריים במשכנתאות. ביולי המניות ירדו, ומחירי האג\"ח פנו מיד למעלה.", "new": "הרקע היה משבר הסאבפריים, שהתחיל להיחשף אז בשוק המשכנתאות. התגובה ביולי הייתה מהירה: המניות נחלשו, והאג\"ח התחזקו כמעט באותו זמן." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-32",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 16, "quote": "הרעיון הוא לצאת ממה שמתחיל לרדת ולעבור למה שמתחיל לעלות." },
+      "problem": "שני משפטים רצופים כמעט מילה במילה, בלי סימון ובלי שום ייחוס. זה כלל מסחר בקול הסיכום, והמאזין עלול לשמוע אותו כהנחיה של הספרייה.",
+      "evidence": { "url": "book-copy", "location": "lines 11028-11030", "excerpt": "The trick is to move out of the one turning down and into the one moving up." },
+      "proposal": { "old": "הרעיון הוא לצאת ממה שמתחיל לרדת ולעבור למה שמתחיל לעלות. לשם כך צריך קודם לזהות את המפנה, וזה התפקיד של תרשים היחס.", "new": "מרפי רואה בזה בסיס לשיטה שלו, שמעבירה כסף בין שני הנכסים כשהיחס משנה כיוון. תרשים היחס הוא הכלי שבאמצעותו הוא מחפש את נקודת המעבר." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-33",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "כשהפד מוריד ריבית בחדות ובנקים מרכזיים אחרים אינם מורידים, הדולר נוטה להיחלש." },
+      "problem": "תרגום כמעט מילולי, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 11307-11308", "excerpt": "When the Fed lowers short-term rates aggressively (and foreign central bankers don't), one usual side effect is a weaker U.S. dollar." },
+      "proposal": { "old": "כשהפד מוריד ריבית בחדות ובנקים מרכזיים אחרים אינם מורידים, הדולר נוטה להיחלש.", "new": "נקודת ההתחלה של מרפי היא פער בין בנקים מרכזיים: הורדת ריבית חדה בארצות הברית, שאין לה מקבילה במדינות אחרות, פוגעת לדבריו בדרך כלל בדולר." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-34",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "כך הריבית, המטבע והסחורות נותנים רמז אילו חלקים בשוק המניות עדיפים באותו זמן." },
+      "problem": "קרוב למילולי, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 11526-11527", "excerpt": "the direction of commodities and currencies give clues as to which parts of the stock market to overweight at any given time" },
+      "proposal": { "old": "כך הריבית, המטבע והסחורות נותנים רמז אילו חלקים בשוק המניות עדיפים באותו זמן.", "new": "מי שעוקב אחרי השרשרת הזאת יכול, לשיטתו של מרפי, לשער אילו ענפים ירוויחו ממנה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-35",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 17, "quote": "והיו הענף החזק ביותר בשוק, בהפרש גדול." },
+      "problem": "קרוב למילולי. הנתון עצמו נכון (הענף הבא עלה ב-79 אחוזים).",
+      "evidence": { "url": "book-copy", "location": "lines 11522-11525", "excerpt": "That made them the market's strongest sector by a wide margin." },
+      "proposal": { "old": "מניות האנרגיה עלו באותו זמן במאה שמונים ואחד אחוזים, והיו הענף החזק ביותר בשוק, בהפרש גדול.", "new": "מניות האנרגיה עלו באותו זמן במאה שמונים ואחד אחוזים, יותר מפי שניים מהענף שבא אחריהן." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-36",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "תאוריה שלפיה המניות הזרות חסינות יחסית מפני ירידה אמריקאית" },
+      "problem": "שלושה משפטים רצופים שעוקבים אחרי הקטע של מרפי כמעט מילה במילה, בלי סימון. המסקנה על הפיזור נאמרת בקול הסיכום.",
+      "evidence": { "url": "book-copy", "location": "lines 12179-12194", "excerpt": "that foreign stocks were relatively immune from a U.S. stock market drop" },
+      "proposal": { "old": "במחצית השנייה של אלפיים ושבע נפוצה בוול סטריט תאוריה שלפיה המניות הזרות חסינות יחסית מפני ירידה אמריקאית. לדבריו היא הופרכה מהר, כי רוב הבורסות הגדולות נעות יחד. פיזור עולמי מועיל בשוק עולה, ותרומתו מצטמצמת מאוד דווקא כשכל העולם יורד.", "new": "לקראת סוף אלפיים ושבע היו מי שהאמינו שבורסות אחרות יעמדו בירידה אמריקאית כמעט בלי להיפגע. בתוך חודשים אחדים ירדו רבות מהן אפילו יותר מהשוק האמריקאי. מכאן המסקנה של מרפי: החזקה בכמה מדינות עוזרת כשהעולם עולה, אבל מגינה הרבה פחות במשבר כולל." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-37",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "ירדו הסחורות בעשרים וחמישה אחוזים, הדולר עלה, וברזיל ורוסיה נכנסו לירידות גדולות." },
+      "problem": "תרגום כמעט מילולי של משפט שלם, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 12200-12201", "excerpt": "a rise in the dollar pushed commodity exporters like Brazil and Russia into major declines" },
+      "proposal": { "old": "עד הרבעון השלישי של אלפיים ושמונה ירדו הסחורות בעשרים וחמישה אחוזים, הדולר עלה, וברזיל ורוסיה נכנסו לירידות גדולות.", "new": "כשהסחורות איבדו רבע מערכן והדולר התחזק, ברבעון השלישי של אלפיים ושמונה, צנחו גם הבורסות של ברזיל ורוסיה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-38",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "באביב אלפיים ושבע הסיק מרפי" },
+      "problem": "תחזית שהתגשמה מוצגת כעובדה. המקור היחיד הוא עדות של מרפי על עצמו, בדיעבד, ולכן היא צריכה להיות מיוחסת לו.",
+      "evidence": { "url": "book-copy", "location": "lines 12205-12217", "excerpt": "During spring 2007, I worked on a video product to educate investors about the benefits of intermarket analysis." },
+      "proposal": { "old": "באביב אלפיים ושבע הסיק מרפי", "new": "מרפי מספר שכבר באביב אלפיים ושבע, כשעבד על סרטון הדרכה, הסיק" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-39",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "מרפי מודה שהטענה שמטבע אחד משפיע על כל הבורסות נשמעת מרחיקת לכת." },
+      "problem": "שני משפטים כמעט מילה במילה, עם 'מרפי מודה' ובלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 12243-12247", "excerpt": "It seemed far-fetched to claim that the direction in one currency market could influence the direction of the world's stock markets." },
+      "proposal": { "old": "מרפי מודה שהטענה שמטבע אחד משפיע על כל הבורסות נשמעת מרחיקת לכת. הוא מביא אותה כדי להראות למה לדעתו כדאי לשלב ניתוח בין שווקים עם קריאת תרשימים רגילה.", "new": "מרפי יודע שקורא עשוי לפקפק בכך שמטבע אחד מזיז בורסות ברחבי העולם. דווקא משום שהדוגמה חריגה הוא בחר בה, כדי לשכנע שלא די להסתכל על כל תרשים בנפרד." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-40",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 19, "quote": "הדוגמה המפתיעה ביותר בפרק היא" },
+      "problem": "דירוג של הסוקר. מרפי קורא לדוגמה חריגה, ולא המפתיעה ביותר.",
+      "evidence": { "url": "book-copy", "location": "line 12245", "excerpt": "That unusual example, however, demonstrates the value of intermarket analysis" },
+      "proposal": { "old": "הדוגמה המפתיעה ביותר בפרק היא", "new": "דוגמה שמרפי עצמו מציג כחריגה היא" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-41",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "לכן הם מספרים בעיקר מה עושות המניות הגדולות, ואלה בדרך כלל האחרונות ליפול." },
+      "problem": "שני משפטים של מרפי, כמעט מילה במילה, בלי ייחוס, מיד לפני ציטוט מסומן מאותו קטע.",
+      "evidence": { "url": "book-copy", "location": "lines 13743-13745", "excerpt": "And they're usually the last ones to fall at a market top." },
+      "proposal": { "old": "לכן הם מספרים בעיקר מה עושות המניות הגדולות, ואלה בדרך כלל האחרונות ליפול.", "new": "לכן, מזהיר מרפי, הם עלולים להסתיר חולשה: החברות הגדולות מחזיקות לרוב מעמד זמן רב יותר מהשאר, והמדד מחזיק איתן." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-42",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 20, "quote": "כשהקו מתחיל לרדת והמדד עוד עולה, נוצרת סטייה שלילית, אזהרה שהעלייה נשענת על בסיס חלש." },
+      "problem": "שלושה משפטים רצופים של מרפי, כמעט מילה במילה וכולל הדימוי ('על בסיס חלש'), בלי סימון ובלי שום ייחוס. אחרי ציטוט מסומן באותה פסקה, המאזין מניח שכאן מדבר הסיכום.",
+      "evidence": { "url": "book-copy", "location": "lines 12532-12535, 12651-12652", "excerpt": "When the AD line starts to drop before the price index, a \"negative divergence\" is created." },
+      "proposal": { "old": "כל עוד הקו והמדד עולים יחד, המגמה נחשבת בריאה. כשהקו מתחיל לרדת והמדד עוד עולה, נוצרת סטייה שלילית, אזהרה שהעלייה נשענת על בסיס חלש.", "new": "מרפי משווה בין הקו למדד ומחפש אי התאמה. כשהמדד ממשיך לטפס והקו כבר יורד, הוא קורא לזה סטייה שלילית, ומבין מזה שפחות ופחות מניות מחזיקות את השוק." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-43",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "זו הייתה השבירה הברורה הראשונה מאז תחילת השוק העולה, באביב אלפיים ושלוש." },
+      "problem": "קרוב למילולי, בלי סימון. חסר גם שבאוגוסט כבר הייתה ירידה קצרה מתחת לממוצע, וזה מה שמסביר את המילה 'ברורה'.",
+      "evidence": { "url": "book-copy", "location": "lines 12518-12521, 12657-12658", "excerpt": "was the first decisive break of that long-term support line since the bull market started in spring 2003" },
+      "proposal": { "old": "כלומר, מספר קטן יותר של מניות נשא את העלייה. בנובמבר ירד הקו בבירור מתחת לממוצע של מאתיים יום. זו הייתה השבירה הברורה הראשונה מאז תחילת השוק העולה, באביב אלפיים ושלוש.", "new": "מרפי מסיק מכך שהעלייה האחרונה הייתה צרה. בנובמבר חצה הקו כלפי מטה את הממוצע של מאתיים יום, והפעם לא חזר מעליו מיד, כמו באוגוסט. חולשה כזאת לא נראתה בו מאז שהשוק התחיל לעלות, באביב אלפיים ושלוש." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-44",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "לטענת מרפי, הנזק הזה נראה ברוחב השוק לפני שנראה במדדים הגדולים." },
+      "problem": "קרוב למילולי. הייחוס ברור.",
+      "evidence": { "url": "book-copy", "location": "lines 12524-12527", "excerpt": "before that trend damage became evident in the major market indexes" },
+      "proposal": { "old": "לטענת מרפי, הנזק הזה נראה ברוחב השוק לפני שנראה במדדים הגדולים.", "new": "מכאן טענתו של מרפי שמי שהסתכל על רוחב השוק קיבל אזהרה מוקדם יותר ממי שהסתכל רק על המדדים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-45",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "וקו הארבעים אחוז מפריד בעיני מרפי בין שוק עולה לשוק יורד." },
+      "problem": "תרגום כמעט מילולי, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 13602, 13608", "excerpt": "The 40 percent line separates bull markets from bear markets." },
+      "proposal": { "old": "מעל שבעים אחוז השוק נחשב מתוח מדי, וקו הארבעים אחוז מפריד בעיני מרפי בין שוק עולה לשוק יורד.", "new": "מרפי נעזר בשני ספים: מעל שבעים אחוז הוא חושש שהשוק מתוח, ומתחת לארבעים הוא כבר מדבר על שוק יורד." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-46",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "רק שני שלישים מהמניות שבו היו עדיין במגמת עלייה." },
+      "problem": "שני משפטים כמעט מילה במילה, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 13596-13597, 13610-13611", "excerpt": "While the NYSE was hitting a new high, only two-thirds of its stocks were still in uptrends." },
+      "proposal": { "old": "באוקטובר, כשמדד בורסת ניו יורק היה בשיא, רק שני שלישים מהמניות שבו היו עדיין במגמת עלייה. ברבעון הזה ירד המדד הסופר מתחת לארבעים אחוז, אף שהירידה במדדי המחירים עוד הייתה קטנה יחסית.", "new": "בשיא של אוקטובר כבר היה שליש מהמניות בבורסת ניו יורק מחוץ למגמת העלייה. עוד לפני סוף השנה נחצה סף הארבעים אחוז כלפי מטה, בזמן שמדדי המחירים איבדו מעט בלבד." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-47",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 22, "quote": "שאל מרפי איך ייתכן שוק עולה, אם כמעט שני שלישים מהמניות נמצאות בשוק יורד." },
+      "problem": "זה ציטוט בפועל. 'שאל מרפי' פותח תרגום מלא של שאלה שלו, בדיבור עקיף ובלי סימון. בספר השאלה מודפסת כציטוט מתוך דוח שוק. חלופה לניסוח מחדש: לסמן ב'בלשונו'. אז יהיו 7 ציטוטים מתוך 8.",
+      "evidence": { "url": "book-copy", "location": "lines 13611, 13730", "excerpt": "How can a bull market exist in the NYSE Composite Index if nearly two-thirds of the stocks in that index are in bear markets?" },
+      "proposal": { "old": "באחד מדוחות השוק שכתב אז שאל מרפי איך ייתכן שוק עולה, אם כמעט שני שלישים מהמניות נמצאות בשוק יורד.", "new": "מרפי כתב על הפער הזה כבר אז, באחד מדוחות השוק שלו: רוב גדול של המניות כבר ירד, ולכן בעיניו קשה היה להמשיך לקרוא לשוק הזה עולה." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-48",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "התרשים אמר אחרת. מניות בוני הבתים הגיעו לשיא באמצע אלפיים וחמש, והיחס בין מניות הקמעונאות למדד הגיע לשיא יחד איתן, ואחר כך ירד איתן." },
+      "problem": "רצף של משפטים כמעט מילה במילה, בלי סימון. ההכרעה בוויכוח ('התרשים אמר אחרת') נאמרת בקול הסיכום ולא כדעתו של מרפי.",
+      "evidence": { "url": "book-copy", "location": "lines 13106-13111, 13127-13129", "excerpt": "the retail relative strength line peaked in the middle of 2005 right along with the Housing Index" },
+      "proposal": { "old": "בתקשורת הכלכלית נטען אז שהחולשה בדיור כמעט אינה פוגעת בצריכה. התרשים אמר אחרת. מניות בוני הבתים הגיעו לשיא באמצע אלפיים וחמש, והיחס בין מניות הקמעונאות למדד הגיע לשיא יחד איתן, ואחר כך ירד איתן.", "new": "כלכלנים ופרשנים הרגיעו אז שהצרות בדיור נשארות בדיור. מרפי חולק עליהם, ומצביע על תרשים אחד: היחס של מניות הקמעונאות למדד התהפך באמצע אלפיים וחמש, באותו זמן כמו מניות בוני הבתים, ומשם שתי הקבוצות נחלשו במקביל." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-49",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "בכלכלה בריאה עולות יחד חברות התעשייה, שמייצרות, וחברות התחבורה, שמובילות את התוצרת." },
+      "problem": "שני משפטים שחוברו כמעט מילה במילה, בלי סימון. הייחוס לדאו נכון, אבל הניסוח הוא של מרפי.",
+      "evidence": { "url": "book-copy", "location": "lines 13175-13178", "excerpt": "the industrial companies made the products while the transportation companies moved them to market" },
+      "proposal": { "old": "צ'רלס דאו הניח שבכלכלה בריאה עולות יחד חברות התעשייה, שמייצרות, וחברות התחבורה, שמובילות את התוצרת.", "new": "לפי צ'רלס דאו, מפעל שמוכר הרבה זקוק גם למי שיוביל את הסחורה, ולכן מניות של יצרנים ושל חברות תחבורה אמורות להתחזק באותן תקופות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-50",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 24, "quote": "לכן, כשהמניות התחילו לבנות פסגה בקיץ, המועד הצפוי להאטה כלכלית היה המחצית הראשונה של אלפיים ושמונה." },
+      "problem": "שני משפטים רצופים כמעט מילה במילה, בלי סימון. ההסתייגות 'בדרך כלל' נשמטה, והמשפט השני מציג את החישוב של מרפי, שנכתב בדיעבד, כעובדה.",
+      "evidence": { "url": "book-copy", "location": "lines 13436-13438", "excerpt": "Historically, stocks usually peak six to nine months before the economy." },
+      "proposal": { "old": "הוא מוסיף ששוק המניות מגיע לשיא, היסטורית, שישה עד תשעה חודשים לפני הכלכלה. לכן, כשהמניות התחילו לבנות פסגה בקיץ, המועד הצפוי להאטה כלכלית היה המחצית הראשונה של אלפיים ושמונה.", "new": "ניסיון העבר, לפי מרפי, מלמד שהבורסה מקדימה את הכלכלה, בדרך כלל בחצי שנה עד תשעה חודשים. לפי החישוב שלו, מי שמנה מקיץ אלפיים ושבע, כשהמניות התחילו להיחלש, היה מגיע לתחילת אלפיים ושמונה כזמן סביר להאטה." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-51",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "הלקח של מרפי הוא שלרוב פשוט יותר לקנות את הקבוצה כולה. מי שבוחר מניה אחת צריך לדעתו לוודא שהיא ממובילות הקבוצה." },
+      "problem": "שני משפטים כמעט מילה במילה, בלי סימון. הייחוס קיים, ולכן אין כאן ממצא סיכון.",
+      "evidence": { "url": "book-copy", "location": "lines 14385-14387", "excerpt": "If you choose to buy an individual stock, make sure it's a group leader." },
+      "proposal": { "old": "הלקח של מרפי הוא שלרוב פשוט יותר לקנות את הקבוצה כולה. מי שבוחר מניה אחת צריך לדעתו לוודא שהיא ממובילות הקבוצה.", "new": "המסקנה של מרפי היא שמכשיר שעוקב אחרי הקבוצה חוסך לרוב את ההתלבטות. לבחירה של חברה אחת הוא מצרף תנאי, שהיא תהיה חזקה גם ביחס לחברות האחרות בענף." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-52",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "בשוק עולה הוא מפגר בדרך כלל, ובשוק יורד הוא מצטיין יחסית." },
+      "problem": "קרוב למילולי, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 14620-14623", "excerpt": "Consumer Staples usually underperform the S&P 500 during bull markets and outperform during bear markets." },
+      "proposal": { "old": "אנשים קונים אותם גם בזמנים קשים, ולכן הענף נחשב הגנתי. בשוק עולה הוא מפגר בדרך כלל, ובשוק יורד הוא מצטיין יחסית.", "new": "הביקוש להם כמעט אינו תלוי במצב הכלכלה, ולכן הענף נחשב הגנתי. משקיעים נוטים לדברי מרפי להזניח אותו כשהם אופטימיים, ולחזור אליו כשהם נעשים זהירים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-53",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "מרפי קרא בתרשים שני מסרים: שהגיע הזמן לחזור לענף ההגנתי, ושהשוק העולה בן חמש השנים נמצא בסכנה, ואיתו הכלכלה." },
+      "problem": "שלושה משפטים קצרים של מרפי, כמעט מילה במילה, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 14628-14629", "excerpt": "Another was that the five-year bull market in stocks was in jeopardy along with the U.S. economy." },
+      "proposal": { "old": "מרפי קרא בתרשים שני מסרים: שהגיע הזמן לחזור לענף ההגנתי, ושהשוק העולה בן חמש השנים נמצא בסכנה, ואיתו הכלכלה.", "new": "מרפי ראה בתרשים גם סימן לחוזק של הענף ההגנתי וגם אזהרה רחבה יותר: שהעלייה של חמש השנים מתקרבת לסופה, ושגם הכלכלה עלולה להיפגע." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-54",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "מי שהחזיק את שתיהן במשקל קבוע החמיץ לדבריו את שתי המגמות." },
+      "problem": "תרגום כמעט מילולי עם 'לדבריו', בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 15015-15016", "excerpt": "Investors who stuck with a fixed weighting of small caps versus large caps missed both trends." },
+      "proposal": { "old": "מי שהחזיק את שתיהן במשקל קבוע החמיץ לדבריו את שתי המגמות.", "new": "תיק שהחלוקה בו בין קטנות לגדולות לא השתנתה לא ניצל, לדבריו, אף אחד משני השלבים." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-55",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "מניות מחזוריות וטכנולוגיה מובילות בתחילת התרחבות כלכלית, ואנרגיה מובילה בסופה." },
+      "problem": "שני משפטים כמעט מילה במילה, באותו סדר, בלי סימון. הייחוס למודל נכון.",
+      "evidence": { "url": "book-copy", "location": "lines 15472-15475", "excerpt": "Cyclicals and Technology are early cycle leaders while Energy is a late cycle leader." },
+      "proposal": { "old": "לפי המודל, מניות מחזוריות וטכנולוגיה מובילות בתחילת התרחבות כלכלית, ואנרגיה מובילה בסופה. בתחילת התכווצות מועדפים מוצרי צריכה בסיסיים ובריאות, ולקראת סופה הפיננסים.", "new": "המודל מתאר מעגל. כשהכלכלה מתחילה לצמוח בולטות הטכנולוגיה והמניות המחזוריות, ולקראת השיא מגיע תורה של האנרגיה. עם תחילת ההאטה עובר היתרון לבריאות ולמוצרי צריכה בסיסיים, ולפני ההתאוששות הבאה הוא עובר לפיננסים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-56",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "הענפים המובילים הם שמגלים באיזה שלב נמצאת הכלכלה." },
+      "problem": "קרוב למילולי, והמילה 'לעיתים קרובות' שבספר נשמטה, כך שהקביעה חזקה יותר מזו של מרפי.",
+      "evidence": { "url": "book-copy", "location": "lines 15499-15501", "excerpt": "Rotating sector leadership often tells us where we are in the business cycle." },
+      "proposal": { "old": "מרפי מציין שלרוב משתמשים במודל בכיוון ההפוך: הענפים המובילים הם שמגלים באיזה שלב נמצאת הכלכלה.", "new": "בפועל, לדברי מרפי, הולכים בדרך כלל מהסוף להתחלה: רואים אילו ענפים חזקים, ומנסים להסיק מזה היכן הכלכלה נמצאת במחזור." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-57",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "סם סטובל, אסטרטג ההשקעות הראשי של מחלקת מחקר המניות בחברה" },
+      "problem": "תפקיד של אדם חי בלי עוגן זמן. התפקיד נכון ל-2008. היום סטובל הוא אסטרטג ההשקעות הראשי של CFRA Research.",
+      "evidence": { "url": "https://www.sifma.org/people/sam-stovall/", "location": "also book-copy lines 15468-15469", "excerpt": "Chief Investment Strategist, CFRA Research" },
+      "proposal": { "old": "אסטרטג ההשקעות הראשי של מחלקת מחקר המניות בחברה", "new": "שהיה אז אסטרטג ההשקעות הראשי של מחלקת מחקר המניות בחברה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-58",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 30, "quote": "ירוק יותר ככל שהוא חזק ואדום יותר ככל שהוא חלש" },
+      "problem": "קרוב למילולי. זה תיאור טכני של הכלי, ולכן זו הערת סגנון.",
+      "evidence": { "url": "book-copy", "location": "lines 15683-15686", "excerpt": "The greener the sector box, the stronger the sector. The redder the sector box, the weaker the sector." },
+      "proposal": { "old": "מפת הענפים מציגה כל ענף כריבוע, ירוק יותר ככל שהוא חזק ואדום יותר ככל שהוא חלש, ולחיצה עליו מגלה את המניות שבתוכו.", "new": "מפת הענפים מראה את כולם במבט אחד: הצבע, מירוק עד אדום, מסמן מי התחזק ומי נחלש, ומכל ענף אפשר להגיע לרשימת המניות שלו." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-59",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "מרפי מביא הערכה שלפיה הענף אחראי למחצית מביצועי המניה או יותר" },
+      "problem": "קרוב למילולי. הספר אינו אומר מי העריך כך, והמאזין צריך לדעת שאין מקור לנתון.",
+      "evidence": { "url": "book-copy", "location": "lines 15956-15958", "excerpt": "It's been estimated that at least half of a stock's performance is determined by its particular sector." },
+      "proposal": { "old": "מרפי מביא הערכה שלפיה הענף אחראי למחצית מביצועי המניה או יותר, ולכן החיפוש מתחיל שם.", "new": "מרפי נשען על הערכה, שאת מקורה הוא אינו מציין, שלפיה גורל המניה תלוי בענף שלה לפחות כמו בחברה עצמה. לכן החיפוש מתחיל שם." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-60",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 30, "quote": "הופעה ברשימת המובילות אינה הופכת מניה להשקעה טובה, ועדיין צריך לבדוק את התרשים שלה." },
+      "problem": "הרצף הארוך ביותר של תרגום קרוב בסיכום: ארבעה משפטים שעוקבים אחרי חמישה משפטים של מרפי, משני מקומות סמוכים, באותו סדר ובלי סימון. זה מתקרב לשחזור של קטע. חלק מהמשפטים גם נשמעים כהנחיה בקול הסיכום.",
+      "evidence": { "url": "book-copy", "location": "lines 15809-15810, 15953, 16058-16064", "excerpt": "You can't just \"buy and hold\" a sector like you can the stock market." },
+      "proposal": { "old": "הופעה ברשימת המובילות אינה הופכת מניה להשקעה טובה, ועדיין צריך לבדוק את התרשים שלה. ויש עוד אזהרה: ענף אי אפשר פשוט לקנות ולהחזיק. מה שהצליח בחצי שנה אחת עלול להיכשל בבאה אחריה. לכן הוא מציע לעבור על הכלים האלה פעם בשבוע לכל הפחות.", "new": "מניה שהגיעה לראש הרשימה היא בעיניו רק מועמדת לבדיקה, והשלב הבא הוא התרשים שלה. האזהרה השנייה שלו נוגעת לזמן. ההובלה עוברת מענף לענף בתוך חודשים, ולכן מרפי אינו רואה בענף בודד החזקה קבועה, בשונה מהשוק כולו. את הרשימות הוא ממליץ לרענן בתדירות שבועית." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-61",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "כשהוא עולה זה רע למניות, וכשהוא יורד זה טוב להן." },
+      "problem": "תרגום כמעט מילולי, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 16166-16169", "excerpt": "a rising VIX Index is bad for stocks, while a falling VIX is good" },
+      "proposal": { "old": "מרפי השתמש בו כאינדיקטור הפוך: כשהוא עולה זה רע למניות, וכשהוא יורד זה טוב להן.", "new": "מרפי השתמש בו כאינדיקטור הפוך: עלייה שלו עוררה אצלו דאגה למניות, וירידה שלו הרגיעה אותו." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-62",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 31, "quote": "היסטורית, קריאות מעל ארבעים הופיעו בדרך כלל ליד שפלים בשוק, וקריאות מתחת לעשרים ליד שיאים." },
+      "problem": "שלושה משפטים רצופים כמעט מילה במילה, בלי סימון. בנוסף, 'בשוק העולה האחרון' הועתק מהספר בלי עוגן זמן: בשביל המאזין היום זו אינה התקופה 2003-2007.",
+      "evidence": { "url": "book-copy", "location": "lines 16522-16525", "excerpt": "Those numbers shifted downward during the last bull market." },
+      "proposal": { "old": "היסטורית, קריאות מעל ארבעים הופיעו בדרך כלל ליד שפלים בשוק, וקריאות מתחת לעשרים ליד שיאים. אבל מרפי מציין שבשוק העולה האחרון המספרים האלה זזו למטה. בשנים אלפיים וחמש ואלפיים ושש נע המדד בין עשר לשמונה עשרה בלבד.", "new": "מרפי מתאר דפוס מהעבר: פחד קיצוני, עם מדד של יותר מארבעים, הגיע לרוב כשהשוק היה קרוב לתחתית, ורוגע, עם מדד של פחות מעשרים, הגיע לרוב קרוב לפסגה. אבל הוא מזהיר שהספים אינם קבועים. בשוק העולה שהסתיים באלפיים ושבע ירדה הרמה כולה, ובמשך שנתיים, אלפיים וחמש ואלפיים ושש, המדד לא עבר שמונה עשרה." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-63",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "ולטענת מרפי מעקב אחרי הממוצע הזה לבדו היה חוסך את רוב ההפסד." },
+      "problem": "תרגום כמעט מילולי, בלי סימון. הייחוס ברור.",
+      "evidence": { "url": "book-copy", "location": "lines 17399-17401", "excerpt": "could have avoided most of those losses by simply tracking the fund's 200-day moving average" },
+      "proposal": { "old": "כבר ביולי היא ירדה מתחת לממוצע של מאתיים יום, ולטענת מרפי מעקב אחרי הממוצע הזה לבדו היה חוסך את רוב ההפסד.", "new": "האות של הממוצע למאתיים יום הגיע כבר ביולי, ומי שפעל לפיו, כך מרפי, יצא לפני חלקה הגדול של הירידה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-64",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "ובדרך כלל, הוא כותב, די בכלי חזותי אחד או שניים." },
+      "problem": "'הוא כותב' יחד עם תרגום כמעט מילולי הם ציטוט בפועל, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 17283-17285", "excerpt": "A couple of simple chart tools is usually all you need." },
+      "proposal": { "old": "ובדרך כלל, הוא כותב, די בכלי חזותי אחד או שניים.", "new": "גם בקרנות הוא מעדיף תרשים נקי, ומסתפק לרוב בקו או שניים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-65",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 32, "quote": "מעבר לזה, כמעט כל הכלים בספר מתאימים לדבריו גם לה." },
+      "problem": "קרוב למילולי. הייחוס ברור.",
+      "evidence": { "url": "book-copy", "location": "lines 17191-17192", "excerpt": "Virtually all of the indicators described in this book can still be used" },
+      "proposal": { "old": "מעבר לזה, כמעט כל הכלים בספר מתאימים לדבריו גם לה.", "new": "מלבד ההתאמות האלה, מרפי מנתח אותה באותה דרך שבה הוא מנתח מדד או מניה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-66",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "הן מרתיעות מסחר תכוף ומטילות סנקציות על מי שמנסה, ומגמה בענף עשויה להימשך רק כמה חודשים." },
+      "problem": "שני משפטים כמעט מילה במילה, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 18940-18941, 18944", "excerpt": "Mutual funds discourage frequent trading and penalize investors who attempt to do so." },
+      "proposal": { "old": "הן מרתיעות מסחר תכוף ומטילות סנקציות על מי שמנסה, ומגמה בענף עשויה להימשך רק כמה חודשים.", "new": "מי שנכנס אליהן ויוצא מהן לעיתים קרובות עלול להיקנס, וזה מקשה לדעתו על מי שרוצה להתמקד בענפים, כי ההובלה ביניהם מתחלפת מהר." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-67",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "הן נועדו למסחר, ולא להחזקה ארוכה." },
+      "problem": "קרוב למילולי, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 18856-18857", "excerpt": "meant to be used as trading vehicles and not longterm holdings" },
+      "proposal": { "old": "לקרנות ההפוכות הוא מצרף הסתייגות מפורשת: הן נועדו למסחר, ולא להחזקה ארוכה.", "new": "לקרנות ההפוכות הוא מצרף הסתייגות מפורשת: בעיניו הן כלי לתקופות קצרות בלבד." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-68",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "אבל משכו תשומת לב רצינית רק אחרי שנת אלפיים." },
+      "problem": "שני משפטי הפתיחה של פרק 12, כמעט מילה במילה ובאותו סדר, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 18877-18879", "excerpt": "they didn't start attracting serious attention until after 2000" },
+      "proposal": { "old": "הן הופיעו בשנת אלף תשע מאות תשעים ושלוש, אבל משכו תשומת לב רצינית רק אחרי שנת אלפיים. ברבעון השני של אלפיים ושמונה כבר הושקעו בהן שש מאות ושנים עשר מיליארד דולר, עלייה של יותר מפי חמישה בשמונה שנים.", "new": "הראשונה יצאה לשוק באלף תשע מאות תשעים ושלוש, והצמיחה הגדולה הגיעה רק בעשור הבא. לפי נתוני הספר, באביב אלפיים ושמונה כבר היו בהן שש מאות ושנים עשר מיליארד דולר, יותר מפי חמישה מהסכום של שמונה שנים קודם לכן." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-69",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "הוא כותב שקרנות נאמנות הן עדיין הדרך הפשוטה ביותר לרוב המשקיעים" },
+      "problem": "שלושה משפטים קרובים למילולי, אחד מהם עם 'הוא כותב', בלי סימון. המילה 'עדיין' מתייחסת ל-2008 ואין לה עוגן זמן.",
+      "evidence": { "url": "book-copy", "location": "lines 18927-18932, 18970", "excerpt": "Mutual funds still offer the simplest way for most investors to participate in the financial markets." },
+      "proposal": { "old": "הן גם נחשבות זולות יותר ויעילות יותר מבחינת מס. עם זאת, הוא כותב שקרנות נאמנות הן עדיין הדרך הפשוטה ביותר לרוב המשקיעים, ועשויות להתאים לליבת התיק. קרנות הסל מתאימות בעיניו למסחר קצר טווח ולגידור.", "new": "הוא מזכיר גם עלויות נמוכות ויתרון במס. ובכל זאת, כשנכתב הספר הוא לא ויתר על קרנות הנאמנות: למשקיע הרגיל הן נראו לו נוחות יותר, ולכן ראה בהן אפשרות להחזקות הקבועות. את קרנות הסל הוא ייעד לפעולות קצרות ולהגנה על התיק." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-70",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 35, "quote": "במחזור עסקים ממוצע של ארבע שנים המניות עולות לרוב בשלוש מתוכן, ולכן קרן הפוכה אינה מתאימה להחזקה ארוכה." },
+      "problem": "שלושה משפטים רצופים כמעט מילה במילה, בלי סימון. הנתון על מחזור העסקים נאמר כעובדה בלי ייחוס, ו'צריך לדבריו למכור אותה' הוא הוראת מכירה מתורגמת. הייחוס קיים, ולכן אין כאן ממצא סיכון.",
+      "evidence": { "url": "book-copy", "location": "lines 19029-19034", "excerpt": "Over an average four-year business cycle, stocks will usually rise three out of the four years." },
+      "proposal": { "old": "במחזור עסקים ממוצע של ארבע שנים המניות עולות לרוב בשלוש מתוכן, ולכן קרן הפוכה אינה מתאימה להחזקה ארוכה. כשהירידה נגמרת, צריך לדבריו למכור אותה.", "new": "ירידות הן לדבריו החלק הקצר של מחזור העסקים, בערך שנה מתוך ארבע. לכן קרן שמהמרת נגד המניות היא בעיניו הגנה זמנית, שתפקידה נגמר יחד עם הירידה." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-71",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "וכותב שתזמון השוק הוא רוב מה שהספר עוסק בו." },
+      "problem": "'וכותב' יחד עם תרגום מילולי, בלי סימון. בספר הדברים נאמרים על היחס של תעשיית הקרנות לתזמון, ולא על קרנות הפוכות.",
+      "evidence": { "url": "book-copy", "location": "lines 18941-18942", "excerpt": "Unfortunately for them, market timing is what this book is mostly about." },
+      "proposal": { "old": "מרפי אינו מתנצל על כך, וכותב שתזמון השוק הוא רוב מה שהספר עוסק בו.", "new": "מרפי אינו מתנצל על כך. תזמון הוא מושג לא אהוד בתעשיית הקרנות, אבל הוא מציג אותו בגלוי כנושא המרכזי של הספר." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-72",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "השוק הכללי סיים את התקופה כמעט בלי שינוי, ומרפי רואה בזה הדגמה לערכו של מסחר בענפים." },
+      "problem": "תרגום כמעט מילולי של משפט שלם, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 19285-19287", "excerpt": "The fact that the market ended that period essentially flat demonstrates the value of sector trading." },
+      "proposal": { "old": "השוק הכללי סיים את התקופה כמעט בלי שינוי, ומרפי רואה בזה הדגמה לערכו של מסחר בענפים.", "new": "המדד הכללי כמעט לא זז באותם חודשים, ומרפי משתמש בפער הזה כטיעון בעד התמקדות בענפים." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-73",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "ככלל, השוק מצליח יותר כשהיחס בין הטכנולוגיה למדד עולה, ומתקשה כשהיא מאבדת את ההובלה." },
+      "problem": "שני משפטים כמעט מילה במילה, בלי סימון. הכלל מוצג כעובדה בקול הסיכום ולא כדעתו של מרפי.",
+      "evidence": { "url": "book-copy", "location": "lines 19405-19408", "excerpt": "The market usually struggles when it loses Technology leadership" },
+      "proposal": { "old": "ככלל, השוק מצליח יותר כשהיחס בין הטכנולוגיה למדד עולה, ומתקשה כשהיא מאבדת את ההובלה.", "new": "טכנולוגיה שחזקה מהמדד הייתה בעיניו סימן טוב לשוק כולו, וטכנולוגיה שנחלשת לעומתו הייתה סיבה לזהירות." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-74",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "המקלטים היחסיים היחידים במחצית השנייה של אלפיים ושמונה היו לפי מרפי" },
+      "problem": "תרגום כמעט מילולי של משפט שלם, בלי סימון. הייחוס ברור.",
+      "evidence": { "url": "book-copy", "location": "lines 21166-21168", "excerpt": "The only relative safe havens during the second half of the 2008 meltdown were treasury bonds, the dollar, and the yen." },
+      "proposal": { "old": "המקלטים היחסיים היחידים במחצית השנייה של אלפיים ושמונה היו לפי מרפי", "new": "לפי מרפי, בחודשים האלה החזיקו מעמד, באופן יחסי, רק" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-75",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "ושבוול סטריט התעלמו מהם והעדיפו מידע כלכלי ישן." },
+      "problem": "שני משפטים שחוברו כמעט מילה במילה, בלי סימון. הייחוס ברור.",
+      "evidence": { "url": "book-copy", "location": "lines 21177-21179", "excerpt": "relied on outdated economic and fundamental information and ignored the visual warning signs" },
+      "proposal": { "old": "הוא טוען שרוב סימני האזהרה נראו בתרשימים שנה או יותר לפני הבהלה, ושבוול סטריט התעלמו מהם והעדיפו מידע כלכלי ישן.", "new": "לטענתו, מי שעקב אחרי התרשימים יכול היה להיערך כבר בשנת אלפיים ושבע. את וול סטריט הוא מאשים בכך שנשענה על נתונים שכבר התיישנו." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-76",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 38, "quote": "לא כל ירידה בשוק הביאה האטה כלכלית, אבל לפני כל האטה כלכלית הייתה ירידה בשוק." },
+      "problem": "תרגום מילולי של משפט בולט, בלי סימון ובלי ייחוס. זו טענה גורפת של מרפי ('כל האטה'), והיא נשמעת כאן כעובדה היסטורית שהסיכום מאשר. חלופה לניסוח מחדש: לסמן ב'בלשונו'.",
+      "evidence": { "url": "book-copy", "location": "lines 21005-21006", "excerpt": "although not every market downturn results in an economic downturn, every economic downturn has been preceded by a market downturn" },
+      "proposal": { "old": "לא כל ירידה בשוק הביאה האטה כלכלית, אבל לפני כל האטה כלכלית הייתה ירידה בשוק. לכן הוא מציע להסיק מהשוק על הכלכלה, ולא להפך.", "new": "הבורסה, לטענתו, מזעיקה לפעמים לשווא, אבל היא עוד לא החמיצה האטה. לכן, כשהוא רוצה לדעת מה צפוי בכלכלה, הוא מסתכל על המניות." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-77",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "אבל גם כאן הוא מזהיר שלא כל אות הוא אות טוב, ושאין לפעול לפיו בעיוורון" },
+      "problem": "רצף של משפטים כמעט מילה במילה משני מקומות בנספח השלישי, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 22466-22468, 23663-23665", "excerpt": "You shouldn't follow every P&F signal blindly, especially if that signal conflicts with your other visual work." },
+      "proposal": { "old": "היתרון שלהם בעיניו הוא דיוק ופשטות, כי האות חד וקל לזיהוי. אבל גם כאן הוא מזהיר שלא כל אות הוא אות טוב, ושאין לפעול לפיו בעיוורון, בלי לבדוק את המגמה הראשית ואת שאר הכלים.", "new": "מרפי מעריך אותם משום שהם כמעט אינם משאירים מקום לוויכוח אם ניתן אות. אבל גם כאן הוא דורש אישור נוסף: האות צריך להתיישב עם המגמה הראשית ועם מה שמראים שאר הכלים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-78",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "ספר הלימוד הגדול של מרפי מפרט איך קוראים תרשים, והספר הזה מתמקד בשאלה אילו תרשימים להשוות זה לזה." },
+      "problem": "השוואה של הסוקר בין שני ספרים, בלי סימון בקול. מרפי עצמו מבדיל בין הספרים רק לפי הקהל שלהם. הערכה דומה מופיעה בפסקה 1 ('מה שמייחד אותו').",
+      "evidence": { "url": "book-copy", "location": "lines 1159-1161", "excerpt": "The Visual Investor was for the general public with little or no charting experience" },
+      "proposal": { "old": "ספר הלימוד הגדול של מרפי מפרט איך קוראים תרשים, והספר הזה מתמקד בשאלה אילו תרשימים להשוות זה לזה.", "new": "ובהשוואה שלנו, שאינה מהספר: ספר הלימוד הגדול של מרפי מפרט איך קוראים תרשים, והספר הזה מתמקד בשאלה אילו תרשימים להשוות זה לזה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-79",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "לא נוספו לגוף הסיכום משפטים מחוץ לספר." },
+      "problem": "ההצהרה אינה מדויקת: בפסקאות 1 ו-40 יש הערכות של הסוקר והפניה לספר אחר בספרייה (ראו fidelity-78). המיקום הוא בפרק המקורות, אחרי הטקסט המוקרא.",
+      "evidence": { "url": "qa/runs/batch-09/the-visual-investor/rewrite-map.json", "excerpt": "Closing summary, disclaimer: synthesis of paragraphs 9, 10, 14, 30 and 35" },
+      "proposal": { "old": "לא נוספו לגוף הסיכום משפטים מחוץ לספר.", "new": "פרט להערכות של הסוקר בפסקה הראשונה ובפסקה האחרונה, לא נוספו לגוף הסיכום משפטים מחוץ לספר." },
+      "confidence": 0.8
+    }
+  ]
+}
