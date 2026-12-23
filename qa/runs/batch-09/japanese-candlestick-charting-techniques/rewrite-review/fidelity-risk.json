@@ -1,0 +1,339 @@
+{
+  "book": "japanese-candlestick-charting-techniques",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של ניסון: הנר מראה לא רק את כיוון המחיר אלא גם מי שולט בשוק, ולכן הוא מאותת מוקדם על שינוי מגמה, אבל הוא כלי שדורש שיקול דעת, אינו נותן יעדי מחיר ומתחזק כשהוא מתכנס עם כלים מערביים. הסיכום מציג אותה נכון, עם האזהרות של המחבר. לא נמצאו ייחוס הפוך, תוכן מומצא או ייעוץ השקעות. נספרו 7 ציטוטים מסומנים (מותרים 8), כולם מדויקים וכולם עד 16 מילים באנגלית. הבעיה היא משפטים רבים שקרובים לתרגום מילולי ואינם מסומנים. אי אפשר לפתור זאת בסימון, כי נשאר מקום לציטוט אחד בלבד, ולכן ההצעות הן ניסוח מחדש. ה-blurb וה-note המוצעים בשאלות q1 ו-q2 תואמים לעותק, ואין עליהם ממצא נוסף. המשפט על באפט מנוסח כייחוס ('שמיוחסים') ואינו מציג אותו כחי, ולכן אינו דורש שינוי.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 47, "quote": "התמונה הטכנית הכוללת עשויה להיות חשובה יותר מתבנית אחת. אות שורי בתוך שוק דובי גדול, למשל, אינו בעיניו אות קנייה." },
+      "problem": "שני משפטים רצופים קרובים לתרגום מילולי ואינם מסומנים, מיד לפני ציטוט מסומן מאותה פסקה. יחד עם המשך הפסקה (fidelity-02) הסיכום עוקב אחרי דברי הסיום של הספר משפט אחר משפט.",
+      "evidence": { "url": "book-copy", "location": "lines 18769-18771", "excerpt": "Where you stand in relation to the overall technical evidence may be more important than an individual candle pattern." },
+      "proposal": { "old": "התמונה הטכנית הכוללת עשויה להיות חשובה יותר מתבנית אחת. אות שורי בתוך שוק דובי גדול, למשל, אינו בעיניו אות קנייה.", "new": "קודם כול הוא מסתכל על מצב השוק כולו, ורק אחר כך על התבנית הבודדת. בעיצומה של ירידה גדולה, למשל, תבנית שורית לבדה לא תשכנע אותו לקנות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "כמו ברפואה, שני אנשים עשויים לקרוא אותם תסמינים ולהגיב אחרת, לפי הגישה שלהם, היחס שלהם לסיכון והאופי שלהם." },
+      "problem": "המשך דברי הסיום באותו סדר ובאותה רשימה של שלושה גורמים, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 18779-18783", "excerpt": "How you trade with candles will depend on your trading philosophy, your risk adversity, and your temperament." },
+      "proposal": { "old": "כמו ברפואה, שני אנשים עשויים לקרוא אותם תסמינים ולהגיב אחרת, לפי הגישה שלהם, היחס שלהם לסיכון והאופי שלהם.", "new": "האבחנה היא לדעתו עניין אישי: סוחר זהיר וסוחר נועז יכולים להסתכל על אותו גרף ולפעול כל אחד בדרכו." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "ופריצה לשיא חדש במחזור דליל לא תהפוך את ניסון לדובי" },
+      "problem": "קרוב למילולי ולא מסומן: המשפט מעביר לגוף שלישי שני משפטים רצופים של ניסון, עם אותו דימוי ואותו נימוק.",
+      "evidence": { "url": "book-copy", "location": "lines 17740-17744", "excerpt": "lack of volume on an upside breakout wouldn't convert me from a bull to a bear, it is a reason to be more circumspect" },
+      "proposal": { "old": "ופריצה לשיא חדש במחזור דליל לא תהפוך את ניסון לדובי, אבל כן תגרום לו להיזהר, כי הסיכוי שהיא תחזיק קטן יותר.", "new": "גם פריצה לשיא חדש נבדקת אצלו לפי המחזור. כשהמחזור דליל הוא נעשה זהיר יותר, אף שאינו עובר לצד הדובי: פריצה כזאת, לדעתו, נוטה פחות להחזיק." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "הסובייקטיביות הזאת, הוא מוסיף, היא הסיבה שמחשבים מתקשים כל כך לזהות תבניות נרות." },
+      "problem": "תרגום כמעט מילולי של משפט שלם, עם 'הוא מוסיף' ובלי סימון ציטוט.",
+      "evidence": { "url": "book-copy", "location": "lines 3993-3995", "excerpt": "It is this subjectivity that makes computer recognition of candle patterns so difficult." },
+      "proposal": { "old": "הסובייקטיביות הזאת, הוא מוסיף, היא הסיבה שמחשבים מתקשים כל כך לזהות תבניות נרות.", "new": "מכאן גם הקושי של תוכנות, לדבריו: שיקול דעת כזה קשה להפוך לכלל שמחשב יכול ליישם." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "מיקומה של התבנית חשוב לעיתים קרובות יותר מהתבנית עצמה." },
+      "problem": "תרגום כמעט מילולי של משפט שלם, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 11296-11298", "excerpt": "Where a candle pattern or line appears within the market picture is often more important than the individual candle pattern." },
+      "proposal": { "old": "מיקומה של התבנית חשוב לעיתים קרובות יותר מהתבנית עצמה.", "new": "לא די לזהות תבנית, צריך לבדוק היכן בגרף היא הופיעה, ולעיתים קרובות זה מה שמכריע." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "יש לדבריו קווים מנחים, לא חוקים, ואת מלוא הפוטנציאל של השיטה אפשר לגלות רק בניסיון אישי." },
+      "problem": "שני משפטים של ניסון, כמעט מילה במילה, חוברו למשפט אחד עם 'לדבריו' ובלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 13248-13249, 13266-13267", "excerpt": "There are no concrete rules, just general guidelines." },
+      "proposal": { "old": "יש לדבריו קווים מנחים, לא חוקים, ואת מלוא הפוטנציאל של השיטה אפשר לגלות רק בניסיון אישי.", "new": "הוא אינו מציע ספר חוקים, ושולח את הקורא לתרגל בעצמו בשווקים שבהם הוא פועל, כי רק כך לומדים לדעתו להפיק מהשיטה את המרב." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "הוא מביא סיפור מאולם המסחר בשיקגו." },
+      "problem": "הסיפור אינו של ניסון. הוא מצטט אותו מספר של בוב טמרקין, והסיכום לא אומר זאת, כך שהמאזין יחשוב שזה סיפור של ניסון.",
+      "evidence": { "url": "book-copy", "location": "lines 913-915, 1014", "excerpt": "It is from the book The New Gatsbys." },
+      "proposal": { "old": "הוא מביא סיפור מאולם המסחר בשיקגו.", "new": "הוא מביא סיפור מאולם המסחר בשיקגו, מתוך ספר של בוב טמרקין." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "הגשם ירד רק בראשם של הסוחרים, וזה הספיק." },
+      "problem": "שורת המחץ של טמרקין, כמעט מילה במילה, מוצגת בקול הסיכום בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 928-930", "excerpt": "it was in the heads of the traders , and that is all that counts" },
+      "proposal": { "old": "הגשם ירד רק בראשם של הסוחרים, וזה הספיק.", "new": "הסוחרים הגיבו למה שראו מהחלון, ולא למה שקרה בשדות." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "אנשים זוכרים מחירים, הוא כותב, ופועלים בהתאם." },
+      "problem": "'הוא כותב' יחד עם תרגום כמעט מילולי הם ציטוט בפועל, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 1000-1001", "excerpt": "People remember prices from one day to the next and act accordingly." },
+      "proposal": { "old": "אנשים זוכרים מחירים, הוא כותב, ופועלים בהתאם.", "new": "לדעתו הזיכרון של הסוחרים קושר בין הימים: המחיר של אתמול משפיע על מה שיעשו היום." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "לכן, לדבריו, תמיד צריך להיות מחיר שמודיע שהתחזית הייתה שגויה." },
+      "problem": "תרגום כמעט מילולי עם 'לדבריו', בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 2140, 2296; also 15043-15044", "excerpt": "there should always be a price that says we are wrong." },
+      "proposal": { "old": "לכן, לדבריו, תמיד צריך להיות מחיר שמודיע שהתחזית הייתה שגויה.", "new": "לכן הוא קובע מראש רמה שאם המחיר יורד מתחתיה, התחזית בטלה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "בקרוב הם יגלו, הוא כותב, שזו הטיטניק." },
+      "problem": "שני משפטים שעוקבים אחרי הנוסח של ניסון כמעט מילה במילה, עם 'הוא כותב' ובלי סימון. 'ברגע האחרון' הוא תוספת שאינה בספר.",
+      "evidence": { "url": "book-copy", "location": "lines 3363-3367", "excerpt": "realize that the ship they jumped onto is the Titanic" },
+      "proposal": { "old": "ייתכן שקונים רבים מיהרו לעלות על הסיפון ברגע האחרון. בקרוב הם יגלו, הוא כותב, שזו הטיטניק.", "new": "ייתכן לדעתו שזה גל קנייה אחרון לפני המפנה. את הקונים שהצטרפו בו הוא משווה לנוסעי הטיטניק." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "מספר החלונות אינו קובע, והמגמה נמשכת כל עוד החלון האחרון לא נסגר." },
+      "problem": "אחרי 'הוא כותב' בא תרגום כמעט מילולי של המשפט, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 10100-10102", "excerpt": "no matter how many windows there are, the trend is still intact until the last window is closed" },
+      "proposal": { "old": "מספר החלונות אינו קובע, והמגמה נמשכת כל עוד החלון האחרון לא נסגר.", "new": "הוא הפסיק לספור חלונות, ובודק רק אם האחרון שבהם נסגר. עד אז המגמה בתוקף בעיניו." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "כל שטחו הוא תמיכה אפשרית, ולכן קשה לדעת היכן המחיר ייעצר." },
+      "problem": "קרוב למילולי ולא מסומן, וגם בלי ייחוס לניסון באותו משפט.",
+      "evidence": { "url": "book-copy", "location": "lines 9692-9693", "excerpt": "The disadvantage with a large window is that the whole zone is potential support." },
+      "proposal": { "old": "כל שטחו הוא תמיכה אפשרית, ולכן קשה לדעת היכן המחיר ייעצר.", "new": "הטווח שבו המחיר עשוי להיבלם רחב, ולכן ניסון מתקשה לנקוב בנקודה אחת." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "הצבע והסדר של הנרות שאחריו שוליים." },
+      "problem": "גבול הציטוט לא ברור. לפי rewrite-map.json רק 'החלון הוא שמכריע' הוא ציטוט, אבל המשפט הבא נשמע כהמשך שלו, וגם הוא קרוב למילולי.",
+      "evidence": { "url": "book-copy", "location": "lines 10750-10751", "excerpt": "The combination and colors of the candle lines after a rising or falling window patterns aren't important." },
+      "proposal": { "old": "הצבע והסדר של הנרות שאחריו שוליים.", "new": "לכן, לדעתו, אין צורך להתעמק בנרות שבאים אחריו." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "הנרות מזהים מפנה מוקדם, והכלי המערבי נותן יעד ונקודת יציאה." },
+      "problem": "קרוב למילולי ולא מסומן, ומוצג בקול הסיכום כעובדה ולא כדעתו של ניסון.",
+      "evidence": { "url": "book-copy", "location": "lines 14405-14406", "excerpt": "The candles can give the earliest turning signals, while the Western tools can give a price objective and stop-out area." },
+      "proposal": { "old": "הנרות מזהים מפנה מוקדם, והכלי המערבי נותן יעד ונקודת יציאה.", "new": "מהנרות ניסון לומד מתי המגמה משתנה, ומהכלי המערבי הוא לומד לאן המחיר עשוי להגיע והיכן לצאת." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "ייתכן שיתברר בסוף שצדק, אבל עד אז אולי לא יישאר לו כסף." },
+      "problem": "תרגום כמעט מילולי של שורת הסיום של ניסון בקטע, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 13812-13813", "excerpt": "in the end, you may be right, but by then you could be broke" },
+      "proposal": { "old": "ייתכן שיתברר בסוף שצדק, אבל עד אז אולי לא יישאר לו כסף.", "new": "גם אם התחזית תתגשם, ההפסדים שבדרך עלולים להוציא אותו מהמשחק קודם." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "אבל הממוצע המיטבי של היום, הוא מזהיר, אינו בהכרח המיטבי של מחר." },
+      "problem": "תרגום כמעט מילולי של משפט שלם, עם 'הוא מזהיר' ובלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 16029-16030", "excerpt": "An optimum moving average today might not be the optimum one tomorrow." },
+      "proposal": { "old": "אבל הממוצע המיטבי של היום, הוא מזהיר, אינו בהכרח המיטבי של מחר.", "new": "אבל הוא אינו מחפש מספר מושלם, כי ממוצע שמתאים לשוק בתקופה אחת עשוי לא להתאים בתקופה הבאה." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "קריאה קיצונית היא רק אזהרה, והאישור מגיע מהנרות." },
+      "problem": "קרוב למילולי ולא מסומן, וחסר ייחוס במשפט עצמו.",
+      "evidence": { "url": "book-copy", "location": "lines 16190-16191", "excerpt": "only a warning, a clue, with final confirmation coming with a candlestick pattern" },
+      "proposal": { "old": "קריאה קיצונית היא רק אזהרה, והאישור מגיע מהנרות.", "new": "לכן קריאה קיצונית של המתנד לא מספיקה לו, והוא ממתין שגם הנרות יראו מפנה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "לעיתים קרובות מאוד, לדבריו, הנרות מקדימים את הכלים המערביים." },
+      "problem": "תרגום כמעט מילולי עם 'לדבריו', בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 16957-16958", "excerpt": "Very often candles will give a turning signal ahead of traditional Western technicals." },
+      "proposal": { "old": "לעיתים קרובות מאוד, לדבריו, הנרות מקדימים את הכלים המערביים.", "new": "ניסון חוזר כאן גם על יתרון העיתוי שהוא מייחס לנרות." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-20",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "הוא מתאים לסגירת פוזיציה קיימת, ולא לפתיחת חדשה." },
+      "problem": "קרוב למילולי ולא מסומן, ונשמע ככלל של הסיכום ולא של המחבר.",
+      "evidence": { "url": "book-copy", "location": "lines 17784-17785", "excerpt": "one should not look at a price objective to initiate a new position, but to offset an outstanding position" },
+      "proposal": { "old": "הוא מתאים לסגירת פוזיציה קיימת, ולא לפתיחת חדשה.", "new": "ניסון משתמש ביעד כדי להחליט מתי לצאת מעסקה, ואינו רואה בו סיבה להיכנס לעסקה הפוכה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-21",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "היעד יוצא צנוע יותר, והוא מעדיף לצאת מוקדם מדי ולא להחמיץ את היעד בהפרש קטן." },
+      "problem": "קרוב למילולי ולא מסומן.",
+      "evidence": { "url": "book-copy", "location": "lines 18259-18260", "excerpt": "I prefer to err on exiting too early rather than missing the last few ticks." },
+      "proposal": { "old": "היעד יוצא צנוע יותר, והוא מעדיף לצאת מוקדם מדי ולא להחמיץ את היעד בהפרש קטן.", "new": "כך היעד יוצא צנוע יותר. ניסון מוכן לוותר על קצה הרווח, כדי להקטין את הסיכון שהמחיר יסתובב רגע לפני היעד." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-22",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הם חיזקו מאוד את ההערכה שהמדד הגיע לתקרה, אבל לא חזו, הוא מדגיש, כמה עמוקה תהיה הירידה." },
+      "problem": "חיבור של שני משפטים מהפרק, כמעט מילה במילה, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 18590-18591, 18735-18737", "excerpt": "greatly strengthened the prognosis that the NASDAQ had reached a ceiling" },
+      "proposal": { "old": "הם חיזקו מאוד את ההערכה שהמדד הגיע לתקרה, אבל לא חזו, הוא מדגיש, כמה עמוקה תהיה הירידה.", "new": "מהצירוף הזה הוא הסיק שהסיכוי למפנה גדל, אבל הוא מדגיש שעומק הירידה נשאר לא ידוע." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-23",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "ככל שיותר אותות נפגשים באותו אזור, כך גדל לדבריו הסיכוי למפנה." },
+      "problem": "קרוב למילולי ולא מסומן, מיד אחרי ציטוט מסומן מאותה פסקה, ולכן המאזין לא יודע היכן הציטוט נגמר.",
+      "evidence": { "url": "book-copy", "location": "lines 13692-13693", "excerpt": "the more signals that join at a support or resistance area, the more likely a reversal" },
+      "proposal": { "old": "ככל שיותר אותות נפגשים באותו אזור, כך גדל לדבריו הסיכוי למפנה.", "new": "אות אחד הוא רמז, וכמה אותות יחד, באותו אזור, נותנים לדעתו בסיס חזק יותר לצפות למפנה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-24",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 34, "quote": "הראשון הוא שהנרות אינם מערכת, ולכן יש לחבר אותם תמיד לאינדיקטורים נוספים." },
+      "problem": "קרוב למילולי. הייחוס לניסון ברור מהמשפט הקודם.",
+      "evidence": { "url": "book-copy", "location": "lines 13708-13710", "excerpt": "Candle charting techniques are a tool, not a system" },
+      "proposal": { "old": "הראשון הוא שהנרות אינם מערכת, ולכן יש לחבר אותם תמיד לאינדיקטורים נוספים.", "new": "הראשון הוא שהנרות הם בעיניו כלי אחד, שאינו מספיק לבדו." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-25",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "סגירה מתחת לתחתית החלון העולה מבטלת את המגמה." },
+      "problem": "קרוב למילולי ולא מסומן, וגם מוצג ככלל בקול הסיכום ולא כדעתו של ניסון.",
+      "evidence": { "url": "book-copy", "location": "lines 9565", "excerpt": "If the pullback closes under the bottom of the window, the prior uptrend is voided." },
+      "proposal": { "old": "סגירה מתחת לתחתית החלון העולה מבטלת את המגמה.", "new": "בעיני ניסון, אם המחיר נסגר מתחת לחלון עולה, אין עוד סיבה לראות בשוק מגמת עלייה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-26",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 32, "quote": "לפי הספרות היפנית, זו מצבתם של השוורים שנפלו בהגנה על שטחם." },
+      "problem": "קרוב למילולי. הייחוס לספרות היפנית נכון, ולכן זו הערת סגנון.",
+      "evidence": { "url": "book-copy", "location": "lines 12502-12504", "excerpt": "the gravestone doji represents the gravestone of the bulls that have died defending their territory" },
+      "proposal": { "old": "לפי הספרות היפנית, זו מצבתם של השוורים שנפלו בהגנה על שטחם.", "new": "את השם מסבירה הספרות היפנית בדימוי צבאי, שבו הנר הוא מצבה לקונים שהובסו." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-27",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 3, "quote": "ושבין אלפי הסוחרים שהשתתפו איש לא הרים יד." },
+      "problem": "קרוב למילולי. הייחוס ('ניסון מספר') ברור.",
+      "evidence": { "url": "book-copy", "location": "lines 620-622", "excerpt": "Of the thousands of traders who have taken my seminars, no one has ever raised a hand." },
+      "proposal": { "old": "ושבין אלפי הסוחרים שהשתתפו איש לא הרים יד.", "new": "ולדבריו, עוד לא היה משתתף שהצביע." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-28",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "אז העלייה מתקשה, וזה זמן להגן על פוזיציות קנייה, אבל בדרך כלל לא למכור בחסר." },
+      "problem": "הנחיית מסחר בקול הסיכום. הייחוס לניסון נמצא רק שני משפטים קודם, ומי שמאזין עלול לשמוע הוראה. זה הסבר של עמדת המחבר ולא ייעוץ על נייר מסוים, ולכן אינו ממצא סיכון, אבל הייחוס צריך להיות במשפט עצמו.",
+      "evidence": { "url": "book-copy", "location": "lines 7059-7060, 7091-7092", "excerpt": "should be used to liquidate or protect longs, but usually not to short" },
+      "proposal": { "old": "אז העלייה מתקשה, וזה זמן להגן על פוזיציות קנייה, אבל בדרך כלל לא למכור בחסר.", "new": "בעיניו זה סימן שהעלייה מתקשה, ומי שמחזיק פוזיציית קנייה צריך לדעתו להגן עליה. סיבה למכירה בחסר הוא בדרך כלל לא רואה בכך." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-29",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "התבנית סימנה מפנה, אבל מבחינת הסיכון ייתכן שלא הייתה נקודת קנייה אטרקטיבית." },
+      "problem": "הערכה של כדאיות קנייה בקול הסיכום, בלי ייחוס, וקרובה למילולי. בספר זו הערכה של ניסון.",
+      "evidence": { "url": "book-copy", "location": "lines 13973-13976", "excerpt": "may not have presented an attractive area to buy based on the risk / reward aspect" },
+      "proposal": { "old": "התבנית סימנה מפנה, אבל מבחינת הסיכון ייתכן שלא הייתה נקודת קנייה אטרקטיבית.", "new": "ניסון רואה בתבנית סימן למפנה, אבל מסתייג מקנייה בשלב הזה, כי המחיר כבר היה רחוק מדי מהשפל." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-30",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "חלון עולה הוא אות שורי, וחלון יורד הוא אות דובי." },
+      "problem": "משמעות התבנית מוצגת כעובדה ולא כדעתו של ניסון.",
+      "evidence": { "url": "book-copy", "location": "lines 9549-9556", "excerpt": "A rising window (see Exhibit 7.1) is a bullish signal." },
+      "proposal": { "old": "חלון עולה הוא אות שורי, וחלון יורד הוא אות דובי.", "new": "ניסון קורא חלון עולה כאות שורי, וחלון יורד כאות דובי." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-31",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 11, "quote": "אחרי ירידה הנר הזה נקרא פטיש, והוא שורי." },
+      "problem": "המשמעות של הנר מוצגת כעובדה. אותה הערה חלה גם על המשפט המקביל על האיש התלוי באותה פסקה ('והוא דובי').",
+      "evidence": { "url": "book-copy", "location": "lines 1950-1953", "excerpt": "an umbrella line after a decline is a bullish signal called a hammer" },
+      "proposal": { "old": "אחרי ירידה הנר הזה נקרא פטיש, והוא שורי.", "new": "אחרי ירידה הנר הזה נקרא פטיש, והוא נחשב לאות שורי." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-32",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "הספר נשען על דוגמאות ועל ניסיונו של המחבר, ואינו מביא בדיקה סטטיסטית של התבניות." },
+      "problem": "הטענה נכונה (חיפוש בעותק לא העלה בדיקה סטטיסטית של תבניות), אבל זו הערכה של הסוקר ולא של ניסון, והיא נאמרת בלי סימון בקול.",
+      "evidence": { "url": "book-copy", "location": "full-text search: statistic, probability, success rate, tested, study", "excerpt": "the pattern's forecast would be correct" },
+      "proposal": { "old": "הספר נשען על דוגמאות ועל ניסיונו של המחבר, ואינו מביא בדיקה סטטיסטית של התבניות.", "new": "והערה שאינה מהספר: ניסון נשען על דוגמאות ועל ניסיונו, ואינו מביא בדיקה סטטיסטית של התבניות." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-33",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "לא נוספו לגוף הסיכום משפטים מחוץ לספר." },
+      "problem": "ההצהרה בפרק המקורות אינה מדויקת: פסקה 48 כוללת הערכות של הסוקר, למשל שאין בספר בדיקה סטטיסטית ושהסייגים חשובים לא פחות מהתבניות. המיקום הוא בפרק המקורות, אחרי הטקסט המוקרא.",
+      "evidence": { "url": "qa/runs/batch-09/japanese-candlestick-charting-techniques/rewrite-map.json", "excerpt": "The book has no statistical test of the patterns. The closing paragraph says so in one sentence, as a description of the book." },
+      "proposal": { "old": "לא נוספו לגוף הסיכום משפטים מחוץ לספר.", "new": "פרט להערכות של הסוקר בפסקה האחרונה, לא נוספו לגוף הסיכום משפטים מחוץ לספר." },
+      "confidence": 0.8
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "book": "japanese-candlestick-charting-techniques",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, טבעית ואחידה, ומונחי הנרות עקביים ותואמים את הסיכום המאושר של ג'ון מרפי (דוג'י, ענן כהה מכסה, כוכב ערב, כוכב בוקר, פקודות עצירה, סטייה). הממצאים הם תיקונים נקודתיים בלבד: כמה שגיאות התאמה ותחביר ומספר משפטים שקשה להבין בקריאה ראשונה או בשמיעה.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "רוב האותות מורכבים מכמה נרות. הראשונה מביניהן היא תבנית הבליעה" },
+      "problem": "שגיאת התאמה: 'אותות' בזכר ואחריו 'הראשונה מביניהן' בנקבה, בלי שם עצם בנקבה שאליו אפשר להתייחס.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2658-2659: Most candle signals... are based on combinations of individual candle lines. The engulfing pattern is the first" },
+      "proposal": { "old": "רוב האותות מורכבים מכמה נרות. הראשונה מביניהן היא תבנית הבליעה", "new": "רוב האותות מגיעים מתבניות של כמה נרות. הראשונה שבהן היא תבנית הבליעה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "הגשם ירד רק בראשם של הסוחרים" },
+      "problem": "'ירד בראשם' נשמע כמו גשם שירד על ראשיהם, ולא כגשם שהתקיים רק בדמיונם. העוקץ של הסיפור אובד.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 929: if it wasn't raining on the soybean fields it was in the heads of the" },
+      "proposal": { "old": "הגשם ירד רק בראשם של הסוחרים", "new": "הגשם ירד רק בדמיונם של הסוחרים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "ושווקים מונעים לפעמים מרגש" },
+      "problem": "'מונעים' בלי ניקוד עלול להיקרא 'מוֹנְעִים' (מנועים מ...), ואז המשפט מתהפך בשמיעה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 909: times, to a major extent, by emotionalism" },
+      "proposal": { "old": "ושווקים מונעים לפעמים מרגש", "new": "ושווקים פועלים לפעמים מתוך רגש" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "לשני הנרות הראשונים בקטלוג יש צורה אחת" },
+      "problem": "'בקטלוג' לא הוזכר קודם, והמאזין לא יודע באיזה קטלוג מדובר.",
+      "proposal": { "old": "לשני הנרות הראשונים בקטלוג יש צורה אחת", "new": "לשני הנרות הראשונים שניסון מציג יש צורה אחת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "ולכן הסתפק בה בפחות אישורים" },
+      "problem": "'הסתפק בה בפחות אישורים' מגושם: שתי מושאי ב' זה אחר זה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 4070: support area, one would need less bullish confirmation" },
+      "proposal": { "old": "ולכן הסתפק בה בפחות אישורים", "new": "ולכן דרש לגביה פחות אישורים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "ניסון מחשיב אותו פחות מתבנית הבליעה ומכוכב ערב" },
+      "problem": "'מחשיב פחות מ' אינו צירוף תקני וקשה להבנה: אפשר להבין שהוא מחשיב אותו לפחות מתבנית.",
+      "proposal": { "old": "ניסון מחשיב אותו פחות מתבנית הבליעה ומכוכב ערב", "new": "ניסון מייחס לו פחות משקל מאשר לתבנית הבליעה ולכוכב ערב" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "הפרק השישי אוסף תבניות נוספות, שהראשונות בהן חלשות יותר בדרך כלל." },
+      "problem": "לא ברור חלשות ממה. הכוונה לתבניות הפרקים הקודמים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 5559: more reversal indicators that are usually, but not always, less powerful reversal signals" },
+      "proposal": { "old": "הפרק השישי אוסף תבניות נוספות, שהראשונות בהן חלשות יותר בדרך כלל.", "new": "הפרק השישי אוסף תבניות נוספות. הראשונות שבהן חלשות בדרך כלל מאלה שתוארו עד כאן." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "ואילו ארבע נחשב לסימן רע" },
+      "problem": "שגיאת התאמה במין: מספר הנקוב כשלעצמו הוא בנקבה ('ארבע נחשבת'). הוספת 'המספר' גם מקבילה למשפט על שלוש.",
+      "proposal": { "old": "ואילו ארבע נחשב לסימן רע", "new": "ואילו המספר ארבע נחשב לסימן רע" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "מאז המהדורה הראשונה, הוא כותב, חידד את הכלל" },
+      "problem": "אחרי 'הוא כותב' הפועל 'חידד' נשאר בלי נושא, והמשפט נשמע קטוע.",
+      "proposal": { "old": "מאז המהדורה הראשונה, הוא כותב, חידד את הכלל", "new": "הוא כותב שמאז המהדורה הראשונה חידד את הכלל" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "ולכן לא היו לדעתו הזדמנות קנייה טובה" },
+      "problem": "'לא היו ... הזדמנות': אין התאמה בין הפועל ברבים לנשוא ביחיד, והמשפט נשמע כשגיאה.",
+      "proposal": { "old": "ולכן לא היו לדעתו הזדמנות קנייה טובה", "new": "ולכן לדעתו לא נוצרה שם הזדמנות קנייה טובה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "למצב שבין עלייה לניטרלי" },
+      "problem": "צירוף לא מקביל: שם עצם ('עלייה') מול שם תואר ('ניטרלי').",
+      "proposal": { "old": "למצב שבין עלייה לניטרלי", "new": "למצב שבין מגמה עולה למגמה ניטרלית" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "שכתב לו שכולם אצלו מתרוצצים וצועקים דוג'י. הבעיה, הוא מסביר," },
+      "problem": "'כולם אצלו' לא ברור, ו'הוא מסביר' יכול להתייחס גם למשתתף וגם לניסון.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 12145-12147: We are all running around shouting 'doji, doji, doji!'... This comment is not surprising" },
+      "proposal": { "old": "שכתב לו שכולם אצלו מתרוצצים וצועקים דוג'י. הבעיה, הוא מסביר,", "new": "שכתב לו שאצלם כולם מתרוצצים וצועקים דוג'י. הבעיה, מסביר ניסון," },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "ניסון מזהיר ששם מבשר רעות כמו מצבה אינו מנבא ירידה גדולה." },
+      "problem": "'ששם' עלול להיקרא כ'שֶׁשָּׁם', והמשפט קשה להבנה בשמיעה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 12565-12567: As ominous as \"gravestone\" sounds, please don't make the mistake of thinking it implies a large move lower" },
+      "proposal": { "old": "ניסון מזהיר ששם מבשר רעות כמו מצבה אינו מנבא ירידה גדולה.", "new": "ניסון מזהיר: אף שהמילה מצבה נשמעת מבשרת רעות, הנר הזה אינו מנבא ירידה גדולה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "סוחר ומפרסם של עלון מסחר בתחילת המאה העשרים" },
+      "problem": "'מפרסם של עלון' עלול להישמע כמי שמפרסם בעלון (מודעות), והצירוף מגושם.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 14443: a very successful trader and newsletter publisher of the early twentieth century" },
+      "proposal": { "old": "סוחר ומפרסם של עלון מסחר בתחילת המאה העשרים", "new": "סוחר מתחילת המאה העשרים שגם הוציא לאור עלון מסחר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "כאן הוא שואל מהמערב שיטות למדידת יעד" },
+      "problem": "'הוא שואל' יובן בשמיעה כ'שואל שאלה', במיוחד אחרי 'פונה לשאלה' במשפט הקודם.",
+      "proposal": { "old": "כאן הוא שואל מהמערב שיטות למדידת יעד", "new": "כאן הוא לוקח מהמערב שיטות למדידת יעד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "שני אנשים עשויים לקרוא אותם תסמינים ולהגיב אחרת" },
+      "problem": "חסרה מילת היחס 'את', ו'לקרוא אותם' נשמע בתחילה כ'לקרוא אותם (את מי)'.",
+      "proposal": { "old": "שני אנשים עשויים לקרוא אותם תסמינים ולהגיב אחרת", "new": "שני אנשים עשויים לקרוא את אותם תסמינים ולהגיב אחרת" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "ושניהם נחשבים בעיניו לתחזית נכונה" },
+      "problem": "'שניהם ... לתחזית' ביחיד אחרי נושא ברבים, ניסוח מסורבל.",
+      "proposal": { "old": "ושניהם נחשבים בעיניו לתחזית נכונה", "new": "ובשני המקרים התחזית בעיניו נכונה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 45, "quote": "היעד יוצא צנוע יותר, והוא מעדיף לצאת מוקדם מדי" },
+      "problem": "'והוא' יכול להתייחס ליעד. עדיף לנקוב בשם.",
+      "proposal": { "old": "היעד יוצא צנוע יותר, והוא מעדיף לצאת מוקדם מדי", "new": "היעד יוצא צנוע יותר, וניסון מעדיף לצאת מוקדם מדי" },
+      "confidence": 0.6
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Steve Nison", "he": "סטיב ניסון", "variants": [] },
+    { "en": "Munehisa Homma", "he": "מונהיסה הומא", "variants": ["הומה"] },
+    { "en": "Sakata", "he": "סקאטה", "variants": ["סקטה"] },
+    { "en": "Dojima", "he": "דוג'ימה", "variants": [] },
+    { "en": "harami", "he": "הראמי", "variants": ["הרמי"] }
+  ]
+}
