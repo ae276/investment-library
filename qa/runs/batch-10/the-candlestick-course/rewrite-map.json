@@ -1,0 +1,94 @@
+{
+  "book": "the-candlestick-course",
+  "round": "rewrite",
+  "primary_source": {
+    "copy": "/home/claude/book-copies/the-candlestick-course.txt",
+    "edition": "First edition, John Wiley & Sons (A Marketplace Book), copyright 2003 by Steve Nison",
+    "year": "2003",
+    "isbn": "0-471-22728-5 (cloth)",
+    "line_references": "line numbers below refer to the text copy (OCR of a scan)"
+  },
+  "reading_scope": {
+    "read_in_full": "The editor read the copy straight through, lines 1-7781: foreword, about the author, introduction, chapters 1 to 6 with all questions and answers, conclusion and visual glossary. The index (lines 7782-8007) was only looked over.",
+    "checked_against_the_scan": "PDF pages 4-5 (copyright, contents), 17, 44-47, 122-128 (chapter 4, section 1), 130-132 (guidelines), 155-184 (chapter 5 answers) and 201-206 (chapter 6 answers). The OCR reads the copyright year as 2008; the scan shows 2003.",
+    "defects_in_the_copy": "Book page 36 (chapter 2, questions 19 to 22) is missing between PDF pages 45 and 46. The answers to those questions are present (lines 1949-1996). Book page 92 is scanned twice (PDF pages 100 and 105). The answer pages of chapter 5 are out of order: PDF pages 172-179 are book pages 153-160 and belong before PDF page 162.",
+    "limits": "Axis labels inside the charts are garbled in the OCR text and were not used. Figures in the summary come from the running text."
+  },
+  "paragraphs": [
+    {"n": 1, "topic": "Opening: workbook, author, supplement to earlier books, central claim, disclaimer", "lines": "35, 74-80, 202-208, 229-242, 341-356, 659-663"},
+    {"n": 2, "topic": "How the course is built", "lines": "333-366, 533-537"},
+    {"n": 3, "topic": "Structure of a candle; two sessions with the same range", "lines": "730-770, 1014-1016"},
+    {"n": 4, "topic": "Reading bodies and shadows as a story", "lines": "777-811, 1451-1462, 2609-2624, 2788-2799, 7026-7033"},
+    {"n": 5, "topic": "High wave candle; no meaning inside a box range", "lines": "1464-1489, 1502-1506, 2069-2077, 2441-2455"},
+    {"n": 6, "topic": "Hammer or hanging man; the six numbered lines (quote 1)", "lines": "1513-1540, 7352-7368"},
+    {"n": 7, "topic": "Right combination in the wrong trend; patterns that fall short", "lines": "3550-3554, 3617-3625, 5737-5741, 5808-5813, 6009-6011, 6060-6061, 6095-6102, 7225-7228"},
+    {"n": 8, "topic": "Room for judgement: morning star variant, non-classic harami, weak dark cloud cover", "lines": "2898-2901, 3612-3615, 7204-7211, 7231-7233, 7345-7346"},
+    {"n": 9, "topic": "Patterns as degrees: counterattack, piercing, engulfing; shrinking bodies", "lines": "3520-3548, 2406-2411, 2425-2427"},
+    {"n": 10, "topic": "What a reversal signal means; major trend", "lines": "1133-1155, 4908-4917"},
+    {"n": 11, "topic": "Two limits: waiting for the close, no targets", "lines": "491-507, 634-646, 4897-4902, 5166-5176"},
+    {"n": 12, "topic": "Risk against reward (quotes 2 and 3)", "lines": "507-522, 659-665"},
+    {"n": 13, "topic": "One hammer, two entry prices", "lines": "3297-3319, 3560-3579"},
+    {"n": 14, "topic": "Risk and reward on real charts", "lines": "6912-6920, 7015-7020, 7035-7038, 7056-7061, 7189-7199"},
+    {"n": 15, "topic": "Standing aside; hammer in four settings", "lines": "1979-1996"},
+    {"n": 16, "topic": "Confluence: American Express hourly chart", "lines": "5184-5203"},
+    {"n": 17, "topic": "Doji at a breakout (quote 4); scaling out, belt-hold", "lines": "5046-5089, 2586-2591"},
+    {"n": 18, "topic": "Windows: shadows, closes, a broken window is void", "lines": "4631-4633, 4664-4685, 4951-4956, 4978-4993, 6302-6306"},
+    {"n": 19, "topic": "Time frame: tweezers, three white soldiers, three black crows", "lines": "4211-4222, 4247-4252, 4278-4282, 4515-4525, 4533-4555"},
+    {"n": 20, "topic": "Two time frames together: H and R Block", "lines": "5323-5347"},
+    {"n": 21, "topic": "The twenty guidelines (quote 5)", "lines": "5369-5425"},
+    {"n": 22, "topic": "The author's caveat to his guidelines", "lines": "5360-5367, 2135-2138"},
+    {"n": 23, "topic": "Progressive charting: the method", "lines": "5432-5474"},
+    {"n": 24, "topic": "Progressive charting: first stage", "lines": "5689-5813"},
+    {"n": 25, "topic": "Progressive charting: two evening stars at support", "lines": "6170-6196, 6249-6263, 5845-5846"},
+    {"n": 26, "topic": "Progressive charting: caution at resistance, signals that failed", "lines": "5845-5864, 5961-5971, 5988-6001, 6302-6317"},
+    {"n": 27, "topic": "Chapter 6: signals are not fully accurate, stops, modest goal", "lines": "6354-6364"},
+    {"n": 28, "topic": "Conclusion (quote 6) and what is left for other material", "lines": "5178-5182, 6182-6185, 7474-7490, 7511"},
+    {"n": 29, "topic": "Closing summary, one marked reviewer's note, disclaimer", "lines": "synthesis of paragraphs 5-6, 12-16 and 27"}
+  ],
+  "quotes": [
+    {"he": "לא רק צורת הנר מגדירה את התבנית, אלא גם המגמה", "source": "lines 7366-7368: It is not only the shape of the line that defines the pattern, but it's also the trend.", "en_words": 18},
+    {"he": "לעולם אין להיכנס לעסקה על סמך אות נרות בלי לשקול קודם את הסיכון מול הסיכוי שלה", "source": "lines 509-511 and 5405-5406: Never place a trade with a candle signal until you have considered the risk/reward of the potential trade.", "en_words": 18},
+    {"he": "אות נרות קלאסי אינו שווה לעסקה טובה", "source": "lines 661-662: A classic candle signal does not equal a good trade.", "en_words": 10},
+    {"he": "כמו סירה דולפת שנצבעה בצבעים עזים", "source": "lines 5088-5089 (a Japanese proverb quoted by Nison): Like a leaking boat brightly painted.", "en_words": 6},
+    {"he": "מוטב להשתמש בגרפי נרות ככלי, לא כמערכת", "source": "line 5398: Candle charts are best used as a tool, not a system.", "en_words": 11},
+    {"he": "הלימוד הוא השער, לא הבית", "source": "line 7487 (a Samurai general quoted by Nison): Learning is the gate, not the house.", "en_words": 7}
+  ],
+  "proportions": {
+    "opening_and_format": "1-2",
+    "reading_a_candle_in_context": "3-9",
+    "reversal_meaning_limits_and_risk_reward": "10-15",
+    "confluence_windows_and_time_frames": "16-20",
+    "guidelines": "21-22",
+    "progressive_charting": "23-26",
+    "real_charts_and_conclusion": "27-29",
+    "notes": "The summary is arranged by idea, not strictly by chapter, because the book is a workbook and the same author's main book was summarized separately (japanese-candlestick-charting-techniques). Patterns are defined in one line each. Chapter 6 examples are placed next to the idea that they illustrate."
+  },
+  "background_sources": [],
+  "advice_risk_handling": [
+    "The first and last paragraphs say that the summary is not investment advice.",
+    "Every rule, preference and reading of a chart is attributed to Nison. The text does not say that patterns work.",
+    "His own limits are kept: no price targets, waiting for the close, signals that fail, the need for stops, subjectivity, market conditions that change the guidelines.",
+    "No second person in investment matters. Quote 2 is translated without the direct address of the original.",
+    "Two companies are named as teaching examples only (American Express, H and R Block)."
+  ],
+  "conflicts_with_previous_summary": [],
+  "confirmed_from_previous_summary": [],
+  "book_internal_notes": [
+    "Line 5444 says that chart 3 of chapter 5 ends on June 15; the chart itself runs from November to March (lines 5682-5683 and PDF page 155). Not used.",
+    "Line 4504 describes the first candle of a bullish harami as a white body; everywhere else in the book it is black (lines 4014-4015). Not used.",
+    "Lines 3526-3527 say that a piercing pattern closes above the middle of the prior white candle; the prior candle is black. Not used.",
+    "Preference or requirement: the piercing pattern should 'preferably' close beyond the midpoint (lines 2875-2876), and the answers require it (lines 3423-3424, 6098-6099). The body keeps both: 'ועדיף מעבר לאמצעו' in paragraph 9 and the strict reading of the exercise in paragraph 7.",
+    "The book does not comment on the different outcomes after the two evening stars. The body states the outcomes, as the later answers describe them, and says that Nison does not dwell on them.",
+    "The division of the guidelines into three subjects (paragraph 21) and the three closing questions (paragraph 29) are the reviewer's arrangement. The sources section says so.",
+    "The book has no statistics on the success of the patterns. The last paragraph says so in one marked sentence."
+  ],
+  "glossary_candidates": [
+    {"en": "Steve Nison", "he": "סטיב ניסון", "note": "already proposed in batch-09; add scope"},
+    {"en": "high wave candle", "he": "נר הגל הגבוה", "note": "new"},
+    {"en": "box range", "he": "קופסה, טווח דשדוש", "note": "same form as in japanese-candlestick-charting-techniques"},
+    {"en": "H and R Block", "he": "אייץ' אנד אר בלוק", "note": "new"},
+    {"en": "American Express", "he": "אמריקן אקספרס", "note": "existing entry; add scope where one is set"},
+    {"en": "names of the candle patterns", "he": "ראו batch-09", "note": "identical to japanese-candlestick-charting-techniques: פטיש, האיש התלוי, תבנית הבליעה, תבנית החדירה, ענן כהה מכסה, הראמי, התקפת נגד, פינצטה, אחיזת החגורה, חלון עולה וחלון יורד, דוג'י שפירית, דוג'י מצבה, דוג'י צפוני ודרומי, כוכב בוקר, כוכב ערב, כוכב נופל, סביבון, שלושה עורבים שחורים, שלושה חיילים לבנים"}
+  ],
+  "word_count_estimate": 3200
+}

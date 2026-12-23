@@ -1,0 +1,66 @@
+{
+  "book": "the-candlestick-course",
+  "round": 1,
+  "result": "fail",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 4,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [
+    {
+      "id": "verify-01",
+      "severity": "minor",
+      "dimension": "audio",
+      "rule": "tts-rules כלל 11, מילה דו-משמעית שנכנסה בנוסח החדש",
+      "source": "שינוי של העורך (coverage-05)",
+      "location": {
+        "paragraph": 11,
+        "line": 33,
+        "quote": "לחציה במהלך היום בלבד אין לפי ניסון אותה חשיבות."
+      },
+      "problem": "'לחציה' בכתיב הזה נקראת גם 'לְחֶצְיָהּ' (למחצית שלה), והיא המילה הראשונה במשפט, בלי הקשר שמכריע. גם הכתיב המלא התקני הוא 'חצייה'. התוכן עצמו נכון.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "עמוד 22, שורות 1224-1226",
+        "excerpt": "An intraday break of support or resistance does not have the same significance"
+      },
+      "proposal": {
+        "old": "לחציה במהלך היום בלבד אין לפי ניסון אותה חשיבות.",
+        "new": "שבירה במהלך היום בלבד אינה חשובה, לפי ניסון, באותה מידה."
+      }
+    },
+    {
+      "id": "verify-02",
+      "severity": "minor",
+      "dimension": "audio",
+      "rule": "tts-rules כלל 11, מילה דו-משמעית שנכנסה בנוסח החדש",
+      "source": "שינוי של העורך (coverage-05)",
+      "location": {
+        "paragraph": 11,
+        "line": 33,
+        "quote": "עיקרון שאינו לקוח מהנרות"
+      },
+      "problem": "'לקוח' עלולה להיקרא 'לָקוֹחַ' (קונה) במקום 'לָקוּחַ', בפסקה שמדברת על קונים ומוכרים.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "עמוד 23, Side Light",
+        "excerpt": "which, by the way, is not based on Japanese candlestick charts"
+      },
+      "proposal": {
+        "old": "עיקרון שאינו לקוח מהנרות",
+        "new": "עיקרון שאינו מבוסס על הנרות"
+      }
+    }
+  ],
+  "summary": "כל 33 ההכרעות הוחלו, ואין שינוי בלי הכרעה. כל התוספות והתיקונים העובדתיים, ובהם פסקת החלונות, התמיכה וההתנגדות, הדוג'י, אחיזת החגורה ותיקוני העורך, נבדקו מול העותק ונמצאו נאמנים. ה-front matter לא השתנה, lint נקי, 6 ציטוטים, ושמות התבניות זהים לסיכום הספר הראשי. נשארו שתי מילים דו-משמעיות חדשות בפסקה 11, שתיהן minor, עם נוסח חלופי מוכן. ה-blurb עדיין חסר ותלוי בשאלה q1 לאסף."
+}
