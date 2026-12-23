@@ -1,0 +1,169 @@
+{
+  "book": "security-analysis",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, אחידה במשלב ועקבית בשמות. דוֹד כתוב בגוף בצורה אחת, כמו ב-margin-of-safety וב-a-random-walk-down-wall-street; כתיב השם ב-front matter וה-blurb כבר בשאלות q1 ו-q2. יש שני משפטים שמשנים משמעות, וכמה מקומות שבהם מילה נקראת בקלות אחרת בהקראה.",
+  "findings": [
+    {
+      "id": "language-01", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 2, "quote": "כשהספר יצא, כבר ראו משקיעים שהכסף שורף להם בכיס." },
+      "problem": "המשפט אומר שהמשקיעים הם שראו שהכסף שורף להם בכיס. בספר המחברים הם שרואים, עם הפרסום, שהחולשה הישנה של המשקיע כבר חוזרת. בלי זה גם 'דווקא למשקיע השמרן' שבהמשך נשאר בלי הקשר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1444-1446: as we publish, we already see resurgent the age-old frailty of the investor" },
+      "proposal": { "old": "כשהספר יצא, כבר ראו משקיעים שהכסף שורף להם בכיס.", "new": "כשהספר יצא, כבר ראו המחברים ששבה החולשה הישנה של המשקיע: הכסף שורף לו בכיס." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 48, "quote": "ומוסד שיכול להסתפק בהכנסה הנמוכה מאג\"ח מעולות" },
+      "problem": "'הנמוכה מאג\"ח' נקרא כהשוואה: הכנסה שנמוכה מאג\"ח. הכוונה להכנסה הנמוכה שאג\"ח מעולות מניבות.",
+      "proposal": { "old": "להסתפק בהכנסה הנמוכה מאג\"ח מעולות", "new": "להסתפק בהכנסה הנמוכה שמניבות אג\"ח מעולות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 29, "quote": "אבל הוא חושב משנים שנעו" },
+      "problem": "'הוא חושב' (חוּשב) ייקרא כמעט בוודאות 'חושֵב'.",
+      "proposal": { "old": "אבל הוא חושב משנים שנעו", "new": "אבל הוא התקבל משנים שנעו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 6, "quote": "חושב מתוצאות שאין ביניהן קשר, מרווח של כמעט" },
+      "problem": "'מרווח' (מֵרֶוַוח) נקרא כאן כ'מִרְוָוח', ו'חושב' נקרא 'חושֵב'. המשפט לא מובן בשמיעה ראשונה.",
+      "proposal": { "old": "חושב מתוצאות שאין ביניהן קשר, מרווח של כמעט עשרים ושבעה דולר ועד הפסד", "new": "התקבל מתוצאות שאין ביניהן קשר, שנעו בין רווח של כמעט עשרים ושבעה דולר לבין הפסד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 17, "quote": "גם חברה אם משגשגת אינה הגנה" },
+      "problem": "'חברה אם' בלי מקף נקרא 'חברה, אִם משגשגת'. בסמיכות 'חברת אם' אין כפל משמעות.",
+      "proposal": { "old": "גם חברה אם משגשגת אינה הגנה", "new": "גם חברת אם משגשגת אינה הגנה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-06", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 22, "quote": "היא מחקה את ההבדל בין השקעה לספקולציה" },
+      "problem": "'מחקה' (מָחֲקָה) עלול להיקרא 'מְחַקָּה', והמשמעות מתהפכת. גם 'והיא' החוזר מיותר.",
+      "proposal": { "old": "היא מחקה את ההבדל בין השקעה לספקולציה, והיא התעלמה מהמחיר.", "new": "היא ביטלה את ההבדל בין השקעה לספקולציה, והתעלמה מהמחיר." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 25, "quote": "לחברות שצומחות מהר כמעט אין מה להתנגד" },
+      "problem": "מילת יחס שגויה: נשמע שלחברות אין למה להתנגד. הכוונה שאצל חברות כאלה כמעט אין התנגדות לשמירת הרווח.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 17383: Retention of earnings by rapidly growing enterprises ... is hardly open to objection" },
+      "proposal": { "old": "לחברות שצומחות מהר כמעט אין מה להתנגד", "new": "בחברות שצומחות מהר כמעט אין סיבה להתנגד לכך" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-08", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 40, "quote": "גבוה רק בשנים עשר אחוז מבראשון" },
+      "problem": "'מבראשון' מגושם, ו'בשנים עשר' נשמע בתחילה כ'בַּשָּׁנִים'.",
+      "proposal": { "old": "אבל הרווח השנתי הממוצע לפני ריבית היה, בעשור האחרון, גבוה רק בשנים עשר אחוז מבראשון.", "new": "אבל הרווח השנתי הממוצע לפני ריבית היה בעשור האחרון גבוה מזה שבעשור הראשון בשיעור של שנים עשר אחוז בלבד." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 7, "quote": "ולכן הניתוח מועיל בניירות בכירים יותר מאשר במניות" },
+      "problem": "'ניירות בכירים יותר' נקרא כ'ניירות שהם בכירים יותר'.",
+      "proposal": { "old": "ולכן הניתוח מועיל בניירות בכירים יותר מאשר במניות, ובעסקים יציבים יותר מאשר בתנודתיים.", "new": "ולכן הניתוח מועיל יותר בניירות בכירים מאשר במניות, ובעסקים יציבים מאשר בתנודתיים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-10", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 45, "quote": "זו דרישה כבדה מדי מכוח הסבל האנושי" },
+      "problem": "'מדי מכוח' נשמע כ'בתוקף כוח הסבל'. מילת היחס צריכה להיות ל'.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 31333: far too heavy demands upon human fortitude" },
+      "proposal": { "old": "כבדה מדי מכוח הסבל האנושי", "new": "כבדה מדי לכוח הסבל האנושי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 16, "quote": "מול הירידה של הסביבה" },
+      "problem": "'הירידה של הסביבה' לא מובן. בספר זו ירידה בערך ההשכרה בשכונה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 8919: a decline in the rental value of the neighborhood" },
+      "proposal": { "old": "מול הירידה של הסביבה", "new": "מול ירידת דמי השכירות בשכונה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-12", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 4, "quote": "אף ששום דבר לא הרס יותר ממחצית מערכה" },
+      "problem": "נשמע כ'שום דבר לא הרס יותר מחצי'. הכוונה שלא קרה דבר שיכול היה להרוס כל כך הרבה מהערך.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3010-3012: nothing had happened ... to destroy more than half the value" },
+      "proposal": { "old": "אף ששום דבר לא הרס יותר ממחצית מערכה", "new": "אף שבינתיים לא קרה דבר שיכול היה להרוס יותר ממחצית מערכה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 11, "quote": "והוא הוכרז באותו חודש" },
+      "problem": "'הוא' עלול להתפרש כמי שקנה ולא כפדיון.",
+      "proposal": { "old": "והוא הוכרז באותו חודש", "new": "והפדיון הוכרז באותו חודש" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-14", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 12, "quote": "בחירת אג\"ח היא בראש ובראשונה אומנות של שלילה" },
+      "problem": "כתיב: art כאן הוא 'אמנות'. 'אומנות' היא מלאכת יד ונקראת אחרת.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 6583: selection is primarily a negative art" },
+      "proposal": { "old": "אומנות של שלילה", "new": "אמנות של שלילה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-15", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 46, "quote": "בין אג\"ח של חברות מוכרות לבין חדשות" },
+      "problem": "'לבין חדשות' נשמע כ'חֲדָשוֹת', וחסר מה חדש.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 32308-32312: between seasoned and unseasoned issues" },
+      "proposal": { "old": "לבין חדשות הם מוצאים", "new": "לבין אג\"ח של חברות חדשות הם מוצאים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 45, "quote": "אפשר במחזור עצמו" },
+      "problem": "'מחזור' לבדו נשמע כמחזור מסחר. הכוונה למחזור השוק.",
+      "proposal": { "old": "אפשר במחזור עצמו", "new": "אפשר במחזור השוק עצמו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 18, "quote": "לבעלי אמצעים מתונים" },
+      "problem": "'אמצעים מתונים' תרגום שאינו טבעי בעברית.",
+      "proposal": { "old": "לבעלי אמצעים מתונים", "new": "לבעלי אמצעים צנועים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-18", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 19, "quote": "בצורתם אלה הניירות המושכים מכולם" },
+      "problem": "'בצורתם' לא מובן. הכוונה 'להלכה', בניגוד ל'בפועל' שבמשפט הבא.",
+      "proposal": { "old": "בצורתם אלה הניירות", "new": "להלכה, אלה הניירות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-19", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 23, "quote": "התשובה שלהם היא כן זהיר" },
+      "problem": "'כן זהיר' נשמע מהוסס בהקראה.",
+      "proposal": { "old": "התשובה שלהם היא כן זהיר.", "new": "התשובה שלהם היא חיובית, אבל זהירה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-20", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 7, "quote": "השוק, הם מסבירים, אינו מאזניים" },
+      "problem": "'מאזניים' נשמע כמו 'מאזנים', בספר שעוסק במאזנים. 'מכונת שקילה' גם מקבילה ל'מכונת הצבעה'.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 17924: machine, not a weighing machine" },
+      "proposal": { "old": "אינו מאזניים.", "new": "אינו מכונת שקילה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-21", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 50, "quote": "הראיה שלו היא העצה" },
+      "problem": "'שלו' יכול להתייחס לגרהם או לגרנט.",
+      "proposal": { "old": "הראיה שלו היא העצה", "new": "הראיה שגרנט מביא היא העצה" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Great Atlantic & Pacific", "he": "גרייט אטלנטיק אנד פסיפיק", "variants": [] },
+    { "en": "U.S. Steel", "he": "יו אס סטיל", "variants": ["יו.אס. סטיל"] },
+    { "en": "Studebaker", "he": "סטודבייקר", "variants": [] },
+    { "en": "Bruce Greenwald", "he": "ברוס גרינוולד", "variants": ["גרינוואלד"] }
+  ]
+}

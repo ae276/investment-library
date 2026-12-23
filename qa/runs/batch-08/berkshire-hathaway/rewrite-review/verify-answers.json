@@ -1,0 +1,117 @@
+{
+  "book": "berkshire-hathaway",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    {
+      "id": "verify-answers-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": {
+        "file_line": 129,
+        "quote": "המכתב על שנת אלפיים עשרים וארבע היה האחרון שכתב באפט"
+      },
+      "problem": "בקיצור נמחקה המילה \"השנתי\". ההודעה מנובמבר 2025 פונה גם היא לבעלי המניות, ובאפט כתב בה שימשיך במסר שנתי לחג ההודיה. לכן מדויק לומר שזה המכתב השנתי האחרון, ולא המכתב האחרון.",
+      "evidence": {
+        "url": "https://berkshirehathaway.com/news/nov1025.pdf",
+        "excerpt": "\"To My Fellow Shareholders\"; \"I will continue talking to you ... via my annual Thanksgiving message\""
+      },
+      "action": "לא חוסם. להחזיר: \"היה המכתב השנתי האחרון שכתב באפט\" (שתי מילים, 6,997 בסך הכול)."
+    },
+    {
+      "id": "verify-answers-04",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": {
+        "file_line": 127,
+        "quote": "מאה ארבעים וארבעה מיליארד דולר במזומן"
+      },
+      "problem": "במכתב מדובר במזומן ובשווי מזומן, מתוכם 120 מיליארד באג\"ח ממשלתיות קצרות, בלי ההחזקות של חברת הרכבות וחברת האנרגיה.",
+      "action": "מדויק מספיק לסיכום מוקרא. רשות: \"במזומן ובשווי מזומן\" (6,997 מילים; יחד עם התיקון הקודם 6,999)."
+    },
+    {
+      "id": "verify-answers-05",
+      "dimension": "language",
+      "severity": "style",
+      "location": {
+        "file": "qa/glossary.yml",
+        "quote": "יִשְׂקָר"
+      },
+      "problem": "הרשומה משותפת עם the-snowball, ושם השם כתוב בלי ניקוד.",
+      "action": "לא נוגע לספר הזה. לנקד שם כשהספר יגיע לסבב או להקלטה."
+    }
+  ],
+  "checks": {
+    "diff": "ה-subtitle וה-blurb זהים לנוסח שאסף אישר. בגוף השתנו ארבע פסקאות הסיום, ובמקורות נוסף המכתב על 2021. החלת changes מההכרעה (\"round\": \"answers\") על HEAD נותנת בדיוק את הקובץ הנוכחי. הגוף 6,995 מילים, 8 ציטוטים. status נשאר planned.",
+    "letters_43": "בעותק 44 פניות לבעלי המניות. אחת מהן (שורה 52959) היא המאמר של מאנגר מ-2014, ולכן יש 43 מכתבים שנתיים, אחד לכל שנה מ-1977 עד 2019. האחרון חתום ב-22 בפברואר 2020.",
+    "blurb": [
+      {
+        "claim": "מניה כחלק מעסק",
+        "evidence": {
+          "url": "book-copy",
+          "excerpt": "lines 11395-11398: \"we approach the transaction as if we were buying into a private business\""
+        }
+      },
+      {
+        "claim": "הביטוח מימן את הצמיחה",
+        "evidence": {
+          "url": "book-copy",
+          "excerpt": "lines 30885-30886: \"ever-growing, low-cost funds that have fueled much of Berkshire's growth\""
+        }
+      },
+      {
+        "claim": "הטעות בטקסטיל",
+        "evidence": {
+          "url": "book-copy",
+          "excerpt": "line 7722: \"I should be faulted for not quitting sooner\""
+        }
+      },
+      {
+        "claim": "הטעות בדקסטר",
+        "evidence": {
+          "url": "book-copy",
+          "excerpt": "line 40493: \"Dexter is the worst deal that I've made\""
+        }
+      }
+    ],
+    "glossary": "21 רשומות הורחבו ו-19 נוספו. וומבק, סנטה פה וישקר נושאות עכשיו את הניקוד שבגוף. כל הרשומות מופיעות בגוף כלשונן, ורק \"רווחים שקופים\" מופיע בו מיודע.",
+    "lint": "0 ממצאים, קוד יציאה 0.",
+    "risk": "ה-blurb בלשון עבר, בלי ציווי ובלי ייעוץ השקעות.",
+    "letter_2021": {
+      "sentence": "accurate enough as written",
+      "evidence": [
+        {
+          "url": "https://www.berkshirehathaway.com/letters/2021ltr.pdf",
+          "excerpt": "\"$144 billion of cash and cash equivalents (excluding the holdings of BNSF and BHE)\""
+        },
+        {
+          "url": "https://www.berkshirehathaway.com/letters/2021ltr.pdf",
+          "excerpt": "\"a consequence of my failure to find entire companies\"; ההמשך, לפי כלי הקריאה, כולל גם חלקים קטנים של חברות, כלומר מניות סחירות"
+        },
+        {
+          "url": "https://www.berkshirehathaway.com/letters/2021ltr.pdf",
+          "excerpt": "\"During the past two years, we therefore repurchased 9% of the shares that were outstanding at yearend 2019\""
+        }
+      ],
+      "note": "\"בתוך שנתיים\" מתאים לבסיס של סוף 2019, ולכן תשעה האחוזים אינם מטעים. המשפט מיוחס לבאפט ולמכתב."
+    },
+    "shortened_sentences": "כל הקיצורים שמרו על המשמעות והייחוס, חוץ מהשמטת \"השנתי\" (verify-answers-03). בפסקה האחרונה נושא המשפט \"הבהיר בו\" הוא אייבל מהמשפט הקודם, והייחוס לפייננשל טיימס נשמר."
+  },
+  "weighted_average": 4.7,
+  "summary": "שתי ההערות מהבדיקה הקודמת נסגרו. המשפט על המכתב על 2021 אומת מול המכתב ומדויק מספיק, ולכן ה-subtitle נכון ו-fidelity עלה ל-5. הקיצורים שמרו על המשמעות, חוץ מהמילה \"השנתי\" שנשמטה בשורה 129; זו הערת minor שמורידה את accuracy ל-4, והחזרתה תעלה אותו ל-5. הגוף 6,995 מילים ו-lint נקי. qa_status עדיין needs-decision, והמתזמר צריך לעדכן אותו."
+}

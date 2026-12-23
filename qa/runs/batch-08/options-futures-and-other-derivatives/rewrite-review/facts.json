@@ -1,0 +1,141 @@
+{
+  "book": "options-futures-and-other-derivatives",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-300 טענות (ספירה מקורבת) ב-63 הפסקאות, מול השורות בעותק שבמפת הכתיבה; העותק לא נקרא כולו ברצף. כמעט כולן אומתו, ובהן שמונת הציטוטים. ממצא major אחד: המחבר נפטר בתחילת 2026, והפתיחה מציגה אותו כפרופסור מכהן. ארבעה אי-דיוקים קלים בתנאים או בניסוח של כלל (גמא, איפוס האותיות היווניות, יחס הגידור, פיזור), אי-דיוק קל אחד על דיבידנדים, השלמה אחת לפרק המקורות, ומידע חדש לשאלה q1: המחבר כותב 1988, וקטלוגים רושמים 1989. לא נמצאה טענה שאי אפשר לאמת. כל הדוגמאות המספריות חושבו מחדש ויצאו נכונות: המינוף באלפיים דולר, גידור הנפט, הריבית העתידית, מחיר האקדמה, עסקת ההחלף, השכבות (89.75, 10.25, 35 ו-69.2 אחוז), האוכף, העץ (4.367 ו-0.633), ממוצע התשואות (12.4), הבטחת המניות (169.7), הערך בסיכון, הסתברות הכשל (3.33), המתאם במאה חברות (86.74), מיזם ההפקה (0.54-, 1.94, 1.40), 16 הסוחרים והפיזור (14.7). שלוש הפסקאות על המהדורות המאוחרות ועל סוף הליבור תואמות את ארבעת המקורות שלהן; הכלי החזיר את דפי המחבר ו-O'Reilly בעיקר בפרפרזה, ולכן ההתאמה שם היא לתוכן ולא לנוסח.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 1, "quote": "מאת ג'ון הַאְל, פרופסור לנגזרים ולניהול סיכונים באוניברסיטת טורונטו" },
+      "problem": "ג'ון האל נפטר בתחילת 2026, והמשפט מציג אותו כמי שמכהן היום. GARP פרסם דברי זיכרון ב-18.2.2026 עם השנים 1946-2026. ויקיפדיה באנגלית נוקבת ב-31 בינואר 2026, בלי מקור, ולכן לא כדאי לציין יום מדויק. לפי הכלל שנקבע לבאפט ב-rv-common.md: לעבור לזמן עבר בגוף, ולציין את הפטירה רק בפרק המקורות (facts-02). נוגע גם לשאלה q3: נוסח ה-blurb המוצע אומר \"פרופסור באוניברסיטת טורונטו\", וצריך את אותו תיקון.",
+      "evidence": {
+        "url": "https://www.garp.org/risk-intelligence/risk-career/memoriam-john-c.-hull-260218?hs_amp=true",
+        "excerpt": "The recent passing of John Hull (1946-2026) is mourned throughout the risk professional community."
+      },
+      "proposal": {
+        "old": "פרופסור לנגזרים ולניהול סיכונים באוניברסיטת טורונטו",
+        "new": "שהיה פרופסור לנגזרים ולניהול סיכונים באוניברסיטת טורונטו"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "הסיכום מתאר את הספר ואינו ייעוץ השקעות." },
+      "problem": "השלמה ל-facts-01: הפטירה מצוינת בפרק המקורות, עם המקור. הפרק אינו מוקרא, ולכן מותרות בו ספרות.",
+      "evidence": {
+        "url": "https://www.garp.org/risk-intelligence/risk-career/memoriam-john-c.-hull-260218?hs_amp=true",
+        "excerpt": "The recent passing of John Hull (1946-2026) is mourned throughout the risk professional community."
+      },
+      "proposal": {
+        "old": "הסיכום מתאר את הספר ואינו ייעוץ השקעות.",
+        "new": "המחבר, ג'ון האל, נפטר בתחילת 2026 ([GARP, In memoriam: John C. Hull](https://www.garp.org/risk-intelligence/risk-career/memoriam-john-c.-hull-260218)). הסיכום מתאר את הספר ואינו ייעוץ השקעות."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "מי שהגמא שלו שלילית נוטה להרוויח מעט כשדבר אינו קורה, ולהפסיד מתנועה גדולה בכל כיוון" },
+      "problem": "חסר תנאי. בספר הדפוס הזה (שורות 36509-36513) מתאר את איור 18.8, שכותרתו מגבילה אותו לתיק שהדלתא שלו מאופסת. בלי איפוס הדלתא גמא שלילית אינה אומרת הפסד בשני הכיוונים: מי שכתב אופציית רכש ולא גידר מרוויח כשהמניה צונחת.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "עמוד 412 בקובץ (עמוד 390 בספר), שורות 36495-36497, כותרת איור 18.8",
+        "excerpt": "for a delta-neutral portfolio with (a) slightly positive gamma, (b) large positive gamma, (c) slightly negative gamma, and (d) large negative gamma."
+      },
+      "proposal": {
+        "old": "מי שהגמא שלו שלילית נוטה להרוויח",
+        "new": "מי שאיפס את הדלתא, והגמא שלו שלילית, נוטה להרוויח"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "את השאר קשה יותר לאפס" },
+      "problem": "\"השאר\" כולל כאן גם את תטא, שהוזכרה כמה משפטים קודם. הספר מדבר רק על גמא ועל וגה (שורות 36874-36876), ועל תטא הוא אומר שאין טעם לגדר אותה כלל.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "עמוד 411 בקובץ, שורות 36446-36447; וגם שורות 36874-36876",
+        "excerpt": "it does not make any sense to hedge against the passage of time"
+      },
+      "proposal": {
+        "old": "את השאר קשה יותר לאפס",
+        "new": "את הגמא ואת וֶגָה קשה יותר לאפס"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "כפול היחס בין התנודתיות שלהם" },
+      "problem": "כיוון היחס חסר, והוא קובע את התוצאה: התנודתיות של הנכס המגודר (S) מחולקת בזו של החוזה (F). ביחס הפוך הדוגמה שאחריו הייתה נותנת גידור כפול ולא חצי. בציטוט, AS ו-AF הם שיבוש של זיהוי התווים: הכוונה לשינוי ב-S ולשינוי ב-F.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "עמוד 79 בקובץ (עמוד 57 בספר), שורות 15776-15777",
+        "excerpt": "the ratio of the standard deviation of AS to the standard deviation of AF"
+      },
+      "proposal": {
+        "old": "כפול היחס בין התנודתיות שלהם",
+        "new": "כפול התנודתיות של הנכס, מחולקת בתנודתיות של החוזה"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "אחרי דיבידנד במזומן בדרך כלל לא, אלא אם הוא גדול במיוחד" },
+      "problem": "מהניסוח עולה שאחרי דיבידנד גדול תמיד מתאימים את התנאים. לפי הספר זה קורה רק לפעמים, ומובאת דוגמה שבה לא התאימו: דיימלר בנץ, דיבידנד של כשנים עשר אחוז (שורות 24648-24651).",
+      "evidence": {
+        "url": "book-copy",
+        "location": "עמוד 224 בקובץ (עמוד 202 בספר), שורה 24648; וגם שורות 24619-24620",
+        "excerpt": "Adjustments for large dividends are not always made."
+      },
+      "proposal": {
+        "old": "בדרך כלל לא, אלא אם הוא גדול במיוחד",
+        "new": "בדרך כלל לא. לפעמים נעשית התאמה גם אז, אם הדיבידנד גדול במיוחד"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "חלוקה שווה בין עשרים מניות מורידה את סטיית התקן משלושים אחוז לפחות מחמישה עשר" },
+      "problem": "חסר התנאי שהמספר תלוי בו: בדוגמה המתאם בין כל שתי מניות הוא 0.2. החישוב נכון (14.7 אחוז), אבל במתאם גבוה הירידה קטנה בהרבה, ובמתאם מושלם אין ירידה.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "עמוד 805 בקובץ (עמוד 783 בספר), שורות 61607-61612",
+        "excerpt": "The correlation between the returns from any two of the stocks is 0.2."
+      },
+      "proposal": {
+        "old": "חלוקה שווה בין עשרים מניות מורידה",
+        "new": "חלוקה שווה בין עשרים מניות, שהמתאם ביניהן נמוך, מורידה"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "לפי המחבר, המהדורה הראשונה יצאה בשנת אלף תשע מאות שמונים ושמונה" },
+      "problem": "מידע חדש לשאלה q1, בלי הכרעה. המחבר כותב 1988 (שורה 12165). Open Library רושם למהדורה של Prentice Hall שנת פרסום 1989, וקטלוג ספריית Texas A&M רושם 1989 בסוגריים (https://libcat.library.tamu.edu/Record/in00000764392). כלומר גם ל-1989 שבאתר יש בסיס. הגוף מייחס את 1988 למחבר, ולכן הוא נכון כפי שהוא. החומרה minor ולא major מפני שהמחלוקת כבר פתוחה אצל אסף.",
+      "evidence": {
+        "url": "https://openlibrary.org/books/OL2051219M",
+        "excerpt": "1989, Prentice Hall, Englewood Cliffs, N.J. (פרטי הרשומה, לא משפט מצוטט)"
+      },
+      "proposal": {
+        "description": "אין שינוי בגוף. לצרף את המידע לשאלה q1 לפני שאסף מכריע אם לשנות את year ב-front matter."
+      },
+      "confidence": 0.8
+    }
+  ]
+}

@@ -1937,6 +1937,48 @@
     },
     "zero-to-one": {
       "state": "pending"
+    },
+    "berkshire-hathaway": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-08",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.7
+    },
+    "security-analysis": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-08",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "options-futures-and-other-derivatives": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-08",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
     }
   }
 }

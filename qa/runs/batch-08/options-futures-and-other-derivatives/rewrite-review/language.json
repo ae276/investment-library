@@ -1,0 +1,205 @@
+{
+  "book": "options-futures-and-other-derivatives",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית בהירה וטבעית, ומונחי הנגזרים המרכזיים מקובלים בשוק הישראלי ואחידים לאורך הטקסט (אופציית רכש ומכר, מחיר מימוש, חוזה אקדמה וחוזה עתידי, עסקת החלף, תנודתיות גלומה). לא נמצאה סטייה מרשומה מאושרת במילון. נדרשים תיקונים נקודתיים: מילים דו־משמעיות בהקראה (האקדמה, מגדר, לווה, מסלקת), מונח אחד מטעה (חוזה טווח) וכמה משפטים מגושמים.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "יכולה לבחור בחוזה טווח" },
+      "problem": "\"חוזה טווח\" נשמע כמו חוזה לטווח עתידי, כלומר אקדמה או עתידי, ולא כמו range forward. בספר זה שם נוסף ל-cylinder option, ובשוק הישראלי מקובל \"צילינדר\".",
+      "evidence": { "url": "book-copy", "excerpt": "line 49167: zero-cost collar, flexible forward, cylinder option" },
+      "proposal": { "old": "יכולה לבחור בחוזה טווח:", "new": "יכולה לבחור בעסקת צילינדר:" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "האקדמה מנטרלת סיכון" },
+      "problem": "\"האקדמה\" לבדה נשמעת בהקראה כמו עולם המחקר. בכל שאר הטקסט נאמר \"חוזה אקדמה\".",
+      "proposal": { "old": "האקדמה מנטרלת סיכון, כי היא מקבעת מחיר.", "new": "חוזה האקדמה מנטרל סיכון, כי הוא מקבע מחיר." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "ומסלקת כמעט את כל סיכון האשראי" },
+      "problem": "\"מסלקת\" (מסירה) נשמעת כמו \"מסלקה\", שהיא מונח מרכזי בספר, ומבלבלת את השומע.",
+      "proposal": { "old": "ומסלקת כמעט את כל סיכון האשראי", "new": "ומבטלת כמעט את כל סיכון האשראי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 58, "quote": "סכנה נוספת היא שמגדר יהפוך לספקולנט" },
+      "problem": "\"שמגדר\" בלי ניקוד נקרא בקלות כ\"שמִגדר\" (gender).",
+      "proposal": { "old": "סכנה נוספת היא שמגדר יהפוך לספקולנט.", "new": "סכנה נוספת היא שמי שבא לגדר יהפוך לספקולנט." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "חברה לווה בליבור ועוד עשירית אחוז" },
+      "problem": "\"חברה לווה\" נקרא כצירוף שם (חברה שהיא לוֹוֶה), והמשפט לא מובן בקריאה ראשונה.",
+      "proposal": { "old": "חברה לווה בליבור ועוד עשירית אחוז,", "new": "נניח שחברה לוותה בריבית ליבור ועוד עשירית אחוז," },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "והשתיים יתחלפו וירוויחו" },
+      "problem": "\"יתחלפו\" אינו אומר שהחברות מחליפות ביניהן תשלומים.",
+      "proposal": { "old": "והשתיים יתחלפו וירוויחו.", "new": "והשתיים יחליפו ביניהן תשלומים וירוויחו." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "נראה שהחברה החלשה קיבעה ריבית נמוכה" },
+      "problem": "\"נראה ש\" נשמע כ\"כנראה\". הכוונה למראית עין בלבד.",
+      "evidence": { "url": "book-copy", "excerpt": "line 22003: BBBCorp appears to obtain a fixed-rate loan at 4.97%" },
+      "proposal": { "old": "נראה שהחברה החלשה קיבעה ריבית נמוכה", "new": "לכאורה החברה החלשה קיבעה ריבית נמוכה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "בתיק שבו אגרות לתקופות שונות מאוד הוא מניח גם" },
+      "problem": "משפט מגושם, ולא ברור למי מתייחס \"הוא\" (לקירוב).",
+      "proposal": { "old": "בתיק שבו אגרות לתקופות שונות מאוד הוא מניח גם", "new": "בתיק שיש בו אגרות לתקופות שונות מאוד, הקירוב מניח גם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "ואופציית המכר מוזלת" },
+      "problem": "\"מוזלת\" קשה לקריאה, ועלולה להיקרא לא נכון.",
+      "proposal": { "old": "ואופציית המכר מוזלת.", "new": "ואופציית המכר נעשית זולה יותר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "מי שחושב שהמניה יקרה" },
+      "problem": "\"המניה יקרה\" נשמע גם כ\"המניה יִקְרֶה\" או כתיאור של מניה בעלת מחיר גבוה. הכוונה שהמחיר גבוה מדי.",
+      "evidence": { "url": "book-copy", "excerpt": "line 26109: the investor thinks the stock is currently overpriced" },
+      "proposal": { "old": "מי שחושב שהמניה יקרה,", "new": "מי שחושב שמחיר המניה גבוה מדי," },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "פרפר מרוויח אם המניה נשארת קרובה למרכז" },
+      "problem": "\"פרפר\" לבדו, בלי \"מרווח\", לא מובן לשומע כשם של אסטרטגיה.",
+      "proposal": { "old": "פרפר מרוויח אם המניה נשארת קרובה למרכז", "new": "מרווח פרפר מרוויח אם המניה נשארת קרובה למרכז" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "והאוכף עולה שבעה. אם המניה לא תזוז, ההפסד הוא שישה" },
+      "problem": "השומע לא מבין למה ההפסד שישה ולא שבעה, כי מחיר המימוש (שבעים) לא נאמר.",
+      "evidence": { "url": "book-copy", "excerpt": "line 27916: a put and a call with a strike price of $70" },
+      "proposal": { "old": "המניה עומדת על שישים ותשעה דולר, והאוכף עולה שבעה.", "new": "המניה עומדת על שישים ותשעה דולר, מחיר המימוש הוא שבעים, והאוכף עולה שבעה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "לא נרשמה לרוב האופציות האלה הוצאה" },
+      "problem": "\"לרוב\" נקרא כ\"לרוב האופציות\" (לרובן) וגם כ\"בדרך כלל\".",
+      "proposal": { "old": "לא נרשמה לרוב האופציות האלה הוצאה", "new": "בדרך כלל לא נרשמה לאופציות האלה הוצאה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "המוסר, בלשונו:" },
+      "problem": "\"המוסר\" הוא ethics. הביטוי ל-moral of the story הוא \"מוסר ההשכל\".",
+      "evidence": { "url": "book-copy", "excerpt": "line 37289: One of the morals of this story" },
+      "proposal": { "old": "המוסר, בלשונו:", "new": "מוסר ההשכל, בלשונו:" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "כשהסכום שעל הפרק עובר סף" },
+      "problem": "\"על הפרק\" פירושו \"על סדר היום\", לא הסכום שבסיכון.",
+      "proposal": { "old": "כשהסכום שעל הפרק עובר סף.", "new": "כשהחשיפה עוברת סף." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "כשכל הימים שוקלים אותו דבר" },
+      "problem": "\"הימים שוקלים\" מגושם, ונשמע כאילו הימים מתלבטים.",
+      "proposal": { "old": "כשכל הימים שוקלים אותו דבר,", "new": "כשלכל הימים משקל שווה," },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "כשהימים האחרונים שוקלים יותר" },
+      "problem": "אותה בעיה כמו ב-language-16.",
+      "proposal": { "old": "כשהימים האחרונים שוקלים יותר,", "new": "כשלימים האחרונים משקל גדול יותר," },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 25, "quote": "נתאר שני תיקים." },
+      "problem": "\"נתאר\" נשמע כ\"נְתָאֵר\" (נספר על), והכוונה לדמיין.",
+      "proposal": { "old": "נתאר שני תיקים.", "new": "נדמיין שני תיקים." },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 38, "quote": "ומאיפה באה העלות?" },
+      "problem": "\"מאיפה\" הוא משלב דיבורי.",
+      "proposal": { "old": "ומאיפה באה העלות?", "new": "ומניין באה העלות?" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 26, "quote": "מצידם של המלווים, זה כאילו" },
+      "problem": "\"מצידם של\" פחות טבעי מ\"מבחינת\".",
+      "proposal": { "old": "מצידם של המלווים, זה כאילו", "new": "מבחינת המלווים, זה כאילו" },
+      "confidence": 0.75
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "call option / put option", "he": "אופציית רכש / אופציית מכר", "variants": ["אופציית קנייה"] },
+    { "en": "strike price", "he": "מחיר מימוש", "variants": ["מחיר תרגיל"] },
+    { "en": "forward contract / futures contract", "he": "חוזה אקדמה / חוזה עתידי", "variants": [] },
+    { "en": "swap", "he": "עסקת החלף", "variants": [] },
+    { "en": "implied volatility", "he": "תנודתיות גלומה", "variants": [] },
+    { "en": "range forward / cylinder", "he": "צילינדר", "variants": ["חוזה טווח"] },
+    { "en": "Value at Risk", "he": "ערך בסיכון", "variants": [] },
+    { "en": "LIBOR", "he": "ליבור", "variants": [] },
+    { "en": "Jérôme Kerviel", "he": "ז'רום קרוויאל", "variants": [] },
+    { "en": "Bankers Trust", "he": "בנקרס טראסט", "variants": [] }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "book": "berkshire-hathaway",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, במשלב אחיד, והתעתיק תואם את המילון המאושר ואת הסיכומים על באפט (ברקשייר האת'וויי, גם בכותרת, ומר מרקט). יש שני משפטים שמאזין עלול להבין לא נכון (כלי התקשורת, בדלי הסיגר), ושאר התיקונים נקודתיים: שני משפטים בלי פועל, כמה צירופים לא תקניים וכמה ניסוחים שקשה להבין בקריאה ראשונה. התרגום \"חברה הוגנת במחיר נפלא\" נשאר בלי ממצא, כי זה הנוסח בשלושה סיכומים מאושרים.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 22, "quote": "כלי התקשורת, כתב, מתחילים להידמות לעסקים." },
+      "problem": "\"להידמות לעסקים\" חסר משמעות, שהרי כלי תקשורת הם עסקים. הכוונה היא שהם דומים יותר לעסק רגיל מאשר לזיכיון, ההבחנה שהפסקה עוסקת בה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 17020-17021: properties have begun to resemble businesses more than franchises" },
+      "proposal": { "old": "מתחילים להידמות לעסקים.", "new": "מתחילים להידמות לעסקים רגילים יותר מאשר לזיכיונות." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 45, "quote": "מאנגר הוא ששבר את הרגל בדלי הסיגר, כתב" },
+      "problem": "\"שבר את הרגל בדלי הסיגר\" נשמע ומיקרא כ\"שבר את הרֶגל\". גם כ\"הרגל\" זו סמיכות מגושמת.",
+      "proposal": { "old": "מאנגר הוא ששבר את הרגל בדלי הסיגר, כתב", "new": "מאנגר הוא שגמל אותו מבדלי הסיגר, כתב" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "ואחר כך מחייב על החשבון הזה כל גומה גרועה" },
+      "problem": "\"מחייב על החשבון הזה כל גומה\" אינו מובן, ומשל הגולף הולך לאיבוד.",
+      "evidence": { "url": "book-copy", "excerpt": "line 27521-27522: bad ones ... should be charged instead to the reserve established earlier" },
+      "proposal": { "old": "ואחר כך מחייב על החשבון הזה כל גומה גרועה. כך", "new": "ובסיבובים הבאים זוקף לחשבון הסיבוב הזה כל גומה גרועה. כך" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "כך משפחה עם חווה של מאה ועשרים אקר, שמצרפת שכן עם שישים אקר כשותף שווה." },
+      "problem": "משפט בלי נשוא.",
+      "proposal": { "old": "כשותף שווה. היא מנהלת עכשיו שטח גדול יותר", "new": "כשותף שווה, מנהלת עכשיו שטח גדול יותר" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "כך שני ילדים ששכר הלימוד שלהם זהה." },
+      "problem": "משפט בלי נשוא, וההשוואה אינה ברורה בהקראה.",
+      "proposal": { "old": "כך שני ילדים ששכר הלימוד שלהם זהה.", "new": "זה כמו שני ילדים ששכר הלימוד שלהם זהה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "אין לו עניין למכור עסק טוב, בכל מחיר." },
+      "problem": "\"בכל מחיר\" אחרי שלילה נשמע דו-משמעי, ואפשר להבין \"בכל מחיר שהוא רוצה למכור\".",
+      "evidence": { "url": "book-copy", "excerpt": "line 4572-4573: regardless of price, we have no interest at all in selling any good businesses" },
+      "proposal": { "old": "אין לו עניין למכור עסק טוב, בכל מחיר.", "new": "אין לו עניין למכור עסק טוב, ולא משנה באיזה מחיר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "עלה חלקה של ברקשייר ברווחים שנשמרו בחברות כאלה על כל הרווח התפעולי שדיווחה" },
+      "problem": "\"עלה ... על\" מפוצל בנושא ארוך, ובקריאה ראשונה נשמע כ\"חלקה עלה\".",
+      "proposal": { "old": "עלה חלקה של ברקשייר ברווחים שנשמרו בחברות כאלה על כל הרווח התפעולי שדיווחה", "new": "היה חלקה של ברקשייר ברווחים שנשמרו בחברות כאלה גדול מכל הרווח התפעולי שדיווחה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "חלק מהעץ שלה גם כשהצמיחה אינה נרשמת בספרים" },
+      "problem": "\"חלק מהעץ שלה\" נקרא כ\"חלק מהעץ שברשותה\", והמשפט נשאר בלי נשוא ברור.",
+      "proposal": { "old": "חלק מהעץ שלה גם כשהצמיחה", "new": "חלק מהעץ הוא שלה גם כשהצמיחה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "הוא חשד בשלושה מניעים שאיש אינו אומר בקול" },
+      "problem": "\"לחשוד ב\" נאמר על מי שמואשם, לא על מניע שמשערים שקיים.",
+      "proposal": { "old": "הוא חשד בשלושה מניעים שאיש אינו אומר בקול", "new": "הוא חשד שפועלים שם שלושה מניעים שאיש אינו אומר בקול" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "מכפיל פי ארבעה את הרווח השנתי" },
+      "problem": "\"מכפיל פי ארבעה\" הוא צירוף לא תקני (להכפיל הוא פי שניים).",
+      "proposal": { "old": "מכפיל פי ארבעה את הרווח השנתי", "new": "מגדיל פי ארבעה את הרווח השנתי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "בעלי המניות כקבוצה חייבים להרוויח פחות מהחברות שבבעלותם" },
+      "problem": "\"חייבים להרוויח פחות\" נשמע כחובה, והכוונה היא לתוצאה הכרחית.",
+      "proposal": { "old": "בעלי המניות כקבוצה חייבים להרוויח פחות", "new": "בעלי המניות כקבוצה מרוויחים בהכרח פחות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "פחות ההשקעה הממוצעת שהעסק חייב כדי לשמור על מעמדו" },
+      "problem": "\"ההשקעה שהעסק חייב\" נשמע כחוב של העסק.",
+      "proposal": { "old": "ההשקעה הממוצעת שהעסק חייב כדי", "new": "ההשקעה הממוצעת שהעסק צריך כדי" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "כאילו היה הפירמידות, שאינן זקוקות לחידוש לעולם" },
+      "problem": "אי-התאמה במספר: \"העסק היה הפירמידות\".",
+      "proposal": { "old": "כאילו היה הפירמידות, שאינן זקוקות לחידוש לעולם", "new": "כאילו היה פירמידה, שאינה זקוקה לחידוש לעולם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "באותן שנים התפוצצה אופנת אג\"ח הזבל" },
+      "problem": "\"אופנה התפוצצה\" עלול להישמע כ\"האופנה פרחה\". הכוונה לקריסה.",
+      "proposal": { "old": "התפוצצה אופנת אג\"ח הזבל", "new": "קרסה אופנת אג\"ח הזבל" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "ומוצא חמש עד עשר חברות עם יתרון תחרותי ובמחיר סביר, פיזור רגיל אינו הגיוני בעיניו" },
+      "problem": "\"למי ש... אינו הגיוני בעיניו\": \"בעיניו\" יכול להתייחס למשקיע או לבאפט, והמשפט מסורבל.",
+      "proposal": { "old": "ומוצא חמש עד עשר חברות עם יתרון תחרותי ובמחיר סביר, פיזור רגיל אינו הגיוני בעיניו.", "new": "ומוצא חמש עד עשר חברות עם יתרון תחרותי ובמחיר סביר, אין לדעתו היגיון בפיזור רגיל." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "את קוקה קולה וג'ילט כינה אז הבלתי נמנעות" },
+      "problem": "\"הבלתי נמנעות\" לבדו אינו מובן למאזין. בסיכום The Essays of Warren Buffett הכינוי מלווה בהסבר.",
+      "proposal": { "old": "כינה אז הבלתי נמנעות, אבל", "new": "כינה אז הבלתי נמנעות, חברות שמובטח כמעט שימשיכו לשלוט בענפן, אבל" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "מוטב לדעתו שלא יחשוב עליה גם לעשר דקות" },
+      "problem": "\"לא יחשוב עליה גם לעשר דקות\" קטוע: חסר \"להחזיק בה\".",
+      "proposal": { "old": "שלא יחשוב עליה גם לעשר דקות", "new": "שלא יחשוב להחזיק בה אפילו עשר דקות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "למה רבים הצליחו פחות משוק שעשה בשבילם את העבודה" },
+      "problem": "\"הצליחו פחות משוק\" אינו תקני וקשה להבנה.",
+      "proposal": { "old": "למה רבים הצליחו פחות משוק שעשה בשבילם את העבודה", "new": "למה רבים השיגו פחות מהשוק, אף שהשוק עשה בשבילם את העבודה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "לכן נדרשים אדם שמזהה סיכונים שעוד לא נראו כמותם, חשיבה עצמאית ויציבות רגשית" },
+      "problem": "הרשימה מערבבת אדם ותכונות שלו.",
+      "proposal": { "old": "לכן נדרשים אדם שמזהה סיכונים שעוד לא נראו כמותם, חשיבה עצמאית ויציבות רגשית.", "new": "לכן נדרש אדם שמזהה סיכונים שעוד לא נראו כמותם, ושיש לו חשיבה עצמאית ויציבות רגשית." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "קרוב לשיא במחירי הנפט" },
+      "problem": "מילת יחס: \"שיא במחירים\" במקום \"שיא של מחירים\".",
+      "proposal": { "old": "קרוב לשיא במחירי הנפט", "new": "קרוב לשיא של מחירי הנפט" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "אם הן מעשירות את בעלי המניות לכל מניה" },
+      "problem": "\"מעשירות את בעלי המניות לכל מניה\" מסורבל.",
+      "proposal": { "old": "אם הן מעשירות את בעלי המניות לכל מניה", "new": "אם הן מגדילות את הערך של כל מניה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "ברקשייר יכלה להרשות לעצמה את ההפסד, כתב, ורבים מהם איבדו פרנסה" },
+      "problem": "חסר ניגוד בין ברקשייר לעובדים. \"ו\" החיבור נשמעת כסיבה או כתוספת.",
+      "proposal": { "old": "את ההפסד, כתב, ורבים מהם", "new": "את ההפסד, כתב, אבל רבים מהם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "את אדגר לורנס סמית, שרצה להראות" },
+      "problem": "במילון (טיוטה, irrational-exuberance) השם כתוב \"סמית'\" בגרש.",
+      "proposal": { "old": "אדגר לורנס סמית,", "new": "אדגר לורנס סמית'," },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "העדיפו תשואה מקפצת של חמישה עשר אחוז" },
+      "problem": "\"תשואה מקפצת\" אינו צירוף מקובל.",
+      "proposal": { "old": "תשואה מקפצת של חמישה עשר אחוז", "new": "תשואה לא אחידה של חמישה עשר אחוז" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 4, "quote": "עסקים כושלים מתהפכים לטובה רק לעיתים רחוקות" },
+      "problem": "\"מתהפכים לטובה\" הוא תרגום שאילה.",
+      "proposal": { "old": "עסקים כושלים מתהפכים לטובה", "new": "עסקים כושלים משתקמים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 39, "quote": "הוא היה בטוח שהמשק יהיה הרוס לאורך השנה הבאה" },
+      "problem": "\"משק הרוס\" חריף ולא טבעי.",
+      "evidence": { "url": "book-copy", "excerpt": "letter for 2008: the economy will be in shambles throughout 2009" },
+      "proposal": { "old": "שהמשק יהיה הרוס לאורך השנה הבאה", "new": "שהמשק יהיה במצב קשה מאוד לאורך השנה הבאה" },
+      "confidence": 0.6
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Greg Abel", "he": "גרג אייבל", "variants": [] },
+    { "en": "Edgar Lawrence Smith", "he": "אדגר לורנס סמית'", "variants": ["אדגר לורנס סמית"] },
+    { "en": "Dexter Shoe", "he": "דקסטר", "variants": [] },
+    { "en": "Precision Castparts", "he": "פרסיז'ן קאסטפרטס", "variants": [] },
+    { "en": "Burlington Northern Santa Fe", "he": "ברלינגטון נורת'רן סנטה פה", "variants": [] },
+    { "en": "institutional imperative", "he": "הציווי המוסדי", "variants": [] },
+    { "en": "the Inevitables", "he": "הבלתי נמנעות", "variants": [] }
+  ]
+}
