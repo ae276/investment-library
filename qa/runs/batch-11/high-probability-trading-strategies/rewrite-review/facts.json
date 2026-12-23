@@ -1,0 +1,89 @@
+{
+  "book": "high-probability-trading-strategies",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 60 הפסקאות נבדקו מול העותק: כ-200 טענות (הערכה, לא ספירה מכנית). 8 ממצאים, כולם minor: 6 אי-דיוקים מול הספר, ו-2 מקומות שבהם הסיכום נאמן לספר אבל הספר סותר את התאריכים של עצמו (facts-04, facts-05). שאר הטענות אומתו, ואין טענה שנשארה ללא אימות. שישה הציטוטים, אחוזי הסיכון, מחירי הכניסה והיציאה ותוצאות העסקאות תואמים לעותק. מועד היציאה לאור (אוקטובר 2008) אומת בדף ההוצאה. הגרפים אינם נראים בעותק הטקסט, ולכן הבדיקה נשענת על הטקסט הרץ ועל הכיתובים.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "וכנראה גם תקופה אחת של הפסד קטן" },
+      "problem": "הספר אומר לפחות תקופה אחת כזאת, לא תקופה אחת בדיוק. ההשמטה מקטינה מעט את ההסתייגות של המחבר.",
+      "evidence": { "url": "book-copy", "line": "2185", "excerpt": "at least one period that would have probably resulted in a small net loss" },
+      "proposal": { "old": "וכנראה גם תקופה אחת של הפסד קטן", "new": "וכנראה גם תקופה אחת לפחות של הפסד קטן" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "שבה כל הסימנים הצביעו על תיקון בדרך לשיא חדש" },
+      "problem": "בדוגמה הזאת (איור 3.17) הספר מדבר רק על התבנית. המומנטום, המחיר והזמן אינם נבדקים בה, ולכן 'כל הסימנים' רחב מדי, במיוחד מיד אחרי משפט שמונה את שלושתם.",
+      "evidence": { "url": "book-copy", "line": "3742-3744", "excerpt": "the only conclusion from a pattern perspective would be that the YM was making a correction in a bull trend" },
+      "proposal": { "old": "כל הסימנים הצביעו על תיקון", "new": "מבחינת התבנית הכול הצביע על תיקון" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "מיינר מזכיר השערה שלפיה המוח האנושי מגיב אליהם" },
+      "problem": "המחבר אינו מציג זאת כהשערה. הוא כותב שיש לכך ראיות רבות, ומוסיף שהנושא עוד לא מובן עד הסוף. הסיכום מחליש את הטענה שלו.",
+      "evidence": { "url": "book-copy", "line": "4570-4571", "excerpt": "not yet fully understood, but there is a lot of evidence that our brains are hardwired to respond to these proportions" },
+      "proposal": { "old": "מיינר מזכיר השערה שלפיה המוח האנושי מגיב אליהם", "new": "מיינר כותב שיש ראיות רבות לכך שהמוח האנושי מגיב אליהם" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "הצטמצם החלון לארבעה ימי מסחר" },
+      "problem": "הסיכום נאמן לספר, אבל הספירה בספר אינה מתיישבת עם התאריכים שלו. החלון הוא 17 עד 22 בדצמבר 2007. ה-17 היה יום שני וה-22 יום שבת, כלומר חמישה ימי מסחר אם סופרים גם את ה-17. מוצע ניסוח שאינו תלוי בספירה.",
+      "evidence": { "url": "book-copy", "line": "6177-6178", "excerpt": "December 17–22, a four trading day range (a weekend is in this period)" },
+      "proposal": { "old": "לארבעה ימי מסחר", "new": "לימים ספורים" },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "השנייה, שהוחזקה כמעט שישה שבועות" },
+      "problem": "הסיכום נאמן לספר, אבל הספר סותר את עצמו. הכניסה הייתה בסביבות 22 באוגוסט (שורות 9273, 9309-9317) והיציאה ב-9 באוקטובר (שורות 9518-9520). אלה כמעט שבעה שבועות, ולא כמעט שישה. מוצע לכתוב את מועד היציאה במקום משך ההחזקה.",
+      "evidence": { "url": "book-copy", "line": "9518-9524", "excerpt": "On Tuesday, October 9, the LT unit was stopped out" },
+      "proposal": { "old": "שהוחזקה כמעט שישה שבועות", "new": "שהוחזקה עד תחילת אוקטובר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "בשער האירו מול הדולר, באותו קיץ, נראה דבר דומה מכיוון אחר" },
+      "problem": "הפסקה הקודמת עוסקת בעסקה שנפתחה בפברואר ונסגרה במרץ, ואין בה תאריך. לכן 'באותו קיץ' נשמע כאילו גם היא הייתה בקיץ. הכוונה היא לקיץ 2007, שהוזכר ארבע פסקאות קודם לכן.",
+      "evidence": { "url": "book-copy", "line": "9147-9151, 9233", "excerpt": "A long position was executed on February 23 at 136.93" },
+      "proposal": { "old": "באותו קיץ", "new": "בקיץ אלפיים ושבע" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "שניים מהם מימשו רווח כשהמחיר נגע ביעד שקבעו מראש" },
+      "problem": "הספירה אינה מדויקת. מלבד הסוחר בחוזי המדד והסוחר בסויה, גם הסוחר מלונדון מימש יחידה בעסקת הין כשהמחיר הגיע לרמת הנסיגה של חמישים אחוז.",
+      "evidence": { "url": "book-copy", "line": "10192 (גם 10527-10538, 10791-10806)", "excerpt": "took a 35 pip profit on one unit when the JPY reached the minor 50% retracement" },
+      "proposal": { "old": "שניים מהם מימשו רווח", "new": "כמה מהם מימשו רווח" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "כי לשיטתו אין להם ערך מעשי" },
+      "problem": "הספר מסויג יותר: העיסוק בסוגי התיקונים מועיל מעט למסחר, ולא חסר ערך לגמרי.",
+      "evidence": { "url": "book-copy", "line": "3681-3683", "excerpt": "it serves little purpose for practical trade strategies" },
+      "proposal": { "old": "אין להם ערך מעשי", "new": "התועלת המעשית שלהם מועטה" },
+      "confidence": 0.75
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "book": "high-probability-trading-strategies",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, טבעית להקראה ועקבית במונחים ובשמות. ממצא אחד מהותי: בפסקה 40 סדר המילים גורם למאזין לשמוע כמעט את ההפך. שאר הממצאים הם תיקונים נקודתיים.",
+  "glossary_candidates": [
+    { "en": "Robert C. Miner", "he": "רוברט מיינר", "variants": [] },
+    { "en": "Walter Bressert", "he": "וולטר ברסרט", "variants": [] },
+    { "en": "Bruce Babcock", "he": "ברוס בבקוק", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "מצליחים רק לעיתים נדירות ביותר ממחצית העסקאות" },
+      "problem": "משפט מטעה בהקראה: 'לעיתים נדירות ביותר' נשמע כצירוף אחד, כלומר שהסוחרים הטובים כמעט אף פעם לא מצליחים.",
+      "proposal": { "old": "מצליחים רק לעיתים נדירות ביותר ממחצית העסקאות", "new": "רק לעיתים נדירות מצליחים ביותר ממחצית העסקאות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "מכאן ההכרח שלו" },
+      "problem": "'ההכרח שלו' אינו צירוף תקין, ולא ברור בקריאה ראשונה.",
+      "proposal": { "old": "מכאן ההכרח שלו: ההפסדים צריכים להיות קטנים", "new": "מכאן המסקנה שלו: ההפסדים חייבים להיות קטנים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "לכלל השלישי הוא הכניס שינוי משלו" },
+      "problem": "מיד אחרי 'והשלישי אינו הקצר ביותר' (גל), 'לכלל השלישי' מבלבל: שני הכללים הקודמים לא נקראו כללים, והשלישי עוד לא נאמר.",
+      "proposal": { "old": "לכלל השלישי הוא הכניס שינוי משלו.", "new": "יש גם כלל שלישי, על הגל הרביעי, ובו הוא הכניס שינוי משלו." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "אומרת שתנאי המינימום הושלמו" },
+      "problem": "צירוף לא תקין: תנאים מתקיימים, לא מושלמים.",
+      "proposal": { "old": "שתנאי המינימום הושלמו", "new": "שתנאי המינימום התקיימו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "שנקראים פיפים, ונאמר כאן נקודות" },
+      "problem": "'ונאמר כאן נקודות' מגושם, ו'נאמר' עלול להישמע כעבר סביל.",
+      "proposal": { "old": "ונאמר כאן נקודות", "new": "וכאן נקרא להם נקודות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "הוא גם מבחין בין זה לבין קנייה של כל שיא חדש" },
+      "problem": "לא ברור למה מתייחס 'זה', אחרי משפט על שתי שיטות כניסה. הכוונה לשיטה השנייה.",
+      "proposal": { "old": "הוא גם מבחין בין זה לבין קנייה", "new": "הוא גם מבחין בין השיטה השנייה לבין קנייה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 60, "quote": "הסיכום תיאר את דבריו, אינו מבטיח תוצאה" },
+      "problem": "ערבוב זמנים באותו משפט: 'תיאר' ואחריו 'אינו מבטיח'.",
+      "proposal": { "old": "הסיכום תיאר את דבריו", "new": "הסיכום מתאר את דבריו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "כשנכתב הספר מיינר לימד מסחר" },
+      "problem": "חסר פסיק אחרי פסוקית הזמן, ובהקראה 'הספר מיינר' נשמע רצוף.",
+      "proposal": { "old": "כשנכתב הספר מיינר", "new": "כשנכתב הספר, מיינר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 3, "quote": "היתרון גדול לדעתו בהרבה" },
+      "problem": "'לדעתו' מפריד בין 'גדול' ל'בהרבה'.",
+      "proposal": { "old": "היתרון גדול לדעתו בהרבה", "new": "היתרון לדעתו גדול בהרבה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 28, "quote": "במדד של מניות הכרייה של זהב וכסף" },
+      "problem": "שני 'של' רצופים מכבידים.",
+      "proposal": { "old": "במדד של מניות הכרייה של זהב וכסף", "new": "במדד מניות הכרייה של זהב וכסף" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 51, "quote": "מי שהיה נשאר היה יותר ממכפיל את הרווח" },
+      "problem": "'היה יותר ממכפיל' מגושם.",
+      "proposal": { "old": "היה יותר ממכפיל את הרווח", "new": "היה מגדיל את הרווח ליותר מפי שניים" },
+      "confidence": 0.65
+    }
+  ]
+}

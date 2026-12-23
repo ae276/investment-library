@@ -1,0 +1,94 @@
+{
+  "book": "high-probability-trading-strategies",
+  "reviewer": "coverage",
+  "scores": { "coverage": 4, "structure": 4 },
+  "summary": "מבנה הספר נלקח מתוכן העניינים ומפרק 1 בעותק (שורות 196-600, 1032-1117): פתיחה, מומנטום בשני טווחי זמן, תבניות, מחיר, זמן, כניסה וגודל עסקה, ניהול ויציאה, עסקאות תלמידים, המסחר כעסק. הרעיונות המרכזיים ומיקומם: ארבעת הגורמים (פסקה 3); מומנטום מפגר ואינו מגמת מחיר (6-8); שני טווחי זמן וחריג הקצוות (9-12); כלל החפיפה ושלושה מול חמישה גלים (15-23); אזורי יעד משלוש מדידות (24-28); יעדי זמן (29-33); כניסה מותנית והגנה בנקודת הביטול (34-39); מגבלות הפסד וגודל עסקה (40-43); שתי יחידות ועקרונות יציאה (44-51); תוכנית כתובה, יומן, מינוף ומסחר יומי (54-59). כולם מכוסים ובפרופורציה סבירה. חסרים רק שני דגשי מסגרת מפרק 1: ההבחנה בין אינדיקטור מפגר למקדים, והתחולה על כל שוק וטווח זמן. הרצף הגיוני, ויש פתיחה וסיום. 4,283 מילים (ספירה מכנית), 60 פסקאות.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "ואם אין התאמה, הוא מוכן לחכות." },
+      "problem": "חסרה ההבחנה שבה הספר פותח (סעיף Leading and Lagging Indicators): מומנטום הוא אינדיקטור מפגר, ואילו יעדי מחיר וזמן הם לדבריו מקדימים, כי הם נקבעים מראש. הסיכום מסביר את האיחור של המומנטום, אבל לא אומר שזה מה שמחיר וזמן באים להשלים.",
+      "evidence": { "url": "book-copy", "excerpt": "We call these price and time strategies leading indicators because they identify in advance (lines 1025-1027)" },
+      "proposal": {
+        "old": "ואם אין התאמה, הוא מוכן לחכות.",
+        "new": "ואם אין התאמה, הוא מוכן לחכות. יש ביניהם גם הבדל של עיתוי. המומנטום מדווח על מה שכבר קרה. את יעדי המחיר והזמן אפשר לחשב לפני שהשוק מגיע אליהם, ולכן מיינר קורא להם כלים מקדימים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ההיגיון הוא שתיקון קטן בתוך תנועה גדולה כנראה מתקרב לסופו." },
+      "problem": "הטענה שהשיטה חלה על כל שוק פעיל ועל כל טווח זמן היא הכותרת של חלקו הראשון של הספר וחוזרת לאורכו. בסיכום היא לא נאמרת, והמאזין עלול להבין שמדובר בגרף שבועי ויומי בלבד.",
+      "evidence": { "url": "book-copy", "excerpt": "may be used for any actively traded market and any time frame (line 930)" },
+      "proposal": {
+        "old": "ההיגיון הוא שתיקון קטן בתוך תנועה גדולה כנראה מתקרב לסופו.",
+        "new": "ההיגיון הוא שתיקון קטן בתוך תנועה גדולה כנראה מתקרב לסופו. אין חובה בשבועי וביומי. לדבריו השיטה מתאימה לכל שוק פעיל ולכל טווח זמן, מגרפים חודשיים ועד גרפים בתוך יום המסחר."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "במוצר עם מינוף נמוך, או בלי מינוף בכלל" },
+      "problem": "המונח מינוף מופיע לראשונה בפסקה 39 ומוסבר רק בפסקה 57. להעביר את ההסבר לשימוש הראשון. להחיל יחד עם structure-02.",
+      "evidence": { "url": "book-copy", "excerpt": "take the trade with less or even no leverage with an exchange-traded fund (lines 7219-7220)" },
+      "proposal": {
+        "old": "למשל קרן סל שעוקבת אחרי המדד.",
+        "new": "למשל קרן סל שעוקבת אחרי המדד. מינוף פירושו מסחר בסכום גדול מההון שיש בחשבון."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 57, "quote": "המלכודת הגדולה היא המינוף, כלומר מסחר בסכום גדול מההון שיש בחשבון." },
+      "problem": "אחרי structure-01 ההגדרה כאן היא חזרה. להחיל רק אם structure-01 התקבל.",
+      "evidence": { "url": "book-copy", "excerpt": "Leverage has both very positive and very negative ramifications. (line 11567)" },
+      "proposal": {
+        "old": "המלכודת הגדולה היא המינוף, כלומר מסחר בסכום גדול מההון שיש בחשבון.",
+        "new": "המלכודת הגדולה היא המינוף."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "מציבים הוראת קנייה צעד אחד מעל השיא של הנר האחרון שנסגר." },
+      "problem": "\"צעד אחד\" הוא תרגום של tick ואינו מוסבר. מאזין לא יודע מה גודל הצעד, והמונח חוזר גם בהצבת ההגנה.",
+      "evidence": { "url": "book-copy", "excerpt": "one tick above the high or below the low of the last completed bar (lines 7019-7020)" },
+      "proposal": {
+        "old": "מציבים הוראת קנייה צעד אחד מעל השיא של הנר האחרון שנסגר.",
+        "new": "מציבים הוראת קנייה צעד אחד, כלומר תזוזת המחיר הקטנה ביותר, מעל השיא של הנר האחרון שנסגר."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הספר הפעם הוא אסטרטגיות מסחר בהסתברות גבוהה" },
+      "problem": "הסיכום ארוך מ-4,000 מילים ואין בו חלוקה לפרקים. הצעה בלבד.",
+      "evidence": { "url": "book-copy", "excerpt": "You will learn the four dimensions of market position (line 1034)" },
+      "proposal": {
+        "chapters": [
+          { "title": "הספר וארבעת הכיוונים", "paragraph": 1 },
+          { "title": "מומנטום בשני טווחי זמן", "paragraph": 6 },
+          { "title": "תבנית: תיקון או מגמה", "paragraph": 15 },
+          { "title": "יעדי מחיר", "paragraph": 24 },
+          { "title": "יעדי זמן", "paragraph": 29 },
+          { "title": "כניסה וגודל העסקה", "paragraph": 34 },
+          { "title": "ניהול ויציאה", "paragraph": 44 },
+          { "title": "תלמידים והמסחר כעסק", "paragraph": 52 }
+        ]
+      },
+      "confidence": 0.9
+    }
+  ]
+}
