@@ -1,6 +1,6 @@
 ---
 id: 541
-title: הדוח השנתי והסקירה הרבעונית של BIS
+title: "BIS Annual Economic Report and Quarterly Review"
 title_he: הדוח השנתי והסקירה הרבעונית של BIS
 author: Bank for International Settlements
 author_he: הבנק להסדרי סליקה בינלאומיים (BIS)
