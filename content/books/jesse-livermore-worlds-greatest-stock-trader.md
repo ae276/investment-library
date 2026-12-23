@@ -1,14 +1,15 @@
 ---
 id: 583
 title: "Jesse Livermore: World's Greatest Stock Trader"
-title_he: "ג'סי ליברמור: סוחר המניות הגדול בעולם"
+title_he: "ג'סי ליוורמור: סוחר המניות הגדול בעולם"
 author: Richard Smitten
 author_he: "ריצ'רד סמיטן"
 year: 2001
 category: biographies
 status: planned
-note: ביוגרפיה של ליברמור
-qa_status: needs-decision
+blurb: "ביוגרפיה של ג'סי ליוורמור, הספקולנט שהרוויח הון במפולות של 1907 ו-1929 ואיבד אותו. ריצ'רד סמיטן עוקב אחרי דרכו מבתי ההימורים על מחירי מניות בבוסטון ועד פשיטת הרגל האחרונה, לצד חייו המשפחתיים. בדרך הוא מציג את כללי המסחר שלו: תזמון, ניהול כסף ושליטה ברגשות."
+note: "ביוגרפיה של ליוורמור"
+qa_status: approved-after-fixes
 qa_date: 2026-12-23
 ---
 

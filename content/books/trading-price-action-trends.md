@@ -4,11 +4,13 @@ title: Trading Price Action Trends
 title_he: "מסחר בתנועת מחיר: מגמות"
 author: Al Brooks
 author_he: אל ברוקס
-year: 2011
+subtitle: "הכרך הראשון מתוך שלושה"
+year: 2012
 category: trading-hedge-funds
 status: planned
+blurb: "אל ברוקס קורא גרף נקי נר אחר נר, ומחפש בו את עקבות המוסדות שמזיזים לדעתו את השוק. הכרך הראשון מתוך שלושה מסביר איך הוא מבחין בין מגמה לדשדוש, למה מגמות חזקות נראות לעיתים קרובות חלשות, ואיך תעלות, מלכודות והיפוכים כושלים בונים יום מסחר. לאורך הספר הוא מזכיר שהיתרון קטן ושגם תבניות אמינות נכשלות."
 note: ניתוח גרפים נר אחר נר
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-23
 ---
 

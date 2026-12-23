@@ -4,11 +4,12 @@ title: Visual Guide to Chart Patterns
 title_he: המדריך החזותי לתבניות גרפים
 author: Thomas N. Bulkowski
 author_he: תומס בולקובסקי
-year: 2012
+year: 2013
 category: trading-hedge-funds
 status: planned
+blurb: "תומס בולקובסקי מלמד לזהות תבניות נפוצות בגרפים של מניות, כמו משולשים, תחתיות כפולות וראש וכתפיים, ומסביר למה הן נוצרות. הוא בודק מה קרה אחרי אלפי תבניות: כמה הצליחו, כמה נכשלו ומה אפשר ללמוד מכישלון. לצד המספרים הוא מזכיר שרבים מהם מניחים עסקאות מושלמות בשוק עולה."
 note: זיהוי תבניות מחיר, בליווי תרגול
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-23
 ---
 

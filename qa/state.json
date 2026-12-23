@@ -2121,35 +2121,35 @@
       "weighted": 4.7
     },
     "encyclopedia-of-chart-patterns": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-23",
       "run": "batch-10",
       "scores": {
         "accuracy": 5,
         "fidelity": 5,
-        "coverage": 4,
+        "coverage": 5,
         "structure": 4,
-        "language": 4,
+        "language": 5,
         "audio": 5
       },
-      "weighted": 4.6
+      "weighted": 4.9
     },
     "jesse-livermore-worlds-greatest-stock-trader": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-23",
       "run": "batch-10",
       "scores": {
         "accuracy": 5,
         "fidelity": 5,
-        "coverage": 4,
-        "structure": 4,
-        "language": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
         "audio": 5
       },
-      "weighted": 4.6
+      "weighted": 5
     },
     "the-candlestick-course": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-23",
       "run": "batch-10",
       "scores": {
@@ -2163,102 +2163,102 @@
       "weighted": 5
     },
     "the-commitments-of-traders-bible": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-23",
       "run": "batch-10",
       "scores": {
         "accuracy": 5,
         "fidelity": 5,
-        "coverage": 5,
-        "structure": 5,
-        "language": 4,
-        "audio": 4
-      },
-      "weighted": 4.8
-    },
-    "the-complete-trading-course": {
-      "state": "needs-decision",
-      "date": "2026-12-23",
-      "run": "batch-10",
-      "scores": {
-        "accuracy": 5,
-        "fidelity": 5,
-        "coverage": 5,
-        "structure": 5,
-        "language": 4,
-        "audio": 5
-      },
-      "weighted": 4.9
-    },
-    "the-new-new-thing": {
-      "state": "needs-decision",
-      "date": "2026-12-23",
-      "run": "batch-10",
-      "scores": {
-        "accuracy": 5,
-        "fidelity": 4,
-        "coverage": 4,
-        "structure": 5,
-        "language": 4,
-        "audio": 4
-      },
-      "weighted": 4.4
-    },
-    "the-trend-following-bible": {
-      "state": "needs-decision",
-      "date": "2026-12-23",
-      "run": "batch-10",
-      "scores": {
-        "accuracy": 4,
-        "fidelity": 5,
-        "coverage": 5,
-        "structure": 4,
-        "language": 4,
-        "audio": 4
-      },
-      "weighted": 4.4
-    },
-    "trading-price-action-trends": {
-      "state": "needs-decision",
-      "date": "2026-12-23",
-      "run": "batch-10",
-      "scores": {
-        "accuracy": 5,
-        "fidelity": 5,
-        "coverage": 4,
-        "structure": 4,
-        "language": 4,
-        "audio": 5
-      },
-      "weighted": 4.6
-    },
-    "understanding-price-action": {
-      "state": "needs-decision",
-      "date": "2026-12-23",
-      "run": "batch-10",
-      "scores": {
-        "accuracy": 5,
-        "fidelity": 4,
         "coverage": 5,
         "structure": 5,
         "language": 5,
         "audio": 5
       },
-      "weighted": 4.8
+      "weighted": 5
     },
-    "visual-guide-to-chart-patterns": {
-      "state": "needs-decision",
+    "the-complete-trading-course": {
+      "state": "approved-after-fixes",
       "date": "2026-12-23",
       "run": "batch-10",
       "scores": {
-        "accuracy": 4,
+        "accuracy": 5,
         "fidelity": 5,
         "coverage": 5,
         "structure": 5,
-        "language": 4,
+        "language": 5,
         "audio": 5
       },
-      "weighted": 4.6
+      "weighted": 5
+    },
+    "the-new-new-thing": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-10",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "the-trend-following-bible": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-10",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "trading-price-action-trends": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-10",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.9
+    },
+    "understanding-price-action": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-10",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "visual-guide-to-chart-patterns": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-23",
+      "run": "batch-10",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
     }
   }
 }

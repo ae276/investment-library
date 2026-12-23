@@ -1,0 +1,25 @@
+{
+  "book": "trading-price-action-trends",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "בבדיקה הראשונה של סבב התשובות התוצאה הייתה fail בגלל ערכים ב-qa/glossary.yml: signal bar; retracement; Al Brooks; Wiley. כולם תוקנו ונבדקו שוב מול הגוף.",
+    "protective stop רשום \"פקודת ההגנה, ההגנה\": שתי הצורות מופיעות בגוף, המחרוזת השלמה לא."
+  ],
+  "summary": "הגוף זהה תו בתו למצב שב-HEAD, lint נקי, ואין ב-blurb ציווי או ייעוץ. ה-blurb, השנה 2012 וה-subtitle זהים לתשובות q1 עד q3, ותואמים לגוף ולעותק: זכויות יוצרים 2012, חלוקה לשלושה ספרים (1488-1490), ומגמות חזקות שנראות חלשות (19950-19953). ערכי המילון שחסרו או לא תאמו תוקנו, והם תואמים לגוף ול-scope שאסף אישר. מבנה 4 בגלל structure-04 שנדחה."
+}

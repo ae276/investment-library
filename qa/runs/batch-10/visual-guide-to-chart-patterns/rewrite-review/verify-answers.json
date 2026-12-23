@@ -1,0 +1,25 @@
+{
+  "book": "visual-guide-to-chart-patterns",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "בבדיקה הראשונה של סבב התשובות התוצאה הייתה fail בגלל ערכים ב-qa/glossary.yml: double top; Teradyne; Adam and Eve bottoms; upward breakout; breakdown (downward breakout); double bottom. כולם תוקנו ונבדקו שוב מול הגוף.",
+    "area, breakaway, continuation, exhaustion gap רשום כערך אחד משולב. כל ארבעת השמות מופיעים בגוף, אבל המחרוזת השלמה לא, ולכן אי אפשר לאתר אותה מכנית. עדיף לפצל."
+  ],
+  "summary": "הגוף זהה תו בתו למצב שב-HEAD, lint נקי, ואין ב-blurb ציווי או ייעוץ. השנה 2013 תואמת ל-q2, לגוף ולדף זכויות היוצרים (שורה 40). ה-blurb זהה לנוסח שאושר ב-q1 ותואם לגוף ולעותק (16151: מאות או אלפי עסקאות מושלמות). ערכי המילון שחסרו או לא תאמו תוקנו, והם תואמים לגוף ול-scope שאסף אישר."
+}
