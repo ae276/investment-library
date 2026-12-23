@@ -1,0 +1,188 @@
+{
+  "book": "how-to-make-a-living-trading-foreign-exchange",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: אפשר להתפרנס ממסחר במטבעות בעזרת כללי מגמה ופריצה פשוטים, בתנאי שהסוחר שולט בפסיכולוגיה שלו ובסיכון ומבצע את הכללים בלי סטייה. הסיכום מציג אותה נכון. הבטחת ההכנסה שבכותרת המשנה מיוחסת לספר בלבד, הסיכום אינו מאמץ אותה, ודברי הספר על הפסדים נשמרו. שני ממצאי major: ציטוט הסיום קטוע ונשמע ספקני יותר מהמקור, וסדר משפטים בפסקה 10 הופך כלל יציאה. אין ממצאי סיכון: אין המלצה למאזין, 8 ציטוטים קצרים, ואין טענה פוגענית על אדם מזוהה. תפקידי המחבר בפסקה 2 מעוגנים בזמן; נשארו כמה משפטים על הרגלי המסחר שלו בלשון הווה.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 53, "quote": "ואינו מוציא את עצמו מהכלל" },
+      "problem": "הניסוח, יחד עם הציטוט הקטוע, משתמע כאילו סמית' כולל את עצמו בין המורים שאין לסמוך עליהם. בספר זה אתגר בטוח בעצמו: לבדוק כדי להיווכח שהרעיונות עובדים. המשך המשפט הושמט, ולכן הטון התהפך.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6934-6935: \"to prove to yourself that they work! I challenge you!\"" },
+      "proposal": {
+        "old": "בסוף הספר סמית' מזהיר גם מפני מי שמלמדים מסחר, ואינו מוציא את עצמו מהכלל. רוב הגורואים, לדעתו, מפסידים, ופרסום של ספר אינו הוכחה לידע. לקורא הוא אומר, בלשונו: אל תאמין גם לי. לך ובדוק על נתוני עבר את כל הרעיונות שבספר.",
+        "new": "בסוף הספר סמית' מזהיר גם מפני מי שמלמדים מסחר. רוב הגורואים, לדעתו, מפסידים, ופרסום של ספר אינו הוכחה לידע. לקורא הוא אומר, בלשונו: אל תאמין גם לי. לך ובדוק על נתוני עבר את כל הרעיונות שבספר. הוא עצמו משוכנע שהבדיקה תראה שהם עובדים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 10, "quote": "בשוק עולה הכול הפוך. אם נוצר בינתיים שפל גבוה מקודמו" },
+      "problem": "כלל היציאה שייך לעסקת מכירה, אבל הוא בא מיד אחרי המעבר לשוק עולה. המאזין יבין ששפל גבוה יותר מוציא מעסקת קנייה, וזה ההפך מהספר: בשוק עולה שפל גבוה יותר הוא המשך המגמה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1621-1624: \"the market is still making lower highs but we are now making higher lows\"" },
+      "proposal": {
+        "old": "בשוק עולה הכול הפוך. אם נוצר בינתיים שפל גבוה מקודמו, השוק חזר להיות ניטרלי, והוא יוצא.",
+        "new": "אם נוצר בזמן עסקת המכירה שפל גבוה מקודמו, השוק חזר להיות ניטרלי, והוא יוצא. בשוק עולה הכול הפוך."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "כלומר הימור על היחלשות שלו" },
+      "problem": "לפי הספר המכירה בפרנק נעשתה כדי לגדר את הסיכון של ספר הנגזרים. המילה הימור מציגה אותה כעסקה ספקולטיבית.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1266-1268: \"I was using forex futures to hedge my position. In particular, I was short the Swiss franc\"" },
+      "proposal": {
+        "old": "הוא החזיק עסקת מכירה גדולה בפרנק השווייצרי, כלומר הימור על היחלשות שלו.",
+        "new": "הוא החזיק עסקת מכירה גדולה בפרנק השווייצרי, כדי להגן על הדסק מפני סיכון אחר. עסקה כזאת מרוויחה כשהפרנק נחלש, ומפסידה כשהוא מתחזק."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "הוא משתמש בקלי רק כדי להשוות" },
+      "problem": "המילה רק אינה נכונה. סמית' כותב שהוא עצמו משתמש בקלי גם על חלק קטן מהתיק. בסיכום השימוש הזה מוצג כדרך אחרת וכללית.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4883-4884: \"The final way that I use Kelly is to take a small percentage of my portfolio, say 10 percent\"" },
+      "proposal": {
+        "old": "אחרי שלושים עסקאות מתועדות הוא משתמש בקלי רק כדי להשוות. שיטה שהנוסחה מדרגת גבוה מקבלת כפול, ושיטה שמדורגת נמוך מקבלת מחצית. דרך אחרת היא להקצות לנוסחה כעשרה אחוזים מהתיק, וגם אז להשתמש בגרסה מוחלשת שלה.",
+        "new": "אחרי שלושים עסקאות מתועדות הוא משתמש בקלי כדי להשוות. שיטה שהנוסחה מדרגת גבוה מקבלת כפול, ושיטה שמדורגת נמוך מקבלת מחצית. בנוסף הוא מקצה לנוסחה חלק קטן מהתיק, למשל עשרה אחוזים, וגם שם הוא משתמש בגרסה מוחלשת שלה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "והוא רואה בזה סימן שהשיטה עמידה" },
+      "problem": "הושמט סייג של המחבר על אותה טענה: אורך הכניסה המיטבי נע אצלו בין כשלושים לכשבעים ימים, והשתנה משנה לשנה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2176-2177: \"I've seen the optimal entry parameter change from year to year by half or double\"" },
+      "proposal": {
+        "old": "והוא רואה בזה סימן שהשיטה עמידה.",
+        "new": "והוא רואה בזה סימן שהשיטה עמידה. עם זאת הוא מודה שהמספר המוצלח ביותר השתנה משנה לשנה, לפעמים עד פי שניים."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "כשנדרש ששני הקווים ינועו יחד, רוב התקופות הרוויחו." },
+      "problem": "הובאה התוצאה החודשית החיובית, והושמטה התוצאה השבועית השלילית של אותה בדיקה, שבגללה סמית' מציע לוותר על השיטה בנתונים שבועיים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3465-3467: \"only signals around 50 weeks were profitable\"" },
+      "proposal": {
+        "old": "כשנדרש ששני הקווים ינועו יחד, רוב התקופות הרוויחו.",
+        "new": "כשנדרש ששני הקווים ינועו יחד, רוב התקופות הרוויחו. בנתונים שבועיים הרוויחו רק תקופות של כחמישים שבועות, ושם סמית' מציע לוותר על השיטה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "מחקר מדעי שמוכיח אותה הוא לא ראה." },
+      "problem": "הסיכום מונה את המקורות להערכת תשעים האחוזים, אבל משמיט מחקר ממשלתי משנות השישים על סוחרים בחוזים עתידיים, שסמית' מביא באותו מקום ושמצא שיעור זהה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 554-555: \"a study by the federal government back in the 1960s of futures traders\"" },
+      "proposal": {
+        "old": "והיא תאמה את מה שראה בעבודתו.",
+        "new": "והיא תאמה את מה שראה בעבודתו. הוא מזכיר גם מחקר ממשלתי משנות השישים, שמצא שיעור דומה אצל סוחרים בשוק אחר."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "אם יסגור כל רווח ברגע שישתווה להפסד, השיטה תפסיד כסף." },
+      "problem": "הושמט סייג: סמית' מודה שלקיחת רווח מהירה תעלה כנראה את שיעור ההצלחות, ואולי די בכך כדי שהשיטה תרוויח.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 5162-5163: \"taking quick profits will likely boost the number of winning trades\"" },
+      "proposal": {
+        "old": "אם יסגור כל רווח ברגע שישתווה להפסד, השיטה תפסיד כסף.",
+        "new": "אם יסגור כל רווח ברגע שישתווה להפסד, השיטה תפסיד כסף, אלא אם שיעור ההצלחות יעלה מספיק."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "השיטות עצמן נראות אצלו כמו סדרה ארוכה של הפסדים קטנים" },
+      "problem": "ההכללה נכונה לשיטות המגמה בלבד. על עסקאות היום הפנימי והלימונדה סמית' כותב שרובן מרוויחות, וכך גם מופיע בפסקה 29.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 4165: \"Inside days tend to be profitable in about 55 percent of trades\"" },
+      "proposal": {
+        "old": "השיטות עצמן נראות אצלו",
+        "new": "שיטות המגמה עצמן נראות אצלו"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "מי שרוצה יכול לנצל את זה כדי לסכן פחות" },
+      "problem": "אפשרות להגדיל עסקה נאמרת בקול הסיכום, בלי ייחוס למחבר. זו הצעה של סמית'. זה אינו ממצא סיכון, כי אין כאן נכס מסוים או פנייה ישירה למאזין.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2492-2493: \"you now have the flexibility of either cutting risk\"" },
+      "proposal": {
+        "old": "מי שרוצה יכול לנצל את זה כדי לסכן פחות, ומי שרוצה יכול להגדיל את העסקה.",
+        "new": "לפי סמית', אפשר לנצל את זה כדי לסכן פחות, או כדי להגדיל את העסקה."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "למסחר עצמו הוא מקדיש לדבריו רבע שעה ביום." },
+      "problem": "המחבר נפטר (later-editions.json). המשפט מתאר את שגרת יומו בלשון הווה, כאילו הוא סוחר גם היום.",
+      "evidence": { "url": "https://stockbutler.freshdesk.com/support/solutions/articles/24000090412-courtney-s-legacy-video-library-customer-hub-", "excerpt": "\"the passing of our mentor Courtney D. Smith\" (כפי שצוטט ב-later-editions.json; לא נבדק שוב כאן). ההרגל עצמו: book-copy, שורות 7040-7041" },
+      "proposal": {
+        "old": "למסחר עצמו הוא מקדיש לדבריו רבע שעה ביום.",
+        "new": "למסחר עצמו הקדיש אז, לדבריו, רבע שעה ביום."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "הוא ממשיך להשתמש בהן, כי לדבריו הן מרוויחות לו כסף." },
+      "problem": "אותה בעיה: רווחי המסחר של מחבר שנפטר מתוארים כנמשכים היום.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3612-3614: \"I continue to use stochastic divergences\" (נכון לזמן הכתיבה, 2010)" },
+      "proposal": {
+        "old": "הוא ממשיך להשתמש בהן, כי לדבריו הן מרוויחות לו כסף.",
+        "new": "כשנכתב הספר הוא המשיך להשתמש בהן, כי לדבריו הן הרוויחו לו כסף."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "סמית' מרוויח בפחות ממחצית מהעסקאות, ואומר לעצמו" },
+      "problem": "אותה בעיה: תוצאות המסחר של המחבר בלשון הווה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 6223: \"I turn a profit on less than 50 percent of my trades\" (נכון לזמן הכתיבה, 2010)" },
+      "proposal": {
+        "old": "סמית' מרוויח בפחות ממחצית מהעסקאות, ואומר לעצמו, בלשונו:",
+        "new": "סמית' הרוויח, לדבריו, בפחות ממחצית מהעסקאות, ואמר לעצמו, בלשונו:"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 0, "quote": "" },
+      "problem": "מידע חדש על שאלה q1 ב-decisions.json (לא שאלה חדשה): ה-blurb המוצע תואם לספר ולסיכום ואינו מבטיח הכנסה, אבל הוא מציג את המחבר כסוחר פעיל בלשון הווה.",
+      "evidence": { "url": "https://stockbutler.freshdesk.com/support/solutions/articles/24000090412-courtney-s-legacy-video-library-customer-hub-", "excerpt": "\"the passing of our mentor Courtney D. Smith\" (כפי שצוטט ב-later-editions.json; לא נבדק שוב כאן)" },
+      "proposal": "אם אסף מאשר את הנוסח שב-q1, לכתוב בו: מתאר איך סחר במטבעות (במקום: איך הוא סוחר), וכן: וכותב שרוב העסקאות שלו הפסידו (במקום: מפסידות).",
+      "confidence": 0.75
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "book": "how-to-make-a-living-trading-foreign-exchange",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו מול העותק כ-340 טענות (ספירה משוערת) בכל 53 הפסקאות; לא נותרו טענות שלא נבדקו. כל השנים, הסכומים, האחוזים, השמות והציטוטים נמצאו תואמים לספר. 4 משפטים אינם מדויקים או נשמעים הפוך מהספר: אחד major (סדר משפטים בפסקה 10 שהופך את כלל היציאה) ו-3 minor. 3 ממצאי minor נוספים הם ניסוחי הווה על הרגלי המחבר, שנפטר. אין טענות שלא ניתנות לאימות. לא נדרש חיפוש ברשת.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 10, "quote": "בשוק עולה הכול הפוך. אם נוצר בינתיים שפל גבוה מקודמו, השוק חזר להיות ניטרלי, והוא יוצא." },
+      "problem": "המשפט על שפל גבוה מקודמו מתאר יציאה מעסקת מכירה בשוק יורד. הוא בא מיד אחרי 'בשוק עולה הכול הפוך', ולכן נשמע ככלל לשוק עולה. שם שפל גבוה הוא חלק מהגדרת המגמה, ולא סיבה לצאת. די להחליף את סדר המשפטים.",
+      "evidence": { "url": "book-copy", "location": "שורות 1622-1624, עמ' 23", "excerpt": "the market is still making lower highs but we are now making higher lows. That is one of the definitions of a neutral market" },
+      "proposal": {
+        "old": "בשוק עולה הכול הפוך. אם נוצר בינתיים שפל גבוה מקודמו, השוק חזר להיות ניטרלי, והוא יוצא.",
+        "new": "אם נוצר בינתיים שפל גבוה מקודמו, השוק חזר להיות ניטרלי, והוא סוגר את המכירה. בשוק עולה הכול הפוך."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "הוא החזיק עסקת מכירה גדולה בפרנק השווייצרי, כלומר הימור על היחלשות שלו." },
+      "problem": "לפי הספר המכירה בחוזים על הפרנק נועדה לגדר את הסיכון של ספר הנגזרים, ולא הוצגה כהימור על היחלשות המטבע. כיוון ההפסד (הפרנק עלה) נכון.",
+      "evidence": { "url": "book-copy", "location": "שורות 1266-1268, עמ' 10", "excerpt": "I was using forex futures to hedge my position. In particular, I was short the Swiss franc in large quantity" },
+      "proposal": {
+        "old": "הוא החזיק עסקת מכירה גדולה בפרנק השווייצרי, כלומר הימור על היחלשות שלו.",
+        "new": "הוא החזיק עסקת מכירה גדולה בפרנק השווייצרי, שנועדה לגדר את הסיכון של הדסק. עסקה כזאת מפסידה כשהפרנק מתחזק."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "שאין תחושה טובה מלקנות בדיוק בתחתית" },
+      "problem": "אפשר לשמוע את המשפט כאילו קנייה בתחתית אינה נותנת תחושה טובה. בספר נאמר ההפך: אין תחושה נהדרת ממנה.",
+      "evidence": { "url": "book-copy", "location": "שורות 5650-5652, עמ' 134", "excerpt": "There is no greater feeling in the world than to have analyzed the wave structure of a move and to buy right at the absolute bottom" },
+      "proposal": {
+        "old": "שאין תחושה טובה מלקנות בדיוק בתחתית",
+        "new": "שאין תחושה טובה יותר מאשר לקנות בדיוק בתחתית"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "השיטות עצמן נראות אצלו כמו סדרה ארוכה של הפסדים קטנים שמחכה למהלך גדול." },
+      "problem": "ההכללה נכונה לשיטות המגמה בלבד. בתבניות הקצרות רוב העסקאות מרוויחות לפי הספר, וגם פסקאות 29 ו-32 בסיכום אומרות זאת.",
+      "evidence": { "url": "book-copy", "location": "שורות 4165-4166, עמ' 95; ראו גם שורה 4352, עמ' 100", "excerpt": "Inside days tend to be profitable in about 55 percent of trades" },
+      "proposal": {
+        "old": "השיטות עצמן נראות אצלו כמו סדרה ארוכה",
+        "new": "שיטות המגמה נראות אצלו כמו סדרה ארוכה"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "הוא ממשיך להשתמש בהן, כי לדבריו הן מרוויחות לו כסף." },
+      "problem": "המשפט מציג את המחבר כמי שסוחר היום. הוא נפטר (ראו later-editions.json), ולכן נדרש עוגן זמן.",
+      "evidence": { "url": "https://stockbutler.freshdesk.com/support/solutions/articles/24000090412-courtney-s-legacy-video-library-customer-hub-", "location": "הציטוט לקוח מ-later-editions.json, והדף לא נפתח שוב. תוכן הטענה: book-copy, שורות 3612-3614, עמ' 79", "excerpt": "the passing of our mentor Courtney D. Smith" },
+      "proposal": {
+        "old": "הוא ממשיך להשתמש בהן, כי לדבריו הן מרוויחות לו כסף.",
+        "new": "כשנכתב הספר הוא המשיך להשתמש בהן, כי לדבריו הן הרוויחו לו כסף."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "בהרצאות שלו סמית' שואל את הקהל למה הם מפסידים, והרשימה תמיד מוכנה:" },
+      "problem": "המשפט מתאר הרצאות כאילו הן נמשכות היום. המחבר נפטר, ולכן נדרש זמן עבר.",
+      "evidence": { "url": "https://stockbutler.freshdesk.com/support/solutions/articles/24000090412-courtney-s-legacy-video-library-customer-hub-", "location": "הציטוט לקוח מ-later-editions.json, והדף לא נפתח שוב. תוכן הטענה: book-copy, שורות 5766-5768, עמ' 137", "excerpt": "the passing of our mentor Courtney D. Smith" },
+      "proposal": {
+        "old": "בהרצאות שלו סמית' שואל את הקהל למה הם מפסידים, והרשימה תמיד מוכנה:",
+        "new": "בהרצאות שלו שאל סמית' את הקהל למה הם מפסידים, והרשימה תמיד הייתה מוכנה:"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "למסחר עצמו הוא מקדיש לדבריו רבע שעה ביום." },
+      "problem": "המשפט מציג הרגל יומי של המחבר כאילו הוא נמשך היום. המחבר נפטר, ולכן נדרש עוגן זמן.",
+      "evidence": { "url": "https://stockbutler.freshdesk.com/support/solutions/articles/24000090412-courtney-s-legacy-video-library-customer-hub-", "location": "הציטוט לקוח מ-later-editions.json, והדף לא נפתח שוב. תוכן הטענה: book-copy, שורות 7040-7041, עמ' 168", "excerpt": "the passing of our mentor Courtney D. Smith" },
+      "proposal": {
+        "old": "למסחר עצמו הוא מקדיש לדבריו רבע שעה ביום.",
+        "new": "למסחר עצמו הקדיש אז, לדבריו, רבע שעה ביום."
+      },
+      "confidence": 0.7
+    }
+  ]
+}

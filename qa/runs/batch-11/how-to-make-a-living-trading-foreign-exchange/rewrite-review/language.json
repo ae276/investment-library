@@ -1,0 +1,189 @@
+{
+  "book": "how-to-make-a-living-trading-foreign-exchange",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "עברית בהירה, במשפטים קצרים ובמשלב אחיד, והשמות עקביים. שני משפטים מטעים בהאזנה (היציאה בפסקה 10 והתנאי של כלל הדחייה בפסקה 17), ועוד כמה ניסוחים מגושמים או דו-משמעיים. מועמדי המילון כבר נמצאים ב-rewrite-map.json (שאלה q2).",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 10, "quote": "בשוק עולה הכול הפוך. אם נוצר בינתיים שפל גבוה מקודמו" },
+      "problem": "המשפט על היציאה שייך לעסקת המכירה, אבל הוא בא אחרי \"בשוק עולה הכול הפוך\". המאזין יבין ששפל גבוה מוציא מעסקת קנייה, וזה ההפך.",
+      "evidence": { "url": "book-copy", "line": "1617-1625", "excerpt": "we are now making higher lows. That is one of the definitions of a neutral market" },
+      "proposal": { "old": "בשוק עולה הכול הפוך. אם נוצר בינתיים שפל גבוה מקודמו, השוק חזר להיות ניטרלי, והוא יוצא.", "new": "אם נוצר בינתיים שפל גבוה מקודמו, השוק חזר להיות ניטרלי, והוא יוצא. בשוק עולה הכול הפוך." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 17, "quote": "היה שטוח, או התרחק מכיוון הפריצה, במשך חמישה ימים" },
+      "problem": "\"התרחק מכיוון הפריצה\" נשמע ונקרא כ\"מכיוון ש...\" ואינו מובן. הכוונה: הגבול היה שטוח או נע נגד כיוון הפריצה.",
+      "evidence": { "url": "book-copy", "line": "2367-2368", "excerpt": "the 55-day high has been flat or declining for at least five days prior to the breakout" },
+      "proposal": { "old": "היה שטוח, או התרחק מכיוון הפריצה, במשך חמישה ימים", "new": "היה במשך חמישה ימים שטוח, או נע בכיוון ההפוך לפריצה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "המחיר לא אמור לחזור לכל אורך היום הזה" },
+      "problem": "\"לחזור לכל אורך היום\" נשמע כמו \"לחזור במשך כל היום\". הכוונה: לא לחזור ולעבור את כל הטווח של יום הפריצה.",
+      "evidence": { "url": "book-copy", "line": "2524-2526", "excerpt": "trade back up through the neckline and even go further and break the high of the last day" },
+      "proposal": { "old": "המחיר לא אמור לחזור לכל אורך היום הזה", "new": "המחיר לא אמור לחזור ולעבור את כל הטווח של היום הזה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "בגרף הלירה המשולבת עם כל הכלים" },
+      "problem": "\"הלירה המשולבת\" אינו מובן. משולבים הכלים בגרף, לא הלירה.",
+      "proposal": { "old": "בגרף הלירה המשולבת עם כל הכלים", "new": "בגרף של הלירה שבו משולבים כל הכלים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "חצייה פשוטה הפסידה בכל אורך תקופה שנבדק" },
+      "problem": "\"אורך תקופה\" ליד טווח שנים נשמע כמו תקופות היסטוריות. הכוונה לאורך התקופה שלפיה מחושב המתנד.",
+      "evidence": { "url": "book-copy", "line": "3440, 3450-3452", "excerpt": "every time period was a loser except at 21 months" },
+      "proposal": { "old": "חצייה פשוטה הפסידה בכל אורך תקופה שנבדק, פרט לעשרים ואחד חודשים. כשנדרש ששני הקווים ינועו יחד, רוב התקופות הרוויחו.", "new": "חצייה פשוטה הפסידה בכל אורך שנבדק לחישוב המתנד, פרט לעשרים ואחד חודשים. כשנדרש ששני הקווים ינועו יחד, רוב האורכים הרוויחו." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "שאין תחושה טובה מלקנות בדיוק בתחתית" },
+      "problem": "בהאזנה \"אין תחושה טובה מלקנות\" עלול להישמע כ\"לא נעים לקנות\", ההפך מהכוונה.",
+      "evidence": { "url": "book-copy", "line": "5650-5651", "excerpt": "There is no greater feeling in the world" },
+      "proposal": { "old": "שאין תחושה טובה מלקנות", "new": "שאין תחושה טובה יותר מאשר לקנות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "הפרק הראשון מכיר לקורא את השוק" },
+      "problem": "\"מכיר לקורא\" שגוי: מַכִּיר פירושו מזהה או יודע, לא מציג.",
+      "proposal": { "old": "הפרק הראשון מכיר לקורא את השוק", "new": "הפרק הראשון מציג לקורא את השוק" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "ומכאן נקרא לה נקודה" },
+      "problem": "\"ומכאן\" נשמע כהסבר למקור השם (\"ולכן\"). הכוונה: מעתה ואילך.",
+      "proposal": { "old": "ומכאן נקרא לה נקודה", "new": "ובהמשך נקרא לה נקודה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "ולאורך הדרך הוא מפנה את הקורא" },
+      "problem": "\"לאורך הדרך\" אחרי תיאור הקריירה נשמע כמהלך חייו. הכוונה: לאורך הספר.",
+      "proposal": { "old": "ולאורך הדרך הוא מפנה את הקורא", "new": "ולאורך הספר הוא מפנה את הקורא" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "החזקת עסקאות מיום ליום" },
+      "problem": "\"מיום ליום\" פירושו בהדרגה. הכוונה להחזקת עסקה פתוחה אל היום הבא.",
+      "evidence": { "url": "book-copy", "line": "587-590", "excerpt": "Brokers take an additional profit from the roll every day" },
+      "proposal": { "old": "החזקת עסקאות מיום ליום", "new": "החזקת עסקאות אל היום הבא" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "מכר הבנק של סמית' לירות גם לחשבון שלו עצמו" },
+      "problem": "\"לחשבון שלו עצמו\" דו-משמעי (הבנק או סמית'), ואפשר להבין שהלירות נמכרו אל החשבון.",
+      "evidence": { "url": "book-copy", "line": "913", "excerpt": "we sold $20 million for our own account" },
+      "proposal": { "old": "מכר הבנק של סמית' לירות גם לחשבון שלו עצמו", "new": "מכר הבנק של סמית' לירות גם עבור עצמו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "בפירוט הוא מתון יותר מהשם" },
+      "problem": "משפט דחוס שאינו מובן בשמיעה ראשונה.",
+      "proposal": { "old": "בפירוט הוא מתון יותר מהשם.", "new": "כשהוא מפרט, הוא זהיר יותר ממה שהשם מרמז." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "כמחצית מהיציאות הרחוקות נחסכות כך" },
+      "problem": "\"יציאות רחוקות\" נשמע כמו יציאות נדירות. הכוונה ליציאות בעצירה הרגילה והרחוקה.",
+      "evidence": { "url": "book-copy", "line": "2421-2422", "excerpt": "roughly half of the normal stop-outs are eliminated" },
+      "proposal": { "old": "כמחצית מהיציאות הרחוקות נחסכות כך", "new": "כמחצית מהיציאות בעצירה הרחוקה הרגילה נחסכות כך" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "סגירה אחת בחזרה בפנים מספיקה כדי לצאת" },
+      "problem": "\"בחזרה בפנים\" מגושם ואינו אומר בתוך מה.",
+      "proposal": { "old": "סגירה אחת בחזרה בפנים מספיקה כדי לצאת.", "new": "די בסגירה אחת שחוזרת אל תוך התעלה כדי לצאת." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "בספר מופיעה טבלה של פריבורג, ולא של הגרסה של סמית'" },
+      "problem": "שרשרת \"של... של... של\" שקשה להבין: טבלה של מי, ושל איזו גרסה.",
+      "proposal": { "old": "בספר מופיעה טבלה של פריבורג, ולא של הגרסה של סמית'.", "new": "הטבלה שבספר היא של פריבורג, והיא לא בודקת את הגרסה של סמית'." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "וסוחר שמבצע ברשלנות דומה לו" },
+      "problem": "\"מבצע\" בלי מושא: לא ברור מה הסוחר מבצע.",
+      "proposal": { "old": "וסוחר שמבצע ברשלנות דומה לו", "new": "וסוחר שמבצע את עסקאותיו ברשלנות דומה לו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "איבד בעזרתה תשעים ושבעה אחוזים מהתיק" },
+      "problem": "\"בעזרתה\" משמש לתוצאה רצויה. להפסד הוא צורם.",
+      "evidence": { "url": "book-copy", "line": "4889-4890", "excerpt": "lost 97 percent of his portfolio in just six weeks using Kelly" },
+      "proposal": { "old": "איבד בעזרתה תשעים ושבעה אחוזים", "new": "סחר לפיה ואיבד תשעים ושבעה אחוזים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 8, "quote": "אז בדק אותן וגילה" },
+      "problem": "\"אז\" אינו אומר מתי, וגם \"מתחיל בהארה\" נשמע בהקראה כמו \"בהערה\". אפשר \"מתחיל בתובנה\" ו\"יום אחד בדק אותן\", אם זה תואם את הספר.",
+      "proposal": { "old": "הפרק השני מתחיל בהארה.", "new": "הפרק השני מתחיל בתובנה." },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 44, "quote": "ששילש ברבעון אחד מיליון וחצי דולר" },
+      "problem": "ברור יותר לומר ששילש סכום התחלתי.",
+      "proposal": { "old": "ששילש ברבעון אחד מיליון וחצי דולר", "new": "ששילש ברבעון אחד הון של מיליון וחצי דולר" },
+      "confidence": 0.6
+    }
+  ],
+  "glossary_candidates": []
+}
