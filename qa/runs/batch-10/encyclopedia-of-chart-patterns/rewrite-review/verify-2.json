@@ -1,0 +1,9 @@
+{
+  "book": "encyclopedia-of-chart-patterns",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 4, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "שני התיקונים של סבב 1 (שורות 25 ו-51) הוחלו בדיוק לפי הנוסח המוצע ומכוסים בהכרעות של סבב 2. ביטולם מחזיר את הקובץ לנוסח שנבדק בסבב 1, ולכן לא השתנה דבר נוסף. ה-front matter זהה ואין ממצאי lint. מורידים ציון: ממצאי structure-04 ו-structure-05 שנדחו, וה-blurb החסר וכתיב המונחים שממתינים לאסף."
+}

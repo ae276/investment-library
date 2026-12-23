@@ -1,0 +1,70 @@
+{
+  "slug": "encyclopedia-of-chart-patterns",
+  "copy_edition": "המהדורה השנייה, Wiley, 2005 (ההקדמה חתומה January 2005)",
+  "later_editions": [
+    {
+      "edition": "3rd Edition",
+      "year": 2021,
+      "publisher": "John Wiley & Sons (Wiley Trading)",
+      "isbn": "9781119739685",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/encyclopedia-of-chart-patterns-978-1-119-73968-5"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה השלישית יצאה ביוני 2021, 1,312 עמודים.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/encyclopedia-of-chart-patterns-978-1-119-73968-5",
+      "evidence": "דף ההוצאה: 3. Edition, June 2021, 1312 pages, ISBN 978-1-119-73968-5."
+    },
+    {
+      "fact_he": "הסטטיסטיקה עודכנה ל-75 תבניות, מהן 23 חדשות.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/encyclopedia-of-chart-patterns-978-1-119-73968-5",
+      "evidence": "'this edition includes revised statistics on 75 chart patterns including 23 new ones'"
+    },
+    {
+      "fact_he": "המדגם גדול כמעט פי ארבעה מזה של המהדורה השנייה. בעותק: יותר מ-38,500 תבניות.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/encyclopedia-of-chart-patterns-978-1-119-73968-5",
+      "evidence": "'statistics from nearly four times the number of samples used in the Second Edition'"
+    },
+    {
+      "fact_he": "נוספו טבלאות: באיזו תדירות מופעלות פקודות עצירה, ביצועי תבניות שנכשלו, וביצועים לאורך שלושה עשורים.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/encyclopedia-of-chart-patterns-978-1-119-73968-5",
+      "evidence": "'New tables include how often stops are hit, busted pattern performance, performance over the decades'"
+    },
+    {
+      "fact_he": "בתוכן העניינים של המהדורה השלישית אין חלק על תבניות אירוע. בעותק זהו חלק שני שלם, מפרק 54 ואילך.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/encyclopedia-of-chart-patterns-978-1-119-73968-5",
+      "evidence": "רשימת הפרקים בדף ההוצאה: תבניות גרפים בלבד, ואחריהן Statistics Summary, Glossary ו-Visual Index. אותה רשימה גם ב-https://www.akademika.no/jus/lover-og-lovsamlinger/encyclopedia-chart-patterns/9781119739685"
+    },
+    {
+      "fact_he": "ראש וכתפיים בפסגה, שוק עולה, באתר המחבר: מקום 9 מ-36, כישלון של 19%, ירידה ממוצעת של 16%. בעותק: מקום 1 מ-21, כישלון 4%, ירידה 22%.",
+      "source_url": "https://thepatternsite.com/hst.html",
+      "evidence": "טבלת הביצועים בדף; הסטטיסטיקה עודכנה ב-26.8.2020, יותר מ-2,800 עסקאות. נתוני העותק: עמ' 405, Results Snapshot."
+    },
+    {
+      "fact_he": "דגל גבוה והדוק, שוק עולה, באתר המחבר: מקום 30 מ-39, כישלון של כ-15%, עלייה ממוצעת של כ-39%. בעותק: מקום 1 מ-23, כישלון 0%, עלייה 69%.",
+      "source_url": "https://thepatternsite.com/htf.html",
+      "evidence": "טבלת הביצועים בדף; עודכן ב-26.8.2020, 1,028 עסקאות. נתוני העותק: עמ' 350, Results Snapshot."
+    },
+    {
+      "fact_he": "במחקר של המחבר על 13,932 תבניות מ-1991 עד 2008, שיעור הפריצות מעלה שלא הניבו 10% הוכפל: מ-14% בשוק העולה של שנות התשעים ל-28% ב-2003 עד 2007.",
+      "source_url": "https://thepatternsite.com/FailureRates.html",
+      "evidence": "דף Failure Rates Study, החלק על פריצות מעלה והמסקנה שתבניות נכשלות יותר מבעבר."
+    },
+    {
+      "fact_he": "בולקובסקי פעיל: כותב את הבלוג באתר שלו גם ב-2026.",
+      "source_url": "https://www.thepatternsite.com/Blog.html",
+      "evidence": "רשומה מ-7.5.2026 חתומה Thomas Bulkowski; דף האודות מציג נתונים נכון ל-3.11.2026."
+    },
+    {
+      "fact_he": "המחבר פרש מעבודתו כשכיר בגיל 36, ומתואר כמשקיע וסוחר עם יותר מארבעים שנות ניסיון.",
+      "source_url": "https://thepatternsite.com/about.html",
+      "evidence": "'a successful investor and trader with more than forty years of market experience'"
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "הסיכום הזה נכתב מתוך המהדורה השנייה, משנת אלפיים וחמש. במהדורה השלישית, שיצאה בשנת אלפיים עשרים ואחת, עודכנו לפי דף ההוצאה הנתונים של שבעים וחמש תבניות, ובהן עשרים ושלוש חדשות. המדגם גדל כמעט פי ארבעה, ונוספו טבלאות שמשוות את ביצועי התבניות לאורך שלושה עשורים. החלק על תבניות אירוע, שמופיע במהדורה השנייה, אינו מופיע ברשימת הפרקים שההוצאה מפרסמת.\n\nגם באתר של בולקובסקי יש נתונים חדשים יותר, שעודכנו בשנת אלפיים ועשרים, והם צנועים בהרבה. ראש וכתפיים בפסגה, שדורג ראשון בשוק עולה במהדורה השנייה, ירד שם למקום התשיעי. שיעור הכישלון שלו עלה מארבעה אחוזים לתשעה עשר אחוזים. הדגל הגבוה וההדוק, שהיה התבנית המובילה בפריצות מעלה, ירד למקום השלושים, והעלייה הממוצעת בו ירדה משישים ותשעה אחוזים לכשלושים ותשעה.\n\nבמחקר נפרד באתר בדק בולקובסקי כמעט ארבעה עשר אלף תבניות, משנת אלף תשע מאות תשעים ואחת עד אלפיים ושמונה. מסקנתו היא שתבניות נכשלות היום יותר מבעבר. לכן כדאי לשמוע את המספרים שבסיכום כתמונה של תקופתם, ולא כהבטחה לשוק של היום.",
+  "placement": "פסקאות אחרונות לפני סעיף המקורות. אם הסיכום אינו מזכיר את הדגל הגבוה וההדוק או את ראש וכתפיים בפסגה, יש להשמיט את המשפט המתאים. אם הוא אינו מזכיר תבניות אירוע, יש להשמיט גם את המשפט עליהן.",
+  "sources_md": "- [Encyclopedia of Chart Patterns, 3rd Edition (Wiley)](https://www.wiley-vch.de/en/areas-interest/finance-economics-law/encyclopedia-of-chart-patterns-978-1-119-73968-5)\n- [Head-and-Shoulders Tops (ThePatternSite.com)](https://thepatternsite.com/hst.html)\n- [Flags, High and Tight (ThePatternSite.com)](https://thepatternsite.com/htf.html)\n- [Failure Rates Study (ThePatternSite.com)](https://thepatternsite.com/FailureRates.html)",
+  "notes": "1. נתוני האתר אינם נתוני המהדורה השלישית: דף ראש וכתפיים אינו מציין מהדורה, ודף הדגל מפנה לעמודים 350 עד 361 במהדורה השנייה, אף שהסטטיסטיקה בו עודכנה ב-2020. לכן ייחסתי אותם לאתר בלבד, ואין לייחס אותם למהדורה השלישית. 2. מספר התבניות המדורגות שונה (21 או 23 מול 36 או 39), ולכן הדירוגים אינם ברי השוואה מלאה. שיעורי הכישלון והתשואה מלמדים יותר. לא השוויתי את שיעור ההגעה ליעד בדגל, כי האתר מחשב יעד לפי חצי גובה. 3. אי התאמה לגבי המהדורה השנייה: תיאור ההוצאה מדבר על 23 תבניות חדשות, ובהקדמה שבעותק כתוב 14 תבניות גרף ועוד 9 תבניות אירוע. בסיכום עדיף לשון ההקדמה. 4. בדף הספרים המומלצים באתר המחבר הספר עדיין מתואר כספר על תבניות גרף ואירוע, בניגוד לתוכן העניינים של ההוצאה. לכן הניסוח המוצע אומר רק שהחלק אינו ברשימת הפרקים. 5. לא נפתחו: דף wiley.com של המהדורה השלישית ודף הספרים של המחבר (שגיאת אתר). 6. המחבר חי ופעיל, ואין תפקיד בעותק שהשתנה."
+}
