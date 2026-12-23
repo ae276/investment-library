@@ -1,0 +1,95 @@
+{
+  "book": "mastering-the-trade",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-240 טענות (ספירה משוערת) בכל 63 הפסקאות, מול העותק. כל השאר אומתו, מלבד חמש: אחת שמשנה משמעות (כלל שני האחוזים, major) וארבע לא מדויקות (minor). אין טענה שלא ניתנת לאימות ודורשת תיקון: תוצאות העסקאות, אחוזי ההצלחה והנתון של סנטרס (פחות מתשעה אחוזים, בלי מקור) הם של הכותבים, והטקסט אומר זאת. שמונת הציטוטים נאמנים למקור. מתוך later-editions.json: ביטול דרישת 25,000 הדולר מאושר ב-FINRA וב-SEC (facts-06), והמהדורה השלישית מאושרת בדף ההוצאה (facts-07). אומתו גם סגירת OneChicago, ההשקה המתוכננת ב-CME והופעתו של קרטר בכנס בספטמבר 2026. לא נבדק: הדף של Simpler Trading.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 62, "quote": "פוזיציה אחת לא אמורה לעלות יותר משני אחוזים מהחשבון" },
+      "problem": "בספר שני האחוזים הם תקרת ההפסד בפוזיציה אחת, ולא העלות או הגודל שלה. בנוסח הנוכחי המאזין יבין שמותר להשקיע בפוזיציה רק שני אחוזים מהחשבון, או שהיא לא אמורה להתייקר. זה כלל מספרי, והמשמעות משתנה.",
+      "evidence": { "url": "book-copy", "line": "11495 (פרק 26, טיפ 22)", "excerpt": "In general, you should never let one position go against you by more than 2 percent of your account equity." },
+      "proposal": { "old": "פוזיציה אחת לא אמורה לעלות יותר משני אחוזים מהחשבון", "new": "ההפסד בפוזיציה אחת לא אמור לעבור שני אחוזים מהחשבון" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "בדוגמה מגרף של אפל, הקונה צדק. המניה אכן עלתה בכעשרה דולר" },
+      "problem": "העלייה בדוגמה היא הנחה של קרטר, לא אירוע שקרה. אמיתיים בה רק מחירי האופציות, והם מופיעים בטבלת מחירים ולא בגרף. המילים 'אכן עלתה' מציגות תרחיש כעובדה.",
+      "evidence": { "url": "book-copy", "line": "3212", "excerpt": "Let’s say it had a nice steady move into expiration, rallying just over $10.00 per share, and closed at $409.75." },
+      "proposal": { "old": "בדוגמה מגרף של אפל, הקונה צדק. המניה אכן עלתה בכעשרה דולר, והאופציה שלו פקעה חסרת ערך.", "new": "בדוגמה שקרטר בונה ממחירי אופציות על אפל, הקונה צודק. המניה עולה בכעשרה דולר, והאופציה שלו בכל זאת פוקעת חסרת ערך." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "בזמן כתיבת הפרק שמע מכל עבר התלהבות מנדל\"ן" },
+      "problem": "חסר עוגן זמן. הפתיחה אומרת שהסיכום הוא של מהדורת 2012, ולכן המאזין ימקם את ההתלהבות מנדל\"ן ב-2011, אחרי המשבר. הפרק נכתב באפריל 2005, והקטע נשאר מהמהדורה הראשונה.",
+      "evidence": { "url": "book-copy", "line": "10293 (וגם 10342-10345)", "excerpt": "Figure 23.15 is a chart from April 5, 2005, the day I’m writing this." },
+      "proposal": { "old": "בזמן כתיבת הפרק שמע מכל עבר", "new": "כשכתב את הפרק, באביב אלפיים וחמש, שמע מכל עבר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "סוחר אחד שביקר אצלו החזיק עשרים וחמישה" },
+      "problem": "קרטר הוא שביקר אצל הסוחר. הנוסח נשמע כאילו הסוחר ביקר אצל קרטר.",
+      "evidence": { "url": "book-copy", "line": "1972", "excerpt": "I visited one trader who had 25 monitors shooting data at him from all directions." },
+      "proposal": { "old": "סוחר אחד שביקר אצלו החזיק עשרים וחמישה", "new": "סוחר אחד, שקרטר בא לבקר אותו, החזיק עשרים וחמישה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 62, "quote": "עסקה יומית נשארת פתוחה בלילה רק אם תוכננה כך מראש." },
+      "problem": "הספר אוסר בכל מקרה להפוך עסקה יומית לעסקת לילה. התכנון מראש נוגע לעסקת לילה, שהיא סוג אחר. הנוסח מתיר חריג שאינו בספר.",
+      "evidence": { "url": "book-copy", "line": "11480 (טיפ 16)", "excerpt": "Never let a day trade turn into an overnight trade. An overnight trade should be planned as an overnight trade before the trade is ever entered." },
+      "proposal": { "old": "עסקה יומית נשארת פתוחה בלילה רק אם תוכננה כך מראש.", "new": "עסקה יומית לא הופכת לעסקת לילה, ועסקת לילה מתוכננת ככזאת עוד לפני הכניסה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 24, "quote": "לקרטר לא היה שם חשבון, והוא מייחס זאת למזל." },
+      "problem": "מאושר, אין טעות בסיכום. הבדיקה התבקשה לגבי later-editions.json: דרישת 25,000 הדולר למי שמוגדר pattern day trader בוטלה. ה-SEC אישר את התיקון לכלל 4210 של FINRA (Federal Register, 17.4.2026), והוא בתוקף מ-4 ביוני 2026. סייג חשוב: עד 20 באוקטובר 2027 ברוקר רשאי להמשיך לפי הכללים הישנים, ולכן אין לכתוב שהדרישה נעלמה אצל כל ברוקר. לפי FINRA נשאר מינימום של 2,000 דולר למסחר ממונף. הדרישה מופיעה בעותק (שורות 2619, 7535, 9493-9497), אבל הסיכום אינו מזכיר אותה, ולכן העדכון הוא רשות והחלטה של העורך.",
+      "evidence": {
+        "url": "https://www.finra.org/sites/default/files/2026-04/Regulatory-Notice-26-10.pdf",
+        "excerpt": "The effective date of the amendments is June 4, 2026, 45 days from publication of this Notice.",
+        "additional": [
+          { "url": "https://www.federalregister.gov/documents/2026/04/17/2026-07485/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-of", "excerpt": "and the minimum equity requirement of $25,000 for pattern day traders" },
+          { "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/pattern-day-trader", "excerpt": "The new intraday margin requirements, effective June 4, 2026, permit a transition period until October 20, 2027." },
+          { "url": "https://www.finra.org/investors/insights/intraday-margin-requirements", "excerpt": "$2,000 is the minimum equity required to engage in leveraged trading." }
+        ]
+      },
+      "proposal": {
+        "old": null,
+        "new": "כלל אחד שקרטר מזכיר השתנה מאז. בזמן הכתיבה נדרשו עשרים וחמישה אלף דולר בחשבון כדי לסחור במניות מסחר יומי בארצות הברית. לפי פינרה, הגוף שמפקח שם על הברוקרים, הדרישה בוטלה ביוני אלפיים עשרים ושש. הברוקרים יכולים להשלים את המעבר עד אוקטובר אלפיים עשרים ושבע, ועד אז חלקם עשויים להמשיך לפי הכללים הישנים.",
+        "note": "רק אם העורך מחליט להוסיף: אחרי פסקה 24 או לפני פסקת הסיום. אז צריך להוסיף את FINRA Regulatory Notice 26-10 למקורות, ולתקן בפרק המקורות את המשפט 'לגוף הטקסט לא נוסף מידע מחוץ לספר'."
+      },
+      "confidence": 0.97
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 63, "quote": "הסיכום מתאר את הספר כפי שיצא בשנת אלפיים ושתים עשרה" },
+      "problem": "מאושר, אין טעות בסיכום. המהדורה השלישית יצאה ב-27.11.2018, עם זכויות יוצרים 2019. לפי דף ההוצאה יש בה 24 פרקים, כותרת החלק השני כוללת מטבעות קריפטוגרפיים, ואין כותרת פרק על פינג פונג, קופסאות או זהב. שני תיקונים לנוסח שב-later-editions.json: 'סוחרים אחרים' צריך להיות 'כותבים אחרים', כי פרק 22 של דארל גאם עוסק בטכנולוגיה; ו'מערכי מסחר' צריך להיות 'תבניות', המונח של הסיכום.",
+      "evidence": { "url": "https://www.mheducation.com/highered/mhp/product/mastering-trade-third-edition-proven-techniques-profiting-intraday-swing-trading-setups.html", "excerpt": "A Beginner's Journey" },
+      "proposal": {
+        "old": null,
+        "new": "אחרי המהדורה השנייה, שעליה מבוסס הסיכום הזה, יצאה בסוף שנת אלפיים ושמונה עשרה מהדורה שלישית. לפי תוכן העניינים שבדף ההוצאה, התבניות שבה מיועדות גם למטבעות קריפטוגרפיים, ונוספו בה פרקים של כותבים אחרים, ובהם פרק על דרכה של סוחרת מתחילה. הפינג פונג ועסקאות הזהב אינם מופיעים בה כפרקים נפרדים.",
+        "note": "רק אם העורך מחליט להוסיף: לפני פסקת הסיום, עם דף ההוצאה במקורות. המהדורה השלישית עצמה לא נקראה, ולכן אין לכתוב שתבנית הוסרה."
+      },
+      "confidence": 0.9
+    }
+  ]
+}

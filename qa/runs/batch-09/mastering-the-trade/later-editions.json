@@ -1,0 +1,65 @@
+{
+  "slug": "mastering-the-trade",
+  "copy_edition": "Mastering the Trade, Second Edition, McGraw-Hill, 2012. ISBN 978-0-07-177514-4 בדפוס, 978-0-07-178826-7 בקובץ האלקטרוני (לפי דף זכויות היוצרים בעותק)",
+  "later_editions": [
+    {
+      "edition": "Third edition",
+      "year": 2019,
+      "publisher": "McGraw-Hill (published 27 November 2018, copyright 2019)",
+      "isbn": "9781260121599 (print), 9781260121605 (ebook)",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/mastering-trade-third-edition-proven-techniques-profiting-intraday-swing-trading-setups.html"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "יש מהדורה שלישית. ההוצאה מתארת אותה כמעודכנת במלואה לשווקים של היום, אבל אינה מפרטת מה חדש בה.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/mastering-trade-third-edition-proven-techniques-profiting-intraday-swing-trading-setups.html",
+      "evidence": "תיאור הספר בדף ההוצאה: \"fully updated for today's turbulent markets\". אין רשימה של תוספות."
+    },
+    {
+      "fact_he": "כותרת החלק השני במהדורה השלישית כוללת גם מטבעות קריפטוגרפיים. בעותק הכותרת מונה חוזים עתידיים, מניות, אופציות ומט\"ח בלבד.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/mastering-trade-third-edition-proven-techniques-profiting-intraday-swing-trading-setups.html",
+      "evidence": "תוכן העניינים, כותרת Part 2: Futures, Stocks, Options, Forex, and Cryptocurrencies. הושווה לתוכן העניינים של העותק."
+    },
+    {
+      "fact_he": "נוספו פרקים של כותבים אחרים: דניאל שיי גאם על דרכה של סוחרת מתחילה ועל בחירת מערכי מסחר, הנרי גמבל על דרכו ושיטתו, ודארל גאם על טכנולוגיה.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/mastering-trade-third-edition-proven-techniques-profiting-intraday-swing-trading-setups.html",
+      "evidence": "תוכן העניינים, פרקים 6, 19, 20 ו-22. בעותק אין פרקים כאלה, אבל פרק 3 בו עוסק בחומרה ובתוכנה."
+    },
+    {
+      "fact_he": "במהדורה השלישית 24 פרקים לעומת 26 בעותק. פינג פונג, משחקי הקופסה, עסקאות הזהב עם קופסת דרווס, חדר המסחר החי, רשימת הבדיקה לפני המסחר והתוכנית העסקית אינם מופיעים בה ככותרות פרקים.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/mastering-trade-third-edition-proven-techniques-profiting-intraday-swing-trading-setups.html",
+      "evidence": "השוואה של תוכן העניינים בדף ההוצאה לפרקים 16, 18, 20, 21, 23 ו-24 בעותק. תיאור הספר עדיין מזכיר רשימת בדיקה לפני המסחר."
+    },
+    {
+      "fact_he": "הכלל האמריקני שדרש 25,000 דולר בחשבון למסחר יומי במניות, שהעותק מציג כתקף, בוטל. הכללים החדשים בתוקף מ-4 ביוני 2026, וחברות יכולות להשלים את המעבר עד 20 באוקטובר 2027.",
+      "source_url": "https://www.finra.org/rules-guidance/notices/26-10",
+      "evidence": "FINRA Regulatory Notice 26-10: תקני ביטחונות תוך-יומיים מחליפים את דרישות המסחר היומי, כולל ההגדרה pattern day trader וסף 25,000 הדולר."
+    },
+    {
+      "fact_he": "OneChicago, הבורסה שהעותק מפנה אליה למסחר בחוזים עתידיים על מניה בודדת, סיימה את המסחר ב-18 בספטמבר 2020.",
+      "source_url": "https://regulations.justia.com/regulations/fedreg/2021/02/18/2021-03218.html",
+      "evidence": "הודעה ב-Federal Register מ-18.2.2021 על יציאת OneChicago מהרישום: יום המסחר האחרון 18 בספטמבר 2020."
+    },
+    {
+      "fact_he": "חוזים עתידיים על מניה בודדת חזרו לארצות הברית דרך CME, שקבעה את ההשקה ל-27 ביולי 2026, בהתחשבנות כספית.",
+      "source_url": "https://fortune.com/2026/07/26/single-stock-futures-trading-cme-group-biggest-us-stocks",
+      "evidence": "Fortune, 26.7.2026: ההשקה ביום שני, התחשבנות במזומן; המוצר נעלם ב-2020. דף CME (https://cmegroup.com/ssf) מציג אותם כמוצר זמין."
+    },
+    {
+      "fact_he": "לא נמצא דיווח על מותו של קרטר, והוא פעיל: הוא נרשם כדובר בכנס בלאס וגאס ב-30 בספטמבר 2026.",
+      "source_url": "https://stansberryconferences.com/fall-2026-aria-resort-casino-las-vegas/speaker/john-carter",
+      "evidence": "דף הדובר: מייסד Simpler Trading, הרצאה ביום רביעי 30 בספטמבר 2026."
+    },
+    {
+      "fact_he": "העסק השתנה: TradetheMarkets.com, שהעותק מציג כאתר הראשי של קרטר, התפתח ל-Simpler Trading, וקרטר מוצג כמייסד שלה.",
+      "source_url": "https://www.simplertrading.com/john-carter-overview",
+      "evidence": "האתר הרשמי, ביוגרפיה: האתר הושק ב-1999 והפך עם הזמן ל-Simpler Trading. הדף מזכיר גם את המהדורה השלישית."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "אחרי המהדורה השנייה, שעליה מבוסס הסיכום הזה, יצאה בסוף שנת אלפיים ושמונה עשרה מהדורה שלישית. לפי תוכן העניינים שבדף ההוצאה, מערכי המסחר שבה מיועדים גם למטבעות קריפטוגרפיים, ונוספו בה פרקים שכתבו סוחרים אחרים, ובהם פרק על דרכה של סוחרת מתחילה. כמה מהמערכים של המהדורה השנייה, כמו הפינג פונג ועסקאות הזהב, כבר אינם מופיעים בה כפרקים נפרדים.\n\nגם הכללים השתנו מאז שהספר נכתב. קרטר מזכיר דרישה להחזיק עשרים וחמישה אלף דולר בחשבון כדי לסחור במניות מסחר יומי בארצות הברית. לפי פינרה, הגוף שמפקח שם על הברוקרים, הדרישה הזאת בוטלה, והכללים שהחליפו אותה נכנסו לתוקף ביוני אלפיים עשרים ושש. לברוקרים ניתן זמן להשלים את המעבר עד אוקטובר אלפיים עשרים ושבע, ולכן כדאי לבדוק מה נהוג אצל כל ברוקר.",
+  "placement": "שתי הפסקאות בסוף הסיכום, לפני פסקת הסיום או לפני סעיף המקורות. הסיכום עוד לא נכתב, ולכן המיקום כללי. אם הסיכום מזכיר את דרישת 25,000 הדולר, עדיף להצמיד את הפסקה השנייה למקום הזה. אם אינו מזכיר אותה, אפשר לוותר על הפסקה השנייה. אם הפינג פונג או עסקאות הזהב אינם בסיכום, להשמיט את המשפט האחרון בפסקה הראשונה.",
+  "sources_md": "- [Mastering the Trade, Third Edition, McGraw-Hill](https://www.mheducation.com/highered/mhp/product/mastering-trade-third-edition-proven-techniques-profiting-intraday-swing-trading-setups.html)\n- [FINRA Regulatory Notice 26-10: Intraday Margin Standards](https://www.finra.org/rules-guidance/notices/26-10)",
+  "notes": "מגבלה: מהמהדורה השלישית נראו רק תיאור הספר וכותרות הפרקים. אין לכתוב שמערך מסחר 'הוסר' או שקרטר חזר בו ממנו, כי ייתכן שהחומר שולב בפרק אחר. הפסקה השנייה אינה מהמהדורה השלישית אלא עדכון רגולטורי, ולכן ההחלטה אם לכלול אותה היא של העורך. דרישת 25,000 הדולר מופיעה בעותק בפרקים 4, 16 ו-22. חוזים עתידיים על מניה בודדת: פרק 22 בעותק מסביר איך לסחור בהם דרך OneChicago, שנסגרה ב-2020. אם הסיכום מזכיר אותם, לתאר זאת בלשון עבר ולא להפנות לבורסה. CME השיקה מוצר דומה ב-2026, אבל התנאים שבעותק, כמו מינוף של חמש לאחת, לא נבדקו מולו. תפקיד המחבר: העותק כותב שהוא יועץ מסחר בסחורות (CTA) ב-Razor Trading ומפעיל את TradeTheMarkets ואת SimplerOptions. לא מצאתי מקור עדכני שמאשר את הקשר ל-Razor Trading, ולכן אין לכתוב זאת בלשון הווה. היום הוא מוצג כמייסד Simpler Trading. סתירה: דף MoneyShow (https://moneyshow.com/expert/ote127219) מכנה אותו מייסד ויושב ראש, ובמקום אחר באותו דף נשיא. הדף גם אומר שמכר את החברה לקרן השקעות ב-2021 וקנה אותה בחזרה ב-2025. הודעה לעיתונות מינואר 2022 מאשרת השקעה של קרן ZMC, אבל לרכישה בחזרה לא נמצא מקור נוסף, ולכן לא לכתוב זאת בסיכום. פיטר בוריש, כותב ההקדמה, חתום בעותק כיושב ראש OneChicago; גם זה תפקיד לשעבר, כי הבורסה נסגרה. עיגון בזמן: העדכונים בעותק נכתבו בספטמבר ובאוקטובר 2011, ולכן יש לתארך רמות מחיר, נפחי מסחר, עמלות והמלצות על חומרה. תאריך: ההוצאה כותבת פרסום ב-27.11.2018 וזכויות יוצרים 2019."
+}
