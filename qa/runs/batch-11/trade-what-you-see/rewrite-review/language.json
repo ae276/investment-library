@@ -1,0 +1,146 @@
+{
+  "book": "trade-what-you-see",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, טבעית ואחידה במשלב, והמונחים מוסברים בלשון פשוטה. יש שני מקומות שבהם המאזין עלול להבין משהו אחר (\"תגיע לפי שניים\", \"כשהחשבון קטן\"), וכמה ניסוחים מגושמים או צירופים לא טבעיים שנפתרים בתיקון נקודתי.",
+  "glossary_candidates": [
+    {"en": "Larry Pesavento", "he": "פסוונטו", "variants": []},
+    {"en": "Leslie Jouflas", "he": "ג'ופלס", "variants": []},
+    {"en": "AB=CD pattern", "he": "הברק", "variants": []},
+    {"en": "Butterfly pattern", "he": "הפרפר", "variants": []},
+    {"en": "Three Drives pattern", "he": "שלוש הדחיפות", "variants": []},
+    {"en": "Trading in the Zone (title)", "he": "מסחר באזור", "variants": []}
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 7, "quote": "ייתכן שהיא תגיע לפי שניים או שלושה ממנו" },
+      "problem": "\"תגיע לפי שניים\" נקרא בקלות כ\"לְפִי\" (על פי), והמשפט מתפרק. הכוונה: התנודה עשויה להגיע לכפולה של פי שניים או שלושה מהגודל הרגיל.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2162: can see a multiple of two to three times that harmonic number" },
+      "proposal": { "old": "ייתכן שהיא תגיע לפי שניים או שלושה ממנו, ושהמגמה מתחלפת", "new": "ייתכן שהיא תגדל עד כדי כפליים או פי שלושה ממנו, ושהמגמה מתחלפת" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 33, "quote": "כשהחשבון קטן, מחשבים מחדש" },
+      "problem": "\"כשהחשבון קטן\" נשמע כ\"כשמדובר בחשבון קטן\". הכוונה היא שהחשבון הצטמצם בגלל הפסדים.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 7114-7115: If the account balance is down due to losses, the trader must recalculate" },
+      "proposal": { "old": "כשהחשבון קטן, מחשבים מחדש, והעסקה הבאה קטנה בהתאם.", "new": "אם החשבון הצטמק בגלל הפסדים, מחשבים מחדש, והעסקה הבאה קטנה בהתאם." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "מחלקים את האחד בשני" },
+      "problem": "\"את האחד בשני\" לא אומר מה מחלקים במה, ו\"בשני\" מתבלבל עם \"שני דולר\" שבמשפט הקודם.",
+      "proposal": { "old": "מחלקים את האחד בשני", "new": "מחלקים את סכום הסיכון במרחק העצירה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "נעצר שוב ושוב" },
+      "problem": "\"מי שמוכר שוב ושוב ... נעצר שוב ושוב\" הוא תרגום מילולי של stopped out. המאזין לא יבין שמדובר בפקודות עצירה שמופעלות בהפסד.",
+      "proposal": { "old": "כי המחיר כבר גבוה מדי נעצר שוב ושוב.", "new": "כי המחיר כבר גבוה מדי, סופג שוב ושוב הפסדים כשפקודות העצירה שלו מופעלות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "בעיני המחברים זה היה הסוף" },
+      "problem": "לא ברור מה נגמר (היום, העסקה או המגמה), ו\"ויתר על מעט\" אינו אומר על מה ויתר.",
+      "proposal": { "old": "בעיני המחברים זה היה הסוף, ומי שהזיז את העצירה בזמן ויתר על מעט.", "new": "בעיני המחברים המגמה נגמרה שם, ומי שהזיז את העצירה בזמן החזיר לשוק רק מעט מהרווח." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "למשל מעל הראש בראש וכתפיים" },
+      "problem": "\"הראש בראש וכתפיים\" נשמע כגמגום ומבלבל בהקראה.",
+      "proposal": { "old": "למשל מעל הראש בראש וכתפיים", "new": "למשל מעל הראש בתבנית ראש וכתפיים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "עזבה את המקצוע" },
+      "problem": "\"ארבע שנים אחרי שהתחילה לסחור עזבה את המקצוע\": המאזין עלול להבין שעזבה את המסחר. הכוונה לענף התעופה.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 895-896: left a 17-year airline career in 2000 to pursue a full-time trading career" },
+      "proposal": { "old": "עזבה את המקצוע", "new": "עזבה את התעופה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ביתר, המהלך השני שונה מהראשון" },
+      "problem": "\"ביתר\" בלי שם עצם אינו טבעי, ונשמע בהקראה כמו השם ביתר.",
+      "proposal": { "old": "ביתר, המהלך השני שונה מהראשון", "new": "בשאר המקרים המהלך השני שונה מהראשון" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "נסיגה קצרה, של שלושים ושמונה אחוזים בלבד" },
+      "problem": "\"נסיגה קצרה\" מול \"נסיגה עמוקה\" באותה פסקה. בשאר הסיכום נסיגה קטנה נקראת \"רדודה\".",
+      "proposal": { "old": "נסיגה קצרה, של שלושים ושמונה", "new": "נסיגה רדודה, של שלושים ושמונה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "העצירה הסתכמה בהפסד של אלף דולר" },
+      "problem": "צירוף לא תקין: פקודת עצירה אינה \"מסתכמת\". ההפסד הוא שמסתכם.",
+      "proposal": { "old": "העצירה הסתכמה בהפסד של אלף דולר על שני חוזים", "new": "העצירה הופעלה, וההפסד הסתכם באלף דולר על שני חוזים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "גם מהפרק הזה לא נעדר כישלון" },
+      "problem": "משפט מגושם: שלילה כפולה (\"לא נעדר כישלון\") ואחריה שני צירופים תלויים.",
+      "proposal": { "old": "גם מהפרק הזה לא נעדר כישלון, במניית אלקואה, והפסד קטן של עשרים וחמישה סנט למניה.", "new": "גם בפרק הזה מוצג כישלון: עסקה במניית אלקואה, שנגמרה בהפסד קטן של עשרים וחמישה סנט למניה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "רעיון שהמחברים מפנים לגביו לספר מסחר באזור" },
+      "problem": "\"לספר מסחר באזור\" נשמע כמו ספר על מסחר באיזה אזור, ולא כשם של ספר. התרגום עצמו תואם את title_he של הספר בספרייה.",
+      "proposal": { "old": "רעיון שהמחברים מפנים לגביו לספר מסחר באזור, מאת מארק דאגלס", "new": "ולגביו המחברים מפנים לספרו של מארק דאגלס, ששמו מסחר באזור" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 17, "quote": "לכששת אלפים ומאתיים וחמישים דולר לחוזה" },
+      "problem": "\"לכ\" לפני מספר מדויק מגושם בהקראה. בספר: בערך חמש נקודות, כלומר 6,250 דולר.",
+      "evidence": { "url": "book-copy", "excerpt": "line 4054: loss would equate to around 5 full points or $6,250 per contract" },
+      "proposal": { "old": "ההפסד מגיע לכששת אלפים ומאתיים וחמישים דולר לחוזה", "new": "ההפסד מגיע בערך לששת אלפים מאתיים וחמישים דולר לחוזה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 9, "quote": "מי שיוצאת לדרך מהר גם תגיע רחוק" },
+      "problem": "\"מי שיוצאת\" על מכונית נשמע כמו על אדם.",
+      "proposal": { "old": "מי שיוצאת לדרך מהר גם תגיע רחוק", "new": "המכונית שיוצאת לדרך מהר גם תגיע רחוק" },
+      "confidence": 0.6
+    }
+  ]
+}

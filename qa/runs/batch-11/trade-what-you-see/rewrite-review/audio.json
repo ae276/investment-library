@@ -1,0 +1,301 @@
+{
+ "book": "trade-what-you-see",
+ "reviewer": "audio",
+ "scores": {
+  "audio": 4
+ },
+ "gates": {
+  "audio": "pass"
+ },
+ "summary": "אפס ממצאי lint. נוספו 17 ממצאים: 2 major, 14 minor, 1 style. הבולט: מילים שנקראות בשתי דרכים ('לפי שניים', 'שכונה פיבונאצ'י').",
+ "findings": [
+  {
+   "id": "audio-01",
+   "dimension": "audio",
+   "severity": "major",
+   "location": {
+    "paragraph": 7,
+    "quote": "ייתכן שהיא תגיע לפי שניים או שלושה ממנו"
+   },
+   "problem": "כלל 11: 'תגיע לפי שניים או שלושה ממנו' נשמע כמו 'תגיע, לפי שניים או שלושה' (לפי = על פי), והמשפט לא מובן באוזן.",
+   "evidence": {
+    "url": "book-copy",
+    "line": 2162,
+    "excerpt": "can see a multiple of two to three times that harmonic number"
+   },
+   "proposal": {
+    "old": "ייתכן שהיא תגיע לפי שניים או שלושה ממנו",
+    "new": "ייתכן שהיא תהיה גדולה ממנו פי שניים או שלושה"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "audio-02",
+   "dimension": "audio",
+   "severity": "major",
+   "location": {
+    "paragraph": 4,
+    "quote": "שכונה פיבונאצ'י"
+   },
+   "problem": "כלל 11: 'שכונה' נקרא בקלות שְׁכוּנָה.",
+   "proposal": {
+    "old": "שכונה פיבונאצ'י",
+    "new": "הידוע בכינוי פיבונאצ'י"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "audio-03",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 2,
+    "quote": "עזבה את המקצוע, ועברה למסחר במשרה מלאה"
+   },
+   "problem": "כלל 11: 'את המקצוע' בא אחרי 'התחילה לסחור', ולמאזין נשמע שעזבה את המסחר. בספר היא עזבה קריירה בתעופה.",
+   "evidence": {
+    "url": "book-copy",
+    "line": 895,
+    "excerpt": "left a 17-year airline career in 2000 to pursue a full-time trading career"
+   },
+   "proposal": {
+    "old": "עזבה את המקצוע, ועברה למסחר במשרה מלאה",
+    "new": "עזבה את ענף התעופה, ועברה למסחר במשרה מלאה"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "audio-04",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 2,
+    "quote": "כימיה של תרופות ומנהל עסקים"
+   },
+   "problem": "כלל 11: 'ומנהל עסקים' עלול להיקרא 'וּמְנַהֵל עסקים', כלומר שהוא מנהל.",
+   "proposal": {
+    "old": "כימיה של תרופות ומנהל עסקים",
+    "new": "כימיה של תרופות ומִנְהַל עסקים"
+   },
+   "confidence": 0.7
+  },
+  {
+   "id": "audio-05",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 2,
+    "quote": "ומביאים את עבודתו של אנדרו לו מהמכון"
+   },
+   "problem": "כלל 11: השם 'לו' נשמע כמילה 'לוֹ' ('עבודתו של אנדרו לוֹ'), והמאזין לא יזהה שם משפחה.",
+   "evidence": {
+    "url": "book-copy",
+    "line": 677,
+    "excerpt": "a paper by Dr. Andrew W. Lo of the Massachusetts"
+   },
+   "proposal": {
+    "old": "ומביאים את עבודתו של אנדרו לו מהמכון",
+    "new": "ומביאים את עבודתו של החוקר אנדרו לוֹ, מהמכון"
+   },
+   "confidence": 0.7
+  },
+  {
+   "id": "audio-06",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 9,
+    "quote": "ביתר, המהלך השני"
+   },
+   "problem": "כלל 11: 'ביתר' עלול להיקרא 'בֵּיתָר'.",
+   "proposal": {
+    "old": "ביתר, המהלך השני",
+    "new": "בשאר המקרים, המהלך השני"
+   },
+   "confidence": 0.8
+  },
+  {
+   "id": "audio-07",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 34,
+    "quote": "לעולם אל תפרו את הכלל הראשון"
+   },
+   "problem": "כלל 11: 'תפרו' עלול להיקרא 'תִּפְרוּ' (לתפור).",
+   "proposal": {
+    "old": "לעולם אל תפרו את הכלל הראשון",
+    "new": "לעולם אל תָּפֵרוּ את הכלל הראשון"
+   },
+   "confidence": 0.75
+  },
+  {
+   "id": "audio-08",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 32,
+    "quote": "המחושבת בשני דולר"
+   },
+   "problem": "כלל 11: 'בשני דולר' עלול להיקרא 'בַּשֵּׁנִי דולר'.",
+   "proposal": {
+    "old": "המחושבת בשני דולר",
+    "new": "המחושבת בִּשְׁנֵי דולר"
+   },
+   "confidence": 0.6
+  },
+  {
+   "id": "audio-09",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 37,
+    "quote": "הזיכרון אינו עד אמין"
+   },
+   "problem": "כלל 11: 'אינו עד אמין' עלול להיקרא 'עַד אמין'.",
+   "proposal": {
+    "old": "הזיכרון אינו עד אמין",
+    "new": "הזיכרון אינו עֵד אמין"
+   },
+   "confidence": 0.6
+  },
+  {
+   "id": "audio-10",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 26,
+    "quote": "למשל מעל הראש בראש וכתפיים"
+   },
+   "problem": "כלל 11: 'מעל הראש בראש וכתפיים' נשמע כ'מעל הראש בראש'.",
+   "proposal": {
+    "old": "למשל מעל הראש בראש וכתפיים",
+    "new": "למשל, בתבנית ראש וכתפיים, מעל הראש"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "audio-11",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 4,
+    "quote": "מתקבלים כשישים ושניים אחוזים"
+   },
+   "problem": "כלל 11: כ' הקירוב לפני מספר נקראת לעתים לא נכון ('כשישים' כמו 'קשישים', 'כשבעים', 'כששת').",
+   "proposals": [
+    {
+     "old": "מתקבלים כשישים ושניים אחוזים",
+     "new": "מתקבלים בערך שישים ושניים אחוזים"
+    },
+    {
+     "old": "תנודה שכיחה של כשבעים נקודות",
+     "new": "תנודה שכיחה של בערך שבעים נקודות"
+    },
+    {
+     "old": "דילג מדד אס אנד פי כשישים נקודות",
+     "new": "דילג מדד אס אנד פי בערך שישים נקודות"
+    },
+    {
+     "old": "מגיע לכששת אלפים ומאתיים וחמישים דולר",
+     "new": "מגיע לקרוב לששת אלפים מאתיים וחמישים דולר"
+    },
+    {
+     "old": "וקיבל כששת אלפים לחוזה",
+     "new": "וקיבל בערך ששת אלפים לחוזה"
+    }
+   ],
+   "confidence": 0.55
+  },
+  {
+   "id": "audio-12",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 22,
+    "quote": "ושל פגי מקיי"
+   },
+   "problem": "שם לועזי: 'פגי' עלול להיקרא 'פַּגִּי' (פג).",
+   "proposal": {
+    "old": "ושל פגי מקיי",
+    "new": "ושל פֶּגִי מקיי"
+   },
+   "confidence": 0.75
+  },
+  {
+   "id": "audio-13",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 28,
+    "quote": "הסוחר טובי קרייבל"
+   },
+   "problem": "שם לועזי: 'טובי' עלול להיקרא 'טוּבִי' או 'טוֹבֵי'.",
+   "proposal": {
+    "old": "הסוחר טובי קרייבל",
+    "new": "הסוחר טוֹבִּי קרייבל"
+   },
+   "confidence": 0.65
+  },
+  {
+   "id": "audio-14",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 30,
+    "quote": "לספר מסחר באזור, מאת מארק דאגלס"
+   },
+   "problem": "כלל 12: שם ספר בעברית בלי סימן נשמע כ'ספר מסחר באזור מסוים'. מירכאות לא נשמעות.",
+   "proposal": {
+    "old": "לספר מסחר באזור, מאת מארק דאגלס",
+    "new": "לספר ששמו מסחר באזור, מאת מארק דאגלס"
+   },
+   "confidence": 0.7
+  },
+  {
+   "id": "audio-15",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 33,
+    "quote": "מחלקים את האחד בשני, ומקבלים"
+   },
+   "problem": "כלל 11 ומבנה: 'מחלקים את האחד בשני' לא אומר למאזין מה מחלקים במה.",
+   "proposal": {
+    "old": "מחלקים את האחד בשני, ומקבלים",
+    "new": "מחלקים את שלושת אלפים הדולרים בשניים, ומקבלים"
+   },
+   "confidence": 0.6
+  },
+  {
+   "id": "audio-16",
+   "dimension": "audio",
+   "severity": "minor",
+   "location": {
+    "paragraph": 7,
+    "quote": "ובמדד אס אנד פי חמש מאות תנודה בסיסית"
+   },
+   "problem": "רצף צפוף: 'אס אנד פי חמש מאות תנודה בסיסית של חמש נקודות' נשמע כמספר אחד ואז 'תנודה' בלי חיבור.",
+   "proposal": {
+    "old": "ובמדד אס אנד פי חמש מאות תנודה בסיסית",
+    "new": "ובמדד אס אנד פי חמש מאות מצאו תנודה בסיסית"
+   },
+   "confidence": 0.7
+  },
+  {
+   "id": "audio-17",
+   "dimension": "audio",
+   "severity": "style",
+   "location": {
+    "paragraph": 38,
+    "quote": "הדוגמה היא אחד עשר בספטמבר"
+   },
+   "problem": "תאריך: בדיבור טבעי יותר 'האחד עשר בספטמבר'.",
+   "proposal": {
+    "old": "הדוגמה היא אחד עשר בספטמבר",
+    "new": "הדוגמה היא האחד עשר בספטמבר"
+   },
+   "confidence": 0.6
+  }
+ ]
+}

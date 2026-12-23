@@ -1,0 +1,162 @@
+{
+  "book": "trade-what-you-see",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: תבניות מחיר גאומטריות שחוזרות על עצמן ונמדדות ביחסי פיבונאצ'י מאפשרות לקבוע מראש כניסה, עצירה ויעד, אבל הן הסתברות בלבד ואין להן ערך בלי ניהול כסף. הסיכום מציג אותה נכון, מייחס אותה למחברים ומביא גם כישלונות. שבעת הציטוטים אומתו מול העותק. הליקוי העיקרי: תוצאות של עסקאות היפותטיות מוקראות כאילו בוצעו, וההבהרה מופיעה רק בפרק המקורות, שאינו מוקלט. שאר הממצאים הם סייגים שנשמטו ודירוגים שאינם בספר. בממד הסיכון אין ממצאים.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 12, "quote": "שני החלקים הניבו יחד חמש עשרה נקודות ורבע" },
+      "problem": "תוצאות העסקאות מוצגות כרווחים והפסדים שהתרחשו (הניבו, נסגר ברווח, הפסיד; גם בפסקאות 15, 17, 18, 20 ו-22). בספר אלה דוגמאות על גרפים, עם ניהול ש\"אפשר היה\" ליישם, ורובן בלשון would have. ההבהרה קיימת רק בפרק המקורות, ולכן המאזין לא ישמע אותה. די במשפט אחד לפני הדוגמה הראשונה.",
+      "evidence": { "url": "book-copy", "line": "2758-2760; גם 2817, 2895-2897, 3386, 4429", "excerpt": "Here we show trade chart examples and trade management that could be applied to each trade" },
+      "proposal": {
+        "old": "בדוגמה אחת, בחוזה עתידי מוקטן על מדד אס אנד פי, הסיכון היה חמש נקודות לחוזה. שני החלקים הניבו יחד חמש עשרה נקודות ורבע.",
+        "new": "הדוגמאות בספר משורטטות על גרפים מן העבר, ובדרך כלל הן מתארות מה הסוחר היה עושה, ולא עסקאות שהמחברים מדווחים שביצעו. בדוגמה אחת, בחוזה עתידי מוקטן על מדד אס אנד פי, הסיכון היה חמש נקודות לחוזה, ושני החלקים היו מניבים יחד חמש עשרה נקודות ורבע."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "ושהמגמה מתחלפת" },
+      "problem": "הסיכום מאחד שתי טענות. חריגה מגודל התנודה מובילה לפי שניים או שלושה ממנו. חילוף מגמה הוא טענה נפרדת, שמותנית בחריגה גם במחיר וגם בזמן. התנאי נשמט.",
+      "evidence": { "url": "book-copy", "line": "2160-2165", "excerpt": "When both price and time exceeded normal corrections, the main trend has most probably changed." },
+      "proposal": {
+        "old": "כשהתנודה חורגת בבירור מהגודל הרגיל, ייתכן שהיא תגיע לפי שניים או שלושה ממנו, ושהמגמה מתחלפת.",
+        "new": "כשהתנודה חורגת בבירור מהגודל הרגיל, היא עשויה להגיע לפי שניים או שלושה ממנו. וכשגם המחיר וגם הזמן חורגים מהתיקון הרגיל, המגמה, לדבריהם, כנראה התחלפה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "מוותרים על העסקה ומחפשים אחרת" },
+      "problem": "כלל מסחר בקול הסיכום, בלי ייחוס, וחסר בו שלב. בספר, כשהעצירה שמעבר לנקודת המוצא רחוקה מדי, מחשבים קודם עצירה לפי סכום בדולרים, ורק אם אין עצירה מתאימה מוותרים.",
+      "evidence": { "url": "book-copy", "line": "3259-3263", "excerpt": "a dollar amount will be calculated for the stop-loss order instead" },
+      "proposal": {
+        "old": "וכשהעצירה ההגיונית רחוקה מדי לחשבון? מוותרים על העסקה ומחפשים אחרת.",
+        "new": "וכשהעצירה ההגיונית רחוקה מדי לחשבון? לפעמים הם קובעים אותה לפי סכום בדולרים. ואם גם כך הסיכון גדול מדי, הם מוותרים על העסקה ומחפשים אחרת."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "ויצא עם אלף וחמש מאות" },
+      "problem": "שלושת הסוחרים מושווים ביחידות שונות. ההפסד של הראשון והרווח של השלישי הם לחוזה, ואילו אלף וחמש מאות הם הסכום לשני החוזים יחד (מחצית ברווח ומחצית באיזון). בלי הבהרה ההשוואה מטעה.",
+      "evidence": { "url": "book-copy", "line": "3956-3964", "excerpt": "would have moved the stop to breakeven and been stopped out on the second half of the trade" },
+      "proposal": {
+        "old": "השני נתן מעט יותר מרחב, לקח רווח חלקי, ויצא עם אלף וחמש מאות.",
+        "new": "השני נתן מעט יותר מרחב, לקח רווח חלקי, ויצא עם אלף וחמש מאות דולר על שני החוזים יחד."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "לסוחרים תוך יומיים במניות בלבד" },
+      "problem": "בספר ההגבלה היא למניות בלבד, ולא למסחר תוך יומי. המחברים כותבים שהתבנית משמשת גם לפתיחה או להגדלה של פוזיציות בטווח ארוך יותר.",
+      "evidence": { "url": "book-copy", "line": "4811-4814", "excerpt": "either for day trading stocks or for originating or adding onto positions using a longer time frame" },
+      "proposal": {
+        "old": "שיטה קרובה, לסוחרים תוך יומיים במניות בלבד, נשענת על מחיר הפתיחה.",
+        "new": "שיטה קרובה, שהמחברים מיישמים במניות בלבד ובעיקר במסחר תוך יומי, נשענת על מחיר הפתיחה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "הוא מנצל את הנסיגה הקטנה הבאה כדי לצאת" },
+      "problem": "הוראת פעולה בקול הסיכום, כתשובה לשאלה \"ומה עושה מי ש...\", בלי לומר שאלה האפשרויות שהמחברים מונים.",
+      "evidence": { "url": "book-copy", "line": "6428-6433", "excerpt": "Exit the trade immediately and reverse. Use the next small pullback to exit" },
+      "proposal": {
+        "old": "הוא מנצל את הנסיגה הקטנה הבאה כדי לצאת, או הופך את הפוזיציה, או מקרב את העצירה לשיא הקטן האחרון.",
+        "new": "המחברים מונים שלוש אפשרויות: לצאת בנסיגה הקטנה הבאה, להפוך את הפוזיציה, או לקרב את העצירה לשיא הקטן האחרון."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "וטעות חמורה עוד יותר" },
+      "problem": "הדירוג אינו בספר. המחברים כותבים שעצירה קרובה מדי היא טעות, ובנפרד מונים הרחקת עצירה ברשימת טעויות שעלולות להרוס חשבון. הם אינם משווים ביניהן. המשפט גם חסר ייחוס.",
+      "evidence": { "url": "book-copy", "line": "7201-7203, 7215-7222", "excerpt": "Moving stop-loss orders to avoid a loss. Never increase a predetermined stop-loss amount." },
+      "proposal": {
+        "old": "וטעות חמורה עוד יותר היא להרחיק עצירה כדי להתחמק מהפסד.",
+        "new": "ברשימת הטעויות שעלולות, לדבריהם, להרוס חשבון הם כוללים גם הרחקה של עצירה כדי להתחמק מהפסד."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "פוקעות חסרות ערך" },
+      "problem": "נשמט הסייג שהמחברים גוזרים מהנתון הזה וחוזרים עליו בסוף הפרק: לסכן באופציות רק חלק קטן מההון. בלעדיו נשארת בעיקר התמונה של אופציות זולות והפסד מוגבל.",
+      "evidence": { "url": "book-copy", "line": "7372-7374, 7488-7489", "excerpt": "Therefore, the trader must risk only a small portion of total trading capital on any one option strategy." },
+      "proposal": {
+        "old": "מצד שני, הם כותבים שכשמונים וחמישה אחוזים מהאופציות פוקעות חסרות ערך.",
+        "new": "מצד שני, הם כותבים שכשמונים וחמישה אחוזים מהאופציות פוקעות חסרות ערך, ולכן הם דורשים לסכן בהן רק חלק קטן מההון."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "ועדיין היא עדיפה בעיניהם על כל חלופה" },
+      "problem": "המחברים אינם משווים את פקודת העצירה לכל חלופה. הם כותבים שיש להודות על כך שהייתה עצירה ולהמשיך הלאה, ובאותו פרק מזכירים גם גידור בבורסה אחרת.",
+      "evidence": { "url": "book-copy", "line": "8113-8117, 8196-8198", "excerpt": "The best thing to do is to be thankful you indeed had a stop-loss order" },
+      "proposal": {
+        "old": "ועדיין היא עדיפה בעיניהם על כל חלופה.",
+        "new": "ועדיין, לדבריהם, מי שהציב אותה צריך להודות על כך שהייתה שם."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "להמתין כעשרים דקות" },
+      "problem": "נשמטו התנאים. העצה נוגעת לשוק שנפתח מעבר לעצירה, והעצירה בקצה הטווח מוצבת אם המחיר נע אחר כך לטובת הסוחר. בלי זה נשמע שממתינים בלי הגנה אחרי כל פער.",
+      "evidence": { "url": "book-copy", "line": "8204-8212", "excerpt": "If the price then moves in your favor, place a stop-loss order at the high or low." },
+      "proposal": {
+        "old": "אחרי פתיחה בפער גדול הם מציעים להמתין כעשרים דקות, ואז להציב עצירה בקצה הטווח שנוצר.",
+        "new": "כשהשוק נפתח בפער גדול מעבר לעצירה, הם מציעים להמתין כעשרים דקות. אם המחיר נע אז לטובת הסוחר, הם מציבים עצירה בקצה הטווח שנוצר."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 16, "quote": "הפרפר הוא הימור על סופה" },
+      "problem": "דימוי ההימור הוא של הסיכום. המחברים מתארים את הפרפר כתבנית של מי שפועל נגד הכיוון, ובמקום אחר הם מבחינים בין סוחר לשחקן בקזינו.",
+      "evidence": { "url": "book-copy", "line": "3649", "excerpt": "It is the ultimate contrarian's trading pattern." },
+      "proposal": {
+        "old": "אם גרטלי היא הצטרפות למגמה, הפרפר הוא הימור על סופה.",
+        "new": "אם גרטלי היא הצטרפות למגמה, הפרפר הוא ניסיון לתפוס את סופה."
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 0, "quote": "" },
+      "problem": "מידע נוסף לשאלה q1 (ה-blurb המוצע), ולא שאלה חדשה. הנוסח תואם לגוף ולספר, אבל \"חלק גדול מהספר\" מוגזם: החלק השלישי משתרע על עמודים 153 עד 196, פחות מרבע מהספר.",
+      "evidence": { "url": "book-copy", "line": "6681-6738, 8605-8633", "excerpt": "PART THREE Essential Elements of Trading" },
+      "proposal": "אם אסף מאשר את ה-blurb, להחליף בו \"חלק גדול מהספר עוסק\" ב-\"חלקו האחרון של הספר עוסק\".",
+      "confidence": 0.75
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "book": "trade-what-you-see",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל שינוי בקובץ תואם הכרעה, כל ההכרעות הוחלו, ה-front matter זהה ו-lint נקי. השינויים העובדתיים אומתו מול העותק. תוצאות העסקאות לדוגמה מנוסחות בלשון תנאי, אחרי הבהרה מוקראת, ולא נמצאה עסקה שהמחברים דיווחו שביצעו והפכה להיפותטית: כיתוב תרשים 4.14, היחיד שנשמע כך, אינו מובא בסיכום. מורידים ציון: blurb חסר (structure), title_he לא תקני (language), ושתי צורות כ' הקירוב שנשארו לפני מספר, 'כשמונים וחמישה' ו'כשמונה מאות', בפסקת האופציות (audio, minor, קיימות מלפני העריכה)."
+}
