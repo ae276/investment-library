@@ -1,0 +1,94 @@
+{
+  "book": "the-complete-trading-course",
+  "reviewer": "coverage",
+  "scores": { "coverage": 4, "structure": 4 },
+  "summary": "מקור המבנה: תוכן העניינים בעותק הספר (שורות 4-95), שלושה חלקים ועשרה פרקים. הרעיונות המרכזיים: המשכיות המגמה והיפוכה (פסקאות 3-7), מומנטום וסטיות (8-11), התחלפות בין התכווצות להתרחבות, לולאות משוב ובחירת אינדיקטורים (12-17), נרות (18-20), תבניות (21-26), פיבונאצ'י (27-28), מחזור החיים וגלי אליוט (29-33), יתרון ותוחלת (34-38), גודל עסקה, ביצוע ואופי (39-43), ארבעה סוגי עסקאות (44-48), עריסה, דחיפה וטווחי זמן (49-51). כולם מכוסים ובפרופורציה טובה. חסרים רק פרטי ניהול סיכון קטנים. 5,074 מילים ו-53 פסקאות (לפי ספירת המתזמר), בטווח. יש פתיחה וסיום. לא נמצאו מונחים מרכזיים שמשמשים לפני שהוסברו בלי שאפשר להבינם.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "במחיר שבו כבר ברור שהרעיון של העסקה נכשל." },
+      "problem": "הסיכום אומר איפה לקבוע את העצירה, אבל משמיט את האזהרה של המחבר מפני הרחקתה כשהמחיר מתקרב אליה. זו אחת מנקודות המשמעת המרכזיות בסעיף על פקודות עצירה (פרק 8, וחוזרת בפרק 9).",
+      "evidence": { "url": "book-copy", "excerpt": "widen your stop-loss as the price approaches it, you will find that you will more frequently suffer larger losing trades (lines 6684-6686, ch. 8)" },
+      "proposal": {
+        "old": "במחיר שבו כבר ברור שהרעיון של העסקה נכשל.",
+        "new": "במחיר שבו כבר ברור שהרעיון של העסקה נכשל. ומי שמרחיק את העצירה כשהמחיר מתקרב אליה, הוא מזהיר, יספוג לעיתים תכופות יותר הפסדים גדולים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "אחרי הפסד הוא מציע לברר מה מהשניים קרה" },
+      "problem": "תוכנית המסחר הכתובה ויומן המסחר חוזרים בפרקים 8 ו-9 ככלי העבודה שמחזיק את הכללים, ואינם מופיעים בסיכום (המילה 'תוכנית' מופיעה רק בדוגמת סירס).",
+      "evidence": { "url": "book-copy", "excerpt": "In your trading plan, you should include a section that includes what specific conditions must occur (lines 6981-6982); trade journal (lines 7291-7292)" },
+      "proposal": {
+        "old": "סיכוי רגיל שלא התממש, או טעות של הסוחר.",
+        "new": "סיכוי רגיל שלא התממש, או טעות של הסוחר. את התנאים לכניסה ואת שיטת קביעת הגודל הוא רוצה לקבוע מראש בתוכנית מסחר, ואת הביצוע עצמו לתעד ביומן."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "coverage-03",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "מבין השיטות שהוא מציג, לפי ואן תארפ, אחת יוצאת מהסיכון." },
+      "problem": "המאזין שומע 'מבין השיטות' בלי שנאמר אילו שיטות. המחבר מציג שלוש: מספר מניות קבוע, סכום קבוע ואחוז בסיכון. משפט אחד משלים את התמונה.",
+      "evidence": { "url": "book-copy", "excerpt": "Dr. Van Tharp describes four distinct strategies ... This section discusses three of those strategies (lines 6367-6369); table (lines 6514-6533)" },
+      "proposal": {
+        "old": "מבין השיטות שהוא מציג, לפי ואן תארפ, אחת יוצאת מהסיכון.",
+        "new": "בעקבות ואן תארפ הוא מציג שלוש שיטות: מספר קבוע של מניות, סכום קבוע לעסקה, וגודל שנגזר מהסיכון."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "coverage-04",
+      "dimension": "coverage",
+      "severity": "style",
+      "location": { "paragraph": 46, "quote": "ולכן הוא שואף להחזיק בהם זמן רב." },
+      "problem": "נאמר שבפריצות (ובהיפוכים) שואפים להחזיק זמן רב, אבל לא איך מגינים על הרווח בדרך. המחבר מציע עצירה נגררת מאחורי ממוצע נע או שפלים ושיאים אחרונים.",
+      "evidence": { "url": "book-copy", "excerpt": "you may choose to trail a stop in your position either beyond the 50 period ... moving average or beyond recent swing highs (lines 7151-7153)" },
+      "proposal": {
+        "old": "ולכן הוא שואף להחזיק בהם זמן רב.",
+        "new": "ולכן הוא שואף להחזיק בהם זמן רב. בדרך אפשר לדבריו לגרור את פקודת העצירה אחרי המחיר, למשל מאחורי ממוצע נע."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "היחס שלו נחתך משמונה לשלושה וחצי." },
+      "problem": "החשבון של תוקפני מול שמרן (כניסה מוקדמת, יחס גבוה; כניסה אחרי אישור, יחס נמוך) מוצג שלוש פעמים עם מספרים: קוקה קולה (פסקה 25), שני הסוחרים בתמיכה (41) וויזה (47). בפעם השלישית די בנקודה החדשה, שהמתנה יכולה להשאיר את הסוחר בלי עסקה.",
+      "evidence": { "url": "book-copy", "excerpt": "Conservative versus Aggressive Tactics, the same comparison in ch. 8 (lines 6816-6877)" },
+      "proposal": {
+        "old": "במניית ויזה, ביוני אלפיים ועשר, הסתכן התוקפני בחמישים סנט מול ארבעה דולרים אפשריים. השמרן תכנן להיכנס חמישים סנט גבוה יותר, אחרי אישור. היחס שלו נחתך משמונה לשלושה וחצי. ובסוף הוא נשאר בלי עסקה: בלילה דילג המחיר מעל נקודת הכניסה שלו.",
+        "new": "במניית ויזה, ביוני אלפיים ועשר, חיכה השמרן לאישור, ובסוף נשאר בלי עסקה: בלילה דילג המחיר מעל נקודת הכניסה שלו."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הספר הפעם הוא קורס המסחר המלא" },
+      "problem": "הסיכום ארוך מ-4,000 מילים. הצעה לחלוקה לפרקים בלבד.",
+      "evidence": { "url": "book-copy", "excerpt": "Contents: Part I, Part II, Part III, chapters 1-10 (lines 4-95)" },
+      "proposal": {
+        "chapters": [
+          { "title": "פתיחה: למה לא די בתבנית", "paragraph": 1 },
+          { "title": "המגמה והיפוכה", "paragraph": 3 },
+          { "title": "מומנטום וסטיות", "paragraph": 8 },
+          { "title": "התכווצות, התרחבות ולולאות משוב", "paragraph": 12 },
+          { "title": "נרות ותבניות מחיר", "paragraph": 18 },
+          { "title": "פיבונאצ'י ומחזור החיים של מניה", "paragraph": 27 },
+          { "title": "יתרון, גודל עסקה וביצוע", "paragraph": 34 },
+          { "title": "סוגי העסקאות וסיכום", "paragraph": 44 }
+        ]
+      },
+      "confidence": 0.8
+    }
+  ]
+}

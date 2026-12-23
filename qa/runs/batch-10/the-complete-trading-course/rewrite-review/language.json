@@ -1,0 +1,150 @@
+{
+  "book": "the-complete-trading-course",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, טבעית להקראה ואחידה במשלב, והשמות והמונחים תואמים למילון. יש ממצא major אחד: \"תופחת\" נקרא בלי ניקוד גם כ\"קטנה\", והופך את משמעות המשפט על מספר המניות. השאר נקודתיים: מילות יחס, ניסוח מגושם והפניה לניוטון שלא הוצגה קודם.",
+  "glossary_candidates": [
+    { "en": "Sears Holdings", "he": "סירס", "variants": [] },
+    { "en": "Research In Motion", "he": "ריסרץ' אין מושן", "variants": [] },
+    { "en": "Thomas Bulkowski", "he": "תומס בולקובסקי", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 39, "quote": "כמות המניות תופחת, ובאחת הדוגמאות" },
+      "problem": "הכוונה שמספר המניות גדל (תוֹפַחַת), אבל בלי ניקוד, ובהקשר של כמות, המילה נקראת \"תוּפְחַת\", כלומר תקטן. זה הפוך מהמשמעות.",
+      "proposal": { "old": "כמות המניות תופחת, ובאחת הדוגמאות", "new": "כמות המניות גדלה מאוד, ובאחת הדוגמאות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "והיא תופחת עד שהיא מוחקת את כל מה שנצבר" },
+      "problem": "ל\"היא\" אין מפנה ברור (השם הקרוב הוא \"ההפסד\", בלשון זכר), ו\"תופחת\" עלולה להיקרא \"תקטן\".",
+      "proposal": { "old": "והיא תופחת עד שהיא מוחקת את כל מה שנצבר", "new": "וההפסד גדל עד שהוא מוחק את כל מה שנצבר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "ומשלם על כך ביותר אזעקות שווא" },
+      "problem": "\"ביותר\" נשמע כ\"הכי הרבה\" ולא כ\"ב-יותר\", והמשפט מובן רק בקריאה שנייה.",
+      "proposal": { "old": "ומשלם על כך ביותר אזעקות שווא", "new": "והמחיר הוא יותר אזעקות שווא" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "ההשוואה לחוקי ניוטון היא" },
+      "problem": "\"ההשוואה לחוקי ניוטון\" ביידוע, אף שניוטון לא הוזכר קודם. המאזין לא יודע לאיזו השוואה הכוונה (בספר הקשר לחוקי ניוטון מוצג במפורש).",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 950: Think back to high school or college physics when you studied Newton's Laws of Motion." },
+      "proposal": { "old": "ההשוואה לחוקי ניוטון היא", "new": "את כל זה הוא קושר לחוקי התנועה של ניוטון. ההשוואה היא" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "היה קטן מפי שניים של הסיכון" },
+      "problem": "צירוף לא תקין: \"קטן מפי שניים של\".",
+      "proposal": { "old": "היה קטן מפי שניים של הסיכון", "new": "לא הגיע לפי שניים מהסיכון" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "סימני עצירה מעניינים אותו סביב" },
+      "problem": "\"סימני עצירה\" נשמע כתמרורים או כפקודות עצירה (מונח שמשמש בסיכום במשמעות אחרת). הכוונה לרמות שבהן הנסיגה עשויה להיבלם.",
+      "proposal": { "old": "סימני עצירה מעניינים אותו סביב", "new": "הוא מחפש סימנים לכך שהנסיגה נבלמת סביב" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "שזה קורה מכל שני מספרי פתיחה" },
+      "problem": "מילת יחס שגויה: \"קורה מכל\".",
+      "proposal": { "old": "שזה קורה מכל שני מספרי פתיחה", "new": "שזה קורה עם כל שני מספרי פתיחה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "גרף שבו נמצאו מעט" },
+      "problem": "\"נמצאו מעט\" בלי שם עצם. לא ברור מה נמצא.",
+      "proposal": { "old": "גרף שבו נמצאו מעט", "new": "גרף שבו נמצאו רק מעט חפיפות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "אם גדולים באמת קונים" },
+      "problem": "\"גדולים\" לבדו הוא קיצור דיבורי. בהקראה לא ברור מי הם.",
+      "proposal": { "old": "אם גדולים באמת קונים", "new": "אם משקיעים גדולים באמת קונים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "אם יהמר מאה פעמים על מאה דולר" },
+      "problem": "\"יהמר על מאה דולר\" נשמע כאילו מהמרים על הסכום עצמו.",
+      "proposal": { "old": "אם יהמר מאה פעמים על מאה דולר", "new": "אם יהמר מאה פעמים, מאה דולר בכל פעם" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "אחת יוצאת מהסיכון" },
+      "problem": "\"יוצאת מהסיכון\" נשמע בקריאה ראשונה כ\"יוצאת מהמצב המסוכן\". הכוונה שהחישוב מתחיל מהסיכון.",
+      "proposal": { "old": "אחת יוצאת מהסיכון", "new": "אחת מתחילה מהסיכון" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "רוב הסוחרים מתקשים פחות להרוויח מאשר בסוגים האחרים" },
+      "problem": "ניסוח מגושם (\"מתקשים פחות ... מאשר ב-\").",
+      "proposal": { "old": "רוב הסוחרים מתקשים פחות להרוויח מאשר בסוגים האחרים", "new": "לרוב הסוחרים קל יותר להרוויח מאשר בסוגים האחרים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "אחרי המהלך עצמו רוזנבלום אינו רודף" },
+      "problem": "בפתיחת משפט \"אחרי המהלך\" נשמע כציון זמן (לאחר המהלך), ואז \"אינו רודף\" נשאר בלי מושא.",
+      "proposal": { "old": "אחרי המהלך עצמו רוזנבלום אינו רודף", "new": "רוזנבלום אינו רודף אחרי המהלך עצמו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "משמש לו כמו זכוכית מגדלת" },
+      "problem": "מילת יחס שגויה: \"משמש לו כמו\".",
+      "proposal": { "old": "משמש לו כמו זכוכית מגדלת", "new": "משמש אותו כמו זכוכית מגדלת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 50, "quote": "במובן של דחיפה במחיר, ולא של קנייה פזיזה" },
+      "problem": "ההסתייגות מקנייה פזיזה מובנת רק למי שמכיר את הביטוי באנגלית (Impulse Buy). בעברית \"דחיפה\" אינה מעלה את המשמעות הזאת. אפשר לקצר ל\"במובן של דחיפה במחיר\" או להסביר את משחק המילים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 8343: This is the Impulse Buy trade not just because of the catchy name" },
+      "proposal": { "old": "במובן של דחיפה במחיר, ולא של קנייה פזיזה", "new": "במובן של דחיפה במחיר" },
+      "confidence": 0.6
+    }
+  ]
+}
