@@ -1,0 +1,205 @@
+{
+  "book": "options-futures-and-other-derivatives",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: את מחירו של נגזר גוזרים ממחיר נכס הבסיס בהנחה שאין ארביטראז', ואותו מכשיר יכול להקטין סיכון או להגדיל אותו, ולכן נדרשים גבולות ופיקוח. הסיכום מציג אותה נכון. מקרי ההפסד (ברינגס, סוסייטה ז'נרל, קידר פיבודי, מטאלגזלשאפט, המרסמית ופולהאם, אנרון, פרוקטר אנד גמבל, מחוז אורנג', לונג טרם קפיטל, תיארוך לאחור) נבדקו מול העותק, ואף אחד מהם אינו חזק מהכתוב בו. רוב הממצאים הם הסתייגויות והנחות של הדוגמאות שנשמטו. ציטוטים מסומנים: 8 (המכסה המרבית), הארוך ביותר 23 מילים במקור האנגלי, וכולם תואמים לעותק. אין מקום לציטוט נוסף.",
+  "quotations": {
+    "count": 8,
+    "limit": 8,
+    "max_words_en": 23,
+    "limit_words": 25,
+    "items": [
+      { "paragraph": 2, "copy_lines": "12153", "words_en": 11 },
+      { "paragraph": 7, "copy_lines": "12988-12989", "words_en": 17 },
+      { "paragraph": 21, "copy_lines": "23777-23778", "words_en": 15 },
+      { "paragraph": 27, "copy_lines": "27965-27966", "words_en": 21 },
+      { "paragraph": 40, "copy_lines": "37289-37291", "words_en": 23 },
+      { "paragraph": 56, "copy_lines": "61570-61571", "words_en": 18 },
+      { "paragraph": 57, "copy_lines": "13275-13277", "words_en": 14 },
+      { "paragraph": 58, "copy_lines": "61981-61983", "words_en": 22 }
+    ]
+  },
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "התוצאות הפוכות, והעלות כמעט זהה, וקרובה למחיר התאורטי אחרי היוון." },
+      "problem": "נשמטה הסתייגות מפורשת של המחבר: שתי הדוגמאות אידאליות, כי הן מניחות תנודתיות קבועה ואין בהן עלויות עסקה. בלעדיה נשמע שגידור דלתא משחזר בפועל את מחיר המודל.",
+      "evidence": { "url": "book-copy", "line": "36053-36055", "excerpt": "idealized in that they assume that the volatility is constant and there are no transaction costs" },
+      "proposal": { "old": "התוצאות הפוכות, והעלות כמעט זהה, וקרובה למחיר התאורטי אחרי היוון.", "new": "התוצאות הפוכות, והעלות כמעט זהה, וקרובה למחיר התאורטי אחרי היוון. אלה דוגמאות אידאליות, מעיר המחבר: הן מניחות שהתנודתיות קבועה ושאין עלויות עסקה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "ולבחור את ההפסד החמישי בגודלו." },
+      "problem": "חסר התנאי שהמחבר מציב לסימולציה ההיסטורית: האומדן תקף רק אם הימים שבנתונים מייצגים את מה שיקרה מחר.",
+      "evidence": { "url": "book-copy", "line": "42138-42140", "excerpt": "if the changes in market variables in the last 501 days are representative of what will happen between today and tomorrow" },
+      "proposal": { "old": "ולבחור את ההפסד החמישי בגודלו.", "new": "ולבחור את ההפסד החמישי בגודלו. זה תקף רק אם הימים שעברו מייצגים את מה שיקרה מחר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "חלוקה שווה בין עשרים מניות מורידה את סטיית התקן" },
+      "problem": "הירידה משלושים אחוז לפחות מחמישה עשר נובעת מהנחת הדוגמה שהמתאם בין כל שתי מניות הוא 0.2. בלי ההנחה זה נשמע ככלל לכל עשרים מניות, בניגוד למה שהסיכום עצמו אומר על מתאמים.",
+      "evidence": { "url": "book-copy", "line": "61609-61611", "excerpt": "The correlation between the returns from any two of the stocks is 0.2." },
+      "proposal": { "old": "חלוקה שווה בין עשרים מניות מורידה את סטיית התקן", "new": "חלוקה שווה בין עשרים מניות, שהמתאם ביניהן נמוך, מורידה את סטיית התקן" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "מי שחושב שהמניה יקרה, ירוויח יותר אם ימכור את האופציה." },
+      "problem": "המשפט אינו מיוחס וחסר בו צד ההשוואה. בספר מדובר במי שכבר מחזיק באופציה ומתלבט אם לממש אותה. כך כפי שהוא, הוא יכול להישמע כהנחיה כללית למכור אופציות על מניה יקרה.",
+      "evidence": { "url": "book-copy", "line": "26109-26111", "excerpt": "the investor is better off selling the option than exercising it" },
+      "proposal": { "old": "מי שחושב שהמניה יקרה, ירוויח יותר אם ימכור את האופציה.", "new": "וגם מי שמחזיק באופציה וחושב שהמניה יקרה, מוסיף המחבר, ירוויח יותר אם ימכור את האופציה מאשר אם יממש אותה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "לפעמים עדיף להרכיב את שני החלקים לבד. לא תמיד, מוסיף המחבר, כי" },
+      "problem": "ההשוואה מתי עדיף למשקיע להרכיב את המוצר בעצמו היא של המחבר, אבל הייחוס מגיע רק במשפט שאחריה. זה משפט שנוגע לבחירה של משקיע קטן, ולכן כדאי שהייחוס יבוא ראשון. אינו ייעוץ ואינו מפיל את שער הסיכון.",
+      "evidence": { "url": "book-copy", "line": "26633-26635", "excerpt": "In some situations, therefore, an investor will be better off if he or she buys the underlying option in the usual way" },
+      "proposal": { "old": "לפעמים עדיף להרכיב את שני החלקים לבד. לא תמיד, מוסיף המחבר, כי", "new": "במצבים מסוימים, כותב המחבר, עדיף למשקיע להרכיב את שני החלקים בעצמו. אבל לא תמיד, כי" },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "השמאים רצו לרצות את המלווים." },
+      "problem": "חזק מהספר. המחבר מתאר תמריץ שהיה לשמאים, לא את מה שכולם רצו. במקום אחר הוא כותב שלפעמים נכנעו ללחץ של המלווים.",
+      "evidence": { "url": "book-copy", "line": "24001-24004; 23788-23790", "excerpt": "sometimes succumbed to pressure from the lenders to come up with high values" },
+      "proposal": { "old": "השמאים רצו לרצות את המלווים.", "new": "לשמאים היה תמריץ לרצות את המלווים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "בארה\"ב זה קרה כמעט בכל תקופה של עשר שנים." },
+      "problem": "טענה על עדיפות היסטורית של מניות על אגרות חוב נאמרת כעובדה, בלי ייחוס ובלי עוגן זמן. בספר היא מנוסחת כהיסטוריה, בתוך טיעון של מנהל קרן שהמחבר מפריך.",
+      "evidence": { "url": "book-copy", "line": "34234-34237", "excerpt": "Historically stocks have outperformed bonds in the United States over almost any 10-year period." },
+      "proposal": { "old": "בארה\"ב זה קרה כמעט בכל תקופה של עשר שנים.", "new": "לפי הספר, בארה\"ב זה קרה בעבר כמעט בכל תקופה של עשר שנים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "נראה שעשרות ואולי מאות חברות רשמו" },
+      "problem": "האומדן של המחבר, וגם הכלל על מה שאינו חוקי, מתייחסים לארה\"ב. בסיכום ההיקף נשמע כלל עולמי. ההסתייגויות 'נראה' ו'אולי' נשמרו כראוי.",
+      "evidence": { "url": "book-copy", "line": "33491-33493", "excerpt": "in the United States vary widely. Tens and maybe hundreds of companies seem to have engaged in the practice." },
+      "proposal": { "old": "נראה שעשרות ואולי מאות חברות רשמו", "new": "נראה שעשרות ואולי מאות חברות בארה\"ב רשמו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "מי שהגמא שלו שלילית נוטה להרוויח" },
+      "problem": "הטענה נכונה בספר לתיק שהדלתא שלו מאופסת. בלי התנאי היא אינה נכונה: כשיש דלתא, תנועה גדולה בכיוון הנוח יכולה להניב רווח.",
+      "evidence": { "url": "book-copy", "line": "36472, 36509-36513", "excerpt": "for a delta-neutral portfolio" },
+      "proposal": { "old": "מי שהגמא שלו שלילית נוטה להרוויח", "new": "מי שאיפס את הדלתא, אבל הגמא שלו שלילית, נוטה להרוויח" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "נותן בדרך כלל מחירים סבירים." },
+      "problem": "נשמט התנאי של המחבר, שהמודלים הפשוטים נותנים מחירים סבירים כשמשתמשים בהם בזהירות.",
+      "evidence": { "url": "book-copy", "line": "57286-57288", "excerpt": "relatively simple one-factor models if used carefully usually give reasonable prices for instruments" },
+      "proposal": { "old": "נותן בדרך כלל מחירים סבירים.", "new": "נותן בדרך כלל מחירים סבירים, אם משתמשים בו בזהירות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "המניה עומדת על שישים ותשעה דולר, והאוכף עולה שבעה. אם המניה לא תזוז, ההפסד הוא שישה." },
+      "problem": "חסר מחיר המימוש, שבעים, ולכן לא ברור למה ההפסד הוא שישה ולא שבעה. חסר גם ההפסד המרבי שהספר מציין, כל השבעה, ונשאר הרושם ששישה הוא המקרה הגרוע.",
+      "evidence": { "url": "book-copy", "line": "27915-27920", "excerpt": "If the stock price moves to $70, a loss of $7 is experienced. (This is the worst that can happen.)" },
+      "proposal": { "old": "המניה עומדת על שישים ותשעה דולר, והאוכף עולה שבעה. אם המניה לא תזוז, ההפסד הוא שישה.", "new": "המניה עומדת על שישים ותשעה דולר, מחיר המימוש הוא שבעים, והאוכף עולה שבעה. אם המניה לא תזוז, ההפסד הוא שישה, ובמקרה הגרוע ביותר מפסידים את כל השבעה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "אם מותר לנטוש אותו בכל עת, הזכות" },
+      "problem": "הערך של כמעט שני מיליון תלוי בהנחה שאחרי הנטישה אין תשלומים נוספים (וגם אין ערך גרט). ההנחה נשמטה.",
+      "evidence": { "url": "book-copy", "line": "61069-61071", "excerpt": "no salvage value and no further payments are required once the project has been abandoned" },
+      "proposal": { "old": "אם מותר לנטוש אותו בכל עת, הזכות", "new": "אם מותר לנטוש אותו בכל עת, בלי תשלומים נוספים, הזכות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "אבל מטרת הגידור היא להקטין סיכון, ובלשונו של המחבר:" },
+      "problem": "הפסקה מוצגת כסיכום של הפרק השלישי, אבל הציטוט לקוח מהפרק הראשון, מתוך דוגמה על מטבע חוץ. בפסקה 57 ציטוט מהפרק הראשון סומן ככזה, וכדאי לנהוג כך גם כאן.",
+      "evidence": { "url": "book-copy", "line": "12987-12989", "excerpt": "There is no guarantee that the outcome with hedging will be better" },
+      "proposal": { "old": "אבל מטרת הגידור היא להקטין סיכון, ובלשונו של המחבר:", "new": "אבל מטרת הגידור היא להקטין סיכון, וכבר בפרק הראשון כתב המחבר, בלשונו:" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 63, "quote": "גם הלקחים מהמשבר של שנת אלפיים ושמונה קיבלו מקום רחב יותר במבנה הספר, כפי שעולה מתוכני העניינים." },
+      "problem": "שמות הפרקים מראים שנוספו נושאים (ריבית לילה, סיכון אשראי, עלויות מימון), לא שמדובר ב'לקחים מהמשבר'. זו פרשנות של הסיכום שמוצגת כעולה מתוכן העניינים. גם later-editions.json מזהיר שהפסקה נשענת על כותרות בלבד, ושהמהדורה השמינית כבר עוסקת בסליקה ובביטחונות.",
+      "evidence": { "url": "https://oreilly.com/library/view/options-futures-and/9780133456318", "excerpt": "Chapter 9 OIS Discounting, Credit Issues, and Funding Costs" },
+      "proposal": { "old": "גם הלקחים מהמשבר של שנת אלפיים ושמונה קיבלו מקום רחב יותר במבנה הספר, כפי שעולה מתוכני העניינים.", "new": "גם סיכון האשראי ועלויות המימון קיבלו מקום רחב יותר במבנה הספר, כפי שעולה מתוכני העניינים." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "קיזוז אומר שמי שנכשל בעסקה אחת נכשל בכולן" },
+      "problem": "בספר הקיזוז חל רק על העסקאות בין אותם שני צדדים. 'נכשל בכולן' נשמע ככשל בכל העסקאות של החברה מול כולם.",
+      "evidence": { "url": "book-copy", "line": "46435-46437", "excerpt": "it must default on all outstanding transactions with the counterparty" },
+      "proposal": { "old": "קיזוז אומר שמי שנכשל בעסקה אחת נכשל בכולן", "new": "קיזוז אומר שמי שנכשל בעסקה אחת מול צד מסוים נכשל בכל העסקאות מולו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "ומקומות לא ברורים נבדקו בצילום העמוד." },
+      "problem": "פרק המקורות אומר שהסיכום נכתב מעותק מלא, אבל לפי rewrite-map.json שתי תיבות מידע, Business Snapshots 28.1 ו-28.2, חסרות בטקסט של העותק. חיפוש בעותק מצא רק הפניות אליהן. הטקסט אינו מוקרא.",
+      "evidence": { "url": "book-copy", "line": "53903, 54150", "excerpt": "As shown in Business Snapshot 28.2, a swaption can be viewed as a type of bond option." },
+      "proposal": { "old": "ומקומות לא ברורים נבדקו בצילום העמוד.", "new": "ומקומות לא ברורים נבדקו בצילום העמוד. שתי תיבות מידע בפרק 28 (Business Snapshots 28.1 ו-28.2) חסרות בטקסט של העותק ואינן נסקרות." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "note: ספר הלימוד הסטנדרטי" },
+      "problem": "מידע חדש לשאלה q3 (ה-blurb המוצע, שעדיין אינו בקובץ). הנוסח 'הספר עובר מגידור ומודל בלאק, שולס ומרטון אל ערך בסיכון ומשבר האשראי' מתאר סדר שגוי: משבר האשראי הוא פרק 8, לפני המודל (פרק 14) ולפני ערך בסיכון (פרק 21). שאר ה-blurb תואם לספר ולגוף.",
+      "evidence": { "url": "book-copy", "line": "12189-12190", "excerpt": "Chapter 8, new to this edition, explains how securitization works and why such big losses occurred" },
+      "proposal": "ב-blurb שב-q3 להחליף את המשפט השני ב: \"הספר עוסק בגידור, במשבר האשראי של 2007, במודל בלאק, שולס ומרטון ובערך בסיכון, ומסתיים בלקחים מהפסדים גדולים בנגזרים ובמבט על מדינות מתפתחות.\"",
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 55, "quote": "שניהם עברו להימורים ענקיים" },
+      "problem": "שני אנשים חיים מוזכרים בשמם. הייחוס 'לפי הספר' עומד במשפט הקודם, והטענה החזקה יותר באה במשפט שאחריו. התוכן זהה לספר ואינו חזק ממנו, ודיווח על פסק הדין בערעור בוורסאי (2016) מתאר גם הוא ליקויי בקרה קשים בבנק. לכן זו הערה בלבד, ולא ממצא סיכון.",
+      "evidence": { "url": "book-copy", "line": "61547-61550", "excerpt": "Systems at their banks were so inadequate that nobody knew the full extent of what they were doing." },
+      "proposal": { "old": "שניהם עברו להימורים ענקיים", "new": "שניהם, כותב המחבר, עברו להימורים ענקיים" },
+      "confidence": 0.6
+    }
+  ]
+}

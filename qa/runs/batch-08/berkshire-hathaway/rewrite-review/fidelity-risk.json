@@ -1,0 +1,109 @@
+{
+  "book": "berkshire-hathaway",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של המכתבים: מניה היא חלק בעסק, ולכן מעריכים את העסק ואת המחיר ולא מנחשים את השוק. הסיכום מציג אותה נכון, ואין בו תוכן מומצא או עמדה הפוכה. הליקוי המרכזי: הוא מביא את הסירוב למניות טכנולוגיה בלי לומר שלפי המכתבים עצמם ברקשייר השקיעה אחר כך באיי בי אם ובאפל. ציטוטים: 8 מסומנים ב'בלשונו' (פסקאות 8, 14, 15, 19, 28, 33, 36, 50), 8 עד 18 מילים בעברית ו-10 עד 20 במקור, כולם נכונים ומתחת ל-25. זו בדיוק התקרה, ומשפט המזכר בפסקה 41 הוא בפועל ציטוט תשיעי לא מסומן. אין משפט שמציג את באפט כחי או כמכהן; הפטירה מופיעה בפרק המקורות בלבד, לפי הכלל. המאמר של מאנגר מיוחס למאנגר. אין ייעוץ השקעות ואין טענה פוגענית על אדם חי. ה-blurb המוצע ב-q1 תואם לגוף ולמכתבים.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 30, "quote": "זו בעיה, כתב, שלימוד לא יפתור." },
+      "problem": "הסיכום מביא את הסירוב של 1999 למניות טכנולוגיה כעמדה סופית. לפי המכתבים עצמם זה השתנה: ב-2011 נקנו מניות איי בי אם ב-10.9 מיליארד דולר, ובמכתב על 2018 אפל היא אחת מחמש ההחזקות הגדולות. גם פסקה 53, שמונה מה השתנה, אינה מזכירה זאת.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 46371 (מכתב 2011): \"63.9 million shares of IBM that cost us $10.9 billion\". שורות 58597-58601 (מכתב 2018): אפל ברשימת \"our five largest holdings\"." },
+      "proposal": { "old": "זו בעיה, כתב, שלימוד לא יפתור.", "new": "זו בעיה, כתב, שלימוד לא יפתור. בהמשך זה השתנה. במכתב על שנת אלפיים ואחת עשרה דיווח על קניית מניות של איי בי אם בכאחד עשר מיליארד דולר, ובמכתב על שנת אלפיים ושמונה עשרה כבר הייתה אפל אחת מחמש ההחזקות הגדולות במניות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "גם לנאמן של אשתו הורה בצוואתו להשקיע" },
+      "problem": "אחרי הפטירה המשפט נשמע כעובדה על הצוואה שבתוקף. המקור הוא רק מה שבאפט כתב במכתב על 2013, ולכן דרוש עוגן זמן וייחוס.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 50557-50562 (מכתב 2013): \"certain instructions I've laid out in my will\"; \"Put 10% of the cash in short-term government bonds and 90%\"" },
+      "proposal": { "old": "גם לנאמן של אשתו הורה בצוואתו להשקיע", "new": "הוא סיפר שגם בצוואתו, כפי שנוסחה אז, הורה לנאמן של אשתו להשקיע" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ובאפט ומאנגר, שותפו, לא היו מוכנים לשלם יותר מעשרים וחמישה" },
+      "problem": "הסירוב מיוחס לשניהם לפי המכתב על 1991. במכתב על 2014 באפט תיקן: מאנגר חשב שהחברה שווה 30 מיליון, והסירוב היה שלו (כך גם במכתב על 2007).",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 52451-52452 (מכתב 2014): \"Charlie rightly said it was worth that much. But I didn't want to pay more than $25 million\"" },
+      "proposal": { "old": "המוכרים רצו שלושים מיליון דולר, ובאפט ומאנגר, שותפו, לא היו מוכנים לשלם יותר מעשרים וחמישה.", "new": "המוכרים רצו שלושים מיליון דולר, ובאפט לא היה מוכן לשלם יותר מעשרים וחמישה. במכתב על שנת אלפיים וארבע עשרה סיפר שמאנגר, שותפו, דווקא חשב שהיא שווה שלושים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "הגדיר באפט כגרועה ביותר בתקופתו" },
+      "problem": "ההגדרה נכונה רק למועד הכתיבה. ב-1999 ההון למניה עלה ב-0.5 אחוז, וב-2001 וב-2008 הוא ירד. בלי 'עד אז' המאזין יבין שזו השנה הגרועה ביותר בכל התקופה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 27779-27780: \"the worst absolute performance of my tenure\". שורות 30499-30500 (מכתב 2001): \"decreased the per-share book value [...] by 6.2%\". שורה 41642: \"2008 was the worst year for each\"" },
+      "proposal": { "old": "הגדיר באפט כגרועה ביותר בתקופתו, גם", "new": "הגדיר באפט כגרועה ביותר בתקופתו עד אז, גם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "כמו חברות התעופה." },
+      "problem": "חברות התעופה מוצגות כדוגמה לעסק הנורא, בלי לציין שבטבלת ההחזקות במכתב על 2016 מופיעות שלוש מהן: דלתא, סאות'ווסט ויונייטד. המכתב מציין שחלק מהמניות בטבלה באחריות שני מנהלי ההשקעות האחרים, ולכן אין לייחס את הקנייה לבאפט אישית.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 56445, 56451, 56453 (מכתב 2016): Delta Airlines, Southwest Airlines, United Continental. שורה 56524: \"Some of the stocks in the table are the responsibility of either Todd Combs or Ted Weschler\"" },
+      "proposal": { "old": "כמו חברות התעופה.", "new": "כמו חברות התעופה. ובכל זאת, בטבלת ההחזקות שבמכתב על שנת אלפיים ושש עשרה הופיעו שלוש חברות תעופה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "מנסות לעשות זאת בשוק כאוטי." },
+      "problem": "אחרי האזהרה מ-2002 ברקשייר עצמה כתבה חוזי נגזרים בהיקף גדול, ובאפט הסביר זאת במכתב על 2008. 'משתמש בהם לפעמים' לא מעביר את ההיקף ואת המתח.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 42603-42605 (מכתב 2008): \"why Berkshire is a party to 251 derivatives contracts [...] I believe each contract we own was mispriced at inception\"" },
+      "proposal": { "old": "מנסות לעשות זאת בשוק כאוטי.", "new": "מנסות לעשות זאת בשוק כאוטי. במכתב על שנת אלפיים ושמונה סיפר שגם ברקשייר צד למאתיים וחמישים ואחד חוזי נגזרים, והסביר שלדעתו כל אחד מהם תומחר לא נכון מלכתחילה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "מנהלים טובים בכל שאר הבחינות, כתב, החלו לראות" },
+      "problem": "הביקורת חריפה מזו שבמכתב. באפט כתב שחברות גדולות רבות עדיין מדווחות ביושר, ודיבר על מספר ניכר והולך של מנהלים, לא על מנהלים בכלל.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 27489-27490 (מכתב 1998): \"Many major corporations still play things straight, but a significant and growing number of otherwise high-grade managers\"" },
+      "proposal": { "old": "מנהלים טובים בכל שאר הבחינות, כתב, החלו לראות", "new": "חברות גדולות רבות עדיין דיווחו ביושר, כתב, אבל מספר ניכר והולך של מנהלים, טובים בכל שאר הבחינות, החל לראות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "שלושה מניעים שאיש אינו אומר בקול" },
+      "problem": "במקור 'בדרך כלל', לא 'איש'.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 2687 (מכתב 1981): \"we suspect three motivations - usually unspoken\"" },
+      "proposal": { "old": "שלושה מניעים שאיש אינו אומר בקול", "new": "שלושה מניעים שבדרך כלל אינם נאמרים בקול" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "אינה רוע או טיפשות" },
+      "problem": "המילה venality פירושה שחיתות או תאוות בצע, לא רוע.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 14964-14965 (מכתב 1989): \"Institutional dynamics, not venality or stupidity, set businesses on these courses\"" },
+      "proposal": { "old": "אינה רוע או טיפשות", "new": "אינה שחיתות או טיפשות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "ברקשייר יכולה להרשות לעצמה להפסיד כסף, נכתב בו, אפילו הרבה כסף, אבל לא שמץ מהשם הטוב שלה." },
+      "problem": "זה תרגום כמעט מילולי של משפט המזכר (22 מילים במקור), בלי סימון 'בלשונו'. כבר יש שמונה ציטוטים מסומנים, שהם התקרה לסיכום, ולכן עדיף ניסוח חופשי ולא סימון נוסף.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 45963-45964 (מזכר 2010): \"We can afford to lose money – even a lot of money. But we can't afford to lose reputation – even a shred of reputation.\"" },
+      "proposal": { "old": "ברקשייר יכולה להרשות לעצמה להפסיד כסף, נכתב בו, אפילו הרבה כסף, אבל לא שמץ מהשם הטוב שלה.", "new": "המזכר העמיד את השם הטוב של החברה מעל לרווח: הפסד כספי, גם גדול, אפשר לספוג, ופגיעה בשם הטוב, גם קטנה, לא." },
+      "confidence": 0.65
+    }
+  ]
+}

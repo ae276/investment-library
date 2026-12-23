@@ -1,0 +1,157 @@
+{
+  "slug": "berkshire-hathaway",
+  "copy_edition": "Berkshire Hathaway shareholder letters, 1977-2019 (as listed in qa/copies.json)",
+  "later_editions": [
+    {
+      "edition": "Shareholder letter for 2020, dated February 27, 2021, signed Warren E. Buffett",
+      "year": 2021,
+      "publisher": "Berkshire Hathaway Inc.",
+      "isbn": "",
+      "source_url": "https://www.berkshirehathaway.com/letters/2020ltr.pdf"
+    },
+    {
+      "edition": "Shareholder letter for 2021, dated February 26, 2022, signed Warren E. Buffett",
+      "year": 2022,
+      "publisher": "Berkshire Hathaway Inc.",
+      "isbn": "",
+      "source_url": "https://www.berkshirehathaway.com/letters/2021ltr.pdf"
+    },
+    {
+      "edition": "Shareholder letter for 2022, dated February 25, 2023, signed Warren E. Buffett",
+      "year": 2023,
+      "publisher": "Berkshire Hathaway Inc.",
+      "isbn": "",
+      "source_url": "https://www.berkshirehathaway.com/letters/2022ltr.pdf"
+    },
+    {
+      "edition": "Shareholder letter for 2023, dated February 24, 2024, signed Warren E. Buffett",
+      "year": 2024,
+      "publisher": "Berkshire Hathaway Inc.",
+      "isbn": "",
+      "source_url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf"
+    },
+    {
+      "edition": "Shareholder letter for 2024, dated February 22, 2025, signed Warren E. Buffett",
+      "year": 2025,
+      "publisher": "Berkshire Hathaway Inc.",
+      "isbn": "",
+      "source_url": "https://www.berkshirehathaway.com/letters/2024ltr.pdf"
+    },
+    {
+      "edition": "Thanksgiving message from Warren Buffett, news release of November 10, 2025",
+      "year": 2025,
+      "publisher": "Berkshire Hathaway Inc.",
+      "isbn": "",
+      "source_url": "https://berkshirehathaway.com/news/nov1025.pdf"
+    },
+    {
+      "edition": "Annual letter for 2025, written by Greg Abel, published February 28, 2026 (official text not opened; press report only)",
+      "year": 2026,
+      "publisher": "Berkshire Hathaway Inc.",
+      "isbn": "",
+      "source_url": "https://www.irishtimes.com/business/2026/02/28/greg-abel-tells-berkshire-hathaway-investors-its-cash-pile-is-not-a-retreat-from-deal-making/"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המכתב על 2020: מחיקה של 11 מיליארד דולר, שבאפט מייחס כמעט כולה לטעות שלו ברכישת פרסיז'ן קאסטפרטס ב-2016. הוא שילם יותר מדי כי היה אופטימי מדי לגבי הרווח הרגיל שלה.",
+      "source_url": "https://www.berkshirehathaway.com/letters/2020ltr.pdf",
+      "evidence": "\"I paid too much for the company.\" The write-down is \"almost entirely the quantification of a mistake I made in 2016\"."
+    },
+    {
+      "fact_he": "המכתב על 2020: רכישה עצמית של מניות ב-24.7 מיליארד דולר, שהגדילה את חלקם של בעלי המניות בעסקי ברקשייר ב-5.2 אחוזים. באפט חוזר על הסייג שאין לרכוש בכל מחיר.",
+      "source_url": "https://www.berkshirehathaway.com/letters/2020ltr.pdf",
+      "evidence": "80,998 A-share equivalents for $24.7 billion; shares \"should not be repurchased at simply any price\"."
+    },
+    {
+      "fact_he": "המכתב על 2021: ברקשייר החזיקה 144 מיליארד דולר במזומן ובשווי מזומן. באפט מסביר זאת בכך שלא מצא מספיק עסקים או מניות מתאימים. בשנתיים נרכשו 9 אחוזים מהמניות שהיו בסוף 2019, ב-51.7 מיליארד דולר.",
+      "source_url": "https://www.berkshirehathaway.com/letters/2021ltr.pdf",
+      "evidence": "\"$144 billion of cash and cash equivalents\"; \"repurchased 9% of the shares that were outstanding at yearend 2019\"."
+    },
+    {
+      "fact_he": "המכתב על 2022: התוצאות הטובות של 58 שנים נבעו מכתריסר החלטות טובות באמת, בערך אחת בחמש שנים. רוב החלטות הקצאת ההון היו לדבריו בינוניות.",
+      "source_url": "https://www.berkshirehathaway.com/letters/2022ltr.pdf",
+      "evidence": "\"about a dozen truly good decisions\"; most capital-allocation decisions were \"no better than so-so\"."
+    },
+    {
+      "fact_he": "המכתב על 2022: קניית מניות קוקה קולה הושלמה ב-1994 ועלתה 1.3 מיליארד דולר. הדיבידנד השנתי ממנה גדל מ-75 מיליון דולר ב-1994 ל-704 מיליון ב-2022.",
+      "source_url": "https://www.berkshirehathaway.com/letters/2022ltr.pdf",
+      "evidence": "\"The weeds wither away in significance as the flowers bloom.\" The dividend figures are in the same section."
+    },
+    {
+      "fact_he": "המכתב על 2023 נפתח בדברים לזכר צ'רלי מאנגר, שמת ב-28 בנובמבר 2023, 33 ימים לפני יום הולדתו המאה. באפט קורא לו האדריכל של ברקשייר ולעצמו הקבלן המבצע.",
+      "source_url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf",
+      "evidence": "\"Charlie was the 'architect' of the present Berkshire, and I acted as the 'general contractor'\". The letter gives day and month; the year follows from the letter's date."
+    },
+    {
+      "fact_he": "לפי אותו מכתב, מאנגר יעץ לבאפט ב-1965 לא לקנות עוד חברה כמו ברקשייר, אלא עסקים נפלאים במחיר הוגן, ולוותר על עסקים הוגנים במחיר נפלא. מאנגר לא ביקש קרדיט על חלקו.",
+      "source_url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf",
+      "evidence": "\"wonderful businesses purchased at fair prices\"; Munger \"never sought to take credit for his role as creator\"."
+    },
+    {
+      "fact_he": "המכתב על 2023: באפט מודה שטעה בציפיות מחברת הרכבות ומחברת האנרגיה. בענף החשמל הוא לא צפה את ההרעה בתשואה שהרגולטורים מאפשרים, וקורא לכך טעות יקרה.",
+      "source_url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf",
+      "evidence": "\"I did not anticipate or even consider the adverse developments in regulatory returns\"; \"I made a costly mistake in not doing so.\""
+    },
+    {
+      "fact_he": "המכתב על 2023: בגלל גודלה של ברקשייר אין עוד סיכוי לביצועים מרהיבים. הציפייה היא לתוצאה טובה במעט מהחברה האמריקאית הממוצעת, עם סיכון נמוך בהרבה לאובדן קבוע של הון.",
+      "source_url": "https://www.berkshirehathaway.com/letters/2023ltr.pdf",
+      "evidence": "\"we have no possibility of eye-popping performance\"; \"materially less risk of permanent loss of capital\"."
+    },
+    {
+      "fact_he": "המכתב על 2024: באפט ספר 16 שימושים במילים 'טעות' או 'שגיאה' במכתבים על 2019 עד 2023. החטא החמור לדבריו הוא דחיית התיקון.",
+      "source_url": "https://www.berkshirehathaway.com/letters/2024ltr.pdf",
+      "evidence": "\"I have used the words 'mistake' or 'error' 16 times\"; \"The cardinal sin is delaying the correction of mistakes\"."
+    },
+    {
+      "fact_he": "המכתב על 2024: רוב הכסף נשאר במניות ובעסקים, ובאפט מזהיר שכסף נייר עלול לאבד מערכו אם המדיניות הפיסקלית חסרת אחריות.",
+      "source_url": "https://www.berkshirehathaway.com/letters/2024ltr.pdf",
+      "evidence": "\"the great majority of your money remains in equities\"; \"Paper money can see its value evaporate if fiscal folly prevails.\""
+    },
+    {
+      "fact_he": "המכתב על 2024: באפט, בן 94, כותב שלא ירחק היום שבו גרג אייבל יחליף אותו כמנכ\"ל ויכתוב את המכתבים השנתיים.",
+      "source_url": "https://www.berkshirehathaway.com/letters/2024ltr.pdf",
+      "evidence": "\"it won't be long before Greg Abel replaces me as CEO and will be writing the annual letters\"."
+    },
+    {
+      "fact_he": "ב-4 במאי 2025 החליט הדירקטוריון פה אחד למנות את גרג אייבל לנשיא ולמנכ\"ל מ-1 בינואר 2026. באפט נשאר אז יושב ראש.",
+      "source_url": "https://berkshirehathaway.com/news/may0525.pdf",
+      "evidence": "Unanimous board vote of May 4, 2025; appointment effective January 1, 2026; Buffett remains Chairman."
+    },
+    {
+      "fact_he": "בהודעת חג ההודיה מ-10 בנובמבר 2025 כתב באפט שלא יכתוב עוד את הדוח השנתי ולא ידבר באסיפה השנתית, אך ימשיך במסר שנתי לחג ההודיה.",
+      "source_url": "https://berkshirehathaway.com/news/nov1025.pdf",
+      "evidence": "He says he is \"going quiet\", then adds \"Sort of.\""
+    },
+    {
+      "fact_he": "באותה הודעה: לא להתייסר על טעויות העבר, לבחור גיבורים בזהירות ולחקות אותם. מניית ברקשייר עלולה לרדת בכחמישים אחוז, כפי שקרה שלוש פעמים בשישים שנה.",
+      "source_url": "https://berkshirehathaway.com/news/nov1025.pdf",
+      "evidence": "\"Choose your heroes very carefully and then emulate them.\" The 50% warning is in the section on Berkshire's prospects."
+    },
+    {
+      "fact_he": "את המכתב השנתי על 2025 כתב גרג אייבל. הוא פורסם ב-28 בפברואר 2026. לפי הדיווח, גישת ההשקעה אינה משתנה ויתרת המזומן הגדולה אינה נסיגה מרכישות.",
+      "source_url": "https://www.irishtimes.com/business/2026/02/28/greg-abel-tells-berkshire-hathaway-investors-its-cash-pile-is-not-a-retreat-from-deal-making/",
+      "evidence": "Financial Times report by Eric Platt, carried by The Irish Times. Cash about $373 billion at year-end."
+    },
+    {
+      "fact_he": "לפי אותו דיווח, אייבל קרא להשקעה בקראפט היינץ 'אכזבה'. מחיקות על קראפט היינץ ואוקסידנטל הפחיתו 8.3 מיליארד דולר מהרווח השנתי.",
+      "source_url": "https://www.irishtimes.com/business/2026/02/28/greg-abel-tells-berkshire-hathaway-investors-its-cash-pile-is-not-a-retreat-from-deal-making/",
+      "evidence": "Abel called the Kraft investment a \"disappointment\"; writedowns of $8.3 billion on the two stakes."
+    },
+    {
+      "fact_he": "ב-18 בספטמבר 2026 פרש באפט מתפקיד יושב הראש. בנו הווארד החליף אותו, והוא נשאר דירקטור ויושב ראש אמריטוס.",
+      "source_url": "https://pbs.org/newshour/nation/warren-buffett-steps-down-as-berkshire-hathaway-chairman-after-holding-the-post-since-1970",
+      "evidence": "Associated Press report on PBS News; the change took effect immediately."
+    },
+    {
+      "fact_he": "וורן באפט מת ב-1 בדצמבר 2026, בגיל 96, לפי הודעת ברקשייר האת'וויי.",
+      "source_url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-announces-passing-warren-230100518.html",
+      "evidence": "Berkshire release via Business Wire, Omaha, December 1, 2026: \"passed away peacefully today at the age of 96\"."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "במכתבים על השנים אלפיים ועשרים עד אלפיים עשרים וארבע, שפורסמו באתר של ברקשייר, באפט ממשיך להודות בטעויות. במכתב על שנת אלפיים ועשרים הוא מדווח על מחיקה של אחד עשר מיליארד דולר. כמעט כולה, לדבריו, היא תוצאה של טעות שלו ברכישת פרסיז'ן קאסטפרטס: הוא שילם יותר מדי, כי הפריז בהערכת הרווח הרגיל שלה. במכתב על שנת אלפיים עשרים ושלוש הוא מודה שטעה גם בציפיות ממסילת הרכבת ומחברת האנרגיה של ברקשייר. בחברת האנרגיה הוא לא צפה שהרגולטורים בכמה מדינות בארצות הברית יפסיקו להבטיח תשואה קבועה ומספקת. במכתב על שנת אלפיים עשרים וארבע הוא כותב שהחטא החמור הוא לדחות את התיקון של טעות.\n\nאותם מכתבים מציעים גם מאזן מפוכח של הדרך. במכתב על שנת אלפיים עשרים ושתיים באפט מייחס את התוצאות של חמישים ושמונה שנים לכתריסר החלטות טובות באמת, בערך אחת בכל חמש שנים. שנה אחר כך הוא כותב שברקשייר גדולה מכדי להגיע לביצועים מרהיבים. הוא מצפה שתצליח מעט יותר מהחברה האמריקאית הממוצעת, בסיכון נמוך בהרבה לאובדן קבוע של הון. המכתב ההוא נפתח בדברים לזכר צ'רלי מאנגר, שמת בנובמבר אלפיים עשרים ושלוש, שלושים ושלושה ימים לפני יום הולדתו המאה. באפט קורא לו האדריכל של ברקשייר, ולעצמו רק הקבלן המבצע. הוא מזכיר את עצתו משנת אלף תשע מאות שישים וחמש: לקנות עסקים נפלאים במחיר הוגן, ולא עסקים הוגנים במחיר נפלא.\n\nהמכתב על שנת אלפיים עשרים וארבע הוא המכתב השנתי האחרון שכתב באפט. בנובמבר אלפיים עשרים וחמש, בהודעה לקראת חג ההודיה, הוא הודיע שלא יכתוב עוד את הדוח השנתי. הוא יעץ שם לקוראים לא להתייסר על טעויות העבר, ולבחור בזהירות את האנשים שמהם הם לומדים. בינואר אלפיים עשרים ושש התחיל גרג אייבל לכהן כמנכ\"ל, והוא שכתב את המכתב השנתי הבא. לפי דיווח של הפייננשל טיימס, אייבל הבטיח בו שגישת ההשקעה של ברקשייר לא תשתנה.",
+  "placement": "שלוש הפסקאות האחרונות, מיד לפני פרק המקורות. הסיכום עדיין לא נכתב, ולכן אין פסקה לצטט את פתיחתה.",
+  "sources_md": "- [Berkshire Hathaway shareholder letter for 2020](https://www.berkshirehathaway.com/letters/2020ltr.pdf)\n- [Berkshire Hathaway shareholder letter for 2022](https://www.berkshirehathaway.com/letters/2022ltr.pdf)\n- [Berkshire Hathaway shareholder letter for 2023](https://www.berkshirehathaway.com/letters/2023ltr.pdf)\n- [Berkshire Hathaway shareholder letter for 2024](https://www.berkshirehathaway.com/letters/2024ltr.pdf)\n- [Thanksgiving message from Warren Buffett, November 10, 2025](https://berkshirehathaway.com/news/nov1025.pdf)\n- [Berkshire Hathaway news release: Greg Abel appointed CEO from January 1, 2026](https://berkshirehathaway.com/news/may0525.pdf)\n- [Financial Times report in The Irish Times: Greg Abel's first annual letter, February 28, 2026](https://www.irishtimes.com/business/2026/02/28/greg-abel-tells-berkshire-hathaway-investors-its-cash-pile-is-not-a-retreat-from-deal-making/)\n- [Berkshire Hathaway Announces the Passing of Warren E. Buffett, December 1, 2026](https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-announces-passing-warren-230100518.html)",
+  "notes": "SOURCES: The five letters for 2020-2024, the Thanksgiving message and the May 2025 release were opened on Berkshire's own site. WebFetch returns answers extracted from the page, not the full text, so quotes should be checked against the PDFs before any is used as a direct quotation; proposed_he contains none. NOT OPENED: Abel's official letter for 2025. The stored copy of Berkshire's letters page (retrieved 2026-12-23) lists letters only up to 2024, and the searches did not return an official link. The facts about it rest on one press report (Financial Times, carried by The Irish Times). DEATH: confirmed from Berkshire's own release (Business Wire, shown on Yahoo Finance as a paid press release). Per the batch rule it is left out of proposed_he and placed in the sources section. If Asaf prefers it in the spoken text, an optional closing sentence for paragraph 3: 'באפט מת באחד בדצמבר אלפיים עשרים ושש, בגיל תשעים ושש.' SEPTEMBER 2026: Buffett also left the chairmanship on 18 September 2026 and was succeeded by his son Howard (AP on PBS News). Not in proposed_he; if it is added, add the source too: https://pbs.org/newshour/nation/warren-buffett-steps-down-as-berkshire-hathaway-chairman-after-holding-the-post-since-1970 . EFFECT ON THE SUMMARY OF 1977-2019: (1) The 2019 letter's succession passage describes a plan; it has since happened. (2) Anything the earlier letters say about Precision Castparts, or about the railroad and energy company as dependable earners, should be anchored in time, because Buffett later admitted errors about them. (3) Buffett does not cancel any earlier principle in the parts read; repurchases became far larger, under the same price condition. (4) Kraft Heinz: by 2026 Abel called it a disappointment. INFERENCE: 'the last annual letter Buffett wrote' combines the November 2025 message with the report that Abel wrote the next one. The year of Munger's death is inferred from the letter's date (February 24, 2024). NAMES: new glossary candidate גרג אייבל (Greg Abel). פרסיז'ן קאסטפרטס follows the spelling already used in one library book. First name צ'רלי follows most library books. PLACEMENT: the summary was not written yet, so no opening words could be quoted."
+}

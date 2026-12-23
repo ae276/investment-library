@@ -1,0 +1,204 @@
+{
+  "book": "security-analysis",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: השקעה אינה סוג של נייר ערך אלא פעולה שנשענת על ניתוח יסודי, מבטיחה בטיחות של הקרן ותשואה מספקת, והמחיר הוא חלק ממנה. הסיכום מציג אותה נכון, וברור בו מה של גרהם ודוד ומה של כותבי המאמרים. ממצא מהותי אחד: נטען שהמחברים לא כתבו כלל על השקעה מחוץ לארצות הברית, ובפרק 8 יש על כך סעיף. שאר הממצאים הם סייגים שנשמטו. ציטוטים: שמונה מסומנים (\"בלשונם\"), כמספר המותר. אורכם במקור 22, 24, 7, 24, 7, 23, 13 ו-23 מילים, ובעברית 18, 21, 8, 18, 3, 16, 11 ו-17. אף אחד אינו עובר 25. אחרי ציטוט 3 בא משפט שהוא המשך כמעט מילולי של המקור, ויחד איתו הציטוט הוא 21 מילים באנגלית. לא נמצא תוכן מהפרקים שבתקליטור (9, 11 עד 14, 20, 25, 30, 35, 36, 46), מחוץ לרשימת הנושאים שלהם בפרק המקורות. אין ניסוח שנשמע כהמלצה למאזין, ואין טענה פוגענית על אדם חי. ה-blurb לא נבדק כממצא: הוא כבר ב-q1. היקף: נקראו בעותק השורות שמאחורי הפסקאות לפי המיפוי, לא הספר כולו.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 53, "quote": "נושא שגרהם ודוֹד לא כתבו עליו כלל" },
+      "problem": "לא נכון לגבי הספר. בפרק 8 יש סעיף של כמה עמודים על אג\"ח של ממשלות זרות ושל חברות זרות, והמחברים מסתייגים מהן ככלל. רוסו עצמו אומר רק שהחלק על השקעה גלובלית מעולם לא נכתב.",
+      "evidence": { "url": "book-copy", "excerpt": "Lines 8312-8435, ch. 8: \"exceptions to a general rule of avoiding foreign bonds\" (8399). Russo, lines 33468-33469: \"the part of Security Analysis that was never written\"" },
+      "proposal": {
+        "old": "נושא שגרהם ודוֹד לא כתבו עליו כלל.",
+        "new": "חלק שלדבריו מעולם לא נכתב בספר המקורי. גרהם ודוֹד עצמם נגעו בנושא בקצרה, והסתייגו ככלל מאג\"ח של ממשלות ושל חברות זרות."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "בתעשייה נעלם לפתע כושר הרווח, ולכן גם דרישה מחמירה יותר בשנים רגילות לא הייתה מועילה." },
+      "problem": "חזק מהמקור. המחברים כותבים \"במקרים רבים\", ושאי אפשר להימנע מהקשיים רק באמצעות דרישה מחמירה יותר. הם אינם אומרים שהדרישה חסרת תועלת, ובסיכום הפרק הם דורשים גם גודל דומיננטי וגם מרווח ניכר.",
+      "evidence": { "url": "book-copy", "excerpt": "Lines 7830-7831: \"cannot be avoided in the future merely by more stringent requirements\"; line 7808: \"in many cases\"; lines 7977-7978" },
+      "proposal": {
+        "old": "בתעשייה נעלם לפתע כושר הרווח, ולכן גם דרישה מחמירה יותר בשנים רגילות לא הייתה מועילה.",
+        "new": "בתעשייה נעלם לפתע, במקרים רבים, כושר הרווח, ולכן דרישה מחמירה יותר בשנים רגילות לא הייתה מספיקה לבדה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "קניית צמיחה במחיר נדיב היא ספקולציה, אם כי סיכוייה טובים בהרבה." },
+      "problem": "האזהרה נשמטה וההקלה נשארה. המחברים קוראים לגישה הזאת מסוכנת מטבעה, ויותר ככל שהיא נפוצה. הסיכויים טובים יותר רק בהשוואה לצורות הספקולציה האחרות, והסיכום אינו אומר ביחס למה.",
+      "evidence": { "url": "book-copy", "excerpt": "Lines 33388-33389: \"we consider this popular approach to be inherently dangerous\"; \"much brighter here than in the other forms of speculation\"" },
+      "proposal": {
+        "old": "קניית צמיחה במחיר נדיב היא ספקולציה, אם כי סיכוייה טובים בהרבה.",
+        "new": "קניית צמיחה במחיר נדיב היא בעיניהם ספקולציה מסוכנת מטבעה, אם כי סיכויי ההצלחה בה טובים בהרבה מאשר בצורות הספקולציה האחרות."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "חובב יכול לדעתם לעסוק בכך, אבל עליו להגיש את רעיונותיו לביקורת של איש מקצוע." },
+      "problem": "סייג שנשמט: לדברי המחברים, המשקיע הלא מקצועי יזדקק בלי ספק לאינטליגנציה ולהכשרה טובות מהממוצע. בלי זה הפעילות נשמעת נגישה יותר משהם אומרים.",
+      "evidence": { "url": "book-copy", "excerpt": "Lines 33355-33356: \"he will undoubtedly need better than average intelligence and training\"" },
+      "proposal": {
+        "old": "חובב יכול לדעתם לעסוק בכך, אבל עליו להגיש",
+        "new": "חובב יכול לדעתם לעסוק בכך, אבל הוא יזדקק לכישרון ולהכשרה מעל הממוצע, ועליו להגיש"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "שני מבחנים פשוטים: נכסים שוטפים" },
+      "problem": "אמות מידה מספריות מוצגות בלי ייחוס ובלי זמן, כאילו הן כלל תקף. בספר יחס של שניים לאחד הוא תקן שהיה מקובל בעבר לחברות תעשייה, והמחברים אומרים שאין בידם מספר טוב ממנו.",
+      "evidence": { "url": "book-copy", "excerpt": "Lines 27301-27302: \"was formerly regarded as a standard for industrial companies\"; line 27323: \"unable to suggest a better figure\"" },
+      "proposal": {
+        "old": "שני מבחנים פשוטים: נכסים שוטפים",
+        "new": "לחברות תעשייה מביאים המחברים שני מבחנים, שהראשון בהם היה מקובל עוד לפניהם: נכסים שוטפים"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "בערך פי עשרים מהרווח הממוצע" },
+      "problem": "המחברים עצמם קושרים את התקרה לתנאי 1940, והסיכום משמיט את עוגן הזמן. זה המספר בספר שהכי קל לשמוע ככלל להיום.",
+      "evidence": { "url": "book-copy", "excerpt": "Line 21528, ch. 37: \"(say, 20, under the conditions of 1940)\"; lines 22461-22463, ch. 39" },
+      "proposal": {
+        "old": "בערך פי עשרים מהרווח הממוצע",
+        "new": "בתנאים של אלף תשע מאות וארבעים, בערך פי עשרים מהרווח הממוצע"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "גלן גרינברג מתוודה שלא קרא את הספר בלימודיו, ושבאמצע הקריירה נראה לו מיושן." },
+      "problem": "חצי עמדה של אדם חי. במאמר הווידוי הוא פתיחה, והמסקנה הפוכה: בקריאה חוזרת הוא מוצא שהתובנות ישימות היום כתמיד. המאזין נשאר עם הרושם שהספר מיושן בעיניו.",
+      "evidence": { "url": "book-copy", "excerpt": "Line 17533: \"Their insights are as applicable now as ever.\"; lines 17877-17879; lines 33941-33943" },
+      "proposal": {
+        "old": "ושבאמצע הקריירה נראה לו מיושן.",
+        "new": "ושבאמצע הקריירה נראה לו מיושן. בקריאה חוזרת, כעבור שנים, מצא שהתובנות שלו ישימות כתמיד."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "גרהם ודוֹד עצמם פקפקו אם התחרות פועלת מהר ובוודאות מספיקה כדי להנחות בחירת מניות." },
+      "problem": "ההנגדה בין גרינוולד למחברים חדה מהמקור. הם קיבלו את העיקרון במובן הרחב ופקפקו רק בשימוש בו כגורם מכריע בבחירת מניות, וגרינוולד מצטט אותם כתמיכה.",
+      "evidence": { "url": "book-copy", "excerpt": "Lines 25811-25813: \"undoubtedly valid in a broad sense, we doubt if it applies with sufficient certainty and celerity\"; Greenwald, lines 24883-24895" },
+      "proposal": {
+        "old": "גרהם ודוֹד עצמם פקפקו אם",
+        "new": "גרהם ודוֹד עצמם קיבלו את העיקרון באופן כללי, אבל פקפקו אם"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "והאוניברסיטאות הגדולות שלא הסתפקו בהכנסה קבועה, לדבריו, מחזיקות בזכות זה הרבה יותר משאבים." },
+      "problem": "הכללה של טענה של אדם חי. אברמס מדבר על אוניברסיטאות כמו הרווארד, ייל ופרינסטון, ועל המצב ב-2008. הסיכום מייחס לו טענה בהווה על \"האוניברסיטאות הגדולות\" בכלל.",
+      "evidence": { "url": "book-copy", "excerpt": "Lines 29525-29529: \"universities such as Harvard, Yale, and Princeton\"; \"far more resources at their disposal today than they would have otherwise\"" },
+      "proposal": {
+        "old": "והאוניברסיטאות הגדולות שלא הסתפקו בהכנסה קבועה, לדבריו, מחזיקות בזכות זה הרבה יותר משאבים.",
+        "new": "ואוניברסיטאות כמו הרווארד, ייל ופרינסטון לא הסתפקו בהכנסה קבועה, ולדבריו היו להן בזכות זה, בזמן הכתיבה, הרבה יותר משאבים."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "ניתוח המאזן נשאר תקף בעיניו, אבל מאזנים שפורסמו לציבור כבר אינם נותנים למשקיע יתרון." },
+      "problem": "שני דיוקים בדברי אדם חי. קלארמן אומר גם שניתוח המאזן רלוונטי פחות מבעבר, וזה עיקר \"חילול הקודש\". והמשפט על היתרון הוא ניסוח של הכתבת, שמסכמת את פרק הפתיחה שלו, ולא ציטוט שלו.",
+      "evidence": { "url": "https://www.institutionalinvestor.com/index%2Ephp/article/2c174jip5j2kj8ilug8ao/portfolio/seth-klarman-on-what-makes-a-value-investor-and-committing-sacrilege-in-new-edition-of-security-analysis", "excerpt": "\"their focus on balance sheet analysis remains valid\"; \"less relevant\"; \"we ought to rethink this\" (via WebFetch)" },
+      "proposal": {
+        "old": "ניתוח המאזן נשאר תקף בעיניו, אבל מאזנים שפורסמו לציבור כבר אינם נותנים למשקיע יתרון.",
+        "new": "ניתוח המאזן נשאר תקף בעיניו, גם אם הוא רלוונטי פחות מבעבר. לפי הכתבה, מאזנים שפורסמו לציבור כבר אינם נותנים למשקיע יתרון."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "מניות כאלה הן כקבוצה זולות, אבל יש לבחור ביניהן בזהירות." },
+      "problem": "דעה של המחברים בהווה ובלי ייחוס, בפתיחת פסקה. בהאזנה היא נשמעת כקביעה של הסיכום על מניות של היום.",
+      "evidence": { "url": "book-copy", "excerpt": "Lines 26309-26311: \"common stocks selling well below liquidating value represent on the whole a class of undervalued securities\"" },
+      "proposal": {
+        "old": "מניות כאלה הן כקבוצה זולות, אבל",
+        "new": "מניות כאלה היו לדעת המחברים, כקבוצה, זולות, אבל לדבריהם"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "קניית מניה היא מעשה חד פעמי, והבעלות עליה היא תהליך מתמשך." },
+      "problem": "תרגום כמעט מילולי של משפט שלם בלי סימון. שמונת הציטוטים המסומנים כבר ממלאים את המכסה, ולכן עדיף לנסח מחדש ולא לסמן ציטוט תשיעי.",
+      "evidence": { "url": "book-copy", "excerpt": "Lines 26665-26666: \"The choice of a common stock is a single act; its ownership is a continuing process.\"" },
+      "proposal": {
+        "old": "קניית מניה היא מעשה חד פעמי, והבעלות עליה היא תהליך מתמשך.",
+        "new": "האחריות של בעל מניה, הם מזכירים, אינה נגמרת ברגע הקנייה."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 49, "quote": "סבור שהדוגמאות התיישנו והלקחים לא" },
+      "problem": "קלארמן כותב שרבות מהדוגמאות התיישנו, לא כולן.",
+      "evidence": { "url": "book-copy", "excerpt": "Line 457: \"Although many of the examples are obviously dated, their lessons are timeless.\"" },
+      "proposal": {
+        "old": "סבור שהדוגמאות התיישנו והלקחים לא",
+        "new": "סבור שרבות מהדוגמאות התיישנו, אבל הלקחים לא"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 4, "quote": "אז מניית ההשקעה המובהקת של התעשייה" },
+      "problem": "נשמט \"אולי\" של המחברים.",
+      "evidence": { "url": "book-copy", "excerpt": "Lines 2911-2913: \"perhaps the premier and undoubtedly the longest entrenched investment issue in the industrial field\"" },
+      "proposal": {
+        "old": "אז מניית ההשקעה המובהקת של התעשייה",
+        "new": "אז אולי מניית ההשקעה המובילה של התעשייה"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 19, "quote": "בפועל התוצאות לא היו משביעות רצון, משתי סיבות." },
+      "problem": "נשמט \"בדרך כלל\". המחברים מביאים מיד דוגמאות מוצלחות, וכותבים שהחריגים לכלל שכיחים למדי.",
+      "evidence": { "url": "book-copy", "excerpt": "Lines 12938-12939: \"actual experience with this class has not been generally satisfactory\"; lines 13029-13030" },
+      "proposal": {
+        "old": "בפועל התוצאות לא היו משביעות רצון",
+        "new": "בפועל התוצאות לא היו בדרך כלל משביעות רצון"
+      },
+      "confidence": 0.8
+    }
+  ]
+}

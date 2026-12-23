@@ -1,0 +1,86 @@
+{
+  "slug": "options-futures-and-other-derivatives",
+  "copy_edition": "8th edition, Global Edition, Pearson, 2012 (the summary was not yet written when this file was prepared; edition taken from the task and from qa/copies.json)",
+  "later_editions": [
+    {
+      "edition": "Ninth edition",
+      "year": 2014,
+      "publisher": "Pearson",
+      "isbn": "9780133456318 (as listed by O'Reilly for its online version)",
+      "source_url": "https://oreilly.com/library/view/options-futures-and/9780133456318"
+    },
+    {
+      "edition": "Tenth edition: existence only. Seen as the title and address of a Pearson search result; the page itself loaded without content, so year and changes are NOT verified",
+      "year": null,
+      "publisher": "Pearson",
+      "isbn": "9780134472089 (from the page address, not verified on the page)",
+      "source_url": "https://pearson.com/en-us/subject-catalog/p/options-futures-and-other-derivatives/P200000008765/9780134472089"
+    },
+    {
+      "edition": "Eleventh edition (US)",
+      "year": 2021,
+      "publisher": "Pearson (copyright 2022)",
+      "isbn": "9780136939979 (print), 9780136939917 (eTextbook)",
+      "source_url": "https://www.pearson.com/en-us/subject-catalog/p/marketing-management/P200000005938"
+    },
+    {
+      "edition": "Eleventh edition, Global Edition",
+      "year": 2021,
+      "publisher": "Pearson",
+      "isbn": "9781292410654 (print), 9781292410623 (eTextbook)",
+      "source_url": "https://www.pearson.com/en-gb/subject-catalog/p/options-futures-and-other-derivatives-global-edition/P200000004519/9781292410654"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה האחת עשרה עודכנה בשל הפסקת הליבור: היא דנה בריביות הייחוס ללילה אחד שמחליפות אותו ובשימוש בהן לבניית עקומי ריבית אפס.",
+      "source_url": "https://www-2.rotman.utoronto.ca/~hull/ofodnew/index.html",
+      "evidence": "Author's page for the 11th edition, list of changes: the item on the phasing out of LIBOR, overnight reference rates and zero curves."
+    },
+    {
+      "fact_he": "רוב הדוגמאות ותרגילי סוף הפרק שהשתמשו בליבור הוחלפו בדוגמאות על הריביות החדשות או בדוגמאות כלליות. גם תוכנת DerivaGem מתמקדת פחות בליבור.",
+      "source_url": "https://www-2.rotman.utoronto.ca/~hull/ofodnew/index.html",
+      "evidence": "Author's page, list of changes: items on examples and end-of-chapter problems, and on DerivaGem. Pearson's older US page says the same about the problems."
+    },
+    {
+      "fact_he": "הריביות החדשות נחשבות חסרות סיכון, ואילו הליבור כלל מרווח אשראי משתנה. המהדורה דנה ברצון הבנקים להוסיף מדד למרווחי אשראי, ובהשפעה הצפויה על מודלים להערכת שווי.",
+      "source_url": "https://www-2.rotman.utoronto.ca/~hull/ofodnew/index.html",
+      "evidence": "Author's page, list of changes: the items on the new rates as risk-free, market credit spreads and valuation models."
+    },
+    {
+      "fact_he": "פירסון כתבה בעת הפרסום שריביות הייחוס ללילה אחד יחליפו את הליבור בסוף 2021.",
+      "source_url": "https://www.pearson.com/us/higher-education/program/Hull-Options-Futures-and-Other-Derivatives-RENTAL-11th-Edition/PGM100003054007.html",
+      "evidence": "Pearson page, new and updated features: overnight reference rates that will replace LIBOR at the end of 2021."
+    },
+    {
+      "fact_he": "בפועל פורסמו ערכי הליבור הסינתטי האחרונים ב-30 בספטמבר 2024, וכל 35 ערכי הליבור הופסקו לצמיתות.",
+      "source_url": "https://www.fca.org.uk/news/press-releases/end-libor",
+      "evidence": "\"All 35 LIBOR settings have now permanently ceased.\" FCA press release, first published 01/10/2024. It names SONIA for sterling and SOFR for the dollar."
+    },
+    {
+      "fact_he": "נוספו במהדורה האחת עשרה תנועה בראונית שברית, מודלים של תנודתיות מחוספסת בפרק 27, יישומי למידת מכונה בתמחור ובגידור, ושינויי רגולציה ובהם באזל 4. הטבלאות ונתוני השוק עודכנו.",
+      "source_url": "https://www-2.rotman.utoronto.ca/~hull/ofodnew/index.html",
+      "evidence": "Author's page, list of changes: separate items on each of these topics."
+    },
+    {
+      "fact_he": "במהדורה התשיעית יש פרק 9 בשם OIS Discounting, Credit Issues, and Funding Costs, עם סעיפים על ריבית OIS, על השאלה OIS או ליבור, על CVA ו-DVA כולל בטוחות, ועל עלויות מימון. בעותק של המהדורה השמינית פרק 9 עוסק בשוקי האופציות.",
+      "source_url": "https://oreilly.com/library/view/options-futures-and/9780133456318",
+      "evidence": "O'Reilly table of contents, chapter 9, sections 9.1-9.6. The 8th edition chapter title was compared in the reading notes of the copy."
+    },
+    {
+      "fact_he": "במהדורה התשיעית סעיף 2.5 על שוקי OTC כולל צדדים נגדיים מרכזיים וסליקה דו-צדדית, וסעיף 7.12 כולל סליקה מרכזית של עסקאות החלף.",
+      "source_url": "https://oreilly.com/library/view/options-futures-and/9780133456318",
+      "evidence": "O'Reilly table of contents, sections 2.5 and 7.12. Headings only, no text."
+    },
+    {
+      "fact_he": "במהדורה האחת עשרה פרק 2 נקרא Futures markets and central counterparties, ופרק 9 נקרא XVAs. בעותק של המהדורה השמינית פרק 2 נקרא Mechanics of Futures Markets.",
+      "source_url": "https://www.pearson.com/en-gb/subject-catalog/p/options-futures-and-other-derivatives-global-edition/P200000004519/9781292410654",
+      "evidence": "Pearson table of contents, chapters 2 and 9."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "במהדורה האחת עשרה, שיצאה בשנת אלפיים עשרים ואחת, עודכן הספר לקראת סופה של ריבית הליבור. כך לפי דף הספר של המחבר באתר אוניברסיטת טורונטו. המהדורה שעליה מבוסס הסיכום הזה, השמינית, משתמשת בליבור לכל אורכה. במהדורה החדשה מסביר האל את ריביות הייחוס ללילה אחד שבאו במקומה, וכיצד בונים מהן את עקום הריבית. רוב הדוגמאות והתרגילים שנשענו על הליבור הוחלפו.\n\nלפי אותו דף, ההבדל אינו רק בשם. הריביות החדשות נחשבות חסרות סיכון, ואילו הליבור כלל גם מרווח אשראי שהשתנה עם הזמן. הבנקים היו רוצים להוסיף לריביות החדשות מדד למרווחי האשראי בשוק, וגם בכך עוסקת המהדורה. הרשות הבריטית לפיקוח על התנהלות פיננסית הודיעה שהליבור הגיע לסופו בשלושים בספטמבר אלפיים עשרים וארבע. לכן כל אזכור של ליבור בסיכום הזה מתאר את השוק כפי שהיה כשנכתבה המהדורה השמינית.\n\nגם הלקחים מהמשבר של שנת אלפיים ושמונה קיבלו מקום רחב יותר במבנה הספר, כפי שעולה מתוכני העניינים. במהדורה התשיעית, משנת אלפיים וארבע עשרה, נוסף פרק על היוון לפי ריבית לילה, על סיכון אשראי ועל עלויות מימון, ובו גם סעיף על בטוחות. במהדורה האחת עשרה מופיעים הצדדים הנגדיים המרכזיים, כלומר המסלקות, כבר בשמו של הפרק השני. פרק נפרד בה מוקדש להתאמות שעושים בשווי של נגזרים.",
+  "placement": "Last paragraphs before the sources section, after the closing paragraph on the eighth edition. If space is short, keep paragraphs 1 and 2 (LIBOR) and drop 3. In the body, the first mention of LIBOR should already be anchored in time ('when the eighth edition was written').",
+  "sources_md": "- [Options, Futures, and Other Derivatives, 11th Edition: author's page, University of Toronto](https://www-2.rotman.utoronto.ca/~hull/ofodnew/index.html)\n- [Options, Futures, and Other Derivatives, 11th edition, Pearson](https://www.pearson.com/us/higher-education/program/Hull-Options-Futures-and-Other-Derivatives-RENTAL-11th-Edition/PGM100003054007.html)\n- [Options, Futures, and Other Derivatives, Global Edition, 11th edition, Pearson: contents](https://www.pearson.com/en-gb/subject-catalog/p/options-futures-and-other-derivatives-global-edition/P200000004519/9781292410654)\n- [Options, Futures, and Other Derivatives, Ninth Edition: contents, O'Reilly](https://oreilly.com/library/view/options-futures-and/9780133456318)\n- [The end of LIBOR, Financial Conduct Authority](https://www.fca.org.uk/news/press-releases/end-libor)",
+  "notes": "TWELFTH EDITION: one search found no Pearson or author page for one; Pearson and the author's page still show the 11th. Not proof that none exists. A non-publisher page with '12th edition' in its address appeared in the results and was not opened. TENTH EDITION: what changed is unverified. Do not attribute any change to it. 'Added in the ninth' rests on comparing contents with the copy; the ninth's own 'What's New' heading had no text on the page. CLEARING AND COLLATERAL: no source found describes in words what changed; the author's page does not mention clearing. Paragraph 3 rests only on chapter and section titles. The eighth edition already covers OTC clearing houses, collateral and CVA (per the reading notes), so do not write that these topics are new. LIBOR DATE: Pearson's page says end of 2021; the FCA dates the final end to 30 September 2024. The proposal uses the FCA date. PUBLICATION DATES of the 11th differ on Pearson pages: 22 February 2021, 13 April 2021 (older US page), 5 July 2021 (Global Edition). The proposal says only 2021. The first two ISBNs are from Pearson's current US page. QUOTES: WebFetch returned the author's page as a paraphrase, so its evidence is descriptive, not quoted. GLOSSARY candidate: ליבור (LIBOR), not in qa/glossary.yml. The Hebrew name of the FCA is descriptive, not official. Web calls: 14 of 14 used, two without content (one blocked address, one redirect to Pearson's home page)."
+}

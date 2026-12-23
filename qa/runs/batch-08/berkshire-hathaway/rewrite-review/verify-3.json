@@ -1,0 +1,21 @@
+{
+  "book": "berkshire-hathaway",
+  "round": 3,
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 4,
+    "coverage": 5,
+    "structure": 5,
+    "language": 4,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "בדיקה ממוקדת: שלושת התיקונים מסבב 2 הוחלו כלשונם (שורות 87 ו-103), והמשפטים נכונים וברורים בהקשר. הרצת כל 80 ההכרעות על before.md נותנת בדיוק את הקובץ הנוכחי, ולכן לא השתנה דבר אחר. ה-front matter זהה, lint נקי, 6,985 מילים, 8 ציטוטים. לא נמצאה בעיה חדשה. fidelity נשאר 4 בגלל q1 ו-q2 (blurb ו-subtitle), ו-language נשאר 4 בגלל q3 (שמות שעוד לא במילון), שפתוחות אצל אסף."
+}

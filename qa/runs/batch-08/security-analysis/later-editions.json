@@ -1,0 +1,65 @@
+{
+  "slug": "security-analysis",
+  "copy_edition": "Sixth edition, McGraw-Hill, 2009 (the 1940 text with new essays). No summary existed when this was written; edition taken from the task and from the reader notes on the copy.",
+  "later_editions": [
+    {
+      "edition": "Seventh edition: Principles and Techniques",
+      "year": 2023,
+      "publisher": "McGraw Hill",
+      "isbn": "9781264932405",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/security-analysis-seventh-edition-principles-techniques"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה השביעית יצאה ב-31 במאי 2023 בהוצאת מקגרו היל. על השער: גרהם, דוד, סת' קלארמן ווורן באפט.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/security-analysis-seventh-edition-principles-techniques",
+      "evidence": "Product page: 7th Edition, (c) 2023, Published May 31, 2023; byline Graham, Dodd, Klarman, Buffett; print ISBN 9781264932405"
+    },
+    {
+      "fact_he": "לפי דף ההוצאה, משקיעי ערך בני זמננו דנים בה בהשפעת גרהם ודוד על השווקים של היום. הדף אינו נוקב בשמות המאמרים ומחבריהם.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/security-analysis-seventh-edition-principles-techniques",
+      "evidence": "Overview: \"features the ideas and methods of today's masters of value investing\""
+    },
+    {
+      "fact_he": "סת' קלארמן ערך את המהדורה השביעית.",
+      "source_url": "https://www.institutionalinvestor.com/index%2Ephp/article/2c174jip5j2kj8ilug8ao/portfolio/seth-klarman-on-what-makes-a-value-investor-and-committing-sacrilege-in-new-edition-of-security-analysis",
+      "evidence": "Institutional Investor, Julie Segal, August 10, 2023: the article names Klarman as editor of the seventh edition"
+    },
+    {
+      "fact_he": "קלארמן כתב בה על ניתוח המאזן. לדבריו הניתוח עדיין תקף, אבל מאזנים שפורסמו לציבור כבר אינם נותנים למשקיע יתרון.",
+      "source_url": "https://www.institutionalinvestor.com/index%2Ephp/article/2c174jip5j2kj8ilug8ao/portfolio/seth-klarman-on-what-makes-a-value-investor-and-committing-sacrilege-in-new-edition-of-security-analysis",
+      "evidence": "\"There is a little bit of sacrilege in my chapter on balance sheet.\" The rest is reported on the page and paraphrased here"
+    },
+    {
+      "fact_he": "קלארמן מבחין בין השינוי המחזורי שגרהם התמודד איתו לבין השיבוש הטכנולוגי של היום, שעלול לחסל עסק.",
+      "source_url": "https://www.institutionalinvestor.com/index%2Ephp/article/2c174jip5j2kj8ilug8ao/portfolio/seth-klarman-on-what-makes-a-value-investor-and-committing-sacrilege-in-new-edition-of-security-analysis",
+      "evidence": "\"is it helping this business or is it killing off this business?\""
+    },
+    {
+      "fact_he": "הווארד מארקס כתב את המבוא לחלק על השקעות בעלות ערך קבוע (גם במהדורה השישית הוא כתב את המבוא לחלק הזה).",
+      "source_url": "https://www.institutionalinvestor.com/index%2Ephp/article/2c174jip5j2kj8ilug8ao/portfolio/seth-klarman-on-what-makes-a-value-investor-and-committing-sacrilege-in-new-edition-of-security-analysis",
+      "evidence": "Article: Marks wrote an introduction to the section on fixed value investments. The sixth-edition detail is from the reader notes on the copy"
+    },
+    {
+      "fact_he": "מקור חלש יותר (חנות ספרים): קלארמן הוא העורך הראשי, ולצידו הווארד מארקס, ג'יימס גרנט, רוג'ר לואנסטיין ועוד עשרה כותבים.",
+      "source_url": "https://www2.sack.de/graham-dodd-klarman-security-analysis-seventh-edition-principles-and-techniques/9781264932405",
+      "evidence": "Bookseller description: lead editor Seth Klarman; Marks, Grant and Lowenstein \"plus 10 other contributors\" (as reported by WebFetch); foreword by Buffett; 800 pages"
+    },
+    {
+      "fact_he": "מקור חלש יותר (חנות ספרים): הבסיס הוא המהדורה השנייה, כלומר נוסח 1940. פרקים ממנה שהושמטו מהדפוס זמינים להורדה.",
+      "source_url": "https://www2.sack.de/graham-dodd-klarman-security-analysis-seventh-edition-principles-and-techniques/9781264932405",
+      "evidence": "\"Chapters from the second edition excluded from this one will be featured as an easy-to-access downloadable resource.\" The page itself does not give the year 1940"
+    },
+    {
+      "fact_he": "מקור חלש יותר (חנות ספרים): נוספו פרקים על השקעה בינלאומית, על המפגש בין השקעות ציבוריות לפרטיות ועל ניהול קרנות צמיתות. שלושה עשר פרקים ונספח זמינים רק ברשת.",
+      "source_url": "https://www.betterworldbooks.com/product/detail/security-analysis-seventh-edition-principles-and-techniques-9781264932405/new",
+      "evidence": "Contents: International Investing; At the Intersection of Public and Private Investing: A Case Study; Endowment Management Principles and Practice. Also lists the Preface and Introduction to the Second Edition"
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "הסיכום הזה מבוסס על המהדורה השישית. בשנת אלפיים עשרים ושלוש יצאה בהוצאת מקגרו היל מהדורה שביעית, ולפי דף ההוצאה, משקיעי ערך בני זמננו דנים בה בהשפעה של גרהם ודוד על השווקים של היום. את המהדורה ערך סת' קלארמן.\n\nבכתבה במגזין אינסטיטושנל אינווסטור מאותה שנה, קלארמן מספר שיש קצת חילול קודש בפרק שכתב על המאזן. ניתוח המאזן נשאר תקף בעיניו, אבל מאזנים שפורסמו לציבור כבר אינם נותנים למשקיע יתרון. הוא מוסיף שגרהם התמודד בעיקר עם שינוי מחזורי, ואילו היום צריך לשאול אם הטכנולוגיה עוזרת לעסק או מחסלת אותו.",
+  "placement": "הפסקאות האחרונות לפני פרק המקורות. הסיכום עוד לא נכתב, ולכן אין פסקה לצטט. אם הסיכום מציג את ניתוח המאזן כיתרון למשקיע, כדאי שהפסקה השנייה תבוא מיד אחריו.",
+  "sources_md": "- [Security Analysis, Seventh Edition (McGraw Hill, 2023), publisher's page](https://www.mheducation.com/highered/mhp/product/security-analysis-seventh-edition-principles-techniques)\n- [Seth Klarman on What Makes a Value Investor and Committing 'Sacrilege' in New Edition of 'Security Analysis' (Institutional Investor, 2023)](https://www.institutionalinvestor.com/index%2Ephp/article/2c174jip5j2kj8ilug8ao/portfolio/seth-klarman-on-what-makes-a-value-investor-and-committing-sacrilege-in-new-edition-of-security-analysis)",
+  "notes": "1) Base text: neither the publisher's page nor Institutional Investor says which text the seventh edition uses. That it is the second edition (1940) rests on two booksellers' pages (sack.de, betterworldbooks.com), which are outside the allowed source list, so it is left out of proposed_he. The year 1940 for the second edition comes from the copy. 2) Contributors: the full list, and who wrote which essay, was not verified. Only Klarman (balance sheet) and Marks (fixed-value investments) are tied to a topic; the ten other contributors are unnamed on the pages read. 3) The contents page was read through a WebFetch summary: it names Parts I to VII but gives eight page numbers for the part introductions, so do not state the number of parts. 4) By the same contents list, 13 chapters plus the appendix are online only, against 11 chapters plus the appendix on the CD of the sixth edition. Two extra ones are 'Technique of Selecting Preferred Stocks for Investment' and 'Income Bonds and Guaranteed Securities'. 5) In the sixth edition Bruce Greenwald wrote the balance-sheet essay; do not mix it with Klarman's. 6) 'חילול קודש' translates Klarman's 'a little bit of sacrilege'. 7) 12 of 12 web calls used."
+}
