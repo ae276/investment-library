@@ -123,5 +123,6 @@ rerecorded: 2026-12-20
 - [The Warren Buffett Way, Third edition. Library catalog record (contents, forewords), Middle Tennessee State University](https://find.mtsu.edu/vufind/Record/in00006053706/Details)
 - [The Warren Buffett Way, 30th Anniversary Edition. Wiley, April 2024. ISBN 9781394239849. Wiley-VCH publisher page (what's new and table of contents)](https://wiley-vch.de/en/areas-interest/finance-economics-law/the-warren-buffett-way-30th-anniversary-edition-978-1-394-23984-9)
 - [Warren Buffett, legendary investor and philanthropist, dies at 96. ABC7 (ABC News), December 2026](https://abc7.com/story/warren-buffett-legendary-investor-philanthropist-dies-age-96/20108246/)
+- [Berkshire Hathaway press release via Business Wire, "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus", December 1, 2026](https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-announces-passing-warren-230100518.html)
 
 </div>

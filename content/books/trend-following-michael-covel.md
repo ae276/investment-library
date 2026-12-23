@@ -153,6 +153,7 @@ qa_date: 2026-12-23
 
 - Covel, Michael W. Trend Following (Updated Edition): Learn to Make Millions in Up or Down Markets. Foreword by Larry Hite. FT Press (Pearson Education), 2009. First printing February 2009. ISBN 978-0-13-702018-8.
 - [ABC News, December 2026: Warren Buffett dies at 96; background for the past tense only](https://abc7.com/story/warren-buffett-legendary-investor-philanthropist-dies-age-96/20108246/)
+- [Berkshire Hathaway press release via Business Wire, "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus", December 1, 2026](https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-announces-passing-warren-230100518.html)
 - [Simons Foundation, May 2024: Jim Simons dies at 86; background for the time anchor only](https://www.simonsfoundation.org/2024/05/10/simons-foundation-co-founder-mathematician-and-investor-jim-simons-dies-at-86)
 - [Reason Foundation: In Memoriam, Bill Dunn; background for the past tense only](https://reason.org/commentary/in-memoriam-bill-dunn/)
 - [Reserve Bank of Australia, Bulletin, November 1995: the size of the Barings losses](https://www.rba.gov.au/publications/bulletin/1995/nov/1.html)

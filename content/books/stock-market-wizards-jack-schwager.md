@@ -139,5 +139,6 @@ rerecorded: 2026-12-20
 - [Open Library, editions of Stock Market Wizards (incl. 2003 revised and updated paperback)](https://openlibrary.org/works/OL1900674W)
 - [Open Road Media / HarperCollins, 2009 e-book page](https://openroadmedia.com/ebook/stock-market-wizards/9780061857188)
 - [ABC7 / ABC News: Warren Buffett dies at 96, December 2026 (background only)](https://abc7.com/story/warren-buffett-legendary-investor-philanthropist-dies-age-96/20108246/)
+- [Berkshire Hathaway press release via Business Wire, "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus", December 1, 2026](https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-announces-passing-warren-230100518.html)
 
 </div>

@@ -134,5 +134,6 @@ rerecorded: 2026-12-20
 
 - Lowenstein, Roger. Buffett: The Making of an American Capitalist. Random House Trade Paperbacks, 2008 (first published by Random House, 1995; with a new Afterword, January 2008). eISBN 978-0-8041-5060-6.
 - [ABC7 / ABC News: "Warren Buffett, legendary investor and philanthropist, dies at 96" (December 2026)](https://abc7.com/story/warren-buffett-legendary-investor-philanthropist-dies-age-96/20108246/)
+- [Berkshire Hathaway press release via Business Wire, "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus", December 1, 2026](https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-announces-passing-warren-230100518.html)
 
 </div>

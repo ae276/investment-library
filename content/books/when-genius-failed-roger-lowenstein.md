@@ -140,5 +140,6 @@ rerecorded: 2026-12-20
 
 - Lowenstein, Roger. When Genius Failed: The Rise and Fall of Long-Term Capital Management. New York: Random House, 2000. E-book edition including "Afterword, 2010". eISBN 978-0-375-50644-4.
 - [ABC7 / ABC News, "Warren Buffett, legendary investor and philanthropist, dies at 96", December 2, 2026](https://abc7.com/story/warren-buffett-legendary-investor-philanthropist-dies-age-96/20108246/)
+- [Berkshire Hathaway press release via Business Wire, "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus", December 1, 2026](https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-announces-passing-warren-230100518.html)
 
 </div>
