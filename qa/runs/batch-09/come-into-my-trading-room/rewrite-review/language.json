@@ -1,0 +1,248 @@
+{
+  "book": "come-into-my-trading-room",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, טבעית ורובה תקינה, והמונחים עקביים. יש שני משפטים שנקראים בקריאה ראשונה במשמעות אחרת (\"ההקדמה\" בפסקה 3, \"צריך לדעת אלדר\" בפסקה 52) ועוד כמה ניסוחים מגושמים או דו-משמעיים בהאזנה. כולם ניתנים לתיקון נקודתי.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 3, "quote": "היתרון של המשקיע הוא ההקדמה" },
+      "problem": "\"ההקדמה\" נשמעת כמבוא לספר, והמשפט לא מובן בקריאה ראשונה. הכוונה היא שהמשקיע מקדים אחרים.",
+      "proposal": { "old": "היתרון של המשקיע הוא ההקדמה: הוא כבר בפנים", "new": "היתרון של המשקיע הוא שהוא מקדים אחרים: הוא כבר בפנים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 52, "quote": "צריך לדעת אלדר תוכנית כתובה" },
+      "problem": "סדר המילים יוצר את הצירוף \"צריך לדעת\" (to know). המאזין ישמע שצריך להכיר את אלדר או את התוכנית.",
+      "proposal": { "old": "מי שרוצה להתקדם צריך לדעת אלדר תוכנית כתובה.", "new": "לדעת אלדר, מי שרוצה להתקדם זקוק לתוכנית כתובה." },
+      "confidence": 0.98
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "המחיר הוא דרישה למשמעת גבוהה במיוחד" },
+      "problem": "בטקסט על מסחר \"המחיר\" נשמע כמחיר בשוק, ולא כעלות של השיטה.",
+      "proposal": { "old": "המחיר הוא דרישה למשמעת גבוהה במיוחד, ולכן השיטה אינה מתאימה לדעתו לכל אחד.", "new": "השיטה דורשת משמעת גבוהה במיוחד, ולכן אינה מתאימה לדעתו לכל אחד." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "ומשעה לשארית החודש את מי שהפסיד" },
+      "problem": "בלי ניקוד \"ומשעה\" נקרא בקלות \"ומשעה\" במשמעות \"ומן השעה\".",
+      "proposal": { "old": "ומשעה לשארית החודש את מי שהפסיד יותר מדי", "new": "ומרחיק מהמסחר עד סוף החודש את מי שהפסיד יותר מדי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "קבוצה של סוחרים תוך יומיים" },
+      "problem": "\"סוחרים תוך יומיים\" נשמע כ\"סוחרים בתוך שני ימים\".",
+      "proposal": { "old": "קבוצה של סוחרים תוך יומיים", "new": "קבוצה של סוחרים תוך יוֹמִיִּים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "הסוחרים התוך יומיים" },
+      "problem": "אותה דו-משמעות: \"יומיים\" עלול להיקרא כשני ימים.",
+      "proposal": { "old": "הסוחרים התוך יומיים", "new": "הסוחרים התוך יוֹמִיִּים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "שמניית דל, אז בעשרים דולר" },
+      "problem": "שם החברה כתוב כאן בלי ניקוד ובפסקה 3 כ\"דֶל\". בלי ניקוד הוא נקרא \"דַּל\".",
+      "proposal": { "old": "שמניית דל, אז", "new": "שמניית דֶל, אז" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "הוא הימר נגדה, וכעבור שנה יצא בשמונים." },
+      "problem": "\"יצא בשמונים\" לא מובן: לא ברור מי יצא וממה. בספר: הפרופסור כיסה את השורט בשמונים.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2051: a year later the professor covered at 80" },
+      "proposal": { "old": "הוא הימר נגדה, וכעבור שנה יצא בשמונים.", "new": "הוא הימר על ירידה, וכעבור שנה סגר את העסקה במחיר של שמונים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "מפני מה שבאמת אי אפשר לצפות אמורים להגן" },
+      "problem": "מבנה הפוך שקשה לפענח בהאזנה.",
+      "proposal": { "old": "מפני מה שבאמת אי אפשר לצפות אמורים להגן פקודת העצירה וגודל העסקה.", "new": "ומפני הפתעות שבאמת אי אפשר לצפות, אמורים להגן פקודת העצירה וגודל העסקה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "ולא רבים מסוגלים להם לאורך זמן" },
+      "problem": "\"מסוגלים להם\" אינו צירוף תקין אחרי שמות העצם \"סבלנות וביטחון\".",
+      "proposal": { "old": "ולא רבים מסוגלים להם לאורך זמן", "new": "ולא לרבים יש אותם לאורך זמן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "הוא שם שלושים אלף דולר במניות דֶל" },
+      "problem": "\"שם\" בלשון דיבור, ובלי ניקוד נקרא גם \"שָם\".",
+      "proposal": { "old": "הוא שם שלושים אלף דולר", "new": "הוא השקיע שלושים אלף דולר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "לכן גם הפסקה היא בעיניו החלטה טובה, ורבים מהמצליחים לוקחים אותה." },
+      "problem": "\"הפסקה\" עלולה להיקרא \"הַפִּסְקָה\", ו\"לוקחים אותה\" הוא תרגום מילולי.",
+      "proposal": { "old": "לכן גם הפסקה היא בעיניו החלטה טובה, ורבים מהמצליחים לוקחים אותה.", "new": "לכן גם לצאת להפסקה הוא בעיניו החלטה טובה, ורבים מהמצליחים עושים זאת." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "על מניות יש לו כלל שאינו זז" },
+      "problem": "\"כלל שאינו זז\" אינו ביטוי עברי. המקובל: \"כלל ברזל\".",
+      "proposal": { "old": "על מניות יש לו כלל שאינו זז:", "new": "על מניות יש לו כלל ברזל:" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "ומהניסיון שלו הוא מוסיף, שהון שנבנה מקניית אופציות עוד לא ראה." },
+      "problem": "משפט מגושם עם מושא בסוף ופסיק מיותר.",
+      "proposal": { "old": "ומהניסיון שלו הוא מוסיף, שהון שנבנה מקניית אופציות עוד לא ראה.", "new": "והוא מוסיף שמניסיונו, עוד לא ראה הון שנבנה מקניית אופציות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "שלדבריו ספרות המסחר לא פירטה לפניו" },
+      "problem": "\"לפניו\" עמום: לפני אלדר או בפניו.",
+      "evidence": { "url": "book-copy", "excerpt": "line 307: has never before been spelled out in trading literature" },
+      "proposal": { "old": "שלדבריו ספרות המסחר לא פירטה לפניו: העלויות.", "new": "שלדבריו לא פורט קודם בספרות המסחר: העלויות." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "הפסד מעסקה קצרה שהועבר לתיק ארוך טווח" },
+      "problem": "בהקשר של מסחר \"עסקה קצרה\" עלולה להתפרש כמכירה בחסר. הניגוד הוא לטווח ארוך.",
+      "proposal": { "old": "הפסד מעסקה קצרה שהועבר", "new": "הפסד מעסקה לטווח קצר שהועבר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "סוחרים מפסידים, רבים מהם, מתרגזים" },
+      "problem": "תחביר מקוטע שנשמע לא טבעי.",
+      "proposal": { "old": "סוחרים מפסידים, רבים מהם, מתרגזים", "new": "רבים מהסוחרים המפסידים מתרגזים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "אף שמעולם לא עשה זאת קודם" },
+      "problem": "אחרי \"התחילו\" ברבים, לשון היחיד \"עשה\" לא ברורה: הכוונה לאלדר בלבד.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2697: I never had to revive anyone before" },
+      "proposal": { "old": "אף שמעולם לא עשה זאת קודם, כי מאחוריו היו", "new": "אף שאלדר מעולם לא עשה זאת קודם, כי מאחוריו היו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "כשהוא מגיע לפי שלושה מהממוצע" },
+      "problem": "\"מגיע לפי שלושה\" נשמע כ\"לפי שלושה\" (according to).",
+      "proposal": { "old": "כשהוא מגיע לפי שלושה מהממוצע", "new": "כשהוא גדול פי שלושה מהממוצע" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "ולהפוך אותה למדידה פרטית" },
+      "problem": "\"מדידה פרטית\" לא ברור. הכוונה למדד משלו.",
+      "proposal": { "old": "ולהפוך אותה למדידה פרטית", "new": "ולהפוך אותה למדד משלו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "ורק מעל רווח יציב. מתחילים, לדבריו, מנסים לבנות ממנה כלפי מטה." },
+      "problem": "חסר פועל ב\"ורק מעל רווח יציב\", ו\"לבנות ממנה כלפי מטה\" קשה להבנה.",
+      "proposal": { "old": "ורק מעל רווח יציב. מתחילים, לדבריו, מנסים לבנות ממנה כלפי מטה.", "new": "ונבנית רק מעל רווח יציב. מתחילים, לדבריו, מנסים להתחיל ממנה ולבנות מלמעלה למטה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "בפועל הוא עוצר בארבע מאות" },
+      "problem": "\"עוצר\" מתבלבל כאן עם פקודת העצירה. הכוונה למספר המניות.",
+      "proposal": { "old": "בפועל הוא עוצר בארבע מאות", "new": "בפועל הוא מסתפק בארבע מאות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "החלק מההון שסיכון שלו נותן" },
+      "problem": "\"שסיכון שלו\" אינו תקין.",
+      "proposal": { "old": "החלק מההון שסיכון שלו נותן את הצמיחה הגדולה ביותר", "new": "החלק מההון שהסיכון בו מניב את הצמיחה הגדולה ביותר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "ומי שמנסה לסחוט יותר מחשבון קטן" },
+      "problem": "בקריאה ראשונה נשמע \"לסחוט יותר מאשר חשבון קטן\".",
+      "proposal": { "old": "ומי שמנסה לסחוט יותר מחשבון קטן נוטה", "new": "ומי שמנסה לסחוט מחשבון קטן תשואה גבוהה יותר נוטה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "הכדור הראשון הוא הממוצע הנע המעריכי" },
+      "problem": "דימוי הכדורים הוצג בפסקה 19, ופסקה 20 עוסקת בטווחי זמן. כדאי להזכיר את המחסנית.",
+      "proposal": { "old": "הכדור הראשון הוא הממוצע", "new": "הכדור הראשון במחסנית הוא הממוצע" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 17, "quote": "שנוצרת בין קונים, מוכרים, ומתלבטים" },
+      "problem": "פסיק מיותר לפני ו\"ו החיבור.",
+      "proposal": { "old": "בין קונים, מוכרים, ומתלבטים", "new": "בין קונים, מוכרים ומתלבטים" },
+      "confidence": 0.8
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Alexander Elder", "he": "אלדר", "variants": ["אלדער"] }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "book": "come-into-my-trading-room",
+  "reviewer": "audio",
+  "scores": {
+    "audio": 2
+  },
+  "gates": {
+    "audio": "fail"
+  },
+  "summary": "lint נקי (0 ממצאים). נוספו 14 ממצאים: 5 major, 8 minor, 1 style. הבולט: מילים ושמות שייקראו כמילה אחרת (מרק, לפי, משעה, דל, אם). השער נכשל בגלל audio-05 (major מכלל 4); כל הממצאים הם תיקונים נקודתיים.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "dimension": "audio",
+      "severity": "major",
+      "rule": 11,
+      "location": {
+        "paragraph": 8,
+        "quote": "היו לו חמישים אלף מרק"
+      },
+      "problem": "\"מרק\" (המטבע) ייקרא מָרָק, מאכל, פעמיים באותה פסקה.",
+      "proposals": [
+        {
+          "old": "היו לו חמישים אלף מרק",
+          "new": "היו לו חמישים אלף מארק גרמני"
+        },
+        {
+          "old": "באלפיים מרק בחודש",
+          "new": "באלפיים מארק בחודש"
+        }
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "audio-02",
+      "dimension": "audio",
+      "severity": "major",
+      "rule": 11,
+      "location": {
+        "paragraph": 35,
+        "quote": "כשהוא מגיע לפי שלושה מהממוצע"
+      },
+      "problem": "\"לפי שלושה\" ייקרא \"לְפִי שלושה\" (על פי שלושה), והכוונה לפי שלושה: המשפט מאבד את משמעותו.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 6641: \"three times above the average\""
+      },
+      "proposal": {
+        "old": "כשהוא מגיע לפי שלושה מהממוצע",
+        "new": "כשהוא מגיע לרמה של פי שלושה מהממוצע"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "audio-03",
+      "dimension": "audio",
+      "severity": "major",
+      "rule": 11,
+      "location": {
+        "paragraph": 43,
+        "quote": "ומשעה לשארית החודש את מי שהפסיד"
+      },
+      "problem": "\"ומשעה\" (מַשְׁעֶה) ייקרא \"וּמִשָּׁעָה\" (משעה מסוימת).",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 9639: \"trading privileges are suspended for the rest of the month\""
+      },
+      "proposal": {
+        "old": "ומשעה לשארית החודש את מי שהפסיד יותר מדי",
+        "new": "ומי שהפסיד יותר מדי מורחק ממסחר עד סוף החודש"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "audio-04",
+      "dimension": "audio",
+      "severity": "major",
+      "rule": 11,
+      "location": {
+        "paragraph": 12,
+        "quote": "שמניית דל, אז בעשרים דולר"
+      },
+      "problem": "שם החברה Dell בלי ניקוד ייקרא \"מניית דַּל\" (מניה ענייה). בפסקה 3 השם מנוקד, וכאן לא. באותה פסקה \"הוא הימר\" ו\"יצא בשמונים\" נשמעים כאילו הברוקר הימר, ושמדובר בשנות השמונים.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 2051: \"a year later the professor covered at 80\""
+      },
+      "proposals": [
+        {
+          "old": "שמניית דל, אז בעשרים דולר",
+          "new": "שמניית דֶל, אז בעשרים דולר"
+        },
+        {
+          "old": "הוא הימר נגדה, וכעבור שנה יצא בשמונים.",
+          "new": "הפרופסור הימר נגדה, וכעבור שנה יצא מהעסקה במחיר של שמונים דולר."
+        }
+      ],
+      "confidence": 0.9
+    },
+    {
+      "id": "audio-05",
+      "dimension": "audio",
+      "severity": "major",
+      "rule": 4,
+      "location": {
+        "paragraph": 24,
+        "quote": "המתנד אם איי סי די, שפיתח"
+      },
+      "problem": "האות M כתובה \"אם\" וייקרא \"אִם\": \"המתנד, אם איי...\". זה שם הכלי המרכזי בפסקה. ניקוד חלקי פותר. אם המילון יעודכן, לעדכן גם את הרשומה שלו.",
+      "proposal": {
+        "old": "המתנד אם איי סי די, שפיתח",
+        "new": "המתנד אֶם איי סי די, שפיתח"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "audio-06",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 11,
+      "location": {
+        "paragraph": 23,
+        "quote": "מניית איי או אל היה ברוחב"
+      },
+      "problem": "ב\"איי או אל\" (AOL) המילה \"או\" תיקרא \"אוֹ\" במובן של ברירה, והשם נשמע כמו שתי אפשרויות. ניקוד לא ישנה את ההגייה, ולכן מוצע לומר את שם החברה. באותה פסקה חסרה היחידה אחרי \"שלוש\".",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 4098: AOL; שם החברה המלא (America Online) הוא ידע כללי, לא מהספר"
+      },
+      "proposals": [
+        {
+          "old": "מניית איי או אל היה",
+          "new": "מניית אמריקה אונליין היה"
+        },
+        {
+          "old": "היה ברוחב שלוש בלבד",
+          "new": "היה ברוחב שלוש נקודות בלבד"
+        }
+      ],
+      "confidence": 0.75
+    },
+    {
+      "id": "audio-07",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 10,
+      "location": {
+        "paragraph": 24,
+        "quote": "שפיתח ג'רלד אפל"
+      },
+      "problem": "השם Appel עלול להיקרא \"אָפֵל\" (חשוך) או \"אֵפֶּל\".",
+      "proposal": {
+        "old": "שפיתח ג'רלד אפל",
+        "new": "שפיתח ג'רלד אָפֵּל"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "audio-08",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 10,
+      "location": {
+        "paragraph": 36,
+        "quote": "לקרן לונג טרם קפיטל"
+      },
+      "problem": "\"טרם\" (Term) ייקרא \"טֶרֶם\" (לפני ש).",
+      "proposal": {
+        "old": "לונג טרם קפיטל",
+        "new": "לונג טֶרְם קפיטל"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "audio-09",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 11,
+      "location": {
+        "paragraph": 33,
+        "quote": "ושינה בלי הפתעות"
+      },
+      "problem": "\"ושינה\" עלול להיקרא \"וְשִׁנָּה\" (שינה משהו) במקום שֵׁנָה.",
+      "proposal": {
+        "old": "ושינה בלי הפתעות",
+        "new": "ושנת לילה בלי הפתעות"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "audio-10",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 11,
+      "location": {
+        "paragraph": 3,
+        "quote": "הוא שם שלושים אלף דולר"
+      },
+      "problem": "\"הוא שם\" עלול להיקרא \"הוא שָׁם\" או \"שֵׁם\".",
+      "proposal": {
+        "old": "הוא שם שלושים אלף דולר במניות",
+        "new": "הוא השקיע שלושים אלף דולר במניות"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "audio-11",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 11,
+      "location": {
+        "paragraph": 39,
+        "quote": "הגיעו ביום שני לשבע עשרה"
+      },
+      "problem": "\"לשבע עשרה\" בלי יחידה נשמע כמו שעה או תאריך.",
+      "proposal": {
+        "old": "הגיעו ביום שני לשבע עשרה",
+        "new": "הגיעו ביום שני למחיר של שבע עשרה נקודות"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "audio-12",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 11,
+      "location": {
+        "paragraph": 12,
+        "quote": "מפני מה שבאמת אי אפשר לצפות"
+      },
+      "problem": "הפתיחה \"מפני מה\" נשמעת כשאלה (\"מפני מה?\" = למה) והמשפט קשה לפענוח באוזן.",
+      "proposal": {
+        "old": "מפני מה שבאמת אי אפשר לצפות אמורים להגן פקודת העצירה וגודל העסקה.",
+        "new": "ומה שבאמת אי אפשר לצפות? מפניו אמורים להגן פקודת העצירה וגודל העסקה."
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "audio-13",
+      "dimension": "audio",
+      "severity": "minor",
+      "rule": 11,
+      "location": {
+        "paragraph": 11,
+        "quote": "מציג את שלוש הרגליים כשרפרף אחד"
+      },
+      "problem": "\"כשרפרף\" (כִּשְׁרַפְרַף) קשה לפענוח באוזן ובקריאה אוטומטית.",
+      "proposal": {
+        "old": "מציג את שלוש הרגליים כשרפרף אחד",
+        "new": "מציג את שלוש הרגליים כחלקים של שרפרף אחד"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "audio-14",
+      "dimension": "audio",
+      "severity": "style",
+      "rule": "listening-structure",
+      "location": {
+        "paragraph": 5,
+        "quote": "ומהניסיון שלו הוא מוסיף, שהון"
+      },
+      "problem": "סדר המילים \"שהון שנבנה מקניית אופציות עוד לא ראה\" קשה למעקב בהאזנה.",
+      "proposal": {
+        "old": "ומהניסיון שלו הוא מוסיף, שהון שנבנה מקניית אופציות עוד לא ראה.",
+        "new": "ומניסיונו הוא מוסיף: עוד לא ראה הון שנבנה מקניית אופציות."
+      },
+      "confidence": 0.5
+    }
+  ]
+}

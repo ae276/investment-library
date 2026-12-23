@@ -1,0 +1,59 @@
+{
+  "book": "come-into-my-trading-room",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 56 הפסקאות הושוו לשורות המתאימות בעותק (מהדורת Wiley, 2002). נבדקו בערך 300 טענות (הערכה, לא ספירה מכנית): שנים, סכומים, אחוזים, שמות, סיפורים, כללים, 7 ציטוטים ושש העסקאות. כולן נמצאו מבוססות בעותק, פרט ל-5 אי-דיוקים קטנים שמפורטים כאן. אף אחד מהם אינו נוגע במספר או בכלל שהטיעון נשען עליו. לא נמצאה טענה שלא ניתנת לאימות. נתוני הכישלון, תוצאות העסקאות והסיפורים על סוחרים נבדקו רק מול הספר, והסיכום מייחס אותם לאלדר. חיפוש ברשת שימש רק לממצא facts-05.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "העצה המקובלת, מעט מתחת לשפל האחרון, נראית לו צפופה מדי" },
+      "problem": "אלדר אינו טוען שהעצירה המקובלת קרובה מדי למחיר, אלא שהיא במקום גלוי שבו מצטברות עצירות של רבים. הוא אף מציע להציב אותה קצת קרוב יותר או קצת רחוק יותר. המילה צפופה נשמעת כמו הדוקה, ומשנה את הנימוק.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6942-6944: Placing stops at obvious levels is not a good idea. You are better off placing them a bit closer to protect capital or a bit farther" },
+      "proposal": { "old": "נראית לו צפופה מדי", "new": "נראית לו גלויה מדי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "בשיטה שהכניסה לשניים מעמיתיו יותר ממיליון דולר בחודש לכל אחד" },
+      "problem": "הספר אומר ששני הסוחרים המובילים הכניסו יותר ממיליון דולר בכל חודש. הוא אינו אומר שהסכום הוא לכל אחד מהם, וייתכן שהכוונה לשניהם יחד.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 9773-9774: It worked so well that its two top traders took in more than a million dollars each month." },
+      "proposal": { "old": "יותר ממיליון דולר בחודש לכל אחד", "new": "יותר ממיליון דולר בחודש" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "למתחילים הוא מציע תירס, סוכר ונחושת" },
+      "problem": "נשמט הסייג על נחושת: אלדר מציע אותה למתחילים רק בשנה רגועה, ובמקום אחר (שורות 11047-11048) הוא מציין שבזמן גאות כלכלית היא אינה שקטה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 8799-8801: In North America, corn, sugar, and, in a slow year, copper are good markets for beginners" },
+      "proposal": { "old": "למתחילים הוא מציע תירס, סוכר ונחושת, שווקים נזילים וזולים יחסית.", "new": "למתחילים הוא מציע תירס, סוכר, ובשנה רגועה גם נחושת, שווקים נזילים וזולים יחסית." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "ושל ההיסטוגרמה, שמייצגת תאוצה" },
+      "problem": "בספר ההיסטוגרמה מייצגת מומנטום, לא תאוצה. התאוצה מתוארת שם כתוצאה של שני המדדים יחד, כששניהם עולים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6382-6383: The Impulse System combines two simple but powerful indicators. One measures market inertia, the other its momentum." },
+      "proposal": { "old": "ושל ההיסטוגרמה, שמייצגת תאוצה", "new": "ושל ההיסטוגרמה, שמייצגת מומנטום, כלומר את עוצמת התנועה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "בעקבות שרלוק הולמס והרמז על הכלב שלא נבח" },
+      "problem": "הטקסט נאמן לספר, אבל הטעות היא של אלדר (שורות 4366-4369): הרמז על הכלב שלא נבח מופיע בסיפור Silver Blaze, ולא בכלבם של בני בסקרוויל. מי ששומע את המשפט יבין שהרמז בא מהרומן. העורך כבר רשם זאת ב-rewrite-map.json, אבל המאזין אינו מקבל שום הערה. מוצע לתקן בפרק המקורות בלבד, בלי לשנות את הטקסט המוקרא.",
+      "evidence": { "url": "https://etc.usf.edu/lit2go/40/the-memoirs-of-sherlock-holmes/573/adventure-1-silver-blaze/", "excerpt": "\"The dog did nothing in the night-time.\" \"That was the curious incident,\" remarked Sherlock Holmes." },
+      "proposal": { "old": "לא נוסף לגוף הטקסט מידע מחוץ לספר.", "new": "לא נוסף לגוף הטקסט מידע מחוץ לספר. הרמז על הכלב שלא נבח, שאלדר מייחס ל\"כלבם של בני בסקרוויל\", מופיע למעשה בסיפור אחר של ארתור קונן דויל, Silver Blaze." },
+      "confidence": 0.9
+    }
+  ]
+}
