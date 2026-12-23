@@ -1,0 +1,168 @@
+{
+  "book": "beyond-candlesticks",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה וטבעית, ושמות התבניות זהים לקורס הנרות ולרשומות המילון. יש משפט אחד שבו נושא לא ברור משנה את המשמעות (פסקה 12), ועוד תיקונים קטנים ונקודתיים בדקדוק ובניסוח.",
+  "glossary_candidates": [
+    {"en": "three-line break chart", "he": "גרף שבירת שלושה קווים", "variants": ["גרף שלושת הקווים"]},
+    {"en": "turnaround line", "he": "קו מפנה", "variants": []},
+    {"en": "renko", "he": "רֶנְקוֹ", "variants": ["רנקו"]},
+    {"en": "kagi", "he": "קָאגִי", "variants": ["קאגי"]},
+    {"en": "point-and-figure chart", "he": "גרף הנקודה והספרה", "variants": ["נקודה וספרה"]},
+    {"en": "disparity index", "he": "מדד המרחק", "variants": []},
+    {"en": "divergence index", "he": "מדד ההתרחקות", "variants": []},
+    {"en": "golden cross", "he": "צלב הזהב", "variants": []},
+    {"en": "dead cross", "he": "צלב המוות", "variants": []},
+    {"en": "double window (kagi)", "he": "החלון הכפול", "variants": []},
+    {"en": "Nippon Technical Analysts Association", "he": "איגוד הטכנאים היפני", "variants": []},
+    {"en": "Yuji Inata", "he": "יוג'י אינאטה", "variants": []}
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": {"paragraph": 12, "quote": "הוא גמיש יותר במניות מאשר בחוזים עתידיים"},
+      "problem": "הנושא 'הוא' נקרא כמוסב על הנר הממוזג שבמשפט הקודם (או על 'הצירוף'). בספר, הגמישות היא בהגדרות התבניות ובשימוש בנרות במניות, וזו עמדה של ניסון ולא תכונה של הנר הממוזג.",
+      "evidence": {"url": "book-copy", "excerpt": "there should be more flexibility in using candles in the stock market (line 10611); I am more flexible about the definition (line 5868)"},
+      "proposal": {"old": "הוא גמיש יותר במניות מאשר בחוזים עתידיים", "new": "ובכלל, ניסון גמיש בהגדרות במניות יותר מאשר בחוזים עתידיים"},
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": {"paragraph": 24, "quote": "בעיצומו של קדחת ספקולטיבית"},
+      "problem": "התאמה במין: 'קדחת' היא נקבה.",
+      "proposal": {"old": "בעיצומו של קדחת ספקולטיבית", "new": "בעיצומה של קדחת ספקולטיבית"},
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": {"paragraph": 2, "quote": "את החומר לספר אסף מתרגומים"},
+      "problem": "בהאזנה 'לספר אסף' נשמע כמו 'לספר' בצורת פועל ואחריו שם פרטי. המשפט לא ברור בקריאה ראשונה.",
+      "proposal": {"old": "את החומר לספר אסף מתרגומים", "new": "ניסון אסף את החומר לספר מתרגומים"},
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": {"paragraph": 9, "quote": "צבר ניסון ניסיון ותרגומים"},
+      "problem": "'ניסון ניסיון' נשמע בהקראה כגמגום.",
+      "proposal": {"old": "צבר ניסון ניסיון ותרגומים", "new": "צבר ניסון עוד ידע ותרגומים"},
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": {"paragraph": 27, "quote": "גם המחיר ברור."},
+      "problem": "הכוונה למחיר של הבחירה (פשרה), אבל בהקשר של גרפי מחירים המאזין יבין שמדובר במחיר בשוק.",
+      "proposal": {"old": "גם המחיר ברור.", "new": "אבל לכל בחירה של רגישות יש עלות."},
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": {"paragraph": 24, "quote": "על מדד המניות ניקיי, שמדד את המרחק"},
+      "problem": "'שמדד' אחרי 'מדד המניות' מבלבל, ונדמה שהניקיי הוא שמדד.",
+      "proposal": {"old": "על מדד המניות ניקיי, שמדד את המרחק מממוצע של מאתיים ימים", "new": "שבדק במדד המניות ניקיי את המרחק מממוצע של מאתיים ימים"},
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": {"paragraph": 4, "quote": "רק אז נעשים לדמון שוק נתעב"},
+      "problem": "'דמון' היא מילה לועזית שיש לה מקבילה עברית, ובהאזנה 'לדמון' עלול להישמע כמו 'לדמיון'.",
+      "evidence": {"url": "book-copy", "excerpt": "only then can you become a detestable market demon (lines 986-987)"},
+      "proposal": {"old": "רק אז נעשים לדמון שוק נתעב", "new": "רק אז נעשים שד שוק נתעב"},
+      "confidence": 0.7
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": {"paragraph": 3, "quote": "בסדר הזה, גרף העמודות המערבי"},
+      "problem": "'בסדר הזה' אינו ניסוח טבעי. הכוונה 'לפי הסדר הזה'.",
+      "proposal": {"old": "בסדר הזה, גרף העמודות המערבי", "new": "לפי הסדר הזה, גרף העמודות המערבי"},
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": {"paragraph": 14, "quote": "ועד סגירת השבוע חזר למעלה ממנו"},
+      "problem": "'למעלה ממנו' אינו תקין כאן ('למעלה מ' פירושו 'יותר מ').",
+      "proposal": {"old": "ועד סגירת השבוע חזר למעלה ממנו", "new": "ועד סגירת השבוע חזר אל מעליו"},
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": {"paragraph": 6, "quote": "מעל אמצע הנר, כשנים עשר וחצי דולר"},
+      "problem": "התוספת 'כשנים עשר' תלויה בלי קשר ברור, ובהאזנה נשמעת כפתיחה של פסוקית 'כש'.",
+      "proposal": {"old": "מעל אמצע הנר, כשנים עשר וחצי דולר", "new": "מעל אמצע הנר, שהיה סביב שנים עשר וחצי דולר"},
+      "confidence": 0.75
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": {"paragraph": 35, "quote": "עלול לעודד מסחר קופצני"},
+      "problem": "'מסחר קופצני' אינו מונח מובן. בשאר הסיכום אותו רעיון נאמר כ'כניסות ויציאות'.",
+      "proposal": {"old": "עלול לעודד מסחר קופצני", "new": "עלול לעודד כניסות ויציאות תכופות"},
+      "confidence": 0.75
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": {"paragraph": 23, "quote": "היפנים משתמשים גם במדד קרוב"},
+      "problem": "'מדד קרוב' נשמע כמדד שנמצא בקרבת מקום. הכוונה למדד דומה.",
+      "proposal": {"old": "היפנים משתמשים גם במדד קרוב", "new": "היפנים משתמשים גם במדד דומה"},
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "style",
+      "location": {"paragraph": 14, "quote": "מתוך תקווה זה, בלשון פתגם יפני: להשעין סולם על העננים"},
+      "problem": "'תקווה זה' ואחריו מאמר מוסגר ונקודתיים מקשים על המעקב.",
+      "proposal": {"old": "מתוך תקווה זה, בלשון פתגם יפני: להשעין", "new": "מתוך תקווה פירושו, בלשון פתגם יפני: להשעין"},
+      "confidence": 0.6
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "style",
+      "location": {"paragraph": 17, "quote": "מכאן מה שהוא ממליץ עליו בדרך כלל"},
+      "problem": "ניסוח מסורבל.",
+      "proposal": {"old": "מכאן מה שהוא ממליץ עליו בדרך כלל", "new": "מכאן ההמלצה הרגילה שלו"},
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": {"paragraph": 41, "quote": "ומעבר של השיא הקודם אחריה"},
+      "problem": "'מעבר של השיא' עלול להישמע כאילו השיא הוא שעובר.",
+      "proposal": {"old": "ומעבר של השיא הקודם אחריה", "new": "ופריצה של השיא הקודם אחריה"},
+      "confidence": 0.7
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": {"paragraph": 43, "quote": "נתנו הנרות סימני פסגה מוקדם"},
+      "problem": "'סימני פסגה מוקדם' נשמע כאי-התאמה בין שם עצם לתואר.",
+      "proposal": {"old": "נתנו הנרות סימני פסגה מוקדם", "new": "נתנו הנרות כבר מוקדם סימני פסגה"},
+      "confidence": 0.7
+    }
+  ]
+}

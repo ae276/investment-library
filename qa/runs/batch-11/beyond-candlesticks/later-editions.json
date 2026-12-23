@@ -1,0 +1,40 @@
+{
+  "slug": "beyond-candlesticks",
+  "copy_edition": "Wiley, 1994 (as given in the task; the summary was not yet written)",
+  "later_editions": [
+    {
+      "edition": "2009 record of the same title; no revision indicated",
+      "year": 2009,
+      "publisher": "Wiley",
+      "isbn": "9780470490600",
+      "source_url": "https://openlibrary.org/works/OL3459600W"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "לא נמצאה מהדורה מעודכנת. דף ההוצאה מציג רק את הספר מדצמבר 1994.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-047100720X.html",
+      "evidence": "Wiley page: December 1994, 304 pages, ISBN 978-0-471-00720-3; no newer edition mentioned."
+    },
+    {
+      "fact_he": "בקטלוג Open Library יש רישום נוסף משנת 2009 באותו שם, בלי ציון של שינוי בתוכן.",
+      "source_url": "https://openlibrary.org/works/OL3459600W",
+      "evidence": "The work page lists two editions, 1994 and 2009 (ISBN 9780470490600)."
+    },
+    {
+      "fact_he": "בדף המחבר של Wiley ניסון מוצג כמייסד ונשיא של Nison Research International.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-047100720X,descCd-authorInfo.html",
+      "evidence": "Wiley author page (undated stored copy): founder and President of Nison Research International Inc."
+    },
+    {
+      "fact_he": "בספטמבר 2026 ניסון התראיין בפודקאסט והוצג כמייסד ונשיא של Candlecharts.com.",
+      "source_url": "https://chatwithtraders.com/episode/332-steve-nison",
+      "evidence": "Chat With Traders episode 332, dated 16 September 2026: founder and president of Candlecharts.com. The podcast's own page, used only for his role and activity."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "WHY NONE: no source describes any content change. The 2009 record's format is not stated. AUTHOR: active as of September 2026. ROLE CHANGE: use Candlecharts.com for the present; if the copy gives a 1994 role, put it in the past tense. The copy's own biography was not seen. The second edition of Japanese Candlestick Charting Techniques is a different book, not a later edition of this one."
+}
