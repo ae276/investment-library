@@ -1,0 +1,21 @@
+{
+  "book": "understanding-price-action",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "notes": [
+    {
+      "severity": "style",
+      "location": { "paragraph": 31, "quote": "המזל יכול להיות חזק מהשיטה" },
+      "note": "חזק מעט מהמקור (שורות 10844-10848: למזל בעסקה בודדת may have quite an impact on a single session result). הכיוון והסייג נכונים, ולכן זה לא חוסם. נוסח צמוד יותר למשמעות, אם העורך ייגע שוב בפסקה: \"המזל יכול להשפיע מאוד\"."
+    },
+    {
+      "severity": "style",
+      "location": { "paragraph": 37, "quote": "הוא מעיר שקל להתפעל ממנה" },
+      "note": "\"שקל\" עלול להישמע כשם המטבע. ההקשר מכריע. כדאי להאזין בדגימה לפני ההקלטה, גם ל\"שוק שקל לו להדגים עליו\" בפסקה 3, שהיה בנוסח גם לפני העורך."
+    }
+  ],
+  "summary": "כל ההחלפות שב-decisions.json הוחלו על before.md והתוצאה זהה לקובץ הנוכחי: אין שינוי בלי הכרעה ואין הכרעה שלא הוחלה. השינויים העובדתיים, ארבעת הסייגים שהוחזרו ו-27 הקטעים שנבנו מחדש נבדקו מול העותק ונאמנים לו. 7 ציטוטים מסומנים, הארוך בן 14 מילים. ה-front matter לא השתנה, 44 פסקאות שלמות, lint ריק. הנאמנות 4 בגלל fidelity-09, שממתין לאסף ב-q1 (ה-blurb)."
+}

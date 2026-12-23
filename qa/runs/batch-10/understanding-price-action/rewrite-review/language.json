@@ -1,0 +1,24 @@
+{
+  "book": "understanding-price-action",
+  "reviewer": "qa-language",
+  "scores": {"language": 4},
+  "summary": "העברית בהירה, טבעית להקראה ואחידה. מונחי המחבר (לחץ כפול, הצטברות, פריצת שווא, פריצה מתגרה, פריצה ראויה, מבחן התקרה, היפוך הנסיגה, סוחרי הנגד, נר איתות) מוסברים ונשמרים לאורך הטקסט. נדרשים רק תיקוני מילה וניסוח נקודתיים, ובעיקר כמה הפניות לא ברורות.",
+  "findings": [
+    {"id": "language-01", "severity": "minor", "paragraph": 39, "quote": "ההבדל כולו חשבונאי.", "issue": "'חשבונאי' פירושו שייך להנהלת חשבונות. הכוונה להבדל שנובע מהחישוב בלבד.", "suggestion": "ההבדל כולו חשבוני."},
+    {"id": "language-02", "severity": "minor", "paragraph": 26, "quote": "לא תמיד קל להבדיל בין השניים, הוא מודה.", "issue": "לא ברור מהם 'השניים' (המשפט הקודם מזכיר שני נרות). בספר ההבחנה היא בין פריצה תקפה לפריצה מתגרה.", "suggestion": "לא תמיד קל להבדיל בין פריצה טובה לפריצה מתגרה, הוא מודה.", "evidence": {"url": "book-copy", "line": 8883, "quote": "it is not always easy to tell a valid break from a tease break trap"}},
+    {"id": "language-03", "severity": "minor", "paragraph": 16, "quote": "בשוק זה אף פעם לא המחיר, זה הכול עניין של לחץ.", "issue": "תרגום שאול מאנגלית. בהקראה 'בשוק זה' נשמע כמו 'בשוק הזה', כלומר רק בשוק האירו.", "suggestion": "בשוק, העניין אף פעם אינו המחיר, הכול עניין של לחץ.", "evidence": {"url": "book-copy", "line": 2562, "quote": "in the marketplace, it is never about price, it is all about pressure"}},
+    {"id": "language-04", "severity": "minor", "paragraph": 6, "quote": "התשובה שלו היא ברירה, והמבחן הוא מה קרה רגע לפני הפריצה.", "issue": "'ברירה' תישמע בהקראה כ'אפשרות בחירה', ולא כסינון.", "suggestion": "התשובה שלו היא סינון, והמבחן הוא מה קרה רגע לפני הפריצה."},
+    {"id": "language-05", "severity": "minor", "paragraph": 5, "quote": "רוב חוסרי האיזון האלה מתקנים את עצמם מהר", "issue": "'האלה' מפנה לחוסר איזון שלא הוזכר קודם.", "suggestion": "רוב המקרים של חוסר איזון בין קונים למוכרים מתקנים את עצמם מהר", "evidence": {"url": "book-copy", "line": 520, "quote": "these imbalances between supply and demand are far from unique"}},
+    {"id": "language-06", "severity": "minor", "paragraph": 10, "quote": "ואז הנר הבא שובר את הנמוך שלו.", "issue": "'הנמוך שלו' אינו צירוף תקין כאן, ובשאר הטקסט המונח הוא 'שפל'.", "suggestion": "ואז הנר הבא שובר את השפל שלו."},
+    {"id": "language-07", "severity": "minor", "paragraph": 19, "quote": "ברגע שהנר הבא עובר את השיא שלו בנקודה אחת", "issue": "'שלו' עלול להתפרש כשיאו של הנר הבא, ולא של נר האיתות.", "suggestion": "ברגע שהנר הבא עובר בנקודה אחת את השיא של נר האיתות"},
+    {"id": "language-08", "severity": "minor", "paragraph": 22, "quote": "ומה עם מי שפספס כניסה?", "issue": "'פספס' הוא משלב דיבורי.", "suggestion": "ומה עם מי שהחמיץ כניסה?"},
+    {"id": "language-09", "severity": "minor", "paragraph": 37, "quote": "ושפריצות מסוגה נכשלות לעיתים קרובות לפני עשרים נקודות.", "issue": "'נכשלות לפני עשרים נקודות' קשה להבנה בקריאה ראשונה.", "suggestion": "ושפריצות מסוגה נכשלות לעיתים קרובות לפני שהגיעו לרווח של עשרים נקודות."},
+    {"id": "language-10", "severity": "style", "paragraph": 13, "quote": "העיקרון השישי הוא מבחן התקרה, והוא מתחיל ממגנט.", "issue": "'מתחיל ממגנט' סתום לפני ההסבר.", "suggestion": "העיקרון השישי הוא מבחן התקרה, וכדי להבין אותו מתחילים ברעיון המגנט."},
+    {"id": "language-11", "severity": "style", "paragraph": 14, "quote": "ההימצאות או ההיעדר של המבחן הם אצלו שיקול חשוב", "issue": "ניסוח מגושם.", "suggestion": "השאלה אם היה מבחן היא אצלו שיקול חשוב"},
+    {"id": "language-12", "severity": "style", "paragraph": 24, "quote": "היא לדעתו זו שהכי הרבה סוחרים ממהרים לנצל.", "issue": "'זו שהכי הרבה' הוא מבנה דיבורי.", "suggestion": "היא לדעתו זו שרבים מכולן ממהרים לנצל."},
+    {"id": "language-13", "severity": "style", "paragraph": 28, "quote": "גבול ברור נוסף הוא סוף השבוע", "issue": "'גבול' משמש בכל הסיכום כגבול בגרף. כאן הכוונה לכלל.", "suggestion": "כלל ברור נוסף נוגע לסוף השבוע"}
+  ],
+  "glossary_candidates": [
+    {"en": "Bob Volman", "he": "בוב וולמן", "variants": ["וולמאן", "ווֹלמן"]}
+  ]
+}
