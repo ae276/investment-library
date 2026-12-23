@@ -1,0 +1,71 @@
+{
+  "book": "trading-price-action-trends",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-340 טענות (אומדן) בכל 61 הפסקאות, מול העותק עצמו ולא רק מול הערות הקוראים. כל המספרים, האחוזים, השנים, השמות, כיווני התנועה ו-8 הציטוטים נמצאו בעותק, והאחוזים מוצגים כהערכות של ברוקס. 4 ניסוחים אינם מדויקים מול המקור, כולם minor. אין טענה שסותרת עובדה מרכזית, ואין טענה שלא ניתנת לאימות. ממצא נוסף (style) מוסיף מידע לשאלה q2 על שנת הספר. לא נשארו טענות לא בדוקות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "ואחרי החזרה הזאת, הוא מדגיש, התבנית כבר אינה אומרת דבר על ההמשך" },
+      "problem": "הסיכום מקדים את הנקודה שבה התבנית מאבדת את כוח הניבוי. לפי הספר, החזרה לתחילת התעלה מובילה לרוב לתנועה נוספת בכיוון המגמה (לפחות 25 אחוזים, שורות 16211-16212), ורק אחרי התנועה הזאת הניבוי נגמר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 16387-16388: After the bounce, traders should begin to look for other patterns because the predictability of the spike and channel pattern at this point has ended." },
+      "proposal": {
+        "old": "ואחרי החזרה הזאת, הוא מדגיש, התבנית כבר אינה אומרת דבר על ההמשך",
+        "new": "מהאזור הזה באה לרוב תנועה נוספת בכיוון המגמה. רק אחריה, הוא כותב, התבנית כבר אינה אומרת דבר על ההמשך"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "ברוב המקרים, הוא מזכיר, נר כזה הוא רק דשדוש" },
+      "problem": "הספר אומר שנרות כאלה רבים מובילים רק לדשדוש, ולא שזה קורה ברוב המקרים. הוא מוסיף שלפעמים הם פועלים כנרות היפוך או כנרות מגמה (שורות 8802-8803). אצל ברוקס 'לרוב' פירושו שישים אחוז ומעלה, ולכן ההבדל בין רבים לרוב חשוב.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 8915-8916: many outside bars just lead to trading ranges" },
+      "proposal": {
+        "old": "ברוב המקרים, הוא מזכיר, נר כזה הוא רק דשדוש",
+        "new": "פעמים רבות, הוא מזכיר, נר כזה מוביל רק לדשדוש"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "ניסיון שני, אחרי שהראשון לא הבשיל, מצליח לדבריו כמעט תמיד יותר מהראשון" },
+      "problem": "הספר מדבר על סיכוי: ניסיון שני הוא כמעט תמיד בעל סיכוי גבוה יותר להרוויח. באוזן המשפט עלול להישמע כאילו הניסיון השני מצליח כמעט תמיד, וזה חזק ממה שברוקס טוען.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 9665-9666: A second entry is almost always more likely to result in a profitable trade than a first entry." },
+      "proposal": {
+        "old": "ניסיון שני, אחרי שהראשון לא הבשיל, מצליח לדבריו כמעט תמיד יותר מהראשון",
+        "new": "ניסיון שני, אחרי שהראשון לא הבשיל, הוא לדבריו כמעט תמיד בעל סיכוי גבוה יותר מהראשון"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "בתוך עשרה או עשרים נרות" },
+      "problem": "בספר זה טווח, מעשרה עד עשרים נרות, ולא שתי אפשרויות נפרדות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 16724-16725: If the market begins to form one or two more spikes over the next 10 to 20 bars" },
+      "proposal": {
+        "old": "בתוך עשרה או עשרים נרות",
+        "new": "בתוך עשרה עד עשרים נרות"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "שנת זכויות היוצרים שלו היא אלפיים ושתים עשרה" },
+      "problem": "מידע חדש לשאלה q2 ב-decisions.json, לא טעות בטקסט. המשפט המוקרא נכון. דף O'Reilly נותן נובמבר 2011 כמועד הפרסום, ודף Porchlight נותן 29 בנובמבר 2011. לכן year: 2011 ב-front matter מתאים למועד היציאה, ו-2012 היא שנת זכויות היוצרים. ההמלצה ב-q2 לשנות ל-2012 נשענה על כך שזו השנה היחידה בעותק, וכדאי שאסף יכריע כשהמידע הזה לפניו.",
+      "evidence": { "url": "https://www.porchlightbooks.com/products/trading-price-action-trends-al-brooks-9781118066515", "excerpt": "November 29, 2011" },
+      "proposal": "אין שינוי בטקסט המוקרא. לצרף את תאריך היציאה לשאלה q2.",
+      "confidence": 0.85
+    }
+  ]
+}

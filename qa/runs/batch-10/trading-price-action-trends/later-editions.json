@@ -1,0 +1,45 @@
+{
+  "slug": "trading-price-action-trends",
+  "copy_edition": "מהדורה ראשונה, Wiley, זכויות יוצרים 2012 (יצאה בנובמבר 2011)",
+  "later_editions": [
+    {
+      "edition": "הדפסה בכריכה רכה, בלי ציון מהדורה חדשה",
+      "year": 2025,
+      "publisher": "John Wiley & Sons",
+      "isbn": "9781394378104",
+      "source_url": "https://www.readings.com.au/product/9781394378104/trading-price-action-trends--al-brooks--2025--9781394378104"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "Wiley הוציאה את הספר בכריכה רכה ב-9 בספטמבר 2025, 480 עמודים, בלי לציין שהוא מעודכן.",
+      "source_url": "https://www.readings.com.au/product/9781394378104/trading-price-action-trends--al-brooks--2025--9781394378104",
+      "evidence": "Paperback, 9 September 2025, 480 pages; אין שורת מהדורה ואין אזכור לתוכן חדש."
+    },
+    {
+      "fact_he": "תוכן העניינים של ההדפסה מ-2025 זהה במבנהו למקור: ארבעה חלקים ו-26 פרקים.",
+      "source_url": "https://www.lehmanns.ch/shop/mathematik-informatik/76809009-9781394378104-trading-price-action-trends",
+      "evidence": "רשימת הפרקים בדף, בהשוואה לרשימת הפרקים של המקור ב-https://www.oreilly.com/library/view/-/9781118066515/ , גם הוא 480 עמודים."
+    },
+    {
+      "fact_he": "באתר המחבר אין אזכור למהדורה מעודכנת. הטרילוגיה מוצגת כספרים מ-2012.",
+      "source_url": "https://www.brookstradingcourse.com/price-action-trading-books/",
+      "evidence": "'All books and charts copyright © 2009 and 2012 by Al Brooks'"
+    },
+    {
+      "fact_he": "ברוקס חי ופעיל: הוא מציג בחדר המסחר של Brooks Trading Course, והוכרז כמציג המרכזי בסדנה במקאו מ-28 ביוני עד 1 ביולי 2026.",
+      "source_url": "https://www.brookstradingcourse.com/workshop/brooks-price-action-live-trading-workshop-macau-2026/",
+      "evidence": "דף הסדנה: תאריכים, רשימת המציגים, ופרשנות שוק חיה באתר BrooksTradingCourse.com."
+    },
+    {
+      "fact_he": "הכתיבה למגזין Futures מתוארת היום בלשון עבר, ופעילותו מתרכזת באתר Brooks Trading Course.",
+      "source_url": "https://www.brookstradingcourse.com/about-al-brooks/",
+      "evidence": "דף האודות: תרם למגזין Futures שנים רבות; יוצר הקורס ומציג בחדר המסחר; עזב את רפואת העיניים לפני יותר מ-30 שנה."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "ההדפסה מ-2025 היא ככל הנראה אותו טקסט בכריכה אחרת. המסקנה נשענת על דפי חנויות ספרים (מבנה פרקים, מספר עמודים, היעדר ציון עדכון), כי לא נמצא דף Wiley להדפסה הזו. לעורך: בעותק ברוקס מוצג ככותב קבוע במגזין Futures וכמי שמפעיל את brookspriceaction.com. אין לכתוב זאת בהווה. אפשר לכתוב 'רופא עיניים שעבר למסחר', ואם רוצים תפקיד עדכני: יוצר הקורס Brooks Trading Course. בדף האתר הישן brookspriceaction.com עדיין כתוב שהוא כותב במגזין, אבל דף האודות בקורס מנסח זאת בעבר. בקובץ הספר year הוא 2011 לפי מועד היציאה, וזכויות היוצרים הן 2012. שניהם נכונים."
+}

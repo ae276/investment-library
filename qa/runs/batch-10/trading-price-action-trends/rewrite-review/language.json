@@ -1,0 +1,198 @@
+{
+  "book": "trading-price-action-trends",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, אחידה וטבעית ברובה, והמונחים המשותפים עם understanding-price-action תואמים (שוורים, דובים, הגנה, נר איתות, ממוצע נע, תמונת ראי, נסיגה). נשארו שני משפטים שמטעים את המאזין (פסקאות 19 ו-41) ועוד כמה ניסוחים דו-משמעיים בהקראה ושגיאות דקדוק קטנות, כולם ניתנים לתיקון נקודתי.",
+  "glossary_candidates": [
+    { "en": "Al Brooks", "he": "אל ברוקס", "variants": [] },
+    { "en": "trading range", "he": "דשדוש", "variants": ["טווח"] },
+    { "en": "always in", "he": "תמיד בשוק", "variants": [] },
+    { "en": "Costco", "he": "קוסטקו", "variants": [] },
+    { "en": "Tiger Woods", "he": "טייגר וודס", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 19, "quote": "כשזינוק מתהפך מיד, ההסבר של ברוקס הוא היעדר ולא כוח." },
+      "problem": "המשפט לא מובן בקריאה ראשונה: לא נאמר היעדר של מי וכוח של מי.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4561-4562: the sharp rally was more than likely due to strong bears stepping aside" },
+      "proposal": { "old": "כשזינוק מתהפך מיד, ההסבר של ברוקס הוא היעדר ולא כוח.", "new": "כשזינוק מתהפך מיד, ברוקס מסביר אותו בהיעדרו של הצד שכנגד, ולא בכוחו של הצד שדחף." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 41, "quote": "ואמצע היום מושך את המחיר אליו כמו מגנט" },
+      "problem": "'אמצע היום' נשמע כשעות הצהריים. הכוונה לאמצע טווח המחירים של היום, ולכן המשמעות משתנה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 13596-13597: on a trading range day where the middle of the day acts like a magnet" },
+      "proposal": { "old": "ואמצע היום מושך את המחיר אליו כמו מגנט", "new": "ואמצע הטווח של היום מושך אליו את המחיר כמו מגנט" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "מכפילים את הסיכוי להצליח ברווח האפשרי, ואת הסיכוי להיכשל בהפסד האפשרי." },
+      "problem": "בהקראה 'להצליח ברווח' ו'להיכשל בהפסד' נשמעים כצירוף אחד, ופעולת הכפל נבלעת. זו הנוסחה המרכזית.",
+      "proposal": { "old": "מכפילים את הסיכוי להצליח ברווח האפשרי, ואת הסיכוי להיכשל בהפסד האפשרי.", "new": "מכפילים את הסיכוי להצליח בגודל הרווח האפשרי, ואת הסיכוי להיכשל בגודל ההפסד האפשרי." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "או שיש לו קושי רגשי לטפל בו." },
+      "problem": "ל'בו' אין מילה ברורה להתייחס אליה, ונדמה שמדובר בסכום.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 9853: they need to work on this emotional issue" },
+      "proposal": { "old": "או שיש לו קושי רגשי לטפל בו.", "new": "או שיש כאן קושי רגשי שעליו לעבוד עליו." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "מי שהבין שיש מגמה צריך לדעת ברוקס להכריח את עצמו" },
+      "problem": "בלי פסיקים נשמע 'צריך לדעת', ואז השם.",
+      "proposal": { "old": "צריך לדעת ברוקס להכריח את עצמו", "new": "צריך, לדעת ברוקס, להכריח את עצמו" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 60, "quote": "אפשר לדעת ברוקס לסחור בשני הצדדים" },
+      "problem": "בלי פסיקים נשמע 'אפשר לדעת', ואז השם.",
+      "proposal": { "old": "אפשר לדעת ברוקס לסחור בשני הצדדים", "new": "אפשר, לדעת ברוקס, לסחור בשני הצדדים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "כיום שלם הוא נפוץ, לפי ברוקס" },
+      "problem": "'כיום' ייקרא כ'בימינו'.",
+      "proposal": { "old": "כיום שלם הוא נפוץ, לפי ברוקס", "new": "כתבנית של יום שלם הוא נפוץ, לפי ברוקס" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "אבל גם נר חזק אינו אומר דבר אחד." },
+      "problem": "נשמע כ'אינו אומר שום דבר'.",
+      "proposal": { "old": "אבל גם נר חזק אינו אומר דבר אחד.", "new": "אבל גם לנר חזק אין משמעות אחת." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "וקרוב מספיק טוב לו." },
+      "problem": "ניסוח מגושם, ואפשר לקרוא אותו כ'די טוב בשבילו'.",
+      "proposal": { "old": "וקרוב מספיק טוב לו.", "new": "ומבחינתו, קרוב הוא טוב מספיק." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "השוורים רואים בירידה הנחה קצרה וקונים" },
+      "problem": "'הנחה' נקראה זה עתה במובן של השערה, והמשמעות כאן (מחיר מוזל) לא ברורה.",
+      "proposal": { "old": "השוורים רואים בירידה הנחה קצרה וקונים", "new": "השוורים רואים בירידה הזדמנות קצרה לקנות בזול" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "את החזקים והחלשים מבחין ברוקס לפי המקום שבו הם פועלים." },
+      "problem": "מילת יחס: הבחנה בין שני דברים דורשת 'בין', לא 'את'.",
+      "proposal": { "old": "את החזקים והחלשים מבחין ברוקס לפי המקום שבו הם פועלים.", "new": "בין החזקים לחלשים מבחין ברוקס לפי המקום שבו הם פועלים." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "נרות האיתות נראים בדרך כלל גרוע" },
+      "problem": "התאמה במספר.",
+      "proposal": { "old": "נרות האיתות נראים בדרך כלל גרוע", "new": "נרות האיתות נראים בדרך כלל גרועים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "ומה עושים מי שקנו מזמן, והאמינו עד הסוף?" },
+      "problem": "צירוף 'מה עושים מי ש' שגוי.",
+      "proposal": { "old": "ומה עושים מי שקנו מזמן", "new": "ומה עושים אלה שקנו מזמן" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "צריכים לפעול תמיד רק עם התשובה הזאת" },
+      "problem": "מילת יחס: פועלים 'לפי' תשובה.",
+      "proposal": { "old": "צריכים לפעול תמיד רק עם התשובה הזאת", "new": "צריכים לפעול תמיד רק לפי התשובה הזאת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "ברוקס נעזר במבחן שהוא קורא לו תמיד בשוק." },
+      "problem": "שם המבחן אינו מסומן, ונשמע 'קורא לו תמיד, בשוק'.",
+      "proposal": { "old": "ברוקס נעזר במבחן שהוא קורא לו תמיד בשוק.", "new": "ברוקס נעזר במבחן בשם \"תמיד בשוק\"." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "המילים בדרך כלל, סביר וכנראה פירושן אצלו" },
+      "problem": "המילים המצוטטות אינן מסומנות, והמשפט מתבלבל בקריאה ראשונה.",
+      "proposal": { "old": "המילים בדרך כלל, סביר וכנראה פירושן אצלו", "new": "המילים \"בדרך כלל\", \"סביר\" ו\"כנראה\" פירושן אצלו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "מוסדות כאלה מחפשים גם התנהגות חריגה, ומהמרים שתחזור לשגרה." },
+      "problem": "'ומהמרים' נקרא בתחילה כשם עצם, כלומר שהמוסדות מחפשים גם מהמרים.",
+      "proposal": { "old": "ומהמרים שתחזור לשגרה.", "new": "והם מהמרים שהיא תחזור לשגרה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "והוא צמח מספר קודם של ברוקס" },
+      "problem": "'מספר' בלי ניקוד ייקרא כ'מִספָּר'.",
+      "proposal": { "old": "והוא צמח מספר קודם של ברוקס", "new": "והוא צמח מתוך ספר קודם של ברוקס" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 51, "quote": "לכן תיקון מורכב לרוב משני גלים" },
+      "problem": "'תיקון מורכב' נשמע כ'תיקון מסובך'.",
+      "proposal": { "old": "לכן תיקון מורכב לרוב משני גלים", "new": "לכן תיקון כולל לרוב שני גלים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 52, "quote": "יום כזה או אחר יכול גם להשתנות באמצע" },
+      "problem": "'כזה או אחר' נשמע כ'יום כלשהו'. הכוונה שיום יכול להחליף טיפוס.",
+      "proposal": { "old": "יום כזה או אחר יכול גם להשתנות באמצע", "new": "יום יכול גם להחליף טיפוס באמצע" },
+      "confidence": 0.7
+    }
+  ]
+}
