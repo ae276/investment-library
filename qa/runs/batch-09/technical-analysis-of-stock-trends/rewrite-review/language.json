@@ -1,0 +1,155 @@
+{
+  "book": "technical-analysis-of-stock-trends",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, טבעית ואחידה, ושמות התבניות והמונחים תואמים ברובם את הסיכום המאושר של מרפי ואת המילון. יש שני מקומות שבהם המאזין עלול להבין משהו אחר (\"חוזר על\" במקום \"מתקן\", ו\"מאות\" בהוראת \"מאשר אות\"), וכמה תיקונים קטנים.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 45, "quote": "המחיר חוזר אז על ארבעים עד חמישים אחוז מהמהלך" },
+      "problem": "\"חוזר על\" פירושו \"שב ועושה שוב\". המשפט נשמע כאילו המחיר חוזר על חלק מהמהלך, בעוד שהכוונה לתיקון של 40 עד 50 אחוז ממנו.",
+      "evidence": { "url": "book-copy", "excerpt": "line 28028: a stock may be expected to react: (1) about 40% to 50% of that move" },
+      "proposal": { "old": "המחיר חוזר אז על ארבעים עד חמישים אחוז מהמהלך", "new": "המחיר מתקן אז ארבעים עד חמישים אחוז מהמהלך" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 34, "quote": "שבירת קו היא אזהרה לא פחות מאות לפעולה" },
+      "problem": "\"מאות\" (מ + אות) ייקרא בקלות \"מֵאוֹת\", במיוחד בטקסט מלא במספרים, והמשפט יאבד את משמעותו.",
+      "evidence": { "url": "book-copy", "excerpt": "line 19715: the breaking of a trendline is as much a warning as a signal to act." },
+      "proposal": { "old": "שבירת קו היא אזהרה לא פחות מאות לפעולה", "new": "שבירת קו היא אזהרה, לא פחות משהיא אות לפעולה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "אלא שלים יש לוח זמנים ולשוק אין" },
+      "problem": "\"שלים\" (ש + לים) קשה לפענוח בקריאה ראשונה ובהקראה, ועלול להישמע כ\"שָׁלֵם\" או \"שְׁלִים\". בספר מדובר בזמני הגאות והשפל.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2249: predict accurately the time of every ebb and flow of the waters, but no timetables" },
+      "proposal": { "old": "אלא שלים יש לוח זמנים ולשוק אין", "new": "אלא שלגאות ולשפל בים יש לוח זמנים, ולשוק אין" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "כמה פעמים חוזרות בספר המילים בדרך כלל" },
+      "problem": "בלי מירכאות ובלי הפסקה, \"חוזרות בספר המילים בדרך כלל\" נשמע כ\"המילים חוזרות בדרך כלל\". מרפי, בסיכום המאושר, משתמש ב\"המילה בדרך כלל\" במשפט שבו ההקשר ברור יותר.",
+      "proposal": { "old": "כמה פעמים חוזרות בספר המילים בדרך כלל.", "new": "כמה פעמים חוזר בספר הביטוי \"בדרך כלל\"." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "והחובב שוכח אלף מניות אחרות שלא יצרו פסגה כזאת, ואת אלה מביניהן" },
+      "problem": "מושא אחד בלי \"את\" ומושא שני עם \"את אלה מביניהן\": התחביר מסורבל וקשה למעקב בהאזנה.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 9890-9892: a thousand other issues might have done the same thing, but didn't — ... went on through and higher." },
+      "proposal": { "old": "והחובב שוכח אלף מניות אחרות שלא יצרו פסגה כזאת, ואת אלה מביניהן שעברו את השיא הישן והמשיכו לעלות.", "new": "והחובב שוכח את אלף המניות האחרות שלא יצרו פסגה כזאת, ובהן גם כאלה שעברו את השיא הישן והמשיכו לעלות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "לכן מסחר מוגזם, לדבריו, עלול לחסל את הרווח" },
+      "problem": "\"מסחר מוגזם\" נשמע כמסחר תכוף מדי. overtrading בספר הוא התחייבות בסכומים גדולים מדי ביחס להון, וזה גם ההקשר של הפסקה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 35565: if you maintain this Composite Leverage in your operations, you will be protected against unconsciously overtrading." },
+      "proposal": { "old": "לכן מסחר מוגזם, לדבריו, עלול לחסל", "new": "לכן חשיפה גדולה מדי, לדבריו, עלולה לחסל" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "אינו מסמן ברגיל את סוף השוק היורד" },
+      "problem": "\"ברגיל\" הוא ניסוח לא טבעי בעברית כתובה של היום (ראו גם language-08 ו-language-09).",
+      "proposal": { "old": "אינו מסמן ברגיל את סוף השוק היורד", "new": "אינו מסמן לרוב את סוף השוק היורד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "הוא יישאר ברגיל עם המגמה עד סופה" },
+      "problem": "אותו שימוש ב\"ברגיל\".",
+      "proposal": { "old": "הוא יישאר ברגיל עם המגמה", "new": "הוא יישאר לרוב עם המגמה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "ברגיל, לפי הספר, אין לקריסה כזאת סימן מוקדם" },
+      "problem": "אותו שימוש ב\"ברגיל\".",
+      "proposal": { "old": "ברגיל, לפי הספר, אין", "new": "בדרך כלל, לפי הספר, אין" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "ופקודות העצירה אינן מכובדות" },
+      "problem": "תרגום שאילה של honored. \"פקודה מכובדת\" נשמע כמו \"נכבדת\".",
+      "evidence": { "url": "book-copy", "excerpt": "line 35959: when stops will not be honored by specialists and market makers" },
+      "proposal": { "old": "ופקודות העצירה אינן מכובדות", "new": "ופקודות העצירה אינן מבוצעות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "הנושא הנוכחי שלנו הוא העבריין הגרוע ביותר" },
+      "problem": "\"העבריין\" הוא תרגום מילולי של offender, ובעברית משמעו פושע. זה ציטוט, ולכן מוצע שינוי מילה בלבד.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 7595-7596: of all, our present subject is the worst offender." },
+      "proposal": { "old": "הוא העבריין הגרוע ביותר", "new": "הוא החוטא הגדול ביותר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 24, "quote": "המחברים עצמם, הם כותבים, כבר יראים ממנה פחות" },
+      "problem": "\"המחברים עצמם, הם כותבים\" כפול, ו\"יראים\" גבוה מדי למשלב.",
+      "proposal": { "old": "המחברים עצמם, הם כותבים, כבר יראים ממנה פחות.", "new": "המחברים כותבים שהם עצמם כבר חוששים ממנה פחות." },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "המילה המחברים מכוונת לאדוארדס ולמגי" },
+      "problem": "המילה המצוטטת אינה מסומנת, ו\"מכוונת ל\" פחות טבעי מ\"מתייחסת ל\".",
+      "proposal": { "old": "המילה המחברים מכוונת לאדוארדס ולמגי", "new": "המילה \"המחברים\" מתייחסת לאדוארדס ולמגי" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 44, "quote": "מייחס לשיטה הזאת חשיבות יסודית, וניסח אותה ככללים מפורשים" },
+      "problem": "מעבר מהווה לעבר באותו משפט.",
+      "proposal": { "old": "חשיבות יסודית, וניסח אותה ככללים מפורשים", "new": "חשיבות יסודית, והוא שניסח אותה ככללים מפורשים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 23, "quote": "הפסגה הכפולה, שני שיאים באותו גובה" },
+      "problem": "הסיכום המאושר של מרפי קורא לתבנית \"שיא כפול\". שתי הצורות תקינות, ו\"פסגה כפולה\" עקבית בתוך הסיכום הזה. אפשר להוסיף באזכור הראשון \"או שיא כפול\".",
+      "proposal": { "old": "הפסגה הכפולה, שני שיאים באותו גובה,", "new": "הפסגה הכפולה, או שיא כפול, שני שיאים באותו גובה," },
+      "confidence": 0.5
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Robert D. Edwards", "he": "אדוארדס", "variants": ["אדוארדז"] },
+    { "en": "John Magee", "he": "מגי", "variants": ["מאגי", "מקגי"] },
+    { "en": "W.H.C. Bassetti", "he": "בסטי", "variants": ["באסטי", "בסטטי"] }
+  ]
+}
