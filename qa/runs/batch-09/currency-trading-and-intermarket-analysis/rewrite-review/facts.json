@@ -1,0 +1,66 @@
+{
+  "book": "currency-trading-and-intermarket-analysis",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-250 טענות (הערכה) ב-46 הפסקאות ובפרק המקורות מול העותק: תאריכים, שערים, מחירים, אחוזים, כיווני תנועה, דירוגים, שמות ותפקידים, ו-7 הציטוטים. לא נמצאה אף טענה שסותרת את הספר בעובדה מרכזית או משנית, ולא נמצא כיוון תנועה הפוך. 3 ממצאים, כולם minor: מספר שהספר עצמו סותר בדוגמאות שלו, והסיכום מביא את שניהם בזה אחר זה (facts-01); ניסוח חזק מהכתוב בספר על מקום הריבית (facts-02); נתון על 1998 שיש לו בספר גרסה סותרת (facts-03). 0 טענות לא ניתנות לאימות. תפקידו של לאידי ב-CMC Markets כתוב כראוי בלשון עבר. בלי ממצא, לידיעת העורך: בפסקה 11 הירידה של 38 אחוזים מול הין מיוחסת לאותן שנים; הטקסט בספר אינו מתארך אותה, והתרשים שאליו היא מפנה (שורות 3396-3439) מתחיל בינואר 1975, כלומר לפני 1977. לשאלה q1 (שנת הספר): גם Open Library רושמת את הדפוס ב-2009 ואת הקובץ האלקטרוני ב-2008 (https://openlibrary.org/works/OL12006543W), וזה מתיישב עם עמוד הזכויות. מגבלות: נקראו כל השורות שמפת הכתיבה מפנה אליהן, עם הקשר סביבן, ולא כל העותק; מפרק 8 נקראו רק הקטעים שהסיכום נשען עליהם. התרשימים עצמם אינם בעותק, ונבדקו רק הכיתובים שלהם. נתוני הספר לא הושוו לסדרות נתונים חיצוניות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "בא אחרי ירידה של עשרים עד שלושים אחוזים ביחס הזה" },
+      "problem": "המשפט נאמן לשורות 12247-12249, אבל הדוגמאות של הספר עצמו סותרות את המספר, והסיכום מביא אחת מהן מיד אחר כך: בפסקה 34 היחס יורד משלושים וארבע לקצת יותר משתים עשרה, כלומר בכ-64 אחוזים. גם לפני המיתון של 2001 הירידה בספר היא מ-26.0 ל-11.1, כ-57 אחוזים (שורות 12378-12379), ובשנת 1990 הספר כותב 50 אחוזים (שורה 12354). הסתירה אינה רשומה ב-book_internal_notes. עדיף להשמיט את המספר ולהשאיר את הטענה.",
+      "evidence": {
+        "url": "book-copy",
+        "line": "12247-12249",
+        "excerpt": "each of the last five U.S. recessions was preceded by 20 to 30 percent declines in the gold/oil ratio from its recent highs",
+        "additional": [
+          { "url": "book-copy", "line": "12263-12265", "excerpt": "from a high of 34.0 in July 1973 to 23.2 in October of the same year, before extending its fall to12.2 in January 1974" }
+        ]
+      },
+      "proposal": {
+        "old": "בא אחרי ירידה של עשרים עד שלושים אחוזים ביחס הזה",
+        "new": "בא אחרי ירידה ניכרת ביחס הזה"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "מעל כולם הוא שם את הריבית" },
+      "problem": "הספר אינו מדרג את הריבית מעל שאר הכלים. המשפט המצוטט פותח במילים שפירושן אחרון ברשימה אך לא פחות חשוב. הניסוח בסיכום גם אינו מתיישב עם פסקה 1 ועם הציטוט בפסקה 18, שלפיהם פערי ריבית אינם מסבירים לבדם את המטבעות.",
+      "evidence": {
+        "url": "book-copy",
+        "line": "19320-19321",
+        "excerpt": "Last but not least, financial markets make little sense without understanding the price of money."
+      },
+      "proposal": {
+        "old": "מעל כולם הוא שם את הריבית",
+        "new": "בסוף הספר הוא מדגיש גם את הריבית"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "בשנת תשעים ושמונה זה קרה אחרי אחד עשר יום" },
+      "problem": "הנתון מופיע בטבלה 6.1 (שורה 11944) ובשורה 11563, אבל באותה פסקה בספר כתוב שההיפוך של יוני 1998 סימן שיא של הדולר באמצע אוגוסט, כלומר יותר מחודש אחריו. הספר אינו מיישב את הפער. הסיכום בחר בגרסה המפורטת יותר, ודי לייחס אותה לטבלה.",
+      "evidence": {
+        "url": "book-copy",
+        "line": "11563-11564",
+        "excerpt": "the dollar index peaked 11 days after the beginning of the yield curve inversion",
+        "additional": [
+          { "url": "book-copy", "line": "11559-11561", "excerpt": "the inversion of June 1998 had not only foretold the beginning of the autumn 1998 rate cuts, but also signaled the peak of the U.S. dollar in mid-August 1998" }
+        ]
+      },
+      "proposal": {
+        "old": "בשנת תשעים ושמונה זה קרה אחרי אחד עשר יום",
+        "new": "בשנת תשעים ושמונה זה קרה, לפי הטבלה שבספר, אחרי אחד עשר יום"
+      },
+      "confidence": 0.6
+    }
+  ]
+}

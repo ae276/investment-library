@@ -1,0 +1,144 @@
+{
+  "book": "currency-trading-and-intermarket-analysis",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, אחידה וטובה להקראה, והתעתיק עקבי. יש שני משפטים שבהם בחירת הפועל משנה את המשמעות (\"להקדים\" במקום להניב יותר, \"עלתה חבית\" במקום ירידת מחיר), ועוד כמה תיקונים נקודתיים קטנים.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 9, "quote": "שהזהב ימשיך להקדים את המניות עד סביבות אלפיים וחמש עשרה" },
+      "problem": "\"להקדים\" פירושו לבוא לפני בזמן. הכוונה בספר היא שהזהב יניב יותר מהמניות (outperformance).",
+      "evidence": { "url": "book-copy", "excerpt": "line 18186: the period 2008–2015 is likely to witness continued outperformance in gold relative to equities" },
+      "proposal": { "old": "שהזהב ימשיך להקדים את המניות", "new": "שהזהב ימשיך להניב יותר מהמניות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 14, "quote": "בדצמבר תשעים ושמונה עלתה חבית תשעה דולרים וארבעים סנט" },
+      "problem": "\"עלתה\" נשמע בהקראה כהתייקרות (\"עלתה ב...\"), והמשפט מתאר שפל אחרי ירידה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 4569: Prices dropped to $9.40 per barrel in December 1998" },
+      "proposal": { "old": "בדצמבר תשעים ושמונה עלתה חבית תשעה דולרים וארבעים סנט", "new": "בדצמבר תשעים ושמונה ירד מחיר החבית לתשעה דולרים וארבעים סנט" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "הוא עלה בשבוע אחד בשישה אחוזים מול הדולר" },
+      "problem": "\"הוא\" מכוון ליֶן, אבל השם האחרון שנזכר לפניו הוא משבר הסאבפריים ושוק האשראי.",
+      "proposal": { "old": "הוא עלה בשבוע אחד בשישה אחוזים", "new": "עלה היֶן בשבוע אחד בשישה אחוזים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "באותו זמן היה לאידי האסטרטג הראשי למטבעות" },
+      "problem": "\"היה לאידי\" נשמע בקריאה ראשונה כמבנה שייכות (ל־אידי).",
+      "proposal": { "old": "באותו זמן היה לאידי האסטרטג הראשי למטבעות", "new": "באותו זמן כיהן לאידי כאסטרטג הראשי למטבעות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "כבר תיאר את הירידה החדה של הדולר כדבר שנמשך עד לא מזמן" },
+      "problem": "ניסוח מגושם.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 907-908: The dollar, until recently, was falling precipitously" },
+      "proposal": { "old": "כבר תיאר את הירידה החדה של הדולר כדבר שנמשך עד לא מזמן", "new": "כבר כתב שעד לא מזמן הדולר ירד בחדות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "החרם היה הטריגר הפוליטי" },
+      "problem": "מילה לועזית שיש לה מקבילה עברית.",
+      "proposal": { "old": "היה הטריגר הפוליטי", "new": "היה הניצוץ הפוליטי" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "משם מגיע הפרק לימיו." },
+      "problem": "\"לימיו\" לא ברור: ימיו של מי.",
+      "proposal": { "old": "משם מגיע הפרק לימיו.", "new": "משם מגיע הפרק לתקופת כתיבת הספר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "שלאידי מכנה אנטי דולר" },
+      "problem": "הצירוף \"שלאידי\" קשה לפענוח בקריאה ראשונה (של־אידי).",
+      "proposal": { "old": "שלאידי מכנה אנטי דולר", "new": "שאותו מכנה לאידי אנטי דולר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "ומדד הדולר ירד לשפל של כל שנות קיומו" },
+      "problem": "צירוף לא תקני.",
+      "proposal": { "old": "לשפל של כל שנות קיומו", "new": "לשפל הנמוך ביותר בתולדותיו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "שימש היֶן למימון של מטבעות, מניות, סחורות ואפילו נדל\"ן" },
+      "problem": "\"מימון של מטבעות\" אינו מדויק: היֶן מימן קניות.",
+      "proposal": { "old": "שימש היֶן למימון של מטבעות", "new": "שימש היֶן למימון קניות של מטבעות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "ומראה כמה תנודתיות השוק מצפה לה בחודש הקרוב" },
+      "problem": "תחביר מגושם.",
+      "proposal": { "old": "ומראה כמה תנודתיות השוק מצפה לה בחודש הקרוב", "new": "ומראה לאיזו תנודתיות השוק מצפה בחודש הקרוב" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "מהצד השני, שני היפוכים" },
+      "problem": "במובן \"לעומת זאת\" אומרים \"מצד שני\".",
+      "proposal": { "old": "מהצד השני, שני היפוכים", "new": "מצד שני, שני היפוכים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "והוא מחשיב זאת לפער ניכר בהערכה של הבנק" },
+      "problem": "\"פער בהערכה\" נשמע כהבדל בין שתי הערכות. הכוונה לליקוי בהערכת המצב.",
+      "evidence": { "url": "book-copy", "excerpt": "line 11420: a significant gap in the central bank’s economic assessment" },
+      "proposal": { "old": "לפער ניכר בהערכה של הבנק", "new": "לליקוי ניכר בהערכת המצב של הבנק" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "הסדקים שהוא מחפש נמצאים בפירוט." },
+      "problem": "המשפט לא ברור בקריאה ראשונה.",
+      "proposal": { "old": "הסדקים שהוא מחפש נמצאים בפירוט.", "new": "את הסדקים הוא מחפש בפרטים." },
+      "confidence": 0.8
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Ashraf Laidi", "he": "אשרף לאידי", "variants": [] },
+    { "en": "Bretton Woods", "he": "ברטון וודס", "variants": ["ברטון וודז"] },
+    { "en": "carry trade", "he": "קארי טרייד", "variants": ["קרי טרייד"] },
+    { "en": "US Dollar Index", "he": "מדד הדולר", "variants": [] }
+  ]
+}

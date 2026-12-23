@@ -1,0 +1,187 @@
+{
+  "book": "currency-trading-and-intermarket-analysis",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: פערי ריבית אינם מסבירים לבדם את שערי המטבעות, וצריך לקרוא אותם יחד עם זהב, נפט, מניות, תיאבון לסיכון, עקום התשואות וזרימות הון. הסיכום מציג אותה נכון, והנתונים שנבדקו תואמים לעותק. אין תוכן מומצא ואין ייחוס הפוך. שני ממצאי major: תחזית הזהב מוצגת כתוצאה של הטיעון נגד הבועה, אף שבספר היא נשענת על היחס בין הזהב לנפט; והסיום קובע שהמחבר שם את הריבית מעל כל הכלים, מה שהספר אינו אומר. השאר: פרשנות סיבתית של המחבר בלי ייחוס, וכמה משפטים קרובים מאוד ללשון הספר.",
+  "checks": {
+    "marked_quotes": "7 ציטוטים מסומנים (פסקאות 4, 18, 24, 28, 32, 41, 46). כולם נמצאו בעותק, עד 25 מילים. באחד מהם הושמטה מילת ההסתייגות שפותחת את המשפט (fidelity-08).",
+    "forecasts": "התחזיות בפסקאות 9, 15, 37, 38, 41 מיוחסות למחבר ומעוגנות ב-2008. חריגה אחת בלשון הווה: פסקה 39 (fidelity-10).",
+    "near_verbatim_unmarked": "fidelity-12, fidelity-13 והרשימה ב-fidelity-17.",
+    "risk": "אין פנייה למאזין, אין המלצה לקנות, למכור או להחזיק, ואין הבטחת תשואה. דירוג המטבעות וזיהוי הזוגות (פסקה 8) מיוחסים לשיטת המחבר. ההבהרה שאין ייעוץ מופיעה בפתיחה, בסיום ובמקורות. גרינספן וברננקי (פסקה 31) ופולסון (פסקה 44) מתוארים כמו בספר, בלי טענה פוגעת.",
+    "copy_reading": "נקראו בעותק ברצף דברי הפתיחה, ההקדמה ותשעת הפרקים, פרט לשורות 1950-2179 (המשך הדוגמאות של דירוג מול זהב) וכמה שורות בסוף פרק 7.",
+    "word_count": "כ-5,400 מילים ב-46 פסקאות, לפי הספירה שנמסרה בהנחיה."
+  },
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 41, "quote": "מכאן באו התחזיות שלו, וכולן מאמצע אלפיים ושמונה." },
+      "problem": "\"מכאן\" קושר את תחזית הזהב לטיעון שסחורות אינן בועה. בספר היא מנומקת אחרת: היחס בין הזהב לנפט היה בשפל, המחבר ציפה שיחזור לכיוון הממוצע, והיעד של 1,500 דולר מתיישב עם ירידת היחס בין מניות לזהב. המאזין מקבל נימוק שגוי לתחזית המרכזית.",
+      "evidence": { "url": "book-copy", "line": "18416-18420", "excerpt": "Anticipating a mean-reverting rebound in the ratio, we expect an ensuing gold price recovery toward the $1,030 record high" },
+      "proposal": { "old": "מכאן באו התחזיות שלו, וכולן מאמצע אלפיים ושמונה. הוא ציפה שהזהב יחזור לשיא של אלף ושלושים דולר, וימשיך לאזור של אלף וחמש מאות.", "new": "התחזיות שלו הן מאמצע אלפיים ושמונה. היחס בין הזהב לנפט היה אז בשפל, והוא ציפה שיעלה בחזרה לכיוון הממוצע. לכן העריך שהזהב יחזור לשיא של אלף ושלושים דולר, וימשיך לאזור של אלף וחמש מאות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 46, "quote": "מעל כולם הוא שם את הריבית." },
+      "problem": "הספר אינו מדרג את הריבית מעל שאר הכלים. המשפט המצוטט נפתח ב\"אחרון אך לא פחות חשוב\", כלומר עוד נושא ברשימה. הקביעה גם אינה מתיישבת עם הטענה המרכזית בפסקה 1, שפערי ריבית אינם מספיקים, והיא נשמעת בסיום, שם היא נחרתת.",
+      "evidence": { "url": "book-copy", "line": "19320-19321", "excerpt": "Last but not least, financial markets make little sense without understanding the price of money." },
+      "proposal": { "old": "מעל כולם הוא שם את הריבית. בלשונו:", "new": "לקראת הסוף הוא חוזר גם לריבית. בלשונו:" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "לכן מציע לאידי לשאול קודם מה מזיז את המגמה" },
+      "problem": "הפסקה היא איסוף של כותב הסיכום, אבל \"לכן\" מייחס ללאידי מסקנה מתוך האיסוף הזה. הוא אומר את הדברים בפרק החמישי, על תיאבון לסיכון ועל עסקאות פערי ריבית.",
+      "evidence": { "url": "book-copy", "line": "10645-10648", "excerpt": "Rather than getting on the bandwagon and chasing a trend, it is imperative that one discern the drivers of the trend" },
+      "proposal": { "old": "לכן מציע לאידי לשאול קודם מה מזיז את המגמה, ורק אחר כך אם להצטרף אליה.", "new": "זה מתחבר לכלל שלאידי מנסח בפרק על התיאבון לסיכון: לברר קודם מה מזיז את המגמה, ולא לרדוף אחריה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "לאידי עצמו אומר שהצמיחה והריבית, ביחס לכלכלות אחרות, הן ההסבר העיקרי." },
+      "problem": "הובא רק חצי מהעמדה. במשפט הבא בספר המחבר מתעקש שהדפוס אינו צירוף מקרים. בלי זה נשמע שהוא מסתייג ממנו.",
+      "evidence": { "url": "book-copy", "line": "19165-19169", "excerpt": "have been far from coincidence when factoring in the appointment of Treasury secretaries" },
+      "proposal": { "old": "לאידי עצמו אומר שהצמיחה והריבית, ביחס לכלכלות אחרות, הן ההסבר העיקרי.", "new": "לאידי עצמו אומר שהצמיחה והריבית, ביחס לכלכלות אחרות, הן ההסבר העיקרי, אבל לדעתו גם הדפוס הזה אינו מקרי." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "והדולר עלה לראש הרשימה בזכות הכסף שזרם לוול סטריט." },
+      "problem": "הספר מונה כמה סיבות לשנת 2000, והעלאות הריבית הן הראשונה בהן. ההשמטה מטה את הדוגמה לטובת הטענה שהריבית לא קבעה. הסיבה גם מובאת כעובדה ולא כהסבר של המחבר.",
+      "evidence": { "url": "book-copy", "line": "5550-5554", "excerpt": "Interest rate hikes, surging capital flows, strong growth, and rising inflation were all reasons for the dollar's stellar performance in 2000." },
+      "proposal": { "old": "והדולר עלה לראש הרשימה בזכות הכסף שזרם לוול סטריט.", "new": "והדולר עלה לראש הרשימה. לאידי מסביר זאת בהעלאות ריבית, בצמיחה ובכסף שזרם לוול סטריט." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "לאידי מראה שבתחילת שנות השבעים השרשרת התחילה בקצה השני." },
+      "problem": "\"מראה\" מציג כמוכחת פרשנות שנויה במחלוקת על סיבת ההתייקרות. הספר עצמו מציין שרבים עדיין מייחסים אותה לחרם.",
+      "evidence": { "url": "book-copy", "line": "3182-3186", "excerpt": "many still attribute the quadrupling of oil prices in 1974 to OPEC's oil embargo" },
+      "proposal": { "old": "לאידי מראה שבתחילת שנות השבעים השרשרת התחילה בקצה השני.", "new": "לאידי טוען שבתחילת שנות השבעים השרשרת התחילה בקצה השני." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "היפוך של העקום אינו רק תחזית, אלא גם מכביד על הכלכלה." },
+      "problem": "הסבר סיבתי של המחבר בקול הסיכום. המחבר מופיע רק בהסתייגות שבהמשך, ולכן לא ברור שגם ההסבר עצמו שלו.",
+      "evidence": { "url": "book-copy", "line": "11144-11153", "excerpt": "The main reason inverted yield curves have presaged economic weakness is that they narrow the premium gained by banks" },
+      "proposal": { "old": "היפוך של העקום אינו רק תחזית, אלא גם מכביד על הכלכלה.", "new": "לפי לאידי, היפוך של העקום אינו רק תחזית, אלא גם מכביד על הכלכלה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "המחבר עצמו זהיר. בלשונו: אין קשר חד וברור בין היפוכים של עקום התשואות לבין הדולר האמריקאי." },
+      "problem": "במקור זו פסוקית הסתייגות שנפתחת ב\"אף ש\", ועיקר המשפט הוא הקשר הניכר שבא אחריה. כציטוט עצמאי ההסתייגות נשמעת כמסקנה. באותו פרק הוא כותב גם שהדולר ציית ל\"חוק\" של היפוך העקום (שורה 11806).",
+      "evidence": { "url": "book-copy", "line": "11828-11830", "excerpt": "Although there exists no clear-cut relationship between yield curve inversions and the U.S. dollar, recent history has shown a noticeable relationship" },
+      "proposal": { "old": "לבין הדולר האמריקאי. את הקשר הוא מוצא בשלב המאוחר של ההיפוך.", "new": "לבין הדולר האמריקאי. אבל זו רק ההסתייגות שלו. באותו משפט הוא מוסיף שבשנים שלפני הכתיבה ניכר קשר, בשלב המאוחר של ההיפוך." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "ומה תביא יציבות? היא תקל את הלחץ על מחירי הנפט והמזון" },
+      "problem": "שלושה משפטים בזמן עתיד ובלי ייחוס. אלה הנימוקים של המחבר מ-2008, והם נשמעים כהבטחה של הסיכום לגבי היום.",
+      "evidence": { "url": "book-copy", "line": "17875-17877, 17904-17907, 18142-18145", "excerpt": "Since a stable dollar is instrumental in capping energy prices, it reduces inflationary pressures" },
+      "proposal": { "old": "ומה תביא יציבות? היא תקל את הלחץ על מחירי הנפט והמזון, ודרכם על הבנקים המרכזיים, שנקרעו אז בין אינפלציה להאטה. היא תשמור על העניין של זרים באג\"ח האמריקאיות. והיא תאפשר למדינות המפרץ להישאר עם ההצמדה.", "new": "ומה הייתה יציבות יכולה להביא? לדעת לאידי, היא הייתה מקילה את הלחץ על מחירי הנפט והמזון, ודרכם על הבנקים המרכזיים, שנקרעו אז בין אינפלציה להאטה. היא הייתה שומרת על העניין של זרים באג\"ח האמריקאיות, ומאפשרת למדינות המפרץ להישאר עם ההצמדה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "כל אחד מהגורמים האלה תומך לדעתו במחירים גבוהים, גם כשהכלכלה האמריקאית נחלשת." },
+      "problem": "הערכה מ-2008 על כיוון המחירים, בלשון הווה. שאר התחזיות בסיכום מעוגנות בזמן, וזו לא.",
+      "evidence": { "url": "book-copy", "line": "15391-15392, 16905-16907", "excerpt": "supply considerations have supported and are likely to continue to support copper and other metals into at least the rest of the decade" },
+      "proposal": { "old": "כל אחד מהגורמים האלה תומך לדעתו במחירים גבוהים, גם כשהכלכלה האמריקאית נחלשת.", "new": "כל אחד מהגורמים האלה תמך אז, לדעתו, במחירים גבוהים, גם כשהכלכלה האמריקאית נחלשה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "הנפט היקר ייקר גם דשנים, ציוד והובלה." },
+      "problem": "הספר מפריד: הנפט ייקר ציוד חקלאי, והגז הטבעי ייקר את הדשנים.",
+      "evidence": { "url": "book-copy", "line": "16048-16055", "excerpt": "while rising natural gas prices have boosted the price of fertilizers" },
+      "proposal": { "old": "הנפט היקר ייקר גם דשנים, ציוד והובלה.", "new": "גם האנרגיה התייקרה: הגז הטבעי ייקר את הדשנים, והנפט ייקר את הציוד החקלאי." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "במחצית הראשונה של שנות השמונים עלה מדד הדולר בחמישים אחוזים, והזהב ירד בשיעור דומה." },
+      "problem": "כמעט מילולי, איבר מול איבר, ובלי סימון. הוא בא מיד אחרי ציטוט מסומן, ולכן לא ברור היכן נגמרות מילות הספר.",
+      "evidence": { "url": "book-copy", "line": "1491-1492", "excerpt": "In the first half of the 1980s, the dollar index jumped 50 percent while gold tumbled by the same amount" },
+      "proposal": { "old": "במחצית הראשונה של שנות השמונים עלה מדד הדולר בחמישים אחוזים, והזהב ירד בשיעור דומה.", "new": "מי שהחזיק זהב בין תחילת שנות השמונים לאמצען ראה כמחצית מערכו נמחקת, עד שפל של שש שנים. מדד הדולר התחזק בינתיים בחמישים אחוזים." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "רק כשהבנק המרכזי שינה את שיטת העבודה שלו כדי לטפל באינפלציה, התחיל המטבע להתאושש." },
+      "problem": "כמעט מילולי ובלי סימון, וגם טענה סיבתית של המחבר בלי ייחוס.",
+      "evidence": { "url": "book-copy", "line": "3527-3529", "excerpt": "It wasn't until the Fed rewrote the rules of monetary policy management to combat soaring inflation" },
+      "proposal": { "old": "רק כשהבנק המרכזי שינה את שיטת העבודה שלו כדי לטפל באינפלציה, התחיל המטבע להתאושש.", "new": "את המפנה מייחס לאידי לבנק המרכזי, שהחליף שיטת עבודה ושם את המאבק באינפלציה בראש." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "הדוח מגיע באיחור של שבוע, ולכן לאידי אינו מחפש בו כיוון יומי." },
+      "problem": "הספר אינו אומר שהמחבר נמנע מכיוון יומי. הוא מזהיר שהאיחור עלול להשאיר את הסוחר מאחורי המגמה, ומציע להפוך את החיסרון ליתרון בחיפוש נקודת היפוך.",
+      "evidence": { "url": "book-copy", "line": "10328-10331", "excerpt": "what may be a drawback could be turned into an advantage if one were to look for a breaking point" },
+      "proposal": { "old": "הדוח מגיע באיחור של שבוע, ולכן לאידי אינו מחפש בו כיוון יומי.", "new": "הדוח מגיע באיחור של שבוע, ומי שהולך אחריו עלול לפגר אחרי המגמה. לאידי מציע להפוך את החיסרון ליתרון." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "לא נוספו לגוף הסיכום משפטים מחוץ לספר." },
+      "problem": "לא מדויק. פסקה 45 היא איסוף של כותב הסיכום (כך גם במפת הכתיבה), וגם סוף פסקה 40 (\"משני המקרים עולה\") וסוף פסקה 42 (\"נשענת על ארבעה מקרים\") הם הערות שלו.",
+      "evidence": { "url": "book-copy", "line": "19228-19325", "excerpt": "פרק הסיכום של הספר אינו אוסף את החריגים. ב-rewrite-map.json פסקה 45 מסומנת synthesis" },
+      "proposal": { "old": "לא נוספו לגוף הסיכום משפטים מחוץ לספר.", "new": "לא נוסף לגוף הסיכום מידע מחוץ לספר. הפסקה שאוספת את החריגים, לפני הסיום, היא סיכום של כותב הסקירה על סמך הדוגמאות שבספר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "decisions.json, q2: ומציג כלים כמו עסקאות פערי ריבית, עקום התשואות והיחס בין הזהב לנפט" },
+      "problem": "מידע חדש לשאלה q2, ולא שאלה חדשה. עסקאות פערי ריבית אינן כלי ניתוח בספר אלא העסקה שהמדדים אמורים לעקוב אחריה. הניסוח גם עלול להישמע כהצעה לבצע אותה. שאר ה-blurb המוצע תואם לספר ולסיכום.",
+      "evidence": { "url": "book-copy", "line": "9437-9441", "excerpt": "(1) equity indexes, (2) the volatility index (VIX), (3) speculators' futures commitments, and (4) corporate bond spreads" },
+      "proposal": { "target": "decisions.json q2 (הטקסט אינו בקובץ הספר)", "old": "ומציג כלים כמו עסקאות פערי ריבית, עקום התשואות והיחס בין הזהב לנפט", "new": "ומציג כלים כמו מדדים של תיאבון לסיכון, עקום התשואות והיחס בין הזהב לנפט" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 12, "quote": "מינואר אלף תשע מאות ושמונים עד פברואר שמונים וחמש עלה מדד הדולר בארבעים ותשעה אחוזים." },
+      "problem": "רשימת השלמה: משפטים קרובים מאוד ללשון הספר ובלי סימון, שאפשר להשאיר כי הם נתון קצר או מיוחסים למחבר. פסקה 9: שלוש הפסגות (שורות 2561-2562). פסקה 12: מדד הדולר (3857-3858). פסקה 33: חמשת המיתונים (12247-12249). פסקה 39: השדות שהתגלו מאז סוף שנות השבעים (16701-16702).",
+      "evidence": { "url": "book-copy", "line": "3857-3858", "excerpt": "From January 1980 to February 1985, the U.S. dollar index soared 49 percent." },
+      "proposal": null,
+      "confidence": 0.65
+    }
+  ]
+}
