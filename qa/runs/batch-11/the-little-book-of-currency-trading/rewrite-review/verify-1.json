@@ -1,0 +1,21 @@
+{
+  "book": "the-little-book-of-currency-trading",
+  "round": 1,
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 4,
+    "language": 5,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "החלת כל ההכרעות על before.md משחזרת את הקובץ הנוכחי במדויק, ואין שינוי בלי הכרעה. השינויים העובדתיים נבדקו מול העותק. פסקה 29: העסקה המוקדמת קטנה, ההנמקה לעשרים הדקות והאזהרה על מסחר סביב חדשות בכלל תואמות את שורות 1598-1599, 1691-1692, 2150-2151 ו-2325-2330. הערת המקורות: הספר מונה חמש העלאות (1023-1024), ובטבלת ה-RBA, שהקישור אליה תקין, יש שש. ה-front matter לא השתנה ו-lint נקי. מורידים ציון רק עניינים שפתוחים אצל אסף: year (accuracy), blurb חסר (structure) והגיית \"ליין\" שלא אומתה (audio)."
+}
