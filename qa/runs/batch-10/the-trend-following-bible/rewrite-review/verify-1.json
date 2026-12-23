@@ -1,0 +1,13 @@
+{
+  "book": "the-trend-following-bible",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 5, "coverage": 5, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "notes": [
+    "accuracy 4: שדה year פתוח (q3). language 4: \"עקיבת\" ב-title_he וב-note פתוח (q2). structure 4: אין blurb (q1). audio 4: ממצא lint-01 על \"התנ\\\"ך\" נדחה בהחלטת העורך ונשאר minor.",
+    "ההמלצות ל-q3 סותרות: decisions.json ברמת הכתיבה מחדש ממליץ 2013 (עמוד הזכויות, כמו ב-batch-09), ו-question_updates של העורך ממליץ 2012 (O'Reilly, December 2012). יש לאחד להמלצה אחת לפני שהשאלה מוצגת לאסף. אין לזה השפעה על גוף הסיכום."
+  ],
+  "summary": "החלת כל ההכרעות על before.md מחזירה בדיוק את הקובץ הנוכחי, כולל שורת המקור של SIPC, וה-front matter לא השתנה. השינויים העובדתיים והקטעים שנבנו מחדש נבדקו מול העותק ונמצאו נאמנים; הודעת SIPC נפתחה ותומכת בהערה. 7 ציטוטים מסומנים, 46 פסקאות כמו קודם, ואין ממצא lint חדש."
+}
