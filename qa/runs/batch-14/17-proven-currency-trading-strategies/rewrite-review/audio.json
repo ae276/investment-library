@@ -1,0 +1,83 @@
+{
+ "book": "17-proven-currency-trading-strategies",
+ "reviewer": "audio",
+ "scores": {
+  "audio": 4
+ },
+ "gates": {
+  "audio": "pass"
+ },
+ "summary": "אין ממצאי lint. הבעיות הבולטות: \"ביו בי אס\" ו\"פחות נכון להרחבה\".",
+ "findings": [
+  {
+   "id": "audio-01",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "major",
+   "location": {
+    "paragraph": 15,
+    "quote": "ביו בי אס יותר"
+   },
+   "problem": "\"ביו בי אס\" נשמע \"ביו\" ואחריו \"בי אס\", ושם הבנק אובד",
+   "proposal": {
+    "old": "ביו בי אס יותר",
+    "new": "בבנק יו בי אס יותר"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "audio-02",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "major",
+   "location": {
+    "paragraph": 12,
+    "quote": "נשמע פחות נכון להרחבה מוניטרית"
+   },
+   "problem": "\"פחות נכון להרחבה\" נשמע \"פחות צודק\", במקום \"פחות נוטה\"",
+   "proposal": {
+    "old": "נשמע פחות נכון להרחבה מוניטרית",
+    "new": "נשמע פחות מוכן להרחבה מוניטרית"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "audio-03",
+   "dimension": "audio",
+   "rule": 10,
+   "severity": "minor",
+   "location": {
+    "paragraph": 5,
+    "quote": "קתי ליין ואד פונסי"
+   },
+   "problem": "\"ואד פונסי\" נקרא \"ואד\" ולא \"ואֶד\"",
+   "proposal": {
+    "old": "קתי ליין ואד פונסי",
+    "new": "קתי ליין ואֶד פונסי"
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "audio-04",
+   "dimension": "audio",
+   "rule": 10,
+   "severity": "minor",
+   "location": {
+    "paragraph": 38,
+    "quote": "עופרות ברזל"
+   },
+   "problem": "\"עופרות\" נקרא כעופרת (המתכת), ו\"המראה\" אפשר לקרוא \"המַרְאֶה\"",
+   "proposals": [
+    {
+     "old": "עופרות ברזל",
+     "new": "עַפְרוֹת ברזל"
+    },
+    {
+     "old": "הוא המראה הגדולה ביותר",
+     "new": "הוא המַרְאָה הגדולה ביותר"
+    }
+   ],
+   "confidence": 0.6
+  }
+ ]
+}

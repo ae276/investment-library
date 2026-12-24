@@ -1,0 +1,49 @@
+{
+  "book": "17-proven-currency-trading-strategies",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 44 הפסקאות נבדקו מול עותק הספר, ובהן פרק הזמן, הגדרות המדדים, הכניסה, העצירה והיעדים של כל 17 השיטות ככל שהם נזכרים בסיכום. נמצאו 3 אי-דיוקים קטנים (minor) והערת ניסוח אחת (style). לא נמצאו ממצאי critical או major, ולא נותרו טענות שלא ניתנות לאימות. לא נדרש חיפוש ברשת: אין בגוף הטקסט מידע מחוץ לספר. ב-later-editions.json ההמלצה היא none ו-proposed_he ריק, ולכן לא היה נוסח לבדיקה. לא נעשתה ספירה מדויקת של הטענות הבודדות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "ופתחו בדיוק את אותן עסקאות" },
+      "problem": "הספר אומר שמייק ואמנדה ביצעו בדיוק אותו מספר עסקאות ונכנסו לכולן נכון. הוא אינו אומר שאלה היו אותן עסקאות עצמן.",
+      "evidence": { "url": "book-copy", "line": "3440-3441", "excerpt": "Took exactly the same number of trades" },
+      "proposal": { "old": "ופתחו בדיוק את אותן עסקאות", "new": "ופתחו בדיוק אותו מספר של עסקאות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "נכנס בכיוון שמזכה, ומחכה" },
+      "problem": "המשפט נשמע כאילו הריבית לבדה קובעת את הכניסה. בספר הריבית קובעת רק את הכיוון, ואחר כך מחפשים בגרף נקודת כניסה מתאימה. בדוגמאות זו תבנית של שלושה נרות רצופים (שורות 6562, 6591).",
+      "evidence": { "url": "book-copy", "line": "6538-6540", "excerpt": "If a positive swap is given on a long position, we look for a suitable long entry on the chart." },
+      "proposal": { "old": "נכנס בכיוון שמזכה, ומחכה", "new": "מחפש בגרף נקודת כניסה בכיוון שמזכה, ומחכה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "כל אחת עם שוק, שעה, כניסה, עצירה ויציאה" },
+      "problem": "לא לכל שיטה יש שעה. לכל שיטה יש פרק זמן של הגרף, ורק שלוש השיטות של הסוחר המכני קשורות לשעה קבועה, כפי שכתוב גם בפסקה 39 של הסיכום.",
+      "evidence": { "url": "book-copy", "line": "7495-7496", "excerpt": "the strategies discussed in this book are specific to certain time frames" },
+      "proposal": { "old": "כל אחת עם שוק, שעה, כניסה, עצירה ויציאה", "new": "כל אחת עם שוק, פרק זמן, כניסה, עצירה ויציאה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 41, "quote": "גם כאן היעד הוא רק חצי מהסיכון" },
+      "problem": "היחס נכון, אבל המילים גם כאן מפנות לשיטת הפיראנה, שהוזכרה 17 פסקאות קודם. בשיטה שמופיעה מיד לפני כן היעדים שווים לסיכון או גדולים ממנו, ולכן המאזין עלול להבין את ההשוואה לא נכון.",
+      "evidence": { "url": "book-copy", "line": "7383-7385", "excerpt": "The risk to reward for this strategy is 2:1. If the stop loss is 80 pips, the profit target is 40 pips." },
+      "proposal": { "old": "גם כאן היעד הוא רק חצי מהסיכון", "new": "כמו בשיטת הפיראנה, היעד הוא רק חצי מהסיכון" },
+      "confidence": 0.7
+    }
+  ]
+}

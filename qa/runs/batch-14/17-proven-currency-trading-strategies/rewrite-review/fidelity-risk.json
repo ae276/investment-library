@@ -1,0 +1,120 @@
+{
+  "book": "17-proven-currency-trading-strategies",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: שיטת מסחר טובה היא רק צעד ראשון, והתאמתה לאישיות הסוחר חשובה ממנה, ולכן השיטות מחולקות לחמישה טיפוסים. הסיכום מציג אותה נכון, ומטפל היטב במילה מוכחות (אין בדיקה סטטיסטית, כל הדוגמאות נבחרות). שמונת הציטוטים מסומנים וקצרים מ-25 מילים, ואין המלצה למאזין. הפער העיקרי: ניגוד העניינים מוצג חלקית. הסיכום מגלה את הבונוס ואת הגרפים של הברוקר, אבל לא שהמחבר עצמו נשא בתפקיד אצל אותו ברוקר.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 3, "quote": "סינג מודה לנשיא של אותו ברוקר, ובגוף הספר מופיעה גם הצעת בונוס מטעמו." },
+      "problem": "הגילוי חלקי. לפי דף המחבר באתר ההוצאה, סינג היה מנהל ההדרכה של אותו ברוקר, וגם מייסד ומנכ\"ל של חברת הדרכה למסחר במט\"ח. המאזין שומע רק על תודה לנשיא ועל הצעת בונוס, ועלול להבין שאין קשר עסקי. הקשר חשוב להערכת המילה מוכחות והטון הנלהב של פרק היתרונות. בספר עצמו נמצאו האקדמיה, התודות וההצעה, אבל לא התפקיד אצל הברוקר (גם לא בעמוד על המחבר, שורות 7679-7689). המידע כבר נאסף ב-later-editions.json ולא הועבר לאסף כשאלה. אין צורך לנקוב בשם הברוקר.",
+      "evidence": {
+        "url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/17-proven-currency-trading-strategies-978-1-118-38551-7",
+        "excerpt": "Mario Singh is also the director of training and education of FXPRIMUS",
+        "book_copy": "book-copy, שורות 584, 588-589, 3419, 4535-4546, 7710-7721"
+      },
+      "proposal": {
+        "old": "סינג מודה לנשיא של אותו ברוקר, ובגוף הספר מופיעה גם הצעת בונוס מטעמו.",
+        "new": "סינג מודה לנשיא של אותו ברוקר, ובגוף הספר מופיעה גם הצעת בונוס מטעמו. לפי אתר ההוצאה, מידע שאינו מופיע בספר, סינג היה גם מנהל ההדרכה של הברוקר הזה, ועמד בראש חברה שמלמדת מסחר במטבעות. היה לו אפוא עניין עסקי בכך שאנשים יסחרו."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "לגוף הטקסט לא נוסף מידע מחוץ לספר." },
+      "problem": "תלוי ב-fidelity-01. אם התיקון שם מתקבל, המשפט הזה בפרק המקורות נעשה שגוי. יש להוסיף לרשימת המקורות גם את דף הספר באתר ההוצאה (הכתובת ב-evidence). אם fidelity-01 נדחה, אין לשנות.",
+      "evidence": {
+        "url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/17-proven-currency-trading-strategies-978-1-118-38551-7",
+        "excerpt": "Mario Singh is founder and CEO of FX1 Academy"
+      },
+      "proposal": {
+        "old": "לגוף הטקסט לא נוסף מידע מחוץ לספר.",
+        "new": "לגוף הטקסט נוסף פרט אחד מחוץ לספר, והוא מסומן שם: תפקידיו של המחבר אצל הברוקר ובחברת ההדרכה, לפי דף הספר באתר ההוצאה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "סינג מעריך שיש שלושים עד ארבעים הזדמנויות ביום." },
+      "problem": "נשמט הסייג המרכזי של השיטה הראשונה: היא עובדת במיטבה רק כשיש מגמה. סינג אומר זאת פעמיים. rewrite-map.json מצהיר שהסייג נשמר, אבל הוא אינו בטקסט. בפיראנה הסייג המקביל כן מופיע.",
+      "evidence": { "url": "book-copy", "excerpt": "Remember, the rapid-fire strategy works best in a trending environment. (שורה 4735; וגם 4653-4654)" },
+      "proposal": {
+        "old": "סינג מעריך שיש שלושים עד ארבעים הזדמנויות ביום.",
+        "new": "סינג מעריך שיש שלושים עד ארבעים הזדמנויות ביום, אבל מדגיש שהשיטה מתאימה בעיקר לשוק שנמצא במגמה."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "ומבטיח שינוי בתוך שנים אחדות. נתונים שתומכים בהבטחה הזאת אין בספר." },
+      "problem": "ההבטחה הישירה ביותר על השיטות עצמן חסרה. בפרק הסיום סינג כותב שכל אחת מארבע השיטות לסוחר היומי תביא הצלחה מתמשכת. זה רלוונטי לדיון במילה מוכחות, ובלעדיו הספר נשמע זהיר יותר משהוא. גם הפתיחה של הפסקה הבאה, על הסרת ההבטחות, נשענת על הבטחות שהמאזין כמעט לא שמע.",
+      "evidence": { "url": "book-copy", "excerpt": "either one of the four strategies discussed in Chapter 7 will give you lasting success (שורות 7487-7488)" },
+      "proposal": {
+        "old": "ומבטיח שינוי בתוך שנים אחדות. נתונים שתומכים בהבטחה הזאת אין בספר.",
+        "new": "ומבטיח שינוי בתוך שנים אחדות. לסוחרים היומיים הוא אף מבטיח שכל אחת מארבע השיטות שלהם תביא להצלחה מתמשכת. נתונים שתומכים בהבטחות האלה אין בספר."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "ופתחו בדיוק את אותן עסקאות" },
+      "problem": "הספר אומר שמספר העסקאות היה זהה ושכל הכניסות היו נכונות. הוא אינו אומר שאלה היו בדיוק אותן עסקאות. הניסוח בסיכום מחזק את הניסוי מעבר למה שכתוב.",
+      "evidence": { "url": "book-copy", "excerpt": "Took exactly the same number of trades; Entered all the trades correctly (שורות 3440-3441)" },
+      "proposal": {
+        "old": "ופתחו בדיוק את אותן עסקאות",
+        "new": "ופתחו בדיוק אותו מספר של עסקאות"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "כל אחת עם שוק, שעה, כניסה, עצירה ויציאה" },
+      "problem": "רק שלוש השיטות של הסוחר המכני קשורות לשעה קבועה, כפי שהסיכום עצמו אומר בפסקה 39. המשותף לכל השיטות הוא פרק הזמן של הגרף.",
+      "evidence": { "url": "book-copy", "excerpt": "the strategies discussed in this book are specific to certain time frames (שורות 7494-7495)" },
+      "proposal": {
+        "old": "כל אחת עם שוק, שעה, כניסה, עצירה ויציאה",
+        "new": "כל אחת עם שוק, גרף בפרק זמן מסוים, כניסה, עצירה ויציאה"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "לכן מחכים לשני שלבים." },
+      "problem": "כלל מסחר בקול הסיכום. בכל הפסקה סינג אינו מוזכר, והכללים, כולל נקודת הקנייה, נשמעים כהנחיה של הקריין. אינו ייעוץ, כי ההקשר ברור מהפסקאות הסמוכות ומההסתייגות בפתיחה ובסיום, אבל צריך ייחוס.",
+      "evidence": { "url": "book-copy", "excerpt": "Experienced trend traders usually wait for the retracement to happen before taking a trade (שורות 5834-5835)" },
+      "proposal": {
+        "old": "לכן מחכים לשני שלבים.",
+        "new": "לכן סינג מחכה לשני שלבים."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "אם הנר היומי האחרון נסגר בעלייה, קונים מיד אחרי סגירת המסחר בארצות הברית. אם הוא נסגר בירידה, פותחים במכירה." },
+      "problem": "כלל קנייה ומכירה בקול הסיכום, לפני שסינג מוזכר בפסקה. צריך ייחוס, כמו ברוב השיטות האחרות.",
+      "evidence": { "url": "book-copy", "excerpt": "If the previous daily candle is a bull candle, we ride along the momentum to go long (שורות 7380-7381)" },
+      "proposal": {
+        "old": "אם הנר היומי האחרון נסגר בעלייה, קונים מיד אחרי סגירת המסחר בארצות הברית. אם הוא נסגר בירידה, פותחים במכירה.",
+        "new": "אם הנר היומי האחרון נסגר בעלייה, סינג קונה מיד אחרי סגירת המסחר בארצות הברית. אם הוא נסגר בירידה, הוא פותח במכירה."
+      },
+      "confidence": 0.8
+    }
+  ]
+}
