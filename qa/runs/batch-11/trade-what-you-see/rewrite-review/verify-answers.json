@@ -1,0 +1,21 @@
+{
+  "book": "trade-what-you-see",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הגוף זהה לחלוטין למצב שאחרי סבב 1. ב-front matter השתנו רק title_he ל'לסחור במה שרואים', כפי שהגוף כבר מציג את השם, ו-blurb, שניהם לפי התשובות. ה-blurb זהה לנוסח המאושר, כולל 'חלקו האחרון של הספר', ותואם לגוף, בלי ציווי ובלי המלצת השקעה. לא נוסף מידע ממהדורות מאוחרות. lint נקי. audio נשאר 4: שתי צורות כ' הקירוב לפני מספר בפסקת האופציות נשארו בטקסט (minor, מסבב 1)."
+}

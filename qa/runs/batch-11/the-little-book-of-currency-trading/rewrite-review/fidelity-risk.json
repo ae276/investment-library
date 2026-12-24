@@ -1,0 +1,204 @@
+{
+  "book": "the-little-book-of-currency-trading",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: שערי מטבע נוגעים לכולם, ומי שבוחר לסחור בהם צריך לעשות זאת כמו עסק, עם ידע, שיטה שמתאימה לאופי, תוכנית וניהול סיכון. הסיכום מציג אותה נכון. נמצא ייחוס שגוי אחד (פסקה 29: הסתייגות מהפערים מוצמדת לכניסה המוקדמת, שליין מצדיקה דווקא בכך שהפערים עוד לא התרחבו), וכמה מקומות שבהם סייג נשמט או ניסוח זהיר הוקשח. שבעת הציטוטים המסומנים נאמנים וקצרים מ-25 מילים. לא נמצאו ייעוץ השקעות, טענה פוגענית על אדם חי או קידום של שירותי המחברת.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 29, "quote": "היא אינה מציגה את הדרך הזאת כבטוחה. סביב פרסום הברוקרים עלולים להרחיב את הפער" },
+      "problem": "הסיכום מציג את הרחבת הפערים ואת הביצוע במחיר גרוע כהסתייגות של ליין מהכניסה המוקדמת. בספר ההסתייגויות האלה נאמרות על מסחר סביב נתונים בכלל (שורות 1598-1599, 1691-1693). את 20 הדקות היא מצדיקה בכך שהפערים עוד לא התחילו להתרחב. נשמט גם שהפוזיציה המוקדמת קטנה, ומוגדלת רק אחרי הפרסום (שורות 2150-2151).",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 2329: long enough that spreads have not started to widen, which can happen 5 to 10 minutes before the data is released" },
+      "proposal": {
+        "old": "היא נכנסת לפעמים כעשרים דקות לפני הפרסום. היא אינה מציגה את הדרך הזאת כבטוחה. סביב פרסום הברוקרים עלולים להרחיב את הפער בין קנייה למכירה, וההוראה עלולה להתבצע במחיר גרוע מזה שנקבע.",
+        "new": "היא פותחת לפעמים עסקה קטנה כעשרים דקות לפני הפרסום, לפני שהפער בין קנייה למכירה מתחיל להתרחב, ומגדילה אותה אחריו. על המסחר סביב נתונים בכלל היא מזהירה שהוא מסוכן: הברוקרים עלולים להרחיב את הפער, וההוראה עלולה להתבצע במחיר אחר מזה שנקבע."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "הדוגמה שלה היא אוסטרליה, שהעלתה ריבית חמש פעמים" },
+      "problem": "אוסטרליה מובאת כדוגמה לכך שמטבע בריבית נמוכה שצפויה לטפס עשוי למשוך יותר כסף. בספר אין דוגמה לטענה הזאת (שורות 603-605). אוסטרליה מדגימה שם את ההשפעה של העלאות ריבית, שהביאו אותה לאחת הרמות הגבוהות בעולם המפותח. נשמט גם מה קרה במסחר אחרי ההחלטות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1021-1024: When investors move their funds into countries with the highest interest rate, the value of that currency increases. A good example is Australia." },
+      "proposal": {
+        "old": "הדוגמה שלה היא אוסטרליה, שהעלתה ריבית חמש פעמים בין סוף אלפיים ותשע לאמצע אלפיים ועשר, כשבנקים מרכזיים גדולים אחרים המתינו.",
+        "new": "את הכוח של העלאות ריבית היא מדגימה באוסטרליה, שהעלתה אותה חמש פעמים בין סוף אלפיים ותשע לאמצע אלפיים ועשר, עד לאחת הרמות הגבוהות בעולם המפותח, כשבנקים מרכזיים גדולים אחרים המתינו. לפי ליין, החלטות כאלה עשויות להצית תנועות של ימים ואפילו שבועות."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "היא סבורה שמעקב אחרי מגמה מתאים לרוב האנשים" },
+      "problem": "הספר אינו אומר 'לרוב האנשים'. הוא אומר שמעקב אחרי מגמה כנראה מתאים יותר לכל מי שאינו ספקן מטבעו. הסיכום הפך זאת להערכה כמותית והשמיט את ה'כנראה'.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1218-1219: For everyone else, trend following is probably more appropriate since it is the stronger dynamic in the forex market" },
+      "proposal": {
+        "old": "אבל היא סבורה שמעקב אחרי מגמה מתאים לרוב האנשים, משום",
+        "new": "אבל היא סבורה שלמי שאינו ספקן מטבעו מתאים כנראה יותר מעקב אחרי מגמה, משום"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "מי שיכול להציץ במסך פעם ביום אינו מתאים למסחר מהיר." },
+      "problem": "המשפט נאמר בקול הסיכום וכקביעה. ליין מנסחת אותו בזהירות: למי שבודק פעם ביום מסחר ארוך יותר עשוי להתאים יותר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1164-1165: if you can only check your trading screen once a day... longer term or swing trading may be more suitable for you" },
+      "proposal": {
+        "old": "מי שיכול להציץ במסך פעם ביום אינו מתאים למסחר מהיר.",
+        "new": "ולמי שיכול להציץ במסך רק פעם ביום, היא אומרת, מסחר ארוך יותר עשוי להתאים יותר."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "מערכת שהסתמכה על פערי ריבית נראתה מצוין עד אלפיים ושבע, וקרסה באלפיים ושמונה." },
+      "problem": "בספר זו המחשה היפותטית (מערכת כזאת הייתה עובדת היטב), ולא מערכת אמיתית שהייתה וקרסה. מה שקרס בפועל ב-2008 הוא עסקאות פערי הריבית.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 2008: a forex trading system that only bought carry trades would have worked extremely well between 2001 and 2007" },
+      "proposal": {
+        "old": "מערכת שהסתמכה על פערי ריבית נראתה מצוין עד אלפיים ושבע, וקרסה באלפיים ושמונה.",
+        "new": "בהמחשה של ליין, מערכת שמסתמכת רק על פערי ריבית הייתה נראית מצוין עד אלפיים ושבע, אבל באלפיים ושמונה העסקאות האלה קרסו."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "באמצע, בתוך הזוג הפנימי, אין מגמה ברורה, והמחיר נע בטווח." },
+      "problem": "נשמט תנאי שליין מציבה לשימוש בכלי: הסימנים מועילים רק כשהרצועות מתרחקות זו מזו או כבר רחוקות. כשכולן צמודות, המחיר נע בטווח.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1466-1467: Only when the bands are moving away from each other or are far apart already will the trend indicators be useful." },
+      "proposal": {
+        "old": "באמצע, בתוך הזוג הפנימי, אין מגמה ברורה, והמחיר נע בטווח.",
+        "new": "באמצע, בתוך הזוג הפנימי, אין מגמה ברורה, והמחיר נע בטווח. היא מסייגת שסימני המגמה מועילים רק כשהקווים מתרחקים זה מזה, או כבר רחוקים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "זו דוגמה מגרף אחד." },
+      "problem": "שמונה הזדמנויות עם כישלון אחד נשמעות כמו שיעור הצלחה של השיטה. הספר מוסיף מיד שהיציאה היא המפתח, שבדרך כלל המחיר מתאושש ביום אחד ונסוג למחרת, ולכן שיטת שני היעדים חשובה מאוד. הסייג הזה חסר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 1522: the more common scenario is that the currency pair will rebound that day and retrace the next" },
+      "proposal": {
+        "old": "זו דוגמה מגרף אחד.",
+        "new": "זו דוגמה מגרף אחד, וליין מדגישה שהיציאה היא שקובעת: לרוב המחיר מתאושש ביום אחד ונסוג ביום שאחריו, ולכן גם כאן היא נשענת על שני היעדים."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "באותה עסקה נקבעה העצירה במרחק שלושים ואחת נקודות." },
+      "problem": "שבעים וחמש הנקודות הן התנועה המלאה עד לשפל, ולא הרווח של ליין. לפי השיטה שלה חצי מהעסקה נסגר כבר ברווח של 31 נקודות, והשאר מנוהל בעצירה נעה. בלי זה המאזין עלול להבין שהרוויחה 75 נקודות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1664-1665: The first half of the position would be closed when the trade moved in your favor by the amount risked, which was 31 pips" },
+      "proposal": {
+        "old": "באותה עסקה נקבעה העצירה במרחק שלושים ואחת נקודות.",
+        "new": "זו התנועה המלאה, ולא בהכרח הרווח: העצירה נקבעה במרחק שלושים ואחת נקודות, ולפי השיטה שלה חצי מהעסקה נסגר כבר ברווח באותו גודל."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "כדי שזה יעבוד צריך להצליח בשישים עד שבעים אחוזים מהעסקאות" },
+      "problem": "ליין כותבת 'לפחות' 60 עד 70 אחוז. בלי המילה הזאת הרף, שהוא החיסרון המרכזי של השיטה, נשמע נמוך יותר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 1398: our strategy needs to be successful at least 60 to 70 percent of the time" },
+      "proposal": {
+        "old": "כדי שזה יעבוד צריך להצליח בשישים עד שבעים אחוזים מהעסקאות",
+        "new": "כדי שזה יעבוד צריך להצליח לפחות בשישים עד שבעים אחוזים מהעסקאות"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "מי שמכר בתחילת הבהלה היה מרוויח." },
+      "problem": "כלל מסחר בקול הסיכום ובניסוח ודאי. בספר זו דרך אחת אפשרית, במבט לאחור, ולעסקה הקצרה שהיא מציעה אחרי הורדת דירוג היא מצרפת עצירה שמגבילה הפסד.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 336-337: One way to capitalize on the crisis would have been to turn the headlines into trading opportunities" },
+      "proposal": {
+        "old": "מי שמכר בתחילת הבהלה היה מרוויח.",
+        "new": "לפי ליין, דרך אחת להרוויח מכך הייתה למכור בתחילת הבהלה."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "אחרי רצף גרוע עדיף לכבות את המסך לכמה ימים" },
+      "problem": "כלל מסחר בקול הסיכום, בלי ייחוס. ליין כותבת שזה 'עשוי להיות' עדיף.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2217-2218: it may be better to just turn off the screen, walk away from the computer, and take a break" },
+      "proposal": {
+        "old": "אחרי רצף גרוע עדיף לכבות את המסך לכמה ימים, מפני שהפסדים מצטברים גוררים החלטות גרועות.",
+        "new": "אחרי רצף גרוע, היא כותבת, ייתכן שעדיף לכבות את המסך לכמה ימים, מפני שהפסדים מצטברים עלולים לגרור החלטות גרועות."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "שתי הטעויות האחרונות קשורות זו לזו: אמון בעולם מלאכותי." },
+      "problem": "הקישור בין שתי הטעויות והדימוי 'עולם מלאכותי' הם של הסיכום. בספר אלה טעות 9 וטעות 10, נפרדות. המאזין יבין שזו מסגרת של ליין.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1926, 1933: Mistake #9: Over-Optimizing Your Strategy; Mistake #10: Becoming a Demo Billionaire" },
+      "proposal": {
+        "old": "שתי הטעויות האחרונות קשורות זו לזו: אמון בעולם מלאכותי.",
+        "new": "שתי הטעויות האחרונות ברשימה הן ליטוש יתר של השיטה, והסתמכות על חשבון הדגמה."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "ולהיעזר בחומרי לימוד חינמיים לפני העסקה הראשונה" },
+      "problem": "נשמט מי מספק את החומרים: חברות עצמאיות וגם ברוקרים, שיש להם עניין בכך שאנשים יסחרו. המעסיק של ליין עצמו היה סוחר מט\"ח קמעונאי: לפי ה-CFTC החברה Global Futures & Forex הייתה רשומה כ-RFED מדצמבר 2010 עד אוגוסט 2013. הסיכום מזכיר את החברה בלי לומר במה היא עוסקת. בטקסט המוקרא די בפרט שמהספר. את פרט הרישום אפשר להוסיף לפרק המקורות עם הקישור.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 2391: free forex education and research provided by independent companies and forex brokers. רישום המעסיק: https://www.cftc.gov/PressRoom/PressReleases/6932-14" },
+      "proposal": {
+        "old": "ולהיעזר בחומרי לימוד חינמיים לפני העסקה הראשונה.",
+        "new": "ולהיעזר לפני העסקה הראשונה בחומרי לימוד חינמיים, שמציעים חברות עצמאיות וגם הברוקרים עצמם."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 32, "quote": "היא מזהירה, זו כבר התאבדות כלכלית." },
+      "problem": "הביטוי הוא תרגום מילולי של לשון הספר, והוא מיוחס לליין אך לא מסומן כלשונה, בשונה משאר הציטוטים. יש כבר 7 ציטוטים מסומנים, ולכן סימון נוסף יגיע בדיוק לתקרה של 8. לחלופין אפשר לנסח מחדש בלי הדימוי.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1924-1925: risking anything greater than 5 to 10 percent of your account on any one trade is financial suicide" },
+      "proposal": {
+        "old": "מעבר לחמישה עד עשרה אחוזים, היא מזהירה, זו כבר התאבדות כלכלית.",
+        "new": "סיכון של יותר מחמישה עד עשרה אחוזים בעסקה אחת הוא בעיניה הרסני."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 9, "quote": "והיבואן שקיבע שער רוצה לישון בשקט ולמכור סחורה." },
+      "problem": "'רוצה לישון בשקט' הוא דימוי של הסיכום. בספר מטרת הגידור היא להפסיק לדאוג מהשער ולהתרכז במכירת הסחורה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 519: the goal of hedging foreign exchange risk is to stop worrying about it" },
+      "proposal": {
+        "old": "והיבואן שקיבע שער רוצה לישון בשקט ולמכור סחורה.",
+        "new": "והיבואן שקיבע שער רוצה להפסיק לדאוג ממנו ולמכור סחורה."
+      },
+      "confidence": 0.6
+    }
+  ]
+}

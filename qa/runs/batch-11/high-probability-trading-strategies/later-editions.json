@@ -1,0 +1,45 @@
+{
+  "slug": "high-probability-trading-strategies",
+  "copy_edition": "Wiley, 2008 (as given in the task; the summary was not yet written)",
+  "later_editions": [
+    {
+      "edition": "2015 record of the same title; no revision indicated",
+      "year": 2015,
+      "publisher": "Wiley",
+      "isbn": "",
+      "source_url": "https://openlibrary.org/books/OL39892730M"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "לא נמצאה מהדורה מעודכנת. דף ההוצאה מציג רק מהדורה ראשונה מאוקטובר 2008.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/high-probability-trading-strategies-978-0-470-18166-9",
+      "evidence": "Wiley-VCH page: 1st edition, October 2008, 288 pages, ISBN 978-0-470-18166-9."
+    },
+    {
+      "fact_he": "בקטלוג Open Library יש רישומים משנת 2009 ומשנת 2015, בלי ציון של שינוי בתוכן.",
+      "source_url": "https://openlibrary.org/books/OL39892730M",
+      "evidence": "Edition list: 2008, two records for 2009, and 2015; no revision noted."
+    },
+    {
+      "fact_he": "בספר מיינר מוצג כמי שמנהל את Dynamic Traders Group, שמפרסמת דוחות מסחר ופיתחה את תוכנת Dynamic Trader.",
+      "source_url": "https://www.oreilly.com/library/view/high-probability-trading/9780470181669/20_abouttheauthor.html",
+      "evidence": "The book's 'About the Author' page on O'Reilly."
+    },
+    {
+      "fact_he": "התפקיד לא השתנה: בדף הדוברים של כנס MoneyShow מאוגוסט 2025 הוא מוצג כנשיא Dynamic Traders Group. לא נמצאה הודעה על מותו.",
+      "source_url": "https://online.moneyshow.com/2025/august/virtual-expo/speakers/ote44840/robert-miner",
+      "evidence": "Speaker page: President of Dynamic Traders Group, Inc. The date comes from the page address."
+    },
+    {
+      "fact_he": "מיינר הוציא קורס מוקלט בן חמישה חלקים על גלי אליוט, פיבונאצ'י ומחזורי מומנטום בכמה טווחי זמן.",
+      "source_url": "https://www.moneyshow.com/expert/ote44840/",
+      "evidence": "MoneyShow profile: recently released five-part streaming course; no release date given."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "WHY NONE: no source describes a content change; the course is a separate product. DATING: the copyright page says 2009 while publication was October 2008, so the 2009 records are probably the same edition. The site's year, 2008, matches the publisher. AUTHOR: a search for his name also returns obituaries of people called Robert Miner; they were not opened and nothing links them to the author. The biography's claims about contest wins and awards come from the author's own profile: attribute them if used."
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "trade-what-you-see",
+  "copy_edition": "Wiley, 2007 (as given in the task; the summary was not yet written)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "לא נמצאה מהדורה מאוחרת. דף ההוצאה מציג רק מהדורה ראשונה מנובמבר 2007.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/trade-what-you-see-978-0-470-10676-1",
+      "evidence": "Wiley-VCH page: 1st edition, November 2007, 224 pages, ISBN 978-0-470-10676-1."
+    },
+    {
+      "fact_he": "Wiley מציגה את פסוונטו כמי שמפעיל את tradingtutor.com וסוחר עבור קרן גידור גדולה, ואת ג'ופלס כמי שמנהלת את tradingliveonline.com.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-047010676X,descCd-authorInfo.html",
+      "evidence": "Wiley author page (undated stored copy), short biographies of both authors."
+    },
+    {
+      "fact_he": "פסוונטו הגיש באתר TFNN תוכנית בשם הספר. לא נמצאה הודעה על מותו.",
+      "source_url": "https://mail.tfnn.com/LarryPesavento.php",
+      "evidence": "TFNN page: hosts 'Trade What You See' on weekdays. The page is undated and has no death notice."
+    },
+    {
+      "fact_he": "ג'ופלס מוצגת כבעלת Trading Live Online וכאנליסטית טכנית מוסמכת. לא נמצאה הודעה על מותה.",
+      "source_url": "https://moneyshow.com/expert/52f3d8b86e9343feb0224df7a0e9ade0",
+      "evidence": "MoneyShow profile: owner of Trading Live Online, LLC, chartered market technician. No dated content."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "WHY NONE: no later edition found. Wiley-VCH links to another ISBN, 9781119196846, on Wiley Online Library; the page does not say what it is, and nothing indicates a revision. AUTHORS: a YouTube search result is titled 'December 10th, Trade What You See with Larry Pesavento on TFNN - 2026', which suggests he was on air this month, but the page could not be read (fetch limit, two tries), so it is not a finding. For Jouflas no dated recent activity was found. The hedge-fund role and both websites are publisher or profile text of uncertain date: attribute them to the time of the book, not to today."
+}

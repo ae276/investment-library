@@ -1,0 +1,49 @@
+{
+  "book": "trade-what-you-see",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 40 הפסקאות נבדקו מול עותק הספר, כ-150 טענות (אומדן, לא ספירה מכנית). ארבע אינן מדויקות, כולן minor, והשאר אומתו. אין טענה שלא ניתנת לאימות. שנים, סכומים, שמות, כיווני מסחר ושבעת הציטוטים תואמים לעותק. תפקידי המחברים מעוגנים בזמן עבר. לא נערכו חיפושי רשת, כי אין בגוף הסיכום טענות מחוץ לספר. התרשימים עצמם אינם בעותק הטקסט, ולכן נבדקו רק הכיתובים והטקסט שמתאר אותם.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "ושהמגמה מתחלפת" },
+      "problem": "בספר, חילוף המגמה סביר כשגם המחיר וגם הזמן חורגים מהתיקון הרגיל (רעיון של גאן). הסיכום תולה אותו בחריגה בגודל התנודה בלבד.",
+      "evidence": { "url": "book-copy", "line": "2160-2165", "excerpt": "When both price and time exceeded normal corrections, the main trend has most probably changed." },
+      "proposal": { "old": "ושהמגמה מתחלפת", "new": "וכשגם משך התנודה חורג מהרגיל, סביר בעיניהם שהמגמה התחלפה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "מיד אחר כך באה דוגמה הפוכה" },
+      "problem": "העסקה הכושלת בוולמארט אינה באה מיד אחרי הדוגמה הראשונה. ביניהן יש עסקת קנייה מוצלחת במדד אס אנד פי, שהניבה 19 נקודות.",
+      "evidence": { "url": "book-copy", "line": "2826-2866", "excerpt": "Trade Setup #2: AB=CD Buy Pattern ... Trade Setup #3: 60-Minute Failed AB=CD Buy Pattern" },
+      "proposal": { "old": "מיד אחר כך באה דוגמה הפוכה", "new": "בהמשך הפרק באה דוגמה הפוכה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "לקח רווח חלקי, ויצא עם אלף וחמש מאות" },
+      "problem": "אי-התאמה ביחידות. אלף וחמש מאות הדולר הם התוצאה הכוללת של שני החוזים: הראשון נסגר ברווח והשני באיזון. הסוחרים הראשון והשלישי מתוארים לפי חוזה, ולכן ההשוואה בין השלושה מטעה.",
+      "evidence": { "url": "book-copy", "line": "3956-3964", "excerpt": "stopped out on the second half of the trade. This would have netted +1,500.00" },
+      "proposal": { "old": "לקח רווח חלקי, ויצא עם אלף וחמש מאות", "new": "לקח רווח על חוזה אחד, סגר את השני באיזון, ויצא עם אלף וחמש מאות דולר בסך הכול" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "שיטה קרובה, לסוחרים תוך יומיים במניות בלבד" },
+      "problem": "ההגבלה בספר היא למניות, לא לסוחרים תוך יומיים. המחברים כותבים שהשיטה משמשת גם לפתיחה או להגדלה של פוזיציה בטווח ארוך יותר.",
+      "evidence": { "url": "book-copy", "line": "4811-4814", "excerpt": "either for day trading stocks or for originating or adding onto positions using a longer time frame" },
+      "proposal": { "old": "שיטה קרובה, לסוחרים תוך יומיים במניות בלבד", "new": "שיטה קרובה, שהמחברים מפעילים במניות בלבד ומדגימים במסחר תוך יומי" },
+      "confidence": 0.85
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "book": "sentiment-in-the-forex-market",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "סבב התשובות: גוף הסיכום ופרק המקורות לא השתנו מאז הסבב הקודם, כפי שנקבע בהוראות. ב-front matter נוסף רק blurb, זהה לנוסח שאושר ב-q1; הוא תואם לגוף ולעותק, מיוחס למחבר ומעוגן בסוף 2007, בלי ציווי ובלי המלצה. lint נקי, ואין מידע ממהדורה מאוחרת (later-editions: none). כל שאלות אסף נענו והוחלו, ולכן אינן מורידות עוד ציון."
+}

@@ -1,0 +1,9 @@
+{
+  "book": "intermarket-trading-strategies",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 5, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "verify-01 נסגר: ההשערה על הריבית הוסרה מהגוף ומפרק המקורות, ובקול נאמר שההערה היא 'של הסיכום ולא של המחבר'. המספר תואם לטבלה 12.1 (17,660 פחות 586 הם 17,074, מול 32,931), והמחבר אכן אינו מסביר את ההפרש בפרק 12.1. אין שינוי נוסף מאז סבב 1, ה-front matter לא השתנה ו-lint נקי. השאלות q1-q3 (blurb, שנה, מילון) פתוחות אצל אסף ומשאירות את accuracy, structure ו-language על 4. ב-decisions.json, ההכרעה על verify-01 מחליפה חלק מהנוסח שרשום ב-fidelity-02 ובהכרעת ההשלמה על פרק המקורות."
+}

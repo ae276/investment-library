@@ -1,0 +1,21 @@
+{
+  "book": "high-probability-trading-strategies",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "השינוי היחיד בגוף הוא 'בבקוק' ל'באבקוק', בשני המופעים, ויש לו הכרעה בסבב answers. האמירה שלו נמצאת בעותק (שורות 5656-5657). ב-front matter השתנו רק year ל-2009 (לפי עמוד הזכויות בעותק, ותואם לפתיחת הגוף) ו-blurb, שניהם לפי התשובות. ה-blurb זהה לנוסח המאושר ותואם לגוף, בלי ציווי ובלי המלצת השקעה. לא נוסף מידע ממהדורות מאוחרות. lint נקי. הגיית ברסרט לא אומתה, וכדאי להאזין לדגימה לפני ההקלטה."
+}

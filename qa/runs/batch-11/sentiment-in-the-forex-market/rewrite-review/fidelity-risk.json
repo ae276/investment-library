@@ -1,0 +1,137 @@
+{
+  "book": "sentiment-in-the-forex-market",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: שערי המטבעות נעים בגלל הפסיכולוגיה המשותפת של הסוחרים ולא בגלל הנתונים הכלכליים, והקיצונים שלה מסמנים שיאים ושפלים. הסיכום מציג אותה נכון, מייחס את הכללים למחבר ושומר על רוב הסייגים והכישלונות שבספר. פרקים 1 עד 8 נקראו מול העותק; לא נמצא תוכן מומצא. שבעת הציטוטים המסומנים תואמים למקור וכולם מתחת ל-25 מילים. בנושא FXCM: הטענה שהברוקר ניטרלי ואינו סוחר נגד לקוחותיו (שורות 5273-5274 בעותק) אינה מופיעה בסיכום, וכך צריך להישאר. אין ממצאי סיכון.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "ברוקר בשם אף אקס סי אם פרסם אז" },
+      "problem": "הסיכום מציג את המדד של FXCM בלי לומר שלמחבר היה קשר לחברה. פסקה 2 אומרת רק שעבד בדיילי אף אקס, והמאזין אינו יכול לדעת שזו הייתה זרוע המחקר של אותו ברוקר. הספר עצמו אינו מציין זאת ליד המדד. ההשלמה היא מידע מחוץ לספר, ולכן היא מחייבת גם את התיקון בפרק המקורות (fidelity-02). אם העורך מעדיף גוף בלי מידע חיצוני, אפשר להסתפק בהערה בפרק המקורות.",
+      "evidence": {
+        "url": "https://www.financemagnates.com/executives/moves/scandinavian-capital-markets-hires-ex-dailyfx-analyst-jamie-saettele/",
+        "excerpt": "the research arm of FXCM, DailyFX.com. גם דף המחבר של Wiley: Technical Currency strategist at Forex Capital Markets LLC (FXCM). בעותק, שורות 659-660: everyone that I work with at DailyFX"
+      },
+      "proposal": {
+        "old": "ברוקר בשם אף אקס סי אם פרסם אז",
+        "new": "ברוקר בשם אף אקס סי אם, שדיילי אף אקס הייתה זרוע המחקר שלו, פרסם אז"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "לא נוסף לגוף הסיכום מידע מחוץ לספר." },
+      "problem": "תיקון נלווה ל-fidelity-01, בפרק המקורות ולא בטקסט המוקרא. אם הקשר בין דיילי אף אקס ל-FXCM נכנס לגוף, המשפט הזה כבר אינו נכון. להחיל רק יחד עם fidelity-01.",
+      "evidence": {
+        "url": "https://www.financemagnates.com/executives/moves/scandinavian-capital-markets-hires-ex-dailyfx-analyst-jamie-saettele/",
+        "excerpt": "the research arm of FXCM, DailyFX.com"
+      },
+      "proposal": {
+        "old": "לא נוסף לגוף הסיכום מידע מחוץ לספר.",
+        "new": "פרט אחד בגוף הסיכום מגיע מחוץ לספר: ש-DailyFX, שבה עבד המחבר, הייתה זרוע המחקר של הברוקר FXCM ([Finance Magnates](https://www.financemagnates.com/executives/moves/scandinavian-capital-markets-hires-ex-dailyfx-analyst-jamie-saettele/))."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "וקראו אותו הפוך: רוב בלונג רמז על חולשה." },
+      "problem": "נשמט תנאי שהספר מציב: המדד פועל כאינדיקטור הפוך בשוק עם מגמה, ובשוק מדשדש הוא דווקא מאשר את תנועת המחיר. בלי התנאי הכלל נשמע גורף.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 5311, 5315: The SSI works as a contrarian indicator during trending markets... The SSI confirms the price action during range-bound markets."
+      },
+      "proposal": {
+        "old": "וקראו אותו הפוך: רוב בלונג רמז על חולשה.",
+        "new": "ובשוק עם מגמה קראו אותו הפוך: רוב בלונג רמז על חולשה."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "בכיתובים של אותם תרשימים, כאמור, מדובר על חלק מנקודות המפנה." },
+      "problem": "ההשוואה מציגה סתירה חדה מזו שבספר. משפט הסיום מדבר על קריאה של 0 או 100 בכל שיא ושפל, והכיתובים מדברים על מקרים שבהם שלושת המדדים מתייצבים יחד. אלה שני מבחנים שונים, והמאזין צריך לדעת זאת.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 10122-10123: accompanied by a reading of 0 or 100. שורות 5177-5178: Some major turns in the USDJPY were signaled by the three COT indicators lining up"
+      },
+      "proposal": {
+        "old": "בכיתובים של אותם תרשימים, כאמור, מדובר על חלק מנקודות המפנה.",
+        "new": "הכיתובים של אותם תרשימים זהירים יותר: לפיהם, התייצבות של שלושת המדדים יחד סימנה רק חלק מנקודות המפנה הגדולות."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "אבל אלה, לדבריו, הדקות הגרועות לסחור בהן." },
+      "problem": "הייחוס חריף מהמקור: סאטלי כותב שהמסחר בדקות האלה רחוק מלהיות מיטבי, לא שאלה הדקות הגרועות. נשמט גם הסייג שלו בהקדמה, שיש בלי ספק סוחרי חדשות מצליחים מאוד.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 2226-2227: trading during these times is far from strategically optimal. שורות 584-585: there are no doubt very successful news traders"
+      },
+      "proposal": {
+        "old": "אבל אלה, לדבריו, הדקות הגרועות לסחור בהן.",
+        "new": "הוא גם מכיר בכך שיש סוחרי חדשות מצליחים מאוד. אבל לדבריו הדקות האלה רחוקות מלהיות זמן טוב למסחר."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "לקראת סוף של עלייה ארוכה יש מי שכבר חשים בסכנה" },
+      "problem": "ההסבר על מי שחשים בסכנה לקראת סוף העלייה אינו של סאטלי. הוא מצטט אותו במפורש מחברת Elliott Wave International, ובסיכום הוא נשמע כהסבר שלו.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 2536-2539: an example of what Elliott Wave International describes as the \"uh-oh effect.\""
+      },
+      "proposal": {
+        "old": "לקראת סוף של עלייה ארוכה יש מי שכבר חשים בסכנה",
+        "new": "לפי תיאור שהוא מביא מחברת הניתוח אליוט וייב אינטרנשיונל, לקראת סוף של עלייה ארוכה יש מי שכבר חשים בסכנה"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "החלק הרגשי מגיב מהר יותר מהחלק ההגיוני." },
+      "problem": "טענה על פעולת המוח נאמרת כאן בקול הסיכום, כעובדה. בספר היא חלק מהטיעון שסאטלי מביא מפרכטר. המשפט הקודם מיוחס למקלין, והמשפט הזה והבא אחריו נותרו בלי ייחוס.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 1228-1229: Scientific research has found that the limbic system, the emotional part of the brain, works faster than the neocortex. שורות 1192-1194: Robert Prechter cites the research of Paul MacLean"
+      },
+      "proposal": {
+        "old": "החלק הרגשי מגיב מהר יותר מהחלק ההגיוני.",
+        "new": "לפי הטיעון שסאטלי לוקח מפרכטר, החלק הרגשי מגיב מהר יותר מהחלק ההגיוני."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "לפי סאטלי, כל שיא מלווה בקיצון של סנטימנט, אך לא כל קיצון מסתיים בשיא." },
+      "problem": "משפט צמוד מאוד ללשון הספר, מיוחס למחבר אבל לא מסומן כציטוט. כדאי לנסח מחדש ולא להוסיף ציטוט: הסיכום כבר כולל 7 ציטוטים, והתקרה היא 8.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורה 4768: Every market top is accompanied by a sentiment extreme, but not every sentiment extreme leads to a market top."
+      },
+      "proposal": {
+        "old": "לפי סאטלי, כל שיא מלווה בקיצון של סנטימנט, אך לא כל קיצון מסתיים בשיא.",
+        "new": "לפי סאטלי, בשיאים תמיד יימצא קיצון של סנטימנט, אבל מי שמזהה קיצון עדיין אינו יודע אם השיא הגיע."
+      },
+      "confidence": 0.8
+    }
+  ]
+}

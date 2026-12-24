@@ -2259,6 +2259,146 @@
         "audio": 5
       },
       "weighted": 5
+    },
+    "sentiment-in-the-forex-market": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-11",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "high-probability-trading-strategies": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-11",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "candlestick-charting-explained": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-11",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "beyond-candlesticks": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-11",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "a-complete-guide-to-volume-price-analysis": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-11",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 4
+      },
+      "weighted": 4.9
+    },
+    "trade-what-you-see": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-11",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 4
+      },
+      "weighted": 4.9
+    },
+    "the-little-book-of-currency-trading": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-11",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "intermarket-trading-strategies": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-11",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "how-to-make-a-living-trading-foreign-exchange": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-11",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "forex-patterns-and-probabilities": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-11",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.8
     }
   }
 }

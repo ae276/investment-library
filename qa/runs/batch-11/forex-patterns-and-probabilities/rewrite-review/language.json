@@ -1,0 +1,182 @@
+{
+  "book": "forex-patterns-and-probabilities",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, טבעית להקראה ואחידה במשלב, והתעתיק תואם למילון. משפט אחד סתום (\"מסביר זאת בהסכמה\"), ולצדו כמה מקומות שהמאזין עלול להבין אחרת בשמיעה ראשונה (משולש עולה, \"ממאה\", \"המדדים\", \"הוא היה שווה\").",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 35, "quote": "פונסי מסביר זאת בהסכמה." },
+      "problem": "המשפט נשמע כאילו פונסי מסכים בזמן ההסבר. הכוונה שההסבר הוא ההסכמה בין הסוחרים על השווי.",
+      "proposal": { "old": "פונסי מסביר זאת בהסכמה.", "new": "את ההסבר פונסי מוצא בהסכמה בין הסוחרים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "במשולש עולה התקרה קבועה" },
+      "problem": "בלי פסיק נשמע \"במשולש, עולה התקרה\", והמשך המשפט סותר זאת.",
+      "proposal": { "old": "במשולש עולה התקרה קבועה", "new": "במשולש עולה, התקרה קבועה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "במשולש יורד התמונה הפוכה." },
+      "problem": "חסר פסיק אחרי שם התבנית.",
+      "proposal": { "old": "במשולש יורד התמונה הפוכה.", "new": "במשולש יורד, התמונה הפוכה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "להרוויח עשר נקודות ממאה" },
+      "problem": "\"עשר נקודות ממאה\" נשמע כעשר מתוך מאה. הכוונה להשוואה.",
+      "proposal": { "old": "להרוויח עשר נקודות ממאה", "new": "להרוויח עשר נקודות מאשר מאה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "המדדים ודאי הראו שהן קנויות מדי" },
+      "problem": "בהקשר של מניות, \"המדדים\" נשמע כמדדי מניות. הכוונה למתנדים ולאינדיקטורים.",
+      "evidence": { "url": "book-copy", "excerpt": "I'm sure that oscillators and other indicators showed that the NASDAQ was overbought (line 4473)" },
+      "proposal": { "old": "המדדים ודאי הראו שהן קנויות מדי", "new": "המתנדים ודאי הראו שהן קנויות מדי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "בשנת אלפיים ושתיים הוא היה שווה בערך דולר ושישים סנט קנדיים" },
+      "problem": "\"הוא\" בא מיד אחרי \"הקנדי\", ולא ברור לאיזה דולר הכוונה.",
+      "proposal": { "old": "בשנת אלפיים ושתיים הוא היה שווה", "new": "בשנת אלפיים ושתיים הדולר האמריקאי היה שווה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "ושבמטבעות נתקל בהם פחות" },
+      "problem": "\"נתקל\" בלי נושא נשמע כאילו פונסי עצמו נתקל.",
+      "proposal": { "old": "ושבמטבעות נתקל בהם פחות", "new": "ושבמטבעות נתקלים בהם פחות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "השוק פתוח יממה שלמה, מיום ראשון אחר הצהריים" },
+      "problem": "\"יממה שלמה\" ואחריו טווח מיום ראשון עד יום שישי מבלבל.",
+      "proposal": { "old": "השוק פתוח יממה שלמה,", "new": "השוק פתוח סביב השעון," },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "וחולשה או עוצמה שלה נמשכות לרוב שנים" },
+      "problem": "צירוף קניין מסורבל, ו\"או\" עם פועל ברבים.",
+      "proposal": { "old": "וחולשה או עוצמה שלה נמשכות לרוב שנים", "new": "וחולשתה, כמו גם עוצמתה, נמשכת לרוב שנים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "לנער שזה עתה אוחז בהגה" },
+      "problem": "\"זה עתה\" מתאר פעולה שהסתיימה זה עכשיו, ואינו מתאים לפועל בהווה.",
+      "proposal": { "old": "לנער שזה עתה אוחז בהגה", "new": "לנער שרק התחיל לנהוג" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "שלושים נקודות יהיו עצירה צפופה בלירה מול הדולר" },
+      "problem": "\"עצירה צפופה\" היא תרגום מילולי של tight stop. בעברית עצירה קרובה או הדוקה.",
+      "proposal": { "old": "עצירה צפופה בלירה מול הדולר, ורחבה", "new": "עצירה קרובה מאוד בלירה מול הדולר, ורחוקה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "הוא מציע גם עצירה לחודש שלם:" },
+      "problem": "\"עצירה לחודש שלם\" נשמע כהפסקה של חודש, וסותר את \"עד סוף החודש\". הכוונה לפקודת עצירה על הרווח החודשי.",
+      "evidence": { "url": "book-copy", "excerpt": "Why not use that same philosophy to protect your monthly returns? (lines 9938-9939)" },
+      "proposal": { "old": "הוא מציע גם עצירה לחודש שלם:", "new": "הוא מציע גם להגן על רווחי החודש בעצירה:" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "איך נראה אז סוחר טוב?" },
+      "problem": "\"אז\" נשמע כ\"באותם ימים\".",
+      "proposal": { "old": "איך נראה אז סוחר טוב?", "new": "אם כן, איך נראה סוחר טוב?" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "וזוכר את העצה של אביו" },
+      "problem": "\"זוכר\" אינו מתאים ברצף של המלצות לקורא. הכוונה \"מזכיר\".",
+      "proposal": { "old": "וזוכר את העצה של אביו", "new": "ומזכיר את העצה של אביו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "לכפול הימור על מטבע אחד" },
+      "problem": "\"לכפול\" הוא פעולת כפל. להגדלה פי שניים או יותר אומרים \"להכפיל\".",
+      "proposal": { "old": "לכפול הימור על מטבע אחד", "new": "להכפיל הימור על מטבע אחד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 17, "quote": "הרווח כפול בעיני פונסי." },
+      "problem": "בסיכום על מסחר, \"הרווח\" נשמע כרווח כספי. הכוונה ליתרון.",
+      "proposal": { "old": "הרווח כפול בעיני פונסי.", "new": "היתרון כפול בעיני פונסי." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "השנייה, אומר פונסי," },
+      "problem": "בתחילת פסקה, \"השנייה\" בלי שם עצם קשה לקליטה בשמיעה.",
+      "proposal": { "old": "השנייה, אומר פונסי,", "new": "העסקה השנייה, אומר פונסי," },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 4, "quote": "ביצוע חלקי נדיר לכולם פרט לסוחרים הגדולים ביותר" },
+      "problem": "\"נדיר לכולם\" פחות טבעי מ\"נדיר אצל כולם\".",
+      "proposal": { "old": "ביצוע חלקי נדיר לכולם", "new": "ביצוע חלקי נדיר אצל כולם" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Ed Ponsi", "he": "אד פונסי", "variants": [] },
+    { "en": "Forex Capital Markets (FXCM)", "he": "פורקס קפיטל מרקטס", "variants": [] },
+    { "en": "FX-Ed Trend Technique", "he": "שיטת המגמה אף אקס אד", "variants": [] },
+    { "en": "Squeeze Play (Ponsi)", "he": "משחק הדחיסה", "variants": [] },
+    { "en": "Round Trip (Ponsi)", "he": "הלוך ושוב", "variants": [] },
+    { "en": "Boomerang (Ponsi)", "he": "הבומרנג", "variants": [] },
+    { "en": "partial exit", "he": "יציאה מדורגת", "variants": [] },
+    { "en": "flagpole", "he": "תורן", "variants": [] }
+  ]
+}

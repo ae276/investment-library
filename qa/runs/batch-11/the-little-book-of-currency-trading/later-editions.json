@@ -1,0 +1,52 @@
+{
+  "slug": "the-little-book-of-currency-trading",
+  "copy_edition": "מהדורה ראשונה, John Wiley & Sons, זכויות יוצרים 2011 (יצא בדצמבר 2010)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "הספר יצא במהדורה ראשונה. לא נמצאה מהדורה מאוחרת יותר.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/the-little-book-of-currency-trading-978-0-470-77035-1",
+      "evidence": "1st edition, January 2011, ISBN 978-0-470-77035-1, 224 עמודים."
+    },
+    {
+      "fact_he": "ברשימת ספרי הפורקס של Wiley הספר מופיע בלי ציון מהדורה, בתאריך דצמבר 2010. ספר אחר של ליין, Day Trading and Swing Trading the Currency Market, מופיע שם במהדורה שלישית מ-2015.",
+      "source_url": "https://books.wiley.com/series/wiley_trading/forex/",
+      "evidence": "The Little Book: December 2010, Hardcover; Day Trading and Swing Trading: 3rd Edition, December 2015."
+    },
+    {
+      "fact_he": "מאז 18.10.2010 נדרש בארה\"ב פיקדון של 2 אחוזים לפחות במטבעות העיקריים ו-5 אחוזים בשאר, כלומר מינוף של עד 50 ל-1 ועד 20 ל-1 ללקוחות קמעונאיים.",
+      "source_url": "https://www.cftc.gov/sites/default/files/idc/groups/public/@newsroom/documents/file/forexfinalrule_qa.pdf",
+      "evidence": "'a minimum 2 percent security deposit in the case of major currencies'; 'they became effective on October 18, 2010'. היחסים 50 ו-20 הם חישוב מהאחוזים."
+    },
+    {
+      "fact_he": "אותם שיעורים, 2 ו-5 אחוזים, מופיעים גם היום בכללי ה-NFA.",
+      "source_url": "https://www.nfa.futures.org/rulebooksql/rules.aspx?RuleID=SECTION+12&Section=7",
+      "evidence": "Section 12(a): 2% לעשרה מטבעות עיקריים, 5% לכל השאר; התיקון האחרון ברשימה נכנס לתוקף ב-18.3.2026."
+    },
+    {
+      "fact_he": "ההצעה המקורית של ה-CFTC הייתה מחמירה יותר, פיקדון של 10 אחוזים, והוחלפה בכלל הסופי.",
+      "source_url": "https://www.cftc.gov/sites/default/files/idc/groups/public/@newsroom/documents/file/forexfinalrule_qa.pdf",
+      "evidence": "'a security deposit of 10 percent of the notional value of the transaction'"
+    },
+    {
+      "fact_he": "בדף המחברת של הספר ליין מוצגת כמנהלת מחקר המטבעות ב-GFT. זה תפקיד מתקופת הספר.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-047077035X,descCd-authorInfo.html",
+      "evidence": "'Director of Currency Research for Global Forex Trading (GFT)'"
+    },
+    {
+      "fact_he": "בספרה מ-2025, Prop Trading Secrets, ליין מוצגת כשותפה מנהלת ב-BKTraders.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/finance-investments-13fi/trading-13fi4/prop-trading-secrets-978-1-394-24316-7",
+      "evidence": "1st edition, January 2025, עם Etienne Crete; Managing Partner of BKTraders."
+    },
+    {
+      "fact_he": "ליין פעילה: MoneyShow מציג אותה כמייסדת Prop Trader Edge וכמייסדת שותפה של BKTraders.",
+      "source_url": "https://moneyshow.com/expert/15ddf8303d2a4dfbb19881b994d0ad1c",
+      "evidence": "הביוגרפיה בדף המומחית; הדף עצמו בלי תאריך עדכון."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "אין מהדורה חדשה, ולכן אין תוספת. מינוף: העותק כבר מדבר על 50 ל-1 במטבעות העיקריים ועל פיקדון של 2 אחוזים, כלומר הוא תואם את הכלל מאוקטובר 2010, והמספר לא התיישן בארה\"ב. אם מזכירים אותו, כדאי לומר שזה הכלל האמריקני, כי במדינות אחרות הכללים שונים (זה לא נבדק כאן). הודעת ה-CFTC לעיתונות (5883-10) מאשרת את התאריך אך לא את האחוזים; הם במסמך השאלות והתשובות. תפקיד המחברת: גוף העותק אומר co-head of global research ב-GFT, ודף Wiley אומר Director of Currency Research. לכתוב 'בעת כתיבת הספר', ולהעדיף את נוסח העותק. שנה: קובץ הספר באתר אומר 2010, וזכויות היוצרים 2011; שתיהן מוסברות ביציאה בדצמבר 2010."
+}

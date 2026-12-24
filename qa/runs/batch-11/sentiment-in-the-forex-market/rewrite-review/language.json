@@ -1,0 +1,157 @@
+{
+  "book": "sentiment-in-the-forex-market",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה וטבעית, במשלב אחיד ובמשפטים קצרים, ולא נמצאה סתירה למילון המאושר. ממצא אחד מהותי (\"מהמרים עליה\" עלול להישמע כהימור על עלייה, ההפך מהמשמעות), ועוד כמה תיקוני ניסוח קטנים ושם ספר שאינו תואם את שמו בספרייה.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "רבים מסיקים שהירידה חזרה, ומהמרים עליה." },
+      "problem": "\"עליה\" (על הירידה) נשמעת בקלות כ\"עלייה\", ואז המשפט אומר את ההפך. זאת במיוחד כשהפסקה מדברת על עלייה משני צדיו.",
+      "proposal": { "old": "רבים מסיקים שהירידה חזרה, ומהמרים עליה.", "new": "רבים מסיקים שהירידה חזרה, ומהמרים על המשך הנפילה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "זיכרונותיו של סוחר מניות" },
+      "problem": "הספרייה קוראת לספר של לפבר \"זיכרונותיו של ספקולנט\" (title_he של reminiscences-of-a-stock-operator-edwin-lefevre, וכך גם בסיכומים אחרים).",
+      "proposal": { "old": "זיכרונותיו של סוחר מניות", "new": "זיכרונותיו של ספקולנט" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "והוא מודה בפתח הדברים גם לעמית" },
+      "problem": "\"מודה לעמית שכמעט בכל עניין ... אינו מסכים איתו\" נשמע בקריאה ראשונה כהודאה בפני העמית ולא כתודה, וסדר המילים מסורבל.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 663: \"and I disagree on almost everything market related, he has helped me realize\"" },
+      "proposal": { "old": "והוא מודה בפתח הדברים גם לעמית שכמעט בכל עניין של שווקים אינו מסכים איתו.", "new": "ובפתח הדברים הוא אומר תודה גם לעמית שחולק עליו כמעט בכל עניין של שווקים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "ובשני הקצוות הוא מסתובב" },
+      "problem": "מטוטלת או שוק ש\"מסתובבים\" נשמעים כסיבוב. הכוונה לשינוי כיוון.",
+      "proposal": { "old": "ובשני הקצוות הוא מסתובב.", "new": "ובשני הקצוות הוא משנה כיוון." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "בעלייה הארוכה של הדולר עד יולי אלפיים ואחת הוא הוסיף" },
+      "problem": "אחרי המשפט על הגירעון, \"הוא הוסיף\" נשמע כאילו הגירעון הוסיף. נושא המשפט צריך להיות הדולר במפורש.",
+      "proposal": { "old": "בעלייה הארוכה של הדולר עד יולי אלפיים ואחת הוא הוסיף", "new": "בעלייה הארוכה שנמשכה עד יולי אלפיים ואחת הדולר הוסיף" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "ג'ורג' וושינגטון משטר הדולר" },
+      "problem": "\"משטר הדולר\" נקרא בקלות כ\"מִשְׁטַר הדולר\" (שלטון הדולר).",
+      "proposal": { "old": "ג'ורג' וושינגטון משטר הדולר", "new": "ג'ורג' וושינגטון משטר של דולר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "בפנים הגיליון צוטטו סוחרים" },
+      "problem": "\"בפנים הגיליון\" אינו טבעי, ו\"בפנים\" עלולה להיקרא כצורה של \"פָּנִים\".",
+      "proposal": { "old": "בפנים הגיליון צוטטו סוחרים", "new": "בתוך הגיליון צוטטו סוחרים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "שהאות הטוב ביותר לצאת מהיורו" },
+      "problem": "\"האות\" נשמע כאות של הכתב. בשאר הסיכום המונח הוא \"איתות\".",
+      "proposal": { "old": "שהאות הטוב ביותר לצאת מהיורו", "new": "שהאיתות הטוב ביותר לצאת מהיורו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "סאטלי מדגים בטויוטה." },
+      "problem": "\"מדגים בטויוטה\" נשמע כהדגמה בתוך מכונית.",
+      "proposal": { "old": "סאטלי מדגים בטויוטה.", "new": "סאטלי מדגים זאת באמצעות חברת טויוטה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "באוקטובר אלפיים וארבע הוא הגיע לאפס במדד הדולר" },
+      "problem": "\"הוא\" הוא מדד המחויבויות, ו\"הגיע לאפס במדד הדולר\" נשמע כאילו מדד הדולר ירד לאפס.",
+      "proposal": { "old": "באוקטובר אלפיים וארבע הוא הגיע לאפס במדד הדולר, רמז", "new": "באוקטובר אלפיים וארבע, בחוזים על מדד הדולר, הוא הראה אפס, רמז" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "מרים משקל כבד יותר משחיין" },
+      "problem": "\"משקל כבד יותר משחיין\" נשמע כמשקל שכבד יותר מהשחיין עצמו.",
+      "proposal": { "old": "מרים משקל כבד יותר משחיין", "new": "מרים יותר משקל ממה ששחיין מרים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "שמונה הוא מספר ההתחלה שלו." },
+      "problem": "\"מספר ההתחלה\" אינו מובן בקריאה ראשונה. הכוונה למספר השבועות שממנו הוא מתחיל לפעול.",
+      "proposal": { "old": "שמונה הוא מספר ההתחלה שלו.", "new": "הסף ההתחלתי שלו הוא שמונה שבועות." },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "ומפנה לספר של פרכטר ושל פרוסט" },
+      "problem": "\"לספר של פרכטר ושל פרוסט\" נשמע כשני ספרים נפרדים. מדובר בספר משותף.",
+      "proposal": { "old": "ומפנה לספר של פרכטר ושל פרוסט", "new": "ומפנה לספרם המשותף של פרכטר ופרוסט" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "חוזר למראה של הסירה העמוסה בצד אחד" },
+      "problem": "\"למראה\" נקראת בקלות כ\"לַמַּרְאָה\" (ראי) או כ\"למראה\" במובן \"כשרואים\".",
+      "proposal": { "old": "חוזר למראה של הסירה העמוסה בצד אחד", "new": "חוזר לדימוי של הסירה העמוסה בצד אחד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 24, "quote": "כדי שלא להישען על מראה עיניים" },
+      "problem": "\"כדי שלא להישען\" פחות טבעי מ\"כדי לא להישען\", ו\"מראה עיניים\" אפשר לפשט.",
+      "proposal": { "old": "כדי שלא להישען על מראה עיניים", "new": "כדי לא להסתמך על מראה עיניים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 8, "quote": "הוא והדולר צמחו יחד" },
+      "problem": "דולר אינו \"צומח\".",
+      "proposal": { "old": "הוא והדולר צמחו יחד", "new": "הוא והדולר עלו יחד" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Jamie Saettele", "he": "ג'יימי סאטלי", "variants": [] },
+    { "en": "Reminiscences of a Stock Operator (book title)", "he": "זיכרונותיו של ספקולנט", "variants": ["זיכרונותיו של סוחר מניות"] }
+  ]
+}

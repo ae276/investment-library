@@ -1,0 +1,47 @@
+{
+  "slug": "a-complete-guide-to-volume-price-analysis",
+  "copy_edition": "Self-published, 2013 (as given in the task; the summary was not yet written)",
+  "later_editions": [
+    {
+      "edition": "E-book reissue; no edition number or revision stated",
+      "year": 2024,
+      "publisher": "Marinablu International Ltd",
+      "isbn": "",
+      "source_url": "https://books.apple.com/us/book/a-complete-guide-to-volume-price-analysis/id6477400263"
+    },
+    {
+      "edition": "Audiobook read by the author; text copyright 2013, recording 2024",
+      "year": 2024,
+      "publisher": "Anna Coulling",
+      "isbn": "",
+      "source_url": "https://www.audible.ca/fr_CA/pd/A-Complete-Guide-to-Volume-Price-Analysis-Livre-Audio/B0DVMVGB2S"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "הספר יצא מחדש כספר אלקטרוני בפברואר 2024, בהוצאת Marinablu International. הדף אינו מציין מהדורה חדשה או שינוי בתוכן.",
+      "source_url": "https://books.apple.com/us/book/a-complete-guide-to-volume-price-analysis/id6477400263",
+      "evidence": "Apple Books: 5 February 2024, 306 pages. Google Books (https://books.google.com/books/about/A_Complete_Guide_To_Volume_Price_Analysi.html?id=kQD0EAAAQBAJ) gives 11 February 2024. Neither states any changes."
+    },
+    {
+      "fact_he": "יש גם ספר שמע בקריינות המחברת, בהפקה משנת 2024. זכויות היוצרים על הטקסט נשארו משנת 2013.",
+      "source_url": "https://www.audible.ca/fr_CA/pd/A-Complete-Guide-to-Volume-Price-Analysis-Livre-Audio/B0DVMVGB2S",
+      "evidence": "Audible page: narrator Anna Coulling, text copyright 2013, sound recording 2024."
+    },
+    {
+      "fact_he": "קולינג פרסמה ספר המשך נפרד ובו יותר ממאתיים דוגמאות מעובדות, שמיישם את עקרונות הספר הזה.",
+      "source_url": "https://books.google.com/books/about/Stock_Trading_Investing_Using_Volume_Pri.html?id=cA44swEACAAJ",
+      "evidence": "Google Books description: over 200 annotated examples applying the earlier book's principles."
+    },
+    {
+      "fact_he": "קולינג מוצגת כמייסדת אתר הלימוד Quantum Trading Education. לא נמצאה הודעה על מותה.",
+      "source_url": "https://www.quantumtradingeducation.com/",
+      "evidence": "Home page: credits her as founder; site copyright 2016-2026. No death notice."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "WHY NONE: there are later reissues, but no page read says the content changed. The page count alone (306 in the e-book, 186 in the 2013 paperback on bookshop.org) proves nothing, since formats differ. NOT VERIFIED: search results also show print versions on Amazon, including one titled 'Full Colour Version' (ISBN 9798870503271, and also 9798870675503 and 9798873215829); Amazon could not be read, so they are not listed as editions. If Asaf's copy is one of these, its year is not 2013: check the copyright page. AUTHOR: the site's 2026 copyright line is weak evidence of current activity. FXEmpire (latest article there November 2021) lists her as Director at Quantum Trading Limited. The claim that she created the method is her own site's marketing; do not repeat it as fact."
+}

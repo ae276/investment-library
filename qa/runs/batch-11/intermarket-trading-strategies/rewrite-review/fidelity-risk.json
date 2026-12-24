@@ -1,0 +1,149 @@
+{
+  "book": "intermarket-trading-strategies",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: שווקים קשורים זה לזה, הקשר ניתן למדידה, ואפשר לבנות ממנו מדדים ומערכות מסחר, אבל הוא משתנה ולכן צריך לבדוק אותו שוב ושוב. הסיכום מציג אותה נכון, מייחס את הכללים והתוצאות למחבר ומביא את רוב הסייגים. שני תיקונים מהותיים: מינוף המטבעות מוצג בזמן הווה, ובמערכת היומית על אס אנד פי חסר שהדיבידנדים לא נכללו ושכמחצית מהרווח לא באה מהעסקאות. לא נמצאו תוכן מומצא, ייעוץ השקעות, ציטוט ארוך או טענה פוגענית.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 39, "quote": "ברוקרים מציעים מינוף של פי מאה ואפילו פי מאתיים" },
+      "problem": "המשפט בזמן הווה, ונשמע כמצב השוק היום. בספר ה-'today' הוא 2008. לפי later-editions.json, בארה\"ב מוגבל המינוף ללקוחות קמעונאיים מאז אוקטובר 2010 (פיקדון של 2 אחוזים לפחות במטבעות העיקריים). צריך עוגן לזמן הספר.",
+      "evidence": { "url": "book-copy", "location": "שורות 18777-18778", "excerpt": "There are many brokers today that offer 100 to 1 (1 % margin) and even 200 to 1 leverage" },
+      "proposal": { "old": "ברוקרים מציעים מינוף של פי מאה ואפילו פי מאתיים", "new": "כשנכתב הספר, ברוקרים רבים הציעו מינוף של פי מאה ואפילו פי מאתיים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 31, "quote": "לעומת כשישה עשר אלף בקנייה והחזקה." },
+      "problem": "הושמט סייג שמשנה את ההשוואה. המחבר כותב שדיבידנדים לא נכללו, לא במערכת ולא בקנייה והחזקה, וזה פוגע יותר במי שמחזיק כל הזמן: המערכת הייתה בשוק רק 35 אחוזים מהזמן. נוסף על כך, בטבלה 12.1 הרווח מהעסקאות עצמן הוא 17,660 פחות 586, כלומר כ-17 אלף, מול רווח נקי של 32,931. ההפרש הוא כנראה ריבית על המזומן (שורות 11742-11743 אומרות שהיא נכללת ברווח הנקי), אך המחבר אינו אומר זאת במפורש בפרק הזה. זה חישוב של הסוקר מתוך הטבלה, ולכן ההצעה מסויגת. בגרסה השנייה התמונה דומה: 24,467 פחות 4,161 מול 37,850.",
+      "evidence": { "url": "book-copy", "location": "שורות 14046-14048; טבלה 12.1, שורות 14147-14155, 14193", "excerpt": "dividends were not included in the calculation of both the buy and hold and system performance" },
+      "proposal": { "old": "לעומת כשישה עשר אלף בקנייה והחזקה.", "new": "לעומת כשישה עשר אלף בקנייה והחזקה. ההשוואה אינה כוללת דיבידנדים. ומהטבלה שבספר עולה שרק כשבעה עשר אלף באו מהעסקאות עצמן, והשאר, ככל הנראה, מריבית על המזומן." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "לפי המחבר, העיקר הוא ההתחמקות" },
+      "problem": "חיזוק של דברי המחבר. הוא כותב שזה אחד היתרונות המרכזיים של תזמון, ולא שזה העיקר.",
+      "evidence": { "url": "book-copy", "location": "שורות 14296-14297", "excerpt": "One of the major benefits from transaction timing is obtained by avoiding the price declines that occur during bear markets" },
+      "proposal": { "old": "לפי המחבר, העיקר הוא ההתחמקות", "new": "לפי המחבר, אחד היתרונות הגדולים הוא ההתחמקות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "פקודות עצירה לא נכללו, כי המטרה הייתה להשוות בין הכלים." },
+      "problem": "הושמט הסייג שבא מיד אחרי המשפט הזה: בפועל, לפי המחבר, תמיד צריך תנאי עצירה. בלעדיו, ובצמוד לפסקה 25, אפשר להבין שהוא מוותר על פקודות עצירה.",
+      "evidence": { "url": "book-copy", "location": "שורות 13595-13597", "excerpt": "In practice, a stop-loss condition should always be used." },
+      "proposal": { "old": "פקודות עצירה לא נכללו, כי המטרה הייתה להשוות בין הכלים.", "new": "פקודות עצירה לא נכללו, כי המטרה הייתה להשוות בין הכלים. במסחר בפועל, מדגיש המחבר, אין לוותר עליהן." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "ההובלה בינו לבין הזהב אינה עקבית." },
+      "problem": "המחבר דווקא מתאר דפוס: הזהב מקדים את המטבע בתחתית, ונראה שהוא מפגר מעט אחריו בשיא. שתי הדוגמאות שבהמשך הפסקה (2001 ו-2008) מדגימות את הדפוס, ולא חוסר עקביות.",
+      "evidence": { "url": "book-copy", "location": "שורות 20868-20869", "excerpt": "the price of gold is leading the Aussie dollar at bottoms but seems to lag slightly at tops" },
+      "proposal": { "old": "ההובלה בינו לבין הזהב אינה עקבית.", "new": "לפי קצאנוס, הזהב נוטה להקדים את המטבע הזה בתחתית, ולפגר מעט אחריו בשיא." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "העתיד כמעט אינו חוזר במדויק על העבר" },
+      "problem": "המשמעות הוחלשה. המחבר אינו מדבר על חזרה מדויקת, אלא אומר שהביצועים בעתיד רק לעיתים רחוקות משתווים לתוצאות העבר, כלומר הם בדרך כלל נופלים מהן.",
+      "evidence": { "url": "book-copy", "location": "שורה 1174", "excerpt": "Of course future performance rarely measures up fully to past results." },
+      "proposal": { "old": "העתיד כמעט אינו חוזר במדויק על העבר", "new": "רק לעיתים רחוקות הביצועים בעתיד משתווים לתוצאות העבר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "במדדי האיכות אף רשת לא עברה את הרגרסיה הפשוטה." },
+      "problem": "חסר סייג של המחבר להשוואה בין שתי הגישות: תקופת הבדיקה של הרשתות קצרה בהרבה ואינה כוללת את שוק הדובים של 2002-2003, ולכן אין להשוות סכומי רווח או ירידות מהשיא. המאזין שומע חמישים אלף מול שלושים ושניים עד חמישים ושלושה אלף, ועלול להשוות.",
+      "evidence": { "url": "book-copy", "location": "שורות 16848-16854", "excerpt": "the total net profit criterion is misleading" },
+      "proposal": { "old": "במדדי האיכות אף רשת לא עברה את הרגרסיה הפשוטה.", "new": "המחבר מזהיר שאין להשוות את סכומי הרווח של שתי הגישות, כי הרשתות נבדקו על תקופה קצרה יותר, בלי שוק הדובים. במדדי האיכות אף רשת לא עברה את הרגרסיה הפשוטה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "קצאנוס מוצא לרשתות יתרון אחד:" },
+      "problem": "אינו מדויק. במסקנות של אותו פרק המחבר מונה גם יתרון אחר, היכולת לזהות דפוסים וקשרים שאינם ישרים. גם פסקה 26 בסיכום מזכירה אותו, ולכן יש כאן סתירה פנימית.",
+      "evidence": { "url": "book-copy", "location": "שורות 16918-16920", "excerpt": "Neural network models are excellent at deciphering hidden patterns and relationships in market data" },
+      "proposal": { "old": "קצאנוס מוצא לרשתות יתרון אחד:", "new": "היתרון המעשי שקצאנוס מוצא כאן לרשתות הוא תדירות המסחר:" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "על הון של עשרים אלף, פי שלושה מקנייה והחזקה" },
+      "problem": "לא נאמר שהתוצאה הושגה במינוף. עשרים אלף הדולר הם הון המסחר ההתחלתי עבור חמישה חוזים, בביטחונות של 5.5 אחוזים מערך החוזה, וסכום זהה הוחזק בצד לדרישות ביטחונות. בלי זה, רווח של פי שלושה מההון בחמישה חודשים נשמע כתשואה של השיטה עצמה.",
+      "evidence": { "url": "book-copy", "location": "שורות 14338-14342", "excerpt": "50 % of total funds were allocated to the initial trading capital and the other 50 % was held back for potential margin calls" },
+      "proposal": { "old": "על הון של עשרים אלף, פי שלושה מקנייה והחזקה", "new": "על הון מסחר של עשרים אלף, במינוף גבוה ועם סכום דומה בצד לדרישות ביטחונות. זה פי שלושה מקנייה והחזקה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "הניבה כחמישים אלף לירות שטרלינג בעשרים ותשע עסקאות." },
+      "problem": "הושמט סייג: הבדיקה נעשתה על מחירי המדד עצמו ולא על חוזים, כי לא היו די נתונים. המחבר מזהיר שבמדד אי אפשר לסחור ישירות, ושתוצאות אמת עשויות להיות שונות.",
+      "evidence": { "url": "book-copy", "location": "שורות 15682-15685", "excerpt": "You cannot, of course, trade the index directly and therefore realtime trading results may differ from the simulated ones" },
+      "proposal": { "old": "הניבה כחמישים אלף לירות שטרלינג בעשרים ותשע עסקאות.", "new": "הניבה כחמישים אלף לירות שטרלינג בעשרים ותשע עסקאות. היא נעשתה על מחירי המדד עצמו, שאי אפשר לסחור בו ישירות, והמחבר מעיר שתוצאות אמת עשויות להיות שונות." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "כאן היה גם שוק דובים קשה" },
+      "problem": "הבדיקה השנייה, על המדד מ-1999, אינה כולה מחוץ למדגם. המחבר כותב שפיתח וכיוון את הכללים על נתוני המדד עצמו, ושהקטע שמחוץ למדגם מתחיל במרץ 2003. לכן חלק משנות הבדיקה חופף כנראה לשנות הפיתוח. המחבר אינו מעיר על כך, וזו מסקנה של הסוקר משני המקומות.",
+      "evidence": { "url": "book-copy", "location": "שורות 14700-14706, 14850-14853", "excerpt": "I used the index itself for the design and optimization of the trade parameters" },
+      "proposal": { "old": "כאן היה גם שוק דובים קשה", "new": "על נתוני המדד מהשנים המוקדמות הוא גם פיתח את הכללים, ולכן זו אינה בדיקה נקייה לגמרי. כאן היה גם שוק דובים קשה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "על חוזי הדאקס השיטה הרוויחה" },
+      "problem": "חסרה תקופת הבדיקה, אף שפרק המקורות אומר שהתקופה נזכרת ליד כל תוצאה. זו אותה תקופה של הבדיקה הראשונה בפסקה 33, מינואר 2004 עד נובמבר 2007, שבה השוק עלה כמעט ברצף.",
+      "evidence": { "url": "book-copy", "location": "שורות 15386-15389, 15452-15453", "excerpt": "tested out-of-sample for the period from 19 January 2004 to 2 November 2007" },
+      "proposal": { "old": "על חוזי הדאקס השיטה הרוויחה", "new": "על חוזי הדאקס, באותן שנות עלייה מאלפיים וארבע עד אלפיים ושבע, השיטה הרוויחה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 38, "quote": "בשוק הדובים הראשון" },
+      "problem": "הניסוח רומז שהיו בתקופת הבדיקה כמה שווקי דובים. בספר מדובר בשוק הדובים של 2000-2002.",
+      "evidence": { "url": "book-copy", "location": "שורות 18588-18589", "excerpt": "None of the systems made any money during the 2000–2002 bear market" },
+      "proposal": { "old": "בשוק הדובים הראשון", "new": "בשוק הדובים של תחילת העשור" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 4, "quote": "תיק מעורב, שכלל גם זהב ונפט" },
+      "problem": "התיק כלל גם אג\"ח ומזומן, ולא רק מניות, זהב ונפט. בלי זה כל הירידה בתנודתיות נזקפת לסחורות. המחבר עצמו מדגיש את הסחורות, אבל כבר תיק של מניות, אג\"ח ומזומן הוריד את הסיכון ב-31 אחוזים.",
+      "evidence": { "url": "book-copy", "location": "שורות 1129-1131, 1138-1140; טבלה 1.3", "excerpt": "By including uncorrelated assets such as bonds and cash (with zero correlation with the S&P), a risk reduction of 31 % was achieved" },
+      "proposal": { "old": "תיק מעורב, שכלל גם זהב ונפט", "new": "תיק מעורב, שכלל גם אג\"ח, מזומן, זהב ונפט" },
+      "confidence": 0.8
+    }
+  ]
+}

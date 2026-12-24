@@ -1,0 +1,119 @@
+{
+  "book": "beyond-candlesticks",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "תזת הספר: תבנית נרות שווה רק בתוך התמונה הטכנית הכוללת (מגמה, סיכון מול סיכוי, נקודת יציאה), ומדד המרחק ושלושת הגרפים שאינם תלויים בזמן עוזרים לקבוע את התמונה הזאת. הסיכום מציג אותה נכון, עם החסרונות שהמחבר מודה בהם. לא נמצא תוכן מומצא או ייחוס הפוך. הממצאים הם סייגים שנשמטו, ניסוחים חזקים מהמקור, והרחבה של דימוי שאינה מסומנת בקול. בסיכון: אין ייעוץ, 7 ציטוטים קצרים ומסומנים, ואין טענה פוגענית על אדם חי.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "הצבעים האחרים הם ארבעה: מחיר יציאה שנקבע מראש," },
+      "problem": "ניסון אומר רק שהנרות הם צבע נוסף בלוח הצבעים שלו. ארבעת הכללים מופיעים אצלו כרשימה, בלי שם של צבעים. הסיכום מרחיב את הדימוי ומבנה לפיו את פסקאות 14, 15, 17 ו-18, והגילוי מופיע רק בפרק המקורות, שאינו נקרא בקול. המאזין ייחס את הדימוי המורחב לניסון. התוכן של ארבעת הכללים עצמו נכון.",
+      "evidence": { "url": "book-copy", "line": "12182-12184, 12198-12202", "excerpt": "I have always viewed the candles as being another color, albeit an important one, on my technical palette" },
+      "proposal": { "old": "הצבעים האחרים הם ארבעה: מחיר יציאה שנקבע מראש,", "new": "נרחיב כאן את הדימוי שלו, ונקרא צבעים גם לארבעת הכללים האחרים שבפרק: מחיר יציאה שנקבע מראש," },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "וכשהיא נפתחת מעל אמצע הגוף השחור, סימן חיובי." },
+      "problem": "נשמט סייג של המחבר: הרמז מהפתיחה עשוי להועיל למי שמוכנים להסתכן ולפעול בפתיחה. בלי הסייג הוא נשמע ככלל שמתאים לכולם, אף שבשאר הספר ניסון ממליץ לחכות לסגירה.",
+      "evidence": { "url": "book-copy", "line": "2949-2951", "excerpt": "This concept might be useful for those who are more aggressive and risk-oriented" },
+      "proposal": { "old": "וכשהיא נפתחת מעל אמצע הגוף השחור, סימן חיובי.", "new": "וכשהיא נפתחת מעל אמצע הגוף השחור, סימן חיובי. לדבריו, הרעיון עשוי להתאים למי שמוכנים להסתכן ולפעול כבר בפתיחה, בלי לחכות לסגירה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "אחד מהם, כתב רויטרס יוג'י אינאטה" },
+      "problem": "המילים 'אחד מהם' חוזרות אל 'סוחרים ביפן', ולכן אינאטה מוצג כסוחר. בספר הוא כתב של רויטרס, ומוזכר בנפרד מהסוחרים.",
+      "evidence": { "url": "book-copy", "line": "124-125", "excerpt": "One of my most important contacts was Mr. Yoji Inata, a correspondent for Reuters" },
+      "proposal": { "old": "אחד מהם, כתב רויטרס", "new": "איש קשר אחר, כתב רויטרס" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ולכן סביר בעיניו שהשוק ידשדש ולא יתהפך" },
+      "problem": "הניסוח חזק מהמקור. ניסון כותב שהשוק עשוי לעבור לדשדוש, ולא שזה התרחיש הסביר.",
+      "evidence": { "url": "book-copy", "line": "6886-6888", "excerpt": "the market may move into a lateral band, rather than reverse" },
+      "proposal": { "old": "ולכן סביר בעיניו שהשוק ידשדש ולא יתהפך", "new": "ולכן השוק עשוי בעיניו לדשדש ולא להתהפך" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "ולכן הסיכון והסיכוי של מכירה היו כמעט שווים." },
+      "problem": "נשמט סייג שהמחבר כותב בדיוק על הגרף הזה: מכירה בחסר נדירה יחסית במניות, והגרף משמש קו מנחה לשווקים אחרים, כמו חוזים עתידיים. בפרק הראשון הוא גם מבקש לא להבין אות דובי במניה כהכרח למכור בחסר, אלא כמקום להגן על אחזקות. בלי הסייג המאזין עלול לחשוב שזו הדרך שניסון מציע לסחור במניה.",
+      "evidence": { "url": "book-copy", "line": "12783-12785; 681-685", "excerpt": "Selling short is relatively rare in the stock market. Nonetheless, this chart can be used as a guidepost for other markets" },
+      "proposal": { "old": "ולכן הסיכון והסיכוי של מכירה היו כמעט שווים.", "new": "ולכן הסיכון והסיכוי של מכירה היו כמעט שווים. ניסון מעיר שמכירה בחסר נדירה יחסית במניות, ושהגרף הוא דוגמה גם לשווקים אחרים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "שמבטא בלבול, כוכב בוקר וחלון עולה." },
+      "problem": "הסיכום מציג את שלושת הסימנים כאזהרות שוות. ניסון מבחין ביניהם: נר הגל הגבוה וכוכב הבוקר הם רמזים ואזהרה, והחלון העולה הוא ההוכחה הסופית למפנה.",
+      "evidence": { "url": "book-copy", "line": "13658-13662", "excerpt": "Final proof of a turnaround came with a rising window" },
+      "proposal": { "old": "שמבטא בלבול, כוכב בוקר וחלון עולה. בעיני ניסון, אלה היו אזהרות שצריך לעבור מעמדה דובית לעמדה חיובית יותר.", "new": "שמבטא בלבול, וכוכב בוקר. בעיני ניסון, אלה היו אזהרות שצריך לעבור מעמדה דובית לעמדה חיובית יותר. החלון העולה שנפתח בהמשך היה בעיניו ההוכחה הסופית למפנה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "לכן משקיעים לטווח ארוך משתמשים בהם לעיתים קרובות." },
+      "problem": "הסיבה שונה מזו שבספר. ניסון מסביר את השימוש של משקיעים לטווח ארוך בכך שהגרפים מגיבים לאט יותר מגרף הנרות, ולא בסינון או בדחיסה שנזכרים במשפט הקודם.",
+      "evidence": { "url": "book-copy", "line": "14365-14366", "excerpt": "Because three-line break, renko and kagi charts are slower to react than candle charts, they are frequently used by longer term investors" },
+      "proposal": { "old": "לכן משקיעים לטווח ארוך משתמשים בהם לעיתים קרובות.", "new": "הם גם מגיבים לאט יותר מגרף הנרות, ולכן משקיעים לטווח ארוך משתמשים בהם לעיתים קרובות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "הוא יטעה פחות, אבל גם ירוויח פחות." },
+      "problem": "המשפט מנוסח כתוצאה ודאית ובקול הסיכום. ניסון מדבר על סיכוי גבוה יותר לצדוק ועל פוטנציאל רווח נמוך יותר.",
+      "evidence": { "url": "book-copy", "line": "16267-16269", "excerpt": "the greater the likelihood of being correct, but the lower the profit potential" },
+      "proposal": { "old": "הוא יטעה פחות, אבל גם ירוויח פחות.", "new": "לדברי ניסון, הסיכוי שלו לצדוק גדל, אבל הרווח האפשרי קטן." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "החיזוק השני בודק את האמצע של קו ארוך. אחרי קו ארוך שעלה," },
+      "problem": "כללי קנייה ומכירה מפורשים ('הוא אות קנייה', 'היא אות מכירה') נאמרים בקול הסיכום. הייחוס לניסון מגיע רק במשפט האחרון של הפסקה.",
+      "evidence": { "url": "book-copy", "line": "19709-19747", "excerpt": "If, in this scenario, the market then exceeds the prior shoulder, it is a buy signal" },
+      "proposal": { "old": "החיזוק השני בודק את האמצע של קו ארוך. אחרי קו ארוך שעלה,", "new": "החיזוק השני בודק את האמצע של קו ארוך. כך ניסון מתאר את הכלל: אחרי קו ארוך שעלה," },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 42, "quote": "תבנית אחת שייכת רק לקאגי, והיא נקראת החלון הכפול." },
+      "problem": "הספר מציג את החלון הכפול כתבנית בגרפי קאגי, אבל אינו אומר שהיא שייכת רק להם.",
+      "evidence": { "url": "book-copy", "line": "21724; 19764-19765", "excerpt": "Double windows-a pattern in kagi charts" },
+      "proposal": { "old": "תבנית אחת שייכת רק לקאגי, והיא נקראת החלון הכפול.", "new": "תבנית נוספת שניסון מציג בקאגי נקראת החלון הכפול." },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 45, "quote": "החלק הראשון מלמד שתבנית נרות שווה רק מה ששווה המקום שלה:" },
+      "problem": "הסיכום מחריף את העמדה. בספר המקום והתמונה הכוללת חשובים יותר מהתבנית הבודדת, אבל לתבנית עצמה יש משקל, ובמצב רגיל ניסון מדרג בליעה מעל ענן כהה.",
+      "evidence": { "url": "book-copy", "line": "13805-13811, 13821-13822", "excerpt": "where you stand is more important than an individual pattern" },
+      "proposal": { "old": "החלק הראשון מלמד שתבנית נרות שווה רק מה ששווה המקום שלה:", "new": "החלק הראשון מלמד שהמקום של תבנית הנרות חשוב יותר מהתבנית עצמה:" },
+      "confidence": 0.6
+    }
+  ]
+}

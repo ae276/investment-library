@@ -1,0 +1,59 @@
+{
+  "book": "a-complete-guide-to-volume-price-analysis",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-150 טענות (ספירה משוערת) מול העותק המלא, שנקרא ברצף. 5 סותרות את הספר או אינן מדויקות: אחת major (מקור דימוי המחסן) וארבע minor. כל השאר אומתו, ואין טענה שלא ניתנת לאימות. השנים, הסכומים, פרטי העסקאות ושבעת הציטוטים תואמים לעותק. ההיפוך בין שיא המכירות (בפסגה) לשיא הקניות (בתחתית) מוסבר נכון, כולל הסיבה שהמחברת נותנת לו (שורות 835-845, 2235-2251). לא נדרש חיפוש ברשת.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 7, "quote": "מניי שואבת קולינג את התמונה שעומדת במרכז הספר" },
+      "problem": "לפי הספר, קולינג לא לקחת את דימוי המחסן מניי. היא כתבה את משל הדוד ג'ו לפני שהכירה את ספריו, ומציינת ששניהם הגיעו לאותו דימוי. המשפט גם סותר את פסקה 8 בסיכום, שאומרת שהמשל פורסם עוד לפני שהכירה את ניי.",
+      "evidence": { "url": "book-copy", "location": "שורות 666-667 (וגם 594-595, 1798)", "excerpt": "It was written before I discovered the work of Richard Ney, but it is interesting that we both use the same analogy" },
+      "proposal": { "old": "מניי שואבת קולינג את התמונה שעומדת במרכז הספר.", "new": "אותה תמונה עומדת גם במרכז הספר של קולינג, שהגיעה אליה, לדבריה, עוד לפני שקראה אותו." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "הראשון שהיא מזכירה הוא צ'רלס דאו" },
+      "problem": "דאו אינו הראשון שמוזכר בפרק הראשון. הפרק נפתח בליוורמור (שורות 302-306), ממשיך לציטוט של וייקוף (330-335), ורק אחר כך מגיע לדאו (344). אחרי התיקון, המילים 'השני הוא' בתחילת פסקה 4 נקראות כסדר של הסיכום ואינן מחייבות שינוי.",
+      "evidence": { "url": "book-copy", "location": "שורות 302-303", "excerpt": "It is an autobiography of one of the iconic traders of the past, Jesse Livermore" },
+      "proposal": { "old": "הראשון שהיא מזכירה הוא צ'רלס דאו", "new": "אחד מהם הוא צ'רלס דאו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "הם פשוט רואים חולשה ועוצמה באותו זמן" },
+      "problem": "הסיכום מביא רק את השלילה (לא קרטל), ומשמיט שהמחברת קובעת במפורש שהמקורבים כן פועלים יחד, אם כי לא בגלוי. בלי זה עמדתה נשמעת מתונה מכפי שהיא.",
+      "evidence": { "url": "book-copy", "location": "שורה 2408 (וגם 700-701)", "excerpt": "whilst the insiders all work together, this is NOT a cartel" },
+      "proposal": { "old": "הם פשוט רואים חולשה ועוצמה באותו זמן", "new": "לדבריה הם כן פועלים יחד, אבל לא בגלוי: כולם רואים חולשה ועוצמה באותו זמן" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "הצללים מתחת לגוף מתארכים" },
+      "problem": "הספר מתאר צללים תחתונים ארוכים בנרות העוקבים, ולא צללים שהולכים ומתארכים מנר לנר. מה שמשתנה לפי הטקסט הוא הגוף, שנעשה צר יותר. ייתכן שהתרשים מראה התארכות, אבל הוא אינו נראה בעותק.",
+      "evidence": { "url": "book-copy", "location": "שורה 3017", "excerpt": "This buying is then seen in subsequent candles with deep lower wicks" },
+      "proposal": { "old": "הצללים מתחת לגוף מתארכים", "new": "הצללים מתחת לגוף ארוכים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "הצללים מתארכים מעל הגוף" },
+      "problem": "אותו אי-דיוק כמו בממצא facts-04, בתבנית ההפוכה: הספר מדבר על צללים עליונים ארוכים בכל נר עוקב, ולא על התארכות.",
+      "evidence": { "url": "book-copy", "location": "שורות 3052-3053", "excerpt": "the deep upper wicks to each subsequent candle" },
+      "proposal": { "old": "הצללים מתארכים מעל הגוף", "new": "הצללים מעל הגוף ארוכים" },
+      "confidence": 0.6
+    }
+  ]
+}

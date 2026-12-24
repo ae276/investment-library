@@ -1,0 +1,9 @@
+{
+  "book": "how-to-make-a-living-trading-foreign-exchange",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "החלת ההכרעות על before.md נותנת בדיוק את הקובץ הנוכחי, ה-front matter לא השתנה, ו-lint ריק. השינויים העובדתיים אומתו מול העותק, כולל כלל היציאה בפסקה 10, כלל הדחייה בפסקה 17, הפסקה שנוספה אחרי 38 והציטוט המסיים (21 מילים). אין תאריך פטירה, המחבר אינו מוצג כמכהן היום, וההבטחה להכנסה מובטחת אינה מאומצת. הנאמנות נשארת 4 כי fidelity-14 (ה-blurb, שאלה q1) פתוח אצל אסף."
+}

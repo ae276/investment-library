@@ -1,0 +1,21 @@
+{
+  "book": "intermarket-trading-strategies",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "סבב התשובות: גוף הסיכום ופרק המקורות לא השתנו מאז הסבב הקודם, כפי שנקבע בהוראות. year שונה ל-2008 לפי עמוד הזכויות (שורה 25 בעותק) ותואם לגוף ולפרק המקורות; נוסף blurb זהה לנוסח שאושר ב-q1. הוא מציג את התוצאות כהדמיות, והאמירה שכל מערכת עלולה להיכשל נתמכת בעותק (שורות 12850-12851, 14565) ובגוף. אין ציווי ואין המלצה. lint נקי, ואין מידע ממהדורה מאוחרת (later-editions: none). כל שאלות אסף נענו והוחלו, ולכן אינן מורידות עוד ציון."
+}

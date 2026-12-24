@@ -1,0 +1,9 @@
+{
+  "book": "high-probability-trading-strategies",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 5, "coverage": 5, "structure": 5, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל ההכרעות (29 accept, 13 modify) הוחלו במדויק: החלתן על before.md נותנת בדיוק את הקובץ הנוכחי, בלי שינוי עודף, וה-front matter זהה. השינויים העובדתיים תואמים לעותק. סייג הדיעבד (שורה 8327) נשמע בטקסט המוקרא לפני דוגמאות הניהול, ועסקאות התלמידים נשארו מוצגות כעסקאות אמיתיות. המשפט על מחצית העסקאות תואם לשורות 7775-7779. ה-lint נקי. ציונים שנשארו 4 בגלל נושאים פתוחים אצל אסף: שנת הספר (q3) ב-accuracy, אישור כתיב השמות במילון (q2) ב-language, והגיית ברסרט (audio-09, q2) ב-audio."
+}

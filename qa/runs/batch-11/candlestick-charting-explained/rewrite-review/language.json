@@ -1,0 +1,131 @@
+{
+  "book": "candlestick-charting-explained",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית כתובה, בהירה וטבעית להקראה. שמות התבניות המשותפים תואמים לסיכום המאושר של ניסון ולמילון. נמצאו רק תיקונים נקודתיים: כמה משפטים דו-משמעיים בהאזנה ראשונה ואי-התאמת מין אחת. אין ממצא major.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "אבל לא אם תמשיך, תפנה או תסתובב" },
+      "problem": "המשפט הקטוע \"אבל לא אם תמשיך\" נשמע כמו \"לא במקרה שתמשיך\". הכוונה: האורות אינם מגלים מה יקרה אחר כך.",
+      "evidence": { "url": "book-copy", "excerpt": "line 28399: \"will stop is very strong, but what happens next is still a mystery\"" },
+      "proposal": { "old": "אבל לא אם תמשיך, תפנה או תסתובב", "new": "אבל אינם מגלים אם אחר כך תמשיך, תפנה או תסתובב" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "ובדרך עומדים להם פחד, חמדנות ותקווה" },
+      "problem": "הצירוף \"עומדים להם\" פירושו בעברית דווקא \"מסייעים להם\". הכוונה היא שהרגשות מפריעים.",
+      "proposal": { "old": "ובדרך עומדים להם פחד, חמדנות ותקווה", "new": "ופחד, חמדנות ותקווה עומדים בדרכם" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "כך גם משקיע שתיק המניות שלו צונח ורואה פתאום אסון בכל מקום" },
+      "problem": "נושא הפועל \"ורואה\" לא ברור: אפשר לשמוע כאילו התיק רואה אסון.",
+      "proposal": { "old": "כך גם משקיע שתיק המניות שלו צונח ורואה פתאום אסון בכל מקום", "new": "כך גם משקיע, כשתיק המניות שלו צונח, רואה פתאום אסון בכל מקום" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "אחרי הָרָאמִי, שבה גוף קטן" },
+      "problem": "אי-התאמת מין: \"הָרָאמִי\" משמש בזכר (כך גם בסיכום של ניסון: \"הָרָאמִי שנוצר ... איבד\"), ו\"שבה\" בנקבה.",
+      "proposal": { "old": "אחרי הָרָאמִי, שבה גוף קטן", "new": "אחרי תבנית הָרָאמִי, שבה גוף קטן" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "שתי הגרסאות של תבנית הבליעה והאיש התלוי" },
+      "problem": "בהאזנה נשמע כאילו יש שתי גרסאות גם לאיש התלוי.",
+      "proposal": { "old": "שתי הגרסאות של תבנית הבליעה והאיש התלוי", "new": "שתי הגרסאות של תבנית הבליעה, וגם האיש התלוי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "שנסחרות עליהן אופציות, ובהן אלפיים מאתיים שבעים ושבע מניות" },
+      "problem": "\"ובהן\" פירושו \"וביניהן\", ולכן נשמע כאילו אלה רק חלק מהמניות הנזילות. זה גודל המאגר כולו.",
+      "proposal": { "old": "שנסחרות עליהן אופציות, ובהן אלפיים מאתיים שבעים ושבע מניות", "new": "שנסחרות עליהן אופציות, ומספרן אלפיים מאתיים שבעים ושבע" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "ובמקרה אחד הוא מסיק שנרות מסוננים אינם עובדים תמיד. במקרה אחר המתנד הצטיין לבדו" },
+      "problem": "אחרי \"על מניית אלקואה הוא מנסה שלושה עשר כלים\" לא ברור מהו \"מקרה\". הכוונה לכלי מסוים מבין השלושה עשר.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 27251-27253: \"the indicator generated good results, but the filtering concept failed\"; line 27283" },
+      "proposal": { "old": "ובמקרה אחד הוא מסיק שנרות מסוננים אינם עובדים תמיד. במקרה אחר המתנד הצטיין לבדו", "new": "ועם אחד מהם הוא מסיק שנרות מסוננים אינם עובדים תמיד. עם כלי אחר המתנד הצטיין לבדו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "מי שיידע לענות על כך עד הסוף" },
+      "problem": "\"יידע\" נקרא בקלות כ\"יְיַדֵּעַ\" (יודיע) ולא כעתיד של \"ידע\".",
+      "proposal": { "old": "מי שיידע לענות על כך עד הסוף", "new": "מי שיצליח לענות על כך עד הסוף" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 8, "quote": "מוריס מסתפק בהפרש של אחוז אחד עד שלושה אחוזים מהטווח היומי" },
+      "problem": "\"מסתפק בהפרש\" לא ברור. הכוונה להפרש המרבי שהוא מתיר.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 16980-16982: \"maximum ... A value in the neighborhood of 1 to 3% seems to work\"" },
+      "proposal": { "old": "מוריס מסתפק בהפרש של אחוז אחד עד שלושה אחוזים מהטווח היומי", "new": "מוריס מתיר הפרש של אחוז אחד עד שלושה אחוזים מהטווח היומי" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 11, "quote": "בטבלאות הסמוכות" },
+      "problem": "לא ברור למה הטבלאות סמוכות. הכוונה לנתונים שמופיעים ליד התבניות האלה.",
+      "proposal": { "old": "בטבלאות הסמוכות", "new": "בטבלאות שליד התבניות האלה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 12, "quote": "גם המנוחה היא בשיטה הזאת חלק מהמסחר, ולא רק קנייה ומכירה" },
+      "problem": "\"ולא רק קנייה ומכירה\" בסוף המשפט נתלה באוויר.",
+      "proposal": { "old": "גם המנוחה היא בשיטה הזאת חלק מהמסחר, ולא רק קנייה ומכירה", "new": "בשיטה הזאת המסחר אינו רק קנייה ומכירה, וגם המנוחה היא חלק ממנו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 28, "quote": "למשקיע לטווח ארוך הוא מייחס להם ערך קטן, אם בכלל" },
+      "problem": "\"למשקיע ... הוא מייחס להם\" הוא מבנה מגושם עם שני מושאים עקיפים.",
+      "proposal": { "old": "למשקיע לטווח ארוך הוא מייחס להם ערך קטן, אם בכלל", "new": "למשקיע לטווח ארוך, לדעתו, ערכם קטן, אם בכלל" },
+      "confidence": 0.75
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Gregory L. Morris", "he": "גרגורי מוריס", "variants": ["גרג מוריס"] },
+    { "en": "Ryan Litchfield", "he": "ריאן ליצ'פילד", "variants": [] },
+    { "en": "Takehiro Hikita", "he": "טאקֵהִירוֹ היקיטה", "variants": [] },
+    { "en": "Steve North", "he": "סטיב נורת'", "variants": [] },
+    { "en": "matching low", "he": "השפל התואם", "variants": [] },
+    { "en": "kicking", "he": "תבנית הבעיטה", "variants": [] },
+    { "en": "descent block", "he": "חסימת הירידה", "variants": [] },
+    { "en": "three stars in the north", "he": "שלושה כוכבים בצפון", "variants": [] },
+    { "en": "three inside up / down", "he": "השלושה מבפנים", "variants": [] },
+    { "en": "three outside up / down", "he": "השלושה מבחוץ", "variants": [] }
+  ]
+}

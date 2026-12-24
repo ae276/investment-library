@@ -1,0 +1,109 @@
+{
+  "book": "a-complete-guide-to-volume-price-analysis",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: מחיר ומחזור יחד, במבחן של מאמץ מול תוצאה, מגלים אם תנועה אמיתית ומה עושים המקורבים. הסיכום מציג אותה נכון, והטענות על מקורבים ומניפולציה מיוחסות ככלל לקולינג ולניי ומסויגות במפורש בפסקאות 1, 7 ו-42. שני תיקונים מהותיים: מקור דימוי המחסן מיוחס בטעות לניי, ופסקה 9 מרככת את טענתה שהמקורבים פועלים יחד. בממד הסיכון אין ממצאים: אין המלצה למאזין, שבעת הציטוטים קצרים מ-25 מילים, ואין טענה פוגענית על אדם חי. ה-blurb המוצע ב-q1 נבדק מול העותק (שורות 1787-1804, 2402-2403, 2522-2524) ונאמן לו.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 7, "quote": "מניי שואבת קולינג את התמונה שעומדת במרכז הספר." },
+      "problem": "ייחוס שגוי של מקור הרעיון. קולינג כותבת שהמשל על המחסן נכתב הרבה לפני שהכירה את ניי, ושהשניים משתמשים באותו דימוי. המשפט גם סותר את פתיחת פסקה 8, שאומרת זאת במפורש.",
+      "evidence": { "url": "book-copy", "location": "lines 594-595, 666-667", "excerpt": "It was written before I discovered the work of Richard Ney, but it is interesting that we both use the same analogy" },
+      "proposal": { "old": "מניי שואבת קולינג את התמונה שעומדת במרכז הספר.", "new": "אותה תמונה, של מחסן שמתמלא ומתרוקן, עומדת גם במרכז הספר של קולינג." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 9, "quote": "ומאות כאלה אינם קרטל. הם פשוט רואים חולשה ועוצמה באותו זמן, ומנצלים כל ידיעה בעיתון." },
+      "problem": "הסיכום מביא רק את הסייג ומשמיט את הטענה שהוא מסייג. באותו משפט שבו היא שוללת קרטל, קולינג כותבת שהמקורבים כולם עובדים יחד, ובפרק 2 היא אומרת שזה מובן מאליו, אם כי לא בגלוי. היא גם כותבת שהם מנצלים ידיעות כדי להזיז מחירים. הניסוח 'הם פשוט רואים' מציג עמדה מתונה משלה.",
+      "evidence": { "url": "book-copy", "location": "lines 2408-2410; also 686-687, 700-704", "excerpt": "whilst the insiders all work together, this is NOT a cartel" },
+      "proposal": { "old": "ומאות כאלה אינם קרטל. הם פשוט רואים חולשה ועוצמה באותו זמן, ומנצלים כל ידיעה בעיתון.", "new": "ומאות כאלה אינם קרטל. ועם זאת היא טוענת שהם פועלים יחד, אם כי לא בגלוי: כולם רואים חולשה ועוצמה באותו זמן, ומנצלים כל ידיעה כדי להזיז את המחיר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "לדעתה כל שוק נתון למניפולציה, באופן זה או אחר." },
+      "problem": "הושמט חריג של המחברת. באותו פרק היא מבחינה בין שווקים נתונים למניפולציה, כמו מניות ומטבעות, לבין החוזים העתידיים, שאותם היא מכנה שוק טהור. הספר עצמו אינו עקבי: בשורות 4391-4393 היא כותבת שחוזה על מדד הוא הנתון ביותר למניפולציה מבין המדדים. המונח 'חוזים עתידיים' מוסבר רק בפסקה 12, והעורך יחליט אם להקדים את ההסבר.",
+      "evidence": { "url": "book-copy", "location": "lines 583-592", "excerpt": "In the futures markets, which is a pure market, volume validates price" },
+      "proposal": { "old": "לדעתה כל שוק נתון למניפולציה, באופן זה או אחר.", "new": "לדעתה כל שוק נתון למניפולציה, באופן זה או אחר, אף שבאותו פרק היא מכנה את שוק החוזים העתידיים שוק טהור." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "לדעתה זו אינה בעיה גדולה." },
+      "problem": "הסיכום מציג תיקון עצמי שנשאר בתוקף. בסוף פרק הדוגמאות קולינג חוזרת לקביעה המקורית שאי אפשר להסתיר מחזור, אף שהיא מזכירה שם שוב את הדרכים להסתיר עסקאות גדולות.",
+      "evidence": { "url": "book-copy", "location": "lines 4511-4513", "excerpt": "Volume CANNOT be hidden from view, and no matter how hard the market makers try" },
+      "proposal": { "old": "לדעתה זו אינה בעיה גדולה.", "new": "לדעתה זו אינה בעיה גדולה, ובפרק הדוגמאות היא שבה וקובעת שאי אפשר להסתיר מחזור." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "עסקאות גדולות מדווחות לפעמים רק אחרי שעות המסחר." },
+      "problem": "המשפט נאמר כעובדה בקול הסיכום ובתדירות מוחלשת. בספר זו טענה של המחברת על עושי השוק, והיא כותבת 'לעיתים קרובות' ולא 'לפעמים'.",
+      "evidence": { "url": "book-copy", "location": "lines 716-717", "excerpt": "learnt over the decades how to avoid reporting large movements in stock, which are often reported in after hours trading" },
+      "proposal": { "old": "עסקאות גדולות מדווחות לפעמים רק אחרי שעות המסחר.", "new": "לטענתה, עושי השוק למדו לעקוף את הדיווח, ועסקאות גדולות מדווחות לעיתים קרובות רק אחרי שעות המסחר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "שלב ההפצה הוא התמונה ההפוכה." },
+      "problem": "שישה משפטים על מעשי המקורבים, כולל 'והמקורבים מוכרים להם', נאמרים כעובדה לפני הייחוס הראשון לקולינג בפסקה. צריך ייחוס כבר בפתיחה, כמו בפסקה 19.",
+      "evidence": { "url": "book-copy", "location": "lines 1953-1965", "excerpt": "The insiders now have a willing supply of victims to whom they happily sell" },
+      "proposal": { "old": "שלב ההפצה הוא התמונה ההפוכה.", "new": "שלב ההפצה, בתיאור של קולינג, הוא התמונה ההפוכה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "המקורבים כבר קונים, אבל לחץ המכירות עוד חזק מהם." },
+      "problem": "טענה על קניות של מקורבים נאמרת כעובדה, בלי ייחוס לקולינג. הייחוס הראשון בפסקה מגיע רק אחר כך ונוגע לסגירת הנר.",
+      "evidence": { "url": "book-copy", "location": "lines 3021-3023", "excerpt": "even the insiders moving into the market have insufficient muscle to stop the market falling in one session" },
+      "proposal": { "old": "המקורבים כבר קונים, אבל לחץ המכירות עוד חזק מהם.", "new": "לפי ההסבר של קולינג, המקורבים כבר קונים, אבל לחץ המכירות עוד חזק מהם." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "התקרה הישנה הופכת לרצפה חדשה, ומגינה מפני נסיגה." },
+      "problem": "כלל מסחר בקול הסיכום, ובניסוח של הגנה ודאית. זו הטענה של המחברת, והיא עצמה כותבת שהגבולות גמישים ונשברים לעיתים.",
+      "evidence": { "url": "book-copy", "location": "lines 3262-3266, 3449-3451", "excerpt": "they are not solid walls, and on occasion you will see them broken" },
+      "proposal": { "old": "התקרה הישנה הופכת לרצפה חדשה, ומגינה מפני נסיגה.", "new": "התקרה הישנה הופכת, לשיטתה, לרצפה חדשה, שאמורה להגן מפני נסיגה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "הדרישה השנייה היא מחזור גבוה בהרבה מהממוצע וגובר, כי להיחלץ מאזור צפוף זה כמו לצאת מביצה." },
+      "problem": "הושמט ריכוך של המחברת. בפרק 7 היא דורשת מחזור גבוה בהרבה מהממוצע, אבל בפרק 10 היא כותבת שבפריצה רגילה די במחזור שמעל הממוצע, ורק בפריצה עם פער היא מצפה ליותר.",
+      "evidence": { "url": "book-copy", "location": "lines 4344-4348; compare 3370", "excerpt": "But for normal breakouts through an area of resistance, then above average is fine." },
+      "proposal": { "old": "הדרישה השנייה היא מחזור גבוה בהרבה מהממוצע וגובר, כי להיחלץ מאזור צפוף זה כמו לצאת מביצה.", "new": "הדרישה השנייה היא מחזור גבוה בהרבה מהממוצע וגובר, כי להיחלץ מאזור צפוף זה כמו לצאת מביצה. בפרק הדוגמאות היא מרככת, ומסתפקת בפריצה רגילה במחזור שמעל הממוצע." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "הראשון שהיא מזכירה הוא צ'רלס דאו" },
+      "problem": "הפרק הראשון נפתח בליוורמור ובספר זיכרונותיו של ספקולנט, ולפני דאו מוזכר גם וייקוף. דאו הוא הראשון בסקירת המייסדים, לא הראשון שמוזכר.",
+      "evidence": { "url": "book-copy", "location": "lines 300-303, 330-331, 343-345", "excerpt": "one of the iconic traders of the past, Jesse Livermore, and is as relevant today, as it was then" },
+      "proposal": { "old": "הראשון שהיא מזכירה הוא צ'רלס דאו", "new": "את סקירת המייסדים היא פותחת בצ'רלס דאו" },
+      "confidence": 0.8
+    }
+  ]
+}

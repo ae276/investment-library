@@ -1,0 +1,37 @@
+{
+  "slug": "candlestick-charting-explained",
+  "copy_edition": "Third Edition, McGraw-Hill, 2006 (as given in the task; the summary was not yet written)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "המהדורה השלישית היא האחרונה שנמצאה. היא מופיעה בדף ההוצאה, וגם מוריס עצמו כתב בסוף 2019 שהספר נמצא במהדורתו השלישית.",
+      "source_url": "https://articles.stockcharts.com/article/articles-dancing-2019-12-candlestick-charting-explained-562/",
+      "evidence": "Morris's article of 6 December 2019 says the book is in its third edition; the McGraw Hill page (https://www.mheducation.com/highered/mhp/product/candlestick-charting-explained.html) lists the 3rd edition, 27 March 2006."
+    },
+    {
+      "fact_he": "בדצמבר 2011 יצאה חוברת תרגול נלווית, עם תרגילים, מבחנים ומפתח תשובות. זהו ספר נפרד ולא מהדורה חדשה.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/candlestick-charting-explained-workbook-step-step-exercises-tests-help-you-master-candlestick-charting.html",
+      "evidence": "McGraw Hill page: 1st edition, published 5 December 2011, ISBN 9780071742214, presented as a companion; the contents list an answer key."
+    },
+    {
+      "fact_he": "מוריס מגביל את השימוש בנרות לניתוח קצר טווח, פחות מחמישה עד שבעה ימים.",
+      "source_url": "https://articles.stockcharts.com/article/articles-dancing-2019-12-candlestick-charting-explained-562/",
+      "evidence": "Article text: \"certainly less than 5-7 days\"."
+    },
+    {
+      "fact_he": "מוריס מתואר כמנהל כספים בדימוס, ובספטמבר 2024 נפרד מהבלוג שלו באתר StockCharts. לא נמצאה הודעה על מותו.",
+      "source_url": "https://articles.stockcharts.com/author/greg-morris/",
+      "evidence": "Author page: an article there calls him a \"retired money manager\"; the post 'Signing Off' has a September 2024 address. No death notice."
+    },
+    {
+      "fact_he": "תפקידו האחרון שמופיע בביוגרפיה באתר StockCharts: האנליסט הטכני הראשי ויושב ראש ועדת ההשקעות בחברת Stadion Money Management.",
+      "source_url": "https://stockcharts.com/articles/bios/greg-morris.html",
+      "evidence": "Biography page (stored copy, undated); no date is given for the role."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "WHY NONE: no later edition found, and the workbook is an exercise book with no reported new findings. The 5-7 day limit is Morris's 2019 view; whether the third edition says the same must be checked in the copy, and it should not be attributed to the book from here. AUTHOR: avoid present-tense job titles; if the copy names an employer, date it to 2006. The copy's own author biography was not seen. No positive evidence of activity after September 2024 was found."
+}

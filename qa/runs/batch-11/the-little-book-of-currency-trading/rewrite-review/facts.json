@@ -1,0 +1,93 @@
+{
+  "book": "the-little-book-of-currency-trading",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-250 טענות (ספירה משוערת) מול העותק המלא. 8 ממצאים: 1 major, 6 minor, 1 style. כל השאר תואמות את העותק, ואין טענה שלא ניתנה לאימות. ה-major הוא טעות של הספר עצמו: חמש העלאות ריבית באוסטרליה, לעומת שש ברשומות הבנק המרכזי. זו הייתה הבדיקה החיצונית היחידה בסבב הזה; שאר נתוני השוק וההיסטוריה (סורוס, פולסון, מחזור המסחר, דרישת ההון) אומתו מול הספר בלבד. המינוף של פי חמישים תואם גם את later-editions.json. שנת הספר כבר מטופלת ב-q1 ולא נפתח עליה ממצא.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 17, "quote": "שהעלתה ריבית חמש פעמים בין סוף אלפיים ותשע לאמצע אלפיים ועשר" },
+      "problem": "שני מקורות סותרים. הספר (שורות 1023-1024) מונה חמש העלאות בין אוקטובר 2009 ליוני 2010, והסיכום מוסר זאת נאמנה. בטבלת הריבית של הבנק המרכזי של אוסטרליה יש שש העלאות באותה תקופה: 7.10.2009, 4.11.2009, 2.12.2009, 3.3.2010, 7.4.2010, 5.5.2010. ההצעה מוותרת על המספר, והטיעון נשאר כפי שהוא.",
+      "evidence": {
+        "url": "https://www.rba.gov.au/statistics/cash-rate/",
+        "excerpt": "5 May 2010 | +0.25 | 4.50",
+        "book_copy": { "url": "book-copy", "line": "1023-1024", "excerpt": "raising their overnight lending rate five times between October 2009 and June 2010" }
+      },
+      "proposal": { "old": "חמש פעמים בין סוף אלפיים ותשע", "new": "שוב ושוב בין סוף אלפיים ותשע" },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "הדוגמה שלה היא אוסטרליה," },
+      "problem": "המשפט בא מיד אחרי הטענה שמטבע בריבית נמוכה שצפויה לטפס עשוי למשוך יותר כסף, ולכן אוסטרליה נשמעת כדוגמה לכך. בספר היא מדגימה דבר אחר: כסף זורם למדינות עם הריבית הגבוהה, והריבית האוסטרלית הייתה מהגבוהות בעולם המפותח. אפשר להחיל יחד עם facts-01, המחרוזות אינן חופפות.",
+      "evidence": { "url": "book-copy", "line": "1021-1024", "excerpt": "When investors move their funds into countries with the highest interest rate, the value of that currency increases. A good example is Australia." },
+      "proposal": { "old": "הדוגמה שלה היא אוסטרליה,", "new": "את השפעת הריבית היא מדגימה באוסטרליה," },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "ואי אפשר למכור אותה כשהבורסה סגורה" },
+      "problem": "הספר אומר שהנזילות של קרן הסל מתייבשת אחרי סגירת הבורסה, ולא שאי אפשר למכור.",
+      "evidence": { "url": "book-copy", "line": "824", "excerpt": "The biggest disadvantage, however, is that liquidity dries up once the stock market closes." },
+      "proposal": { "old": "ואי אפשר למכור אותה כשהבורסה סגורה", "new": "וקשה לסחור בה אחרי שהבורסה נסגרת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "היא אינה מציגה את הדרך הזאת כבטוחה." },
+      "problem": "אין בספר הסתייגות כזאת על הכניסה המוקדמת. להפך: ליין בחרה בעשרים דקות מפני שאז המרווחים לרוב עוד לא התחילו להתרחב. האזהרה על התרחבות המרווח ועל ביצוע במחיר גרוע נוגעת למסחר סביב חדשות בכלל (שורות 1598-1599, 1691-1692).",
+      "evidence": { "url": "book-copy", "line": "2328-2329", "excerpt": "long enough that spreads have not started to widen, which can happen 5 to 10 minutes before the data is released" },
+      "proposal": { "old": "היא אינה מציגה את הדרך הזאת כבטוחה.", "new": "היא בחרה בזמן הזה כי לרוב הפער בין קנייה למכירה עוד לא התחיל להתרחב. ובכלל, מסחר סביב חדשות הוא בעיניה מסוכן." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "שאכל חלק גדול מהעצירה שלה" },
+      "problem": "הפער הגיע לכל היותר ל-12 נקודות מתוך עצירה של 60, כלומר חמישית. \"חלק גדול\" מוגזם.",
+      "evidence": { "url": "book-copy", "line": "2281-2282", "excerpt": "This means that realistically my stop is only 48 and not 60 pips." },
+      "proposal": { "old": "שאכל חלק גדול מהעצירה שלה", "new": "שאכל עד חמישית מהעצירה שלה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "ליין מעירה שהמכשירים האלה אינם מתאימים לכולם" },
+      "problem": "ההערה בספר נוגעת לחוזים עתידיים ולאופציות בלבד. בסיכום \"המכשירים האלה\" כולל גם את החוזה מול הבנק.",
+      "evidence": { "url": "book-copy", "line": "507", "excerpt": "Futures and options are not suitable for everyone." },
+      "proposal": { "old": "שהמכשירים האלה אינם מתאימים לכולם", "new": "שחוזים עתידיים ואופציות אינם מתאימים לכולם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "והפיקוח האמריקאי כבר העיר לכמה מהם" },
+      "problem": "\"העיר\" חלש מהמקור. הספר מדבר על הפרות שיוחסו לברוקרים, ובהן מסמכים מטעים ושיטות מסחר מטעות.",
+      "evidence": { "url": "book-copy", "line": "2034-2035", "excerpt": "they have cited a number of brokers, large and small, for infractions" },
+      "proposal": { "old": "כבר העיר לכמה מהם", "new": "כבר ייחס הפרות לכמה מהם" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 27, "quote": "ורק לפעמים הוא נמשך שבועות" },
+      "problem": "ליין אומרת שההמשך הקצר שכיח יותר, אבל מוסיפה שגם המהלך הארוך אינו נדיר כל כך. \"רק לפעמים\" מצמצם מעט.",
+      "evidence": { "url": "book-copy", "line": "1540-1541", "excerpt": "The first example is the scenario that occurs more often, but the second scenario is not all that uncommon either." },
+      "proposal": { "old": "ורק לפעמים הוא נמשך שבועות", "new": "אם כי מהלך של שבועות אינו נדיר כל כך" },
+      "confidence": 0.7
+    }
+  ]
+}

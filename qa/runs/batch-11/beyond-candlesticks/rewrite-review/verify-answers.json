@@ -1,0 +1,21 @@
+{
+  "book": "beyond-candlesticks",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הגוף זהה לחלוטין למצב שאחרי סבב 1, ונוסף רק blurb. הוא זהה לנוסח המאושר ותואם לגוף (התמונה הכוללת, מדד המרחק, שלושת הגרפים שאינם תלויים בזמן), בלי ציווי ובלי המלצת השקעה. לא נוסף מידע ממהדורות מאוחרות. lint נקי. שתי השאלות נענו ואינן מורידות עוד ציון."
+}

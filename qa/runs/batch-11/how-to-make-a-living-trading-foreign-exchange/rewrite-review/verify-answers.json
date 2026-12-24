@@ -1,0 +1,21 @@
+{
+  "book": "how-to-make-a-living-trading-foreign-exchange",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "סבב התשובות: גוף הסיכום ופרק המקורות לא השתנו מאז הסבב הקודם, כפי שנקבע בהוראות. ב-front matter נוסף רק blurb, זהה לנוסח שאושר ב-q1; התפקיד בבנק השווייצרי (שורה 880 בעותק), רוב העסקאות המפסידות (5212) וקדימות הפסיכולוגיה (4488) אומתו. הוא בלשון עבר על תפקיד המחבר, בלי ההבטחה שבכותרת המשנה, בלי ציווי ובלי המלצה. fidelity-14 נסגר. lint נקי, ואין מידע ממהדורה מאוחרת (later-editions: none). כל שאלות אסף נענו והוחלו, ולכן אינן מורידות עוד ציון."
+}

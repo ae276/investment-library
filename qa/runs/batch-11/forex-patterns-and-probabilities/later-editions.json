@@ -1,0 +1,42 @@
+{
+  "slug": "forex-patterns-and-probabilities",
+  "copy_edition": "מהדורה ראשונה, John Wiley & Sons, 2007",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "הספר יצא באוגוסט 2007 במהדורה ראשונה. לא נמצאה מהדורה מאוחרת יותר.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/forex-patterns-probabilities-978-0-470-09729-8",
+      "evidence": "'1. Edition', August 2007, ISBN 978-0-470-09729-8, 272 עמודים."
+    },
+    {
+      "fact_he": "דף אחר של Wiley מציג תאריך נובמבר 2017, אבל עם אותו ISBN, כהדפסה לפי הזמנה ובלי ציון מהדורה חדשה.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470097299.html",
+      "evidence": "November 2017, 978-0-470-09729-8, 'Print-on-Demand title', 272 עמודים."
+    },
+    {
+      "fact_he": "בדף המחבר של הספר פונסי מוצג כנשיא FXEducator.com וכמדריך המסחר הראשי לשעבר של FXCM.",
+      "source_url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-0470097299,descCd-authorInfo.html",
+      "evidence": "'President of FXEducator.com and is the former chief trading instructor for Forex Capital Markets'"
+    },
+    {
+      "fact_he": "פונסי פעיל: הוא כותב ב-TheStreet Pro, ומוצג שם כמנהל Barchetta Capital Management וכנשיא FXEducator.",
+      "source_url": "https://wp.thestreetpro.com/author/ed-ponsi/",
+      "evidence": "'managing director of Barchetta Capital Management'; המאמר האחרון מ-23.12.2026."
+    },
+    {
+      "fact_he": "מאז 18.10.2010 נדרש בארה\"ב פיקדון של 2 אחוזים לפחות במטבעות העיקריים ו-5 אחוזים בשאר, כלומר מינוף של עד 50 ל-1 ועד 20 ל-1 ללקוחות קמעונאיים.",
+      "source_url": "https://www.cftc.gov/sites/default/files/idc/groups/public/@newsroom/documents/file/forexfinalrule_qa.pdf",
+      "evidence": "'a minimum 2 percent security deposit in the case of major currencies'; 'they became effective on October 18, 2010'. היחסים 50 ו-20 הם חישוב מהאחוזים."
+    },
+    {
+      "fact_he": "אותם שיעורים, 2 ו-5 אחוזים, מופיעים גם היום בכללי ה-NFA.",
+      "source_url": "https://www.nfa.futures.org/rulebooksql/rules.aspx?RuleID=SECTION+12&Section=7",
+      "evidence": "Section 12(a): 2% לעשרה מטבעות עיקריים, 5% לכל השאר; התיקון האחרון ברשימה נכנס לתוקף ב-18.3.2026."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "אין מהדורה חדשה, ולכן אין תוספת. לעורך: העותק מדבר על מינוף שיכול לעלות על 200 ל-1. זה התיישן בארה\"ב, שבה התקרה מאז אוקטובר 2010 היא 50 ל-1 במטבעות העיקריים. אם המספר מופיע בסיכום, יש לייחס אותו לזמן הספר. גם מחזור המסחר היומי בעותק, 1.9 טריליון דולר, הוא נתון ישן; נתון עדכני לא נבדק כאן. תפקיד המחבר: נשיא FXEducator עדיין מופיע היום, ונוסף לו ניהול Barchetta Capital Management. The Ed Ponsi Forex Playbook הוא ספר אחר ולא מהדורה של הספר הזה."
+}
