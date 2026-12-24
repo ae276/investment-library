@@ -1,0 +1,19 @@
+{
+  "book": "getting-started-in-candlestick-charting",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית בהירה וטבעית מאוד. שמות התבניות תואמים את המילון ואת the-candlestick-course ו-candlestick-charting-explained. נמצאו רק תיקונים קטנים.",
+  "findings": [
+    {"id": "language-01", "dimension": "language", "severity": "minor", "location": {"paragraph": 7, "quote": "תבניות היפוך מופיעות פי ארבעים בערך."}, "problem": "משפט השוואה חסר: 'פי ארבעים' בלי לומר ממה.", "evidence": {"url": "book-copy", "excerpt": "שורות 1200-1202: Reversal patterns occur about 40 times more often than continuation patterns."}, "proposal": {"old": "תבניות היפוך מופיעות פי ארבעים בערך.", "new": "תבניות היפוך מופיעות פי ארבעים בערך יותר מתבניות המשך."}, "confidence": 0.95},
+    {"id": "language-02", "dimension": "language", "severity": "minor", "location": {"paragraph": 40, "quote": "ובין השניים נוצר ענן כהה מְכַסֶּה פגום"}, "problem": "התאמת מין: הכוונה לשתי הפעמים שבהן הופיע האיש התלוי ('פעמיים'), ולכן 'השתיים' או ניסוח מפורש.", "proposal": {"old": "ובין השניים נוצר", "new": "ובין שתי ההופעות נוצר"}, "confidence": 0.85},
+    {"id": "language-03", "dimension": "language", "severity": "minor", "location": {"paragraph": 41, "quote": "וזה לא היה יכול לשלם היטב"}, "problem": "תרגום מילולי של pay well. בעברית דבר 'משתלם' ואינו 'משלם היטב'.", "evidence": {"url": "book-copy", "excerpt": "שורות 7565-7566: If it were easy everyone would be doing it and it could not pay well."}, "proposal": {"old": "וזה לא היה יכול לשלם היטב", "new": "וזה לא היה יכול להיות משתלם כל כך"}, "confidence": 0.8},
+    {"id": "language-04", "dimension": "language", "severity": "style", "location": {"paragraph": 30, "quote": "שבו המסחר עלול להיות דליל בהרבה"}, "problem": "'המסחר' חוזר פעמיים באותו משפט ('מפני המסחר שלפני הפתיחה, שבו המסחר').", "proposal": {"old": "שבו המסחר עלול להיות דליל בהרבה", "new": "שבו הפעילות עלולה להיות דלילה בהרבה"}, "confidence": 0.7},
+    {"id": "language-05", "dimension": "language", "severity": "style", "location": {"paragraph": 14, "quote": "קובע תנאי שאין עליו ויתור"}, "problem": "ניסוח פחות טבעי להקראה.", "proposal": {"old": "תנאי שאין עליו ויתור", "new": "תנאי שאין לוותר עליו"}, "confidence": 0.55}
+  ],
+  "glossary_candidates": [
+    {"en": "Tina Logan", "he": "טינה לוגן", "variants": []},
+    {"en": "Herbert Otto", "he": "הרברט אוטו", "variants": []},
+    {"en": "morning gap", "he": "פער הבוקר", "variants": []},
+    {"en": "swing trader", "he": "סוחר תנודות", "variants": []}
+  ]
+}

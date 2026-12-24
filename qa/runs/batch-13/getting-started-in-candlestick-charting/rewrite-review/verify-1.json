@@ -1,0 +1,9 @@
+{
+  "book": "getting-started-in-candlestick-charting",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "החלת 19 השינויים שב-decisions.json על before.md נותנת בדיוק את הקובץ הנוכחי: אין שינוי בלי הכרעה, אין הכרעה שלא הוחלה, וה-front matter לא השתנה. כל השינויים העובדתיים אומתו מול העותק. פסקה 24 (שורות 4793-4801): היציאה או המכירה החלקית נאמרת עכשיו רק על מניה שהתרחקה כלפי מעלה ומי שאינו רוצה לעבור נסיגה, והכניסה בירידה אל קרבת הממוצע, כמו בספר. lint: 0 ממצאים. structure הוא 4 כי חסר blurb (q1 פתוחה אצל אסף); structure-02 שנדחה הוא הערת סגנון ואינו מוריד."
+}
