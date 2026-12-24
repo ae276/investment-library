@@ -1,0 +1,55 @@
+{
+  "book": "trading-binary-options",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כל 49 הפסקאות מול העותק, כ-140 טענות (הערכה, לא ספירה מכנית). שלוש סותרות את הספר באי-דיוק קל (facts-01 עד facts-03), וכל השאר אומתו. אין טענה שלא ניתנת לאימות. בטענה אחת, נכונה, חסר מקור בפרק המקורות (facts-04). החשבון חושב מחדש ונמצא תקין: נקודות האיזון ב-50, 75, 80, 90 ו-95 דולר (1, 3, 4, 9, 19), עסקה ב-20 דולר מול ארבעה הפסדים, וההדמיה (120 פחות 170 ועוד 240 פחות 40, רווח של 150). פסקת הרקע אומתה: אישור החוק ב-23 באוקטובר 2017 בגלובס, האיסור והתחולה על לקוחות מחוץ לישראל בהצעת החוק, תחילת האיסור האירופי ב-2 ביולי 2018 באתר ESMA ובמסמך שבאתר MFSA, ופקיעתו ב-1 ביולי 2019. דפי הרשת נקראו דרך כלי שליפה שמחזיר קטעים, ולא במלואם. עמודי Wiley וספריית טקסס לא נפתחו שוב; פרטי המהדורה אומתו מול עמוד הזכויות בעותק.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "והחשוב שבהם הוא קרוב לשישים ושניים אחוז" },
+      "problem": "הספר אינו מדרג את יחס 61.8 כחשוב ביותר. הוא מונה שלושה יחסים כחשובים ביותר: 38.2, 50 ו-61.8 אחוז.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 3648-3649: The most important Fibonacci ratios used in trading are 38.2 percent, 50 percent, and 61.8 percent." },
+      "proposal": { "old": "והחשוב שבהם הוא קרוב לשישים ושניים אחוז", "new": "ואחד החשובים שבהם הוא קרוב לשישים ושניים אחוז" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "הטעות המסוכנת והנפוצה, לפי קופנס, היא פוזיציה גדולה מדי" },
+      "problem": "הספר מציג זאת כאחת הטעויות הנפוצות והמסוכנות ביותר, ולא כטעות היחידה. מיד אחריה הוא מונה טעות נוספת: עסקאות בלי אישור יסודי וטכני.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 7507-7508: One of the most common and dangerous mistakes made by binary option traders is putting on a big position because of overconfidence." },
+      "proposal": { "old": "הטעות המסוכנת והנפוצה, לפי קופנס, היא פוזיציה גדולה מדי", "new": "אחת הטעויות הנפוצות והמסוכנות ביותר, לפי קופנס, היא פוזיציה גדולה מדי" },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "לקראת הצבעה בפרלמנט היווני על תוכנית צנע, הוא הציע אופציה על מדד אס אנד פי חמש מאות" },
+      "problem": "מהנוסח משתמע שההצעה נבעה מההצבעה ביוון. בהתראה עצמה הנימוק לעסקה הוא המשא ומתן על תקרת החוב בארצות הברית. ההצבעה ביוון היא מה שהזניק את המדד בפועל, והמחבר מזכיר את שני הגורמים כרקע למחיר הנמוך (5945-5947).",
+      "evidence": { "url": "book-copy", "excerpt": "lines 5951-5952: Finally, the federal debt ceiling negotiations set up the DOOM play of the week." },
+      "proposal": {
+        "old": "בקיץ אלפיים ואחת עשרה, לקראת הצבעה בפרלמנט היווני על תוכנית צנע, הוא הציע אופציה על מדד אס אנד פי חמש מאות בחמישה עשר וחצי דולרים.",
+        "new": "בקיץ אלפיים ואחת עשרה התנהל בארצות הברית משא ומתן על תקרת החוב, וביוון התקרבה הצבעה בפרלמנט על תוכנית צנע. קופנס הציע אז אופציה על מדד אס אנד פי חמש מאות בחמישה עשר וחצי דולרים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "ביולי אלפיים ושמונה עשרה נכנס לתוקף באיחוד האירופי איסור זמני" },
+      "problem": "התאריך נכון, אבל אף מקור בפרק המקורות אינו תומך בו: בדף ESMA המקושר לא נמצא מועד תחילת האיסור. יש להוסיף את הודעת ESMA על אימוץ האמצעים. גם מסמך ESMA שבאתר MFSA מאשר את 2 ביולי 2018. אין צורך לשנות את הטקסט המוקרא.",
+      "evidence": { "url": "https://www.esma.europa.eu/es/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options", "excerpt": "will start to apply from 2 July 2018 for binary options" },
+      "proposal": {
+        "old": "- [ESMA: ceases renewal of product intervention measure relating to binary options]",
+        "new": "- [ESMA: adopts final product intervention measures on CFDs and binary options](https://www.esma.europa.eu/es/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options)\n- [ESMA: ceases renewal of product intervention measure relating to binary options]"
+      },
+      "confidence": 0.95
+    }
+  ]
+}
