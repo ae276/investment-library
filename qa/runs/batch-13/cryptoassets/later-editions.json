@@ -1,0 +1,42 @@
+{
+  "slug": "cryptoassets",
+  "copy_edition": "מהדורה ראשונה, McGraw-Hill, זכויות יוצרים 2018 (יצא בספטמבר 2017)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "דף ההוצאה מציג רק מהדורה ראשונה, מ-28.9.2017.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/cryptoassets-innovative-investor-s-guide-bitcoin-beyond.html",
+      "evidence": "1st Edition, ISBN 9781260026672, copyright 2018."
+    },
+    {
+      "fact_he": "ב-10.1.2024 אישרה ה-SEC רישום ומסחר של מוצרי סל המחזיקים ביטקוין. לפני כן דחתה יותר מעשרים בקשות מ-2018 ועד מרץ 2023, ובית משפט פדרלי ביטל את דחיית הבקשה של Grayscale.",
+      "source_url": "https://www.sec.gov/news/statement/gensler-statement-spot-bitcoin-011023",
+      "evidence": "הצהרת יו\"ר ה-SEC גנסלר, 10.1.2024."
+    },
+    {
+      "fact_he": "האישור לא היה המלצה על ביטקוין.",
+      "source_url": "https://www.sec.gov/news/statement/gensler-statement-spot-bitcoin-011023",
+      "evidence": "\"we did not approve or endorse bitcoin\""
+    },
+    {
+      "fact_he": "ב-15.9.2022 עברה את'ריום מהוכחת עבודה להוכחת החזקה, וצריכת האנרגיה שלה ירדה בכ-99.95% לפי הערכת הארגון. הספר ציפה למעבר בתחילת 2018.",
+      "source_url": "https://ethereum.org/roadmap/merge.md",
+      "evidence": "\"It eliminated the need for energy-intensive mining and instead enabled the network to be secured using staked ETH.\""
+    },
+    {
+      "fact_he": "ב-17.3.2026 פרסמה ה-SEC, בהצטרפות ה-CFTC, פרשנות שמחלקת נכסי קריפטו לחמישה סוגים: סחורות, פריטי אספנות, כלים, מטבעות יציבים וניירות ערך דיגיטליים.",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-30-sec-clarifies-application-federal-securities-laws-crypto-assets",
+      "evidence": "הודעת SEC 2026-30; היו\"ר אטקינס: \"most crypto assets are not themselves securities\""
+    },
+    {
+      "fact_he": "ברניסקה מופיע כשותף מנהל בקרן ההון סיכון Placeholder.",
+      "source_url": "https://placeholder.vc",
+      "evidence": "דף הבית מונה אותו עם Joel Monegro כשותפים המנהלים את החברה. נשלף בדצמבר 2026."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "הספר נכתב באלפיים ושבע עשרה, ושתי שאלות שהוא השאיר פתוחות כבר נענו. הראשונה היא קרן הסל על ביטקוין. בזמן הכתיבה הרשות האמריקאית לניירות ערך דחתה אותה. לפי הרשות, בינואר אלפיים עשרים וארבע אושר המסחר במוצרי סל שמחזיקים ביטקוין, אחרי שבית משפט פסל את הנימוקים לדחייה קודמת. היושב ראש הדגיש שזה לא אישור של הביטקוין עצמו ולא המלצה עליו.\n\nהשאלה השנייה היא הוכחת החזקה, שיטה לאבטחת הרשת בלי כרייה. הספר ציפה שאת'ריום תעבור אליה בתחילת אלפיים ושמונה עשרה. לפי אתר את'ריום, המעבר קרה רק בספטמבר אלפיים עשרים ושתיים, וחתך את צריכת האנרגיה ביותר מתשעים ותשעה אחוזים.\n\nגם הסיווג המשפטי התקדם. במרץ אלפיים עשרים ושש פרסמה רשות ניירות הערך, יחד עם הרשות למסחר בחוזים עתידיים, פרשנות שמחלקת את נכסי הקריפטו לחמישה סוגים, ולפיה רובם אינם ניירות ערך בעצמם.",
+  "placement": "פסקאות אחרונות לפני סעיף המקורות. את הפסקה הראשונה עדיף להצמיד לחלק על קרן הסל, אם יש כזה.",
+  "sources_md": "- [SEC: Statement on the Approval of Spot Bitcoin Exchange-Traded Products](https://www.sec.gov/news/statement/gensler-statement-spot-bitcoin-011023)\n- [ethereum.org: The Merge](https://ethereum.org/roadmap/merge.md)\n- [SEC: Application of Federal Securities Laws to Crypto Assets, Press Release 2026-30](https://www.sec.gov/newsroom/press-releases/2026-30-sec-clarifies-application-federal-securities-laws-crypto-assets)\n- [Cryptoassets (McGraw-Hill)](https://www.mheducation.com/highered/mhp/product/cryptoassets-innovative-investor-s-guide-bitcoin-beyond.html)",
+  "notes": "לעורך: נתוני שווי השוק, הטבלאות והדירוגים בעותק הם מ-2016 ו-2017, ואין להציגם בהווה. \"Bitcoin Investment Trust\" שבספר הוא המוצר של Grayscale. ההצהרה מדברת על exchange-traded products; \"קרן סל\" היא קירוב. הפרשנות מ-2026 היא של רשויות אמריקאיות ולא חוק של הקונגרס. על ג'ק טטר לא נמצא מידע עדכני מאומת; לא נמצא דיווח על פטירה."
+}

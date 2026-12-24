@@ -1,0 +1,139 @@
+{
+  "book": "cryptoassets",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-180 טענות מול העותק (הערכה, לא ספירה מכנית), בכל 51 הפסקאות. כמעט כולן אומתו, כולל כל התשואות, הציטוטים והדוגמה של הערכת השווי. טענה אחת סותרת מקור בסדר הזמנים (פסקה 8). בחמש פסקאות חסר לנתון תאריך או מטבע, ובאחת מהן (אורורהקוין) חסר גם שרוב הירידה קדמה לחלוקה. אין טענות שאינן ניתנות לאימות. proposed_he שב-later-editions.json נבדק מול שלושת המקורות הרשמיים: התאריכים, חמשת הסוגים והסייג של ה-SEC נכונים, ושלושה ניסוחים דורשים דיוק (facts-07 עד facts-09). מגבלה: שלושת הדפים נקראו דרך כלי שמחזיר תשובות וציטוטים קצרים מעותק שמור (SEC 2024 מ-8.12.2026, SEC 2026 מ-19.12.2026, ethereum.org מ-23.12.2026) ולא את הטקסט המלא, ולכן ההשוואה מילה במילה נעשתה רק מול המשפטים שצוטטו. סך הכול 10 ממצאים, כולם minor.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "אז באו הגבלות של הבנק המרכזי בסין, מעצר של מפעיל דרך המשי וקריסה של הבורסה הגדולה ביותר, והמחיר צנח" },
+      "problem": "המילים 'אז באו' מציבות את המעצר אחרי חציית אלף הדולרים בסוף נובמבר 2013. המעצר היה ב-1 באוקטובר 2013, לפני השיא. הספר (שורות 1742-1746) מונה את שלושת האירועים יחד כגורמי לחץ, ואינו קובע שהמעצר בא אחרי השיא.",
+      "evidence": { "url": "https://www.justice.gov/usao-sdny/pr/manhattan-us-attorney-announces-indictment-ross-ulbricht-creator-and-owner-silk-road", "excerpt": "ULBRICHT was arrested in San Francisco, California, on October 1, 2013" },
+      "proposal": {
+        "old": "אז באו הגבלות של הבנק המרכזי בסין, מעצר של מפעיל דרך המשי וקריסה של הבורסה הגדולה ביותר, והמחיר צנח",
+        "new": "הגבלות של הבנק המרכזי בסין, מעצרו של מפעיל דרך המשי באותו סתיו וקריסה של הבורסה הגדולה ביותר הכבידו על המשקיעים, והמחיר צנח"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "דוג'קוין נולד כבדיחה" },
+      "problem": "השווי של שבעים מיליון דולר מתוארך רק כ'כעבור שבעה שבועות', ומועד ההשקה אינו נאמר. בלי נקודת ההתחלה אין לנתון תאריך.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 2512: A somewhat comic cryptocurrency addition arrived on December 8, 2013" },
+      "proposal": {
+        "old": "דוג'קוין נולד כבדיחה",
+        "new": "דוג'קוין נולד בדצמבר אלפיים ושלוש עשרה כבדיחה"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "ליותר ממיליארד דולר עוד לפני החלוקה." },
+      "problem": "לשווי של יותר ממיליארד דולר אין תאריך. בנוסף, מהרצף משתמע שהשווי קרס ממיליארד בגלל המכירות של התושבים. לפי הספר, כשהחלוקה התחילה ב-25 במרץ 2014 השווי כבר היה מעט מעל מאה מיליון, ובסוף אותו חודש פחות מעשרים מיליון.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2574-2576: By the time the airdrop began on March 25, 2014, speculators had sobered somewhat, and Auroracoin was hovering just over a $100 million network value" },
+      "proposal": {
+        "old": "ליותר ממיליארד דולר עוד לפני החלוקה.",
+        "new": "ליותר ממיליארד דולר עוד לפני החלוקה. כשהיא התחילה, במרץ אלפיים וארבע עשרה, השווי כבר ירד לקצת יותר ממאה מיליון."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "ולא נגע בתיק ארבע שנים, היה מוצא" },
+      "problem": "חלק של שלושים ושניים אחוזים מובא בלי נקודת סיום. לפי הספר הוא נמדד בתחילת 2017.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4828-4829: purchased a 1 percent position in bitcoin four years ago would have had a whopping 32 percent allocation by the start of 2017" },
+      "proposal": {
+        "old": "ולא נגע בתיק ארבע שנים, היה מוצא",
+        "new": "ולא נגע בתיק ארבע שנים, עד תחילת אלפיים ושבע עשרה, היה מוצא"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "זי קאש הוא מקרה קיצוני עוד יותר" },
+      "problem": "המחיר של יותר משני מיליון דולר ליחידה מתוארך רק ל'יום המסחר הראשון', בלי לומר מתי היה. לפי הספר ההשקה הייתה באוקטובר 2016, ולכן הירידה אל מתחת לחמישים דולר ארכה כחודשיים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6839-6840: One of the most meteoric rises and crashes was the October 2016 rollout of the new privacy-focused cyptocurrency zcash" },
+      "proposal": {
+        "old": "זי קאש הוא מקרה קיצוני עוד יותר",
+        "new": "זי קאש, שהושק באוקטובר של אותה שנה, הוא מקרה קיצוני עוד יותר"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "בפריצה מאוחרת יותר, לבורסת ביטפינקס, אבדו שבעים ושניים מיליון," },
+      "problem": "חסר המטבע, ואחרי משפט על ביטקוין של לקוחות אפשר לשמוע 'שבעים ושניים מיליון ביטקוין'. בספר (שורה 10365) הסכום הוא 72 מיליון דולר. חסרה גם השנה. הספר כותב רק 'More recently', והשנה 2016 באה ממשרד המשפטים האמריקאי. אם לא רוצים להוסיף מידע מחוץ לספר, מספיק להוסיף את המילה 'דולר'. אם מוסיפים את השנה, ראו facts-10.",
+      "evidence": { "url": "https://www.justice.gov/usao-dc/2016-bitfinex-hack", "excerpt": "2016 bitfinex hack" },
+      "proposal": {
+        "old": "בפריצה מאוחרת יותר, לבורסת ביטפינקס, אבדו שבעים ושניים מיליון,",
+        "new": "בפריצה מאוחרת יותר, לבורסת ביטפינקס באלפיים ושש עשרה, אבדו שבעים ושניים מיליון דולר,"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "file": "qa/runs/batch-13/cryptoassets/later-editions.json", "field": "proposed_he", "quote": "אחרי שבית משפט פסל את הנימוקים לדחייה קודמת" },
+      "problem": "לפי הצהרת יושב ראש ה-SEC, בית המשפט קבע שהרשות לא הסבירה כראוי את נימוקיה לדחיית המוצר של גרייסקייל, וביטל את ההחלטה. הוא לא פסל את הנימוקים לגופם. שאר הפסקה תואם את המקור: 10 בינואר 2024, מוצרי סל, והסייג שלא ניתן אישור לביטקוין עצמו.",
+      "evidence": { "url": "https://www.sec.gov/news/statement/gensler-statement-spot-bitcoin-011023", "excerpt": "held that the Commission failed to adequately explain its reasoning" },
+      "proposal": {
+        "old": "אחרי שבית משפט פסל את הנימוקים לדחייה קודמת",
+        "new": "אחרי שבית משפט קבע שהרשות לא נימקה כראוי דחייה קודמת, וביטל אותה"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "file": "qa/runs/batch-13/cryptoassets/later-editions.json", "field": "proposed_he", "quote": "הספר ציפה שאת'ריום תעבור אליה בתחילת אלפיים ושמונה עשרה. לפי אתר את'ריום, המעבר קרה רק בספטמבר אלפיים עשרים ושתיים, וחתך את צריכת האנרגיה ביותר מתשעים ותשעה אחוזים." },
+      "problem": "גוף הספר מסויג: המעבר יקרה 'potentially' בתחילת 2018. רק הערת הסוף (שורה 13060) מנוסחת כוודאות, ומדברת על המחצית הראשונה של 2018. גם הירידה בצריכת האנרגיה היא הערכה לפי האתר (99.95 אחוזים). התאריך, 15 בספטמבר 2022, אומת באתר. בגוף הסיכום השם נכתב 'אתריום', בלי גרש, וכדאי לאחד.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 10061-10063: However, Ethereum will potentially switch to proof-of-stake early in 2018, as it is more efficient from an energy perspective" },
+      "proposal": {
+        "old": "הספר ציפה שאת'ריום תעבור אליה בתחילת אלפיים ושמונה עשרה. לפי אתר את'ריום, המעבר קרה רק בספטמבר אלפיים עשרים ושתיים, וחתך את צריכת האנרגיה ביותר מתשעים ותשעה אחוזים.",
+        "new": "הספר העריך שאתריום אולי תעבור אליה כבר בתחילת אלפיים ושמונה עשרה. לפי אתר אתריום, המעבר קרה רק בספטמבר אלפיים עשרים ושתיים, ולפי ההערכה שם הוא חתך את צריכת האנרגיה ביותר מתשעים ותשעה אחוזים."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "file": "qa/runs/batch-13/cryptoassets/later-editions.json", "field": "proposed_he", "quote": "במרץ אלפיים עשרים ושש פרסמה רשות ניירות הערך, יחד עם הרשות למסחר בחוזים עתידיים, פרשנות שמחלקת את נכסי הקריפטו לחמישה סוגים, ולפיה רובם אינם ניירות ערך בעצמם." },
+      "problem": "הפרשנות היא של ה-SEC, וה-CFTC הצטרפה אליה כדי להודיע שתפעל בהתאם לה. שתי הרשויות לא פרסמו אותה במשותף. המשפט על כך שרוב הנכסים אינם ניירות ערך הוא של היושב ראש אטקינס, שמתאר את הפרשנות, ולכן כדאי לייחס אותו אליו. התאריך, 17 במרץ 2026, וחמשת הסוגים אומתו.",
+      "evidence": { "url": "https://www.sec.gov/newsroom/press-releases/2026-30-sec-clarifies-application-federal-securities-laws-crypto-assets", "excerpt": "most crypto assets are not themselves securities" },
+      "proposal": {
+        "old": "במרץ אלפיים עשרים ושש פרסמה רשות ניירות הערך, יחד עם הרשות למסחר בחוזים עתידיים, פרשנות שמחלקת את נכסי הקריפטו לחמישה סוגים, ולפיה רובם אינם ניירות ערך בעצמם.",
+        "new": "במרץ אלפיים עשרים ושש פרסמה רשות ניירות הערך פרשנות שמחלקת את נכסי הקריפטו לחמישה סוגים, והרשות למסחר בחוזים עתידיים הצטרפה אליה. לדברי היושב ראש, הפרשנות מכירה בכך שרוב הנכסים האלה אינם ניירות ערך בעצמם."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-10",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "בעסקה הראשונה שילם הקונה כמעט פי שניים" },
+      "problem": "למחיר של העסקה הראשונה אין תאריך. לפי הספר המסחר נפתח ב-4 במאי 2015. הערה נלווית לפרק המקורות: אם יוכנסו הפסקאות מ-proposed_he, או השנה שב-facts-06, המשפט 'לגוף הטקסט לא נוסף מידע מחוץ לספר' כבר לא יהיה נכון. במקרה כזה יש לעדכן אותו ולהוסיף את המקורות החיצוניים לרשימה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 10647-10649: On May 4, 2015, the very first accredited investors who had bought into the BIT were given the option to sell their shares" },
+      "proposal": {
+        "old": "בעסקה הראשונה שילם הקונה כמעט פי שניים",
+        "new": "בעסקה הראשונה, במאי אלפיים וחמש עשרה, שילם הקונה כמעט פי שניים"
+      },
+      "confidence": 0.9
+    }
+  ]
+}

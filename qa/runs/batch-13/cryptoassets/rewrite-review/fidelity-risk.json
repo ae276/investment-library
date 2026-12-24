@@ -1,0 +1,159 @@
+{
+  "book": "cryptoassets",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: ביטקוין והנכסים שבאו אחריו הם סוג נכסים חדש, עם סיכוי גדול וסיכון גדול, וצריך לבחון אותם בכלים של ניתוח השקעות ולא מתוך התלהבות. הסיכום מציג אותה נכון. שבעת הציטוטים נמצאו בעותק וכולם קצרים מ-25 מילים. אין המלצה לקנות, תשואות העבר מוצגות כחישוב של המחברים עם תאריך סיום ועם המקרה הגרוע, וההשקעות של המחברים בביטקוין מגולות בפסקה 2. הממצא העיקרי: הסיכום מרכך את האופטימיות של המחברים (\"מי שלומד\" במקום \"מי שנכנס לשוק\"), וכך המאזין לא שומע שמי שמחזיקים עניין בתחום גם מעודדים להיכנס אליו. השאר הם ייחוסים חסרים, סייגים שנשמטו וגילוי נוסף על קשר בין ארק לנאמנות של גרייסקייל. ה-blurb המוצע ב-q2 נבדק ותואם לספר.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 50, "quote": "ושמי שלומד עכשיו נהנה מיתרון. זו הייתה הערכה של קיץ אלפיים ושבע עשרה." },
+      "problem": "שינוי משמעות. בספר היתרון הוא של מי שנכנס לשוק עכשיו, ולא של מי שלומד, והמחברים קוראים לזה הזדמנות לעלות לפני כולם. במקום אחר הם כותבים שלדעתם צפויה עוד עליית מחירים גדולה. הסיכום לא מוסר את העמדה הזאת בשום מקום, ולכן המאזין לא יודע שהמחברים, שמגלים עניין אישי בתחום, גם מעודדים להיכנס אליו. ההצעה מייחסת את העמדה למחברים, מתארכת אותה ומזכירה את העניין שלהם, כדי שלא תישמע כהמלצה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 12448-12449: there's still an informational and trading edge for the astute innovative investor who enters these markets now; שורות 4280-4281: we believe there is much more price appreciation potential" },
+      "proposal": { "old": "ושמי שלומד עכשיו נהנה מיתרון. זו הייתה הערכה של קיץ אלפיים ושבע עשרה.", "new": "ושלמשקיע שמבין את התחום ונכנס אליו אז יש יתרון. הם גם העריכו שהמחירים עוד יכולים לעלות הרבה. זו הייתה הערכה של קיץ אלפיים ושבע עשרה, של מי שהשקיעו בתחום בעצמם, ולא הבטחה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "לכן הם מציעים רשימת בדיקה:" },
+      "problem": "ייחוס חסר. את רשימת הבדיקה המחברים מביאים בפרפרזה ממסמך של קוינבייס, מרכז המחקר Coin Center, חברת ConsenSys וקרן יוניון סקוור. בסיכום היא נשמעת כשלהם. רק התקרה לסכום הגיוס היא המלצה שלהם, מקטע קודם בפרק.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 11621-11623: A joint effort by Coinbase, Coin Center, ConsenSys, and Union Square Ventures; שורות 11641-11643: They are paraphrased below" },
+      "proposal": { "old": "לכן הם מציעים רשימת בדיקה:", "new": "לכן הם מביאים רשימת בדיקה, ברובה ממסמך שניסחו כמה חברות מהתחום:" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "ברוב ההנפקות עוד אין רשת" },
+      "problem": "הקצנה. המחברים כותבים שלעתים קרובות אין עדיין רשת, ולא שזה המצב ברוב ההנפקות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 11530-11532: there often is no existing network up and running, thus no blockchain, hash rate, user base" },
+      "proposal": { "old": "ברוב ההנפקות עוד אין רשת", "new": "לעתים קרובות עוד אין רשת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "המחברים מביאים גם מבקרים שרואים במודל כולו הונאה." },
+      "problem": "העמדה של המחברים מול הביקורת נשמטה. הם מודים שחלק מההנפקות מטעות, אבל לדעתם יש מי שפוסלים את כולן רק מפני שהם מתנגדים למודל המימון. בלי זה אי אפשר לדעת אם הם מסכימים עם המבקרים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 11594-11596: Others will scream that an ICO is a scam simply because they disagree with the funding model" },
+      "proposal": { "old": "המחברים מביאים גם מבקרים שרואים במודל כולו הונאה.", "new": "המחברים מביאים גם מבקרים שרואים במודל כולו הונאה. הם עצמם סבורים שרק חלק מההנפקות מטעות." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "התושבים קיבלו מטבע שלא היה להם מה לעשות בו, מיהרו להיפטר ממנו, והערך קרס." },
+      "problem": "הסיבתיות חלקית. רוב הנפילה, ממיליארד דולר לקצת יותר ממאה מיליון, קרתה עוד לפני שהחלוקה התחילה, כשהספקולנטים נרגעו. המכירות של התושבים הורידו את השווי ממאה מיליון לפחות מעשרים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2574-2577: By the time the airdrop began ... hovering just over a $100 million network value. By the end of the month, it would be below $20 million" },
+      "proposal": { "old": "התושבים קיבלו מטבע שלא היה להם מה לעשות בו, מיהרו להיפטר ממנו, והערך קרס.", "new": "רוב השווי הזה נמחק עוד לפני שהחלוקה התחילה. התושבים קיבלו מטבע שלא היה להם מה לעשות בו, מיהרו למכור אותו, והערך קרס עוד יותר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "והמחברים סבורים שנכון היה להשיק מחדש." },
+      "problem": "חסר האיזון של המחברים. הם מקבלים את כוונותיו של המייסד כסבירות וכותבים שהצוות עבד כדי להתגבר על ההתחלה. הסיכום אומר בקולו שהנכס סוחב כתם, ומזכיר אדם חי, ולכן כדאי להביא גם את הצד הזה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 2744: Duffield reasonably pleaded best intentions; שורות 7294-7295: Dash has worked to overcome its rocky beginning" },
+      "proposal": { "old": "והמחברים סבורים שנכון היה להשיק מחדש.", "new": "והמחברים סבורים שנכון היה להשיק מחדש, אף שלדבריהם הצוות עבד מאז כדי להתגבר על ההתחלה הזאת." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "המחברים מציינים לטובה את החלוקה המתונה לצוות עצמו, ואת הבדיקות הקפדניות לפני ההשקה." },
+      "problem": "הביקורת שהספר עצמו מביא נשמטה, ונשאר רק השבח. לפי הספר, ההקצאה לצוות ולקרן עוררה בעיות לאורך זמן, ויש שראו בה כפל תשלום.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3041-3043: has proved problematic for Ethereum over time, as some feel it represented double dipping" },
+      "proposal": { "old": "המחברים מציינים לטובה את החלוקה המתונה לצוות עצמו, ואת הבדיקות הקפדניות לפני ההשקה.", "new": "היו שביקרו את היחידות שהוקצו לצוות ולקרן שלו, אבל המחברים רואים בהקצאה הזאת סכום סביר. הם מציינים לטובה גם את הבדיקות הקפדניות לפני ההשקה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "היא קנייה בחלקים קבועים לאורך זמן." },
+      "problem": "הסייג של המחברים נשמט: השיטה מועילה רק אם לנכס יש פוטנציאל לעלות בטווח הארוך. בלי הסייג זה נשמע ככלל שמגן תמיד מפני כניסה בשיא.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4329-4331: ultimately averaging a good price if the underlying investment has long-term potential for capital appreciation" },
+      "proposal": { "old": "היא קנייה בחלקים קבועים לאורך זמן.", "new": "היא קנייה בחלקים קבועים לאורך זמן, והיא מועילה לדבריהם רק אם לנכס יש סיכוי לעלות בטווח הארוך." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "צריך לזכור מה הבדיקה הזאת כן: חישוב" },
+      "problem": "הסתייגות מועילה, אבל היא של הסיכום, ובמקום הזה אי אפשר לדעת אם היא של המחברים. גם הניסוח \"מה הבדיקה הזאת כן\" אינו ברור.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4851-4854: at the start of 2013, peak of 2013, and start of 2015 ... until our designated end date of January 3, 2017" },
+      "proposal": { "old": "צריך לזכור מה הבדיקה הזאת כן: חישוב", "new": "הערה של הסיכום, ולא של הספר: הבדיקה הזאת היא חישוב" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "ההמתנה נראית אינסופית, ומשקיעים רבים נשברים דווקא סמוך לתפנית." },
+      "problem": "חסר ייחוס, והסייג \"לעתים קרובות\" נעלם. בקול הסיכום המשפט נשמע כעצה להחזיק בזמן נפילה, מתוך ציפייה שהמחיר יתהפך.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6787-6790: Sadly, these last cries of capitulation are often when a bear market is getting ready to turn around" },
+      "proposal": { "old": "ההמתנה נראית אינסופית, ומשקיעים רבים נשברים דווקא סמוך לתפנית.", "new": "לדבריהם ההמתנה נראית אינסופית, ולעתים קרובות משקיעים חסרי ניסיון נשברים דווקא סמוך לתפנית. מראש, כמובן, איש אינו יודע מתי היא תבוא." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "על תשואה מובטחת הם כותבים שהיא צריכה להרתיע תמיד." },
+      "problem": "החריג נשמט. המחברים מוציאים מהכלל קצבאות ומוצרים שביטוח עומד מאחוריהם.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 7124-7126: although annuities or other insurance-backed investments may qualify" },
+      "proposal": { "old": "על תשואה מובטחת הם כותבים שהיא צריכה להרתיע תמיד.", "new": "על תשואה מובטחת הם כותבים שהיא צריכה להרתיע תמיד, אולי חוץ ממוצרים שחברת ביטוח עומדת מאחוריהם." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 44, "quote": "הפתרון שכולם חיכו לו היה קרן סל על ביטקוין." },
+      "problem": "הפלגה בקול הסיכום. הספר מדבר על הציפייה של קהילת הקריפטו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 10780-10781: The prospect of a bitcoin ETF being approved gripped the cryptoasset community" },
+      "proposal": { "old": "הפתרון שכולם חיכו לו היה קרן סל על ביטקוין.", "new": "הפתרון שקהילת הקריפטו חיכתה לו היה קרן סל על ביטקוין." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "שהחזיקה ביטקוין ומניותיה נסחרו מעבר לדלפק." },
+      "problem": "גילוי שחסר. הנאמנות הזאת היא המוצר שדרכו השקיעה ארק, החברה שבה עבד ברניסקה, בביטקוין. פסקה 2 מגלה שארק השקיעה, אבל לא שמדובר במוצר שהסיכום מתאר כאן. זה לא ממצא סיכון, כי הטקסט אינו ממליץ על הנאמנות ומפרט את חסרונותיה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 10866-10868: Using Grayscale's BIT, ARK Invest became the first public fund manager to invest in bitcoin" },
+      "proposal": { "old": "שהחזיקה ביטקוין ומניותיה נסחרו מעבר לדלפק.", "new": "שהחזיקה ביטקוין ומניותיה נסחרו מעבר לדלפק. דרכה השקיעה בביטקוין גם ארק, החברה שבה עבד ברניסקה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "והוא התייקר באלפיים ושש עשרה ביותר מאלפיים ושבע מאות אחוזים" },
+      "problem": "הצמדה מטעה. ההתייקרות באה מיד אחרי ההערכה שמונרו הוא הרלוונטי ביותר, כאילו היא הנימוק. המחברים מנמקים את ההערכה בוותק, בהצפנה ובמודל ההנפקה. את ההתייקרות הם מביאים בנפרד, כסימן לעניין בפרטיות, ומוסיפים שחלק מהעניין בא ממקורות מפוקפקים. ההצעה מפרידה בין השתיים כדי שתשואת עבר לא תישמע כסיבה לבחור בנכס.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2624-2625: with a sustained record of operations, solid cryptography, and a sound issuance model; שורות 2720-2721: Some of that interest, no doubt, comes from less than savory sources" },
+      "proposal": { "old": ", והוא התייקר באלפיים ושש עשרה ביותר מאלפיים ושבע מאות אחוזים", "new": ", בגלל הוותק, ההצפנה ודרך ההנפקה. באלפיים ושש עשרה הוא התייקר ביותר מאלפיים ושבע מאות אחוזים, ולדבריהם חלק מהעניין בו בא ממקורות מפוקפקים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "הסיכום מתאר את עמדותיהם של ברניסקה וטטר כפי שנכתבו אז" },
+      "problem": "לידיעת העורך, אם proposed_he שב-later-editions.json ייכנס לטקסט: (א) זה מידע מחוץ לספר, וצריך לומר זאת בקול. (ב) המשפט \"לגוף הטקסט לא נוסף מידע מחוץ לספר\" בפרק המקורות יהיה שגוי, וההצעה כאן מתקנת אותו רק במקרה הזה. (ג) הספר כתב שאתריום אולי תעבור להוכחת החזקה בתחילת אלפיים ושמונה עשרה, והנוסח \"הספר ציפה\" חזק מדי. (ד) המשפט שהאישור אינו המלצה על ביטקוין חייב להישאר. אם התוספת לא נכנסת, אין צורך בשינוי.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 10061-10062: Ethereum will potentially switch to proof-of-stake early in 2018" },
+      "proposal": { "old": "לגוף הטקסט לא נוסף מידע מחוץ לספר.", "new": "המידע היחיד בגוף הטקסט שאינו מהספר הוא העדכון על מה שקרה אחרי צאתו, והוא מסומן ככזה." },
+      "confidence": 0.8
+    }
+  ]
+}
