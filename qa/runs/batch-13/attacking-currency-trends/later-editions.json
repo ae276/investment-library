@@ -1,0 +1,42 @@
+{
+  "slug": "attacking-currency-trends",
+  "copy_edition": "John Wiley & Sons, 2011",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "המחבר עזב את FXDD אחרי 13 שנה. הוא כיום מנהל הדרכת הלקוחות והניתוח הטכני ב-investingLive (לשעבר ForexLive), ופרסם שם גם בדצמבר 2026.",
+      "source_url": "https://investinglive.com/author/greg-michalowski/page/5",
+      "evidence": "דף המחבר: Director of Client Education & Technical Analysis; מאמרים מ-17 ו-18.12.2026."
+    },
+    {
+      "fact_he": "ב-18.9.2013 קבעה ה-CFTC ש-FXDD, מעסיקתו של המחבר בזמן הכתיבה, לא פיקחה כראוי על פלטפורמת המסחר: פקודות נדחו כשהמחיר זז ביותר משתי נקודות לטובת הלקוח, ובוצעו כשזז באותה מידה לטובת החברה. מדצמבר 2009 ועד יוני 2011.",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/6697-13",
+      "evidence": "הודעת CFTC 6697-13. כ-24,900 חשבונות נפגעו."
+    },
+    {
+      "fact_he": "FXDD חויבה להשיב ללקוחות 1,828,261 דולר ולשלם קנס של 914,131 דולר, וקנס זהה נוסף ל-NFA.",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/6697-13",
+      "evidence": "הסכומים בהודעת CFTC 6697-13."
+    },
+    {
+      "fact_he": "ב-24.9.2014 הוטלו על FXDD קנס של 600,000 דולר ואיסור רישום לשלוש שנים, בשל הון חסר, פיקוח לקוי והפרת הצו הקודם.",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/7009-14",
+      "evidence": "הודעת CFTC 7009-14."
+    },
+    {
+      "fact_he": "המחזור היומי הממוצע במט\"ח: 9.6 טריליון דולר באפריל 2025, לעומת 7.5 טריליון ב-2022.",
+      "source_url": "https://www.bis.org/statistics/rpfx25_fx.htm",
+      "evidence": "סקר BIS התלת-שנתי 2025: $9.6 trillion, עלייה של 28% מ-$7.5 trillion."
+    },
+    {
+      "fact_he": "כללי ה-CFTC מ-2010 קובעים לסוחר מט\"ח פרטי ביטחונות של 2% לפחות במטבעות העיקריים ו-5% בשאר, כלומר מינוף של עד 50 ועד 20 בהתאמה (ההמרה למינוף היא חישוב שלי).",
+      "source_url": "https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrule_qa",
+      "evidence": "מסמך השאלות והתשובות של CFTC: פיקדון מזערי של 2 אחוז במטבעות עיקריים ו-5 אחוז ביתר. תחילה ב-18.10.2010: https://www.cftc.gov/PressRoom/PressReleases/5883-10"
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "כמה דברים קרו מאז שהספר יצא. המחבר כתב אותו כשעבד בחברת המט\"ח FXDD, והספר מפנה לאתר ולכלים שלה. בשנת אלפיים ושלוש עשרה קבעה הרשות האמריקאית למסחר בחוזים עתידיים, ה-CFTC, שהחברה לא פיקחה כראוי על פלטפורמת המסחר שלה. כשהמחיר זז לטובת הלקוח, פקודות נדחו, וכשהוא זז לטובת החברה, הן בוצעו. החברה חויבה להחזיר ללקוחות יותר ממיליון ושמונה מאות אלף דולר. ההודעה לא מזכירה את המחבר, והוא כבר לא עובד שם. הלקח לקורא הוא שגם שיטה טובה תלויה בברוקר שמבצע אותה, וכדאי לבדוק אותו לפני שפותחים חשבון.\n\nגם השוק גדל. לפי הבנק להסדרי סליקה בינלאומיים, המחזור היומי הגיע באפריל אלפיים עשרים וחמש לתשעה טריליון ושש מאות מיליארד דולר, לעומת שלושה עד ארבעה טריליון שהספר מזכיר.",
+  "placement": "פסקאות אחרונות לפני סעיף המקורות. את הפסקה השנייה אפשר להשמיט אם גודל השוק אינו מוזכר בסיכום.",
+  "sources_md": "- [CFTC Orders FXDirectDealer to Pay $2.74 Million, Release 6697-13](https://www.cftc.gov/PressRoom/PressReleases/6697-13)\n- [CFTC Release 7009-14 on FXDirectDealer](https://www.cftc.gov/PressRoom/PressReleases/7009-14)\n- [Greg Michalowski, investingLive](https://investinglive.com/author/greg-michalowski/page/5)\n- [BIS Triennial Survey: OTC foreign exchange turnover in April 2025](https://www.bis.org/statistics/rpfx25_fx.htm)",
+  "notes": "לא נמצאה מהדורה מאוחרת בחיפוש; לא נפתח דף הוצאה שמאשר זאת. לאסף: הממצא הרגולטורי הוא נגד החברה ולא נגד המחבר, ויש לשמור על ההבחנה הזאת. המשפט על הלקח הוא מסקנת עריכה שלי. הדחייה והביצוע חלו מעבר לסף של שתי נקודות, ולא על כל תזוזה; אפשר להוסיף \"ביותר משתי נקודות\"."
+}
