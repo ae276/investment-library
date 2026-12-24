@@ -1,0 +1,21 @@
+{
+  "book": "trading-with-ichimoku-clouds",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "גוף הסיכום ופרק המקורות זהים למצב שב-HEAD; השתנה רק ה-front matter, וכל שינוי בו תואם לתשובה ב-decisions.json. ה-blurb נבדק מול העותק: חמישה רכיבים (שורה 954), ופרק הפסיכולוגיה מאת Doug Laughlin (שורות 6026-6034). עמ' 46 נוקב בתקופת בדיקה עד נובמבר 2009, אבל לפי rewrite-map.json ו-fidelity-risk.json העסקאות עצמן הן מ-2007 ו-2008, ולכן השנים ב-blurb נכונות ותואמות לגוף. ה-blurb תואם לגוף, בלי ציווי ובלי המלצת השקעה. המועמדים למילון נוספו כטיוטה. ה-lint נקי (0). structure עולה ל-5 עם ה-blurb, ו-audio ל-5 כי שאלת התעתיק נענתה. הגיית Laughlin עצמה לא אומתה, וכדאי להאזין לה בדגימה לפני ההקלטה."
+}

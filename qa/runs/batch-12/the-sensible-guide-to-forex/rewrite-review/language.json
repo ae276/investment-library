@@ -1,0 +1,223 @@
+{
+  "book": "the-sensible-guide-to-forex",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, במשלב אחיד ובתעתיק עקבי. יש שלושה משפטים שהמשמעות בהם נפגעת (חסרה המילה 'יותר', 'הסכום הזה' מפנה לסכום הלא נכון, 'מה עושה אזור חזק'), ועוד כמה תיקונים נקודתיים של ניסוח ומילות יחס.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 47, "quote": "חשובים בעיניו מתחזית מבריקה" },
+      "problem": "חסרה המילה 'יותר'. בלעדיה המשפט שגוי, ובהאזנה נשמע כאילו הדברים נובעים מתחזית מבריקה.",
+      "proposal": { "old": "חשובים בעיניו מתחזית מבריקה", "new": "חשובים בעיניו יותר מתחזית מבריקה" },
+      "confidence": 0.99
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 10, "quote": "תזוזה של אחוז אחד מכפילה את הסכום הזה, או מוחקת אותו." },
+      "problem": "'הסכום הזה' מפנה לסכום האחרון שנזכר, עשרת אלפים, ולא להפקדה. המאזין עלול להבין שאחוז אחד מכפיל את הפוזיציה כולה.",
+      "proposal": { "old": "מכפילה את הסכום הזה, או מוחקת אותו", "new": "מכפילה את ההפקדה, או מוחקת אותה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 14, "quote": "מה עושה אזור חזק? מספר עגול, גיל מבוגר" },
+      "problem": "'מה עושה אזור חזק' נשמע כשאלה מה האזור עושה, ולא מה מחזק אותו. 'גיל מבוגר' נאמר על אדם ולא על רמת מחיר.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2138: \"strength of an s/r area depends on various factors, such as age (older is better)\"" },
+      "proposal": { "old": "מה עושה אזור חזק? מספר עגול, גיל מבוגר,", "new": "מה הופך אזור לחזק? מספר עגול, ותק רב," },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "מי שפספס בה מכירה או קנייה" },
+      "problem": "'פספס' הוא סלנג, ו'פספס בה מכירה' מגושם.",
+      "proposal": { "old": "מי שפספס בה מכירה או קנייה", "new": "מי שהחמיץ בה מכירה או קנייה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "אבל כשוכטל מדבר על פוטנציאל הרווח" },
+      "problem": "הצירוף 'כשוכטל' נשמע כשם אחר ('שוכטל') וקשה לזיהוי בקריאה ובהאזנה.",
+      "proposal": { "old": "אבל כשוכטל מדבר על פוטנציאל הרווח", "new": "אבל כאשר וכטל מדבר על פוטנציאל הרווח" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "הגורם שוכטל מציב בראש" },
+      "problem": "אותה בעיה: 'שוכטל' נשמע כשם.",
+      "proposal": { "old": "הגורם שוכטל מציב בראש הוא", "new": "בראש הגורמים וכטל מציב את" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "את המינוף לפי חמישים בזוגות העיקריים" },
+      "problem": "'הגבילו את המינוף לפי חמישים' אינו תקין. חסר שזו תקרה.",
+      "proposal": { "old": "את המינוף לפי חמישים בזוגות העיקריים", "new": "את המינוף בזוגות העיקריים לפי חמישים לכל היותר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "מה שקובע, לפי וכטל, אינו מה שצודק." },
+      "problem": "'צודק' נאמר על אדם או על טענה. כאן הכוונה למה שנכון.",
+      "proposal": { "old": "אינו מה שצודק.", "new": "אינו מה שנכון." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "הפקודות שהלקוחות שלהם הזמינו" },
+      "problem": "פקודות אין 'מזמינים'. הצירוף הנכון הוא לתת או להזין פקודה.",
+      "proposal": { "old": "הפקודות שהלקוחות שלהם הזמינו", "new": "הפקודות שהלקוחות שלהם נתנו" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "ובסוף היום בפחות מעשרה." },
+      "problem": "השמטת 'אחוזים' יוצרת את המילה 'מעשרה', שאפשר לקרוא ולשמוע כ'מעשר'.",
+      "proposal": { "old": "ובסוף היום בפחות מעשרה.", "new": "ובסוף היום בפחות מעשרה אחוזים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "בספטמבר הוא חזר יותר מבעבר על הסיכונים לצמיחה" },
+      "problem": "'חזר יותר מבעבר על' נשמע תחילה כ'שב', והמשפט מתבהר רק בקריאה שנייה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 5429: \"He used the words 'downside risks' 2 times more than August\"" },
+      "proposal": { "old": "בספטמבר הוא חזר יותר מבעבר על הסיכונים לצמיחה", "new": "בספטמבר הוא הזכיר יותר מבעבר את הסיכונים לצמיחה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "כעבור ימים אחדים היה השער מפעיל אפילו את העצירה" },
+      "problem": "'היה השער מפעיל' נשמע כעבר הרגיל, ולא ברור מיד שמדובר במה שהיה קורה לו נפתחה העסקה.",
+      "proposal": { "old": "כעבור ימים אחדים היה השער מפעיל אפילו את העצירה הרחוקה ביותר שהכללים שלו התירו,", "new": "לו נכנס, כעבור ימים אחדים הייתה מופעלת אפילו העצירה הרחוקה ביותר שהכללים שלו התירו," },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "את החיסרון הוא אומר בגלוי" },
+      "problem": "'לומר חיסרון' אינו צירוף תקין.",
+      "proposal": { "old": "את החיסרון הוא אומר בגלוי", "new": "את החיסרון הוא מציין בגלוי" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "מראה את אותו צירוף, באותו שוק, נכשל פעמיים" },
+      "problem": "'מראה את אותו צירוף נכשל' הוא מבנה לא תקין בעברית.",
+      "proposal": { "old": "ואז וכטל מראה את אותו צירוף, באותו שוק, נכשל פעמיים בתוך חודש", "new": "ואז וכטל מראה איך אותו צירוף, באותו שוק, נכשל פעמיים בתוך חודש" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "ומחשיב כסימן ליושר מוכר שמודה גם בירידות גדולות" },
+      "problem": "בקריאה ראשונה נשמע כ'יושר מוכר', כלומר יושר ידוע.",
+      "proposal": { "old": "ומחשיב כסימן ליושר מוכר שמודה גם בירידות גדולות", "new": "ורואה סימן ליושר במוכר שמודה גם בירידות גדולות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "כשההבטחה נשמעת טובה מדי, הוא מציע להניח שהיא באמת כזאת" },
+      "problem": "הביטוי קוצר מ'טובה מכדי להיות אמיתית', ולכן 'באמת כזאת' נשמע כאישור שההבטחה טובה מאוד.",
+      "evidence": { "url": "book-copy", "excerpt": "line 7939: \"if it sounds too good to be true, chances are that it is\"" },
+      "proposal": { "old": "כשההבטחה נשמעת טובה מדי,", "new": "כשההבטחה נשמעת טובה מכדי להיות אמיתית," },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "חיבור של חשבון לסוחר אחר, כך שהעסקאות שלו מועתקות אוטומטית" },
+      "problem": "לא ברור אם 'העסקאות שלו' הן של החשבון או של הסוחר האחר.",
+      "proposal": { "old": "כך שהעסקאות שלו מועתקות אוטומטית", "new": "כך שעסקאותיו של אותו סוחר מועתקות אליו אוטומטית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "אבל המספרים שהביא מספרים גם סיפור אחר" },
+      "problem": "'המספרים ... מספרים' הוא צמד הומוגרפים שמקשה על הקריאה ועלול להישמע כטעות בהקראה.",
+      "proposal": { "old": "אבל המספרים שהביא מספרים גם סיפור אחר", "new": "אבל הנתונים שהביא מספרים גם סיפור אחר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "השני המיר לדולר קנדי וקנה" },
+      "problem": "לפועל 'המיר' חסר מושא.",
+      "proposal": { "old": "השני המיר לדולר קנדי וקנה", "new": "השני המיר את כספו לדולר קנדי וקנה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "היֶן התחזק מאוד מאלף תשע מאות ותשעים" },
+      "problem": "'התחזק מאוד מאלף תשע מאות ותשעים' נשמע כהשוואה ולא כנקודת התחלה. צריך 'מאז'.",
+      "proposal": { "old": "התחזק מאוד מאלף תשע מאות ותשעים", "new": "התחזק מאוד מאז אלף תשע מאות ותשעים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "ריבית של ארבעת אלפים שש מאות וחמישים." },
+      "problem": "חסרה יחידת המטבע.",
+      "proposal": { "old": "ריבית של ארבעת אלפים שש מאות וחמישים.", "new": "ריבית של ארבעת אלפים שש מאות וחמישים דולר." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 6, "quote": "ובקזינו היו מקבלים אולי גם משקה חינם" },
+      "problem": "הקשר למשפט הקודם לא מיידי. הכוונה: בקזינו, לפחות, היו מקבלים משהו תמורת הכסף.",
+      "proposal": { "old": "ובקזינו היו מקבלים אולי גם משקה חינם", "new": "ובקזינו, לפחות, היו מקבלים אולי משקה חינם" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 22, "quote": "גולפאי נפצע פחות משחקן הוקי" },
+      "problem": "'שחקן גולף' טבעי יותר להקראה מ'גולפאי', ומקביל ל'שחקן הוקי'.",
+      "proposal": { "old": "גולפאי נפצע פחות משחקן הוקי", "new": "שחקן גולף נפצע פחות משחקן הוקי" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Cliff Wachtel", "he": "קליף וכטל", "variants": [] },
+    { "en": "Jean-Claude Trichet", "he": "ז'אן קלוד טרישה", "variants": [] },
+    { "en": "Kathy Lien", "he": "קתי ליין", "variants": [] }
+  ]
+}

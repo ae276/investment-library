@@ -1,0 +1,88 @@
+{
+  "book": "the-sensible-guide-to-forex",
+  "reviewer": "coverage",
+  "scores": { "coverage": 4, "structure": 4 },
+  "summary": "מבנה הספר נלקח מתוכן העניינים שבעותק (שורות 4-170): 13 פרקים ונספחים A-G. הרעיונות המרכזיים: (1) סיכון מטבע ופיזור לכל משקיע, פסקאות 1, 3, 4; (2) יתרונות שוק המט\"ח ומגמות ארוכות, 4-5; (3) שיעור הכישלון ו\"מתחיל מצוין\", 6; (4) מונחי יסוד ומינוף, 7-11; (5) ארבע המיומנויות ופסיכולוגיה, 12, 20-21; (6) ניהול סיכון וכסף, 19, 24-27; (7) מסגרות זמן ארוכות, 22-23; (8) ניתוח טכני ויסודי ושילובם, 13-18, 28-39; (9) חלופות למסחר ידני, 40-42; (10) הכנסה והשקעה לטווח ארוך לפי מטבע, 43-45. כולם מכוסים ובפרופורציה טובה. חסרות רק השלמות קטנות. 47 פסקאות. ספירת מילים מכנית לא נמסרה בהנחיה; ההערכה שב-rewrite-map.json היא כ-5,400 מילים, בתוך הטווח. הפתיחה והסיום קיימים.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "ככל שהזמן מתארך, היתרון שלהם מצטמצם." },
+      "problem": "אחד הנימוקים המרכזיים של המחבר לטווח ארוך חסר: בגרפים ארוכים המדדים, התמיכה וההתנגדות משמעותיים יותר, ולנתונים הכלכליים יש זמן להשפיע. זה חלק מהצעד שהוא מציג כחשוב ביותר להקטנת הסיכון.",
+      "evidence": { "url": "book-copy", "location": "שורות 4118-4134, פרק 5", "excerpt": "TA indicators found on most popular charting platforms used by retail traders all work better on longer time frame charts" },
+      "proposal": { "old": "ככל שהזמן מתארך, היתרון שלהם מצטמצם.", "new": "ככל שהזמן מתארך, היתרון שלהם מצטמצם. גם הכלים של הסוחר הקטן משתפרים. לפי וכטל, בגרפים ארוכים הרמות והסימנים משמעותיים יותר, ולנתונים הכלכליים יש זמן להשפיע על השער." },
+      "confidence": 0.8
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "ומשהו שנוגע לתזמון." },
+      "problem": "\"תזמון\" הוא אחד מארבעת סוגי הכלים, אבל המאזין לא יודע מה זה. חלק התזמון והמחזורים של פרק 9 (פיבונאצ'י, גלי אליוט, גאן) לא מוזכר.",
+      "evidence": { "url": "book-copy", "location": "שורות 7054-7086 ו-7141-7142, פרק 9", "excerpt": "Fibonacci, Elliott Wave, Gann, DiNapoli, and similar studies are timing or cycle indicators." },
+      "proposal": { "old": "ומשהו שנוגע לתזמון.", "new": "ומשהו שנוגע לתזמון, כמו יחסי פיבונאצ'י או ניתוח הגלים של אליוט, שמנסים לקרוא את הקצב של תנועות המחיר." },
+      "confidence": 0.75
+    },
+    {
+      "id": "coverage-03",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "והאחרון הוא בדרך כלל הקל ביותר לשינוי." },
+      "problem": "כלל ניהול הסיכון בדבר ריבוי פוזיציות פתוחות חסר. בלעדיו מאזין עלול להבין שהמגבלה על עסקה בודדת מספיקה.",
+      "evidence": { "url": "book-copy", "location": "שורות 4462-4466, פרק 5", "excerpt": "overtrading with too many full-sized (versus partial) open positions" },
+      "proposal": { "old": "והאחרון הוא בדרך כלל הקל ביותר לשינוי.", "new": "והאחרון הוא בדרך כלל הקל ביותר לשינוי. וכטל מזהיר גם מיותר מדי עסקאות פתוחות בבת אחת, כי אז החלק המסוכן מהחשבון גדל, גם כשכל עסקה לבדה קטנה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "גם מדד הדולר עלול להטעות, משום שהאירו הוא חלק גדול ממנו." },
+      "problem": "\"מדד הדולר\" מופיע בלי הסבר, ולכן גם הנימוק לגבי האירו לא ברור למאזין.",
+      "evidence": { "url": "book-copy", "location": "שורות 7622-7625, פרק 9", "excerpt": "the EUR is such a large component of the basket of currencies that comprise this index." },
+      "proposal": { "old": "גם מדד הדולר עלול להטעות, משום שהאירו הוא חלק גדול ממנו.", "new": "גם מדד הדולר, שמשווה את הדולר לסל של כמה מטבעות, עלול להטעות, משום שהאירו הוא חלק גדול מהסל." },
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "הדוגמה הראשונה היא מספטמבר אלפיים ואחת עשרה." },
+      "problem": "\"הדוגמה הראשונה\" באה אחרי שכבר הובאו דוגמאות מסחר בפסקאות 16 ו-26. לא ברור שמדובר בשתי הדוגמאות המלאות של הפרק השביעי.",
+      "evidence": { "url": "book-copy", "location": "שורות 92-95, תוכן העניינים של פרק 7", "excerpt": "TRADE EXAMPLE 1: A SWING TRADE" },
+      "proposal": { "old": "הדוגמה הראשונה היא מספטמבר אלפיים ואחת עשרה.", "new": "הפרק השביעי מלווה שתי דוגמאות משלב לשלב. הראשונה היא מספטמבר אלפיים ואחת עשרה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 39, "quote": "להמשיך להתרחק ממסחר תוך יומי עד שיש הוכחה של חצי שנה." },
+      "problem": "כלל חצי השנה כבר הוסבר במלואו בפסקה 23. המחבר חוזר עליו בפרק 9, ואפשר לקצר לאזכור.",
+      "evidence": { "url": "book-copy", "location": "שורות 7861-7863", "excerpt": "(once again) avoid day trading forex until you've tested" },
+      "proposal": { "old": "להמשיך להתרחק ממסחר תוך יומי עד שיש הוכחה של חצי שנה.", "new": "להמשיך, כאמור, להתרחק ממסחר תוך יומי." },
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הספר הפעם הוא המדריך השפוי לפורקס" },
+      "problem": "הסיכום ארוך מ-4,000 מילים. הצעה לחלוקה לפרקים.",
+      "evidence": { "url": "book-copy", "location": "שורות 4-170, תוכן העניינים", "excerpt": "Contents" },
+      "proposal": {
+        "chapters": [
+          { "title": "הספר, המחבר וסיכון המטבע", "paragraph": 1 },
+          { "title": "מושגי יסוד", "paragraph": 7 },
+          { "title": "ניתוח טכני", "paragraph": 13 },
+          { "title": "הגנה על ההון ופסיכולוגיה", "paragraph": 19 },
+          { "title": "ניתוח יסודי ודוגמאות מסחר", "paragraph": 28 },
+          { "title": "כלים מתקדמים וקשרים בין שווקים", "paragraph": 35 },
+          { "title": "חלופות, הכנסה וסיכום", "paragraph": 40 }
+        ]
+      },
+      "confidence": 0.7
+    }
+  ]
+}

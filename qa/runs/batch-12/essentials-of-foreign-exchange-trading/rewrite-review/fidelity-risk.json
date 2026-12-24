@@ -1,0 +1,191 @@
+{
+  "book": "essentials-of-foreign-exchange-trading",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: אין שיטה שמבטיחה רווח במטבעות, והצלחה עקבית נשענת על שילוב של ניתוח ומסחר טובים, ניהול סיכון ומשמעת. הסיכום מציג אותה נכון. ממצא major אחד: הסיכום אינו מספר שצ'ן עצמו כותב שהשיטות הוכיחו את עצמן, ולכן המחבר נשמע ספקן יותר מהמקור. שאר הממצאים נקודתיים: ייחוסים שאינם בספר, סייגים שנשמטו וכללים בלי ייחוס. אין ממצאי סיכון: אין המלצה למאזין ואין הבטחת תשואה, 7 הציטוטים קצרים ונאמנים למקור, ואין טענה פוגענית על אדם חי. תנאי המינוף מעוגנים בזמן הכתיבה; עדכון רגולטורי מוצע בנפרד ב-later-editions.json ולא נפתח עליו ממצא. ה-blurb המוצע בשאלה q1 תואם את הספר ואת הסיכום.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 2, "quote": "הספר מציג רבות מהן, אבל אינו מביא נתונים" },
+      "problem": "הסיכום אומר רק שאין נתונים, ומשמיט את עמדת המחבר: צ'ן כותב שהשיטות הוכיחו את עצמן לאורך זמן, וחוזר על הביטוי הסתברות גבוהה בכמה מהן. ההשמטה מכוונת (advice_risk_handling ב-rewrite-map.json), אבל היא מציגה מחבר ספקן יותר מהמקור. עדיף לייחס לו את הטענה ולומר מיד שאין לה תימוכין בספר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4163-4165: \"main methods of trading forex that have proven themselves over time\"; גם שורות 4131, 4396, 4969" },
+      "proposal": {
+        "old": "הספר מציג רבות מהן, אבל אינו מביא נתונים על שיעור ההצלחה שלהן.",
+        "new": "הספר מציג רבות מהן. צ'ן כותב שהשיטות האלה הוכיחו את עצמן לאורך זמן, ועל כמה מהן הוא אומר שהסתברות ההצלחה שלהן גבוהה. אבל הוא אינו מביא נתונים שתומכים בכך."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "מטעם חברת אֶף אקס סולושנס" },
+      "problem": "המאזין אינו יודע שהמעסיק של המחבר היה ברוקר מטבעות לסוחרים פרטיים. זה עניין שצריך לגלות, כי הספר דן בברוקרים, בפער ובחשבון הדגמה. התיאור במקור הוא מהודעת החברה כשצ'ן חזר אליה, אחרי צאת הספר. אם מקבלים, צריך גם את fidelity-03.",
+      "evidence": { "url": "https://www.prnewswire.com/news-releases/james-chen-rejoins-fx-solutions-as-chief-technical-strategist-168440136.html", "excerpt": "\"a leading retail foreign exchange (forex) dealer and part of the City Index group of companies\"" },
+      "proposal": {
+        "old": "עבור סוחרים, מטעם חברת אֶף אקס סולושנס.",
+        "new": "עבור סוחרים, מטעם חברת אֶף אקס סולושנס, ברוקר מטבעות לסוחרים פרטיים."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 0, "quote": "לגוף הטקסט לא נוסף מידע מחוץ לספר." },
+      "problem": "תיקון נלווה ל-fidelity-02, בפרק המקורות (אינו מוקרא). אם התוספת על הברוקר מתקבלת, המשפט הזה כבר אינו נכון, וצריך להוסיף את המקור.",
+      "evidence": { "url": "https://www.prnewswire.com/news-releases/james-chen-rejoins-fx-solutions-as-chief-technical-strategist-168440136.html", "excerpt": "\"a leading foreign exchange broker with a focus on advanced trading technologies\"" },
+      "proposal": {
+        "old": "לגוף הטקסט לא נוסף מידע מחוץ לספר.",
+        "new": "לגוף הטקסט נוסף פרט אחד מחוץ לספר: ש-FX Solutions הייתה ברוקר מטבעות לסוחרים פרטיים, לפי [הודעת החברה](https://www.prnewswire.com/news-releases/james-chen-rejoins-fx-solutions-as-chief-technical-strategist-168440136.html)."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "וזו טעות נפוצה לחשוב אחרת" },
+      "problem": "הספר אומר רק שלמינוף אין שום השפעה על שווי הנקודה. הוא אינו אומר שזו טעות נפוצה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1665-1669: \"has absolutely no bearing whatsoever on pip value\"" },
+      "proposal": {
+        "old": "המינוף אינו משנה את השווי הזה, וזו טעות נפוצה לחשוב אחרת.",
+        "new": "המינוף אינו משנה את השווי הזה כלל."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "לפי תיאורו זהו מחיר הכניסה" },
+      "problem": "הדימוי מיוחס לצ'ן אך אינו בספר, ובטקסט על מסחר הוא נשמע כשער הכניסה לעסקה. נשמט גם חצי מהתנאי של צ'ן: לסגור מיד עסקאות מפסידות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2664-2674: \"an unavoidable fact of trading with moving averages\"; \"immediately closing losing trades\"" },
+      "proposal": {
+        "old": "לפי תיאורו זהו מחיר הכניסה, ורק מי שמניח לרווחים הגדולים של ימי המגמה לגדול יוכל לכסות אותו.",
+        "new": "לפי תיאורו הם חלק בלתי נמנע מהשיטה, ורק מי שמניח לרווחים של ימי המגמה לגדול, וסוגר מיד עסקאות מפסידות, יוכל לכסות אותם."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "הידועים הם מדד העוצמה היחסית" },
+      "problem": "דירוג שאינו בספר. את התואר מהפופולריים ביותר נותן צ'ן דווקא ל-MACD, שאינו מוזכר בסיכום. ההצעה מרככת את הדירוג; אם להוסיף את MACD היא שאלה של כיסוי.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3112-3113: \"among the most popular indicators/oscillators ever invented\"" },
+      "proposal": {
+        "old": "הידועים הם מדד העוצמה היחסית והמתנד הסטוכסטי.",
+        "new": "שניים מהם הם מדד העוצמה היחסית והמתנד הסטוכסטי."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "יש כלים שכוחם בא, לפי הספר, מכך שרבים מאמינים בהם" },
+      "problem": "הסיכום מציג את האמונה כמקור היחיד של הכוח. צ'ן מסייג: זה מרכיב משמעותי, ובמידה מסוימת.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 5115-5118: \"A substantial component of what makes these tools work\"; שורות 3239-3240: \"to some extent\"" },
+      "proposal": {
+        "old": "יש כלים שכוחם בא, לפי הספר, מכך שרבים מאמינים בהם.",
+        "new": "יש כלים שחלק גדול מכוחם בא, לפי הספר, מכך שסוחרים רבים משתמשים בהם."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "צ'ן מזכיר את הטענה שהשיטה סובייקטיבית מדי" },
+      "problem": "הובאה הביקורת, והושמטה התשובה של צ'ן באותו משפט: אין להתעלם מהשיטה, כי סוחרים מצליחים רבים פועלים לפיה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3256-3264: \"a trading methodology that should not be ignored by foreign exchange traders\"" },
+      "proposal": {
+        "old": "צ'ן מזכיר את הטענה שהשיטה סובייקטיבית מדי, ומודה שקשה ללמוד אותה.",
+        "new": "צ'ן מזכיר את הטענה שהשיטה סובייקטיבית מדי, אבל סבור שאין להתעלם ממנה, משום שסוחרים מצליחים רבים פועלים לפיה. הוא גם מודה שקשה ללמוד אותה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "מוסיף לכך את עניין המחזור" },
+      "problem": "הסיכום מציג את טרוויזני כמשלים את צ'ן, אבל יש ביניהם הבדל. צ'ן כותב שכיוון הריבית חשוב מגובהה (פסקה 30). טרוויזני פותח בכך שהמטבע של המדינה עם הריבית הגבוהה הוא בדרך כלל בעל הערך הגבוה יותר, ושהמחזור חשוב באותה מידה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3885-3895: \"The country with the higher rate will generally have the more valuable currency\"; \"just as important\"" },
+      "proposal": {
+        "old": "מוסיף לכך את עניין המחזור.",
+        "new": "שם דגש מעט אחר. לדבריו, הריבית קשורה לערך המטבע יותר מכל גורם אחר, והמדינה שבה היא גבוהה יותר מחזיקה בדרך כלל במטבע בעל הערך הגבוה יותר. המחזור, הוא אומר, חשוב לא פחות."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "קונה בהנחה את מה שכבר מתייקר" },
+      "problem": "נימוק של צ'ן בעד קנייה בנסיגה נאמר בקול הסיכום, כעובדה. בספר הוא מסויג (אולי), וצריך לייחס אותו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4637-4640: \"could perhaps be considered the most intelligent way to conduct trades\"" },
+      "proposal": {
+        "old": "מי שקונה בזמן כזה בתוך עלייה, קונה בהנחה את מה שכבר מתייקר.",
+        "new": "הנימוק שלו הוא שמי שקונה בנסיגה בתוך עלייה, משלם מחיר נמוך יחסית על דבר שמתייקר."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "צריך לראות מינימום של שתי נגיעות בכל צד" },
+      "problem": "כלל מסחר בקול הסיכום (צריך, רצוי), בלי ייחוס. בספר הנגיעות הן בקירוב, והאישור הוא דבר שסוחר הטווח עשוי להיעזר בו, לא המלצה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4772-4791: \"at least two approximate touches\"; \"might then simply use a common oscillator\"" },
+      "proposal": {
+        "old": "צריך לראות מינימום של שתי נגיעות בכל צד, ורצוי לחכות לאישור, למשל מתנד שיוצא מאזור הקיצון.",
+        "new": "לפי צ'ן, הטווח נקבע אחרי לפחות שתי נגיעות בקירוב בכל צד, והסוחר יכול להיעזר גם באישור, למשל מתנד שיוצא מאזור הקיצון."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "קודם מסננים זוגות עם פער של שלוש נקודות אחוז בערך" },
+      "problem": "בספר זה סף תחתון: כשלוש נקודות אחוז או יותר. בלי המילים או יותר זה נשמע כפער רצוי. הפועל מסננים גם יכול להישמע כהוצאה של הזוגות האלה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 5676-5678: \"at around 300 basis points (or 3 percentage points) or more\"" },
+      "proposal": {
+        "old": "קודם מסננים זוגות עם פער של שלוש נקודות אחוז בערך,",
+        "new": "קודם בוחרים זוגות עם פער של שלוש נקודות אחוז בערך או יותר,"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "צ'ן מראה שזה חסר טעם" },
+      "problem": "חריף מהמקור ובלי הסייג שלו. צ'ן כותב שאין בזה הרבה היגיון כדרך לבקרת סיכון, אבל מכיר בכך שגידור משמש חלק מהאסטרטגיות המיוחדות. גם הביטוי מנסים להתחכם אינו שלו: הוא מדבר על מתחילים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6446-6457: \"does not make a great deal of sense\"; \"a component of certain specialized trading strategies\"" },
+      "proposal": {
+        "old": "יש מי שמנסים להתחכם ומחזיקים בשתי עסקאות הפוכות. צ'ן מראה שזה חסר טעם.",
+        "new": "יש מתחילים שמנסים לצמצם את הסיכון בשתי עסקאות הפוכות. לדעת צ'ן אין בזה הרבה טעם, חוץ מאשר באסטרטגיות מיוחדות."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 25, "quote": "מדדים חדשים מופיעים כל הזמן ומבטיחים נס" },
+      "problem": "תרגום צמוד של שני משפטים מהספר, עם הוא כותב אבל בלי הסימון בלשונו שמלווה את שאר הציטוטים. עדיף לנסח מחדש.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2982-2984: \"promising to be the next miracle add-on to our price charts\"" },
+      "proposal": {
+        "old": "מדדים חדשים מופיעים כל הזמן ומבטיחים נס, הוא כותב, ונסים כמעט לא היו.",
+        "new": "לדבריו, שוב ושוב מוצג מדד חדש כפתרון פלא, וכמעט אף אחד מהם לא עמד בהבטחה."
+      },
+      "confidence": 0.6
+    }
+  ]
+}

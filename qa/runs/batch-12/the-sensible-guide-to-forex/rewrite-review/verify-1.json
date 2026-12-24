@@ -1,0 +1,9 @@
+{
+  "book": "the-sensible-guide-to-forex",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 5, "structure": 5, "language": 5, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל ההכרעות הוחלו. השינוי היחיד בלי שדה change הוא משפט בפרק המקורות, שמתועד בנימוק של fidelity-03. השינויים העובדתיים של העורך תואמים לעותק, אין ממצאי lint וה-front matter לא השתנה. פסקת האופציות הבינאריות תואמת לעותק: ההמלצה, הגילוי, ויחס התשלום בראש החסרונות (שורות 8736-8886). שום ברוקר אינו נזכר בשמו. הערות שאינן חוסמות: 'לפעמים' מרכך מעט את המקור ('at least some of the time, perhaps regularly', שורות 8738-8739), ומארבעת החסרונות שבעותק הובא רק הראשון. מורידים ציון: facts-07 ו-fidelity-05 שהועברו ל-q2 (דיוק ונאמנות), blurb חסר (q1), וההגייה של שם המחבר שלא אומתה (q3, הקראה)."
+}

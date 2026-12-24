@@ -1,0 +1,21 @@
+{
+  "book": "trade-like-a-pro",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "גוף הסיכום זהה ל-HEAD, וב-front matter השתנו רק השדות שאושרו. ה-blurb זהה לנוסח שאושר, נתמך בעותק ובגוף, בלי ציווי ובלי המלצת השקעה. המונחים נוספו למילון כטיוטה, ו-lint החזיר 0 ממצאים. השנה 2009 תואמת לעמוד הזכויות, וחמש עשרה האסטרטגיות והסיכון הבלתי מוגבל של מוכר האופציות נמצאים בעותק. structure ו-language עלו ל-5. audio נשאר 4 בגלל audio-10 שנדחה ('אמרנת') וההגייה של 'דרקולן' שלא אומתה; יש להאזין לדגימה לפני ההקלטה."
+}

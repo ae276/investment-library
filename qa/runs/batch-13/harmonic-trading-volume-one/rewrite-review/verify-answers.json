@@ -1,0 +1,21 @@
+{
+  "book": "harmonic-trading-volume-one",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הגוף זהה לחלוטין ל-HEAD. ב-front matter נוסף רק blurb, מילה במילה הנוסח שאושר ב-q1. הוא אומת מול העותק: צורות דומות אינן זהות (שורה 279), ארבע התבניות (פרקים 5-8), והחלק האחרון על ביצוע, ניהול ותבניות שנכשלו (פרקים 9-12). אין בו ציווי או המלצה. lint: 0 ממצאים; 7 ציטוטים, עד 24 מילים. פתוח מחוץ לקובץ הספר, באחריות המתזמר: ב-qa/glossary.yml אין עדיין אף ערך עם scope לספר הזה, אף שקובץ ההנחיות אומר שהמילון עודכן, וב-q2 אושר להוסיף לו את המונחים."
+}

@@ -1,0 +1,132 @@
+{
+  "book": "trading-for-dummies",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "הסיכום: כל 55 הפסקאות נבדקו מול שורות העותק, כ-220 טענות (הערכה, לא ספירה מדויקת). שתיים אינן מדויקות (minor), והשאר תואמות לעותק. לא נמצאה טעות בתאריך, במספר, בשם או בכיוון תנועה, ו-8 הציטוטים תואמים למקור. התרשימים לא נבדקו, כי בעותק יש רק הכיתובים שלהם. הפסקה המוצעת ב-later-editions.json: התאריכים נכונים (4.6.2026, 20.10.2027, 28.5.2024, 5.9.2017, מהדורה חמישית במרץ 2023 מאת אפשטיין ורוז), אבל יש בה ארבעה תיקונים (facts-03 עד facts-06), אחד מהם major. facts-07 מתקן משפט בפרק המקורות שלא יהיה נכון אחרי ההוספה. הציון מתייחס לסיכום עצמו; ה-major הוא בטקסט שטרם נכנס לקובץ. דפי הרשת נקראו דרך כלי שמחזיר תשובה על הדף ולא את מלוא הטקסט.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "רוב הכסף שלהם נשאר לבסוף במזומן, אבל לא בזכות החלטה אחת גדולה." },
+      "problem": "המחברים לא כותבים שרוב הכסף שלהם נשאר במזומן. הם כותבים שהכלים עוזרים לזהות מתי עדיף להשאיר את רוב ההון במזומן, ושרוב ההון שלהם יישאר שלם. הם גם מזכירים רווח קטן ממכירה בחסר ומקרנות הפוכות.",
+      "evidence": { "url": "book-copy", "lines": "984-999", "excerpt": "when simply leaving most of our trading capital in cash is the best course of action" },
+      "proposal": {
+        "old": "רוב הכסף שלהם נשאר לבסוף במזומן, אבל לא בזכות החלטה אחת גדולה.",
+        "new": "הם כותבים שרוב ההון שלהם נשמר, ושהיו תקופות שבהן עדיף היה להשאיר את רובו במזומן. זו לא הייתה החלטה אחת גדולה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הספר מדגים כלל של ריצ'רד דונצ'יאן, מחלוצי המסחר לפי מגמה." },
+      "problem": "הכלל שנבדק אינו הכלל של דונצ'יאן עצמו. לפי הספר הוא מבוסס עליו באופן חופשי. ההבדל חשוב כי הבדיקה הסתיימה בהפסד.",
+      "evidence": { "url": "book-copy", "lines": "10534-10537", "excerpt": "These trading rules are loosely based on the rules for Donchian Channels" },
+      "proposal": {
+        "old": "הספר מדגים כלל של ריצ'רד דונצ'יאן, מחלוצי המסחר לפי מגמה.",
+        "new": "הספר מדגים כלל שמבוסס באופן חופשי על שיטתו של ריצ'רד דונצ'יאן, מחלוצי המסחר לפי מגמה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "major",
+      "applies_to": "qa/runs/batch-12/trading-for-dummies/later-editions.json, proposed_he",
+      "location": { "paragraph": null, "quote": "ונוספה הדרכה למסחר בשוק יורד בזמן מיתון" },
+      "problem": "\"נוספה\" אומר שבמהדורה השנייה לא הייתה הדרכה כזאת. היא הייתה: בפרק 13 יש סעיף על מסחר בשוק יורד, והסיכום עצמו מתאר אותו בפסקה 39. דף Wiley India מציג את הנושא תחת הכותרת Updates, כלומר כעדכון.",
+      "evidence": {
+        "url": "book-copy",
+        "lines": "9195-9207",
+        "excerpt": "Trading in a bear market",
+        "also": { "url": "https://www.wileyindia.com/trading-for-dummies-5ed.html", "excerpt": "How to trade in what will likely be a turn toward downward market during a recession" }
+      },
+      "proposal": {
+        "old": "ונוספה הדרכה למסחר בשוק יורד בזמן מיתון",
+        "new": "ועודכנה ההדרכה למסחר בשוק יורד ובמיתון"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "applies_to": "qa/runs/batch-12/trading-for-dummies/later-editions.json, proposed_he",
+      "location": { "paragraph": null, "quote": "הורחב הפרק על קרנות סל" },
+      "problem": "הניסוח נשמע כאילו הפרק היה במהדורה השנייה. בתוכן העניינים שלה אין פרק כזה, רק תיבה בתוך פרק 13. במהדורות הרביעית והחמישית זה פרק 14. בנוסף, \"לפי דף ההוצאה\" מתאר שני דפים: רשימת העדכונים היא מדף Wiley India, שמציין 2025 למהדורה המקומית, והשנה 2023 היא מדף Wiley-VCH.",
+      "evidence": {
+        "url": "https://www.wileyindia.com/trading-for-dummies-5ed.html",
+        "excerpt": "Expand chapter on ETFs, which have become more popular trading vehicles during the turbulent market conditions",
+        "also": { "url": "book-copy", "lines": "146-179, 9050-9097", "excerpt": "Chapter 14: Executing Your Trades" }
+      },
+      "proposal": {
+        "old": "הורחב הפרק על קרנות סל",
+        "new": "הורחב הפרק על קרנות סל, פרק שלא היה במהדורה השנייה"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "applies_to": "qa/runs/batch-12/trading-for-dummies/later-editions.json, proposed_he",
+      "location": { "paragraph": null, "quote": "את המהדורה הזאת כתבה ליטה אפשטיין עם גרייסון רוז, במקום מייקל גריפיס." },
+      "problem": "המשפט נכון לגבי המהדורה החמישית, אבל משתמע ממנו שההחלפה קרתה בה. רוז חתום כבר על הרביעית, מאוגוסט 2017. אם התיקון מתקבל, יש להוסיף את דף המהדורה הרביעית ל-sources_md.",
+      "evidence": { "url": "https://www.schweitzer-online.de/en/buch/Epstein/Trading-For-Dummies/9781119370314/B358801/", "excerpt": "Lita Epstein, Grayson D. Roze" },
+      "proposal": {
+        "old": "את המהדורה הזאת כתבה ליטה אפשטיין עם גרייסון רוז, במקום מייקל גריפיס.",
+        "new": "כבר מהמהדורה הרביעית, משנת אלפיים ושבע עשרה, חתומים על הספר ליטה אפשטיין וגרייסון רוז, בלי מייקל גריפיס."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "applies_to": "qa/runs/batch-12/trading-for-dummies/later-editions.json, proposed_he",
+      "location": { "paragraph": null, "quote": "ביוני אלפיים עשרים ושש בוטלה הדרישה שסוחר יומי פעיל יחזיק לפחות עשרים וחמישה אלף דולר בחשבון. במקומה הברוקר בודק אם ההון בחשבון מכסה את הסיכון במהלך היום." },
+      "problem": "התאריך ותקופת המעבר נכונים, אבל התיאור חלקי. בוטל גם הסיווג עצמו, לפי ספירת עסקאות, שפסקה 11 מסבירה. המונח בסיכום הוא \"סוחר יומי קבוע\", לא \"פעיל\". ההון נבדק מול הפוזיציות הפתוחות ודרישת הביטחונות, לא מול \"הסיכון\" באופן כללי. השם FINRA באותיות לטיניות אסור בטקסט המוקרא לפי כלל 4 ב-tts-rules.",
+      "evidence": {
+        "url": "https://www.finra.org/investors/insights/intraday-margin-requirements",
+        "excerpt": "your account doesn't have enough equity to cover your open positions",
+        "also": { "url": "https://www.finra.org/rules-guidance/notices/26-10", "excerpt": "The effective date of the amendments is June 4, 2026, 45 days from publication" }
+      },
+      "proposal": {
+        "old": "ולפי הרשות האמריקאית לפיקוח על ברוקרים, FINRA, ביוני אלפיים עשרים ושש בוטלה הדרישה שסוחר יומי פעיל יחזיק לפחות עשרים וחמישה אלף דולר בחשבון. במקומה הברוקר בודק אם ההון בחשבון מכסה את הסיכון במהלך היום.",
+        "new": "ולפי פינרה, הגוף שמפקח על הברוקרים בארצות הברית, ביוני אלפיים עשרים ושש בוטל הסיווג של סוחר יומי קבוע לפי מספר העסקאות. איתו בוטלה הדרישה להון של עשרים וחמישה אלף דולר. במקומם נבדק אם ההון בחשבון מספיק לפוזיציות הפתוחות במהלך יום המסחר."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "לא נוספו לגוף הסיכום טענות מחוץ לספר." },
+      "problem": "המשפט בפרק המקורות נכון היום, אבל לא יהיה נכון אחרי שהעורך יוסיף את הפסקה על הכללים החדשים והמהדורות המאוחרות. לתקן רק אם הפסקה נוספת.",
+      "evidence": { "url": "https://www.finra.org/rules-guidance/notices/26-10", "excerpt": "The effective date of the amendments is June 4, 2026" },
+      "proposal": {
+        "old": "לא נוספו לגוף הסיכום טענות מחוץ לספר.",
+        "new": "מידע מחוץ לספר מופיע רק בקטע על שינויי הכללים והמהדורות המאוחרות, לפי המקורות שברשימה."
+      },
+      "confidence": 0.9
+    }
+  ],
+  "later_editions_check": {
+    "proposed_he_corrected": "מאז המהדורה השנייה השתנו כמה כללים שהספר מתאר. סליקת מניות בארצות הברית נמשכת היום יום עסקים אחד, ולא שלושה. ולפי פינרה, הגוף שמפקח על הברוקרים בארצות הברית, ביוני אלפיים עשרים ושש בוטל הסיווג של סוחר יומי קבוע לפי מספר העסקאות. איתו בוטלה הדרישה להון של עשרים וחמישה אלף דולר. במקומם נבדק אם ההון בחשבון מספיק לפוזיציות הפתוחות במהלך יום המסחר. ברוקרים רשאים להמשיך לפי הכלל הישן עד אוקטובר אלפיים עשרים ושבע, ולכן כדאי לבדוק מה נהוג אצל הברוקר שלכם.\n\nגם הספר עצמו עודכן. במהדורה החמישית משנת אלפיים עשרים ושלוש, לפי ההוצאה, הורחב הפרק על קרנות סל, פרק שלא היה במהדורה השנייה, ועודכנה ההדרכה למסחר בשוק יורד ובמיתון. כבר מהמהדורה הרביעית, משנת אלפיים ושבע עשרה, חתומים על הספר ליטה אפשטיין וגרייסון רוז, בלי מייקל גריפיס.",
+    "placement_note": "הפסקה הראשונה מתאימה מיד אחרי פסקה 11, ששם מוסברים הסליקה וכלל הסוחר היומי. השנייה מתאימה לפני פסקת הסיום, כדי שהסיכום ייגמר בהסתייגות.",
+    "verified": [
+      { "claim": "תוקף מ-4.6.2026, תקופת מעבר עד 20.10.2027", "url": "https://www.finra.org/rules-guidance/notices/26-10" },
+      { "claim": "ברוקר עשוי להמשיך לפעול לפי הדרישות הישנות בתקופת המעבר. נאמר בדף למשקיעים, לא בהודעה 26-10", "url": "https://www.finra.org/investors/insights/intraday-margin-requirements" },
+      { "claim": "המצב לא השתנה עד דצמבר 2026", "url": "https://www.finra.org/sites/default/files/2026-12/Q4-2026-FEF.pdf" },
+      { "claim": "אישור ה-SEC וביטול הסיווג ודרישת 25,000 הדולר", "url": "https://www.federalregister.gov/documents/2026/04/17/2026-07485/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-of" },
+      { "claim": "מינימום 2,000 דולר נשאר", "url": "https://www.finra.org/sites/default/files/2026-04/Regulatory-Notice-26-10-Attachment-A.pdf" },
+      { "claim": "סליקה ביום עסקים אחד מ-28.5.2024, ברוב העסקאות", "url": "https://www.sec.gov/news/press-release/2024-62" },
+      { "claim": "סליקה בשני ימי עסקים מ-5.9.2017", "url": "https://www.sec.gov/newsroom/press-releases/2017-68-0" },
+      { "claim": "המגבלה על מכירה בחסר מ-2010. לא מוזכרת בסיכום ואין צורך להוסיף", "url": "https://www.sec.gov/newsroom/press-releases/2010-26-sec-approves-short-selling-restrictions" },
+      { "claim": "מהדורה חמישית, מרץ 2023, אפשטיין ורוז", "url": "https://www.wiley-vch.de/de/fachgebiete/finanzen-wirtschaft-recht/trading-for-dummies-978-1-394-16148-5" }
+    ]
+  }
+}

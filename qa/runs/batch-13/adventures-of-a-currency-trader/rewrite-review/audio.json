@@ -1,0 +1,72 @@
+{
+  "book": "adventures-of-a-currency-trader",
+  "reviewer": "audio",
+  "round": "rewrite",
+  "scores": {
+    "audio": 3
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "0 ממצאי lint, 3 ממצאים נוספים. הבולט: הציטוט של המורה \"אם כן תסחר\" עלול להישמע כ\"אם כן, תסחר\", כלומר הוראה לסחור, בניגוד לכוונה. ניקוד שם המחבר כבר מופיע בשאלה q2 ואינו ממצא נוסף.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 13,
+        "quote": "אם כן תסחר, לא תרוויח שום כסף"
+      },
+      "problem": "באוזן \"אם כן תסחר\" נשמע כ\"אם כן, תסחר\" (ובכן, סחור). המשמעות בספר הפוכה: דווקא אם תסחר, לא תרוויח. פסיק לא נשמע כאן וניקוד לא יעזור.",
+      "confidence": 0.9,
+      "rule": 11,
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "Harry, if you do trade, you won’t make any money (שורות 4403-4404)"
+      },
+      "proposal": {
+        "old": "אם כן תסחר, לא תרוויח שום כסף",
+        "new": "אם דווקא תסחר, לא תרוויח שום כסף"
+      }
+    },
+    {
+      "id": "audio-02",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 6,
+        "quote": "ואילו במקצועי שלו מסתפקים לפעמים בפי שניים"
+      },
+      "problem": "\"במקצועי שלו\" אינו צירוף מובן בהקראה, כאילו חסרה מילה. בספר הכוונה לחברה שבה קרייג עובד.",
+      "confidence": 0.85,
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "At Ernest Wellington, we might use 2-to-1 leverage (שורה 1759)"
+      },
+      "proposal": {
+        "old": "ואילו במקצועי שלו מסתפקים",
+        "new": "ואילו בחברה שלו מסתפקים"
+      }
+    },
+    {
+      "id": "audio-03",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 23,
+        "quote": "לכלל הזה הוא קורא עשרים וחמש שבעים וחמש"
+      },
+      "problem": "שם הכלל נשמע כרצף מספרים אחד (\"עשרים וחמש שבעים וחמש\") ואי אפשר לדעת היכן נגמר הראשון.",
+      "confidence": 0.7,
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "It’s what I call the 25/75 rule (שורה 6221)"
+      },
+      "proposal": {
+        "old": "לכלל הזה הוא קורא עשרים וחמש שבעים וחמש.",
+        "new": "לכלל הזה הוא קורא כלל העשרים וחמש והשבעים וחמש."
+      }
+    }
+  ]
+}

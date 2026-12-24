@@ -1,0 +1,21 @@
+{
+  "book": "getting-started-in-candlestick-charting",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הגוף זהה תו בתו למצב שלפני סבב התשובות, lint נקי, וה-blurb זהה לנוסח שאסף אישר, בלי ציווי או ייעוץ. ה-blurb תואם לעותק: כעשרים תבניות היפוך נפוצות (שורות 1194-1197), חלק ב על מחזור, מגמות, פערים, תמיכה והתנגדות (229-238), וויתור על עסקה כשהסיכוי אינו מצדיק את הסיכון (6797-6804). השנה 2008 תואמת לעמוד הזכויות (68). מבנה עלה ל-5 כי ה-blurb נוסף. כל מועמדי המילון שאושרו נמצאים עכשיו ב-qa/glossary.yml עם scope לספר, והבעיה מהבדיקה הקודמת נסגרה."
+}

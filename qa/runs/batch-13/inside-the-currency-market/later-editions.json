@@ -1,0 +1,52 @@
+{
+  "slug": "inside-the-currency-market",
+  "copy_edition": "Bloomberg Press / John Wiley & Sons, זכויות יוצרים 2012 (יצא בנובמבר 2011)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "הספר יצא בנובמבר 2011 ב-Bloomberg Press. לא נמצאה מהדורה מאוחרת.",
+      "source_url": "https://www.oreilly.com/library/view/inside-the-currency/9781118149331/",
+      "evidence": "דף הספר: Bloomberg Press, November 2011, ISBN 9781118149331."
+    },
+    {
+      "fact_he": "ריבית הליבור חדלה להתקיים: ב-30.9.2024 פורסמו השערים האחרונים, ו-35 השערים כולם הופסקו לצמיתות. את מקומה תפסו ריביות חסרות סיכון, SONIA לליש\"ט ו-SOFR לדולר.",
+      "source_url": "https://www.fca.org.uk/news/press-releases/end-libor",
+      "evidence": "\"All 35 LIBOR settings have now permanently ceased.\""
+    },
+    {
+      "fact_he": "המחזור היומי הממוצע במט\"ח: 9.6 טריליון דולר באפריל 2025, לעומת 7.5 טריליון ב-2022.",
+      "source_url": "https://www.bis.org/statistics/rpfx25_fx.htm",
+      "evidence": "סקר BIS התלת-שנתי 2025: $9.6 trillion, עלייה של 28% מ-$7.5 trillion."
+    },
+    {
+      "fact_he": "הרכב המחזור ב-2025: עסקאות החלף 42%, מיידיות 31%. הדולר בצד אחד של 89.2% מהעסקאות, היואן ב-8.5% והפרנק השווייצרי ב-6.4%.",
+      "source_url": "https://www.bis.org/statistics/rpfx25_fx.htm",
+      "evidence": "חלקי המכשירים והמטבעות באפריל 2025. סכום חלקי המטבעות הוא 200%, כי בכל עסקה שני מטבעות."
+    },
+    {
+      "fact_he": "ביפן המינוף ללקוח פרטי מוגבל ל-25 מאז 1.8.2011 (ול-50 מאז 1.8.2010). העותק מזכיר עד 400.",
+      "source_url": "https://www.ffaj.or.jp/en/regulation/customers",
+      "evidence": "איגוד החוזים הפיננסיים של יפן: ביטחונות של 4% מסכום העסקה, מינוף מרבי 25."
+    },
+    {
+      "fact_he": "כללי ה-CFTC מ-2010 קובעים לסוחר מט\"ח פרטי ביטחונות של 2% לפחות במטבעות העיקריים ו-5% בשאר, כלומר מינוף של עד 50 ועד 20 בהתאמה (ההמרה למינוף היא חישוב שלי).",
+      "source_url": "https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrule_qa",
+      "evidence": "מסמך השאלות והתשובות של CFTC: פיקדון מזערי של 2 אחוז במטבעות עיקריים ו-5 אחוז ביתר. תחילה ב-18.10.2010: https://www.cftc.gov/PressRoom/PressReleases/5883-10"
+    },
+    {
+      "fact_he": "המחבר המשיך לפרסם ניתוחי מט\"ח לפחות עד יוני 2023.",
+      "source_url": "https://www.fxstreet.com/analysis/fx-next-week-15-currencies-levels-and-targets-202306291025",
+      "evidence": "מאמר בשם Brian Twomey מ-29.6.2023."
+    },
+    {
+      "fact_he": "בביוגרפיה מ-2021 הוא מוצג כסוחר עצמאי ומרצה לשעבר במכללה.",
+      "source_url": "https://fxempire.com/author/briantwomey",
+      "evidence": "דף המחבר ב-FXEmpire: former 25-year college professor."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "מאז שהספר נכתב השתנה אחד היסודות שלו. לפי רשות ההתנהגות הפיננסית הבריטית, ריבית הליבור, שהספר נשען עליה לאורך פרקים שלמים, פורסמה בפעם האחרונה בסוף ספטמבר אלפיים עשרים וארבע. את מקומה תפסו ריביות חסרות סיכון, כמו סוניה בלירה שטרלינג וסופר בדולר. ההיגיון של הספר, שלפיו פערי ריבית משפיעים על שערי מטבע, לא תלוי בליבור עצמו, אבל את הנתונים צריך לקחת היום ממקורות אחרים.\n\nגם השוק גדל. לפי הבנק להסדרי סליקה בינלאומיים, באפריל אלפיים עשרים וחמש נסחרו בו בממוצע תשעה טריליון ושש מאות מיליארד דולר ביום. בסקר של אלפיים ושבע, שהספר מצטט, המספר היה שלושה טריליון ומאתיים מיליארד.",
+  "placement": "פסקאות אחרונות לפני סעיף המקורות; את עניין הליבור עדיף להצמיד לפסקה שמסבירה את הליבור.",
+  "sources_md": "- [FCA: The end of LIBOR](https://www.fca.org.uk/news/press-releases/end-libor)\n- [BIS Triennial Survey: OTC foreign exchange turnover in April 2025](https://www.bis.org/statistics/rpfx25_fx.htm)",
+  "notes": "לעורך: הליבור מופיע בעותק יותר מ-200 פעמים; אין לתאר אותו בהווה. המשפט \"ההיגיון של הספר לא תלוי בליבור\" הוא הערכה שלי ולא ציטוט ממקור; לבדוק מול הטיוטה. העותק כבר כולל את תקרת המינוף האמריקאית של 50. טענתו שארה\"ב היא המדינה היחידה שהגבילה מסחר במטבע אינה מתאימה לתקרה היפנית. שנת הספר בקובץ הספר היא 2011 וזכויות היוצרים 2012; שתיהן נכונות. לא נמצא דיווח על פטירה או ממצא רגולטורי."
+}

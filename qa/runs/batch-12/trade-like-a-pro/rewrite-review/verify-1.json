@@ -1,0 +1,9 @@
+{
+  "book": "trade-like-a-pro",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל השינויים תואמים להכרעות, אין lint חדש וה-front matter זהה. פסקה 40 אומתה מול צילום עמ' 194 בספר: עלות נטו 2,075, רווח של כ-2,500 לפי המחבר, ואחרי ניכוי 425; התיקון מסומן בקול כהערה של הסיכום. 27.2.2008 אומת באתר הבנק המרכזי, וההמרה בפסקה 46 (950 מול 8,590) תואמת לעותק. מורידים עדיין: blurb חסר (q1, structure), מונחים שטרם נכנסו למילון (q2, language), והגייה לא מאומתת של 'דרקולן' ו'אמרנת' (audio-10 שנדחה, audio)."
+}

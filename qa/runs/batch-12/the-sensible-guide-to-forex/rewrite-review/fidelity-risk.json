@@ -1,0 +1,149 @@
+{
+  "book": "the-sensible-guide-to-forex",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: כל משקיע חשוף לסיכון מטבע ולכן צריך לפזר בין מטבעות, ומי שסוחר במט\"ח צריך לעשות זאת לאט, במינוף נמוך ועם הפסדים קטנים. הסיכום מציג אותה נכון, ורוב הטענות נבדקו מול העותק ונמצאו תואמות. שני ממצאי major: משפט שמיוחס למחבר ואינו בספר (פסקה 27), והצגה חלקית של עמדתו על אופציות בינאריות (פסקה 42). אין ממצא risk: ההמלצות על אופציות בינאריות ועל מסחר חברתי מיוחסות לוכטל, מעוגנות ב-2012 ומלוות בגילוי הקשר שלו לענף. 7 ציטוטים מסומנים, כולם עד 25 מילים במקור. אין blurb בקובץ, והנוסח המוצע ב-q1 תואם לספר.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 27, "quote": "בעיניו, מסחר בלי תוכנית הוא תחביב." },
+      "problem": "המשפט מיוחס לוכטל, אבל אינו בספר. המילה hobby אינה מופיעה בעותק. הקרוב ביותר הוא שמי שרוצה לסחור כעסק רציני צריך תוכנית עסקית, ובמקום אחר, על מהמרים, שמבחינתם זה משחק ולא עסק. זו פרשנות של כותב הסיכום בקול המחבר. מוצע למחוק.",
+      "evidence": { "url": "book-copy", "location": "שורות 4827-4828, עמ' 158 (וגם 1933)", "excerpt": "If at that point you decide you want to pursue trading as a serious money-making venture, you need to make a business plan." },
+      "proposal": { "old": "בעיניו, מסחר בלי תוכנית הוא תחביב. הוא ממליץ גם", "new": "הוא ממליץ גם" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 42, "quote": "אבל המספרים שהביא מספרים גם סיפור אחר." },
+      "problem": "שתי בעיות. א. המשפט מציג את יחס התשלום כגילוי של הסיכום נגד המחבר, אבל וכטל עצמו מונה אותו ראשון ברשימת החסרונות. ב. חסר התנאי המרכזי של ההמלצה: הוא ממליץ בעיקר על אופציות לשבוע או לחודש, וחסר שהוא ראה במוצר כלי מתאים למתחילים. מאזין לא יכול לדעת מה בדיוק הומלץ ומה הוסיף הסיכום. ההצעה משלימה זאת בייחוס מלא. מומלץ להחיל יחד עם fidelity-03.",
+      "evidence": { "url": "book-copy", "location": "שורות 8743-8747 ו-8872-8875, עמ' 281 ו-284", "excerpt": "When used intelligently, mostly via binary options with weekly or monthly expirations / Cons: Negative risk-reward ratio" },
+      "proposal": { "old": "היתרון שראה הוא פשטות והפסד מוגבל. אבל המספרים שהביא מספרים גם סיפור אחר.", "new": "הוא ראה בהן כלי שמתאים גם למתחילים, בעיקר כשהמועד הוא שבוע או חודש. היתרונות, לדבריו, הם פשטות והפסד מוגבל. אבל בראש רשימת החסרונות הוא עצמו מביא את יחס התשלום." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "רק כדי לא להפסיד." },
+      "problem": "הושמטה התשובה של וכטל לחיסרון: לדעתו קל יותר לצדוק באופציה כזאת, והפשטות מאזנת את היחס הגרוע אצל סוחרים רבים. בלי זה לא ברור איך המליץ על מוצר עם יחס כזה. בסעיף עצמו אין נתון שתומך בכך, והוא מפנה לנספח באתר, ולכן כדאי לומר זאת.",
+      "evidence": { "url": "book-copy", "location": "שורות 8881-8883, עמ' 284", "excerpt": "balances this disadvantage and for many traders will outweigh it as they hit a higher percentage of winning trades" },
+      "proposal": { "old": "רק כדי לא להפסיד.", "new": "רק כדי לא להפסיד. וכטל סבר שהפשטות מאזנת את החיסרון הזה אצל סוחרים רבים, אבל בפרק עצמו לא הביא לכך נתונים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "היחיד שלדבריו היה שוקל להשתמש בו" },
+      "problem": "הושמט הסייג שבגילוי הנאות: כצד קשור אסור לו להשתמש בברוקר הזה. הסייג מבהיר שהשבח אינו נשען על מסחר שלו שם.",
+      "evidence": { "url": "book-copy", "location": "שורות 8757-8758, עמ' 281", "excerpt": "the only broker I'd consider using (were I not a related party and thus prohibited)" },
+      "proposal": { "old": "היחיד שלדבריו היה שוקל להשתמש בו", "new": "היחיד שלדבריו היה שוקל להשתמש בו, אלמלא נאסר עליו הדבר בגלל הקשר ביניהם" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "ואת רוב האתרים שהציעו אותן הוא השווה לקזינו." },
+      "problem": "מידע חדש לשאלה q2 הקיימת, ולא שאלה נוספת. שני המקורות נפתחו ותומכים בנוסח: גלובס מדווח ב-24.10.2017 שהכנסת אישרה את החוק יום קודם, ו-ESMA אסרה שיווק, הפצה ומכירה למשקיעים קמעונאיים מ-2.7.2018, לשלושה חודשים עם אפשרות הארכה. אני תומך בתוספת, בשינוי אחד: לומר שהצעד האירופי היה זמני. בלי התוספת, מאזין בישראל שומע המלצה של מחבר בלי לדעת שהמסחר במוצר נאסר בחוק. אם מאשרים, יש לעדכן בפרק המקורות את המשפט שלפיו לא נוסף מידע מחוץ לספר.",
+      "evidence": { "url": "https://en.globes.co.il/en/article-knesset-passes-law-banning-binary-options-1001208897", "excerpt": "outlaws gambling on securities even when those gambling (buyers of binary options) are not resident in Israel", "additional_url": "https://www.esma.europa.eu/es/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options" },
+      "proposal": { "old": "ואת רוב האתרים שהציעו אותן הוא השווה לקזינו.", "new": "ואת רוב האתרים שהציעו אותן הוא השווה לקזינו. מידע מחוץ לספר, כרקע בלבד: באוקטובר אלפיים ושבע עשרה אישרה הכנסת חוק שאוסר מסחר באופציות בינאריות. ביולי אלפיים ושמונה עשרה אסרה רשות ניירות הערך האירופית, בצעד שהוגדר זמני, לשווק אותן למשקיעים קמעונאיים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "וכטל ראה בהם קיצור דרך מבטיח, והביא דוח של חברת ייעוץ." },
+      "problem": "ההמלצה של המחבר מרוככת. הוא לא רק ראה במסחר החברתי קיצור דרך, אלא הציע לשקול ברצינות להקצות לו חלק מההון ולהשוות תוצאות במשך חודשים. בלי זה המאזין אינו יודע שזו המלצה, ולא רק התרשמות.",
+      "evidence": { "url": "book-copy", "location": "שורות 8617-8619, עמ' 277", "excerpt": "strongly consider allocating at least a portion of your capital to following one or more experts" },
+      "proposal": { "old": "וכטל ראה בהם קיצור דרך מבטיח, והביא דוח של חברת ייעוץ.", "new": "וכטל ראה בהם קיצור דרך מבטיח, ואף הציע לסוחרים לשקול להפנות אליהם חלק מההון ולהשוות תוצאות. הוא הביא דוח של חברת ייעוץ." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "הפיקוח היה חסר." },
+      "problem": "הסייג חלש מזה שבספר. וכטל כותב שהאתרים כמעט אינם מפוקחים כלל.",
+      "evidence": { "url": "book-copy", "location": "שורה 8285, עמ' 269", "excerpt": "The sites are essentially unregulated, so there are some gaps in oversight." },
+      "proposal": { "old": "הפיקוח היה חסר.", "new": "פיקוח כמעט לא היה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "בכל שלוש הדרכים, כשההבטחה נשמעת טובה מדי" },
+      "problem": "הכללה שאינה בספר. האזהרה מופיעה על מערכות אוטומטיות, ובניסוח דומה על חשבונות מנוהלים. בסעיף על קרנות הסל היא אינה מופיעה.",
+      "evidence": { "url": "book-copy", "location": "שורות 7939 ו-8038-8040, עמ' 260 ו-262", "excerpt": "if it sounds too good to be true, chances are that it is" },
+      "proposal": { "old": "בכל שלוש הדרכים, כשההבטחה נשמעת טובה מדי", "new": "גם במערכות וגם בחשבונות מנוהלים, כשההבטחה נשמעת טובה מדי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "סביב קו כזה מצטברות פקודות" },
+      "problem": "הדוגמה הועברה לתבנית ההפוכה. בספר פריצת השווא מתוארת בקו הצוואר של תחתית כפולה, שם פריצה כלפי מעלה מושכת קונים. בסיכום 'קו כזה' הוא קו הצוואר של פסגה כפולה, ושם מעבר הקו הוא ירידה, שמושכת מוכרים ולא קונים. לכן ההמשך, 'למשוך פנימה קונים ואז להפיל', אינו מתאים.",
+      "evidence": { "url": "book-copy", "location": "שורות 3495-3497, עמ' 115", "excerpt": "the neck line of a double or triple bottom will attract a lot of buy orders" },
+      "proposal": { "old": "סביב קו כזה מצטברות פקודות", "new": "בתחתית כפולה, התבנית ההפוכה, הפריצה היא כלפי מעלה, וסביב הקו מצטברות פקודות קנייה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "ובמדינות אחרות הוצע הרבה יותר." },
+      "problem": "חריג שהושמט, והוא נוגע דווקא למאזין בישראל. לפי הספר, בישראל וביפן הוגבל המינוף ל-25, נמוך מהתקרה האמריקאית. הניסוח הנוכחי נשמע כאילו מחוץ לארצות הברית המינוף תמיד גבוה יותר.",
+      "evidence": { "url": "book-copy", "location": "שורות 9965-9967, עמ' 320", "excerpt": "Other nations, like Israel, had already cut leverage to 1:25 a year earlier." },
+      "proposal": { "old": "ובמדינות אחרות הוצע הרבה יותר.", "new": "ובמדינות רבות אחרות הוצע הרבה יותר. ביפן ובישראל, לפי הספר, נקבעה תקרה נמוכה יותר, פי עשרים וחמישה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "השוואה כזאת נעשית בדיעבד, על תקופה אחת שנבחרה." },
+      "problem": "הסתייגות של כותב הסיכום שנשמעת כדברי וכטל, כי היא באה מיד אחרי המסקנה שלו. פרק המקורות מבהיר זאת, אבל המאזין אינו שומע אותו. לכן החומרה היא minor ולא major. צריך סימון בקול.",
+      "evidence": { "url": "book-copy", "location": "שורות 9058-9134, עמ' 290-293", "excerpt": "Following is a case study illustrating the benefits of picking the right currency" },
+      "proposal": { "old": "השוואה כזאת נעשית בדיעבד, על תקופה אחת שנבחרה.", "new": "והערה של הסיכום, לא של וכטל: השוואה כזאת נעשית בדיעבד, על תקופה אחת שנבחרה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "אלה הערכות של אלפיים ושתים עשרה, ולא תמונה של היום." },
+      "problem": "פסקה 2 מבטיחה גם תחזיות של וכטל על מניות, אבל אין כזאת בגוף. הושמטה תחזית מרכזית שלו: מניות ונכסי סיכון אחרים נמצאים במגמת ירידה ארוכה. היא מסבירה חלק מההמלצות שלו, ולכן ראוי להביא אותה, בייחוס ובעוגן זמן.",
+      "evidence": { "url": "book-copy", "location": "שורות 9522-9523, עמ' 304 (וגם 8676-8678)", "excerpt": "stocks and many other risk assets remain in a long-term downtrend" },
+      "proposal": { "old": "אלה הערכות של אלפיים ושתים עשרה, ולא תמונה של היום.", "new": "הוא גם סבר שהמניות ונכסי סיכון רבים אחרים נמצאים במגמת ירידה ארוכה. אלה הערכות של אלפיים ושתים עשרה, ולא תמונה של היום." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ולכן השניים דוחפים זה את זה כמו ילדים על נדנדה." },
+      "problem": "דימוי של הספר, כמעט מילה במילה, בקול הסיכום ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "שורות 1472-1473, עמ' 48", "excerpt": "push each other in opposite directions like children on a seesaw" },
+      "proposal": { "old": "ולכן השניים דוחפים זה את זה כמו ילדים על נדנדה.", "new": "ולכן כשהאחד עולה השני יורד. וכטל מדמה אותם לילדים על נדנדה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "בשוק רגוע המחיר נוטה לקפוץ ביניהם כמו כדור בין רצפה לתקרה." },
+      "problem": "גם כאן דימוי של הספר, צמוד ללשון המקור, בלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "שורות 3181-3183, עמ' 105", "excerpt": "price bounces off the upper and lower bands like a ball bouncing off the floor and ceiling" },
+      "proposal": { "old": "בשוק רגוע המחיר נוטה לקפוץ ביניהם כמו כדור בין רצפה לתקרה.", "new": "בשוק רגוע המחיר נוטה לנוע מרצועה לרצועה, ווכטל משווה אותו לכדור שקופץ בין רצפה לתקרה." },
+      "confidence": 0.75
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "book": "inside-the-currency-market",
+  "reviewer": "audio",
+  "round": "rewrite",
+  "scores": {
+    "audio": 2
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "ממצא lint אחד (פסקה של 185 מילים, נפתר בשורה ריקה) ועוד 7 ממצאים. הבולט: \"בעלות הכסף\" נשמע כבעלות ולא כמחיר, \"ממנת\" במקום \"מממנת\", ו\"לפי חמישים\" נשמע כ\"על פי חמישים\". כולם ניתנים לתיקון נקודתי.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 3,
+        "quote": "עוסק בכסף, בעלות הכסף"
+      },
+      "problem": "בהקראה \"בעלות הכסף\" (במחיר הכסף) זהה ל\"בַּעֲלוּת הכסף\" (ownership), והמאזין יבין את השני. ניקוד לא יעזור כי ההגייה כמעט זהה.",
+      "confidence": 0.95,
+      "rule": 11,
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "currency trading is about money, the cost of money, the demand and supply of it (שורות 1333-1334)"
+      },
+      "proposal": {
+        "old": "עוסק בכסף, בעלות הכסף, ובביקוש",
+        "new": "עוסק בכסף, במחיר הכסף, ובביקוש"
+      }
+    },
+    {
+      "id": "audio-02",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 23,
+        "quote": "ממשלה ממנת את ההוצאות באיגרות"
+      },
+      "problem": "חסרה מ': צריך \"מממנת\". כפי שכתוב, הקריין יקרא מילה אחרת והמשפט לא יובן.",
+      "confidence": 0.97,
+      "rule": 11,
+      "proposal": {
+        "old": "ממשלה ממנת את ההוצאות",
+        "new": "ממשלה מממנת את ההוצאות"
+      }
+    },
+    {
+      "id": "audio-03",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 7,
+        "quote": "מפי מאה לפי חמישים, ובמטבעות אקזוטיים לפי עשרים"
+      },
+      "problem": "\"לפי חמישים\" ו\"לפי עשרים\" נשמעים כ\"על פי חמישים\" ו\"על פי עשרים\". הכוונה: אל פי חמישים ואל פי עשרים.",
+      "confidence": 0.9,
+      "rule": 11,
+      "proposal": {
+        "old": "מפי מאה לפי חמישים, ובמטבעות אקזוטיים לפי עשרים",
+        "new": "מפי מאה אל פי חמישים, ובמטבעות אקזוטיים אל פי עשרים"
+      }
+    },
+    {
+      "id": "audio-04",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 26,
+        "quote": "בחולשה של המטבע"
+      },
+      "problem": "lint-01: פסקה של 185 מילים. יש בה כבר מעבר שורה יחיד לפני \"חוזה קדימה\", ו-Markdown מחבר אותו לפסקה אחת. מציעים שורה ריקה שם: החלף בפסקה אחת, חוזה קדימה בשנייה. אחרי הפיצול מספרי הפסקאות הבאות (גם ב-rewrite-map.json) עולים באחת.",
+      "confidence": 1.0,
+      "rule": 13,
+      "proposal": {
+        "old": "מלווה בחולשה של המטבע.\nחוזה קדימה, או אקדמה,",
+        "new": "מלווה בחולשה של המטבע.\n\nחוזה קדימה, או אקדמה,"
+      }
+    },
+    {
+      "id": "audio-05",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 7,
+        "quote": "מייצגת בספר גברת וטנאבה"
+      },
+      "problem": "ו' יחידה בראש השם תיקרא כו' החיבור (\"וְטַנאבה\", כלומר \"וטנאבה\" = ו-טנאבה). בעותק עצמו השם מודפס Wantanabe; הצורה המקובלת היא Watanabe.",
+      "confidence": 0.8,
+      "rule": 10,
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "Mrs. Wantanabe, a fictitious (שורה 1491)"
+      },
+      "proposal": {
+        "old": "גברת וטנאבה",
+        "new": "גברת ווטאנאבה"
+      }
+    },
+    {
+      "id": "audio-06",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 31,
+        "quote": "ואת ג'יי אם הרסט"
+      },
+      "problem": "ראשי התיבות J.M. ייקראו \"אִם\" או \"אֵם\", ו\"הרסט\" עלול להיקרא כמילה מהשורש ה-ר-ס.",
+      "confidence": 0.8,
+      "rule": 10,
+      "proposal": {
+        "old": "ג'יי אם הרסט",
+        "new": "ג'יי אֶם הֶרְסְט"
+      }
+    },
+    {
+      "id": "audio-07",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 9,
+        "quote": "רוברט מנדל"
+      },
+      "problem": "Mundell נהגה \"מַנְדֵל\"; בלי ניקוד הקריין יקרא \"מֶנְדֶל\" (Mendel).",
+      "confidence": 0.75,
+      "rule": 10,
+      "proposal": {
+        "old": "רוברט מנדל",
+        "new": "רוברט מַנְדֵל"
+      }
+    },
+    {
+      "id": "audio-08",
+      "dimension": "audio",
+      "severity": "style",
+      "location": {
+        "paragraph": 1,
+        "quote": "מאת בריאן טוומי"
+      },
+      "problem": "מידע להמשך לשאלה q3: לפי ידע כללי שלא אומת כאן במקור, השם האירי Twomey נהגה לרוב \"טוּמִי\". הכתיב \"טוומי\" ייקרא \"טְווֹמִי\" או \"טְווּמִי\". להאזין לדגימה לפני ההקלטה; אם ההגייה תאומת, לכתוב \"טוּמִי\" בכל האזכורים.",
+      "confidence": 0.55,
+      "rule": 10
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "book": "essentials-of-foreign-exchange-trading",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 52 הפסקאות נבדקו מול העותק: כ-200 טענות (הערכה, לא ספירה מכנית). לא נמצאו שנה, סכום, שם, תפקיד או כיוון תנועה שגויים, ושבעת הציטוטים תואמים למקור ומיוחסים נכון. שש טענות אינן מדויקות ביחס לעותק, כולן minor (facts-01 עד facts-06). ממצא שביעי (facts-07) אינו טעות אלא עדכון רגולטורי שהומלץ ב-later-editions.json ולא הוכרע. אין טענות שלא ניתנות לאימות ואין טענות שנשארו לא בדוקות. נתוני המינוף, המרווחים, הריביות והמחזור מעוגנים בזמן כתיבת הספר. מחוץ לעותק נבדק רק דף ה-CFTC.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "פער של שלוש נקודות אחוז בערך" },
+      "problem": "בספר זה סף תחתון: כשלוש נקודות אחוז או יותר. בסיכום נשמע שמחפשים פער של שלוש בלבד.",
+      "evidence": { "url": "book-copy", "line": "5676-5678", "excerpt": "The threshold might be set at around 300 basis points (or 3 percentage points) or more." },
+      "proposal": { "old": "פער של שלוש נקודות אחוז בערך", "new": "פער של כשלוש נקודות אחוז ומעלה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "הידועים הם מדד העוצמה היחסית והמתנד הסטוכסטי." },
+      "problem": "הניסוח מציג את השניים כמתנדים הידועים. הספר מונה דווקא את ה-MACD, שהסיכום אינו מזכיר, בין המדדים הפופולריים ביותר שהומצאו.",
+      "evidence": { "url": "book-copy", "line": "3112-3113", "excerpt": "The Moving Average Convergence Divergence (MACD) is among the most popular indicators/oscillators ever invented." },
+      "proposal": { "old": "הידועים הם מדד העוצמה היחסית והמתנד הסטוכסטי.", "new": "שניים מן הידועים הם מדד העוצמה היחסית והמתנד הסטוכסטי." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "בגל הראשון כמעט איש אינו מאמין שהכיוון השתנה." },
+      "problem": "הספר מדבר על רוב המשתתפים והאנליסטים, לא על כמעט כולם.",
+      "evidence": { "url": "book-copy", "line": "5284-5287", "excerpt": "still considered by the majority of market participants and analysts to be entrenched in the previously prevailing downtrend" },
+      "proposal": { "old": "בגל הראשון כמעט איש אינו מאמין שהכיוון השתנה.", "new": "בגל הראשון רוב המשתתפים עדיין סבורים שהכיוון הקודם נמשך." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "היתרון שלו הוא שאינו תלוי בעין של מי שמצייר." },
+      "problem": "הספר כותב שהממוצע סובייקטיבי הרבה פחות מקו מגמה, לא שאינו תלוי כלל בשיקול דעת.",
+      "evidence": { "url": "book-copy", "line": "2554-2557", "excerpt": "they do not require the trader to use nearly as much human judgment in construction or interpretation" },
+      "proposal": { "old": "היתרון שלו הוא שאינו תלוי בעין של מי שמצייר.", "new": "היתרון שלו הוא שהוא תלוי הרבה פחות בשיקול הדעת של הסוחר." },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "לפי ג'ון בולינגר, שקט חריג נוטה להקדים תנועה חזקה." },
+      "problem": "ייחוס לא מדויק. את הכלל הזה כותב צ'ן בשמה של התאוריה. מבולינגר עצמו מצוטטים תיאור ההתכווצות והאזהרה מתנועת ההטעיה.",
+      "evidence": { "url": "book-copy", "line": "3068-3069", "excerpt": "The well-documented theory behind The Squeeze is that periods of high volatility generally follow periods of low volatility." },
+      "proposal": { "old": "לפי ג'ון בולינגר, שקט חריג נוטה להקדים תנועה חזקה. הוא עצמו מוסיף אזהרה:", "new": "לפי התאוריה שצ'ן מביא, שקט חריג נוטה להקדים תנועה חזקה. ג'ון בולינגר, שהרצועות נקראות על שמו, מוסיף אזהרה:" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "צ'ן מראה שזה חסר טעם." },
+      "problem": "חריף מן המקור. צ'ן כותב שאין בכך הרבה היגיון ככלי לבקרת סיכון כללית, אבל מסייג שגידור יכול להיות חלק משיטות מתמחות (שורות 1824-1825, 6455-6457).",
+      "evidence": { "url": "book-copy", "line": "6446-6447", "excerpt": "the entire exercise of opening two opposing positions does not make a great deal of sense" },
+      "proposal": { "old": "צ'ן מראה שזה חסר טעם.", "new": "לדעת צ'ן אין בזה היגיון רב, חוץ משיטות מיוחדות שבנויות על כך." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "ואף להישאר חייב לברוקר." },
+      "problem": "לא טעות: המינוף של פי חמישים עד פי ארבע מאות מעוגן כראוי בזמן הכתיבה (עותק, שורות 1493-1495). אבל later-editions.json ממליץ (add) לציין את התקרה האמריקאית מאוקטובר 2010, ואין לכך הכרעה ב-decisions.json. העובדה אומתה בדף ה-CFTC; יחסי המינוף הם חישוב מן האחוזים. אם העורך מקבל, צריך להוסיף את המקור לפרק המקורות ולתקן שם את המשפט שלגוף הטקסט לא נוסף מידע מחוץ לספר.",
+      "evidence": { "url": "https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrule_qa", "excerpt": "a minimum 2 percent security deposit in the case of major currencies" },
+      "proposal": { "old": "ואף להישאר חייב לברוקר.", "new": "ואף להישאר חייב לברוקר. ופרט שאינו מן הספר: מאוקטובר אלפיים ועשר חל בארצות הברית כלל שדורש מסוחר פרטי ביטחונות של שני אחוזים לפחות במטבעות העיקריים, כלומר מינוף של עד פי חמישים, וחמישה אחוזים במטבעות האחרים." },
+      "confidence": 0.8
+    }
+  ]
+}

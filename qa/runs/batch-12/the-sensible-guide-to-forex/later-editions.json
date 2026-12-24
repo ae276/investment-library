@@ -1,0 +1,67 @@
+{
+  "slug": "the-sensible-guide-to-forex",
+  "copy_edition": "מהדורה ראשונה, John Wiley & Sons, 2012",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "לא נמצאה מהדורה מאוחרת. דף ההוצאה מציג מהדורה ראשונה מאוקטובר 2012.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/the-sensible-guide-to-forex-978-1-118-15807-4",
+      "evidence": "1st edition, October 2012, ISBN 978-1-118-15807-4, 448 עמודים."
+    },
+    {
+      "fact_he": "גם Open Library רושמת מהדורה אחת בלבד, 2012.",
+      "source_url": "https://openlibrary.org/books/OL16510267W",
+      "evidence": "מהדורה אחת: Wiley, 2012, ISBN 9781118158074."
+    },
+    {
+      "fact_he": "בעת צאת הספר היה וכטל אנליסט השוק הראשי של anyoption.com ומנהל מחקר והדרכה ב-caesartrade.com.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/the-sensible-guide-to-forex-978-1-118-15807-4",
+      "evidence": "ביוגרפיית המחבר בדף ההוצאה; כך גם ב'About the Author' בעותק."
+    },
+    {
+      "fact_he": "פרופיל מאוחר יותר מציג אותו כאנליסט ומנהל הדרכה לשעבר אצל ברוקרים מקוונים לפורקס ו-CFD.",
+      "source_url": "https://seekingalpha.com/author/cliff-wachtel",
+      "evidence": "תיאור בפרופיל המחבר ב-Seeking Alpha, ללא תאריך; הכתבות האחרונות שהוצגו הן ממאי 2015."
+    },
+    {
+      "fact_he": "רשות ניירות הערך של אונטריו הזהירה ש-Ouroboros Derivatives Trading, מפעילת anyoption, אינה רשומה באונטריו למסחר בניירות ערך או לייעוץ בהם.",
+      "source_url": "https://www.osc.ca/en/investors/warnings/ouroboros-derivatives-trading-ltd",
+      "evidence": "אזהרת OSC; שמות האתרים anyoption.ca ו-anyoption.com."
+    },
+    {
+      "fact_he": "האזהרה הופיעה ברשת האזהרות של IOSCO ב-17.9.2015.",
+      "source_url": "https://www.iosco.org/i-scan/?id=4487",
+      "evidence": "רישום I-SCAN: Ontario Securities Commission, September 17, 2015."
+    },
+    {
+      "fact_he": "מ-2.7.2018 אסרה הרשות האירופית ESMA לשווק, להפיץ או למכור אופציות בינאריות למשקיעים קמעונאיים. הצעד היה זמני, לשלושה חודשים עם אפשרות הארכה.",
+      "source_url": "https://www.esma.europa.eu/es/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options",
+      "evidence": "הודעת ESMA: איסור מ-2 ביולי 2018, מנימוקי הגנת משקיעים."
+    },
+    {
+      "fact_he": "מ-1.8.2018 הגבילה ESMA מינוף ב-CFD ללקוחות קמעונאיים: עד 30:1 בצמדי מטבעות ראשיים ועד 20:1 באחרים.",
+      "source_url": "https://www.esma.europa.eu/es/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options",
+      "evidence": "טבלת מגבלות המינוף באותה הודעה."
+    },
+    {
+      "fact_he": "הכנסת אישרה ב-23.10.2017 חוק שאוסר מסחר באופציות בינאריות, גם מול לקוחות שאינם תושבי ישראל.",
+      "source_url": "https://en.globes.co.il/en/article-knesset-passes-law-banning-binary-options-1001208897",
+      "evidence": "גלובס באנגלית, 24.10.2017."
+    },
+    {
+      "fact_he": "ה-CFTC וה-SEC מזהירות שמבנה התשלום באופציות בינאריות נותן בדרך כלל למשקיע תוחלת רווח שלילית, ושחלק ניכר מהשוק פועל באתרים שאינם עומדים בדין האמריקני.",
+      "source_url": "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/fraudadv_binaryoptions.html",
+      "evidence": "'CFTC/SEC Investor Alert: Binary Options and Fraud'; הדף בלי תאריך."
+    },
+    {
+      "fact_he": "תוכנית ההעתקה של Currensee, אחת משתי הרשתות החברתיות המרכזיות בספר, נסגרה בידי OANDA ב-31.10.2014.",
+      "source_url": "https://www.financemagnates.com/forex/brokers/oanda-shuts-trade-leaders-programme-amid-strategic-review/",
+      "evidence": "הודעה מ-9.10.2014 על סגירת Trade Leaders, שפעלה על פלטפורמת Currensee."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "אין מהדורה מאוחרת, ולכן אין תוספת מהסוג שהוגדר. אבל יש כאן עניין מהותי להחלטת העורך ואסף: הספר מקדיש סעיף לאופציות בינאריות (עמודים 281 ואילך בקובץ), מציג אותן ככלי שימושי, וממליץ על anyoption, שבה עבד המחבר. וכטל מגלה את הקשר במפורש. מומלץ לא להביא את ההמלצה בקול המספר, לציין את ניגוד העניינים, ואם הנושא נכנס לסיכום, להוסיף הקשר מאוחר. נוסח אפשרי: 'חשוב לדעת מה קרה אחרי צאת הספר. באוקטובר אלפיים ושבע עשרה אישרה הכנסת חוק שאוסר מסחר באופציות בינאריות, וביולי אלפיים ושמונה עשרה אסרה רשות ניירות הערך האירופית לשווק אותן למשקיעים קמעונאיים.' המקורות: גלובס ו-ESMA שלמעלה. מגבלות: אזהרת אונטריו עוסקת בחברה המפעילה ולא בוכטל, ומאוחרת לספר; היא אינה קביעה על הונאה. פורסם בעיתונות (Finance Magnates, 30.3.2016) גם קנס של 235 אלף אירו מטעם CySEC על אותה חברה, אבל המסמך הרשמי לא נמצא ולכן הוא אינו בממצאים ואין להשתמש בו. לא נבדק אילו איסורים לאומיים החליפו את צעד ESMA, ולכן אין לכתוב 'אסור כיום באירופה' על סמך קובץ זה. מגבלות המינוף האמריקניות שבספר (50:1 ו-20:1) הן מאוקטובר 2010; לא נבדק אם השתנו. דף DailyForex של וכטל מציג כתבות עד 2026, אבל לא ברור שהן שלו, ולכן אינו ראיה לפעילות. לא נמצאו הודעת פטירה או ממצא רגולטורי על וכטל עצמו; לא נערכה בדיקה שמית במאגרים."
+}

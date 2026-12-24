@@ -1,0 +1,73 @@
+{
+  "book": "trade-like-a-pro",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-170 טענות (ספירה מקורבת) מול העותק. כולן תואמות לו, מלבד 3 אי-דיוקים קלים. טענה אחת תואמת לספר אך סותרת מקור רשמי: בעשרים ושבעה בפברואר 2008 לא הייתה החלטת ריבית, אלא עדות של יושב ראש הבנק המרכזי בקונגרס. אין טענות שלא ניתן לאמת. הכיוון, ההפסד המרבי והעלות נבדקו בכל אסטרטגיית אופציות ופערים ונמצאו תקינים. אף אחת מטעויות החשבון שב-book_internal_notes לא נכנסה כעובדה. המינוף של 500 לאחת אינו מופיע בטקסט, ולכן אין צורך בעוגן זמן. נבדקו שכבת הטקסט של העותק והטבלאות שבה; עמודי ה-PDF לא נפתחו, כי לא נמצא בטקסט המוקרא מספר שה-OCR שלו מוטל בספק.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 18, "quote": "לפני החלטת הריבית של הבנק המרכזי האמריקני בעשרים ושבעה" },
+      "problem": "שני מקורות סותרים. הספר (שורות 3289-3290, 3724-3729, 8322-8324) מתאר ב-27.2.2008 הודעת ריבית של ה-FOMC. לפי אתר הבנק המרכזי, באותו יום העיד ברננקי בפני ועדת השירותים הפיננסיים של בית הנבחרים, ולא נקבעה בו ריבית. ברשימת ישיבות ה-FOMC לשנת 2008 (https://www.federalreserve.gov/monetarypolicy/fomchistorical2008.htm) מופיעות ישיבות ב-29-30 בינואר וב-18 במרץ, ואין ישיבה או שיחת ועידה ב-27 בפברואר. הסיכום מציג את האירוע כעובדה בקולו. הנוסח המוצע נכון לפי שני המקורות.",
+      "evidence": {
+        "url": "https://www.federalreserve.gov/newsevents/testimony/bernanke20080227a.htm",
+        "excerpt": "Semiannual Monetary Policy Report to the Congress"
+      },
+      "proposal": {
+        "old": "לפני החלטת הריבית של הבנק המרכזי האמריקני בעשרים ושבעה",
+        "new": "לפני הודעה של הבנק המרכזי האמריקני בעשרים ושבעה"
+      },
+      "confidence": 0.93
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "הוא אינו טוען שהמציא אותן, ומודה" },
+      "problem": "הפסקה נפתחת ב\"כבר בהקדמה\", אבל ההבהרה שהטכניקות אינן המצאה שלו וההודאה בהצלחה המוגבלת מופיעות בסוף הפרק השלישי (שורות 3009-3012), ולא בהקדמה.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 3009-3010, פרק 3, עמ' 64: The basic and advanced strategies presented in later chapters were not invented by me."
+      },
+      "proposal": {
+        "old": "הוא אינו טוען שהמציא אותן, ומודה",
+        "new": "בהמשך הספר הוא מבהיר שלא המציא אותן, ומודה"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "שלושה מדדים מלווים כל אופציה, ונקראים" },
+      "problem": "מהנוסח משתמע שיש רק שלושה מדדים. לפי הספר יש חמישה, והוא דן בשלושה מהם.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 3178-3179, פרק 4, עמ' 69: Delta is one of five risk measurements that are calculated on options. It is only one of three that we talk about"
+      },
+      "proposal": {
+        "old": "שלושה מדדים מלווים כל אופציה, ונקראים",
+        "new": "מבין המדדים שמלווים כל אופציה דרקולן מסביר שלושה, והם נקראים"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "כמעט אף פעם אינם מתממשים כפי שהובטח" },
+      "problem": "הסיכום מחריף את דברי הספר: rarely פירושו לעתים רחוקות, ולא כמעט אף פעם.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 6113-6114, פרק 9, עמ' 143: the actual seasonal opportunities rarely materialize the way they are promoted"
+      },
+      "proposal": {
+        "old": "כמעט אף פעם אינם מתממשים כפי שהובטח",
+        "new": "רק לעתים רחוקות מתממשים כפי שהובטח"
+      },
+      "confidence": 0.7
+    }
+  ]
+}

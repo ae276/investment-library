@@ -1,0 +1,21 @@
+{
+  "book": "harmonic-trading-volume-two",
+  "round": 2,
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 4,
+    "language": 4,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הכרעת סבב 2 הוחלה: 'יורו' הוחלף ב'אירו' בשלושת המופעים, ולא נשאר אף מופע. החלת כל ההכרעות על before.md נותנת את הקובץ הנוכחי; ההבדל היחיד הוא שורת המקור של הכרך הראשון, שמתועדת בנימוק של fidelity-13. ה-front matter זהה ו-lint נקי. המשפטים נשמעים היטב. ההערה בסבב 1 ש'יורו' הוא הכתיב הנפוץ בספרייה הייתה שגויה: 'אירו' מופיע ב-39 קובצי ספרים, 'יורו' ב-4. structure נשאר 4 כי אין blurb (q1), ו-language 4 כי המונחים עוד לא אושרו למילון (q2)."
+}

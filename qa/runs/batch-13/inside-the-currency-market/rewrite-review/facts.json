@@ -1,0 +1,69 @@
+{
+  "book": "inside-the-currency-market",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-150 טענות (ספירה משוערת) מול עותק הספר. 4 אינן תואמות במדויק את העותק, כולן minor, והשאר אומתו, כולל שמונת הציטוטים, פרטי המחבר, נתוני הסקר, דוגמאות החישוב וכיווני התנועה. המשפט על סוף הליבור אומת מול הודעת הרשות הבריטית: 30.9.2024. ב-later-editions.json אומתו 9.6 טריליון דולר ביום באפריל 2025 מול עמוד הבנק להסדרים בינלאומיים, ו-3.2 טריליון ב-2007 מול העותק. נמצאו שם שתי הערות minor: שמות מוסדות שאינם אחידים עם הגוף, וכפילות עם פסקה 2 לצד משפט הערכה בלי מקור. שאר הממצאים ב-later-editions.json, שאינם בנוסח המוצע (יפן, CFTC, מועד הפרסום, המחבר), לא נבדקו. מספרי הפסקאות כאן לפי שורות ריקות: בין שורה 63 לשורה 64 בקובץ חסרה שורה ריקה, ולכן פסקאות 26 ו-27 שבמפה נספרות כאחת, וכל המספרים אחריהן קטנים באחד מהמפה.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "בגלל הכרית הזאת הריבית נמוכה מזו של הלוואה בלי ביטחונות" },
+      "problem": "הסיכום תולה את הריבית הנמוכה בכרית, כלומר בשני הדולרים העודפים. לפי הספר הסיבה היא עצם קיומם של ביטחונות, לא העודף.",
+      "evidence": { "url": "book-copy", "location": "שורות 4173-4175", "excerpt": "repo rates are always lower than unsecured borrowed Fed funds or LIBOR and the transactions are more secure due to collateralization" },
+      "proposal": { "old": "בגלל הכרית הזאת הריבית נמוכה", "new": "בגלל המשכון הריבית נמוכה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "בכיוון ההפוך, כשהסימנים נרגעים, המטבעות חוזרים לדעתו למגמות." },
+      "problem": "הספר אינו קושר את החזרה למגמות להרגעה בלבד. לפיו ריבית הריפו נותנת סימן מוקדם להתאוששות או להאטה, ובשני המקרים המטבעות חוזרים למגמות, למעלה או למטה.",
+      "evidence": { "url": "book-copy", "location": "שורות 4956-4959", "excerpt": "Either way, this situation in turn will send currency pairs back to trends, up or down." },
+      "proposal": { "old": "בכיוון ההפוך, כשהסימנים נרגעים, המטבעות חוזרים לדעתו למגמות.", "new": "ריבית הריפו יכולה לרמוז מוקדם גם על התאוששות, ובשני המקרים המטבעות חוזרים לדעתו למגמות, למעלה או למטה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "בזוגות העיקריים מדובר לפי הספר בשתיים עד עשר נקודות" },
+      "problem": "הטווח בספר הוא לארצות הברית ולקנדה. בשווייץ, ברוב אירופה ובהונג קונג הוא כפול בקלות. הסיכום מציג אותו כטווח כללי.",
+      "evidence": { "url": "book-copy", "location": "שורות 1448-1451", "excerpt": "between 2 and 10 pips, as a general range in the United States and Canada, double easily in Switzerland" },
+      "proposal": { "old": "בשתיים עד עשר נקודות", "new": "בשתיים עד עשר נקודות בצפון אמריקה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "ובכל שוק אחר המספר שונה מעט" },
+      "problem": "לא בכל שוק אחר: לפי הספר גם בניו זילנד יש 253 ימי מסחר, כמו בארצות הברית.",
+      "evidence": { "url": "book-copy", "location": "שורות 13801-13803", "excerpt": "actually 253 days, 249 for Canada, 249 for Australia, 253 for New Zealand, 245 for Japan" },
+      "proposal": { "old": "ובכל שוק אחר המספר שונה מעט", "new": "וברוב השווקים האחרים המספר שונה מעט" },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "file": "qa/runs/batch-13/inside-the-currency-market/later-editions.json", "field": "proposed_he", "paragraph": 2, "quote": "לפי הבנק להסדרי סליקה בינלאומיים" },
+      "problem": "המספרים נכונים: 9.6 טריליון דולר ביום באפריל 2025, ו-3.2 טריליון ב-2007 כפי שהספר מצטט (שורות 470-472 בעותק). שם המוסד אינו אחיד: גוף הסיכום, בפסקה 4, קורא לו הבנק להסדרים בינלאומיים.",
+      "evidence": { "url": "https://www.bis.org/statistics/rpfx25_fx.htm", "excerpt": "Trading in OTC FX markets reached $9.6 trillion per day in April 2025" },
+      "proposal": { "applies_to": "later-editions.json", "old": "הבנק להסדרי סליקה בינלאומיים", "new": "הבנק להסדרים בינלאומיים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "file": "qa/runs/batch-13/inside-the-currency-market/later-editions.json", "field": "proposed_he", "paragraph": 1, "quote": "ההיגיון של הספר, שלפיו פערי ריבית משפיעים על שערי מטבע, לא תלוי בליבור עצמו" },
+      "problem": "תאריך סוף הליבור נכון, אבל הוא כבר נאמר בפסקה 2 של הסיכום, ושם הרשות מתורגם אחרת (רשות ההתנהגות הפיננסית הבריטית מול הרשות הבריטית לפיקוח על התנהלות פיננסית). המשפט על ההיגיון של הספר הוא הערכה של הכותב בלי מקור, כפי שכתוב גם ב-notes, ולא ניתן לאמת אותו. סוניה וסופר נזכרות בהודעה כריביות שמומלץ להשתמש בהן; הניסוח שהן תפסו את מקומו של הליבור חזק מעט ממנה.",
+      "evidence": { "url": "https://www.fca.org.uk/news/press-releases/end-libor", "excerpt": "use the most robust rates for the relevant currency, such as SONIA for GBP and SOFR for USD" },
+      "proposal": { "applies_to": "later-editions.json", "description": "לא להוסיף את הפסקה הראשונה של proposed_he, כי פסקה 2 בסיכום מכסה את סוף הליבור. אם רוצים להזכיר את התחליפים, להוסיף אחרי המשפט על סוף הליבור בפסקה 2: באותה הודעה מומלץ להשתמש בריביות אחרות, כמו סוניה לפאונד וסופר לדולר. את הפסקה השנייה, על גודל השוק, אפשר להוסיף אחרי תיקון facts-05, עם סימון בקול שהיא מחוץ לספר ועם המקור ברשימה. במקרה כזה לעדכן גם את המשפט בפרק המקורות שלפיו רק משפט אחד אינו מהספר." },
+      "confidence": 0.8
+    }
+  ]
+}

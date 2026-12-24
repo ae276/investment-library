@@ -1,0 +1,89 @@
+{
+  "book": "adventures-of-a-currency-trader",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 39 הפסקאות נבדקו מול העותק המלא, כ-150 טענות (הערכה, לא ספירה מכנית). שבע טענות אינן מדויקות מול העותק (שש minor ואחת style), והשאר אומתו. אין טענה שלא ניתנת לאימות ואין ממצא critical או major. שבעת הציטוטים, הסכומים, האחוזים, השנים, השמות וכיווני העסקאות תואמים לספר. ממצא נוסף, facts-08, נוגע לטקסט המוצע ב-later-editions.json ולא לסיכום: העובדות בו אומתו במסמך השאלות והתשובות של CFTC (2 אחוז לפחות במטבעות העיקריים, 5 אחוז ביתר, בתוקף מ-18.10.2010), אבל יש בו אותיות לטיניות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "ומה יעשה מי שביצע אותה כשהמצב ישתנה" },
+      "problem": "הנימוק הזה אינו בספר. וינקלשטיין אומר שאי אפשר לאמת את השמועה, ואי אפשר לשאול את הסוחר אם הוא באמת מבצע את העסקה. הוא אינו מדבר על מה שיעשה כשהמצב ישתנה.",
+      "evidence": { "url": "book-copy", "location": "פרק 11, שורות 4461-4464", "excerpt": "And you can't talk to the trader to find out if he actually takes the trade you heard about." },
+      "proposal": { "old": "איש אינו יודע אם העסקה שדיברו עליה אמיתית, ומה יעשה מי שביצע אותה כשהמצב ישתנה.", "new": "איש אינו יודע אם העסקה שדיברו עליה אמיתית, ואי אפשר לשאול את הסוחר אם הוא באמת מבצע אותה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "המורה דורש ממנו להרוויח בעבודה רגילה את חמשת אלפי הדולרים שהפסיד" },
+      "problem": "בספר המורה אומר במפורש שאינו כופה זאת על ביינס, ומציע תנאי: אם יעשה את הצעד, הלימוד יימשך. את ההתחייבות להרוויח בחזרה את חמשת אלפי הדולרים אומר ביינס עצמו (שורות 6320-6322), והמורה מסכים.",
+      "evidence": { "url": "book-copy", "location": "פרק 15, שורות 6301-6303", "excerpt": "You don't have to ever do anything that I tell you to do. I am not going to force you." },
+      "proposal": { "old": "המורה דורש ממנו להרוויח בעבודה רגילה את חמשת אלפי הדולרים שהפסיד.", "new": "המורה אינו כופה זאת עליו, אבל מתנה בכך את המשך הלימודים, וביינס מתחייב להרוויח בעבודה רגילה את חמשת אלפי הדולרים שהפסיד." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "מנקה אותו ומשרטט קו אופקי אחד" },
+      "problem": "ביינס אינו מנקה גרף. הוא יושב מול מחשב של סוחרת אחרת באולם, עובר לגרף של ארבע שעות ומשרטט עליו קו.",
+      "evidence": { "url": "book-copy", "location": "פרק 16, שורות 6579-6580", "excerpt": "So I switched over to the four-hour chart again, and drew a horizontal line across the 1.2200 mark." },
+      "proposal": { "old": "מנקה אותו ומשרטט קו אופקי אחד", "new": "הפעם בלי ערימת הכלים, ומשרטט קו אופקי אחד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "גם שכר הטרחה של המנטור מתגלה ברגע הזה, והוא אינו כסף" },
+      "problem": "שכר הטרחה אינו מתגלה בזמן ההצעה. ההצעה היא בפרק 22, והשיחה על התשלום היא בפרק 23, יותר משבועיים אחריה ובמקום אחר.",
+      "evidence": { "url": "book-copy", "location": "פרק 23, שורות 8245-8246 ו-8310-8314", "excerpt": "Two more weeks passed. I hired a replacement at the law firm" },
+      "proposal": { "old": "גם שכר הטרחה של המנטור מתגלה ברגע הזה, והוא אינו כסף.", "new": "בפרק האחרון מתגלה גם שכר הטרחה של המנטור, והוא אינו כסף." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "לאשתו, ג'יני, הוא אינו מגלה." },
+      "problem": "נכון רק בהתחלה. בלילה שאחרי העסקה הראשונה הוא מספר לה על הפרסומת, על הקנייה ועל הרווח. בלי זה לא ברור איך בפסקה 5 היא מציעה למשוך חלק מהכסף.",
+      "evidence": { "url": "book-copy", "location": "פרק 2, שורות 903-906", "excerpt": "I explained the late night commercial, the clandestine purchase, the all-nighter at the office when I learned to use the software" },
+      "proposal": { "old": "לאשתו, ג'יני, הוא אינו מגלה.", "new": "לאשתו, ג'יני, הוא מספר על כך רק אחרי הרווח הראשון." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "רק כמה ימים מאוחר יותר, אחרי שכבר סחר" },
+      "problem": "לפי רצף הפרקים ההסבר בא יומיים אחרי העסקה הראשונה: ביום השני הוא מבקר באולם המסחר, ולמחרת הוא אוכל צהריים עם קרייג. לא 'כמה ימים'.",
+      "evidence": { "url": "book-copy", "location": "פרק 3, שורה 1471; פרק 5, שורה 1692", "excerpt": "I had started with $1,000 a day ago, and now I had $1,700" },
+      "proposal": { "old": "רק כמה ימים מאוחר יותר", "new": "רק יומיים מאוחר יותר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 5, "quote": "ביינס מסיק שהוא חכם מהתוכנה, ומדמיין בית קיץ ובריכה." },
+      "problem": "סדר האירועים הפוך: החלום על בית הקיץ והבריכה בא כשהרווח מופיע על המסך, לפני שהעסקה נסגרת ולפני שהטעות מתגלה.",
+      "evidence": { "url": "book-copy", "location": "פרק 1, שורות 729-734, לעומת 752-758", "excerpt": "on the way to our summer home in the Hamptons; then I could see myself diving into an oval of midnight blue water" },
+      "proposal": { "old": "ביינס מסיק שהוא חכם מהתוכנה, ומדמיין בית קיץ ובריכה.", "new": "ביינס, שכבר הספיק לדמיין בית קיץ ובריכה, מסיק שהוא חכם מהתוכנה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "later-editions.json: proposed_he" },
+      "problem": "הטקסט המוצע להוספה, לא הסיכום עצמו. העובדות נכונות לפי המקור הרשמי, אבל הביטוי 'ה-CFTC' הוא באותיות לטיניות ואסור בטקסט המוקרא (כלל 4 ב-tts-rules). בנוסף, הודעה 5883-10 מאשרת את התאריך ואת עצם דרישת הפיקדון, אך לא את האחוזים; הם מופיעים רק במסמך השאלות והתשובות. אם מוסיפים את הפסקה, יש לעדכן גם את פרק המקורות, שאומר כיום שלא נוסף מידע מחוץ לספר.",
+      "evidence": { "url": "https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrule_qa", "excerpt": "the release specifies a minimum 2 percent security deposit in the case of major currencies" },
+      "proposal": "אם מאמצים את הפסקה: להחליף את 'לפי הרשות האמריקאית למסחר בחוזים עתידיים, ה-CFTC, מאז אוקטובר' ב'לפי הרשות האמריקאית למסחר בחוזים עתידיים, מאז אוקטובר', ולהוסיף לפרק המקורות את שני הקישורים ואת המשפט שהפסקה על כללי המינוף אינה מהספר.",
+      "confidence": 0.9
+    }
+  ]
+}

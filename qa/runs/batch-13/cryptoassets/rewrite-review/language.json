@@ -1,0 +1,23 @@
+{
+  "book": "cryptoassets",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "עברית בהירה וטבעית להקראה, והמונחים מוסברים ועקביים. בפסקה 34 \"מהחדשות\" משנה את המשמעות, ויש כמה תיקוני דקדוק וניסוח. שם הספר בעברית (קריפטו־נכסים מול נכסי קריפטו) כבר שאלה q1.",
+  "findings": [
+    {"id": "language-01", "dimension": "language", "severity": "major", "location": {"paragraph": 34, "quote": "ומקבלים חלק ניכר מהחדשות"}, "problem": "\"מהחדשות\" יישמע כ\"news\". הכוונה ליחידות החדשות שנוצרות.", "evidence": {"url": "book-copy", "excerpt": "masternodes receive 45 percent of each block reward, which means that of the new supply of dash (lines 7492-7493)"}, "proposal": {"old": "ומקבלים חלק ניכר מהחדשות", "new": "ומקבלים חלק ניכר מהיחידות החדשות"}, "confidence": 1},
+    {"id": "language-02", "dimension": "language", "severity": "minor", "location": {"paragraph": 16, "quote": "מה ימנע ממשלה חזקה"}, "problem": "חסרה מילת היחס: \"מה ימנע מממשלה לדרוש\".", "proposal": {"old": "מה ימנע ממשלה חזקה לדרוש", "new": "מה ימנע מממשלה חזקה לדרוש"}, "confidence": 1},
+    {"id": "language-03", "dimension": "language", "severity": "minor", "location": {"paragraph": 11, "quote": "וחילק פי ארבעה יחידות"}, "problem": "\"חילק\" נשמע כחלוקה בין אנשים. הכוונה להנפקה של פי ארבעה יחידות.", "evidence": {"url": "book-copy", "excerpt": "four times as many units outstanding (line 2392)"}, "proposal": {"old": "וחילק פי ארבעה יחידות", "new": "והנפיק פי ארבעה יותר יחידות"}, "confidence": 0.85},
+    {"id": "language-04", "dimension": "language", "severity": "minor", "location": {"paragraph": 20, "quote": "פי שלושה מאי טי אנד טי"}, "problem": "\"מאי טי\" עלול להישמע כ\"מאי\" (החודש).", "proposal": {"old": "תנודתי כמעט פי שלושה מאי טי אנד טי", "new": "תנודתי כמעט פי שלושה ממניית אי טי אנד טי"}, "confidence": 0.85},
+    {"id": "language-05", "dimension": "language", "severity": "minor", "location": {"paragraph": 13, "quote": "קבוצה אחרת מתחרה על פרטיות"}, "problem": "\"קבוצה אחרת\" לא ברורה, ובהמשך \"מבין השלושה\" בא לפני שהמאזין יודע שיש שלושה.", "proposal": {"old": "קבוצה אחרת מתחרה על פרטיות", "new": "שלושה נכסים אחרים מתחרים על פרטיות"}, "confidence": 0.85},
+    {"id": "language-06", "dimension": "language", "severity": "minor", "location": {"paragraph": 45, "quote": "שותפו של ברניסקה להקמת חברת ההשקעות"}, "problem": "\"חברת ההשקעות\" שימשה בפסקה 2 את ארק, והמאזין יחשוב שמדובר בה.", "proposal": {"old": "שותפו של ברניסקה להקמת חברת ההשקעות", "new": "שותפו של ברניסקה להקמת החברה המתמחה בנכסי קריפטו"}, "confidence": 0.75},
+    {"id": "language-07", "dimension": "language", "severity": "minor", "location": {"paragraph": 46, "quote": "במיזם שהוא של כולם"}, "problem": "\"מיזם שהוא של כולם\" לא ברור. המונח המקובל למבחן הזה הוא מיזם משותף.", "evidence": {"url": "book-copy", "excerpt": "The investment of money is in a common enterprise (line 11611)"}, "proposal": {"old": "כסף במיזם שהוא של כולם", "new": "כסף במיזם משותף"}, "confidence": 0.9},
+    {"id": "language-08", "dimension": "language", "severity": "minor", "location": {"paragraph": 35, "quote": "אולי צריך לחפש אחר"}, "problem": "\"לחפש אחר\" נשמע כ\"לחפש אַחַר\" קטוע.", "proposal": {"old": "אולי צריך לחפש אחר.", "new": "אולי צריך לחפש נכס אחר."}, "confidence": 0.95},
+    {"id": "language-09", "dimension": "language", "severity": "minor", "location": {"paragraph": 23, "quote": "חילק את הנכסים לשלוש קבוצות על"}, "problem": "בלי מקף, \"קבוצות על\" נקרא כמילת היחס \"עַל\".", "proposal": {"old": "לשלוש קבוצות על.", "new": "לשלוש קבוצות־על."}, "confidence": 0.9},
+    {"id": "language-10", "dimension": "language", "severity": "minor", "location": {"paragraph": 18, "quote": "נפלו מניות ואגרות חוב"}, "problem": "כתיב לא אחיד: \"אגרות חוב\" ו\"איגרות חוב\", לעיתים באותה פסקה.", "proposal": {"old": "נפלו מניות ואגרות חוב", "new": "נפלו מניות ואיגרות חוב"}, "confidence": 0.95},
+    {"id": "language-11", "dimension": "language", "severity": "style", "location": {"paragraph": 43, "quote": "הייתה נאמנות של חברת גרייסקייל"}, "problem": "\"נאמנות\" כשם של מוצר נשמעת כ\"loyalty\".", "proposal": {"old": "הייתה נאמנות של חברת גרייסקייל", "new": "הייתה קרן במבנה של נאמנות, של חברת גרייסקייל"}, "confidence": 0.5}
+  ],
+  "glossary_candidates": [
+    {"en": "Satoshi Nakamoto", "he": "סאטושי נקמוטו", "variants": []},
+    {"en": "Vitalik Buterin", "he": "ויטליק בוטרין", "variants": []}
+  ]
+}

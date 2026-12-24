@@ -1,0 +1,109 @@
+{
+  "book": "candlestick-charting-for-dummies",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: תבניות נרות הן כלי מסחר יעיל, הן אמינות יותר בצירוף כלים טכניים, ומכיוון שאותות נכשלים צריך כללים ופקודת עצירה. הסיכום מציג אותה נאמנה. הדוגמאות, העסקאות האישיות ומיקומי העצירה נבדקו מול העותק, והסטיות שנמצאו קטנות: סייגים שנשמטו, הכללה אחת רחבה מדי ומסקנה אחת של הסוקר בלי סימון. אין תוכן מומצא. 6 ציטוטים, כולם עד 25 מילים. לא נמצא ניסוח של ייעוץ השקעות ולא טענה פוגענית על אדם חי. ה-blurb המוצע ב-q1 תואם לספר ולגוף הסיכום. הסיכום אינו מזכיר את דרישת 25,000 הדולר, ולכן הפסקה השנייה ב-later-editions.json אינה נחוצה.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "אחר כך המחיר דווקא ירד, כפי שהתבנית רמזה." },
+      "problem": "המשפט מתאר שתי דוגמאות כאילו בשתיהן באה ירידה כפי שהתבנית רמזה. בדוגמה הראשונה (RIG) המחבר כותב שמגמת העלייה נשארה, ורק במשך כמה ימים הגרף נראה כמו שינוי מגמה. רק בשנייה (DIA) הוא אומר שבדיעבד היה אפשר להרוויח.",
+      "evidence": { "url": "book-copy", "location": "שורות 5940-5963, 6058-6063", "excerpt": "This bearish harami fails pretty quickly, and the uptrend stays intact." },
+      "proposal": { "old": "אחר כך המחיר דווקא ירד, כפי שהתבנית רמזה.", "new": "באחת מהן הגרף עוד נראה לכמה ימים כמו שינוי מגמה, ובאחרת התברר בדיעבד שהיה אפשר להרוויח." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "כל עוד המדד לא עבר את חמישים, העצירה נשארת במקום שקבעה התבנית." },
+      "problem": "נשמט סייג: המחבר מציג את כלל החמישים לעסקאות קנייה קצרות טווח בלבד. בסיכום הוא נשמע ככלל יציאה כללי.",
+      "evidence": { "url": "book-copy", "location": "שורות 9340-9342", "excerpt": "For short-term long trades involving the RSI, I begin to look for an exit point when the RSI trades over 50." },
+      "proposal": { "old": "כל עוד המדד לא עבר את חמישים", "new": "הוא מתאר אותו לעסקאות קנייה קצרות טווח. כל עוד המדד לא עבר את חמישים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "לכן הוא מזהיר ממכירה בחסר כשיטה עיקרית." },
+      "problem": "מופיעה רק האזהרה. המחבר אומר באותו משפט שמכירה בחסר צריכה להיות חלק מכל תוכנית מסחר או השקעה, ובפרק 16 דוחה את הטענה שהיא רק לאנשי מקצוע. גם ה\"לכן\" אינו מדויק: הנימוקים בספר הם ההפסד הלא מוגבל והמגמה ארוכת הטווח, ולא בועת הדוט קום.",
+      "evidence": { "url": "book-copy", "location": "שורות 5691-5697, 11112-11114", "excerpt": "I do believe that shorting should be part of any trading or investing program" },
+      "proposal": { "old": "לכן הוא מזהיר ממכירה בחסר כשיטה עיקרית.", "new": "מכירה בחסר צריכה לדעתו להיות חלק מתוכנית המסחר, אבל הוא מזהיר ממנה כשיטה עיקרית." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "הוא מספר שהתקשה מאוד למצוא לתבנית הזאת דוגמה שנכשלה." },
+      "problem": "המחבר אומר זאת רק על הבליעה השורית. בסיכום זה נשמע כטענה על התבנית בשתי גרסאותיה, ומיד אחר כך מדובר בשתיהן. לגרסה הדובית הוא מביא כישלון מהיר, בלי לומר שהתקשה למצוא אותו.",
+      "evidence": { "url": "book-copy", "location": "שורות 4940-4942, 5756-5761", "excerpt": "I had an extremely tough time finding a bullish engulfing pattern that didn't work out profitably if it was correctly traded." },
+      "proposal": { "old": "למצוא לתבנית הזאת דוגמה שנכשלה", "new": "למצוא לגרסה השורית דוגמה שנכשלה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "שלושת האותות נראו נכונים מראש, ומה שהבדיל ביניהם היה ההמשך." },
+      "problem": "זו מסקנה של הסוקר, בלי סימון, והיא נשמעת כדברי המחבר. המחבר דווקא מדגיש שלכל אות היו מאפיינים משלו: דוג'י, דוג'י מצבה ושלושה מבפנים דובית. ההצעה מחליפה אותה בתיאור שיש לו בסיס בספר.",
+      "evidence": { "url": "book-copy", "location": "שורות 10021-10062", "excerpt": "there are three potential actionable signals in a row, each with its own unique characteristics" },
+      "proposal": { "old": "שלושת האותות נראו נכונים מראש, ומה שהבדיל ביניהם היה ההמשך.", "new": "התבנית הייתה שונה בכל פעם, אבל בשלושתן היא הופיעה בקניית יתר, יחד עם חצייה של הקווים כלפי מטה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "הוא מכיר סוחרים שמסתפקים בנרות, אבל סבור שהצירוף אמין יותר." },
+      "problem": "הסיכום מביא את הסתייגות המחבר מיתרון של נרות לבדם (פסקאות 1 ו-5), אבל לא את טענתו המפורשת שתבניות הנרות לבדן הוכחו ככלי אמין. בלי זה עמדתו נשמעת ספקנית יותר משהיא. צריך להביא את הטענה בייחוס אליו.",
+      "evidence": { "url": "book-copy", "location": "שורות 601-603, 8505-8510", "excerpt": "Although candlestick patterns alone have proven to be reliable trading tools" },
+      "proposal": { "old": "הוא מכיר סוחרים שמסתפקים בנרות, אבל סבור שהצירוף אמין יותר.", "new": "לטענתו, תבניות הנרות הוכיחו את עצמן ככלי אמין גם לבדן, ויש סוחרים שמסתפקים בהן. אבל הצירוף, הוא סבור, אמין יותר לעיתים קרובות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "לכל תבנית הוא מצרף מקרה שהצליח ומקרה שנכשל." },
+      "problem": "המאזין שומע עשרות דוגמאות, אבל ההערה שהמחבר בחר אותן ושאין בספר בדיקה סטטיסטית של התבניות נמצאת רק בפרק המקורות, שאינו מוקרא. חיפוש בעותק מעלה אזכורים כלליים בלבד של בדיקה לאחור, בלי תוצאות לתבניות.",
+      "evidence": { "url": "book-copy", "location": "שורות 507-515, 11012-11014, 11241-11245", "excerpt": "every example I present is one that I found while searching through actual charts" },
+      "proposal": { "old": "לכל תבנית הוא מצרף מקרה שהצליח ומקרה שנכשל.", "new": "לכל תבנית הוא מצרף לפחות מקרה אחד שהצליח ומקרה אחד שנכשל. אלה דוגמאות שהוא בחר, והספר אינו מביא בדיקה סטטיסטית של התבניות." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 5, "quote": "מכאן גם שתי החולשות שהוא מוצא בגרף הנרות." },
+      "problem": "המחבר מציג אותן כחולשות קלות ואפשריות. הסיכום משמיט את ההמעטה.",
+      "evidence": { "url": "book-copy", "location": "שורות 1299-1301", "excerpt": "I offer a couple of minor potential chinks in the candlestick chart's armor" },
+      "proposal": { "old": "מכאן גם שתי החולשות שהוא מוצא בגרף הנרות.", "new": "מכאן גם שתי חולשות, קלות בעיניו, שהוא מוצא בגרף הנרות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 12, "quote": "ליד המסך שלו הדביק ציטוט" },
+      "problem": "לפי הספר הציטוט הודבק על המסך, ולא לידו.",
+      "evidence": { "url": "book-copy", "location": "שורות 4210-4211", "excerpt": "I taped the following quote from Zen in the Markets by Edward A. Toppel to the monitor on my trading desk" },
+      "proposal": { "old": "ליד המסך שלו הדביק ציטוט", "new": "על המסך שבשולחן המסחר שלו הדביק ציטוט" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 23, "quote": "שמי שלא הציב עצירה ספג את כולה" },
+      "problem": "המחבר אומר שמי שקנה ולא הציב עצירה הפסיד יותר משיכול היה לשאת. הוא אינו אומר שספג את כל הירידה.",
+      "evidence": { "url": "book-copy", "location": "שורות 5485-5488", "excerpt": "failed to put a stop at the low of the setup day, you lost more than you could bear" },
+      "proposal": { "old": "שמי שלא הציב עצירה ספג את כולה", "new": "שמי שלא הציב עצירה הפסיד בה הרבה" },
+      "confidence": 0.7
+    }
+  ]
+}

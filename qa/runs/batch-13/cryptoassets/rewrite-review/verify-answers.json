@@ -1,0 +1,21 @@
+{
+  "book": "cryptoassets",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 4,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הגוף זהה לחלוטין ל-HEAD. ב-front matter השתנה title_he ל'נכסי קריפטו' (q1, כמו בגוף), author_he נשאר כפי שהומלץ, ונוסף ה-blurb שאושר ב-q2 מילה במילה. השקעת שני המחברים בביטקוין מופיעה בגוף (פסקת ההערות), והחלק של טטר אומת בעותק (שורות 3391-3401). edition ב-copies.json תוקן ל-2018, לפי עמוד הזכויות (שורה 359). אין ב-blurb ציווי או המלצה. lint: 0 ממצאים; 7 ציטוטים, עד 19 מילים. coverage נשאר 4 בגלל ההשמטות המתועדות בפרק המקורות. פתוח מחוץ לקובץ הספר, באחריות המתזמר: ב-qa/glossary.yml אין עדיין אף ערך עם scope לספר הזה, אף שקובץ ההנחיות אומר שהמילון עודכן, וב-q4 אושר להוסיף לו את המונחים. הגיית Burniske ו-Tatar עדיין לא אומתה, ויש להאזין לה לפני ההקלטה."
+}

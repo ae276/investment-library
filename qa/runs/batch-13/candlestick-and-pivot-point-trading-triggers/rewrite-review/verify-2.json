@@ -1,0 +1,21 @@
+{
+  "book": "candlestick-and-pivot-point-trading-triggers",
+  "round": 2,
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הכרעת סבב 2 הוחלה כלשונה בפסקה 55, והבעיה מסבב 1 נסגרה. המקור נבדק שוב דרך WebFetch (תשובה על הדף, לא הטקסט המלא): קרנות סל על תנודתיות ומטבעות קריפטוגרפיים מופיעים יחד בפתיחת הפרק הראשון של המהדורה השנייה. החלת כל ההכרעות, כולל תוספות המקורות שלהן, נותנת את הקובץ הנוכחי. ה-front matter זהה ו-lint נקי. המשפט נשמע היטב, ו'שלה' מפנה למהדורה השנייה. accuracy נשאר 4 בגלל year (2006 במקום 2007, q1 פתוחה). structure ירד מ-5 ל-4 בלי שינוי בטקסט: ה-blurb חסר (q2 פתוחה), וכך נקבע גם בשני הכרכים של Harmonic Trading."
+}

@@ -1,0 +1,40 @@
+{
+  "slug": "harmonic-trading-volume-two",
+  "copy_edition": "כרך שני, FT Press (Pearson), 2010",
+  "later_editions": [
+    {
+      "edition": "אוסף דיגיטלי Turning Patterns into Profits: שני הכרכים וספר נוסף על ניתוח נפח; הדף אינו מציין שינוי בתוכן",
+      "year": 2012,
+      "publisher": "Pearson",
+      "isbn": "9780133068665",
+      "source_url": "https://oreilly.com/library/view/turning-patterns-into/9780133068665"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "הכרך יצא במאי 2010, ולא נמצאה לו מהדורה מתוקנת.",
+      "source_url": "https://www.oreilly.com/library/view/harmonic-trading-volume/9780132171762/",
+      "evidence": "דף הספר: Pearson, מאי 2010, ISBN 9780132171762."
+    },
+    {
+      "fact_he": "גרסה מוקדמת של הכרך יצאה ב-2007 בשם Harmonic Trading of the Financial Markets. מהדורת 2010 היא המאוחרת.",
+      "source_url": "https://cmtassociation.org/?p=2666",
+      "evidence": "רשימת הספרים בדף המחבר באיגוד CMT."
+    },
+    {
+      "fact_he": "באוסף מ-2012 נמצאים שני הכרכים יחד עם Investing with Volume Analysis. לא מצוין בו עדכון לכרכים.",
+      "source_url": "https://oreilly.com/library/view/turning-patterns-into/9780133068665",
+      "evidence": "תוכן העניינים ותיאור האוסף, אפריל 2012."
+    },
+    {
+      "fact_he": "סקוט קרני מוצג כנשיא ומייסד HarmonicTrader.com, כמו בעותק.",
+      "source_url": "https://www.informit.com/authors/bio/00785552-8255-4bc2-be99-2505f59ae6f7",
+      "evidence": "דף המחבר ב-InformIT, ללא תאריך."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "אין מהדורה מאוחרת עם תוכן חדש, ולכן אין המלצה להוסיף. ייתכן שיש כרך שלישי של המחבר בהוצאה עצמית; שלושה חיפושים לא העלו מקור אמין שמאשר אותו, ולכן אין להזכירו בסיכום.  לא נמצא דיווח על פטירה, ולא נמצא בחיפוש הליך רגולטורי נגד המחבר; לא נבדק מאגר BASIC של NFA."
+}

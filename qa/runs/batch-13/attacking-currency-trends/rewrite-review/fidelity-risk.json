@@ -1,0 +1,214 @@
+{
+  "book": "attacking-currency-trends",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: הכסף הגדול במט\"ח נמצא במגמות, והסוחר הפרטי נכשל דווקא בהן. לכן צריך לצפות למגמה מתוך שוק שקט, להיכנס ליד קו גבול בסיכון ידוע, ולהישאר עד שיש סיבה בגרף לצאת. הסיכום מציג אותה נכון. כל 50 הפסקאות נבדקו מול העותק (שורות 1-10943): לא נמצאו תוכן מומצא או ייחוס הפוך, ושבעת הציטוטים המסומנים תואמים למקור וקצרים מ-25 מילים. הממצאים הם כמה סייגים שנשמטו, שני כללי מסחר שנאמרים בקול הסיכום ומשפט אחד צמוד ללשון הספר. בטקסט עצמו אין ממצא סיכון. risk-01 עוסק רק בתוספת שהוצעה ב-later-editions.json, ולא בטקסט הקיים: דעתי היא לא להוסיף לגוף המוקרא את צווי ה-CFTC נגד FXDD.",
+  "findings": [
+    {
+      "id": "risk-01",
+      "dimension": "risk",
+      "severity": "major",
+      "location": { "paragraph": 2, "quote": "מיכלובסקי גם גלוי לגבי מקום העבודה שלו" },
+      "problem": "חוות דעת על התוספת שב-later-editions.json (proposed_he), לא פגם בטקסט הקיים, ולכן השער נשאר pass. אם התוספת תיכנס כלשונה, הממצא יהיה critical. המלצה: לא להוסיף אותה לגוף המוקרא, ולהעביר לאסף להחלטה.\n\nהוגנות כלפי המחבר: הצווים הם נגד החברה, ושתי ההודעות אינן מזכירות אותו. אבל התוספת מופיעה בסיכום שהוא הדמות היחידה בו, והתקופה (דצמבר 2009 עד יוני 2011) חופפת לכתיבת הספר. בעותק (שורות 980-986) הוא מספר שעסק בחברה גם בניהול סיכונים, במכירות ובבדיקת תוכנה, כך שמאזין עלול לקשור אותו להפרה בלי שום ראיה. המשפט 'ההודעה לא מזכירה את המחבר' מקטין את הבעיה, אבל גם מעלה את השאלה.\n\nצורך של המאזין: השיטה שבספר אינה תלויה ב-FXDD, והסיכום אינו מפנה לשירותיה. ניגוד העניינים כבר נאמר בפסקה 2. הטיעון החזק בעד התוספת: הספר מסביר את רווחי החברה דרך הפער בלבד, והצו מתאר יתרון מחיר נוסף על חשבון הלקוחות. לזה די בייחוס ההסבר למחבר (fidelity-01).\n\nבעיות בנוסח המוצע: (1) חסר הסף של יותר משתי נקודות, ולכן נשמע שכל תזוזה לטובת הלקוח נדחתה. (2) חסרה התקופה. (3) לא נאמר שההליך הסתיים בהסדר. ההודעות אינן אומרות אם החברה הודתה, והצו המלא לא נבדק. (4) 'כדאי לבדוק אותו לפני שפותחים חשבון' הוא עצה למאזין בקול הסיכום, לא של המחבר. (5) הפסקה על מחזור השוק מיותרת: גודל השוק אינו מוזכר בסיכום.",
+      "evidence": {
+        "url": "https://www.cftc.gov/PressRoom/PressReleases/6697-13",
+        "excerpt": "from at least December 10, 2009, until June 2011; rejected a customer's order when the price slipped more than 2 pips in the customer's favor; filing and simultaneously settling charges. המחבר אינו מוזכר, וגם לא ב-https://www.cftc.gov/PressRoom/PressReleases/7009-14. book-copy, שורות 980-986"
+      },
+      "proposal": "לא להוסיף את proposed_he לגוף. אם אסף רוצה גילוי, משפט אחד בפרק המקורות בלבד, שאינו מוקרא: 'FXDD, מעסיקתו של המחבר בזמן הכתיבה, הגיעה ב-2013 להסדר עם ה-CFTC בעניין הפיקוח על מערכת המסחר שלה, על התקופה מדצמבר 2009 עד יוני 2011. ההודעה עוסקת בחברה ואינה מזכירה את המחבר (CFTC, Release 6697-13).' במקרה כזה צריך להתאים גם את רשימת המקורות.",
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "מיכלובסקי גם גלוי לגבי מקום העבודה שלו" },
+      "problem": "המילה 'גלוי' היא שבח של כותב הסיכום לכנות המחבר, והסבר מודל הרווח נשמע כעובדה מלאה שהסיכום ערב לה. זה התיאור של עובד החברה, וצריך לייחס אותו לו. התיקון נותן למאזין את ניגוד העניינים בלי לרמוז דבר על המחבר, ומייתר את התוספת שנדונה ב-risk-01.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 996-1002: The benefit to the market maker is that there is a bid-to-ask spread... profits are made by virtue of facilitating trade"
+      },
+      "proposal": {
+        "old": "מיכלובסקי גם גלוי לגבי מקום העבודה שלו: חברה כזאת עומדת",
+        "new": "מיכלובסקי גם מתאר את מקום העבודה שלו. לדבריו, חברה כזאת עומדת"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "הוא יודע רק שכדאי להיות מוכן, כמו אדם שלקח מטרייה כשראה עננים." },
+      "problem": "נשמט סייג מרכזי ללב השיטה. בפרק 4 המחבר אומר במפורש שציפייה למגמה אינה מובילה תמיד למגמה. בסיכום הספק היחיד הוא לגבי הכיוון, ונוצר רושם שהמגמה עצמה מובטחת.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 4220-4223: Does anticipating a trend always lead to a trend move? Not always."
+      },
+      "proposal": {
+        "old": "הוא יודע רק שכדאי להיות מוכן, כמו אדם שלקח מטרייה כשראה עננים.",
+        "new": "הוא גם מודה שהמגמה שמצפים לה לא תמיד מגיעה. לכן הוא רק מתכונן, כמו אדם שלקח מטרייה כשראה עננים."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "אין מגמה, ולכן תבוא אחת." },
+      "problem": "הניסוח ודאי יותר מהספר. באותו מקום המחבר מדבר על סיכוי, לא על ודאות.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 10104-10105: the chances are it will trend. שורה 9962: suggests a trend move is likely going forward"
+      },
+      "proposal": {
+        "old": "אין מגמה, ולכן תבוא אחת.",
+        "new": "אין מגמה, ולכן סביר שתבוא אחת."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "מי שנכנס במקום הנכון ונשאר במגמה מסכן מעט, והרווח האפשרי שלו גדול פי כמה." },
+      "problem": "טענה על יחס סיכון וסיכוי נאמרת בקול הסיכום, כעובדה. זו עמדת המחבר, והיא גם הטענה השיווקית ביותר בספר, ולכן היא צריכה ייחוס.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 3740-3747: the successful traders actually have a trading profile whereby the risk taken can be small, while the potential reward is great"
+      },
+      "proposal": {
+        "old": "מי שנכנס במקום הנכון ונשאר במגמה מסכן מעט, והרווח האפשרי שלו גדול פי כמה.",
+        "new": "לטענתו, מי שנכנס במקום הנכון ונשאר במגמה מסכן מעט, והרווח האפשרי שלו גדול פי כמה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "כל עוד המחיר נשאר בצד הנכון של הקו, המגמה חיה, וכל נגיעה בקו היא הזדמנות להצטרף בסיכון קטן." },
+      "problem": "כלל מסחר גורף בקול הסיכום, בלי ייחוס. מחוץ להקשר הוא נשמע כהנחיה למאזין לקנות בכל נגיעה בקו.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 6107-6112: Traders should use that trend line as a buying opportunity. שורות 6120-6121: Each test of the line provided a low-risk opportunity"
+      },
+      "proposal": {
+        "old": "כל עוד המחיר נשאר בצד הנכון של הקו, המגמה חיה, וכל נגיעה בקו היא הזדמנות להצטרף בסיכון קטן.",
+        "new": "לשיטתו, כל עוד המחיר נשאר בצד הנכון של הקו המגמה חיה, ונגיעה בקו היא הזדמנות להצטרף אליה בסיכון קטן."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "מיכלובסקי מנצל אותה לפעמים, בזהירות." },
+      "problem": "התדירות שונה מהספר. המחבר כותב שהוא עושה זאת לעיתים קרובות, ומסתפק ביעדים צנועים.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 7856-7858: I will often look to buy or cover some of the short position. I tend not to be too greedy."
+      },
+      "proposal": {
+        "old": "מיכלובסקי מנצל אותה לפעמים, בזהירות.",
+        "new": "מיכלובסקי מנסה לנצל אותה לעיתים קרובות, אבל מסתפק ביעדים צנועים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "הראשון: אם הסיכון המדויק אינו ידוע, אין עסקה." },
+      "problem": "תרגום כמעט מילולי של הכלל הראשון, בלי סימון, בעוד שרק הכלל השני מסומן 'בלשונו'. עדיף ניסוח עצמאי ולא ציטוט נוסף: כבר יש שבעה ציטוטים, והתקרה היא שמונה.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורה 2766: If the specific risk of a trade is not known, then don't do the trade."
+      },
+      "proposal": {
+        "old": "הראשון: אם הסיכון המדויק אינו ידוע, אין עסקה.",
+        "new": "הראשון: קודם קובעים בדיוק כמה אפשר להפסיד, ורק אחר כך נכנסים."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "הכלל קשה במיוחד לרופאים, למהנדסים ולרואי חשבון" },
+      "problem": "המחבר אינו אומר זאת על כלל האמור. הוא אומר שאנשים במקצועות האלה אינם רגילים להפסיד, ומסיק שהם זקוקים לתוכנית, לתרגול ולבקרת סיכון.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 2960-2971: accepting failure on a trade is just not part of some people's makeup... they are not used to losing. This is why having a plan"
+      },
+      "proposal": {
+        "old": "הכלל קשה במיוחד לרופאים, למהנדסים ולרואי חשבון",
+        "new": "להשלים עם הפסד קשה במיוחד לרופאים, למהנדסים ולרואי חשבון"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "אבל עכשיו, אומר מיכלובסקי, המוח שלו כבר מתוכנת לא נכון." },
+      "problem": "ייחוס של אמירה שונה מזו שבספר. המחבר כותב שהמוח מתעלם מסימני המגמה כי לא תוכנת לחפש אותם, ולא שתוכנת לא נכון.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 4450-4452: The brain ignores the bearish trend clues because it has not been programmed to look for them."
+      },
+      "proposal": {
+        "old": "אבל עכשיו, אומר מיכלובסקי, המוח שלו כבר מתוכנת לא נכון.",
+        "new": "אבל המוח שלו, אומר מיכלובסקי, לא תוכנת לחפש סימנים למגמה, ולכן הוא יתעלם מהם."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "סיבה כלכלית לא הייתה לו ביום הכניסה, וזה לא הטריד אותו." },
+      "problem": "חריף מהמקור. המחבר כותב שייתכן שלתיקון עוד אין סיבה כלכלית, ולפני כן הוא מונה גורמים כלכליים שתומכים בתיקון, כמו יצוא גרמני שנהנה מאירו חלש. הוא מדגיש רק שאינם סיבה לקנות.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 9188-9190: Although the correction may not have any fundamental reason yet, it has a key technical reason. שורות 9016-9046"
+      },
+      "proposal": {
+        "old": "סיבה כלכלית לא הייתה לו ביום הכניסה, וזה לא הטריד אותו.",
+        "new": "ייתכן, כתב, שלתיקון עוד אין סיבה כלכלית, אבל הסיבה הטכנית הספיקה לו."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "אם השוק לא הקדים ותמחר אותם" },
+      "problem": "נשמט תנאי שני שהספר מציב: שינוי ריבית מאבד ממשמעותו למטבע כשמדינות אחרות משנות אותה באותו כיוון. מטבע נסחר בזוג, ולכן התנאי חשוב להבנת הכלל.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 2118-2120: loses its currency significance if the change is done in conjunction with other countries doing the same thing"
+      },
+      "proposal": {
+        "old": "אם השוק לא הקדים ותמחר אותם",
+        "new": "אם השוק לא הקדים ותמחר אותם, ואם מדינות אחרות אינן משנות את הריבית שלהן באותו כיוון"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 46, "quote": "הוא אומר ביושר שהוא מספר את הסיפור אחרי שכבר ידוע איך נגמר" },
+      "problem": "'ביושר' הוא שבח של כותב הסיכום. הגילוי עצמו חשוב ונשאר.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 10213-10215: Needless to say, I know how the trade developed and ended in this example"
+      },
+      "proposal": {
+        "old": "הוא אומר ביושר שהוא מספר",
+        "new": "הוא מציין שהוא מספר"
+      },
+      "confidence": 0.7
+    }
+  ]
+}

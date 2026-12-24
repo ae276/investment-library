@@ -1,0 +1,9 @@
+{
+  "book": "attacking-currency-trends",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "החלת ההכרעות על before.md משחזרת במדויק את הקובץ הנוכחי: אין שינוי בלי הכרעה, אין הכרעה שלא הוחלה, וה-front matter זהה. השינויים העובדתיים אומתו מול העותק. פסקה 17: ארבעה הפסדים של 5 אחוזים הם 18.55 אחוזים ושל 3 אחוזים 11.47, בהתאם ליתרות בטבלאות 3.1 ו-3.2 (בספר כתוב חמישה), ופרק המקורות מסביר את הסטייה. פסקה 3: 250 מיליון מיוחס לספר (שורות 353-356), והכתבה ב-Christian Science Monitor נפתחה ואכן כותבת 160 מיליון. צווי ה-CFTC נגד FXDD אינם מופיעים בקובץ; השאלה (q2) פתוחה אצל אסף. lint: 0 ממצאים. structure הוא 4 כי חסר blurb (q1 פתוחה אצל אסף)."
+}

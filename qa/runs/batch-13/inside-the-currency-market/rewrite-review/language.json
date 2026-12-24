@@ -1,0 +1,110 @@
+{
+  "book": "inside-the-currency-market",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "עברית עניינית ובהירה, והמונחים ברובם מוסברים ועקביים. יש שגיאה אחת שמשבשת את המשמעות (\"ממנת\"), פסקה שהתמזגה בחסרון שורה ריקה, צורה לא אחידה של חוזה אקדמה וכמה ניסוחים לא ברורים.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 23, "quote": "ממשלה ממנת את ההוצאות באיגרות" },
+      "problem": "שגיאת כתיב: \"ממנת\" במקום \"מממנת\". בהקראה זה יישמע כ\"ממנה\" (מינוי).",
+      "proposal": { "old": "ממשלה ממנת את ההוצאות", "new": "ממשלה מממנת את ההוצאות" },
+      "confidence": 1
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "מלווה בחולשה של המטבע." },
+      "problem": "אין שורה ריקה לפני \"חוזה קדימה\", ושתי פסקאות מתמזגות לאחת (lint: 185 מילים).",
+      "proposal": { "old": "שבו הצטמצמות הפער מלווה בחולשה של המטבע.", "new": "שבו הצטמצמות הפער מלווה בחולשה של המטבע.\n" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "חוזה קדימה, או אקדמה, קובע היום שער" },
+      "problem": "המילון (טיוטה) כותב \"חוזה אקדמה\", וכך גם פרק המקורות (\"חוזי אקדמה\"). בגוף יש שלוש צורות: \"חוזים קדימה\", \"חוזה קדימה\" ו\"אקדמה\" כשם עצם.",
+      "proposal": { "old": "חוזה קדימה, או אקדמה, קובע", "new": "חוזה אקדמה, או חוזה קדימה, קובע" },
+      "also": [ { "old": "עסקאות החלף וחוזים קדימה", "new": "עסקאות החלף וחוזי אקדמה" } ],
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "בשוק נסחרו באותו רגע כשבע מאות ותשעים, קרוב מאוד" },
+      "problem": "חסר שם העצם: לא ברור מה נסחר, ושהמספר מתייחס לשנתיים.",
+      "evidence": { "url": "book-copy", "excerpt": "FX points midday 790 ... 2 year outright/Spot (lines 10959-10960)" },
+      "proposal": { "old": "בשוק נסחרו באותו רגע כשבע מאות ותשעים, קרוב מאוד", "new": "בשוק נסחרו באותו רגע לשנתיים כשבע מאות ותשעים נקודות, קרוב מאוד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "פתח קווים שדרכם" },
+      "problem": "\"קווים\" סתם אינו מובן להקשבה. הכוונה לקווי החלף.",
+      "evidence": { "url": "book-copy", "excerpt": "the U.S. Federal Reserve established currency swap lines (lines 5063-5064)" },
+      "proposal": { "old": "פתח קווים שדרכם", "new": "פתח קווי החלף, שדרכם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "עולה חמישה עשר במדינה אחת ושלושים בשנייה" },
+      "problem": "חסרה יחידה: \"חמישה עשר\" של מה.",
+      "evidence": { "url": "book-copy", "excerpt": "a bushel of wheat costs $15 in the United States and $30 in Japan (lines 2227-2228)" },
+      "proposal": { "old": "עולה חמישה עשר במדינה אחת ושלושים בשנייה", "new": "עולה חמש עשרה יחידות מטבע במדינה אחת ושלושים בשנייה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "אם גם האג\"ח השוויצריות עלו" },
+      "problem": "\"אם גם\" נקרא בקלות כ\"אף על פי\", והמשמעות כאן היא תנאי.",
+      "proposal": { "old": "אם גם האג\"ח השוויצריות עלו", "new": "אם האג\"ח השוויצריות עלו גם הן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 24, "quote": "ובהמשך הביאה הצטמצמות נוספת התאוששות נוספת" },
+      "problem": "סדר מילים מכביד וחזרה על \"נוספת\".",
+      "proposal": { "old": "ובהמשך הביאה הצטמצמות נוספת התאוששות נוספת", "new": "ובהמשך, כשהפער הצטמצם שוב, באה התאוששות נוספת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 25, "quote": "שזו הצעה מפסידה" },
+      "problem": "\"הצעה מפסידה\" הוא תרגום מילולי מאנגלית.",
+      "proposal": { "old": "שזו הצעה מפסידה", "new": "שזו גישה מפסידה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 17, "quote": "טוומי מגביל את השימוש בכלי" },
+      "problem": "הציטוט שאחריו מסייג את הכלי ואינו מגביל את השימוש בו.",
+      "proposal": { "old": "טוומי מגביל את השימוש בכלי", "new": "טוומי מסייג את הכלי" },
+      "confidence": 0.65
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Brian Twomey", "he": "בריאן טוומי", "variants": [] },
+    { "en": "repurchase agreement (repo)", "he": "הסכם רכישה חוזרת, ריפו", "variants": [] },
+    { "en": "forward points", "he": "נקודות אקדמה", "variants": [] },
+    { "en": "swap lines", "he": "קווי החלף", "variants": [] },
+    { "en": "TIBOR", "he": "טיבור", "variants": [] },
+    { "en": "EURIBOR", "he": "יוריבור", "variants": [] }
+  ]
+}

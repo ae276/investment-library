@@ -1,0 +1,27 @@
+{
+  "slug": "trade-like-a-pro",
+  "copy_edition": "מהדורה ראשונה, John Wiley & Sons, 2009",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "הספר יצא באפריל 2009 במהדורה ראשונה. לא נמצאה מהדורה מאוחרת יותר.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/trade-like-a-pro-978-0-470-28735-4",
+      "evidence": "1st Edition, April 2009, ISBN 978-0-470-28735-4, 288 עמודים."
+    },
+    {
+      "fact_he": "דף ההוצאה מציג את דרקולן כמייסד SpeculatorAcademy.com, לשעבר נשיא Liverpool Derivatives Group במשך שמונה שנים. זה תיאור מתקופת הספר.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/trade-like-a-pro-978-0-470-28735-4",
+      "evidence": "ביוגרפיית המחבר בדף; הדף מציין גם שהוא בורר ב-NFA."
+    },
+    {
+      "fact_he": "מ-18.10.2010 חלה בארצות הברית תקרת מינוף על סוחרי מט\"ח קמעונאיים: פיקדון של 2 אחוזים לפחות במטבעות העיקריים ו-5 אחוזים באחרים, כלומר עד 50 ל-1 ועד 20 ל-1.",
+      "source_url": "https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrule_qa",
+      "evidence": "\"minimum 2 percent security deposit in the case of major currencies\". יחסי המינוף הם חישוב שלנו."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "אין מהדורה חדשה, ולכן אין תוספת. לעורך: העותק אומר שהמינוף במט\"ח מגיע עד 500 ל-1. אם הסיכום מביא את המספר, יש לייחס אותו לזמן הספר, ואפשר להוסיף את תקרת ה-CFTC (המקור בממצאים). חיפוש בעותק לא מצא אזכור של כלל הסוחר היומי או של סליקה בשלושה ימים, ולכן שינויי הכללים אינם נוגעים לו. תפקיד המחבר: לכתוב \"בעת כתיבת הספר\". לא נמצא מקור אמין ועדכני על דרקולן, ולא דיווח על פטירה."
+}

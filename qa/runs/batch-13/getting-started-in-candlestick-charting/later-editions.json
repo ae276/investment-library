@@ -1,0 +1,22 @@
+{
+  "slug": "getting-started-in-candlestick-charting",
+  "copy_edition": "John Wiley & Sons, 2008",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "לא נמצאה מהדורה מאוחרת. ספרה הבא של המחברת, Profiting from Market Trends (Wiley, פברואר 2014), הוא ספר אחר על ניתוח מגמות, ובו נרות יפניים הם נושא אחד בפרק 5.",
+      "source_url": "https://www.oreilly.com/library/view/-/9781118727003/",
+      "evidence": "דף הספר ותוכן העניינים: Early Trend Reversal Warnings כולל דפוסי היפוך בנרות."
+    },
+    {
+      "fact_he": "בפברואר 2010 אימצה ה-SEC הגבלה חלקית חדשה על מכירה בחסר: אחרי ירידה של 10% ביום מותר למכור בחסר רק מעל הצעת הקנייה הטובה ביותר, עד סוף יום המסחר הבא.",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2010-26-sec-approves-short-selling-restrictions",
+      "evidence": "הודעת SEC 2010-26 מ-24.2.2010 על Rule 201, \"alternative uptick rule\"."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "הספר מספר שכלל העלייה, שהגביל מכירה בחסר, בוטל ביולי אלפיים ושבע. מאז חזרה הגבלה חלקית. לפי רשות ניירות הערך האמריקאית, מאז הכלל שאושר באלפיים ועשר, כשמניה יורדת בעשרה אחוזים או יותר ביום אחד, אפשר למכור אותה בחסר רק במחיר שגבוה מהצעת הקנייה הטובה ביותר, עד סוף יום המסחר הבא.",
+  "placement": "רק אם הסיכום עוסק במכירה בחסר או בביטול כלל העלייה, בצמוד לשם. אם אינו עוסק בכך, אין צורך להוסיף דבר.",
+  "sources_md": "- [SEC: Short Selling Restrictions, Press Release 2010-26](https://www.sec.gov/newsroom/press-releases/2010-26-sec-approves-short-selling-restrictions)",
+  "notes": "אין כאן מהדורה חדשה אלא תיקון לכלל שהתיישן בעותק. דף הביוגרפיה של המחברת בספר מ-2014 לא נפתח, ולכן אין לי מידע מאומת על תפקידה היום. לא נמצא דיווח על פטירה או ממצא רגולטורי."
+}

@@ -1,0 +1,9 @@
+{
+  "book": "essentials-of-foreign-exchange-trading",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "verify-01 ו-verify-02 הוחלו כלשונם ופתרו את הבעיה: אחרי כל פרט שאינו מן הספר ברור עכשיו שהסיכום חזר לספר. השוואה לנוסח שנבדק בסבב 1 מראה ששני התיקונים האלה הם השינוי היחיד בקובץ. ה-front matter לא השתנה וה-lint נקי. structure נשאר 4 כי עדיין אין blurb (q1 פתוחה); language נשאר 4 בגלל המונחים וההגייה של טרוויזני שלא אושרו (q2 פתוחה)."
+}

@@ -1,0 +1,179 @@
+{
+  "book": "trading-for-dummies",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של גריפיס ואפשטיין: אדם פרטי יכול לסחור במניות כמו שמנהלים עסק, אם הוא משלב נתונים כלכליים עם גרפים ויוצא מהר מהפסדים לפי תוכנית שנקבעה מראש. הסיכום מציג אותה נכון, עם האזהרות וההודאות של המחברים. אין תוכן מומצא, אין ייעוץ השקעות ואין טענה על אדם חי בשמו. שמונת הציטוטים מסומנים, תואמים לעותק וקצרים מ-25 מילים. הממצא המהותי היחיד: בדוגמת השבוע של דצמבר 2008 נשמט המדד שסתר את מסקנת הסוחר. השאר הם סייגים שנשמטו וייחוסים חסרים, כולם ניתנים לתיקון נקודתי.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 42, "quote": "והמתנד עמוק מתחת לאפס." },
+      "problem": "הסיכום מונה רק את הסימנים שתומכים במסקנת הסוחר. הספר פותח את הרשימה במילים שהתמונה מעורבת, וכותב שמדד האחוז השורי סימן באותו זמן שוק עולה מאושר בכל המדדים הרחבים. זה המדד שפסקה 38 מציגה ככלי להתמודד עם הספק, ולכן ההשמטה גורמת לשיטה להיראות עקבית מכפי שהייתה. בנוסף, \"המתנד\" אינו מזוהה, ובפסקה 32 הוצגו שני מתנדים.",
+      "evidence": { "url": "book-copy", "lines": "9668-9669, 9686-9692", "excerpt": "show a mixed picture [...] The bullish percent index [...] is signaling a bull confirmed condition" },
+      "proposal": {
+        "old": "והמתנד עמוק מתחת לאפס.",
+        "new": "ומתנד ההתכנסות וההתבדרות עמוק מתחת לאפס. מדד האחוז השורי דווקא מאשר שוק עולה, והמחברים מודים שהתמונה מעורבת."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "כשהמתנד שלהם מעל האפס ומעל קו האיתות, זהו סימן לשוק עולה." },
+      "problem": "לא ברור על איזה כלי המחברים מדברים. פסקה 32 הציגה מתנד סטוכסטי ומתנד התכנסות והתבדרות, והכלל בספר נאמר רק על השני. גם קו האיתות לא הוסבר קודם.",
+      "evidence": { "url": "book-copy", "lines": "8904, 8921-8925, 7682-7683", "excerpt": "A bull market is indicated when the MACD line is greater than the zero line and greater than the trigger line." },
+      "proposal": {
+        "old": "כשהמתנד שלהם מעל האפס ומעל קו האיתות, זהו סימן לשוק עולה.",
+        "new": "כשמתנד ההתכנסות וההתבדרות מעל האפס, וגם מעל קו האיתות, שהוא ממוצע נע של המתנד עצמו, זהו בעיניהם סימן לשוק עולה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "אחרי כמה ימי ירידה, זה לעיתים קרובות סימן לקנייה." },
+      "problem": "כלל מסחר בקול הסיכום, בלי ייחוס למחברים. נשמט גם התנאי שלהם: תבנית של יום אחד היא הזדמנות רק בהתאם להיסטוריה הקרובה של המניה ולאישור ממחזור המסחר.",
+      "evidence": { "url": "book-copy", "lines": "6042-6044, 6071-6073", "excerpt": "depends on the stock's recent history and whether its trading volume confirms the pattern" },
+      "proposal": {
+        "old": "אחרי כמה ימי ירידה, זה לעיתים קרובות סימן לקנייה.",
+        "new": "אחרי כמה ימי ירידה המחברים רואים בכך לעיתים קרובות סימן לקנייה, אם גם מספר המניות שנסחרו מאשר אותו."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "מהמצב נגזרת מידת התעוזה." },
+      "problem": "הפסקה היא רצף כללים (קונים מעט, להשקיע את כל ההון, לא פותחים קניות חדשות), והייחוס הראשון למחברים מגיע רק במשפט על האשראי. היעד להשקיע את כל ההון נשמע כך כקביעה של הסיכום. ייחוס במשפט הפותח פותר את זה.",
+      "evidence": { "url": "book-copy", "lines": "9118-9126, 9144-9148", "excerpt": "In a bull market, your primary goal is to become fully invested. Your secondary goal is capital preservation." },
+      "proposal": {
+        "old": "מהמצב נגזרת מידת התעוזה.",
+        "new": "מהמצב גוזרים המחברים את מידת התעוזה, ואלה הכללים שלהם."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "אם המעבר מתבדה, ההפסד קטן." },
+      "problem": "הסיכום קובע כעובדה שההפסד יהיה קטן. בספר זו נכונות של הסוחר לקחת סיכון להפסד קטן, ולא הבטחה לגבי התוצאה.",
+      "evidence": { "url": "book-copy", "lines": "9230-9231, 9239-9240", "excerpt": "you're willing to risk a small loss if the bull market doesn't appear" },
+      "proposal": {
+        "old": "אם המעבר מתבדה, ההפסד קטן.",
+        "new": "המטרה היא שאם המעבר יתבדה, ההפסד יישאר קטן."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הספר מדגים כלל של ריצ'רד דונצ'יאן, מחלוצי המסחר לפי מגמה." },
+      "problem": "המחברים כותבים שהכללים מבוססים רק באופן חופשי על שיטתו של דונצ'יאן, ולכן ההפסד בבדיקה אינו תוצאה של הכלל שלו עצמו. הסיכום גם לא אומר שהבדיקה המודגמת נעשתה על קרן סל אחת.",
+      "evidence": { "url": "book-copy", "lines": "10534-10537, 11203-11206, 11223-11226", "excerpt": "These trading rules are loosely based on the rules for Donchian Channels" },
+      "proposal": {
+        "old": "הספר מדגים כלל של ריצ'רד דונצ'יאן, מחלוצי המסחר לפי מגמה.",
+        "new": "הספר מדגים זאת על קרן סל אחת, בכלל שמבוסס באופן חופשי על שיטתו של ריצ'רד דונצ'יאן, מחלוצי המסחר לפי מגמה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "שתי הדרכים סבירות בעיניהם, ולמתחילים הם נוטים להציע את הראשונה" },
+      "problem": "נשמט שסוחרי פוזיציה, הסוג שהספר כולו עוסק בו, נוטים לדעת המחברים לבחור דווקא בעצירה הרחבה. בלי זה המאזין מקבל רק את ההצעה למתחילים.",
+      "evidence": { "url": "book-copy", "lines": "8286-8289, 8293-8297", "excerpt": "position traders who expect to hold a trade for several weeks or months are more likely to choose the second" },
+      "proposal": {
+        "old": "שתי הדרכים סבירות בעיניהם, ולמתחילים הם נוטים להציע את הראשונה",
+        "new": "שתי הדרכים סבירות בעיניהם. סוחרי פוזיציה, הם כותבים, בוחרים לרוב בשנייה, אבל למתחילים הם נוטים להציע את הראשונה"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "מניות, לפי המחברים, הן בדיוק מלאי כזה." },
+      "problem": "\"בדיוק\" חזק מדי. המחברים מציינים מיד אחרי ההשוואה שיש הבדלים: הסוחר אינו קובע את מחיר הסחורה, השוק קובע אותו.",
+      "evidence": { "url": "book-copy", "lines": "8082-8092", "excerpt": "you may find that some factors differ [...] You can't set the price of merchandise; the market does it for you." },
+      "proposal": {
+        "old": "מניות, לפי המחברים, הן בדיוק מלאי כזה.",
+        "new": "כך, לפי המחברים, צריך הסוחר לראות את המניות שלו, אף שאת המחיר שלהן קובע השוק ולא הוא."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "הוא משמש אותם כסימן ליציאה, אחרי" },
+      "problem": "המחברים מציגים את הממוצע הארוך כאחד מכמה סימנים ליציאה. הסיכום מציג אותו כסימן יחיד.",
+      "evidence": { "url": "book-copy", "lines": "7502-7505", "excerpt": "We use a long-period SMA to provide one of several signals to exit from existing positions." },
+      "proposal": {
+        "old": "הוא משמש אותם כסימן ליציאה, אחרי",
+        "new": "הוא משמש אותם כאחד מכמה סימנים ליציאה, אחרי"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "מי שקנה ומכר באותו יום ארבע פעמים או יותר בתוך חמישה ימי עסקים סווג כסוחר יומי קבוע" },
+      "problem": "הספר קושר את הסיווג למסחר בחשבון ביטחונות. בסיכום המשפט בא מיד אחרי כלל על חשבון מזומן, ולכן נשמע שהוא חל על כל חשבון.",
+      "evidence": { "url": "book-copy", "lines": "2354-2360, 9999-10000", "excerpt": "Another risk you run when using a margin account is being classified as a pattern day trader." },
+      "proposal": {
+        "old": "מי שקנה ומכר באותו יום ארבע פעמים או יותר בתוך חמישה ימי עסקים סווג כסוחר יומי קבוע",
+        "new": "בחשבון ביטחונות, מי שקנה ומכר באותו יום ארבע פעמים או יותר בתוך חמישה ימי עסקים סווג כסוחר יומי קבוע"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "כשהמחיר חוזר וממלא את הפער, האות התבטל." },
+      "problem": "הפסקה כולה בלי ייחוס למחברים, ומשפט זה הוא כלל מסחר מוחלט בקול הסיכום. ייחוס אחד מספיק.",
+      "evidence": { "url": "book-copy", "lines": "6992-6995", "excerpt": "A gap that's filled negates the trading signal that it generated." },
+      "proposal": {
+        "old": "כשהמחיר חוזר וממלא את הפער, האות התבטל.",
+        "new": "כשהמחיר חוזר וממלא את הפער, המחברים רואים באות אות שבוטל."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "פרק קצר אחריהם סוקר את הרישיונות האמריקאיים" },
+      "problem": "פרק 20 אינו קצר: הוא משתרע על כ-16 עמודים בעותק (337 עד 352), בדומה לפרקים אחרים. הקיצור הוא של הסיכום, כפי שנאמר בפרק המקורות.",
+      "evidence": { "url": "book-copy", "lines": "14064-14066, 14672-14700", "excerpt": "Chapter 20: Trading for Others: Obtaining Trading Licenses and Certifications" },
+      "proposal": {
+        "old": "פרק קצר אחריהם סוקר את הרישיונות האמריקאיים",
+        "new": "הפרק שאחריהם סוקר את הרישיונות האמריקאיים"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 30, "quote": "המחברים מזהירים ממחלה של מתחילים, שיתוק מרוב ניתוח." },
+      "problem": "הדימוי \"מחלה\" אינו בספר, אבל המשפט מייחס אותו למחברים. הם מדברים על סיכון.",
+      "evidence": { "url": "book-copy", "lines": "7052-7053, 1153-1154", "excerpt": "As a new trader, you risk paralysis by analysis by trying to follow too many indicators." },
+      "proposal": {
+        "old": "המחברים מזהירים ממחלה של מתחילים, שיתוק מרוב ניתוח.",
+        "new": "המחברים מזהירים מתחילים מפני סיכון שהם מכנים שיתוק מרוב ניתוח."
+      },
+      "confidence": 0.7
+    }
+  ]
+}

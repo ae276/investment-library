@@ -1,0 +1,67 @@
+{
+  "slug": "trend-trading-for-a-living",
+  "copy_edition": "מהדורה ראשונה, McGraw-Hill, זכויות יוצרים 2008 (לפי דף ההוצאה יצאה ב-6.12.2007)",
+  "later_editions": [
+    {
+      "edition": "מהדורה שנייה",
+      "year": 2018,
+      "publisher": "McGraw-Hill",
+      "isbn": "9781260440706",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/trend-trading-living-second-edition-learn-skills-gain-confidence-trade-living.html"
+    },
+    {
+      "edition": "הדפסה בכריכה רכה של התוכן המעודכן (זכויות יוצרים 2019)",
+      "year": 2023,
+      "publisher": "McGraw-Hill",
+      "isbn": "9781265841829",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/trend-trading-living-pb.html"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה השנייה יצאה ב-23.11.2018, עם זכויות יוצרים 2019.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/trend-trading-living-second-edition-learn-skills-gain-confidence-trade-living.html",
+      "evidence": "דף ההוצאה: Published November 23, 2018; copyright 2019."
+    },
+    {
+      "fact_he": "לפי ההוצאה, כל שיטות המסחר מהמהדורה הראשונה עודכנו, ונוספו גישה המבוססת על נתונים פונדמנטליים וניתוחים של ביצועי עבר.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/trend-trading-living-second-edition-learn-skills-gain-confidence-trade-living.html",
+      "evidence": "תיאור הספר בדף ההוצאה. הדף אינו מציין תקופה או תוצאות."
+    },
+    {
+      "fact_he": "נוספה שיטה חדשה, Mean Reversion Setup, כלומר חזרה לממוצע.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/trend-trading-living-second-edition-learn-skills-gain-confidence-trade-living.html",
+      "evidence": "תיאור הספר: 'a brand-new system: the Mean Reversion Setup'"
+    },
+    {
+      "fact_he": "במהדורה המעודכנת עשרים ושלושה פרקים: חמש תבניות ללונג, חמש לשורט, ושתי שיטות בונוס, חזרה לממוצע ואופציות.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/trend-trading-living-pb.html",
+      "evidence": "תוכן העניינים בדף ההוצאה, חלקים שלוש וארבע; פרקים 20 ו-21 הם שיטות הבונוס."
+    },
+    {
+      "fact_he": "נוספו פרק על מכירה בחסר ופרק על ניהול כסף.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/trend-trading-living-pb.html",
+      "evidence": "תוכן העניינים: פתיחת חלק ארבע וחלק חמש. בתוכן העניינים של העותק אין פרקים נפרדים כאלה."
+    },
+    {
+      "fact_he": "האופציות הצטמצמו מארבעה פרקים בעותק לפרק אחד.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/trend-trading-living-pb.html",
+      "evidence": "פרק 21 במהדורה המעודכנת, מול פרקים 12 עד 15 בתוכן העניינים של העותק."
+    },
+    {
+      "fact_he": "ההדפסה בכריכה רכה יצאה ב-20.6.2023, עם זכויות יוצרים 2019. אין סימן לעדכון נוסף.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/trend-trading-living-pb.html",
+      "evidence": "Published June 20, 2023; copyright 2019; התיאור זהה בעיקרו לזה של המהדורה השנייה."
+    },
+    {
+      "fact_he": "קאר מוצג כמי שהיה פרופסור עם קביעות במשך שש עשרה שנה, וכיום סוחר ומפתח שיטות במשרה מלאה. בעותק הוא עדיין פרופסור מכהן.",
+      "source_url": "https://seekingalpha.com/author/thomas-carr",
+      "evidence": "פרופיל מחבר ללא תאריך, כנראה בניסוחו שלו."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "במהדורה השנייה של הספר, שיצאה בסוף אלפיים ושמונה עשרה, קאר עדכן, לפי דף ההוצאה, את כל שיטות המסחר, והוסיף גישה שמשלבת נתונים פונדמנטליים וניתוח של ביצועי העבר. נוספה גם שיטה חדשה שמבוססת על חזרה לממוצע, כלומר על ההנחה שמחיר שהתרחק מאוד מהממוצע ייטה לשוב אליו.\n\nגם המבנה השתנה. לפי תוכן העניינים שמפרסמת ההוצאה, עשר תבניות הכניסה נשארו, חמש לעלייה וחמש לירידה, ונוספו פרק על מכירה בחסר ופרק על ניהול כסף. החלק על אופציות הצטמצם לפרק אחד. הסיכום הזה נכתב מהמהדורה הראשונה, ולכן הכללים המדויקים שהוא מתאר עשויים להיות שונים במהדורה המעודכנת.",
+  "placement": "הפסקה האחרונה לפני סעיף המקורות",
+  "sources_md": "- [Trend Trading for a Living, Second Edition, McGraw-Hill](https://www.mheducation.com/highered/mhp/product/trend-trading-living-second-edition-learn-skills-gain-confidence-trade-living.html)\n- [Trend Trading for a Living, תוכן העניינים של המהדורה המעודכנת, McGraw-Hill](https://www.mheducation.com/highered/mhp/product/trend-trading-living-pb.html)",
+  "notes": "WEB: לא נראו הספרים עצמם של המהדורה השנייה, ולכן לא ידוע אילו כללים או מספרים השתנו בכל תבנית, ולא מה הראו ניתוחי הביצועים. 'עשר התבניות נשארו' נשען על השוואת תוכן העניינים לשמות התבניות בעותק, לא על התוכן. ההסבר לחזרה לממוצע הוא הסבר כללי של המונח, לא ציטוט מההוצאה. תאריכים: דף ההוצאה נותן נובמבר 2018, חנויות מציגות דצמבר 2018 או מאי 2019. ההדפסה מ-2023 מסומנת בדף ההוצאה '1st Edition', אף שתיאורה הוא של התוכן המעודכן. לעורך: טבלת 'Expected annual return' בעותק (עמודים 116 עד 118 בקובץ) נוקבת 40 אחוז ויותר בסווינג ועד 70 אחוז ויותר בסקלפינג, בלי נתונים תומכים באותו מקום. אם מביאים אותה, לייחס לקאר כציפייה ולא כתוצאה. תפקיד המחבר: 'בעת כתיבת הספר' היה פרופסור ב-Mount Union College וניהל קרן גידור קטנה. שנה: בקובץ הספר ובכרטיס כתוב 2007 (מועד היציאה), בזכויות היוצרים 2008. לא נמצאו הודעת פטירה או ממצא רגולטורי על קאר; זו תוצאה של חיפוש ברשת, לא של בדיקה שמית במאגרי SEC, FINRA או NFA."
+}

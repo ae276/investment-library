@@ -1,0 +1,27 @@
+{
+  "slug": "adventures-of-a-currency-trader",
+  "copy_edition": "John Wiley & Sons, 2007",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "כללי ה-CFTC מ-2010 קובעים לסוחר מט\"ח פרטי ביטחונות של 2% לפחות במטבעות העיקריים ו-5% בשאר, כלומר מינוף של עד 50 ועד 20 בהתאמה (ההמרה למינוף היא חישוב שלי).",
+      "source_url": "https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrule_qa",
+      "evidence": "מסמך השאלות והתשובות של CFTC: פיקדון מזערי של 2 אחוז במטבעות עיקריים ו-5 אחוז ביתר. תחילה ב-18.10.2010: https://www.cftc.gov/PressRoom/PressReleases/5883-10"
+    },
+    {
+      "fact_he": "המחזור היומי הממוצע במט\"ח: 9.6 טריליון דולר באפריל 2025, לעומת 7.5 טריליון ב-2022.",
+      "source_url": "https://www.bis.org/statistics/rpfx25_fx.htm",
+      "evidence": "סקר BIS התלת-שנתי 2025: $9.6 trillion, עלייה של 28% מ-$7.5 trillion."
+    },
+    {
+      "fact_he": "רוב בוקר מוצג כיום כסוחר ראשי ומוציא לאור ב-Daily Profit Publishing וב-Financial Wars, וכמנחה The Traders Podcast.",
+      "source_url": "https://moneyshow.com/expert/3a56a8b3e76c423d9a39d3e6537f79fe",
+      "evidence": "דף המרצה ב-MoneyShow. הדף ללא תאריכי תפקיד."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "הסיפור מתרחש בתקופה שבה ברוקרים הציעו לסוחרים פרטיים מינוף של פי מאה, ואצל הגיבור אפילו פי ארבע מאות. מאז הכללים בארצות הברית השתנו. לפי הרשות האמריקאית למסחר בחוזים עתידיים, ה-CFTC, מאז אוקטובר אלפיים ועשר נדרשים ביטחונות של שני אחוזים לפחות במטבעות העיקריים, כלומר מינוף של עד פי חמישים, וחמישה אחוזים בשאר המטבעות. גם זה מינוף גבוה, ולכן האזהרה של הספר נשארת רלוונטית.",
+  "placement": "בצמוד לפסקה על המינוף, או כפסקה אחרונה לפני סעיף המקורות. אם הסיכום אינו מזכיר מינוף במספרים, אין צורך להוסיף.",
+  "sources_md": "- [CFTC: Final Retail Forex Rule, Questions and Answers](https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrule_qa)\n- [CFTC Release 5883-10: Final Retail Forex Rules](https://www.cftc.gov/PressRoom/PressReleases/5883-10)",
+  "notes": "לא נמצאה מהדורה מאוחרת בחיפוש; לא נפתח דף הוצאה שמאשר זאת. ההמרה מאחוזי ביטחונות למינוף היא חישוב. המשפט האחרון הוא מסקנת עריכה. בעותק המספר מופיע גם כ-\"4001\" בגלל שגיאת סריקה של 400:1. לא נמצא דיווח על פטירה, ולא נמצא בחיפוש הליך רגולטורי נגד המחבר; לא נבדק מאגר BASIC של NFA."
+}

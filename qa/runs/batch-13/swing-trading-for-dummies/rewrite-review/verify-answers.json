@@ -1,0 +1,21 @@
+{
+  "book": "swing-trading-for-dummies",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הגוף זהה תו בתו למצב שלפני סבב התשובות, lint נקי, וה-blurb זהה לנוסח שאסף אישר, בלי ציווי או ייעוץ. author_he שונה ל\"עומר בסאל\" לפי q1 וכמו בגוף. ה-blurb תואם לעותק: ניהול קרנות וחשבונות מנוהלים (שורות 82-84), פרק 10 כחשוב ביותר (568), ושתי העסקאות מאפריל 2008, GFA בהפסד של 6.8 אחוזים ו-SID ברווח (11475-11485). עברית עלתה ל-5 כי פער הכתיב בשם נסגר. כל מועמדי המילון שאושרו נמצאים עכשיו ב-qa/glossary.yml עם scope לספר, והבעיה מהבדיקה הקודמת נסגרה."
+}

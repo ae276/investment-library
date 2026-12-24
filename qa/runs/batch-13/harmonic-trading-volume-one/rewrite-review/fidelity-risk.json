@@ -1,0 +1,129 @@
+{
+  "book": "harmonic-trading-volume-one",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של קרני: צורות מחיר דומות אינן אותה תבנית, ורק מדידה מדויקת של יחסי פיבונאצ'י מבדילה ביניהן ומסמנת אזור היפוך אפשרי, שאת תוצאתו קובעת התנהגות המחיר בו. הסיכום מציג אותה נאמנה, עם הסייגים של המחבר ועם הערות גלויות על היעדר נתוני הצלחה. ממצא major אחד: סיבת ההיסוס מיוחסת לקרני באופן שהספר סותר. השאר תיקוני ייחוס ודיוק קטנים. אין ממצאי סיכון: 7 ציטוטים, כולם עד 25 מילים, וההסתייגות מייעוץ מופיעה בפתיחה ובסיום. נוסח ה-blurb שהוצע ב-q1 נבדק ומתאים לספר ולגוף הסיכום.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 29, "quote": "קרני מקשר את ההיסוס לחוסר הכנה, ורואה בו כישלון של ביצוע ולא של ניתוח." },
+      "problem": "הספר אינו מסביר את ההיסוס בחוסר הכנה. הוא אומר שגם הסוחר המוכן ביותר עלול להסס, ושהכנה רק עוזרת. המשפט גם סותר את פתיחת הפסקה (\"גם כשהכול מוכן\").",
+      "evidence": { "url": "book-copy", "location": "lines 4057-4058, 4076-4077, 4113-4114", "excerpt": "even the most prepared trader can still be affected by a common problem of trade execution—hesitation" },
+      "proposal": { "old": "קרני מקשר את ההיסוס לחוסר הכנה, ורואה בו כישלון של ביצוע ולא של ניתוח.", "new": "קרני כותב שגם סוחר שהתכונן היטב עלול להסס, ורואה בזה כישלון של ביצוע. הכנה מוקדמת, לדבריו, עוזרת." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "המניה נחלשה, המחזור התייבש, ונדמה שאיש אינו רוצה בה. דווקא ברגע הזה מגיע איתות הקנייה, וקשה מאוד להאמין לו." },
+      "problem": "אחרי הציטוט המסומן באות שתי שורות שצמודות להמשך הקטע של הרסט, בלי סימון. המאזין לא יודע אם הדובר הוא הרסט, קרני או הסיכום.",
+      "evidence": { "url": "book-copy", "location": "lines 4065-4072", "excerpt": "it certainly looks as though all investor interest has completely vanished" },
+      "proposal": { "old": "המניה נחלשה, המחזור התייבש, ונדמה שאיש אינו רוצה בה. דווקא ברגע הזה מגיע איתות הקנייה, וקשה מאוד להאמין לו.", "new": "הרסט מתאר סוחר שעקב בסבלנות אחרי מניה יורדת, וכשהגיע האיתות שחיכה לו התקשה לפעול, כי נדמה היה שכולם איבדו בה עניין." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "המחיר נחלש עד היעד הראשון, מעט מתחת לאלף ושש עשרה, ונתקע." },
+      "problem": "הושמט שהמחיר ירד בהמשך אותו יום עד היעד השני. בלי זה נדמה שהכלל לסגור מוקדם נבחן והצליח במלואו, בעוד שהספר עצמו מודה שהירידה נמשכה.",
+      "evidence": { "url": "book-copy", "location": "lines 5189-5190", "excerpt": "the sharp sell-off toward the end of the day traded down to the 0.618 profit target" },
+      "proposal": { "old": "המחיר נחלש עד היעד הראשון, מעט מתחת לאלף ושש עשרה, ונתקע. המסקנה לפי הכללים הייתה לסגור ברווח קטן.", "new": "המחיר נחלש עד היעד הראשון, מעט מתחת לאלף ושש עשרה, ונתקע. המסקנה לפי הכללים הייתה לסגור ברווח קטן, אף שלקראת סוף היום הגיעה הירידה גם ליעד השני." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "שגלי מחיר סמוכים נוטים להיות קשורים זה לזה ביחס של מספר שלם וקטן" },
+      "problem": "העיקרון של הרסט עוסק במחזורים, כלומר במשך הזמן של הגלים, ולא בגלי המחיר עצמם. ההרחבה למהלכי מחיר היא של קרני.",
+      "evidence": { "url": "book-copy", "location": "lines 1274-1279", "excerpt": "The periods of neighboring waves in price action tend to be related by a small whole number." },
+      "proposal": { "old": "שגלי מחיר סמוכים נוטים להיות קשורים זה לזה ביחס של מספר שלם וקטן", "new": "שבין משכי הזמן של גלים סמוכים יש בדרך כלל יחס של מספר שלם וקטן" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "מי שמחכה לעטלף בזמן שנבנית גרטלי, יחכה למחיר שלא יגיע ויחמיץ." },
+      "problem": "טענה על דיוק התבניות נאמרת בקול הסיכום כעובדה ודאית. זו טענה של המחבר.",
+      "evidence": { "url": "book-copy", "location": "lines 890-893, 2520-2522", "excerpt": "would have calculated a lower PRZ, resulting in a missed trade" },
+      "proposal": { "old": "מי שמחכה לעטלף בזמן שנבנית גרטלי, יחכה למחיר שלא יגיע ויחמיץ. מי שנכנס לגרטלי כשמדובר בעטלף, ייכנס מוקדם מדי.", "new": "לפי קרני, מי שמחכה לעטלף בזמן שנבנית גרטלי עלול לחכות למחיר שלא יגיע. מי שנכנס לגרטלי כשמדובר בעטלף עלול להיכנס מוקדם מדי." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "מי שלא היה מוכן, החמיץ." },
+      "problem": "הספר מדבר על אפשרות להחמיץ, לא על החמצה שקרתה.",
+      "evidence": { "url": "book-copy", "location": "lines 2687-2689, 2824-2825", "excerpt": "could have resulted in a missed opportunity" },
+      "proposal": { "old": "מי שלא היה מוכן, החמיץ.", "new": "מי שלא היה מוכן, היה עלול להחמיץ." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "ואין טעם לנחש מראש אילו יצליחו" },
+      "problem": "קרני כותב שקשה לדעת מראש, לא שאין טעם. בהמשך הוא אף טוען שהתנהגות המחיר באזור נותנת סימנים לכך.",
+      "evidence": { "url": "book-copy", "location": "lines 3832-3833, 3904-3905", "excerpt": "it can be difficult to try to \"outguess the market\" and know which setups will work" },
+      "proposal": { "old": "ואין טעם לנחש מראש אילו יצליחו", "new": "ולפי קרני קשה לדעת מראש אילו יצליחו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "לכן ההכנה אצלו היא מחצית העבודה." },
+      "problem": "ההדגשה התהפכה. הספר אומר שהכנה היא רק מחצית, ושהחצי שקל להתעלם ממנו הוא הביצוע. גם הקשר הסיבתי (\"לכן\") למחיר הטיק הבא אינו בספר.",
+      "evidence": { "url": "book-copy", "location": "lines 3820-3823", "excerpt": "only half of the battle. The other part that can be easily overlooked is the execution of the trade." },
+      "proposal": { "old": "לכן ההכנה אצלו היא מחצית העבודה.", "new": "ההכנה, הוא כותב, היא רק מחצית העבודה, ואת המחצית השנייה, הביצוע, קל לשכוח." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "כאן ברור היכן טעו: אם המחיר עבר את נקודת המוצא, התבנית בטלה והעצירה מופעלת." },
+      "problem": "כלל מסחר בקול הסיכום. צריך לייחס אותו למחבר.",
+      "evidence": { "url": "book-copy", "location": "lines 2905-2907", "excerpt": "the pattern is considered violated and the stop loss is executed" },
+      "proposal": { "old": "כאן ברור היכן טעו: אם המחיר עבר את נקודת המוצא, התבנית בטלה והעצירה מופעלת.", "new": "כאן, לשיטתו, ברור היכן טעו: אם המחיר עבר את נקודת המוצא, הוא רואה בתבנית בטלה ומפעיל את העצירה." },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "פער שמדלג על כל האזור פוסל אותה." },
+      "problem": "כלל מסחר נחרץ בקול הסיכום. צריך לייחס אותו למחבר.",
+      "evidence": { "url": "book-copy", "location": "lines 4518-4523", "excerpt": "THROUGH the entire PRZ will negate a completion point of the pattern" },
+      "proposal": { "old": "פער שמדלג על כל האזור פוסל אותה.", "new": "פער שמדלג על כל האזור, לעומת זאת, פוסל אותה לשיטתו של קרני." },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "וההתייצבות שבאה אחריו סימנה את תחתית שוק הדובים של אלפיים ותשע" },
+      "problem": "טענת הצלחה של תבנית בקול הסיכום. בדוגמת הדאו המקבילה (פסקה 14) נאמר \"לפי קרני\", וכאן לא.",
+      "evidence": { "url": "book-copy", "location": "lines 3516-3517", "excerpt": "it was the defining pattern that marked the 2009 bear market low" },
+      "proposal": { "old": "וההתייצבות שבאה אחריו סימנה את תחתית שוק הדובים של אלפיים ותשע", "new": "ולפי קרני התבנית הזאת סימנה את תחתית שוק הדובים של אלפיים ותשע" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 43, "quote": "את הלקח של הפרק הוא מסכם בשני כללים" },
+      "problem": "שני הכללים מופיעים באמצע הפרק, בסוף דוגמת איי בי אם, ולא כסיכום שלו או אחרי דוגמת נאסדק.",
+      "evidence": { "url": "book-copy", "location": "lines 5568-5574", "excerpt": "Essentially, it comes down to these two rules" },
+      "proposal": { "old": "את הלקח של הפרק הוא מסכם בשני כללים", "new": "את הגישה שלו הוא מנסח באותו פרק בשני כללים" },
+      "confidence": 0.8
+    }
+  ]
+}

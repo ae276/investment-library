@@ -1,0 +1,486 @@
+{
+  "book": "harmonic-trading-volume-one",
+  "round": "rewrite",
+  "primary_source": {
+    "copy": "/home/claude/book-copies/harmonic-trading-volume-one.txt",
+    "edition": "First printing, April 2010, FT Press (Pearson Education), Upper Saddle River, NJ",
+    "year": "2010 (lines 31, 47)",
+    "isbn": "978-0-13-705150-2",
+    "line_references": "line numbers below refer to the text copy (text layer of a PDF)"
+  },
+  "reading_scope": {
+    "read_in_full": "The editor read the copy straight through, lines 1-6593: front matter, introduction, chapters 1 to 12, conclusion, bibliography and index.",
+    "not_read": "Nothing was skipped.",
+    "limits": "Charts were not seen: the text copy has only captions and stray labels. No planted link, advertisement or foreign text was found. The only addresses are the author's own site and those of people he thanks or cites (e.g. lines 114, 144-145, 1206, 1692, 3028, 4945, 5029, 5143); none is used in the summary."
+  },
+  "paragraphs": [
+    {
+      "n": 1,
+      "topic": "Opening: the book, central claim, disclaimer",
+      "lines": "10-12, 31, 1155-1157, 1225-1228, 5336-5345"
+    },
+    {
+      "n": 2,
+      "topic": "The author, first book, website, priority claims, no success-rate data",
+      "lines": "136-141, 168-171, 200-206, 295-302, 359-378, 1663-1666, 2010-2011"
+    },
+    {
+      "n": 3,
+      "topic": "Swing, retracement, extension; growth cycles",
+      "lines": "396-417, 1142-1146"
+    },
+    {
+      "n": 4,
+      "topic": "Fibonacci, nature, Gann on causes, not astrology",
+      "lines": "512-558, 594-631, 673-707, 1125-1130"
+    },
+    {
+      "n": 5,
+      "topic": "The ratios; origin of the 0.886",
+      "lines": "752-781, 872-904"
+    },
+    {
+      "n": 6,
+      "topic": "Random walk, Hurst, Elliott, strictness",
+      "lines": "434-446, 1172-1196, 1224-1239, 1271-1291"
+    },
+    {
+      "n": 7,
+      "topic": "Shape of a five-point pattern; the mid-point",
+      "lines": "266-281, 1175-1185, 1193-1196, 2447-2449"
+    },
+    {
+      "n": 8,
+      "topic": "Potential Reversal Zone (quote 1)",
+      "lines": "250-258, 1308-1329, 1345-1348"
+    },
+    {
+      "n": 9,
+      "topic": "Three stages",
+      "lines": "334-337, 456-492, 5762-5763"
+    },
+    {
+      "n": 10,
+      "topic": "AB=CD: definition, reciprocal ratios",
+      "lines": "1366-1397, 1402-1423"
+    },
+    {
+      "n": 11,
+      "topic": "Google example; time frames; retests",
+      "lines": "1426-1465, 1482-1490, 1526-1528, 1606-1612, 1716-1718"
+    },
+    {
+      "n": 12,
+      "topic": "Alternate and perfect AB=CD; warning (quote 2)",
+      "lines": "1740-1756, 1785-1810, 1881-1903"
+    },
+    {
+      "n": 13,
+      "topic": "Bat: definition and praise (quote 3)",
+      "lines": "1912-1935, 2143-2151, 2368-2387"
+    },
+    {
+      "n": 14,
+      "topic": "Bat: Dow 2003, Coca-Cola",
+      "lines": "1999-2025, 308, 2170-2174, 2236-2260"
+    },
+    {
+      "n": 15,
+      "topic": "Price over time; pattern within a pattern",
+      "lines": "2045-2068, 2205-2217"
+    },
+    {
+      "n": 16,
+      "topic": "Gartley: history and definition",
+      "lines": "2392-2414, 2423-2441"
+    },
+    {
+      "n": 17,
+      "topic": "Gartley versus Bat",
+      "lines": "884-893, 1240-1244, 2425-2446, 2517-2522, 2535-2539, 2838-2842"
+    },
+    {
+      "n": 18,
+      "topic": "Gartley: S&P 500 top; small windows (oil fund, pound)",
+      "lines": "2605-2617, 2657-2690, 2809-2830"
+    },
+    {
+      "n": 19,
+      "topic": "Retracement versus extension patterns",
+      "lines": "2899-2915"
+    },
+    {
+      "n": 20,
+      "topic": "Crab: definition",
+      "lines": "2856-2892, 3390-3421"
+    },
+    {
+      "n": 21,
+      "topic": "Crab: S&P mini-contract, July 2003; round numbers; overnight data",
+      "lines": "3004-3070"
+    },
+    {
+      "n": 22,
+      "topic": "Deep Crab",
+      "lines": "3172-3204"
+    },
+    {
+      "n": 23,
+      "topic": "Butterfly: definition, versus Crab",
+      "lines": "3426-3475, 3787-3805"
+    },
+    {
+      "n": 24,
+      "topic": "Butterfly: S&P fund 2009, Citigroup",
+      "lines": "3494-3519, 3616-3648"
+    },
+    {
+      "n": 25,
+      "topic": "Perfect versions; no guarantee",
+      "lines": "2261-2295, 2718-2750, 3301-3308, 3543-3551, 3682-3694"
+    },
+    {
+      "n": 26,
+      "topic": "Execution: same rules, three outcomes",
+      "lines": "3814-3852, 3954-3983"
+    },
+    {
+      "n": 27,
+      "topic": "Priority of numbers; initial test",
+      "lines": "3984-4014, 4022-4047"
+    },
+    {
+      "n": 28,
+      "topic": "The price of the next tick; preparation",
+      "lines": "3819-3823, 3913-3943, 4126-4134"
+    },
+    {
+      "n": 29,
+      "topic": "Hesitation, Persimmon Effect (quote 4, by Hurst)",
+      "lines": "4056-4087, 4104-4125"
+    },
+    {
+      "n": 30,
+      "topic": "Trade journal and checklist",
+      "lines": "4139-4207, 4208-4237"
+    },
+    {
+      "n": 31,
+      "topic": "Hindsight and psychology",
+      "lines": "4255-4281, 4282-4337"
+    },
+    {
+      "n": 32,
+      "topic": "Ideal reversal, Terminal Price Bar",
+      "lines": "4390-4400, 4433-4442, 4454-4463"
+    },
+    {
+      "n": 33,
+      "topic": "Warning signs: gaps, extreme expansion",
+      "lines": "4467-4523, 4571-4596, 4598-4618, 4634-4645"
+    },
+    {
+      "n": 34,
+      "topic": "Red Hat trade",
+      "lines": "4670-4716"
+    },
+    {
+      "n": 35,
+      "topic": "Splitting the position, first profit target",
+      "lines": "4732-4776"
+    },
+    {
+      "n": 36,
+      "topic": "Profit protection (quote 5), stop loss zone, trailing stop, trend line",
+      "lines": "4777-4827, 4884-4890"
+    },
+    {
+      "n": 37,
+      "topic": "Time window",
+      "lines": "4832-4883, 5165-5167"
+    },
+    {
+      "n": 38,
+      "topic": "General Electric, 2003",
+      "lines": "4929-5008"
+    },
+    {
+      "n": 39,
+      "topic": "S&P Gartley versus Diamonds Butterfly; monster reversals are not the rule",
+      "lines": "5122-5201, 5203-5267"
+    },
+    {
+      "n": 40,
+      "topic": "Management tips (quote 6)",
+      "lines": "5273-5330"
+    },
+    {
+      "n": 41,
+      "topic": "Trading failed patterns",
+      "lines": "5335-5391, 5397-5419"
+    },
+    {
+      "n": 42,
+      "topic": "Failed Dow Crab, IBM Butterfly",
+      "lines": "5424-5497, 5506-5553"
+    },
+    {
+      "n": 43,
+      "topic": "Intel, Amazon; prior support as resistance (quote 7)",
+      "lines": "5571-5577, 5611-5677, 5663-5710, 5742-5750"
+    },
+    {
+      "n": 44,
+      "topic": "Conclusion of the book; what is left out; volume two",
+      "lines": "5755-5788"
+    },
+    {
+      "n": 45,
+      "topic": "Closing summary, disclaimer",
+      "lines": "1919, 2433-2440, 2856-2858, 3438, 4255-4263, 5314-5316, 5763-5765"
+    }
+  ],
+  "quotes": [
+    {
+      "he": "כששלושה, ארבעה ואפילו חמישה מספרים מתכנסים באזור מסוים, חייבים לכבד את הסבירות הגבוהה להיפוך כלשהו",
+      "source": "lines 1314-1316: When three, four, or even five numbers come together within a specific area, you must respect the high probability for some type of reversal. (Carney quoting his first book)",
+      "en_words": 24
+    },
+    {
+      "he": "הרעיון לסחור בכל ברק שמסתיים הוא מופרך",
+      "source": "line 1899: The idea of trading every AB=CD that completes is absurd.",
+      "en_words": 10
+    },
+    {
+      "he": "תבנית העטלף היא כנראה התבנית ההרמונית הטובה מכולן",
+      "source": "line 2384: The Bat pattern is probably the best harmonic pattern of them all!",
+      "en_words": 12
+    },
+    {
+      "he": "הזמן האידאלי לקנות מניה הוא בדיוק כשהיא נראית הכי פחות מעניינת",
+      "source": "lines 4062-4063: The ideal time to buy a stock is exactly when it looks the least interesting! (Hurst, quoted by Carney)",
+      "en_words": 15
+    },
+    {
+      "he": "לעולם אל תתנו לרווח להפוך להפסד",
+      "source": "line 4782: Never let a profit become a loss.",
+      "en_words": 7
+    },
+    {
+      "he": "אם יש ספק, צאו",
+      "source": "line 5321: If in doubt, get out!",
+      "en_words": 5
+    },
+    {
+      "he": "לא כל התבניות זהות, ולא כל ההיפוכים זהים",
+      "source": "lines 5573-5574: All patterns are not the same. All reversals are not the same.",
+      "en_words": 12
+    }
+  ],
+  "proportions": {
+    "opening_and_author": "1-2",
+    "chapters_1_to_3_foundations": "3-9",
+    "chapters_4_to_8_patterns": "10-25",
+    "chapter_9_execution": "26-31",
+    "chapter_10_price_action": "32-33",
+    "chapter_11_management": "34-40",
+    "chapter_12_violations": "41-43",
+    "closing": "44-45",
+    "notes": "The pattern chapters fill more than half the book, but most of those pages are near-identical chart examples; the summary gives each pattern its idea, its defining ratio and one or two examples."
+  },
+  "background_sources": [],
+  "advice_risk_handling": [
+    "The first and last paragraphs say that the summary is not investment advice; the last one also says that it does not claim that the patterns work.",
+    "Claims of accuracy, discovery and priority are attributed to the author.",
+    "Two neutral notes say that the book gives no success-rate figures and no numerical comparison for the Bat (verified by the full reading).",
+    "The author's own caveats are kept: subjective stops in extension patterns, missed trades, hindsight, percentage of failures, small reversals more common than large ones, Citigroup's collapse not predictable from the pattern.",
+    "Failed patterns are covered in paragraphs 33 and 41-43.",
+    "The author's paid site and the measuring software are not promoted; the site is mentioned only as the origin of examples, in the past tense."
+  ],
+  "conflicts_with_previous_summary": [],
+  "confirmed_from_previous_summary": [],
+  "book_internal_notes": [
+    "Line 548: 55/34 is printed as 1.676471; the correct value is 1.6176. Not used.",
+    "Line 584: the ratio of C to A is printed as 0.618; it is 0.382. Not used.",
+    "Lines 1834 and 1874: a '1.618 XA projection' in a four-point AB=CD, which has no X; BC is meant. Not used.",
+    "Lines 2607-2611: the 2000 Bearish Gartley is said to complete 'at the index's all-time high', but a Gartley completes below its starting point. The summary says only 'just above 1,500, at the start of a three-year bear market'.",
+    "Lines 3177-3179: the Deep Crab B point 'must be' 0.886 and also is usually beyond it. The summary gives both: 0.886 or slightly more.",
+    "Lines 3799 against 3460-3470: the BC range of the Butterfly differs between the summary and the chapter. Not used.",
+    "Lines 3690-3694 against 3776-3777: a 'perfect' Butterfly example uses a 2.0 BC projection, not 1.618. Not used.",
+    "Lines 4941-4943 against 4985: the e-mail gives a first target of 32.80, the text gives 29.50. The summary uses the text's target, which follows the book's rule.",
+    "Lines 4997-4999: the stop is 'moved from 27.50', although the e-mail put it at 25.50, and a stop at 30 is said to secure 3 points (it is 2.5). The summary gives the stop levels and no profit figure.",
+    "Line 5449: the Dow example is placed in 'the 2009 bear market' at a level of 10,700. The summary gives no year.",
+    "Lines 5510-5512 and 5550: IBM completes 'just under $80' and the entry is 'under $77'. The summary gives only the nine-point bounce.",
+    "Lines 5613-5615: Intel's failed pattern is called 'Bullish' in a section on failed bearish patterns; it is a bearish one.",
+    "Lines 5726-5738: the Semiconductor example is called both a Deep Bearish Crab and a Bearish Butterfly, and its caption reverses support and resistance. Not used; the NASDAQ example is used instead.",
+    "Lines 1318-1319 against 3000-3001: a zone needs three or more numbers, but the Crab is said to rely mainly on two. The closing paragraph says 'several calculations'."
+  ],
+  "glossary_candidates": [
+    {
+      "en": "Scott Carney",
+      "he": "קרני",
+      "note": "new; first name סקוט at first mention, as in author_he; for both volumes"
+    },
+    {
+      "en": "Jim Kane",
+      "he": "ג'ים קיין",
+      "note": "new"
+    },
+    {
+      "en": "J. M. Hurst",
+      "he": "הרסט",
+      "note": "new; same spelling as in מעריך הרסט, but a different person"
+    },
+    {
+      "en": "Red Hat",
+      "he": "רד האט",
+      "note": "new; the company"
+    },
+    {
+      "en": "harmonic trading (Carney)",
+      "he": "מסחר הרמוני",
+      "note": "new; as in title_he"
+    },
+    {
+      "en": "harmonic pattern (Carney)",
+      "he": "תבנית הרמונית",
+      "note": "new"
+    },
+    {
+      "en": "Potential Reversal Zone, PRZ (Carney)",
+      "he": "אזור ההיפוך האפשרי",
+      "note": "new; in the body also 'האזור' after first mention; no initials"
+    },
+    {
+      "en": "AB=CD pattern (Carney)",
+      "he": "הברק",
+      "note": "same name as in trade-what-you-see; this book has no nickname"
+    },
+    {
+      "en": "Alternate AB=CD pattern (Carney)",
+      "he": "הברק החלופי",
+      "note": "new"
+    },
+    {
+      "en": "Perfect AB=CD pattern (Carney)",
+      "he": "הברק המושלם",
+      "note": "new; 'perfect' is מושלם for every pattern, 'ideal' is אידאלי"
+    },
+    {
+      "en": "Bat pattern (Carney)",
+      "he": "העטלף",
+      "note": "new; completes at a 0.886 retracement"
+    },
+    {
+      "en": "Gartley pattern (Carney)",
+      "he": "גרטלי",
+      "note": "same name as in trade-what-you-see; feminine; midpoint 0.618, completion 0.786"
+    },
+    {
+      "en": "Crab pattern (Carney)",
+      "he": "הסרטן",
+      "note": "new; first mention says 'על שם בעל החיים', because the word also names the disease"
+    },
+    {
+      "en": "Deep Crab pattern (Carney)",
+      "he": "הסרטן העמוק",
+      "note": "new"
+    },
+    {
+      "en": "Butterfly pattern (Carney)",
+      "he": "הפרפר",
+      "note": "same name as in trade-what-you-see; here only the 1.27 extension"
+    },
+    {
+      "en": "Three Drives pattern (Carney)",
+      "he": "שלוש הדחיפות",
+      "note": "same name as in trade-what-you-see; only mentioned here"
+    },
+    {
+      "en": "B point, mid-point (Carney)",
+      "he": "נקודת האמצע",
+      "note": "new"
+    },
+    {
+      "en": "X, initial point (Carney)",
+      "he": "נקודת המוצא",
+      "note": "as in trade-what-you-see"
+    },
+    {
+      "en": "D point, completion point (Carney)",
+      "he": "נקודת הסיום",
+      "note": "as in trade-what-you-see"
+    },
+    {
+      "en": "price leg",
+      "he": "מהלך",
+      "note": "as swing in trade-what-you-see"
+    },
+    {
+      "en": "retracement",
+      "he": "נסיגה",
+      "note": "as in trade-what-you-see"
+    },
+    {
+      "en": "Fibonacci projection or extension (Carney)",
+      "he": "הארכה",
+      "note": "new; the measure, not the pattern family"
+    },
+    {
+      "en": "retracement pattern (Carney)",
+      "he": "תבנית נסיגה",
+      "note": "new; Bat and Gartley"
+    },
+    {
+      "en": "extension pattern (Carney)",
+      "he": "תבנית התרחבות",
+      "note": "as in trade-what-you-see; Crab and Butterfly"
+    },
+    {
+      "en": "Terminal Price Bar, T-bar (Carney)",
+      "he": "עמודת הסיום",
+      "note": "new; price bar is עמודה"
+    },
+    {
+      "en": "Initial Profit Objective, IPO (Carney)",
+      "he": "יעד הרווח הראשון",
+      "note": "new; never the initials, which mean a public offering"
+    },
+    {
+      "en": "Profit Protection Zone (Carney)",
+      "he": "אזור ההגנה על הרווח",
+      "note": "new"
+    },
+    {
+      "en": "Stop Loss Zone (Carney)",
+      "he": "אזור עצירת ההפסד",
+      "note": "new"
+    },
+    {
+      "en": "0.382 trailing stop (Carney)",
+      "he": "עצירה נגררת",
+      "note": "existing glossary form; moved after a retracement of 38 percent"
+    },
+    {
+      "en": "equivalent time projection (Carney)",
+      "he": "הזמן השווה",
+      "note": "new; duration from X to B repeated from B to D"
+    },
+    {
+      "en": "Persimmon Effect (Hurst)",
+      "he": "אפקט האפרסמון",
+      "note": "new; hesitation at the buy signal"
+    },
+    {
+      "en": "price of the next tick (Carney)",
+      "he": "המחיר של הטיק הבא",
+      "note": "new"
+    },
+    {
+      "en": "trade journal",
+      "he": "יומן מסחר",
+      "note": "check for an existing form"
+    }
+  ],
+  "word_count_estimate": 4500
+}

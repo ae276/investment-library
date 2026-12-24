@@ -1,0 +1,69 @@
+{
+  "book": "day-trading-for-dummies",
+  "reviewer": "coverage",
+  "scores": { "coverage": 4, "structure": 4 },
+  "summary": "מקור מבנה הספר: תוכן העניינים בעותק (שורות 3732-4373): 21 פרקים בארבעה חלקים ונספח. הרעיונות המרכזיים, לפי הדגשי הספר, וכולם בסיכום (מספרי פסקאות): מסחר יומי, סגירה יומית ומשחק סכום אפס (3-4); מסחר כעסק ושיעורי ההצלחה (5-7); תוכנית עסקית, תוכנית יומית ופקודות עצירה (8-11); בחירת נכסים (13-14); סיכון, ורגולציה (15-20); ניהול כסף (21-25); ניתוח טכני, מדדים ואסטרטגיות (26-34); מינוף ומכירה בחסר (35-37); ארביטראז' ועלויות (38-39); לחץ ורגשות (42-45); מסים (46-47); בדיקה, יומן ומדידת תוצאות (48-50). גם משקיעים (51) והרשימות (52-54) מכוסים. נמצאו שני חסרים נקודתיים ושתי הערות מבנה קטנות, והצעה לכותרות. אורך: 4,548 מילים ב-54 פסקאות (ספירת המתזמר), בטווח. הפתיחה והסיום קיימים. הרצף הולך לפי הספר, ולא נמצאה חזרה מהותית.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "כדי להשיב את הביטחון." },
+      "problem": "חסר הסייג שבפרק הלחץ (Revising and troubleshooting your trading plan): משמעת מועילה רק אם השיטה נכונה, ושיטה פגומה צריך לתקן בעזרת היומן. הסיכום מדגיש משמעת, ובפסקה 53 מציג החלפת שיטה כטעות. מאזין עלול להבין שתמיד נצמדים לשיטה.",
+      "evidence": { "url": "book-copy", "excerpt": "Strong discipline is key to success in trading, but only if you're disciplined in following the right system.", "note": "פרק 14, שורות 2120-2129" },
+      "proposal": { "old": "כדי להשיב את הביטחון.", "new": "כדי להשיב את הביטחון. והיא מסייגת את שבח המשמעת: היצמדות לשיטה פגומה רק מזיקה. כשמשהו לא עובד, היא מציעה לעבור על יומן המסחר ולברר אם הטעויות באו מציות לתוכנית או מסטייה ממנה, ואיזה חלק בשיטה גורם לתקלה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "הדרישה השלישית היא סכום התחלתי מתאים." },
+      "problem": "פרק 3 מונה ארבע תכונות לנכס מתאים: נזילות, תנודתיות, התאמה לתקציב, ואפשרות לקנות בהלוואה מהברוקר. הרביעית חסרה, והמאזין מבין שיש שלוש.",
+      "evidence": { "url": "book-copy", "excerpt": "If leverage is going to be part of your day-trading strategy, be sure that the assets you plan to trade are marginable.", "note": "שורות 996, 1036-1039, ותוכן העניינים בשורות 3829-3834" },
+      "proposal": { "old": "ועם כל ההיצע, היא ממליצה להתחיל בנייר אחד או שניים.", "new": "ומי שמתכוון ללוות צריך לבדוק גם שהברוקר מאפשר לקנות את הנכס בהלוואה. ועם כל ההיצע, היא ממליצה להתחיל בנייר אחד או שניים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "ומכירה בחסר עלולה להיאסר זמנית." },
+      "problem": "המונח 'מכירה בחסר' מופיע לראשונה כאן (ושוב בפסקה 34), וההסבר מגיע רק בפסקה 36.",
+      "evidence": { "url": "book-copy", "excerpt": "selling short means that you borrow a security and sell it in hopes of repaying the loan", "note": "פרק 9, שורה 1900" },
+      "proposal": { "old": "ומכירה בחסר עלולה להיאסר זמנית.", "new": "ומכירה בחסר, כלומר מכירה של מניה שאולה מתוך ציפייה לירידה, עלולה להיאסר זמנית." },
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "החלק השני של הספר נפתח בפרק על ניהול הכסף." },
+      "problem": "הפרקים הראשון עד החמישי והשביעי והלאה מוכרזים במספרם, והשישי לא. המאזין עלול לחשוב שדולג פרק.",
+      "evidence": { "url": "book-copy", "excerpt": "Chapter 6: Managing Your Money and Positions", "note": "תוכן העניינים, שורה 3909" },
+      "proposal": { "old": "החלק השני של הספר נפתח בפרק על ניהול הכסף.", "new": "החלק השני של הספר נפתח בפרק השישי, על ניהול הכסף." },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הספר הפעם הוא מסחר יומי למתחילים" },
+      "problem": "הסיכום ארוך מ-4,000 מילים. הצעה לחלוקה לפרקים.",
+      "evidence": { "url": "book-copy", "excerpt": "Part I: Getting Started with Day Trading", "note": "תוכן העניינים, שורות 3732-4355" },
+      "proposal": {
+        "chapters": [
+          { "title": "מהו מסחר יומי ומה הסיכוי", "paragraph": 1 },
+          { "title": "תוכנית לעסק ולכל יום", "paragraph": 8 },
+          { "title": "במה סוחרים, סיכון ופיקוח", "paragraph": 13 },
+          { "title": "ניהול הכסף", "paragraph": 21 },
+          { "title": "גרפים, מדדים וסגנונות מסחר", "paragraph": 26 },
+          { "title": "מינוף, ארביטראז' וכלי העבודה", "paragraph": 35 },
+          { "title": "לחץ ורגשות", "paragraph": 42 },
+          { "title": "מסים, מדידת תוצאות וסיכום", "paragraph": 46 }
+        ]
+      },
+      "confidence": 0.7
+    }
+  ]
+}

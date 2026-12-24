@@ -1,0 +1,130 @@
+{
+  "book": "attacking-currency-trends",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "עברית שוטפת ומתאימה להקראה, ותעתיק עקבי. משפט אחד בפסקה 47 ייקרא לא נכון (\"שאלה\"), שם הכלל \"כלל האמור\" מבלבל, ויש כמה תיקוני דקדוק וניסוח.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 47, "quote": "הסיבה היא שאלה נקודות של רווח" },
+      "problem": "\"שאלה\" ייקרא כמעט בוודאות כ\"שְׁאֵלָה\", והמשפט לא יובן.",
+      "proposal": { "old": "הסיבה היא שאלה נקודות של רווח", "new": "הסיבה היא שהנקודות האלה הן רווח" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "כלל שנקרא כאן כלל האמור" },
+      "problem": "\"כלל האמור\" נשמע כמו \"הכלל שנזכר\", ובהמשך (\"לפי כלל האמור\") המאזין לא יזהה שזה שם של כלל. ההצעה: \"כלל הציפייה\". המונח רשום גם ב-rewrite-map.json.",
+      "evidence": { "url": "book-copy", "excerpt": "If the market does ABC, the price should do XYZ. (lines 2925-2926)" },
+      "proposal": { "old": "כלל שנקרא כאן כלל האמור", "new": "כלל שנקרא כאן כלל הציפייה" },
+      "also": [
+        { "old": "הרביעי הוא כלל האמור", "new": "הרביעי הוא כלל הציפייה" },
+        { "old": "לפי כלל האמור", "new": "לפי כלל הציפייה" },
+        { "old": "\"כלל האמור\" ו\"קו זכור\"", "new": "\"כלל הציפייה\" ו\"קו זכור\"" }
+      ],
+      "confidence": 0.7
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "כישרון אפשרי לפתח" },
+      "problem": "שגיאת דקדוק: \"אפשרי לפתח\".",
+      "proposal": { "old": "כישרון אפשרי לפתח", "new": "כישרון אפשר לפתח" },
+      "confidence": 1
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "או שיאים שהולכים ונמוכים" },
+      "problem": "\"הולכים ונמוכים\" אינו תקין; צריך פועל.",
+      "proposal": { "old": "או שיאים שהולכים ונמוכים", "new": "או שיאים שהולכים ויורדים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "הוא עצמו מתכווץ מחמישה" },
+      "problem": "תרגום מילולי של cringe; \"מתכווץ מחמישה\" אינו מובן בקריאה ראשונה.",
+      "evidence": { "url": "book-copy", "excerpt": "Personally, I cringe at losing 5 percent. (line 3763)" },
+      "proposal": { "old": "הוא עצמו מתכווץ מחמישה.", "new": "הוא עצמו נרתע כבר מהפסד של חמישה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "אותו רצף גורע פחות משנים עשר" },
+      "problem": "חסרה היחידה (אחוזים).",
+      "proposal": { "old": "אותו רצף גורע פחות משנים עשר", "new": "אותו רצף גורע פחות משנים עשר אחוזים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "הסיפור היסודי נשמע חכם בארוחת ערב, הוא מתבדח, ולא תמיד מתרחש" },
+      "problem": "\"הוא מתבדח\" באמצע המשפט נשמע כאילו הסיפור מתבדח, ו\"הסיפור היסודי\" נשמע כ\"הסיפור הבסיסי\".",
+      "proposal": { "old": "הסיפור היסודי נשמע חכם בארוחת ערב, הוא מתבדח, ולא תמיד מתרחש.", "new": "הוא מתבדח שהסיפור של הניתוח היסודי נשמע חכם בארוחת ערב, אבל לא תמיד מתרחש." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "די שאחת חסרה כדי להגדיל מאוד" },
+      "problem": "אחרי \"די ש...כדי\" מתאים עתיד.",
+      "proposal": { "old": "די שאחת חסרה כדי להגדיל", "new": "די שאחת תחסר כדי להגדיל" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 3, "quote": "את המסחר עצמו התחיל בשנת" },
+      "problem": "הנושא אינו ברור אחרי משפטים על האב, ו\"את המסחר עצמו התחיל\" מסורבל.",
+      "proposal": { "old": "את המסחר עצמו התחיל", "new": "הבן עצמו התחיל לסחור" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 18, "quote": "כדי לשמור על ראש חיובי" },
+      "problem": "\"ראש חיובי\" הוא משלב דיבורי.",
+      "proposal": { "old": "ראש חיובי", "new": "גישה חיובית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 30, "quote": "עושה פנייה לאחור" },
+      "problem": "הביטוי המקובל בדימוי של כביש הוא \"פניית פרסה\".",
+      "proposal": { "old": "עושה פנייה לאחור", "new": "עושה פניית פרסה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 49, "quote": "מכאן חזר הדפוס" },
+      "problem": "\"מכאן\" נקרא כאן כהסקת מסקנה ולא כציון זמן.",
+      "proposal": { "old": "מכאן חזר הדפוס", "new": "מכאן ואילך חזר הדפוס" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Greg Michalowski", "he": "גרג מיכלובסקי", "variants": [] },
+    { "en": "FXDD", "he": "אף אקס די די", "variants": [] },
+    { "en": "borderline (Michalowski)", "he": "קו גבול", "variants": [] },
+    { "en": "remembered line (Michalowski)", "he": "קו זכור", "variants": [] },
+    { "en": "If . . . Should rule (Michalowski)", "he": "כלל הציפייה", "variants": ["כלל האמור"] }
+  ]
+}
