@@ -1,0 +1,109 @@
+{
+  "book": "the-market-guys-five-points-for-trading-success",
+  "reviewer": "coverage",
+  "scores": { "coverage": 4, "structure": 4 },
+  "summary": "מבנה הספר נלקח מתוכן העניינים בעותק (book-copy, שורות 60-383): 15 פרקים, מחולקים סביב חמש נקודות. הרעיונות המרכזיים: תוכנית מסחר כתובה (פס' 4-5, 8), שליטה ברגש (9-11), זיהוי מגמה לפי דאו (12-15), כלים ועשר טעויות (16-21), תמיכה והיפוך תפקידים (22-24), נקודת הציר ותבניות נרות (28-31), אופציות (32-34), כלל האחוז האחד, עצירה וגודל פוזיציה (35-39), פעולה ותכלית העושר (42). כולם מכוסים, ופרופורציית הפרקים סבירה. לא חסר רעיון מרכזי ולא נמצאה חזרה של פסקה שלמה. 4171 מילים, 43 פסקאות (לפי המתזמר), בטווח. יש פתיחה וסיום. הממצאים קטנים.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "היומן רושם כניסה, יציאה, גודל, מחיר עצירה, וגם את הסיבות." },
+      "problem": "פרק התוכנית מסתיים בכך שהתוכנית משתנה עם הניסיון ושהיומן הוא לולאת המשוב. בסיכום היומן מוצג רק כרישום.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1619-1621, 1636-1637: \"by no means a malevolent dictator\"; \"Your trading diary will be your feedback loop\"" },
+      "proposal": { "description": "להוסיף משפט בסוף פסקה 8 (אחרי החלת structure-02 אם הוחל): \"התוכנית, כך הם מדגישים, אינה רודן. היא אמורה להשתנות עם הניסיון, והיומן הוא שמראה מה לשנות.\"" },
+      "confidence": 0.85
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "מועדפת המניה שהסכום שלה הוא הנמוך ביותר." },
+      "problem": "הציון הכפול הוא כלי מעשי, אבל המאזין לא יודע איך נקבע \"עוצמת הרגש\". בספר הציון נקבע לפי מקור הרעיון, למשל טיפ מתוכנית טלוויזיה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2174-2181: \"going up vertically, then give it a 3\"; \"stock show Crazy Money ... giving it a 5\"" },
+      "proposal": { "old": "מועדפת המניה שהסכום שלה הוא הנמוך ביותר.", "new": "מועדפת המניה שהסכום שלה הוא הנמוך ביותר. כך, זינוק כמעט אנכי מקבל שלוש במגמה, ורעיון שנולד מתוכנית טלוויזיה על מניות מקבל חמש ברגש." },
+      "confidence": 0.85
+    },
+    {
+      "id": "coverage-03",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "ופקודת העצירה מוצבת מתחת לתמיכה." },
+      "problem": "נקודת הציר מוצגת רק כצורת וי בעלייה. בספר יש לה גם צד שני, וי הפוך במגמת ירידה, שמשמש לכניסה למכירה בחסר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 7047-7048, פרק 9: \"V in an uptrend or an inverse V in a downtrend\"" },
+      "proposal": { "old": "ופקודת העצירה מוצבת מתחת לתמיכה.", "new": "ופקודת העצירה מוצבת מתחת לתמיכה. במגמת ירידה התמונה מתהפכת, וצורת וי הפוכה משמשת להם אות למכירה בחסר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "coverage-04",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "כמו בננות בקערה." },
+      "problem": "בהסבר מחיר האופציה חסרה התנודתיות, שהספר מקדיש לה סעיף ומציג כסיבה מרכזית לכך שאופציה יקרה או זולה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 8561-8563, \"Let's Talk Volatility\": \"the more volatile the stock's price, the more money people are willing to pay\"" },
+      "proposal": { "old": "כמו בננות בקערה.", "new": "כמו בננות בקערה. גם התנודתיות קובעת: על מניה שמחירה מיטלטל בחדות, הקונים משלמים על האופציה יותר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "אם במועד האחרון המניה נמצאת מתחת למחיר המימוש" },
+      "problem": "המונח \"מחיר המימוש\" מופיע בלי שהוסבר (פסקה 32 מדברת רק על \"מחיר קבוע\"), והמחיר עצמו בדוגמה, 45 דולר, לא נאמר. בלי המחיר המאזין לא יכול להבין מתי כל הסכום אבוד.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 8595, פרק 11: \"Trader B owns 10 $45 calls\"" },
+      "proposal": { "old": "בשלושת אלפים וחמש מאות דולר.", "new": "בשלושת אלפים וחמש מאות דולר. מחיר המימוש שלהן, כלומר המחיר הקבוע שבו מותר לקנות, הוא ארבעים וחמישה דולר." },
+      "confidence": 0.9
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "גודל, מחיר עצירה, וגם את הסיבות" },
+      "problem": "\"מחיר עצירה\" מופיע לראשונה בלי הסבר. ההסבר בא רק בפסקאות 36 ו-39.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 9675-9676: \"Where am I going to get out of this trade if I'm wrong?\"" },
+      "proposal": { "old": "גודל, מחיר עצירה, וגם את הסיבות.", "new": "גודל, מחיר עצירה, כלומר המחיר שנקבע מראש ליציאה, וגם את הסיבות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "מיצוע כלפי מטה הוא דבר אחר" },
+      "problem": "מיצוע כלפי מטה הוא אותה טעות שהוסברה בפסקה 20 (הגדלת פוזיציה מפסידה), והמאזין לא שומע שמדובר בחזרה לאותו רעיון.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 5172-5174: \"cost averaging down, which is where amateur traders buy more of a stock that is going down\"" },
+      "proposal": { "old": "מיצוע כלפי מטה הוא דבר אחר, קנייה נוספת", "new": "מיצוע כלפי מטה הוא דבר אחר. זו הגדלת הפוזיציה המפסידה שכבר פגשנו בין הטעויות, קנייה נוספת" },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "בגללו נוח לרבים לקנות מניה שנפלה, ולא מניה בשיא." },
+      "problem": "הביקורת על קנייה בזול והעדפת מניה בשיא נאמרת שלוש פעמים: פסקאות 10, 13 ו-29. הספר עצמו חוזר עליה, אבל בהאזנה זה מורגש.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2043-2044, 2673, 7141: \"Buy High and Sell Higher\"" },
+      "proposal": { "description": "להשאיר את פסקה 13 כמקום ההסבר המלא ואת הציטוט בפסקה 29. בפסקה 10 לקצר את שני המשפטים על מניה שנפלה למשפט אחד, או להוסיף בפסקה 29 פתיח כמו \"כאן הם נותנים לרעיון מהנקודה הראשונה סיסמה\"." },
+      "confidence": 0.65
+    },
+    {
+      "id": "structure-05",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הספר הפעם הוא" },
+      "problem": "הסיכום ארוך מ-4,000 מילים. הצעה לחלוקה לפרקים.",
+      "evidence": { "url": "book-copy", "excerpt": "תוכן העניינים, שורות 60-383: החלוקה לנקודות I עד V" },
+      "proposal": {
+        "chapters": [
+          { "title": "הספר, המחברים וחמש הנקודות", "paragraph": 1 },
+          { "title": "תוכנית מסחר ורגשות", "paragraph": 4 },
+          { "title": "זיהוי המגמה והכלים", "paragraph": 12 },
+          { "title": "עשר טעויות נפוצות", "paragraph": 18 },
+          { "title": "איתור התמיכה ובחירת מניה", "paragraph": 22 },
+          { "title": "כניסה עם הקונים ואופציות", "paragraph": 28 },
+          { "title": "הגנה: כלל האחוז האחד", "paragraph": 35 },
+          { "title": "דמויות, ברוקר ופעולה", "paragraph": 40 }
+        ]
+      },
+      "confidence": 0.7
+    }
+  ]
+}
