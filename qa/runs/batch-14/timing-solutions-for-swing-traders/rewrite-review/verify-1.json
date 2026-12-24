@@ -1,0 +1,21 @@
+{
+  "book": "timing-solutions-for-swing-traders",
+  "round": 1,
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 5,
+    "coverage": 4,
+    "structure": 5,
+    "language": 4,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "כל שינוי בקובץ תואם הכרעה, כל ההכרעות שהתקבלו הוחלו, וה-front matter לא השתנה. כלל הכניסה והיציאה, הרכב הקבוצה הקצרה, פסקת הירח וסייגיה, חלוקת הפרקים והטענות האסטרולוגיות אומתו מול העותק; הטענות מיוחסות למחברים. אין ממצאי lint. עדיין מורידים ציון: שדה author (q2), blurb חסר (q1) ומועמדים למילון (q3)."
+}

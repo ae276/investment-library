@@ -1,0 +1,21 @@
+{
+  "book": "timing-solutions-for-swing-traders",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית תקינה והמשפטים קצרים וברורים. הבעיה המרכזית היא שם המשפחה ״לי״, שנשמע בהקראה כמו המילה ״לי״. מלבד זאת יש תיקונים קטנים.",
+  "findings": [
+    {"id": "language-01", "dimension": "language", "severity": "major", "location": {"paragraph": 1, "quote": "את שמונת הפרקים הראשונים כתב לי"}, "problem": "״כתב לי״ נשמע כאילו מישהו כתב לדובר.", "proposal": {"old": "את שמונת הפרקים הראשונים כתב לי", "new": "את שמונת הפרקים הראשונים כתב רוברט לי"}, "confidence": 0.95},
+    {"id": "language-02", "dimension": "language", "severity": "major", "location": {"paragraph": 10, "quote": "צל עליון ארוך מעיד לפי לי"}, "problem": "״לפי לי״ אינו מובן בהקראה.", "proposal": {"old": "צל עליון ארוך מעיד לפי לי על לחץ מכירות", "new": "צל עליון ארוך מעיד לפי המחבר על לחץ מכירות"}, "confidence": 0.95},
+    {"id": "language-03", "dimension": "language", "severity": "major", "location": {"paragraph": 36, "quote": "לפי לי, סוחרים מקצועיים רבים"}, "problem": "״לפי לי״ אינו מובן בהקראה.", "proposal": {"old": "לפי לי, סוחרים מקצועיים רבים", "new": "לפי המחבר, סוחרים מקצועיים רבים"}, "confidence": 0.95},
+    {"id": "language-04", "dimension": "language", "severity": "major", "location": {"paragraph": 4, "quote": "לי מציע להתייחס לרגש שלילי"}, "problem": "גם בשאר הטקסט משפטים רבים נפתחים ב״לי״ (״לי מציע״, ״לי מזהיר״, ״לי רואה״), והמאזין עלול לשמוע ״לי״ במובן ״אליי״.", "proposal": "בכל פסקה להחליף את ההיקרות הראשונה של ״לי״ ב״רוברט לי״ או ב״המחבר״, ולהשתמש ב״הוא״ בהמשך הפסקה כשברור למי הכוונה. להאזין לדגימה לפני ההקלטה.", "confidence": 0.75},
+    {"id": "language-05", "dimension": "language", "severity": "minor", "location": {"paragraph": 5, "quote": "ניתוח פונדמנטלי, שבוחן את שווי העסק"}, "problem": "מילה לועזית שיש לה מקבילה מקובלת, ״ניתוח יסודי״, שמשמשת גם בסיכומים אחרים בתחום.", "proposal": {"old": "ניתוח פונדמנטלי, שבוחן את שווי העסק", "new": "ניתוח יסודי, שבוחן את שווי העסק"}, "confidence": 0.75},
+    {"id": "language-06", "dimension": "language", "severity": "minor", "location": {"paragraph": 10, "quote": "מגיעים למחיר הגבוה ביותר והנמוך ביותר"}, "problem": "חסרה מילת היחס לפני הצלע השנייה.", "proposal": {"old": "מגיעים למחיר הגבוה ביותר והנמוך ביותר", "new": "מגיעים למחיר הגבוה ביותר ולנמוך ביותר"}, "confidence": 0.85},
+    {"id": "language-07", "dimension": "language", "severity": "minor", "location": {"paragraph": 37, "quote": "מייחסים לה אותה מידה של תועלת"}, "problem": "חסרה מילת היחס ״את״.", "proposal": {"old": "מייחסים לה אותה מידה של תועלת", "new": "מייחסים לה את אותה מידה של תועלת"}, "confidence": 0.85},
+    {"id": "language-08", "dimension": "language", "severity": "minor", "location": {"paragraph": 48, "quote": "אבל החטיאה בשפל שצפתה לספטמבר"}, "problem": "מילת יחס שגויה: מחטיאים את היעד.", "proposal": {"old": "אבל החטיאה בשפל שצפתה לספטמבר", "new": "אבל החטיאה את השפל שצפתה לספטמבר"}, "confidence": 0.9},
+    {"id": "language-09", "dimension": "language", "severity": "style", "location": {"paragraph": 1, "quote": "שלא נפגשים הרבה"}, "problem": "משלב דיבורי.", "proposal": {"old": "שלא נפגשים הרבה", "new": "שרק לעיתים נדירות נפגשים"}, "confidence": 0.6},
+    {"id": "language-10", "dimension": "language", "severity": "style", "location": {"paragraph": 5, "quote": "ארבע מהפעמים האלה סימנו את תחילתה של ירידה גדולה, ובפעמים אחרות התיקון היה קטן יותר."}, "problem": "״בפעמים אחרות״ אחרי ״ארבע מהפעמים״ ברור פחות מ״בשאר הפעמים״.", "proposal": {"old": "ובפעמים אחרות התיקון היה קטן יותר", "new": "ובשאר הפעמים התיקון היה קטן יותר"}, "confidence": 0.5}
+  ],
+  "glossary_candidates": [
+    {"en": "Robert T. H. Lee", "he": "רוברט לי", "variants": []}
+  ]
+}

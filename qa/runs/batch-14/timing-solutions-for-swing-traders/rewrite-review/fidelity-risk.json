@@ -1,0 +1,119 @@
+{
+  "book": "timing-solutions-for-swing-traders",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: שינוי מגמה מתגלה כשתבנית, מחזור מסחר, מומנטום וממוצעים נעים מסכימים ביניהם בגרף השבועי והיומי, ומחזורים אסטרולוגיים יכולים לחזק את האות. הסיכום מציג אותה נכון, האסטרולוגיה מיוחסת למחברים, והטון ניטרלי. התיקון העיקרי: סייג אחד על שיטת הירח מנוסח כך שמשמעותו משתנה. בנוסף, כמה מהטענות החזקות ביותר של המחברים על האסטרולוגיה הושמטו, ולכן הם נשמעים זהירים יותר משהם בספר. לא נמצא ממצא סיכון.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "היתרון על פני החזקה הופיע רק לאורך כמה שנים" },
+      "problem": "הניסוח נשמע כאילו היתרון התקיים רק בכמה מהשנים. בספר הכוונה הפוכה: היתרון מתגלה רק כשמפעילים את השיטה לאורך תקופה של כמה שנים, ולא בטווח קצר. בפרק השני זו גם טענה כללית של המחברים, ולא ממצא נוסף מהדוח.",
+      "evidence": { "url": "book-copy", "line": "914-916", "excerpt": "will produce returns which substantially exceed those of a buy-hold strategy only over several years" },
+      "proposal": { "old": "היתרון על פני החזקה הופיע רק לאורך כמה שנים", "new": "לפי המחברים, היתרון על פני החזקה מתגלה רק כשפועלים כך במשך כמה שנים, ולא בטווח הקצר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "ובפרק הראשון נאמר במפורש שנדרש מחקר מקיף יותר כדי לבסס את היתרון של בחירה כזאת." },
+      "problem": "הסיכום מביא את הסייג ומשמיט את הטענה שהוא מסייג: שהמניות שנבחרו כך הניבו הרבה יותר ממניות שנבחרו בדרך המקובלת. הספר אינו נותן מספרים לטענה הזאת.",
+      "evidence": { "url": "book-copy", "line": "448-453", "excerpt": "have greatly outperformed the shares selected on the more conventional basis, although it must be said that more comprehensive research is needed" },
+      "proposal": { "old": "ובפרק הראשון נאמר במפורש שנדרש מחקר מקיף יותר כדי לבסס את היתרון של בחירה כזאת.", "new": "בפרק הראשון נטען, בלי מספרים, שמניות שנבחרו בדרך האסטרולוגית הצליחו הרבה יותר ממניות שנבחרו בדרך המקובלת. מיד אחר כך נאמר שם במפורש שנדרש מחקר מקיף יותר כדי לבסס זאת." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "אבל מייחסים לה אותה מידה של תועלת" },
+      "problem": "עוצמת הטענה מוחלשת. בפרק השני נכתב שאין ספק שאינדיקטורים אסטרולוגיים משפרים את הניתוח הטכני לרמת דיוק גבוהה עוד יותר. בלי זה המאזין אינו יודע עד כמה המחברים בטוחים בעצמם.",
+      "evidence": { "url": "book-copy", "line": "864, 869-871", "excerpt": "added astro-economic indicators can improve technical analysis to an even more pinpoint accuracy" },
+      "proposal": { "old": "אבל מייחסים לה אותה מידה של תועלת", "new": "אבל מייחסים לה אותה מידה של תועלת, ואף טוענים בביטחון שהיא יכולה להפוך את הניתוח הטכני למדויק יותר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "ומצפה שהמחקר בתחום ישתפר ושיותר סוחרים יאמצו אותו" },
+      "problem": "המשפט האחרון של הפרק הוא הבטחה לרווחים עקביים, והסיכום מתאר אותה רק כאופטימיות. ההבטחה עומדת בסתירה לעמוד ההסתייגות של הספר, שהסיכום מביא בפסקה 3. כדאי לומר זאת, בייחוס ברור למחבר.",
+      "evidence": { "url": "book-copy", "line": "5202-5203; 281-282", "excerpt": "will have at their disposal unequaled tools to achieve consistent profits in trading" },
+      "proposal": { "old": "ומצפה שהמחקר בתחום ישתפר ושיותר סוחרים יאמצו אותו", "new": "ומצפה שהמחקר בתחום ישתפר ושיותר סוחרים יאמצו אותו. הוא אף טוען שהשילוב עם הניתוח הטכני ייתן לסוחרים כלים לרווחים עקביים. זו טענה שלו, ועמוד ההסתייגות של הספר מזהיר שלא להניח שהשיטות ירוויחו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "ומצביעים על סמיכות למפנים במחיר" },
+      "problem": "המחברים טוענים ליותר מסמיכות: לגבי ליקויים בגרף האנג סנג הם כותבים שהמתאם גבוה למדי. הם אינם נותנים מספר. תיאור מדויק של הראיה צריך לכלול גם את הטענה וגם את החסר.",
+      "evidence": { "url": "book-copy", "line": "934-937, 944-945", "excerpt": "The correlation with CITs is quite high" },
+      "proposal": { "old": "ומצביעים על סמיכות למפנים במחיר", "new": "ומצביעים על סמיכות למפנים במחיר. לגבי הליקויים הם אף טוענים שהמתאם גבוה למדי, בלי לתת לו מספר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "היא עובדת היטב בשוק עולה, ועלולה להפוך למלכודת בשוק יורד." },
+      "problem": "טענה על יעילות של שיטת הירח נאמרת בקול הסיכום, בלי ייחוס במשפט עצמו. בהאזנה היא נשמעת כעובדה.",
+      "evidence": { "url": "book-copy", "line": "4259-4262", "excerpt": "This pattern works well in a rising market, but can become a trap if the market enters a bear phase" },
+      "proposal": { "old": "היא עובדת היטב בשוק עולה, ועלולה להפוך למלכודת בשוק יורד.", "new": "לטענתו היא עובדת היטב בשוק עולה, אבל עלולה להפוך למלכודת בשוק יורד." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "קנייה בירח מלא ומכירה במולד, לעומת זאת, פיגרה בהרבה אחרי החזקה רגילה." },
+      "problem": "המשפט בא מיד אחרי \"לפי הציטוט\", אבל בספר הוא מחוץ לציטוט מהדוח. אלה דברי טרייד, והוא אינו נותן להם מספר.",
+      "evidence": { "url": "book-copy", "line": "4206-4215", "excerpt": "buying on the full moon and selling on the new moon would have considerably underperformed the buy-hold strategy" },
+      "proposal": { "old": "קנייה בירח מלא ומכירה במולד, לעומת זאת, פיגרה בהרבה אחרי החזקה רגילה.", "new": "טרייד מוסיף, בלי מספרים, שקנייה בירח מלא ומכירה במולד הייתה מפגרת בהרבה אחרי החזקה רגילה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "ובעסקאות שהימרו על ירידה שמונים ושמונה." },
+      "problem": "שיעור העסקאות המרוויחות עלול להישמע כהוכחה לרווחיות. הספר אינו מציין את אורך התקופה שנבדקה ולא את גודל הרווחים וההפסדים. בפסקה על הדוח של הבנק יש הערה דומה על עמלות, וכאן היא חסרה.",
+      "evidence": { "url": "book-copy", "line": "4222-4226", "excerpt": "For the period tested, the system produced 44 trades with an overall 66 percent profitability" },
+      "proposal": { "old": "ובעסקאות שהימרו על ירידה שמונים ושמונה.", "new": "ובעסקאות שהימרו על ירידה שמונים ושמונה. הספר אינו מפרט את אורך התקופה שנבדקה, ולא את גודל הרווחים וההפסדים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "לגבי אותו אדם טרייד גם חוזה דחיפה כספית גדולה סביב יום הולדתו" },
+      "problem": "התחזית מוצגת בתוך הדיון בנקודת המזל, אבל בספר היא נשענת על מפגש אחר: צדק ואורנוס עם נוגה במפת הלידה. בנוסף, הספר מנסח אותה כסבירות (\"likely\") ולא כוודאות.",
+      "evidence": { "url": "book-copy", "line": "5028-5031", "excerpt": "Transiting Jupiter and Uranus are moving to exact conjunction with natal Venus... It is likely to result in a large financial boost" },
+      "proposal": { "old": "לגבי אותו אדם טרייד גם חוזה דחיפה כספית גדולה סביב יום הולדתו", "new": "לגבי אותו אדם טרייד גם מעריך, לפי מפגש אחר של כוכבי לכת, שצפויה לו דחיפה כספית גדולה סביב יום הולדתו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "התמיכה שהוא מביא היא מחקר של אחרים על הירח, גרפים נבחרים ומקרים בודדים." },
+      "problem": "הרשימה אינה מלאה. טרייד מביא גם הרצה של שיטת ירח על מדד דאו ג'ונס וסריקות של מניות, והסיכום עצמו מתאר אותן בפסקאות 42, 44 ו-45.",
+      "evidence": { "url": "book-copy", "line": "4278-4289, 4535-4559", "excerpt": "Lunar cycle buy-sell system applied to the DJIA" },
+      "proposal": { "old": "התמיכה שהוא מביא היא מחקר של אחרים על הירח, גרפים נבחרים ומקרים בודדים.", "new": "התמיכה שהוא מביא היא בדיקות של אחרים על הירח, הרצה אחת של שיטת ירח, כמה סריקות של מניות, גרפים נבחרים ומקרים בודדים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "בשוק שנע הצידה אין מה להרוויח אחרי עמלות, ולכן נשארים בחוץ." },
+      "problem": "כלל מסחר בקול הסיכום. נשמט גם התנאי שבספר: מדובר בשוק בלי מגמה שבו גם הטווח בין השיא לשפל צר.",
+      "evidence": { "url": "book-copy", "line": "3374-3382", "excerpt": "when the spreads between highs and lows are narrow, there is no margin of profit to be made if slippage and commission are taken into account" },
+      "proposal": { "old": "בשוק שנע הצידה אין מה להרוויח אחרי עמלות, ולכן נשארים בחוץ.", "new": "כשהשוק נע הצידה בטווח צר, לא נשאר לדבריו רווח אחרי עמלות, ולכן הוא מעדיף להמתין בחוץ." },
+      "confidence": 0.8
+    }
+  ]
+}

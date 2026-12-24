@@ -1,0 +1,39 @@
+{
+  "book": "timing-solutions-for-swing-traders",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 50 הפסקאות נבדקו מול העותק: כ-175 טענות (אומדן, לא ספירה מכנית). 3 ממצאים, כולם minor: שנת מאמר שגויה שמקורה בספר עצמו, רף מחזור שבספר נוגע לגרף השבועי בלבד, ושם המחבר ב-front matter. שאר הטענות אומתו, ואין טענה שלא ניתנת לאימות. תאריכי העסקאות והמחירים, חציות שנגחאי, נתוני הירח, Mikula, Macquarie, הסריקות והתחזיות תואמים לעותק. סכומי דו\"ח הירח (5,130 ו-12,116 לירות מאז 1984) מאומתים גם ב-MoneyWeek מ-13.7.2010. later-editions.json: ההמלצה none ו-proposed_he ריק, ולכן אין נוסח לבדוק. לא נקראו בעותק: טפסי פרק 8 (שורות 4100-4185), הנספחים, המילון והביבליוגרפיה (5216-5759) והאינדקס; הסיכום אינו נשען עליהם. דפי הספר באתר Wiley לא נפתחו (שגיאת אתר).",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "במאמר משנת אלף תשע מאות תשעים ושש, מאת שני חוקרים" },
+      "problem": "המאמר The Predictive Power of Price Patterns של Caginalp ו-Laurent פורסם ב-1998 (Applied Mathematical Finance, כרך 5, עמ' 181-205), ולא ב-1996. הטעות היא של הספר (book-copy, שורות 1210-1211: \"In 1996 ... published a brief paper\"), אבל הסיכום מוסר את השנה בקולו כעובדה. לפי עמוד השער של המאמר, הוא התקבל במערכת בנובמבר 1996 ואושר ביוני 1998. השיוך למחלקת המתמטיקה של אוניברסיטת פיטסבורג נכון. מוצע להשמיט את השנה מהטקסט המוקרא; אפשר לציין בפרק המקורות שהספר כותב 1996 והמאמר פורסם ב-1998.",
+      "evidence": { "url": "https://ideas.repec.org/a/taf/apmtfi/v5y1998i3-4p181-205.html", "excerpt": "The predictive power of price patterns" },
+      "proposal": { "old": "במאמר משנת אלף תשע מאות תשעים ושש, מאת שני חוקרים", "new": "במאמר מאת שני חוקרים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "כשהממוצע הקצר גבוה מהארוך בחמישים אחוזים ומעלה, זו רמה קיצונית" },
+      "problem": "בספר הרף של 50 אחוזים מעל הממוצע הארוך נאמר על הגרף השבועי בלבד: שבועיים מול עשרה שבועות (שורות 3498-3506). בנוסחה הכללית של אינדיקטור המחזור ברירת המחדל לרמה קיצונית היא 200, כלומר פי שניים (שורה 3741). הסיכום מזכיר קודם גם את הגרף היומי, ולכן נשמע שהרף חל על שניהם.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3502-3504: When the 2-week average volume is above 150 percent ... This is an extreme level" },
+      "proposal": { "old": "כשהממוצע הקצר גבוה מהארוך בחמישים אחוזים ומעלה, זו רמה קיצונית", "new": "בגרף השבועי, כשהממוצע הקצר גבוה מהארוך בחמישים אחוזים ומעלה, זו רמה קיצונית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 0, "quote": "author: Robert M. Lee & Peter Tryde" },
+      "problem": "מידע נוסף לשאלה q2 שב-decisions.json, לא שאלה חדשה. בעותק השם הוא Robert T. H. Lee בכל הופעה: חתימת ההקדמה (שורה 265) ועמוד המחברים (5770, 5792); השם Robert M. Lee אינו מופיע. קטלוג Texas A&M רושם \"Lee, Robert T. H.\" ו-\"Tryde, Peter A.\" (https://libcat.library.tamu.edu/Record/in00004684310). מקור הצורה Robert M. Lee הוא כנראה המו\"ל: כך מופיע השם בכותרת של דף הספר ב-wiley.com כפי שהוצגה בתוצאות חיפוש, וכך אצל חנויות. הדף עצמו לא נפתח, ולכן זה לא אומת בו. ב-O'Reilly כתוב Robert Lee, בלי ראשי תיבות. העותק הוא המקור הקובע, ולכן מומלץ לתקן. זהו שדה ב-front matter (לכן paragraph 0): הטקסט המוקרא ו-author_he אינם מושפעים, ופרק המקורות כבר נכון.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 5770: Robert T. H. Lee has over 50 years of experience in the financial industry" },
+      "proposal": { "old": "author: Robert M. Lee & Peter Tryde", "new": "author: Robert T. H. Lee & Peter A. Tryde" },
+      "confidence": 0.95
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "timing-solutions-for-swing-traders",
+  "copy_edition": "Wiley, 2012 (ISBN 9781118339176)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "הספר יצא ב-Wiley באוקטובר 2012 ויש בו תשעה פרקים, והאחרון שבהם עוסק באסטרולוגיה פיננסית. לא מצוינת מהדורה ולא נמצאה מהדורה מאוחרת יותר.",
+      "source_url": "https://www.oreilly.com/library/view/timing-solutions-for/9781118339206/",
+      "evidence": "October 2012, Wiley, ISBN 9781118339206 (e-book); chapter 9: Financial Astrology."
+    },
+    {
+      "fact_he": "קטלוג ספריית אוניברסיטת Texas A&M רושם את המחברים בשמות Robert T. H. Lee ו-Peter A. Tryde.",
+      "source_url": "https://libcat.library.tamu.edu/Record/in00004684310",
+      "evidence": "Main author: Robert T. H. Lee; other author: Peter A. Tryde; Wiley, Hoboken, 2012."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "copy_edition comes from qa/copies.json and the task, because the summary had not been written yet. The ISBN in copy_edition is the hardback number as shown in search results; check it in the copy. NAME: the task and the book file say Robert M. Lee, while the library catalogue says Robert T. H. Lee. Check the title page and the 'About the Authors' page in the copy. That page on O'Reilly could not be opened. REGULATORY CHECK: general web searches only, plus the pages listed here. NFA BASIC, the SEC and CFTC case databases were not queried directly, so 'nothing found' is not a clearance and must not be written in the summary as one. No action surfaced in the searches made for this book, but none of them was a dedicated regulator search. Both names are common, so identity could not be established for any other Robert Lee or Peter Tryde, and nothing on current roles or deaths was verified."
+}
