@@ -1,0 +1,103 @@
+{
+ "book": "chart-your-way-to-profits",
+ "reviewer": "audio",
+ "scores": {
+  "audio": 4
+ },
+ "gates": {
+  "audio": "pass"
+ },
+ "summary": "ממצא lint אחד (צ'רלס). הבעיות הבולטות: \"ביום השני השחור\" ו\"ועצמנו\".",
+ "findings": [
+  {
+   "id": "audio-01",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "major",
+   "location": {
+    "paragraph": 2,
+    "quote": "ביום השני השחור,"
+   },
+   "problem": "\"ביום השני השחור\" נשמע \"ביום השחור השני\", כאילו היו שניים",
+   "proposal": {
+    "old": "ביום השני השחור,",
+    "new": "ביום שני השחור,"
+   },
+   "confidence": 0.9
+  },
+  {
+   "id": "audio-02",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "major",
+   "location": {
+    "paragraph": 50,
+    "quote": "השוק אינו בשליטתנו, ועצמנו רק במידת מה."
+   },
+   "problem": "\"ועצמנו\" עלול להיקרא \"וְעָצַמְנוּ\" (עצמנו עיניים), והמשפט מאבד משמעות",
+   "proposal": {
+    "old": "השוק אינו בשליטתנו, ועצמנו רק במידת מה.",
+    "new": "השוק אינו בשליטתנו, וגם על עצמנו אנחנו שולטים רק במידת מה."
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "audio-03",
+   "dimension": "audio",
+   "rule": 9,
+   "severity": "minor",
+   "location": {
+    "paragraph": 12,
+    "quote": "צ'ארלס"
+   },
+   "problem": "lint-01: תעתיק לפי המילון",
+   "proposal": {
+    "old": "צ'ארלס",
+    "new": "צ'רלס"
+   },
+   "confidence": 1.0
+  },
+  {
+   "id": "audio-04",
+   "dimension": "audio",
+   "rule": 10,
+   "severity": "minor",
+   "location": {
+    "paragraph": 2,
+    "quote": "אדוארדס ומגי"
+   },
+   "problem": "\"מגי\", \"מי שמוכר\" ו\"מציד\" עלולים להיקרא לא נכון",
+   "proposals": [
+    {
+     "old": "אדוארדס ומגי",
+     "new": "אדוארדס ומֶגִּי"
+    },
+    {
+     "old": "בין קונים למי שמוכר.",
+     "new": "בין קונים למוֹכרים."
+    },
+    {
+     "old": "ושלהתעשר מציד תבניות",
+     "new": "ושלהתעשר מחיפוש תבניות"
+    }
+   ],
+   "confidence": 0.65
+  },
+  {
+   "id": "audio-05",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 34,
+    "quote": "בראש וכתפיים הפוך כל זה מתהפך:"
+   },
+   "problem": "\"בראש וכתפיים הפוך כל זה מתהפך\" נשמע כמשפט שבור",
+   "proposal": {
+    "old": "בראש וכתפיים הפוך כל זה מתהפך:",
+    "new": "בתבנית ההפוכה של ראש וכתפיים הכול מתהפך:"
+   },
+   "confidence": 0.6
+  }
+ ]
+}
