@@ -8665,7 +8665,7 @@ people:
   - en: "Red Hat"
     he: "רד האט"
     variants: []
-    scope: ["harmonic-trading-volume-one"]
+    scope: ["chart-your-way-to-profits", "harmonic-trading-volume-one"]
     seen: [0]
     status: draft
     why: "the company (נוסף מ-batch-13, harmonic-trading-volume-one)"
@@ -8683,6 +8683,245 @@ people:
     seen: [0]
     status: draft
     why: "בלי ראשי תיבות. (נוסף מ-batch-13, harmonic-trading-volume-two)"
+  # --- batch-14 (24.12.2026) ---
+  - en: "James Dicks"
+    he: "ג'יימס דיקס"
+    variants: []
+    scope: ["forex-trading-secrets"]
+    seen: [0]
+    status: draft
+    why: "as author_he (נוסף מ-batch-14, forex-trading-secrets)"
+  - en: "Bill Williams (Trading Chaos)"
+    he: "ביל ויליאמס"
+    variants: []
+    scope: ["forex-trading-secrets"]
+    seen: [0]
+    status: draft
+    why: "author on fractals (נוסף מ-batch-14, forex-trading-secrets)"
+  - en: "Adam Kritzer"
+    he: "קריצר"
+    variants: []
+    scope: ["forex-for-beginners"]
+    seen: [0]
+    status: draft
+    why: "as author_he; pronunciation unverified, listen to a sample before recording (נוסף מ-batch-14, forex-for-beginners)"
+  - en: "CITIC Group"
+    he: "סיטיק"
+    variants: []
+    scope: ["forex-for-beginners"]
+    seen: [0]
+    status: draft
+    why: "Hong Kong group, one mention (נוסף מ-batch-14, forex-for-beginners)"
+  - en: "Plato"
+    he: "אפלטון"
+    variants: []
+    scope: ["forex-for-beginners"]
+    seen: [0]
+    status: draft
+    why: "allegory of the cave (נוסף מ-batch-14, forex-for-beginners)"
+  - en: "Robert T. H. Lee"
+    he: "רוברט לי"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "as in author_he (נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "Peter A. Tryde"
+    he: "פיטר טרייד"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "as in author_he; the pronunciation was not verified (נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "Walid Khalil"
+    he: "ואליד חליל"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "David Steckler"
+    he: "דייוויד סטקלר"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "Bill Wolfe"
+    he: "ביל וולף"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "Patrick Mikula"
+    he: "פטריק מיקולה"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "Alice McDermott"
+    he: "אליס מקדרמוט"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "Jared F. Martinez"
+    he: "ג'ארד מרטינז"
+    variants: []
+    scope: ["the-10-essentials-of-forex-trading"]
+    seen: [0]
+    status: draft
+    why: "as author_he (נוסף מ-batch-14, the-10-essentials-of-forex-trading)"
+  - en: "Qantas"
+    he: "קוואנטס"
+    variants: []
+    scope: ["the-10-essentials-of-forex-trading"]
+    seen: [0]
+    status: draft
+    why: "airline (נוסף מ-batch-14, the-10-essentials-of-forex-trading)"
+  - en: "Tim Knight"
+    he: "טים נייט"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "author; as in author_he (נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "MicroStrategy"
+    he: "מיקרוסטרטג'י"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "check for an existing form (נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "Broadcom"
+    he: "ברודקום"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "check for an existing form (נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "Solectron"
+    he: "סולקטרון"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "Alexion"
+    he: "אלקסיון"
+    variants: []
+    scope: ["chart-your-way-to-profits", "dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "Taser International"
+    he: "טייזר"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "Mario Singh"
+    he: "סינג"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "as in author_he; the last letter is a sounded G (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "Dave Landry"
+    he: "לנדרי"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "as in author_he (נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Mark Boucher"
+    he: "מארק באוצ'ר"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "hedge fund manager (נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Jeff Cooper"
+    he: "ג'ף קופר"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "trader (נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Blake Hayward"
+    he: "בלייק הייוורד"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Sheldon Natenberg"
+    he: "שלדון נטנברג"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "as in author_he of option-volatility-and-pricing (נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Agilent Technologies"
+    he: "אג'ילנט"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "InfoSpace"
+    he: "אינפוספייס"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Open TV"
+    he: "אוֹפֶּן טי וי"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Geron"
+    he: "ג'רון"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Immunex"
+    he: "אימיונקס"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Anadigics"
+    he: "אנדיג'יקס"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Charles Kirk"
+    he: "צ'רלס קירק"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "Richard Arms"
+    he: "ריצ'רד ארמס"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "מפתח המדד שנקרא על שמו. (נוסף מ-batch-14, dave-landry-on-swing-trading)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -10553,7 +10792,7 @@ terms:
   - en: "retracement"
     he: "נסיגה"
     variants: []
-    scope: ["harmonic-trading-volume-one", "the-complete-trading-course", "the-trend-following-bible", "trading-with-ichimoku-clouds"]
+    scope: ["dave-landry-on-swing-trading", "harmonic-trading-volume-one", "the-complete-trading-course", "the-trend-following-bible", "trading-with-ichimoku-clouds"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-10, the-complete-trading-course)"
@@ -10644,7 +10883,7 @@ terms:
   - en: "trading range"
     he: "דשדוש"
     variants: []
-    scope: ["trading-price-action-trends"]
+    scope: ["the-10-essentials-of-forex-trading", "trading-price-action-trends"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-10, trading-price-action-trends)"
@@ -11023,7 +11262,7 @@ terms:
   - en: "correction (Miner)"
     he: "תיקון"
     variants: []
-    scope: ["high-probability-trading-strategies"]
+    scope: ["forex-trading-secrets", "high-probability-trading-strategies"]
     seen: [0]
     status: draft
     why: "a temporary move against the trend (נוסף מ-batch-11, high-probability-trading-strategies)"
@@ -11345,14 +11584,14 @@ terms:
   - en: "carry trade (Lien)"
     he: "עסקת פערי הריבית"
     variants: []
-    scope: ["the-little-book-of-currency-trading"]
+    scope: ["forex-for-beginners", "the-little-book-of-currency-trading"]
     seen: [0]
     status: draft
     why: "without the transliteration used in currency-trading-and-intermarket-analysis (נוסף מ-batch-11, the-little-book-of-currency-trading)"
   - en: "pip (Lien)"
     he: "פִּיפּ"
     variants: []
-    scope: ["the-little-book-of-currency-trading"]
+    scope: ["17-proven-currency-trading-strategies", "forex-for-beginners", "the-little-book-of-currency-trading"]
     seen: [0]
     status: draft
     why: "pointed at the only mention, then נקודה (נוסף מ-batch-11, the-little-book-of-currency-trading)"
@@ -11843,7 +12082,7 @@ terms:
   - en: "straddle (Carr)"
     he: "אוכף"
     variants: []
-    scope: ["trade-like-a-pro", "trend-trading-for-a-living"]
+    scope: ["forex-for-beginners", "trade-like-a-pro", "trend-trading-for-a-living"]
     seen: [0]
     status: draft
     why: "same form as in options-futures-and-other-derivatives (נוסף מ-batch-12, trend-trading-for-a-living)"
@@ -12039,7 +12278,7 @@ terms:
   - en: "safe haven currency"
     he: "מטבע מקלט"
     variants: []
-    scope: ["the-sensible-guide-to-forex"]
+    scope: ["forex-for-beginners", "the-sensible-guide-to-forex"]
     seen: [0]
     status: draft
     why: "explained in the text (נוסף מ-batch-12, the-sensible-guide-to-forex)"
@@ -12242,7 +12481,7 @@ terms:
   - en: "backtest"
     he: "בדיקה לאחור"
     variants: []
-    scope: ["trading-with-ichimoku-clouds"]
+    scope: ["forex-for-beginners", "trading-with-ichimoku-clouds"]
     seen: [0]
     status: draft
     why: "form already used in several summaries; not in the glossary (נוסף מ-batch-12, trading-with-ichimoku-clouds)"
@@ -12362,7 +12601,7 @@ terms:
   - en: "swing trading"
     he: "מסחר סווינג"
     variants: []
-    scope: ["swing-trading-for-dummies"]
+    scope: ["dave-landry-on-swing-trading", "swing-trading-for-dummies"]
     seen: [0]
     status: draft
     why: "as in title_he; explained once as a trade on a short price move (נוסף מ-batch-13, swing-trading-for-dummies)"
@@ -12453,7 +12692,7 @@ terms:
   - en: "Ichimoku"
     he: "איצ'ימוקו"
     variants: []
-    scope: ["inside-the-currency-market"]
+    scope: ["inside-the-currency-market", "timing-solutions-for-swing-traders"]
     seen: [0]
     status: draft
     why: "same as title_he of trading-with-ichimoku-clouds (נוסף מ-batch-13, inside-the-currency-market)"
@@ -13073,3 +13312,508 @@ terms:
     seen: [0]
     status: draft
     why: "הסרטן והפרפר. (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  # --- batch-14 (24.12.2026) ---
+  - en: "Andrews' pitchfork"
+    he: "הקלשון של אנדרוז"
+    variants: []
+    scope: ["forex-trading-secrets"]
+    seen: [0]
+    status: draft
+    why: "drawing tool; the book spells it Andrew's (נוסף מ-batch-14, forex-trading-secrets)"
+  - en: "impulsive move (Dicks)"
+    he: "דחף"
+    variants: []
+    scope: ["forex-trading-secrets"]
+    seen: [0]
+    status: draft
+    why: "fast, long move with the trend (נוסף מ-batch-14, forex-trading-secrets)"
+  - en: "straddle (order entry)"
+    he: "אוּכָּף"
+    variants: []
+    scope: ["forex-trading-secrets"]
+    seen: [0]
+    status: draft
+    why: "two pending orders on both sides of the price, not the options position (נוסף מ-batch-14, forex-trading-secrets)"
+  - en: "rollover interest"
+    he: "ריבית הלילה"
+    variants: []
+    scope: ["forex-trading-secrets"]
+    seen: [0]
+    status: draft
+    why: "swap paid or received on a position held overnight (נוסף מ-batch-14, forex-trading-secrets)"
+  - en: "contract for difference"
+    he: "חוזה על הפרש המחיר"
+    variants: []
+    scope: ["forex-trading-secrets"]
+    seen: [0]
+    status: draft
+    why: "abbreviation is not used (נוסף מ-batch-14, forex-trading-secrets)"
+  - en: "electronic communications network"
+    he: "רשת אלקטרונית"
+    variants: []
+    scope: ["forex-trading-secrets"]
+    seen: [0]
+    status: draft
+    why: "type of broker, abbreviation is not used (נוסף מ-batch-14, forex-trading-secrets)"
+  - en: "technical indicator"
+    he: "מחוון"
+    variants: []
+    scope: ["forex-trading-secrets"]
+    seen: [0]
+    status: draft
+    why: "kept apart from מדד, which is an index (נוסף מ-batch-14, forex-trading-secrets)"
+  - en: "Iraqi dinar"
+    he: "הדינר העיראקי"
+    variants: []
+    scope: ["forex-trading-secrets"]
+    seen: [0]
+    status: draft
+    why: "currency (נוסף מ-batch-14, forex-trading-secrets)"
+  - en: "purchasing power parity"
+    he: "שוויון כוח הקנייה"
+    variants: []
+    scope: ["forex-for-beginners"]
+    seen: [0]
+    status: draft
+    why: "explained in the text (נוסף מ-batch-14, forex-for-beginners)"
+  - en: "interest rate parity"
+    he: "שוויון הריביות"
+    variants: []
+    scope: ["forex-for-beginners"]
+    seen: [0]
+    status: draft
+    why: "explained in the text (נוסף מ-batch-14, forex-for-beginners)"
+  - en: "triangular arbitrage"
+    he: "ארביטראז' משולש"
+    variants: []
+    scope: ["forex-for-beginners"]
+    seen: [0]
+    status: draft
+    why: "explained in the text (נוסף מ-batch-14, forex-for-beginners)"
+  - en: "hot potato effect"
+    he: "אפקט תפוח האדמה הלוהט"
+    variants: []
+    scope: ["forex-for-beginners"]
+    seen: [0]
+    status: draft
+    why: "one mention (נוסף מ-batch-14, forex-for-beginners)"
+  - en: "moving average envelope"
+    he: "מעטפת"
+    variants: []
+    scope: ["forex-for-beginners"]
+    seen: [0]
+    status: draft
+    why: "fixed percentage around the average (נוסף מ-batch-14, forex-for-beginners)"
+  - en: "Parabolic SAR (Kritzer)"
+    he: "הפרבוליק"
+    variants: []
+    scope: ["forex-for-beginners"]
+    seen: [0]
+    status: draft
+    why: "without the name of the inventor, who is not mentioned (נוסף מ-batch-14, forex-for-beginners)"
+  - en: "core inflation"
+    he: "מדד הליבה"
+    variants: []
+    scope: ["forex-for-beginners"]
+    seen: [0]
+    status: draft
+    why: "consumer prices without food and energy (נוסף מ-batch-14, forex-for-beginners)"
+  - en: "Queuing Theory of Moving Average Crossovers (Lee)"
+    he: "תאוריית הטור"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "coined for the summary, because the literal word for queue is read in two ways (נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "four dimensions (Lee)"
+    he: "ארבעת הממדים"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "Volume Zone Oscillator"
+    he: "מתנד אזורי הנפח"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "diagonal pattern (Lee)"
+    he: "התבנית האלכסונית"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "also Wolfe waves (נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "Hang Seng Index"
+    he: "האנג סנג"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "Royal Bank of Scotland"
+    he: "רויאל בנק אוף סקוטלנד"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "built like the approved form for Royal Bank of Canada (נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "financial astrology"
+    he: "אסטרולוגיה פיננסית"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "aspect (astrology)"
+    he: "היבט"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "new moon"
+    he: "מולד הירח"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "natal chart"
+    he: "מפת לידה"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "Part of Fortune"
+    he: "נקודת המזל"
+    variants: []
+    scope: ["timing-solutions-for-swing-traders"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, timing-solutions-for-swing-traders)"
+  - en: "decision candle (Martinez)"
+    he: "נר הכרעה"
+    variants: []
+    scope: ["the-10-essentials-of-forex-trading"]
+    seen: [0]
+    status: draft
+    why: "large body (נוסף מ-batch-14, the-10-essentials-of-forex-trading)"
+  - en: "indecision candle (Martinez)"
+    he: "נר היסוס"
+    variants: []
+    scope: ["the-10-essentials-of-forex-trading"]
+    seen: [0]
+    status: draft
+    why: "small body, long shadows (נוסף מ-batch-14, the-10-essentials-of-forex-trading)"
+  - en: "inner trend line (Martinez)"
+    he: "הקו הפנימי"
+    variants: []
+    scope: ["the-10-essentials-of-forex-trading"]
+    seen: [0]
+    status: draft
+    why: "the most recent and steepest line (נוסף מ-batch-14, the-10-essentials-of-forex-trading)"
+  - en: "outer trend line (Martinez)"
+    he: "הקו החיצוני"
+    variants: []
+    scope: ["the-10-essentials-of-forex-trading"]
+    seen: [0]
+    status: draft
+    why: "about 45 degrees (נוסף מ-batch-14, the-10-essentials-of-forex-trading)"
+  - en: "long-term trend line (Martinez)"
+    he: "הקו ארוך הטווח"
+    variants: []
+    scope: ["the-10-essentials-of-forex-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, the-10-essentials-of-forex-trading)"
+  - en: "buy zone (Martinez)"
+    he: "אזור הקנייה"
+    variants: []
+    scope: ["the-10-essentials-of-forex-trading"]
+    seen: [0]
+    status: draft
+    why: "above a trend line (נוסף מ-batch-14, the-10-essentials-of-forex-trading)"
+  - en: "sell zone (Martinez)"
+    he: "אזור המכירה"
+    variants: []
+    scope: ["the-10-essentials-of-forex-trading"]
+    seen: [0]
+    status: draft
+    why: "below a trend line (נוסף מ-batch-14, the-10-essentials-of-forex-trading)"
+  - en: "convergence (Martinez)"
+    he: "התכנסות"
+    variants: []
+    scope: ["the-10-essentials-of-forex-trading"]
+    seen: [0]
+    status: draft
+    why: "several reasons at one price, as in Nison; not Ponsi's narrowing market (נוסף מ-batch-14, the-10-essentials-of-forex-trading)"
+  - en: "Fibonacci extension"
+    he: "הרחבה"
+    variants: []
+    scope: ["the-10-essentials-of-forex-trading"]
+    seen: [0]
+    status: draft
+    why: "target beyond the last high (נוסף מ-batch-14, the-10-essentials-of-forex-trading)"
+  - en: "tweezer bottom"
+    he: "תחתית פינצטה"
+    variants: []
+    scope: ["the-10-essentials-of-forex-trading"]
+    seen: [0]
+    status: draft
+    why: "based on the existing form פינצטה (נוסף מ-batch-14, the-10-essentials-of-forex-trading)"
+  - en: "tweezer top"
+    he: "פסגת פינצטה"
+    variants: []
+    scope: ["the-10-essentials-of-forex-trading"]
+    seen: [0]
+    status: draft
+    why: "based on the existing form פינצטה (נוסף מ-batch-14, the-10-essentials-of-forex-trading)"
+  - en: "rounded top"
+    he: "פסגה מעוגלת"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "as in the approved encyclopedia-of-chart-patterns (נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "saucer"
+    he: "צלוחית"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "the author's name for a rounding bottom; as in the approved how-to-make-money-in-stocks (נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "diamond pattern"
+    he: "תבנית היהלום"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "both directions; the glossary has only the diamond bottom (נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "ribbon study"
+    he: "סרט של ממוצעים"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "coined for the summary (נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "linear regression channel"
+    he: "תעלת הרגרסיה"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "Fibonacci fan"
+    he: "מניפה"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "fan lines are קווים שנפתחים כמו מניפה (נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "logarithmic scale (chart)"
+    he: "סולם לוגריתמי"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "Minnesota Mining and Manufacturing"
+    he: "מינסוטה מיינינג"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "the name of 3M at the time of the example; avoids אם, which is read in two ways (נוסף מ-batch-14, chart-your-way-to-profits)"
+  - en: "scalper (Singh)"
+    he: "הסוחר הזריז"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "from עסקה זריזה, the existing draft for scalp (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "day trader (Singh)"
+    he: "הסוחר היומי"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "explained in the text (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "swing trader (Singh)"
+    he: "סוחר התנודות"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "same as in the-art-and-science-of-technical-analysis-adam-grimes (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "position trader (Singh)"
+    he: "סוחר הפוזיציה"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "holds for weeks and months (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "mechanical trader (Singh)"
+    he: "הסוחר המכני"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "follows fixed rules (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "Rapid Fire strategy"
+    he: "אש מהירה"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "strategy 1 (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "Piranha strategy"
+    he: "הפיראנה"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "strategy 2 (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "Rule of 20"
+    he: "כלל העשרים"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "distance between forecast and actual figure (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "Trend Rider strategy"
+    he: "רוכב המגמה"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "strategy 7 (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "Fifth Element strategy"
+    he: "האלמנט החמישי"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "strategy 9 (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "Pendulum strategy"
+    he: "המטוטלת"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "strategy 11 (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "Siamese Twins strategy"
+    he: "התאומים הסיאמיים"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "strategy 14 (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "Guppy Burst strategy"
+    he: "התפרצות הגאפי"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "strategy 15; guppy is the nickname of the pound against the yen, not D. Guppy (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "English Breakfast Tea strategy"
+    he: "תה של ארוחת בוקר אנגלית"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "strategy 16 (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "Good Morning Asia strategy"
+    he: "בוקר טוב אסיה"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "strategy 17 (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "Volcker Rule"
+    he: "כלל וולקר"
+    variants: []
+    scope: ["17-proven-currency-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "surname is an existing draft (נוסף מ-batch-14, 17-proven-currency-trading-strategies)"
+  - en: "Simple Pullback (Landry)"
+    he: "הנסיגה הפשוטה"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Trend Qualifiers (Landry)"
+    he: "מאפייני המגמה"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Daylight (Landry)"
+    he: "אור יום"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "price bar entirely on one side of the moving average (נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "proper order of moving averages (Landry)"
+    he: "הסדר הנכון"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Trend Knockout (Landry)"
+    he: "נוקאאוט המגמה"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Double Top Knockout (Landry)"
+    he: "נוקאאוט השיא הכפול"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "uses the approved form for double top (Bulkowski) (נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Trend Pivot Pullback (Landry)"
+    he: "נסיגת הציר"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "Bow Tie (Landry)"
+    he: "הפפיון"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "moving-average pattern (נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "outside day"
+    he: "יום חיצוני"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "the daily form of outside bar (נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "historical volatility"
+    he: "תנודתיות היסטורית"
+    variants: []
+    scope: ["dave-landry-on-swing-trading"]
+    seen: [0]
+    status: draft
+    why: "בגוף: התנודתיות ההיסטורית. (נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  - en: "short squeeze (Knight)"
+    he: "סחיטת שורט"
+    variants: []
+    scope: ["chart-your-way-to-profits"]
+    seen: [0]
+    status: draft
+    why: "לא הדחיסה של התנודתיות. ב-trading-for-dummies: לחיצת שורט. (נוסף מ-batch-14, chart-your-way-to-profits)"
