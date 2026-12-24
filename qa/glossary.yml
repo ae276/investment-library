@@ -3110,7 +3110,7 @@ people:
   - en: "John Paulson"
     he: "ג'ון פולסון"
     variants: []
-    scope: ["the-big-short-michael-lewis"]
+    scope: ["the-big-short-michael-lewis", "the-little-book-of-currency-trading"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-05, the-big-short-michael-lewis)"
@@ -7525,6 +7525,329 @@ people:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-10, jesse-livermore-worlds-greatest-stock-trader)"
+  # --- batch-11 (24.12.2026) ---
+  - en: "Jamie Saettele"
+    he: "ג'יימי סאטלי"
+    variants: []
+    scope: ["sentiment-in-the-forex-market"]
+    seen: [0]
+    status: draft
+    why: "as in author_he; pronunciation unverified (נוסף מ-batch-11, sentiment-in-the-forex-market)"
+  - en: "Arthur C. Pigou"
+    he: "ארתור פִּיגוּ"
+    variants: []
+    scope: ["sentiment-in-the-forex-market"]
+    seen: [0]
+    status: draft
+    why: "economist (נוסף מ-batch-11, sentiment-in-the-forex-market)"
+  - en: "Paul Montgomery"
+    he: "פול מונטגומרי"
+    variants: []
+    scope: ["sentiment-in-the-forex-market"]
+    seen: [0]
+    status: draft
+    why: "magazine cover research (נוסף מ-batch-11, sentiment-in-the-forex-market)"
+  - en: "Grant Noble"
+    he: "גרנט נובל"
+    variants: []
+    scope: ["sentiment-in-the-forex-market"]
+    seen: [0]
+    status: draft
+    why: "1989 article (נוסף מ-batch-11, sentiment-in-the-forex-market)"
+  - en: "Larry Williams (trader)"
+    he: "לארי ויליאמס"
+    variants: []
+    scope: ["sentiment-in-the-forex-market"]
+    seen: [0]
+    status: draft
+    why: "Commitments of Traders author (נוסף מ-batch-11, sentiment-in-the-forex-market)"
+  - en: "Mark Fisher (The Logical Trader)"
+    he: "מארק פישר"
+    variants: []
+    scope: ["sentiment-in-the-forex-market"]
+    seen: [0]
+    status: draft
+    why: "pivot zones (נוסף מ-batch-11, sentiment-in-the-forex-market)"
+  - en: "The Economist"
+    he: "האקונומיסט"
+    variants: []
+    scope: ["sentiment-in-the-forex-market"]
+    seen: [0]
+    status: draft
+    why: "magazine (נוסף מ-batch-11, sentiment-in-the-forex-market)"
+  - en: "DailyFX"
+    he: "דיילי אֶף אקס"
+    variants: []
+    scope: ["sentiment-in-the-forex-market"]
+    seen: [0]
+    status: draft
+    why: "the author's workplace when the book was written (נוסף מ-batch-11, sentiment-in-the-forex-market)"
+  - en: "FXCM"
+    he: "אֶף אקס סי אֶם"
+    variants: []
+    scope: ["sentiment-in-the-forex-market"]
+    seen: [0]
+    status: draft
+    why: "broker (נוסף מ-batch-11, sentiment-in-the-forex-market)"
+  - en: "Robert C. Miner"
+    he: "רוברט מיינר"
+    variants: []
+    scope: ["high-probability-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "as author_he (נוסף מ-batch-11, high-probability-trading-strategies)"
+  - en: "Walter Bressert"
+    he: "וולטר ברסרט"
+    variants: []
+    scope: ["high-probability-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "cycle analyst; pronunciation not verified (נוסף מ-batch-11, high-probability-trading-strategies)"
+  - en: "Gregory L. Morris"
+    he: "גרגורי מוריס"
+    variants: ["גרג מוריס"]
+    scope: ["candlestick-charting-explained"]
+    seen: [0]
+    status: draft
+    why: "matches author_he; the entry Greg Morris / גרג מוריס exists for the Murphy book (נוסף מ-batch-11, candlestick-charting-explained)"
+  - en: "Ryan Litchfield"
+    he: "ריאן ליצ'פילד"
+    variants: []
+    scope: ["candlestick-charting-explained"]
+    seen: [0]
+    status: draft
+    why: "author of chapter 10 (נוסף מ-batch-11, candlestick-charting-explained)"
+  - en: "Takehiro Hikita"
+    he: "טאקֵהִירוֹ הִיקִיטָה"
+    variants: []
+    scope: ["candlestick-charting-explained"]
+    seen: [0]
+    status: draft
+    why: "Japanese trader interviewed in appendix A (נוסף מ-batch-11, candlestick-charting-explained)"
+  - en: "Steve North"
+    he: "סטיב נוֹרְת'"
+    variants: []
+    scope: ["candlestick-charting-explained"]
+    seen: [0]
+    status: draft
+    why: "created many of the new patterns (נוסף מ-batch-11, candlestick-charting-explained)"
+  - en: "Alcoa"
+    he: "אלקואה"
+    variants: []
+    scope: ["candlestick-charting-explained", "trade-what-you-see"]
+    seen: [0]
+    status: draft
+    why: "example stock in both books (נוסף מ-batch-11, candlestick-charting-explained)"
+  - en: "Yoji Inata"
+    he: "יוג'י אינאטה"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "Reuters correspondent, the author's main source for part 2 (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "Anna Coulling"
+    he: "קולינג"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "author; author_he is אנה קולינג (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "Richard Ney"
+    he: "ריצ'רד נֵיי"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "actor turned investor and author (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "Rollo Tape"
+    he: "רולו טייפ"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "Wyckoff's pen name (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "Sam Nelson"
+    he: "סם נלסון"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "collected Dow's writings (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "Larry Pesavento"
+    he: "פסוונטו"
+    variants: []
+    scope: ["trade-what-you-see"]
+    seen: [0]
+    status: draft
+    why: "as in author_he; first name לארי at first mention (נוסף מ-batch-11, trade-what-you-see)"
+  - en: "Leslie Jouflas"
+    he: "ג'ופלס"
+    variants: []
+    scope: ["trade-what-you-see"]
+    seen: [0]
+    status: draft
+    why: "as in author_he; a woman, first name לסלי (נוסף מ-batch-11, trade-what-you-see)"
+  - en: "Bryce Gilmore"
+    he: "ברייס גילמור"
+    variants: []
+    scope: ["trade-what-you-see"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, trade-what-you-see)"
+  - en: "Jim Twentyman"
+    he: "ג'ים טוונטימן"
+    variants: []
+    scope: ["trade-what-you-see"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, trade-what-you-see)"
+  - en: "Peggy MacKay"
+    he: "פֶּגִי מקיי"
+    variants: []
+    scope: ["trade-what-you-see"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, trade-what-you-see)"
+  - en: "Toby Crabel"
+    he: "טוֹבִּי קרייבל"
+    variants: []
+    scope: ["trade-what-you-see"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, trade-what-you-see)"
+  - en: "Kathy Lien"
+    he: "קתי ליין"
+    variants: []
+    scope: ["the-little-book-of-currency-trading"]
+    seen: [0]
+    status: draft
+    why: "as author_he; pronunciation unverified, listen to a sample before recording (נוסף מ-batch-11, the-little-book-of-currency-trading)"
+  - en: "Boris Schlossberg"
+    he: "בוריס שלוסברג"
+    variants: []
+    scope: ["the-little-book-of-currency-trading"]
+    seen: [0]
+    status: draft
+    why: "as in author_he of millionaire-traders (נוסף מ-batch-11, the-little-book-of-currency-trading)"
+  - en: "Sir John Templeton"
+    he: "סר ג'ון טמפלטון"
+    variants: []
+    scope: ["the-little-book-of-currency-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, the-little-book-of-currency-trading)"
+  - en: "Global Forex Trading (GFT)"
+    he: "גלובל פורקס טריידינג"
+    variants: []
+    scope: ["the-little-book-of-currency-trading"]
+    seen: [0]
+    status: draft
+    why: "the author's employer at publication (נוסף מ-batch-11, the-little-book-of-currency-trading)"
+  - en: "Singapore Airlines"
+    he: "סינגפור איירליינס"
+    variants: []
+    scope: ["the-little-book-of-currency-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, the-little-book-of-currency-trading)"
+  - en: "Markos Katsanos"
+    he: "קצאנוס"
+    variants: []
+    scope: ["intermarket-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "with partial vowels at first mention מנוקד באזכור הראשון בלבד. (נוסף מ-batch-11, intermarket-trading-strategies)"
+  - en: "Courtney D. Smith"
+    he: "קורטני סמית'"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "Tom DeMark"
+    he: "טום דמארק"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "Peter Brandt"
+    he: "פיטר ברנדט"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "Bruce Babcock"
+    he: "ברוס באבקוק"
+    variants: ["ברוס בבקוק"]
+    scope: ["high-probability-trading-strategies", "how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "Nelson Freeburg"
+    he: "נלסון פריבורג"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "Kent Calhoun"
+    he: "קנט קלהון"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "Robert Colby"
+    he: "רוברט קולבי"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "Thomas Meyers"
+    he: "תומאס מאיירס"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "Larry Connors"
+    he: "לארי קונורס"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "with Linda Raschke, existing form (נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "Ed Ponsi"
+    he: "אד פונסי"
+    variants: []
+    scope: ["forex-patterns-and-probabilities"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, forex-patterns-and-probabilities)"
+  - en: "Forex Capital Markets (FXCM)"
+    he: "פורקס קפיטל מרקטס"
+    variants: []
+    scope: ["forex-patterns-and-probabilities"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, forex-patterns-and-probabilities)"
+  - en: "Saddam Hussein"
+    he: "סדאם חוסיין"
+    variants: []
+    scope: ["forex-patterns-and-probabilities"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, forex-patterns-and-probabilities)"
+  - en: "Paul MacLean"
+    he: "פול מקליין"
+    variants: []
+    scope: ["sentiment-in-the-forex-market"]
+    seen: [0]
+    status: draft
+    why: "brain researcher (נוסף מ-batch-11, sentiment-in-the-forex-market)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -8147,7 +8470,7 @@ terms:
   - en: "Japanese yen"
     he: "היֶן היפני"
     variants: []
-    scope: ["currency-trading-and-intermarket-analysis", "mastering-the-trade", "technical-analysis-of-the-financial-markets-john-murphy", "the-commitments-of-traders-bible", "the-visual-investor"]
+    scope: ["currency-trading-and-intermarket-analysis", "mastering-the-trade", "technical-analysis-of-the-financial-markets-john-murphy", "the-commitments-of-traders-bible", "the-little-book-of-currency-trading", "the-visual-investor"]
     seen: [0]
     status: draft
     why: "partial pointing, as in the-visual-investor (נוסף מ-batch-09, currency-trading-and-intermarket-analysis)"
@@ -9220,7 +9543,7 @@ terms:
   - en: "high wave candle"
     he: "נר הגל הגבוה"
     variants: []
-    scope: ["the-candlestick-course"]
+    scope: ["beyond-candlesticks", "the-candlestick-course"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-10, the-candlestick-course)"
@@ -9241,14 +9564,14 @@ terms:
   - en: "Commitments of Traders report (COT)"
     he: "דוח מחויבויות הסוחרים"
     variants: []
-    scope: ["the-commitments-of-traders-bible"]
+    scope: ["sentiment-in-the-forex-market", "the-commitments-of-traders-bible"]
     seen: [0]
     status: draft
     why: "as in title_he. The abbreviation is not used in the spoken text (נוסף מ-batch-10, the-commitments-of-traders-bible)"
   - en: "commercials / commercial hedgers"
     he: "הגופים המסחריים"
     variants: []
-    scope: ["the-commitments-of-traders-bible"]
+    scope: ["sentiment-in-the-forex-market", "the-commitments-of-traders-bible"]
     seen: [0]
     status: draft
     why: "a form derived from the verb for hedging is avoided: it can be read as 'genders' (נוסף מ-batch-10, the-commitments-of-traders-bible)"
@@ -9402,7 +9725,7 @@ terms:
   - en: "accumulation"
     he: "איסוף"
     variants: []
-    scope: ["the-complete-trading-course"]
+    scope: ["beyond-candlesticks", "the-complete-trading-course"]
     seen: [0]
     status: draft
     why: "accumulation and distribution as in technical-analysis-explained (נוסף מ-batch-10, the-complete-trading-course)"
@@ -9416,7 +9739,7 @@ terms:
   - en: "distribution"
     he: "הפצה"
     variants: []
-    scope: ["the-complete-trading-course"]
+    scope: ["beyond-candlesticks", "the-complete-trading-course"]
     seen: [0]
     status: draft
     why: "accumulation and distribution as in technical-analysis-explained (נוסף מ-batch-10, the-complete-trading-course)"
@@ -9682,7 +10005,7 @@ terms:
   - en: "pip"
     he: "פיפ, ובהמשך נקודה"
     variants: []
-    scope: ["understanding-price-action"]
+    scope: ["forex-patterns-and-probabilities", "understanding-price-action"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-10, understanding-price-action)"
@@ -9780,7 +10103,7 @@ terms:
   - en: "ADX (Average Directional Index)"
     he: "מדד התנועה הכיוונית הממוצע"
     variants: []
-    scope: ["the-complete-trading-course"]
+    scope: ["the-complete-trading-course", "the-little-book-of-currency-trading"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-10, the-complete-trading-course)"
@@ -9826,3 +10149,690 @@ terms:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-10, trading-price-action-trends)"
+  # --- batch-11 (24.12.2026) ---
+  - en: "zigzag correction (Elliott)"
+    he: "זיגזג"
+    variants: []
+    scope: ["sentiment-in-the-forex-market"]
+    seen: [0]
+    status: draft
+    why: "sharp correction (נוסף מ-batch-11, sentiment-in-the-forex-market)"
+  - en: "flat correction (Elliott)"
+    he: "תיקון שטוח"
+    variants: []
+    scope: ["sentiment-in-the-forex-market"]
+    seen: [0]
+    status: draft
+    why: "shallow correction (נוסף מ-batch-11, sentiment-in-the-forex-market)"
+  - en: "overbought"
+    he: "קניית יתר"
+    variants: []
+    scope: ["high-probability-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "state of an indicator (נוסף מ-batch-11, high-probability-trading-strategies)"
+  - en: "oversold"
+    he: "מכירת יתר"
+    variants: []
+    scope: ["high-probability-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "state of an indicator (נוסף מ-batch-11, high-probability-trading-strategies)"
+  - en: "overlap (Miner)"
+    he: "חפיפה"
+    variants: []
+    scope: ["high-probability-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "a return into the range of the previous section (נוסף מ-batch-11, high-probability-trading-strategies)"
+  - en: "correction (Miner)"
+    he: "תיקון"
+    variants: []
+    scope: ["high-probability-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "a temporary move against the trend (נוסף מ-batch-11, high-probability-trading-strategies)"
+  - en: "retracement percentage (Miner)"
+    he: "שיעור הנסיגה"
+    variants: []
+    scope: ["high-probability-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "the part of the previous move that was given back (נוסף מ-batch-11, high-probability-trading-strategies)"
+  - en: "overbalance (Gann)"
+    he: "הפרת איזון"
+    variants: []
+    scope: ["high-probability-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "a correction larger than all earlier ones in the trend (נוסף מ-batch-11, high-probability-trading-strategies)"
+  - en: "unit (multiple-unit trading)"
+    he: "יחידה"
+    variants: []
+    scope: ["high-probability-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "each part of a position that is managed separately (נוסף מ-batch-11, high-probability-trading-strategies)"
+  - en: "matching low"
+    he: "השפל התואם"
+    variants: []
+    scope: ["candlestick-charting-explained"]
+    seen: [0]
+    status: draft
+    why: "two black candles with the same close (נוסף מ-batch-11, candlestick-charting-explained)"
+  - en: "kicking"
+    he: "תבנית הבעיטה"
+    variants: []
+    scope: ["candlestick-charting-explained"]
+    seen: [0]
+    status: draft
+    why: "two opposite marubozu candles with a gap (נוסף מ-batch-11, candlestick-charting-explained)"
+  - en: "descent block"
+    he: "חסימת הירידה"
+    variants: []
+    scope: ["candlestick-charting-explained"]
+    seen: [0]
+    status: draft
+    why: "bullish three-day pattern (נוסף מ-batch-11, candlestick-charting-explained)"
+  - en: "three stars in the north"
+    he: "שלושה כוכבים בצפון"
+    variants: []
+    scope: ["candlestick-charting-explained"]
+    seen: [0]
+    status: draft
+    why: "rare bearish pattern (נוסף מ-batch-11, candlestick-charting-explained)"
+  - en: "three inside up / down"
+    he: "השלושה מבפנים"
+    variants: []
+    scope: ["candlestick-charting-explained"]
+    seen: [0]
+    status: draft
+    why: "harami with a confirming third day (נוסף מ-batch-11, candlestick-charting-explained)"
+  - en: "three outside up / down"
+    he: "השלושה מבחוץ"
+    variants: []
+    scope: ["candlestick-charting-explained"]
+    seen: [0]
+    status: draft
+    why: "engulfing pattern with a confirming third day (נוסף מ-batch-11, candlestick-charting-explained)"
+  - en: "presignal area"
+    he: "אזור טרום האות"
+    variants: []
+    scope: ["candlestick-charting-explained"]
+    seen: [0]
+    status: draft
+    why: "Morris's term in the filtering method (נוסף מ-batch-11, candlestick-charting-explained)"
+  - en: "three-line break chart"
+    he: "גרף שבירת שלושה קווים"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "\"גרף שלושת הקווים\" הוא צורה מקוצרת מותרת. (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "turnaround line"
+    he: "קו מפנה"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "white or black, in the three-line break chart (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "renko chart"
+    he: "גרף רֶנְקוֹ"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "after its first use, also without vowel signs (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "renko brick"
+    he: "בלוק"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "the Hebrew word for brick looks like the word for white, so it is avoided (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "kagi chart"
+    he: "גרף קָאגִי"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "after its first use, also without vowel signs (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "yang line"
+    he: "יאנג"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "the thick kagi line (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "yin line"
+    he: "יִין"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "the thin kagi line; the vowel sign prevents the reading 'wine' (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "shoulder (kagi)"
+    he: "כתף"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "a prior high (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "waist (kagi)"
+    he: "מותן"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "a prior low (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "double window (kagi)"
+    he: "החלון הכפול"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "not the window of candle charts (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "disparity index"
+    he: "מדד המרחק"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "distance of the close from its moving average, in percent (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "divergence index (Nison)"
+    he: "מדד ההתרחקות"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "the same measure on another scale; not divergence, which is סטייה (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "golden cross"
+    he: "צלב הזהב"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "short moving average crosses above the long one (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "dead cross"
+    he: "צלב המוות"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "short moving average crosses below the long one (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "blended candle"
+    he: "הנר הממוזג"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "several candles combined into one (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "point and figure chart"
+    he: "גרף הנקודה והספרה"
+    variants: []
+    scope: ["beyond-candlesticks"]
+    seen: [0]
+    status: draft
+    why: "follows the summary of John Murphy's book (נוסף מ-batch-11, beyond-candlesticks)"
+  - en: "insiders (Coulling)"
+    he: "המקורבים"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "her collective name for market makers, specialists and large operators (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "market maker"
+    he: "עושה שוק"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "plural: עושי שוק (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "effort versus result"
+    he: "מאמץ מול תוצאה"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "Wyckoff's third law (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "cause and effect"
+    he: "סיבה ותוצאה"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "Wyckoff's second law (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "anomaly (Coulling)"
+    he: "חריגה"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "volume and price do not agree; the opposite is אישור (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "selling climax (Coulling)"
+    he: "שיא המכירות"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "אצל קולינג בפסגה, הפוך מהמשמעות הרגילה. (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "buying climax (Coulling)"
+    he: "שיא הקניות"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "at the bottom of a fall, the reverse of the usual meaning (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "stopping volume"
+    he: "מחזור בלימה"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "heavy volume that slows a fall (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "topping out volume"
+    he: "מחזור פסגה"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "heavy volume at the end of a rise (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "isolated pivot high"
+    he: "ציר עליון"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "three-candle pattern; not נקודות ציר of mastering-the-trade (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "isolated pivot low"
+    he: "ציר תחתון"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "three-candle pattern (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "volume at price"
+    he: "מחזור לפי מחיר"
+    variants: []
+    scope: ["a-complete-guide-to-volume-price-analysis"]
+    seen: [0]
+    status: draft
+    why: "horizontal volume bars by price level (נוסף מ-batch-11, a-complete-guide-to-volume-price-analysis)"
+  - en: "AB=CD pattern (Pesavento)"
+    he: "הברק"
+    variants: []
+    scope: ["trade-what-you-see"]
+    seen: [0]
+    status: draft
+    why: "the book's nickname, lightning bolt; the formal name is said once as it sounds (נוסף מ-batch-11, trade-what-you-see)"
+  - en: "Gartley 222 pattern (Pesavento)"
+    he: "תבנית גרטלי"
+    variants: []
+    scope: ["trade-what-you-see"]
+    seen: [0]
+    status: draft
+    why: "existing spelling of the name (נוסף מ-batch-11, trade-what-you-see)"
+  - en: "Butterfly pattern (Pesavento)"
+    he: "הפרפר"
+    variants: []
+    scope: ["trade-what-you-see"]
+    seen: [0]
+    status: draft
+    why: "not the options strategy (נוסף מ-batch-11, trade-what-you-see)"
+  - en: "Three Drives pattern (Pesavento)"
+    he: "שלוש הדחיפות"
+    variants: []
+    scope: ["trade-what-you-see"]
+    seen: [0]
+    status: draft
+    why: "coined for the summary (נוסף מ-batch-11, trade-what-you-see)"
+  - en: "trend day"
+    he: "יום מגמה"
+    variants: []
+    scope: ["trade-what-you-see"]
+    seen: [0]
+    status: draft
+    why: "as in mastering-the-trade (נוסף מ-batch-11, trade-what-you-see)"
+  - en: "breakeven point (trading)"
+    he: "נקודת האיזון"
+    variants: []
+    scope: ["trade-what-you-see"]
+    seen: [0]
+    status: draft
+    why: "as in come-into-my-trading-room (נוסף מ-batch-11, trade-what-you-see)"
+  - en: "T1-T2 method"
+    he: "שיטת שני היעדים"
+    variants: []
+    scope: ["the-little-book-of-currency-trading"]
+    seen: [0]
+    status: draft
+    why: "explained in the text (נוסף מ-batch-11, the-little-book-of-currency-trading)"
+  - en: "carry trade (Lien)"
+    he: "עסקת פערי הריבית"
+    variants: []
+    scope: ["the-little-book-of-currency-trading"]
+    seen: [0]
+    status: draft
+    why: "without the transliteration used in currency-trading-and-intermarket-analysis (נוסף מ-batch-11, the-little-book-of-currency-trading)"
+  - en: "pip (Lien)"
+    he: "פִּיפּ"
+    variants: []
+    scope: ["the-little-book-of-currency-trading"]
+    seen: [0]
+    status: draft
+    why: "pointed at the only mention, then נקודה (נוסף מ-batch-11, the-little-book-of-currency-trading)"
+  - en: "spot market"
+    he: "שוק הספוט"
+    variants: []
+    scope: ["the-little-book-of-currency-trading"]
+    seen: [0]
+    status: draft
+    why: "explained as the immediate market (נוסף מ-batch-11, the-little-book-of-currency-trading)"
+  - en: "leverage"
+    he: "מינוף"
+    variants: []
+    scope: ["the-little-book-of-currency-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, the-little-book-of-currency-trading)"
+  - en: "margin (deposit)"
+    he: "ביטחונות"
+    variants: []
+    scope: ["the-little-book-of-currency-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, the-little-book-of-currency-trading)"
+  - en: "demo account"
+    he: "חשבון הדגמה"
+    variants: []
+    scope: ["the-little-book-of-currency-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, the-little-book-of-currency-trading)"
+  - en: "FTSE 100"
+    he: "פוטסי"
+    variants: []
+    scope: ["intermarket-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "the book gives the pronunciation (line 3230) (נוסף מ-batch-11, intermarket-trading-strategies)"
+  - en: "CAC 40"
+    he: "קאק ארבעים"
+    variants: []
+    scope: ["intermarket-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "French index (נוסף מ-batch-11, intermarket-trading-strategies)"
+  - en: "Euro Stoxx 50"
+    he: "יורו סטוקס חמישים"
+    variants: []
+    scope: ["intermarket-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "shortened to יורו סטוקס after the first mention (נוסף מ-batch-11, intermarket-trading-strategies)"
+  - en: "S&P 500 e-mini"
+    he: "אי מיני"
+    variants: []
+    scope: ["intermarket-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "small index futures contract (נוסף מ-batch-11, intermarket-trading-strategies)"
+  - en: "divergence between two markets (Katsanos)"
+    he: "סטייה"
+    variants: []
+    scope: ["intermarket-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "סטייה בין שני שווקים, לא סטיית מתנד. (נוסף מ-batch-11, intermarket-trading-strategies)"
+  - en: "relative strength between two securities (Katsanos)"
+    he: "חוזק יחסי"
+    variants: []
+    scope: ["intermarket-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "a price ratio, not Wilder's index (נוסף מ-batch-11, intermarket-trading-strategies)"
+  - en: "profit factor"
+    he: "מקדם הרווח"
+    variants: []
+    scope: ["intermarket-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "gross profits divided by gross losses (נוסף מ-batch-11, intermarket-trading-strategies)"
+  - en: "neural networks"
+    he: "רשתות נוירונים"
+    variants: []
+    scope: ["intermarket-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, intermarket-trading-strategies)"
+  - en: "out-of-sample test"
+    he: "בדיקה מחוץ למדגם"
+    variants: []
+    scope: ["intermarket-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "as in algorithmic-trading (נוסף מ-batch-11, intermarket-trading-strategies)"
+  - en: "channel breakout"
+    he: "פריצת תעלה"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "rejection rule"
+    he: "כלל הדחייה"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "last bar technique"
+    he: "העמודה האחרונה"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "principle of instant gratification"
+    he: "הסיפוק המיידי"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "the Bishop"
+    he: "הבישוף"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "exit signal from ADX (נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "the Conqueror"
+    he: "הכובש"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "inside day (Courtney Smith)"
+    he: "יום פנימי"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "daily bars only; inside bar is עמודה פנימית (נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "reversal day (Courtney Smith)"
+    he: "יום היפוך"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "lemonade trade"
+    he: "עסקת לימונדה"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "double whammy"
+    he: "מכה כפולה"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "megaphone (Courtney Smith)"
+    he: "מגפון"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "his name for a neutral market with higher highs and lower lows (נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "fixed fractional"
+    he: "חלק קבוע"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "limit order"
+    he: "פקודה מוגבלת"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "postmortem"
+    he: "תחקיר"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "swing high (Courtney Smith)"
+    he: "שיא תנודה"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "swing low (Courtney Smith)"
+    he: "שפל תנודה"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "consolidation (Ponsi)"
+    he: "התכנסות"
+    variants: []
+    scope: ["forex-patterns-and-probabilities"]
+    seen: [0]
+    status: draft
+    why: "a narrowing area, distinct from trading in a range (נוסף מ-batch-11, forex-patterns-and-probabilities)"
+  - en: "range-bound"
+    he: "תנועה בטווח"
+    variants: []
+    scope: ["forex-patterns-and-probabilities"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, forex-patterns-and-probabilities)"
+  - en: "flagpole"
+    he: "תוֹרֶן"
+    variants: []
+    scope: ["forex-patterns-and-probabilities"]
+    seen: [0]
+    status: draft
+    why: "מוט הדגל בתבנית, לא התורן של הספינה ב-the-new-new-thing. (נוסף מ-batch-11, forex-patterns-and-probabilities)"
+  - en: "specialist (New York Stock Exchange)"
+    he: "ספציאליסט"
+    variants: []
+    scope: ["forex-patterns-and-probabilities"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, forex-patterns-and-probabilities)"
+  - en: "Japanese yen (Saettele)"
+    he: "היֶן"
+    variants: []
+    scope: ["sentiment-in-the-forex-market"]
+    seen: [0]
+    status: draft
+    why: "בלי \"היפני\". (נוסף מ-batch-11, sentiment-in-the-forex-market)"
+  - en: "harmonic numbers (Pesavento)"
+    he: "המספרים ההרמוניים"
+    variants: []
+    scope: ["trade-what-you-see"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, trade-what-you-see)"
+  - en: "partial exit"
+    he: "היציאה המדורגת"
+    variants: []
+    scope: ["forex-patterns-and-probabilities"]
+    seen: [0]
+    status: draft
+    why: "גם: יציאה מדורגת. (נוסף מ-batch-11, forex-patterns-and-probabilities)"
+  - en: "Round Trip (Ponsi)"
+    he: "הלוך ושוב"
+    variants: []
+    scope: ["forex-patterns-and-probabilities"]
+    seen: [0]
+    status: draft
+    why: "name of a method (נוסף מ-batch-11, forex-patterns-and-probabilities)"
+  - en: "FX-Ed Trend Technique"
+    he: "שיטת המגמה אף אקס אד"
+    variants: []
+    scope: ["forex-patterns-and-probabilities"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, forex-patterns-and-probabilities)"
+  - en: "Double Bollinger Bands"
+    he: "רצועות בולינגר כפולות"
+    variants: []
+    scope: ["the-little-book-of-currency-trading"]
+    seen: [0]
+    status: draft
+    why: "based on the existing form רצועות בולינגר (נוסף מ-batch-11, the-little-book-of-currency-trading)"
+  - en: "CRB Index"
+    he: "מדד סי אר בי"
+    variants: []
+    scope: ["intermarket-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "commodity index (נוסף מ-batch-11, intermarket-trading-strategies)"
+  - en: "Congestion Index (Katsanos)"
+    he: "מדד הצפיפות"
+    variants: []
+    scope: ["intermarket-trading-strategies"]
+    seen: [0]
+    status: draft
+    why: "the author's own indicator (נוסף מ-batch-11, intermarket-trading-strategies)"
+  - en: "Slingshot"
+    he: "הרוגטקה"
+    variants: []
+    scope: ["how-to-make-a-living-trading-foreign-exchange"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-11, how-to-make-a-living-trading-foreign-exchange)"
+  - en: "Boomerang (Ponsi)"
+    he: "הבומרנג"
+    variants: []
+    scope: ["forex-patterns-and-probabilities"]
+    seen: [0]
+    status: draft
+    why: "name of a method (נוסף מ-batch-11, forex-patterns-and-probabilities)"
+  - en: "Squeeze Play (Ponsi)"
+    he: "משחק הדחיסה"
+    variants: []
+    scope: ["forex-patterns-and-probabilities"]
+    seen: [0]
+    status: draft
+    why: "other books use דחיסה (נוסף מ-batch-11, forex-patterns-and-probabilities)"
+  - en: "COT Index (Saettele)"
+    he: "מדד המחויבויות"
+    variants: []
+    scope: ["sentiment-in-the-forex-market"]
+    seen: [0]
+    status: draft
+    why: "אותו שם כמו בספר של בריז, אבל החישוב שונה. (נוסף מ-batch-11, sentiment-in-the-forex-market)"
