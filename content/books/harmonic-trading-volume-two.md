@@ -9,7 +9,7 @@ category: trading-hedge-funds
 status: planned
 blurb: "סקוט קרני בוחן מה קרה לתבניות ההרמוניות שלו בשוקי הדובים של 2000 ו-2008, ומסיק שתבנית היא תמרור ולא איתות שעומד לבדו. הוא מציג תבניות חדשות, בוחן אותן ביחס למגמה, ומשלב אותן עם מדד העוצמה היחסית."
 note: אסטרטגיות מתקדמות במסחר הרמוני
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-24
 ---
 
