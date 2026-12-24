@@ -1,0 +1,129 @@
+{
+  "book": "inside-the-currency-market",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: זוג מטבעות הוא משוואה עם שני אגפים, וצריך לעקוב אחרי הריביות, האג\"ח והבורסות של שתי המדינות, מהריבית הקצרה אל הארוכה. הסיכום מציג אותה נכון, ומייחס את הכללים למחבר. שמונת הציטוטים נמצאו בעותק וכולם קצרים מ-25 מילים. לא נמצאו תוכן מומצא, ייעוץ השקעות או טענה פוגענית על אדם חי. הממצאים הם סייגים שנשמטו, ייחוס חסר לשני בעלי כללים ושיפוטים שאינם בספר. מספרי הפסקאות לפי qa-lint: פסקאות 26 ו-27 שבמפת הכתיבה מחוברות בקובץ (ראו fidelity-11), ולכן מכאן והלאה המספר קטן באחד מהמפה.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "בעיני טוומי, פער שמתכווץ הוא מה שנותן לשוק ביטחון." },
+      "problem": "הסייג נשמט. בספר הדברים נאמרים על זוגות שרודפים אחרי תשואה. על הדולר מול הפרנק ומול היֶן הוא כותב את ההפך: הם מגיבים בביטחון רב יותר כשהפער מתרחב והתשואות יורדות. הניסוח הכללי סותר גם את הצופן שהוסבר שתי פסקאות קודם.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 8295-8296: lends confidence and is paramount to any higher yield strategy; שורות 8431-8433: react more confidently when spreads widen and yields head lower" },
+      "proposal": { "old": "בעיני טוומי, פער שמתכווץ הוא מה שנותן לשוק ביטחון.", "new": "בעיני טוומי, פער שמתכווץ הוא מה שנותן ביטחון לזוגות שרודפים אחרי תשואה. אצל הדולר מול הפרנק ומול היֶן הוא מתאר קשר הפוך." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "בכיוון ההפוך, כשהסימנים נרגעים, המטבעות חוזרים לדעתו למגמות." },
+      "problem": "בקטע שהמפה מפנה אליו החזרה למגמות אינה תלויה ברגיעה. המחבר כותב שריבית הריפו יכולה לבשר התאוששות או דפלציה, ובשני המקרים הזוגות חוזרים למגמה, למעלה או למטה. (בשורות 5077-5078 הוא כותב בנפרד שהמטבעות מתאוששים כשמתחילים מכרזי הדולרים.)",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4958-4959: Either way, this situation in turn will send currency pairs back to trends, up or down" },
+      "proposal": { "old": "בכיוון ההפוך, כשהסימנים נרגעים, המטבעות חוזרים לדעתו למגמות.", "new": "ריבית הריפו יכולה לבשר גם התאוששות, ובשני המקרים הוא מצפה שהמטבעות יחזרו למגמה, למעלה או למטה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "הוא מזכיר גם את המגבלה: אסטרטגיה שהצליחה בעבר לא בהכרח תצליח בהמשך." },
+      "problem": "בספר זו שאלה פתוחה שהדוחות אמורים לעזור לענות עליה, ולא מגבלה שהמחבר קובע. הסיכום הפך אותה לקביעה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1292-1296: will past strategies work in the future? ... will those same strategies work in the future?" },
+      "proposal": { "old": "הוא מזכיר גם את המגבלה: אסטרטגיה שהצליחה בעבר לא בהכרח תצליח בהמשך.", "new": "הוא משאיר גם שאלה פתוחה: האם אסטרטגיה שהצליחה בעבר תצליח גם בהמשך?" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "בזוגות העיקריים מדובר לפי הספר בשתיים עד עשר נקודות" },
+      "problem": "הסייג הגאוגרפי נשמט. הטווח נאמר על ארצות הברית וקנדה, ולפי הספר הוא מוכפל בקלות בשווייץ, ברוב אירופה ובהונג קונג.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1449-1451: between 2 and 10 pips, as a general range in the United States and Canada, double easily in Switzerland" },
+      "proposal": { "old": "בזוגות העיקריים מדובר לפי הספר בשתיים עד עשר נקודות", "new": "בזוגות העיקריים, אצל ברוקרים בארצות הברית ובקנדה, מדובר לפי הספר בשתיים עד עשר נקודות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "מכאן מגיע הרעיון המקורי של הספר, מעין צופן." },
+      "problem": "המקוריות היא שיפוט של הסיכום. המחבר מציג את הכינוי \"קוד זוגות המטבעות\", אבל לא טוען בקטעים האלה שהרעיון חדש או שלו בלבד.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 9771: The currency-pair code of yield-seeker versus bond-price follower says much for trades and trade strategies" },
+      "proposal": { "old": "מכאן מגיע הרעיון המקורי של הספר, מעין צופן.", "new": "מכאן מגיע רעיון שמלווה את המשך הספר, מעין צופן." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "לונדון היא הדוגמה הנקייה ביותר." },
+      "problem": "דירוג שאינו בספר. המחבר אומר רק שהמשוואה למסחר בפאונד מול הדולר פשוטה למדי.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 11870: The equation to trade the British pound/U.S. dollar is quite simple" },
+      "proposal": { "old": "לונדון היא הדוגמה הנקייה ביותר.", "new": "בלונדון הקשר הזה פשוט למדי, לפי המחבר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "ויש ימים שבהם שום כלל אינו עובד" },
+      "problem": "הקצנה. המחבר כותב שהמשוואה לא תעבוד בכל מקרה ושיש ימים מסובכים, ולא ששום כלל אינו עובד.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 12516-12517: it will not work in every instance with this pair; שורה 12534: This can be tricky on some days" },
+      "proposal": { "old": "ויש ימים שבהם שום כלל אינו עובד", "new": "ויש ימים שבהם הכלל הרגיל אינו עובד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "כששניהם גדלים, הוא רואה מגמה" },
+      "problem": "ייחוס חסר. את רוב הכללים על מחזור ומספר חוזים פתוחים, כולל הכלל על שוק מהסס, המחבר מביא בשם קן שיילין (Ken Shaleen). בסיכום הם נשמעים כשלו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 13687-13690: chances are good it's a downtrend (Shaleen) ... a wait-and-see approach to outside events (Shaleen)" },
+      "proposal": { "old": "כששניהם גדלים, הוא רואה מגמה", "new": "את הכללים כאן הוא מביא ברובם מספר מקצועי אחר. כששניהם גדלים, רואים בכך מגמה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "נגיעה של המחיר בקו אינה בהכרח אות לקנייה או למכירה, וסגירה מחוץ לרצועות" },
+      "problem": "המשפט צמוד ללשון הספר, ושם הוא מוצג ככללים של ג'ון בולינגר ולא של המחבר. הייחוס חסר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 13759-13764: to know Bollinger's rules for use ... Closing prices outside the bands don't necessarily mean market reversal" },
+      "proposal": { "old": "נגיעה של המחיר בקו אינה בהכרח אות לקנייה או למכירה", "new": "לפי הכללים של ג'ון בולינגר, שהספר מביא, נגיעה של המחיר בקו אינה בהכרח אות לקנייה או למכירה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "יצואנים יפנים וחברות נפט קנדיות משתמשים בהן כדי לנעול מחיר." },
+      "problem": "פירוט שאינו בספר. הספר מדבר על קנדים שמשתמשים באופציות האלה לסחר בנפט ולסחר אחר עם ארצות הברית, ולא על חברות נפט.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 13488-13490: Canadians employ barrier options to facilitate oil flows and other trade to U.S. markets" },
+      "proposal": { "old": "יצואנים יפנים וחברות נפט קנדיות משתמשים בהן כדי לנעול מחיר.", "new": "יצואנים יפנים, וגם קנדים שמוכרים נפט וסחורות אחרות לארצות הברית, משתמשים בהן כדי לנעול מחיר." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "חוזה קדימה, או אקדמה, קובע היום שער להמרה בעתיד." },
+      "problem": "מחוץ לממד שלי, לידיעת העורך: חסרה שורה ריקה לפני הפסקה על חוזה קדימה, ולכן היא מתחברת לפסקה על עסקאות החלף. זה גם מקור האזהרה ב-lint על פסקה של 185 מילים, והסיבה שהקובץ מכיל 38 פסקאות ולא 39 כמו במפה.",
+      "evidence": { "url": "content/books/inside-the-currency-market.md", "excerpt": "שורות 63-64 בקובץ צמודות; lint-01: פסקה של 185 מילים" },
+      "proposal": { "old": "מלווה בחולשה של המטבע.\nחוזה קדימה, או אקדמה", "new": "מלווה בחולשה של המטבע.\n\nחוזה קדימה, או אקדמה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "ממשלה ממנת את ההוצאות באיגרות" },
+      "problem": "מחוץ לממד שלי, לידיעת העורך: שגיאת כתיב שמשבשת את המשמעות. צריך \"מממנת\".",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 9664: budgets are financed by the sale of bonds" },
+      "proposal": { "old": "ממשלה ממנת את ההוצאות באיגרות", "new": "ממשלה מממנת את ההוצאות באיגרות" },
+      "confidence": 0.95
+    }
+  ]
+}

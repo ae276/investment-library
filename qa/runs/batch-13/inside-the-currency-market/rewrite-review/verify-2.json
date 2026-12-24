@@ -1,0 +1,21 @@
+{
+  "book": "inside-the-currency-market",
+  "round": 2,
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 4,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "verify-01 הוחל כלשונו בפרק המקורות, וההצהרה על שני המשפטים שאינם מהספר נכונה עכשיו. החלת כל ההכרעות על before.md נותנת את הקובץ הנוכחי: אין שינוי בלי הכרעה, ה-front matter זהה ו-lint נקי. (language-03 ו-fidelity-11 חופפות על אותן מילים, והתוצאה המשולבת תואמת את שתיהן.) fidelity עולה ל-5 כי הבעיה מסבב 1 נסגרה. הגיית השם טוומי עדיין פתוחה (audio-08, במסגרת q3), ולכן audio נשאר 4."
+}
