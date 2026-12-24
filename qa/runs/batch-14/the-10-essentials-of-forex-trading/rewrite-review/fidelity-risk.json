@@ -1,0 +1,178 @@
+{
+  "book": "the-10-essentials-of-forex-trading",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: סוחר מטבעות זקוק לשלוש מיומנויות טכניות (כיוון, כניסה, שתי יציאות), אבל מה שמכריע הוא שליטה בהרגלים וברגשות וניהול סיכון קפדני. הסיכום מציג אותה נכון, מייחס את ההסתברויות למחבר ומסמן את הערות הכותב. לא נמצאו תוכן מומצא, ייעוץ השקעות, ציטוט ארוך או טענה פוגענית על אדם חי; 8 ציטוטים מסומנים, בדיוק במגבלה. הממצאים נקודתיים.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "בכוכב בוקר, למשל, קצב המכירות נחלש" },
+      "problem": "ההסבר על מוכרים בחסר שממהרים לסגור ומוסיפים כוח לתפנית מופיע בספר בתבנית הבליעה השורית, ולא בכוכב בוקר. בכוכב בוקר הספר מדבר רק על קונים חדשים שנכנסים. ההמשך (\"הסגירה שלו היא קנייה\") מתאים לתבנית הבליעה ונשאר כמו שהוא.",
+      "evidence": { "url": "book-copy", "location": "שורות 2912-2918, מול 2889-2896 (פרק 4)", "excerpt": "Traders with short positions make a quick dash to cover their exposure" },
+      "proposal": {
+        "old": "בכוכב בוקר, למשל, קצב המכירות נחלש, קונים חדשים מופיעים, ומי שהימר על ירידה ממהר לסגור את העסקה.",
+        "new": "בתבנית הבליעה, למשל, הקונים משתלטים בתוך נר אחד, ומי שהימר על ירידה ממהר לסגור את העסקה."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "זו כמובן דוגמה שנבחרה בדיעבד" },
+      "problem": "הערת הכותב משמיטה פרט שהמחבר מדגיש: לדבריו הוא אמר לכיתה אילו סימנים יופיעו עוד לפני שפתח את הגרף, והדוגמה עלתה מתלמיד. הביקורת עצמה סבירה, כי מהלך המחיר כבר היה ידוע לו, אבל בניסוח הנוכחי היא אינה הוגנת. אם מתקנים, כדאי להתאים גם את האמירה בפרק המקורות שדוגמאות נבחרו בדיעבד.",
+      "evidence": { "url": "book-copy", "location": "שורות 5547-5560 (פרק 8)", "excerpt": "Mark my words, and write this down right now" },
+      "proposal": {
+        "old": "זו כמובן דוגמה שנבחרה בדיעבד, בידי מי שמלמד את השיטה. אבל היא ממחישה את הרעיון שלו",
+        "new": "לדבריו הוא ניבא את הסימנים עוד לפני שפתח את הגרף, אבל את מהלך המחיר הוא כבר ידע מסיפורו של התלמיד. הדוגמה ממחישה את הרעיון שלו"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "רופא אינו מנתח אחרי סמסטר אחד" },
+      "problem": "משפט שצמוד מאוד ללשון הספר, בלי סימון ובלי ייחוס. מכיוון שכבר יש 8 ציטוטים מסומנים, עדיף לנסח מחדש ולא להוסיף סימון.",
+      "evidence": { "url": "book-copy", "location": "שורות 1638-1640 (סיום פרק 2)", "excerpt": "Doctors do not start operating on their patients after a semester in school" },
+      "proposal": {
+        "old": "רופא אינו מנתח אחרי סמסטר אחד, וטייס אינו מטיס נוסעים אחרי סוף שבוע של לימוד. סוחר, לעומת זאת, פותח חשבון ומתחיל.",
+        "new": "הוא משווה את הסוחר לרופאים ולטייסים, שמתאמנים זמן רב לפני שסומכים עליהם. סוחר, לעומת זאת, פותח חשבון ומתחיל."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "צריך להסתכל גם על גרף ארוך יותר." },
+      "problem": "כלל מסחר בקול הסיכום. בספר זו הנחיה של המחבר.",
+      "evidence": { "url": "book-copy", "location": "שורות 4099-4110 (פרק 6)", "excerpt": "Successful traders constantly monitor all uptrend lines on all time frames" },
+      "proposal": {
+        "old": "צריך להסתכל גם על גרף ארוך יותר.",
+        "new": "מרטינז דורש להסתכל גם על גרף ארוך יותר."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "הם מצליחים כי ההפסדים נשארים קטנים." },
+      "problem": "הסיכום מציג את העמדה שאחוז ההצלחות כמעט חסר משמעות, ומשמיט שבפרק 3 המחבר דורש ממתחילים להצליח בשבע עסקאות מתוך עשר לפני שיעברו לגרפים ארוכים. זה סייג, ואפילו מתח פנימי בספר, שהמאזין צריך לדעת עליו.",
+      "evidence": { "url": "book-copy", "location": "שורות 2034-2037 (פרק 3), מול 7358-7362 (פרק 12)", "excerpt": "you want to set a goal of trading 7 out of 10 times successfully" },
+      "proposal": {
+        "old": "הם מצליחים כי ההפסדים נשארים קטנים.",
+        "new": "הם מצליחים כי ההפסדים נשארים קטנים. למתחילים, לעומת זאת, הוא מציב בפרק אחר יעד של שבע הצלחות מתוך עשר, בגרפים קצרים."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "אבל במקרה השני סביר שתהיה עצירה בדרך" },
+      "problem": "הספר מסויג יותר: אחרי נסיגה של 0.618 השוק אולי יעצור ביעד הקרוב. \"סביר\" מחזק את הטענה.",
+      "evidence": { "url": "book-copy", "location": "שורות 5486-5487 (פרק 8)", "excerpt": "it may even bounce at the 1.27 level of resistance first" },
+      "proposal": {
+        "old": "אבל במקרה השני סביר שתהיה עצירה בדרך",
+        "new": "אבל במקרה השני תיתכן עצירה בדרך"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "סגירה נמוכה מזה פירושה שהדובים עדיין חזקים." },
+      "problem": "\"נמוכה מזה\" מתייחס ל\"עמוק בתוך החצי העליון\", אבל הסף שבספר לסימן השלילי הוא אמצע הנר הראשון.",
+      "evidence": { "url": "book-copy", "location": "שורות 2874-2888 (פרק 4)", "excerpt": "closes below the halfway point of the first bearish candle" },
+      "proposal": {
+        "old": "סגירה נמוכה מזה פירושה שהדובים עדיין חזקים.",
+        "new": "סגירה מתחת לאמצע הנר הראשון פירושה, לפי הספר, שהדובים עדיין חזקים."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "אלף דולר נהפכים לשמונת אלפים או יותר" },
+      "problem": "בספר שמונת אלפים הם הרווח על השקעה של אלף, ולא הסכום הסופי.",
+      "evidence": { "url": "book-copy", "location": "שורות 1872-1873 (פרק 3)", "excerpt": "an $8,000 profit from a $1,000 investment" },
+      "proposal": {
+        "old": "שבהן אלף דולר נהפכים לשמונת אלפים או יותר",
+        "new": "שבהן אלף דולר מניבים רווח של שמונת אלפים או יותר"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "מדד דאו ג'ונס ומדדים אחרים" },
+      "problem": "בפרק 9 מופיעים רק שני מדדים, דאו ג'ונס ו-S&P 500, ולצדם מניה של אמריקן איירליינס. \"מדדים אחרים\" ברבים מרחיב את הראיות של המחבר.",
+      "evidence": { "url": "book-copy", "location": "שורות 5757-5798 (פרק 9)", "excerpt": "both markets (the S&P and the Dow) kept dipping" },
+      "proposal": {
+        "old": "מדד דאו ג'ונס ומדדים אחרים",
+        "new": "מדד דאו ג'ונס ומדד מניות אמריקאי נוסף"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "מזה הוא מסיק שגם בתוך בהלה יש סדר בשוק." },
+      "problem": "חסר הנימוק של המחבר עצמו: השוק הוא חלק מהטבע ושואף לאיזון. הרעיון חוזר בפרקים 4, 8, 9 ו-10, ומסביר למה הוא מאמין ביחסים. בלעדיו המאזין אינו יודע שהבסיס הוא אמונה ולא בדיקה.",
+      "evidence": { "url": "book-copy", "location": "שורות 3329-3334 (פרק 4); גם 6180-6183 (פרק 10)", "excerpt": "The market is part of nature and will take whatever course it must to remain in balance" },
+      "proposal": {
+        "old": "מזה הוא מסיק שגם בתוך בהלה יש סדר בשוק.",
+        "new": "מזה הוא מסיק שגם בתוך בהלה יש סדר בשוק. הוא מאמין שהשוק הוא חלק מהטבע, ולכן חוזר תמיד לאיזון."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "מהיחס הזה נגזרים היחסים האחרים שבהם משתמשים הסוחרים." },
+      "problem": "נאמר בקול הסיכום כעובדה, אבל היחס של חמישים אחוזים אינו נגזר מיחס הזהב. המחבר נותן לו הסבר נפרד משלו. נדרשים ייחוס וסייג.",
+      "evidence": { "url": "book-copy", "location": "שורות 5155-5158 (פרק 8)", "excerpt": "The 0.50 comes from taking the sum of the three numbers and dividing them by 2" },
+      "proposal": {
+        "old": "מהיחס הזה נגזרים היחסים האחרים שבהם משתמשים הסוחרים.",
+        "new": "לפי הספר, מהיחס הזה נגזרים גם רוב היחסים האחרים שבהם משתמשים הסוחרים."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "הפרק הראשון כמעט אינו מזכיר מטבעות." },
+      "problem": "לא מדויק: פרק 1 מזכיר את הפורקס ואת המסחר שוב ושוב. מה שחסר בו הוא החלק הטכני.",
+      "evidence": { "url": "book-copy", "location": "שורות 549-553, 566, 1107-1111 (פרק 1)", "excerpt": "before teaching you any technical skills" },
+      "proposal": {
+        "old": "הפרק הראשון כמעט אינו מזכיר מטבעות.",
+        "new": "הפרק הראשון עוד אינו מלמד שום כלי טכני."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 47, "quote": "שהמסחר צריך להיות חלק מהחיים, ולא כל החיים" },
+      "problem": "ניסוח קרוב ללשון הספר. הוא מיוחס למחבר (\"הוא מוסיף\"), ולכן זו הערה בלבד.",
+      "evidence": { "url": "book-copy", "location": "שורות 7621-7623 (פרק 13)", "excerpt": "Make sure trading is a part of your life and not your entire life" },
+      "proposal": {
+        "old": "שהמסחר צריך להיות חלק מהחיים, ולא כל החיים",
+        "new": "שאסור למסחר להשתלט על שאר תחומי החיים"
+      },
+      "confidence": 0.6
+    }
+  ]
+}

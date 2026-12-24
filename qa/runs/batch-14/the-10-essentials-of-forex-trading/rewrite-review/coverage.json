@@ -1,0 +1,46 @@
+{
+  "book": "the-10-essentials-of-forex-trading",
+  "reviewer": "coverage",
+  "scores": { "coverage": 5, "structure": 4 },
+  "summary": "מקור מבנה הספר: העותק (McGraw-Hill, 2007; הקדמה, 13 פרקים, מילון מונחים). הרעיונות המרכזיים: הרגלים ושליטה עצמית (4-7, 48); יסודות השוק, מינוף ופקודות עם שתי יציאות (8-13); תוכנה ואותות (14-16); נרות והתכנסות (17-19); תמיכה והתנגדות (20-22); קווי מגמה ואזורי קנייה ומכירה (23-28); פיבונאצ'י (29-35); הודעות כלכליות (36-38); דשדוש (39-41); ניהול הון ופחד (42-47). כולם מכוסים ובפרופורציה טובה. יש מונח אחד שלא הוסבר. אורך: בערך 4,450 מילים (ספירת רווחים, 4,678 כולל front matter ומקורות, לא ספירת lint). היקף הבדיקה: קריאה ממוקדת של סוף פרק 6 ופרק 12 וחיפושים בעותק, ובשאר הסתמכות על rewrite-map.",
+  "findings": [
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "וייתכן שרק התעלה שבה השוק נע זזה ממקומה" },
+      "problem": "\"התעלה\" מופיעה בלי שהוסברה קודם. הספר מציג את תעלת המסחר בסוף פרק 6, לפני שהוא משתמש בה.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 4341-4343: A trading channel is described as the market moving at an up or down angle inside two trend lines" },
+      "proposal": { "old": "שבירה של השלישי היא, ככלל, סימן להיפוך גדול.", "new": "שבירה של השלישי היא, ככלל, סימן להיפוך גדול. לעיתים המחיר נע בזווית בין שני קווי מגמה, וזו תעלת מסחר: שני הקווים פועלים כתמיכה וכהתנגדות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "style",
+      "location": { "paragraph": 44, "quote": "מזה הוא גוזר שחשבון כזה צריך בין עשרת אלפים לחמישה עשר אלף דולר." },
+      "problem": "אפשר להוסיף את הנימוק של המחבר לגבול הסיכון: כושר הישרדות. ככל שההון גדול יותר והסיכון בעסקה קטן יותר, אפשר להחזיק מעמד זמן רב יותר.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 7245-7247: risk only a certain percentage of your trading margin is so that you have staying power" },
+      "proposal": { "old": "מזה הוא גוזר שחשבון כזה צריך בין עשרת אלפים לחמישה עשר אלף דולר.", "new": "מזה הוא גוזר שחשבון כזה צריך בין עשרת אלפים לחמישה עשר אלף דולר. התכלית, כדבריו, היא להחזיק מעמד בשוק: יותר הון ופחות סיכון בכל עסקה נותנים יותר אורך נשימה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 4, "quote": "הפרק הראשון כמעט אינו מזכיר מטבעות." },
+      "problem": "הסיכום ארוך מ-4,000 מילים. הצעה לחלוקה לפרקים.",
+      "evidence": { "url": "book-copy", "excerpt": "13 chapters; lines 4361, 4395, 7047" },
+      "proposal": { "chapters": [
+        { "paragraph": 4, "title": "קודם כול ההרגלים" },
+        { "paragraph": 8, "title": "השוק, המינוף והפקודות" },
+        { "paragraph": 17, "title": "נרות, תמיכה והתנגדות" },
+        { "paragraph": 23, "title": "מגמות וקווי מגמה" },
+        { "paragraph": 29, "title": "פיבונאצ'י" },
+        { "paragraph": 36, "title": "הודעות כלכליות ודשדוש" },
+        { "paragraph": 42, "title": "ניהול ההון והפחד" }
+      ] },
+      "confidence": 0.8
+    }
+  ]
+}

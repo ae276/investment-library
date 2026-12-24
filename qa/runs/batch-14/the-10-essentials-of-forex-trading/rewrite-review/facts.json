@@ -1,0 +1,69 @@
+{
+  "book": "the-10-essentials-of-forex-trading",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 49 הפסקאות ופרק המקורות נבדקו מול העותק המלא: כמאתיים טענות (הערכה, לא ספירה מדויקת). 6 טענות קיבלו ממצא, כולן minor: 4 אינן תואמות במדויק את העותק (18, 19, 29, 35), אחת מייחסת לנתון שנה שהספר אינו נותן (8), ואחת מדויקת לפי הספר אך חסר בה סוג המטבע (22). כל שאר הטענות אומתו, ולא נשארו טענות שלא נבדקו. דוגמת הריבית בפרק 10: הכותב צדק. בשורות 6093-6106 כתוב שהעלאת ריבית מחלישה את הדולר ושהורדה מחזקת אותו, בגלל הביקוש להלוואות. זה הפוך מההסבר הנפוץ, אבל לא נכון לכתוב שהכיוון שגוי בהחלט: הבנק הפדרלי של סנט לואיס מציין שההסבר הנפוץ הוא שמטבע עם ריבית גבוהה מתחזק, ושלפי תאוריית שוויון הריביות הוא דווקא אמור להיחלש (https://www.stlouisfed.org/on-the-economy/2016/february/rate-hikes-affect-dollars-exchange-rate). הנימוק של הספר שונה משתי הגישות. ההשמטה מהגוף והגילוי בפרק המקורות, בניסוח 'שונים מהמקובל בספרים אחרים', מדויקים ואין צורך לשנות אותם. גם הגילוי על 'מלכודת שוורים' ו'מלכודת דובים' תואם לעותק (שורות 6719-6740). ב-later-editions.json ההמלצה היא none ו-proposed_he ריק, ולכן לא היה נוסח לבדוק.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "לפי הספר נסחרו בשוק הזה באלפיים ושבע יותר מטריליון וחצי דולר ביום" },
+      "problem": "הספר נותן את המחזור בלי שנה. הסיכום מייחס לו נתון לשנת 2007, וזה גם אינו מתיישב עם סקר ה-BIS לאותה שנה, שמדווח על 3.2 טריליון דולר (https://www.bis.org/publ/rpfx07.htm). הנתון של הספר כנראה ישן יותר.",
+      "evidence": { "url": "book-copy", "line": "1330-1331", "excerpt": "More than $1.5 trillion U.S. dollar is traded daily on the Forex." },
+      "proposal": { "old": "לפי הספר נסחרו בשוק הזה באלפיים ושבע יותר מטריליון וחצי דולר ביום", "new": "הספר נוקב במחזור של יותר מטריליון וחצי דולר ביום, בלי לציין לאיזו שנה הנתון שייך" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "סגירה נמוכה מזה פירושה שהדובים עדיין חזקים" },
+      "problem": "בספר יש שני ספים: התבנית דורשת סגירה מעבר לכשישים אחוזים מהנר הראשון, אבל סימן להמשך שליטת הדובים הוא רק סגירה מתחת לאמצע הנר. 'נמוכה מזה' מפנה לסף הראשון ומאחדת בין השניים.",
+      "evidence": { "url": "book-copy", "line": "2874-2888", "excerpt": "If the last bullish candle closes below the halfway point of the first bearish candle of the formation, it is a sign of continued bearish sentiment." },
+      "proposal": { "old": "סגירה נמוכה מזה פירושה", "new": "סגירה מתחת לאמצע של הנר הראשון פירושה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "בכוכב בוקר, למשל, קצב המכירות נחלש, קונים חדשים מופיעים, ומי שהימר על ירידה ממהר לסגור את העסקה" },
+      "problem": "סגירת עסקאות המכירה בחסר, שמוסיפה כוח לתפנית, מופיעה בספר בהסבר על תבנית הבליעה (שורות 2912-2918), ולא בהסבר על כוכב בוקר (שורות 2889-2896). הסיכום מחבר את שני ההסברים ומייחס את שניהם לכוכב בוקר.",
+      "evidence": { "url": "book-copy", "line": "2914-2916", "excerpt": "Traders with short positions make a quick dash to cover their exposure, and their rush to exit their positions adds power" },
+      "proposal": { "old": "קצב המכירות נחלש, קונים חדשים מופיעים, ומי שהימר על ירידה ממהר לסגור את העסקה", "new": "קצב המכירות נחלש וקונים חדשים מופיעים. בתבנית הבליעה, מי שהימר על ירידה ממהר לסגור את העסקה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "הגיע לכשלוש מאות ושישים מיליון דולר" },
+      "problem": "הספר כותב $360 million בלי לציין איזה דולר. ההפסד בפועל היה 360 מיליון דולר אוסטרלי, שהם כ-277 מיליון דולר אמריקאי. בסיכום שבו 'דולר' הוא תמיד הדולר האמריקאי, המאזין יבין סכום גבוה מדי. אם התיקון מתקבל, יש להוסיף את המקור לפרק המקורות ולעדכן שם את המשפט שלפיו לא נוסף לגוף מידע מחוץ לספר.",
+      "evidence": { "url": "https://www.risk.net/regulation/1518575/nab-revises-fx-options-losses-a360-million", "excerpt": "revised its pre-tax losses arising from unauthorised foreign exchange options trading to A$360 million ($277.4 million)" },
+      "proposal": { "old": "הגיע לכשלוש מאות ושישים מיליון דולר", "new": "הגיע לכשלוש מאות ושישים מיליון דולר אוסטרלי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "מהיחס הזה נגזרים היחסים האחרים שבהם משתמשים הסוחרים" },
+      "problem": "יחס החמישים אחוזים אינו נגזר מיחס 0.618. בספר 0.786 הוא השורש של 0.618 ו-1.27 הוא השורש של 1.618, אבל ל-0.50 ניתן הסבר נפרד של חלוקה בשתיים.",
+      "evidence": { "url": "book-copy", "line": "5156-5158", "excerpt": "The 0.50 comes from taking the sum of the three numbers and dividing them by 2. The 0.786 comes from the square root of 0.618" },
+      "proposal": { "old": "מהיחס הזה נגזרים היחסים האחרים שבהם משתמשים הסוחרים", "new": "מהיחס הזה נגזרים רוב היחסים האחרים שבהם משתמשים הסוחרים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "הפרנק השוויצרי, מדד דאו ג'ונס ומדדים אחרים עצרו באותם ימים" },
+      "problem": "הבורסה האמריקאית הייתה סגורה שבוע אחרי הפיגוע, ולכן המדדים לא נעצרו באותם ימים אלא כשנפתחה מחדש. מלבד דאו ג'ונס הספר מראה מדד אחד נוסף, אס אנד פי, ומניה של חברת תעופה, ולא 'מדדים אחרים'.",
+      "evidence": { "url": "book-copy", "line": "5778-5780", "excerpt": "A week after, when the stock market opened, the Dow opened right at the 1.618 Fibonacci extension to the point" },
+      "proposal": { "old": "הוא מתאר גם איך הפרנק השוויצרי, מדד דאו ג'ונס ומדדים אחרים עצרו באותם ימים כמעט בדיוק ביחסים של פיבונאצ'י.", "new": "הוא מתאר גם איך הפרנק השוויצרי עצר באותן שעות כמעט בדיוק ביחסים של פיבונאצ'י. כשהבורסה נפתחה מחדש כעבור שבוע, כך נהגו לדבריו גם מדד דאו ג'ונס ומדד אס אנד פי." },
+      "confidence": 0.9
+    }
+  ]
+}

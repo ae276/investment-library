@@ -1,0 +1,9 @@
+{
+  "book": "the-10-essentials-of-forex-trading",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "החלת כל השינויים שב-decisions.json על before.md נותנת בדיוק את הקובץ הנוכחי, ה-front matter לא השתנה ו-lint נקי. השינויים העובדתיים אומתו בעותק: יעד שבע מתוך עשר מיוחס למחבר ולמתחילים בגרפים קצרים (שורות 2034-2042), דוגמת קוואנטס (5534-5560), והמדדים אחרי אחד עשר בספטמבר, כשהבורסה נפתחה כעבור שבוע (5776-5797). Risk.net, שנקרא דרך WebFetch, מאשר 360 מיליון דולר אוסטרלי, והפרט מסומן כתוספת שאינה בספר. הציונים 4 נובעים מהשאלות הפתוחות לאסף: כיסוי בגלל blurb חסר (q1), ונאמנות בגלל ה-note שנשמע כהבטחה לרווח (q2)."
+}

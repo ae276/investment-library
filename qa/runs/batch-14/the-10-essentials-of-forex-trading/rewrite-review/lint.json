@@ -1,0 +1,15 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 1,
+    "severity": "major",
+    "location": {
+      "paragraph": 1,
+      "quote": "10"
+    },
+    "problem": "ספרות בטקסט המוקרא; לכתוב במילים",
+    "confidence": 1
+  }
+]
