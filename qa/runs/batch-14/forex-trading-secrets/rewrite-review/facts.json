@@ -1,0 +1,49 @@
+{
+  "book": "forex-trading-secrets",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 53 הפסקאות נבדקו מול העותק (גוף הספר, שורות 1-10230, ועמוד המחבר): כ-170 טענות (ספירה משוערת). ארבע דורשות תיקון קטן, השאר אומתו, ואין טענה שלא ניתנת לאימות. כל המספרים, התאריכים ודוגמאות המסחר תואמים לעותק. שלושה מהממצאים הם אי-דיוק מול הספר (תדירות ההתערבויות, קהל היעד שלהן והגדרת הגידור), ואחד הוא שם שהספר עצמו מאיית לא נכון. ב-later-editions.json ההמלצה היא none ואין proposed_he, ולכן לא היה נוסח לבדוק.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "לפעמים היא מגיעה במחיר שבו כבר התרחשה בעבר" },
+      "problem": "הספר אומר שהתערבות מתרחשת בדרך כלל באותה רמת מחיר של התערבויות קודמות, ומוסיף שזה לא תמיד נכון. \"לפעמים\" מחליש את הטענה.",
+      "evidence": { "url": "book-copy", "location": "שורות 6111-6113, פרק 9", "excerpt": "Interventions usually will occur at the same price level as previous interventions. This is not always true, though" },
+      "proposal": { "old": "לפעמים היא מגיעה במחיר שבו כבר התרחשה בעבר", "new": "בדרך כלל, אם כי לא תמיד, היא מגיעה במחיר שבו כבר התרחשה בעבר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "אבל בעיקר למי שמהמר" },
+      "problem": "הספר מדבר על ספקולנטים, לא על מהמרים. דיקס מבחין במפורש בין מסחר להימור (שורות 3774-3777, 4220), ולכן \"מהמר\" משנה את כוונתו.",
+      "evidence": { "url": "book-copy", "location": "שורות 6132-6133, פרק 9", "excerpt": "Although interventions can be extremely profitable, trading them is mostly for pure speculators." },
+      "proposal": { "old": "אבל בעיקר למי שמהמר", "new": "אבל בעיקר לספקולנטים מובהקים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "גידור, אצל דיקס, אינו קנייה ומכירה של אותו זוג" },
+      "problem": "זה נכון רק לפרק האחרון. בפרק הרביעי דיקס מגדיר גידור בדיוק כקנייה ומכירה של אותו מטבע בו זמנית, ובפרק החמישה עשר הוא קורא לזה טעות ומציג \"גידור אמיתי\". \"אצל דיקס\" מכליל מדי.",
+      "evidence": { "url": "book-copy", "location": "שורות 2080-2082, פרק 4; להשוואה שורות 9936-9940, פרק 15", "excerpt": "hedging—a strategy that requires you to go long one currency and go short the same currency at the same time" },
+      "proposal": { "old": "גידור, אצל דיקס, אינו", "new": "גידור אמיתי, לפי הפרק הזה, אינו" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "כלי בשם הקלשון של אנדרו" },
+      "problem": "הכלי קרוי על שם אלן אנדרוז, ששם משפחתו Andrews. הספר מאיית Andrew's (שורות 9904, 9910), והסיכום העתיק את הטעות. אם מתקנים, יש לעדכן גם את המועמד למילון ב-rewrite-map.json.",
+      "evidence": { "url": "https://chartschool.stockcharts.com/table-of-contents/chart-analysis/chart-annotation-tools/andrews-pitchfork", "excerpt": "Alan Andrews developed Andrews' Pitchfork, a useful tool for identifying trends and trend reversals." },
+      "proposal": { "old": "הקלשון של אנדרו", "new": "הקלשון של אנדרוז" },
+      "confidence": 0.9
+    }
+  ]
+}

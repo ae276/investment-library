@@ -1,0 +1,9 @@
+{
+  "book": "forex-trading-secrets",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 4, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "השינוי היחיד בגוף הטקסט מאז סבב 1 הוא בפסקה 38: 'אחד הגרפים הנפוצים ביותר בנוי מנרות'. הוא תואם לעותק (שורות 6616 ו-6644) ולהכרעה editor-04, שתוקנה. לא נשמר עותק של הקובץ מסבב 1, ולכן ההשוואה נעשתה מול before.md אחרי החלת כל שאר ההכרעות. ה-front matter זהה ו-lint נקי. הדיוק עלה ל-5 כי לא נשאר בו ממצא פתוח. הציונים 4: כיסוי בגלל blurb חסר (q1), מבנה בגלל structure-03 שנדחה, ועברית בגלל מועמדי המילון שעדיין פתוחים."
+}
