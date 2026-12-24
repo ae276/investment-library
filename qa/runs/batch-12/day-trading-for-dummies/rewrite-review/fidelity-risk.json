@@ -1,0 +1,238 @@
+{
+  "book": "day-trading-for-dummies",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: מסחר יומי הוא עסק תובעני שרוב מי שנכנסים אליו מפסידים בו, ורק תוכנית, משמעת, ניהול כסף וכסף שמותר לאבד משפרים את הסיכוי. הסיכום מציג אותה נכון, ו-8 הציטוטים המסומנים נמצאו בעותק ועומדים במגבלת האורך. הבעיה המרכזית: כלל הסוחר היומי הקבוע ו-25,000 הדולר מתוארים בהווה, אף שהכלל הוחלף ביוני 2026 והבדיקה כבר נמצאת ב-later-editions.json. שאר הממצאים הם ייחוסים חסרים, סייגים שנשמטו ודירוגים שאינם בספר. אין ממצאי סיכון.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 19, "quote": "מי שנכנס להגדרה חייב להחזיק בחשבון עשרים וחמישה אלף דולר בתחילת כל יום מסחר" },
+      "problem": "הפסקה פותחת בעוגן ל-2014, אבל הכלל עצמו מנוסח בהווה (מוגדר, חייב, רשאי) ונשמע כדין תקף. הכלל הוחלף ב-4.6.2026, עם תקופת מעבר לברוקרים עד 20.10.2027. later-editions.json של אותו סבב כבר קבע שאין להציג אותו בהווה, וזה לא יושם. ההצעה מעבירה ללשון עבר ומוסיפה עדכון שמסומן כמידע מחוץ לספר, בלי הפנייה למאזין.",
+      "evidence": [
+        { "url": "book-copy", "excerpt": "lines 3322-3327: Under Rule 2520, you have to have at least $25,000 in your brokerage account at the start of the trading day." },
+        { "url": "https://www.finra.org/rules-guidance/notices/26-10", "excerpt": "replace in their entirety the outdated day trading margin requirements" }
+      ],
+      "proposal": {
+        "old": "מי שמבצע ארבע עסקאות יומיות או יותר בחמישה ימי עסקים, בחשבון שיש בו הלוואה מהברוקר, מוגדר סוחר יומי קבוע. החריג הוא מי שאצלו אלה שישה אחוזים או פחות מכלל העסקאות באותם ימים. מי שנכנס להגדרה חייב להחזיק בחשבון עשרים וחמישה אלף דולר בתחילת כל יום מסחר. בתמורה הוא רשאי ללוות יותר, עד שבעים וחמישה אחוזים מערך הקנייה. ברוקר שנתן ללקוחות לחרוג מהכלל נקנס. ברוקרים רשאים גם להחמיר מעבר למינימום.",
+        "new": "מי שביצע ארבע עסקאות יומיות או יותר בחמישה ימי עסקים, בחשבון שיש בו הלוואה מהברוקר, הוגדר סוחר יומי קבוע. החריג היה מי שאצלו אלה היו שישה אחוזים או פחות מכלל העסקאות באותם ימים. מי שנכנס להגדרה היה חייב להחזיק בחשבון עשרים וחמישה אלף דולר בתחילת כל יום מסחר. בתמורה הוא היה רשאי ללוות יותר, עד שבעים וחמישה אחוזים מערך הקנייה. ברוקר שנתן ללקוחות לחרוג מהכלל נקנס, וברוקרים היו רשאים גם להחמיר מעבר למינימום. ועדכון מחוץ לספר: ביוני אלפיים עשרים ושש החליפה הרשות שמפקחת על הברוקרים את הכלל הזה, והדרישה לעשרים וחמישה אלף דולר בוטלה. לברוקרים ניתנה תקופת מעבר עד אוקטובר אלפיים עשרים ושבע."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "ולא נבדק אם השתנו מאז" },
+      "problem": "פרק המקורות (לא מוקרא): הסבב כן בדק, ונמצא שכלל הסוחר היומי הוחלף. אם fidelity-01 מתקבל, גם המשפט שלא נוסף מידע מחוץ לספר מפסיק להיות נכון, וצריך להוסיף לרשימת המקורות את הקישור להודעה 26-10 של FINRA.",
+      "evidence": { "url": "https://www.finra.org/rules-guidance/notices/26-10", "excerpt": "The effective date of the amendments is June 4, 2026" },
+      "proposal": {
+        "old": "ולא נבדק אם השתנו מאז. נתוני ההצלחה וההפסד הם של המחברת או של המחקרים שהיא מצטטת, ורובם משנות התשעים. ההסברים הקצרים למונחים מקצועיים נוספו להבהרה, ומשפט הסיכום בפסקה האחרונה הוא של עורך הסיכום.",
+        "new": "ורובם לא נבדקו מול הדין של היום. החריג הוא כלל הסוחר היומי הקבוע, שהוחלף ב-4 ביוני 2026 (הודעה 26-10 של FINRA). נתוני ההצלחה וההפסד הם של המחברת או של המחקרים שהיא מצטטת, ורובם משנות התשעים. ההסברים הקצרים למונחים מקצועיים והעדכון על הכלל הזה נוספו להבהרה, ומשפט הסיכום בפסקה האחרונה הוא של עורך הסיכום."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "עובד של חברת נפט בלונדון" },
+      "problem": "לפי הספר זו חברה לחוזי נפט ולא חברת נפט, והאיש היה סוחר אנרגיה. אדם חי שאפשר לזהות, ולכן התיאור צריך להיות מדויק. טוב שאינו נקרא בשמו.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2032: an energy trader who worked for PVM Oil Futures, a London-based firm" },
+      "proposal": { "old": "עובד של חברת נפט בלונדון", "new": "סוחר בחברה לחוזי נפט בלונדון" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "כאן לוג מוסיפה אזהרה." },
+      "problem": "הושמטה העמדה הבסיסית של לוג, שפערים הם בדרך כלל סימנים טובים לכיוון. נשארה רק האזהרה, והמאזין מקבל עמדה שלילית יותר משלה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3069: Gaps are usually great signals." },
+      "proposal": { "old": "כאן לוג מוסיפה אזהרה.", "new": "לוג רואה בו בדרך כלל סימן טוב לכיוון, אבל מוסיפה אזהרה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "הסוחרים, לדעתה, לא נכשלים כי הם טועים בכיוון." },
+      "problem": "במקור הטענה יחסית (לא כל כך בגלל הכיוון), וכאן היא הפכה למוחלטת.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3544: isn't so much that they're wrong about the trend; it's because they're sloppy in their trading" },
+      "proposal": {
+        "old": "הסוחרים, לדעתה, לא נכשלים כי הם טועים בכיוון. הם נכשלים כי הם רשלנים ואינם מגבילים הפסדים.",
+        "new": "הטעות בכיוון, לדעתה, אינה הסיבה העיקרית לכישלון. הסוחרים נכשלים בעיקר כי הם רשלנים ואינם מגבילים הפסדים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "את תורת דאו היא רואה כבסיס של כל התחום." },
+      "problem": "הכללה רחבה מהמקור. לוג כותבת שהתורה היא הבסיס לניתוח הטכני המסורתי שבפרק, ומציגה לצידה אסכולות אחרות.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3082: The Dow Theory is the basis for the traditional technical analysis described in this chapter." },
+      "proposal": { "old": "את תורת דאו היא רואה כבסיס של כל התחום.", "new": "את תורת דאו היא מציגה כבסיס לניתוח הטכני המסורתי." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "פקודת עצירה אוטומטית, לעומת זאת, היא ברוב המקרים רעיון רע למשקיע ארוך טווח." },
+      "problem": "דעה של לוג על ניהול תיק נאמרת בקול הסיכום, ונשמעת ככלל למאזין.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3640: In most cases, stop and limit orders are bad ideas for a long-term investor" },
+      "proposal": {
+        "old": "פקודת עצירה אוטומטית, לעומת זאת, היא ברוב המקרים רעיון רע למשקיע ארוך טווח.",
+        "new": "פקודת עצירה אוטומטית, לעומת זאת, היא לדעתה ברוב המקרים רעיון רע למשקיע ארוך טווח."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "ומשקיע שמתפתה לעסקה קצרה ישתמש רק בכסף שמותר לו לאבד" },
+      "problem": "הוראה בקול הסיכום. צריך לייחס אותה ללוג.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3709: engage in part-time and occasional trading strategies only with risk capital, money that you can afford to lose" },
+      "proposal": {
+        "old": "ומשקיע שמתפתה לעסקה קצרה ישתמש רק בכסף שמותר לו לאבד",
+        "new": "ומשקיע שמתפתה לעסקה קצרה צריך, לדבריה, להשתמש רק בכסף שמותר לו לאבד"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "לכן, כשמישהו מתפאר בתוצאות, היא רוצה לדעת איך חושבו." },
+      "problem": "הסיכום מציג שלוש תשובות כשוות ערך. לוג מכריעה: השיטה המשוקללת לפי זמן נותנת את התמונה הטובה ביותר (18.78 אחוז בדוגמה), והתוצאה הנמוכה באה משיטה עם פגמים רבים.",
+      "evidence": { "url": "book-copy", "excerpt": "line 4873: The time-weighted rate of return gives you the best sense of your trading performance" },
+      "proposal": {
+        "old": "לכן, כשמישהו מתפאר בתוצאות, היא רוצה לדעת איך חושבו.",
+        "new": "לוג מעדיפה את השיטה שמנטרלת את ההפקדות והמשיכות, ונותנת בדוגמה כמעט תשעה עשר אחוזים. לכן, כשמישהו מתפאר בתוצאות, היא רוצה לדעת איך חושבו."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "הוא לא מתאים למי שאוהב לחקור חברות" },
+      "problem": "מיד אחרי המשפט המצוטט לוג מסייגת: זו קריירה מצוינת לאדם המתאים בנסיבות המתאימות, והיא חוזרת על כך בפתיחת הפרק הקודם. בלי הסייג עמדתה נשמעת שלילית יותר משהיא.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 196, 935: It's a great career option for the right person in the right circumstances." },
+      "proposal": {
+        "old": "הוא לא מתאים למי שאוהב לחקור חברות",
+        "new": "לאדם המתאים, בנסיבות המתאימות, היא רואה בו קריירה מצוינת. אבל הוא לא מתאים למי שאוהב לחקור חברות"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "כך קשה יותר לסגור הפסד" },
+      "problem": "הקושי לסגור הפסד אינו במקור. לוג כותבת רק שיהיו יותר צרות.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2118: The more your trading success and failure become part of your personal identity, the more trouble you're going to have." },
+      "proposal": { "old": "כך קשה יותר לסגור הפסד", "new": "כך, לדבריה, מתרבות הצרות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "השעמום מסוכן לא פחות, כי" },
+      "problem": "דירוג שאינו בספר. לוג מונה ספק, פחד וחמדנות כאויבים הראשיים, ואת השעמום בין הרגשות הנלווים אליהם.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2042: The enemies are doubt, fear, and greed; like any bullies, they have their toadies, including anger, anxiety, boredom, and depression." },
+      "proposal": { "old": "השעמום מסוכן לא פחות, כי", "new": "גם השעמום מזיק, כי" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "והעמוקה ביותר: אם המחירים נעים באקראי" },
+      "problem": "דירוג של הסיכום שנשמע כשל לוג. בספר זו פשוט המלכודת השלישית ברשימה.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 3109-3117: three pitfalls listed in sequence, with no ranking" },
+      "proposal": { "old": "והעמוקה ביותר: אם", "new": "וההסתייגות השלישית: אם" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "הסכנה הגדולה לסוחרי מניות היא כלל שנועד למנוע" },
+      "problem": "פרק המס מסופר בעבר, אבל פתיחת הפסקה בהווה ובלי ייחוס, ונשמעת כתיאור של הדין היום.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2455: it has the effect of creating a ruinous tax situation for naïve day traders" },
+      "proposal": {
+        "old": "הסכנה הגדולה לסוחרי מניות היא כלל שנועד למנוע",
+        "new": "הסכנה הגדולה לסוחרי מניות, לפי לוג, הייתה כלל שנועד למנוע"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "אבל עלול להיות מחויב במס על כל שלוש מאות האלף" },
+      "problem": "אותה בעיית זמן, בדוגמת המס: הווה בתוך תיאור של דין משנת 2014.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2462: you cleared $100,000 — but the IRS may tax you on the $300,000" },
+      "proposal": {
+        "old": "סוחר שנכנס ויוצא מאותה מניה כל היום יכול להיתקע. בדוגמה קיצונית שהיא מביאה, הוא הרוויח שלוש מאות אלף דולר והפסיד מאתיים אלף, אבל עלול להיות מחויב במס",
+        "new": "סוחר שנכנס ויצא מאותה מניה כל היום היה יכול להיתקע. בדוגמה קיצונית שהיא מביאה, הוא הרוויח שלוש מאות אלף דולר והפסיד מאתיים אלף, אבל היה עלול להתחייב במס"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "ולוג מזכירה ששמועות הן לעיתים קרובות שגויות" },
+      "problem": "הובא רק צד אחד. באותו קטע לוג כותבת גם ששמועות רבות מתבררות כנכונות.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1492: many rumors turn out to be true; line 1499: rumors are often wrong" },
+      "proposal": {
+        "old": "ולוג מזכירה ששמועות הן לעיתים קרובות שגויות",
+        "new": "ולוג מזכירה ששמועות רבות מתבררות כנכונות, אבל לעיתים קרובות הן גם שגויות"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "אבל זו בחירה מודעת בסיכון גדול יותר, ולא תירוץ להחזיק עסקה מפסידה." },
+      "problem": "החיבור בין החריג להחזקה ארוכה לבין תירוץ לעסקה מפסידה הוא של הסיכום. בקטע הזה לוג אומרת רק שהחזקה ארוכה מגדילה את הסיכון. האזהרה מפני החזקה בתקווה מופיעה במקום אחר, וכבר נאמרה בתחילת הפסקה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1465: Position trading increases the risk and the potential return because a lot more can happen over months than minutes." },
+      "proposal": {
+        "old": "אבל זו בחירה מודעת בסיכון גדול יותר, ולא תירוץ להחזיק עסקה מפסידה.",
+        "new": "אבל היא מזכירה שהחזקה ארוכה יותר מגדילה גם את הסיכון."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "זה המספר המשמח." },
+      "problem": "הדימוי של לוג מובא בקול הסיכום בלי סימון.",
+      "evidence": { "url": "book-copy", "excerpt": "line 288: Expected return is the happy number." },
+      "proposal": { "old": "זה המספר המשמח.", "new": "לוג קוראת לה המספר המשמח." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 54, "quote": "מה שנשאר מהספר הוא פחות איך לנצח את השוק" },
+      "problem": "הערכה של עורך הסיכום, צמודה לציטוט של לוג. רק פרק המקורות, שאינו מוקרא, מבהיר של מי היא.",
+      "evidence": { "url": "book-copy", "excerpt": "rewrite-map.json, paragraph 54: the synthesis sentence is the editor's; not in the copy" },
+      "proposal": {
+        "old": "מה שנשאר מהספר הוא פחות איך לנצח את השוק",
+        "new": "ובמילים של הסיכום, מה שנשאר מהספר הוא פחות איך לנצח את השוק"
+      },
+      "confidence": 0.7
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "book": "trade-like-a-pro",
+  "reviewer": "coverage",
+  "scores": { "coverage": 4, "structure": 4 },
+  "summary": "מקור מבנה הספר: תוכן העניינים והפרקים בעותק (Wiley 2009; שורות 81-288 והגוף). 4,476 מילים, 50 פסקאות. רעיונות מרכזיים: מסוחר פרטי למקצוען ורווח מול צדק (פסקאות 3-7); בקרת הפסדים ואחריותיות (8-9); אפקט השרשרת וביטחונות (11-12); מסגרת זמן מול התמחות (15); חמשת רכיבי העסקה, ניהול כסף מול ניהול סיכון (16); תשע האסטרטגיות הבסיסיות (17-36); שש המתקדמות (37-44); נסיגה והמרה (45-46); תרגול ומניות (47-49). כולם מכוסים ובפרופורציה טובה. חסרים שני סייגים של המחבר על מכירת אופציות. במבנה: מספר האסטרטגיות הכולל לא נאמר, שני מספרים סידוריים חסרים, ושני מונחים בלי הסבר.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "וגם היא אינה נחשבת לשלו עד שהאופציה פוקעת." },
+      "problem": "חסר הסייג המרכזי של פרק 10: המחבר מודה שאצל סוחר קטן מכירת אופציות הופכת את כלל אחד מול שניים, שהסיכום מציג בפסקה 16 ככלל שהוא מאמץ. בלי זה המאזין לא יודע שהאסטרטגיה סותרת את הכלל.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6559-6560: does not coincide with the one for two rule ... In fact, it's inverted risk-risk two to gain one" },
+      "proposal": { "old": "וגם היא אינה נחשבת לשלו עד שהאופציה פוקעת.", "new": "וגם היא אינה נחשבת לשלו עד שהאופציה פוקעת. דרקולן מודה שאצל סוחר קטן הכלל של אחד מול שניים מתהפך כאן, והוא מסכן שניים כדי להרוויח אחד." },
+      "confidence": 0.85
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "למי שמוכר אופציות הוא מציע להשתמש בפקודות עצירה, ולזכור שאפשר להפסיד הרבה יותר מההשקעה." },
+      "problem": "ההמלצה על פקודת עצירה מופיעה בלי הנימוק, ולכן נראית סותרת את הביקורת על עצירות (פסקה 22) ואת דרישת ההגנה באופציה (פסקה 38). בספר: קניית אופציה נגדית מכלה את הפרמיה שבשבילה נמכרה האופציה. בתחילת פרק 13 המחבר דווקא מעדיף אופציה מגינה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 8210-8211: preferably protective buy options; שורות 8912-8913: The smart way to manage your option selling risk is to simply use a stop" },
+      "proposal": { "old": "למי שמוכר אופציות הוא מציע להשתמש בפקודות עצירה, ולזכור שאפשר להפסיד הרבה יותר מההשקעה.", "new": "בפתח הפרק הוא מעדיף להגן על מכירה באופציה קנויה, אבל בסופו הוא ממליץ על פקודת עצירה, משום שאופציה כזאת מכלה כמעט את כל הטעם שבפרמיה שהתקבלה. הוא גם מזכיר שאפשר להפסיד הרבה יותר מההשקעה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "כותרת המשנה מדברת על אסטרטגיות של רווח גבוה" },
+      "problem": "הפתיחה, וגם שאר הגוף, לא אומרים שיש בספר חמש עשרה אסטרטגיות בשתי קבוצות. המאזין מגלה רק בפסקאות 17 ו-37 תשע ושש, בלי תמונה מוקדמת.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 319-322: This book has 15 risk management strategies in two parts ... nine basic ... six advanced" },
+      "proposal": { "old": "כותרת המשנה מדברת על אסטרטגיות של רווח גבוה, אבל הספר עוסק בעיקר בהגבלת הפסדים.", "new": "כותרת המשנה מבטיחה חמש עשרה אסטרטגיות של רווח גבוה, תשע בסיסיות ושש מתקדמות, אבל הספר עוסק בעיקר בהגבלת הפסדים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "לכן הוא משווה את האוּכָּף לאחיו הזול, הסטרנגל." },
+      "problem": "המניין הסידורי של האסטרטגיות הבסיסיות קופץ מ'הראשונה' ל'השלישית'. הסטרנגל לא מסומן כשנייה, ובהאזנה נדמה שדולגה אסטרטגיה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3161-3163: The first strategy we look at is a straddle and the second strategy is a strangle" },
+      "proposal": { "old": "לכן הוא משווה את האוּכָּף לאחיו הזול, הסטרנגל.", "new": "האסטרטגיה השנייה היא אחיו הזול של האוּכָּף, הסטרנגל." },
+      "confidence": 0.9
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "החלופה נקראת בספר עצירה קשיחה." },
+      "problem": "גם 'הרביעית' חסרה: אחרי 'השלישית' (פסקה 20) באה 'החמישית' (פסקה 25). העצירה הקשיחה (פרק 6) היא הרביעית.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 134-161: פרק 5 Precision Trading (hedge), פרק 6 Trading with Hard Stops, פרק 7 collar" },
+      "proposal": { "old": "החלופה נקראת בספר עצירה קשיחה.", "new": "האסטרטגיה הרביעית היא החלופה, שבספר נקראת עצירה קשיחה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "גידור מתאים, מעריך דרקולן, היה יכול לצמצם את ההפסד לחלק קטן ממנו." },
+      "problem": "'גידור' הוא מושג היסוד של הספר, ומופיע כאן לראשונה בלי הסבר. הוא לא מוסבר במפורש גם בהמשך.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 675-677: Had they used a proper hedge to protect themselves against being wrong" },
+      "proposal": { "old": "גידור מתאים, מעריך דרקולן, היה יכול לצמצם את ההפסד לחלק קטן ממנו.", "new": "גידור הוא פוזיציה נגדית שמפצה כשהתחזית נכשלת, ודרקולן מעריך שגידור מתאים היה יכול לצמצם את ההפסד לחלק קטן ממנו." },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-05",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "בחוזה הפרשים, שכשנכתב הספר היה אסור לסוחרים בארצות הברית" },
+      "problem": "'חוזה הפרשים' מופיע פעם אחת ובלי הסבר. המאזין לא יודע מה המכשיר ולמה התשואה בו גבוהה יותר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1826-1828: The buyer and seller simply agree to pay each other the difference between the current value of an asset" },
+      "proposal": { "old": "בחוזה הפרשים, שכשנכתב הספר היה אסור לסוחרים בארצות הברית", "new": "בחוזה הפרשים, הסכם בין שני צדדים לשלם זה לזה את השינוי במחיר, שכשנכתב הספר היה אסור לסוחרים בארצות הברית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-06",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 32, "quote": "עד כאן קנה הסוחר הגנה." },
+      "problem": "המעבר בא אחרי שתי פסקאות על מסחר בפערים, שבו לא קונים הגנה אלא קונים וממכרים חוזים. הניסוח מדויק רק לגבי חלק מהאסטרטגיות הקודמות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6126-6128: This simple strategy requires ... have a market bias and be willing to both buy and sell contracts" },
+      "proposal": { "old": "עד כאן קנה הסוחר הגנה. באסטרטגיה השמינית הוא מתחיל למכור.", "new": "באסטרטגיה השמינית הסוחר מתחיל למכור אופציות." },
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-07",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הספר הפעם הוא לסחור כמו מקצוען" },
+      "problem": "הסיכום ארוך מ-4,000 מילים. הצעה לחלוקה לפרקים, בלי שינוי בטקסט.",
+      "proposal": {
+        "chapters": [
+          { "title": "מסוחר פרטי למקצוען", "paragraph": 1 },
+          { "title": "השווקים, הביטחונות ושפת האופציות", "paragraph": 10 },
+          { "title": "אוּכָּף, סטרנגל ואופציה כגידור", "paragraph": 17 },
+          { "title": "עצירה קשיחה, צווארון ואופציה סינתטית", "paragraph": 22 },
+          { "title": "פערים ומכירת אופציות מכוסות", "paragraph": 30 },
+          { "title": "האסטרטגיות המתקדמות", "paragraph": 37 },
+          { "title": "המרות, תרגול ומניות", "paragraph": 45 }
+        ]
+      },
+      "confidence": 0.7
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "book": "trade-like-a-pro",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: סוחר מקצועי נבדל מסוחר פרטי בהתנהגות ובשליטה בהפסד, והכלי לכך הוא שילוב של נכס, חוזים ואופציות שמגינים זה על זה. הסיכום מציג אותה נכון, אינו מאמץ את ההבטחה שבכותרת המשנה, ושומר על אזהרות המחבר במכירת אופציות. שני ממצאים מהותיים: הושמטה הסתייגות של המחבר מכלל אחד מול שניים, ותיקון חשבוני בפער הרכש השורי לא סומן בקול. בממד הסיכון אין ממצאים: אין המלצה למאזין, אין ציטוט ארוך, והסוחרים בפרשות ההפסד אינם נקובים בשמם.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 16, "quote": "הכלל המסורתי שהוא מאמץ הוא לסכן אחד כדי להרוויח שניים." },
+      "problem": "הסתייגות של המחבר נשמטה. באותה פסקה שבה הוא מציג את הכלל הוא כותב שהוא עוזר להעריך עסקה, אבל רק לעיתים רחוקות מתממש. הוא אכן חוזר אל הכלל בהמשך הספר (למשל שורות 5330-5334, 7238-7239), ולכן שתי העובדות צריכות להופיע.",
+      "evidence": { "url": "book-copy", "line": "2838-2841", "excerpt": "While this equation can be effective in assisting traders in estimating what their potential trade success could be, it rarely works out." },
+      "proposal": {
+        "old": "הכלל המסורתי שהוא מאמץ הוא לסכן אחד כדי להרוויח שניים.",
+        "new": "הכלל המסורתי שהוא נעזר בו הוא לסכן אחד כדי להרוויח שניים, אבל הוא מודה שבפועל הכלל מתממש רק לעיתים רחוקות."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "התמורה היא תקרה: הפער בין שני מחירי המימוש שווה אלפיים וחמש מאות דולר, לפני ניכוי העלות." },
+      "problem": "תיקון של טעות חשבונית בספר בלי סימון בקול. המחבר מציג 2,500 דולר כרווח, ואינו מנכה את העלות נטו של 2,075 דולר. הסיכום מתקן אותו במילים 'לפני ניכוי העלות', והמאזין יחשוב שזו לשון הספר. ההסבר נמצא רק בפרק המקורות, שאינו מוקרא.",
+      "evidence": { "url": "book-copy", "line": "7951-7959", "excerpt": "That would leave you with $2,500 in profits, but you would have to hold on to the position until expiration." },
+      "proposal": {
+        "old": "התמורה היא תקרה: הפער בין שני מחירי המימוש שווה אלפיים וחמש מאות דולר, לפני ניכוי העלות.",
+        "new": "בתמורה להוזלה הרווח מוגבל. דרקולן מעמיד אותו על אלפיים וחמש מאות דולר, הפער בין שני מחירי המימוש. הערה של הסיכום, לא של הספר: מהסכום הזה צריך עוד לנכות את העלות."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "דרקולן מתרגם את זה לתשואה שנתית גבוהה מאוד, אך מציין שהמספרים היפותטיים. החישוב מניח שאותה הצלחה תחזור שוב ושוב לאורך השנה." },
+      "problem": "המשפט השני הוא ביקורת של הסיכום, אבל נשמע כהסתייגות של המחבר. המחבר דווקא מתלהב מהתשואה שחישב, 288 אחוזים, ושואל מי יסרב לה. הסיכום מציג אותו כזהיר יותר משהוא.",
+      "evidence": { "url": "book-copy", "line": "8649-8655", "excerpt": "Who would turn down an effective annual rate of return of 288 percent?" },
+      "proposal": {
+        "old": "דרקולן מתרגם את זה לתשואה שנתית גבוהה מאוד, אך מציין שהמספרים היפותטיים. החישוב מניח שאותה הצלחה תחזור שוב ושוב לאורך השנה.",
+        "new": "דרקולן מתרגם את זה לתשואה שנתית גבוהה מאוד ומתלהב ממנה, אך מציין שהמספרים היפותטיים. הערה של הסיכום: החישוב מניח שאותה הצלחה תחזור שוב ושוב לאורך השנה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "לעסקאות שנגד המגמה, לעומת זאת, אין הגנה כזאת, ולכן דווקא כאן הוא תומך בלב שלם בפקודת עצירה" },
+      "problem": "המחבר כותב שאפשר לראות באופציה גידור שמגן על העסקאות שנגד המגמה. הסיכום אינו אומר על מה האופציה מגינה, ואז אומר שלעסקאות האלה אין הגנה כזאת. נכון שאין להן תקרת הפסד קבועה, אבל הניסוח מסתיר את היגיון האסטרטגיה.",
+      "evidence": { "url": "book-copy", "line": "4121-4123, 4338-4346", "excerpt": "you are protecting your counter-trend trades by using an option as a hedge" },
+      "proposal": {
+        "old": "לעסקאות שנגד המגמה, לעומת זאת, אין הגנה כזאת, ולכן דווקא כאן הוא תומך בלב שלם בפקודת עצירה",
+        "new": "האופציה גם מגדרת, לדבריו, את העסקאות שנגד המגמה, אבל אינה קובעת להן גבול הפסד. לכן דווקא כאן הוא תומך בלב שלם בפקודת עצירה"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "הוא אינו טוען שהמציא אותן, ומודה שגם סוחרים שהשתמשו בחלק מהן הגיעו להצלחה מוגבלת בלבד." },
+      "problem": "הפסקה פותחת במילים 'כבר בהקדמה', אבל הדברים האלה מופיעים בסוף הפרק השלישי. נשמט גם ההסבר של המחבר: ההצלחה המוגבלת נובעת, לדעתו, בעיקר משימוש חסר במרכיבי העסקה.",
+      "evidence": { "url": "book-copy", "line": "3009-3014", "excerpt": "The reason for the limited success most likely stems from underutilization of the core components" },
+      "proposal": {
+        "old": "הוא אינו טוען שהמציא אותן, ומודה שגם סוחרים שהשתמשו בחלק מהן הגיעו להצלחה מוגבלת בלבד.",
+        "new": "בהמשך הספר הוא מבהיר שלא המציא אותן, ומודה שגם סוחרים שהשתמשו בחלק מהן הגיעו להצלחה מוגבלת בלבד. לדעתו, הסיבה היא כנראה שלא ניצלו את כל מרכיבי העסקה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "הבחירה תלויה במחיר ובמטרה." },
+      "problem": "הסיכום מעמיד את המחיר ואת המטרה באותה דרגה. אצל המחבר המטרה היא הגורם החשוב ביותר, והמחיר משני.",
+      "evidence": { "url": "book-copy", "line": "3418-3427", "excerpt": "The single most important factor in choosing either is what you hope to accomplish." },
+      "proposal": {
+        "old": "הבחירה תלויה במחיר ובמטרה.",
+        "new": "הבחירה תלויה קודם כול במטרה, והמחיר משני לה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "דרקולן כולל אותה רק מפני שהיא הבסיס לשתיים הקודמות." },
+      "problem": "המילה 'רק' חזקה מהמקור. המחבר כותב שזו הסיבה העיקרית, ומונה למכירה החשופה גם שני יתרונות.",
+      "evidence": { "url": "book-copy", "line": "8798-8800, 8821-8827", "excerpt": "The key reason that it is even mentioned in this chapter" },
+      "proposal": {
+        "old": "דרקולן כולל אותה רק מפני שהיא הבסיס לשתיים הקודמות.",
+        "new": "דרקולן כולל אותה בעיקר מפני שהיא הבסיס לשתיים הקודמות."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "ברגע שהשוק בחר צד, מוכרים מיד את האופציה המפסידה ונשארים עם האחרת." },
+      "problem": "כלל מסחר בקול הסיכום. ההוראה לסגור מיד את הצד המפסיד היא של המחבר.",
+      "evidence": { "url": "book-copy", "line": "3216-3221", "excerpt": "Cut the losing position immediately" },
+      "proposal": {
+        "old": "ברגע שהשוק בחר צד, מוכרים מיד את האופציה המפסידה ונשארים עם האחרת.",
+        "new": "ברגע שהשוק בחר צד, דרקולן דורש למכור מיד את האופציה המפסידה ולהישאר עם האחרת."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "היא חייבת להיות בכסף או בתוך הכסף, ולכן מחירה מכביד על חשבון קטן." },
+      "problem": "כלל מסחר בקול הסיכום. זו קביעה של המחבר, והוא עצמו מוסיף שאופציה מחוץ לכסף אפשרית אך מסבכת את האסטרטגיה.",
+      "evidence": { "url": "book-copy", "line": "4205-4208, 4321-4324", "excerpt": "There are only two types of options that can be purchased to hedge a position" },
+      "proposal": {
+        "old": "היא חייבת להיות בכסף או בתוך הכסף, ולכן מחירה מכביד על חשבון קטן.",
+        "new": "לפי דרקולן היא צריכה להיות בכסף או בתוך הכסף, ולכן מחירה מכביד על חשבון קטן."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "והאופציה מתחזקת לדולר וחמישה עשר סנט ומכסה את רוב ההפסד." },
+      "problem": "החישוב מוצג כעובדה בקול הסיכום. המחבר משווה דולר וחמישה עשר סנט להפסד של דולר ועשרים בלי לנכות את עשרים הסנט ששולמו על האופציה. צריך לייחס לו את החישוב.",
+      "evidence": { "url": "book-copy", "line": "10854-10859", "excerpt": "This $1.15 offsets most of the $1.20 we lost" },
+      "proposal": {
+        "old": "והאופציה מתחזקת לדולר וחמישה עשר סנט ומכסה את רוב ההפסד.",
+        "new": "והאופציה מתחזקת לדולר וחמישה עשר סנט. לפי החישוב של דרקולן, זה מכסה את רוב ההפסד."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "מי שמחזיק מניות זמן רב אינו חייב לצפות מהצד בהון שלו מתאדה, הוא טוען." },
+      "problem": "המשפט צמוד ללשון הספר, כולל שני הדימויים (הון שמתאדה, עמידה מהצד), בלי סימון כציטוט. מכסת שמונה הציטוטים כבר מלאה, ולכן עדיף ניסוח עצמאי.",
+      "evidence": { "url": "book-copy", "line": "10640-10642", "excerpt": "There is no need to watch your entire net worth evaporate while you helplessly stand on the sidelines" },
+      "proposal": {
+        "old": "מי שמחזיק מניות זמן רב אינו חייב לצפות מהצד בהון שלו מתאדה, הוא טוען.",
+        "new": "גם למי שמחזיק מניות זמן רב יש, לטענתו, דרכים להתגונן מירידה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "דרקולן אינו מציג אף מבנה כחסין." },
+      "problem": "הקביעה גורפת מדי. המחבר מונה חולשות לכל מבנה, אבל על הפער האחורי הוא כותב שביכולתו, בהתאם לתנודתיות, להגן מכל הכיוונים.",
+      "evidence": { "url": "book-copy", "line": "7154-7156, 7471-7472", "excerpt": "it has the ability, depending on the market's volatility, to give you 360-degree protection from risk" },
+      "proposal": {
+        "old": "דרקולן אינו מציג אף מבנה כחסין.",
+        "new": "דרקולן מתלהב מכמה מהמבנים, אבל מונה גם את החולשות שלהם."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 25, "quote": "הדוגמה הנקייה ביותר היא מניית טייקו, במאי אלפיים ושמונה." },
+      "problem": "דירוג של הסיכום שאינו בספר, ונשמע כדירוג של המחבר. לפי המחבר, המניות בפרק נבחרו באקראי.",
+      "evidence": { "url": "book-copy", "line": "10769-10771", "excerpt": "These stocks were picked at random" },
+      "proposal": {
+        "old": "הדוגמה הנקייה ביותר היא מניית טייקו, במאי אלפיים ושמונה.",
+        "new": "אחת הדוגמאות בספר היא מניית טייקו, במאי אלפיים ושמונה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 6, "quote": "היכולת להודות בטעות במהירות חשובה בעיניו, לא פעם, יותר מהיכולת לבחור כיוון." },
+      "problem": "המשפט מיוחס למחבר, אבל עוקב אחרי המשפט שלו חלק אחר חלק. כדאי ניסוח עצמאי.",
+      "evidence": { "url": "book-copy", "line": "800-802", "excerpt": "Knowing when to admit they're wrong, quickly, is an essential trading skill, oftentimes more important than being right" },
+      "proposal": {
+        "old": "היכולת להודות בטעות במהירות חשובה בעיניו, לא פעם, יותר מהיכולת לבחור כיוון.",
+        "new": "לכן הוא מעריך סוחר שיוצא מהר מעסקה שגויה, גם אם התחזיות שלו אינן מצטיינות."
+      },
+      "confidence": 0.6
+    }
+  ]
+}

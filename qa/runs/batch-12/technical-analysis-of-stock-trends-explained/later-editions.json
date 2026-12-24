@@ -1,0 +1,32 @@
+{
+  "slug": "technical-analysis-of-stock-trends-explained",
+  "copy_edition": "Ethan Hathaway Co Ltd, זכויות יוצרים 2012 Michael Thomsett (ספר אלקטרוני)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "לא נמצאה מהדורה מאוחרת, וגם לא דף הוצאה או רשומת ספרייה של הספר.",
+      "source_url": "https://origin-www.audible.com/author/Michael-C-Thomsett/B000APW9PE",
+      "evidence": "דף המחבר ב-Audible אינו מזכיר את הספר או את Ethan Hathaway. שלושה חיפושים לא העלו מקור מותר על הספר."
+    },
+    {
+      "fact_he": "תומסט כותב במקצועו מאז 1978, במשרה מלאה מאז 1984, ומפעיל את אתר לימוד האופציות ThomsettOptions.com.",
+      "source_url": "https://origin-www.audible.com/author/Michael-C-Thomsett/B000APW9PE",
+      "evidence": "ביוגרפיה ללא תאריך, 'over 70 books'."
+    },
+    {
+      "fact_he": "הוא המשיך לפרסם אחרי הספר, למשל Options בהוצאת De Gruyter, יולי 2018.",
+      "source_url": "https://www.oreilly.com/library/view/options/9781547400119",
+      "evidence": "July 2018, De Gruyter, ISBN 9781547400119."
+    },
+    {
+      "fact_he": "ספרו Candlestick Charting יצא במהדורה ראשונה ב-2018. זה ספר אחר ולא מהדורה של הספר הזה.",
+      "source_url": "https://search.library.wisc.edu/catalog/9912654307002121",
+      "evidence": "קטלוג אוניברסיטת ויסקונסין: 1st ed., 2018, De|G Press."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "תיקון חשוב: Ethan Hathaway אינו מחבר שותף. לפי עמוד זכויות היוצרים בעותק, 'Published by Ethan Hathaway Co Ltd', וזכויות היוצרים הן של Michael Thomsett לבדו. אין לכתוב 'תומסט ואית'ן האת'אוויי' בסיכום. השדה author בקובץ הספר נכון. שנה: 2012 בעותק, 2013 בקובץ הספר וב-copies.json; לתקן רק בהחלטת העורך. הספר הקצר מפנה בתחילתו ובסופו לקורס מקוון בתשלום של ההוצאה; אין להביא זאת בסיכום כהמלצה. אין לבלבל עם Technical Analysis of Stock Trends של אדוארדס ומגי, שלו מהדורות מאוחרות משלו, או עם A Technical Approach to Trend Analysis של תומסט. לא נמצאו הודעת פטירה או ממצא רגולטורי על תומסט; לא נערכה בדיקה שמית במאגרים."
+}

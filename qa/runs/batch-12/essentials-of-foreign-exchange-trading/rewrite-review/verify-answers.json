@@ -1,0 +1,21 @@
+{
+  "book": "essentials-of-foreign-exchange-trading",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "גוף הסיכום זהה ל-HEAD, וב-front matter השתנו רק השדות שאושרו. ה-blurb זהה לנוסח שאושר, נתמך בעותק ובגוף, בלי ציווי ובלי המלצת השקעה. המונחים נוספו למילון כטיוטה, ו-lint החזיר 0 ממצאים. השנה 2009 תואמת לעמוד הזכויות. structure ו-language עלו ל-5 אחרי המענה ל-q1 ול-q2. הערה להקלטה: ההגייה של 'טרוויזני' לא אומתה, ויש להאזין לדגימה."
+}

@@ -1,0 +1,150 @@
+{
+  "book": "essentials-of-foreign-exchange-trading",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, טבעית ואחידה במשלבה, והתעתיקים עקביים. אין שגיאה שמשנה טענה. יש כמה משפטים מגושמים או דו-משמעיים בשמיעה, רובם בגלל כתיב בלי ניקוד, סמיכות או מילת גוף שלא ברור למה היא מפנה.",
+  "findings": [
+    {
+      "id": "language-01", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 2, "quote": "לצד שתי מערכות כללים שהוא מביא כהמחשה" },
+      "problem": "'לצד' אינו מתחבר ל'שלא בדק אותן', והמושא מופיע רק בסוף. קשה להבין בקריאה ראשונה.",
+      "proposal": { "old": "לצד שתי מערכות כללים שהוא מביא כהמחשה, צ'ן כותב במפורש שלא בדק אותן.", "new": "על שתי מערכות כללים שהוא מביא כהמחשה, צ'ן כותב במפורש שלא בדק אותן." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 3, "quote": "רוב בני האדם אינם טובים במסחר מטבעם" },
+      "problem": "בספר על מטבעות, 'במסחר מטבעם' נשמע כמו 'מסחר במטבע שלהם'. שינוי סדר המילים פותר, והציטוט המתורגם נשאר זהה במשמעותו.",
+      "proposal": { "old": "רוב בני האדם אינם טובים במסחר מטבעם", "new": "רוב בני האדם אינם טובים מטבעם במסחר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-03", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 3, "quote": "זה לבדו כנראה לא יפרנס משפחה" },
+      "problem": "המבנה 'גם כש... זה לבדו' שבור, ולא ברור למה מפנה 'זה'.",
+      "evidence": { "url": "book-copy", "excerpt": "line 424-427: indicators all flashing the same signal... probably would not by itself be able to feed a typical family" },
+      "proposal": { "old": "גם כשכל המדדים בגרף מסכימים ביניהם, הוא כותב, זה לבדו כנראה לא יפרנס משפחה.", "new": "נחמד לראות את כל המדדים בגרף מאותתים יחד, הוא כותב, אבל זה לבדו כנראה לא יפרנס משפחה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-04", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 4, "quote": "שקשרו את המטבעות של מדינות הברית לדולר" },
+      "problem": "'מדינות הברית' נשמע כמו 'ארצות הברית'. הכוונה לבעלות הברית.",
+      "evidence": { "url": "book-copy", "excerpt": "line 558: representatives of all the Allied nations" },
+      "proposal": { "old": "המטבעות של מדינות הברית לדולר", "new": "המטבעות של בעלות הברית לדולר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 7, "quote": "שמונעת מריבית, מאינפלציה, מצמיחה ומתעסוקה" },
+      "problem": "'שמונעת' בלי ניקוד נקרא בקלות 'מוֹנַעַת' (מְעַכֶּבֶת), והמשמעות מתהפכת.",
+      "proposal": { "old": "תנועת כסף בין מדינות, שמונעת מריבית, מאינפלציה, מצמיחה ומתעסוקה.", "new": "תנועת כסף בין מדינות, שאותה מניעות ריבית, אינפלציה, צמיחה ותעסוקה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 9, "quote": "את המשמעות של הזוג מרחיב רוברט פרכטר" },
+      "problem": "'מרחיב את המשמעות' פירושו שהוא משנה אותה. הכוונה שהוא מרחיב את הדיבור עליה.",
+      "proposal": { "old": "את המשמעות של הזוג מרחיב רוברט פרכטר", "new": "על המשמעות של הזוג מרחיב רוברט פרכטר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 10, "quote": "עלול לצאת ביד מוקדם מדי" },
+      "problem": "'לצאת ביד' אינו ביטוי טבעי ומובן בשמיעה.",
+      "proposal": { "old": "עלול לצאת ביד מוקדם מדי", "new": "עלול לסגור ידנית מוקדם מדי" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 14, "quote": "איש אינו מתקשר לבקש תוספת, כמו במניות" },
+      "problem": "אפשר להבין שגם במניות איש אינו מתקשר. הכוונה הפוכה: בניגוד למניות.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1537-1539: Unlike in the world of traditional stock trading, a margin call... is not actually a physical call" },
+      "proposal": { "old": "איש אינו מתקשר לבקש תוספת, כמו במניות.", "new": "בניגוד למניות, איש אינו מתקשר לבקש תוספת." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 23, "quote": "את הגוף הקטן שלפניו, בצבע ההפוך" },
+      "problem": "'בצבע ההפוך' תלוי בסוף המשפט, ולא ברור לאיזה גוף הוא שייך.",
+      "proposal": { "old": "בתבנית הבליעה גוף גדול מכסה לגמרי את הגוף הקטן שלפניו, בצבע ההפוך.", "new": "בתבנית הבליעה גוף גדול, בצבע ההפוך, מכסה לגמרי את הגוף הקטן שלפניו." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 26, "quote": "הידועים הם מדד העוצמה היחסית" },
+      "problem": "חסרה השלמה: הידועים מביניהם.",
+      "proposal": { "old": "הידועים הם מדד העוצמה היחסית", "new": "הידועים שבהם הם מדד העוצמה היחסית" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-11", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 28, "quote": "מייחס צ'ן קהל נאמן גדול" },
+      "problem": "פתיחה מגושמת: המושא קודם, והשם מוסבר באמצע לפני שמגיעים לפועל.",
+      "proposal": { "old": "לגלי אליוט, על שם ראלף נלסון אליוט, מייחס צ'ן קהל נאמן גדול.", "new": "לגלי אליוט, על שם ראלף נלסון אליוט, יש לפי צ'ן קהל נאמן גדול." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-12", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 29, "quote": "השווי שלו אמור לגדול" },
+      "problem": "'כשרוצים יותר ממטבע מסוים' דו-משמעי בשמיעה (יותר ממטבע), ושווי 'עולה' ולא 'גדל'.",
+      "proposal": { "old": "היסוד פשוט: כשרוצים יותר ממטבע מסוים, או כשיש ממנו פחות, השווי שלו אמור לגדול.", "new": "היסוד פשוט: כשהביקוש למטבע גדל, או כשההיצע שלו קטן, השווי שלו אמור לעלות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 31, "quote": "ביחס לשותפות המסחר שלה" },
+      "problem": "'שותפות המסחר' נשמע כמו 'שׁוּתָפוּת' (יחיד, הסכם), ולא כמו המדינות שסוחרות איתה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3951: trading partners" },
+      "proposal": { "old": "ביחס לשותפות המסחר שלה", "new": "ביחס למטבעות של המדינות שסוחרות איתה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 32, "quote": "חשוב כי הוא מרמז עליו" },
+      "problem": "'עליו' אינו ברור בשמיעה, אחרי משפט שמסתיים ב'הריבית הבאה'.",
+      "proposal": { "old": "חשוב כי הוא מרמז עליו.", "new": "חשוב כי הוא מרמז על המדד לצרכן." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-15", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 37, "quote": "לתת לרווח לרוץ ולקצר את ההפסד" },
+      "problem": "'לקצר את ההפסד' הוא תרגום שאולה. בפסקה חמישים כתוב 'חותך את ההפסד', וכדאי לאחד.",
+      "proposal": { "old": "לתת לרווח לרוץ ולקצר את ההפסד", "new": "לתת לרווח לרוץ ולחתוך את ההפסד" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-16", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 42, "quote": "עסקת פערי הריבית חוזרת אל הריבית היומית שכבר הוזכרה" },
+      "problem": "עסקה אינה 'חוזרת אל' ריבית. הכוונה שהיא נשענת עליה.",
+      "proposal": { "old": "עסקת פערי הריבית חוזרת אל הריבית היומית שכבר הוזכרה.", "new": "עסקת פערי הריבית נשענת על הריבית היומית שכבר הוזכרה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 45, "quote": "ושאנשים שונים בנכונותם להסתכן" },
+      "problem": "חסר 'זה מזה'. כפי שכתוב, נשמע כמו 'אנשים אחרים'.",
+      "proposal": { "old": "ושאנשים שונים בנכונותם להסתכן", "new": "ושאנשים שונים זה מזה בנכונותם להסתכן" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-18", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 52, "quote": "ואינו מוכיח שהן עובדות" },
+      "problem": "'שהן עובדות' בלי ניקוד נשמע כמו 'עוּבְדוֹת' (facts), ולא כמו שהשיטות פועלות.",
+      "proposal": { "old": "ואינו מוכיח שהן עובדות.", "new": "ואינו מוכיח שהן מצליחות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 5, "quote": "הגודל הוא מה ששומעים על השוק הזה קודם כול." },
+      "problem": "משפט פתיחה מגושם.",
+      "proposal": { "old": "הגודל הוא מה ששומעים על השוק הזה קודם כול.", "new": "על השוק הזה שומעים קודם כול כמה הוא גדול." },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "James Chen", "he": "צ'ן", "variants": ["צ'אן"] },
+    { "en": "Joseph Trevisani", "he": "ג'וזף טרוויזני", "variants": [] },
+    { "en": "FX Solutions", "he": "אֶף אקס סולושנס", "variants": [] }
+  ]
+}

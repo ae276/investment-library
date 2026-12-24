@@ -1,0 +1,59 @@
+{
+  "book": "trading-with-ichimoku-clouds",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-170 טענות (ספירה משוערת), כולן מול עותק הספר ובלי חיפוש ברשת. 5 ממצאים: 4 minor ו-1 style, כולם אי-דיוקים בניסוח; כל השאר אומתו, ואין טענה שלא ניתנת לאימות. הנוסחה וההזזה בזמן של חמשת הקווים נכונות: טנקן 9, קיג'ון 26, צ'יקו 26 תקופות אחורה, סנקו איי ממוצע השניים ו-26 קדימה, סנקו בי 52 ו-26 קדימה. תוצאות הבדיקה לאחור (אירו מול הדולר, גרף יומי, 2007 עד 2008) תואמות לטבלאות 4.1, 4.3, 4.4, 4.5 ו-4.7. הטבלאות, כללי התוכנית, נוסחאות הענן ועמוד הזכויות (כולל ISBN) נבדקו גם בצילומי העמודים; שאר הטענות נבדקו מול הטקסט המזוהה בלבד.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "הן של המחבר, מאותו שוק ומאותה תקופה" },
+      "problem": "לא כל התוצאות שבהמשך הסיכום הן מ-2007 ו-2008. עסקאות המסחר התוך יומי הן מ-16 ו-17 בנובמבר 2009 (פסקה 48 כותבת זאת במפורש), וגם דוגמאות האסטרטגיות הנוספות הן מגרפים של 2009. השוק אכן זהה: אירו מול הדולר.",
+      "evidence": { "url": "book-copy", "excerpt": "Figure 8.1 shows the first trade on November 17, 2009, for the EURUSD on the 5-minute chart (שורות 6664-6665, עמ' 186)" },
+      "proposal": { "old": "הן של המחבר, מאותו שוק ומאותה תקופה", "new": "הן של המחבר. כולן מאותו שוק, ורובן מאותה תקופה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "הרווח הכולל בשנתיים מוכפל לקצת יותר משלושת אלפים נקודות" },
+      "problem": "ההכפלה היא ביחס לתוכנית המקורית (טבלה 4.1, 1,507 נקודות מול 3,070 בטבלה 4.7). בסיכום המשפט בא אחרי תוצאה של יותר מ-2,200 נקודות, ולכן נשמע כאילו היא זו שהוכפלה. צריך לציין את בסיס ההשוואה.",
+      "evidence": { "url": "book-copy", "excerpt": "If you compare the results from Table 4.1 to Table 4.7, you will notice that we have doubled our profits (שורות 5012-5013, עמ' 144)" },
+      "proposal": { "old": "הרווח הכולל בשנתיים מוכפל לקצת יותר משלושת אלפים נקודות", "new": "הרווח הכולל בשנתיים מגיע לקצת יותר משלושת אלפים נקודות, בערך פי שניים מן התוכנית המקורית" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "ולא חוזרים אליו עד שאחד מהם נפגע" },
+      "problem": "הכלל בספר אינו מוחלט: באותו סעיף נכתב שכל ההתראות מותאמות מחדש פעם בשבוע.",
+      "evidence": { "url": "book-copy", "excerpt": "We do not look at that instrument again until an Alert/Entry is triggered. All Alerts are readjusted on a weekly basis. (שורות 2020-2022, עמ' 42)" },
+      "proposal": { "old": "ולא חוזרים אליו עד שאחד מהם נפגע", "new": "ולא חוזרים אליו עד שאחד מהם נפגע, מלבד עדכון של ההתראות פעם בשבוע" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "ומדוע דווקא תשע ועשרים ושש" },
+      "problem": "השאלה בספר, וההודאה שאין לה תשובה נכונה אחת, נוגעות רק למספר תשע. על עשרים ושש המחבר אינו שואל ואינו מסביר.",
+      "evidence": { "url": "book-copy", "excerpt": "Why a 9 period? Why not 10, which reflects the trading days in the week or two weeks? (שורות 1011-1012, עמ' 5)" },
+      "proposal": { "old": "ומדוע דווקא תשע ועשרים ושש", "new": "ומדוע דווקא תשע תקופות בקו הקצר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 23, "quote": "ובאחד המקרים בבדיקה שבהמשך הספר היא מנעה ממנו עסקה מפסידה" },
+      "problem": "המקרה (22 ביוני 2007) היה כניסה למכירה בחסר, שבה החיץ הוא 35 נקודות. בסיכום הוא צמוד לחיץ הקנייה של 40 נקודות, ונשמע כדוגמה לו.",
+      "evidence": { "url": "book-copy", "excerpt": "Notice how close we were to entering the bearish trade (שורות 2676-2677, עמ' 66); The buffer kept us out of this trade (שורות 2747-2748, עמ' 70)" },
+      "proposal": { "old": "ובאחד המקרים בבדיקה שבהמשך הספר היא מנעה ממנו עסקה מפסידה", "new": "ובאחד המקרים בבדיקה שבהמשך הספר, בצד המכירה, חיץ כזה מנע ממנו עסקה מפסידה" },
+      "confidence": 0.75
+    }
+  ]
+}

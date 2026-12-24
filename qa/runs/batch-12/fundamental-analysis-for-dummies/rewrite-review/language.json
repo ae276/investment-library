@@ -1,0 +1,242 @@
+{
+  "book": "fundamental-analysis-for-dummies",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, טבעית ואחידה במשלבה, והתעתיק תואם את המילון. נדרשים תיקונים נקודתיים: שני משפטים שמטעים בהאזנה (שנת אלפיים ושמונים אחוזים, ואליו אמריקה), ועוד כמה תרגומי שאילה, ביטוי דיבורי אחד וניסוחים מגושמים.",
+  "glossary_candidates": [
+    { "en": "Value America", "he": "וַליוּ אמריקה", "variants": ["ואליו אמריקה"] },
+    { "en": "Matt Krantz", "he": "מאט קרנץ", "variants": [] },
+    { "en": "3M", "he": "תרי אֶם", "variants": [] },
+    { "en": "Altman Z-score", "he": "ציון זי של אלטמן", "variants": [] },
+    { "en": "Campbell Soup", "he": "חברת המרקים קמפבל", "variants": ["חברת מרק קמפבל"] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 45, "quote": "בשנת אלפיים שמונים אחוזים" },
+      "problem": "בהאזנה וגם בקריאה ראשונה המשפט נשמע כ'בשנת אלפיים שמונים', והאחוז נשאר בלי מספר.",
+      "proposal": { "old": "בשנת אלפיים שמונים אחוזים מהחברות שהונפקו לא היו רווחיות.", "new": "שמונים אחוזים מהחברות שהונפקו בשנת אלפיים לא היו רווחיות." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 20, "quote": "ואליו אמריקה, חנות מקוונת" },
+      "problem": "התעתיק של Value America זהה למילה העברית 'ואליו', והשם ייקרא ויובן כ'ואליו אמריקה'. כדאי לבדוק את ההגייה בדגימה. אפשר לתאם עם qa-audio.",
+      "proposal": { "old": "ואליו אמריקה, חנות מקוונת", "new": "וַליוּ אמריקה, חנות מקוונת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "אם המכירה הפומבית עוברת את מאתיים וארבעים" },
+      "problem": "'המכירה הפומבית' מיודעת אף שלא הוזכרה קודם, והמאזין לא יודע איזו מכירה. בספר מדובר במלחמת הצעות על העץ, ומה שעובר את הסכום הוא המחיר.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1858: So if there's a bidding war for the tree that drives the price over $240" },
+      "proposal": { "old": "אם המכירה הפומבית עוברת את מאתיים וארבעים, מי שעשה את החשבון הולך הביתה.", "new": "אם מתפתחת על העץ מלחמת הצעות והמחיר עובר את מאתיים וארבעים, מי שעשה את החשבון הולך הביתה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "חברת מרק קמפבל" },
+      "problem": "בהקראה 'מרק קמפבל' נשמע כשם של אדם (Mark Campbell).",
+      "proposal": { "old": "חברת מרק קמפבל", "new": "חברת המרקים קמפבל" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "באמצע המצב ככה ככה." },
+      "problem": "'ככה ככה' הוא ביטוי דיבורי שחורג מהמשלב.",
+      "proposal": { "old": "באמצע המצב ככה ככה.", "new": "בתחום הביניים התמונה אינה חד משמעית." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "לוויזה יצאו כמעט" },
+      "problem": "'לוויזה יצאו' נשמע כאילו ויזה הנפיקה או הוציאה כסף. הכוונה לתוצאת החישוב.",
+      "proposal": { "old": "לוויזה יצאו כמעט חמישים ואחד מיליארד דולר, ולמאסטרקארד פחות מעשרים ואחד.", "new": "שווי השוק של ויזה יוצא כמעט חמישים ואחד מיליארד דולר, ושל מאסטרקארד פחות מעשרים ואחד." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "שיש הרבה אופציות בחוץ" },
+      "problem": "'אופציות בחוץ' הוא תרגום שאילה של outstanding ואינו מובן.",
+      "proposal": { "old": "שיש הרבה אופציות בחוץ", "new": "שיש הרבה אופציות שעדיין לא מומשו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "כלל האצבע הכללי מאוד שהוא מביא" },
+      "problem": "כפילות ומגושם: 'כלל האצבע הכללי מאוד'.",
+      "proposal": { "old": "כלל האצבע הכללי מאוד שהוא מביא", "new": "כלל האצבע, הגס מאוד, שהוא מביא" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "בסיסקו, בשנת הכספים" },
+      "problem": "'בסיסקו' בלי ניקוד נקרא בקלות כמילה שמתחילה ב'בסיס'. בפסקה 22 כבר כתוב 'אצל סיסקו'.",
+      "proposal": { "old": "בסיסקו, בשנת הכספים", "new": "אצל סיסקו, בשנת הכספים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "קרנץ רוצה לראות אחד או יותר." },
+      "problem": "'אחד או יותר' בלי שם עצם נשמע כספירה של דברים, לא כערך של היחס.",
+      "proposal": { "old": "קרנץ רוצה לראות אחד או יותר.", "new": "קרנץ רוצה לראות יחס של אחד לפחות." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "שלוקחים אותה עם הרבה מלח" },
+      "problem": "תרגום שאילה מאנגלית. הביטוי המקובל בעברית כתובה הוא 'בעירבון מוגבל'.",
+      "proposal": { "old": "שלוקחים אותה עם הרבה מלח", "new": "שיש לקבל בעירבון מוגבל מאוד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "מי שיקרא רק סעיף אחד, ממליץ הוא" },
+      "problem": "תחביר מסורבל שקשה לעקוב אחריו בהאזנה.",
+      "proposal": { "old": "מי שיקרא רק סעיף אחד, ממליץ הוא, שיקרא על עסקאות עם צדדים קשורים.", "new": "למי שיקרא רק סעיף אחד הוא ממליץ לקרוא על עסקאות עם צדדים קשורים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "שיעור הרווח, כפול כמות ההכנסות" },
+      "problem": "'שני מנופים: ... כפול ...' מחבר רשימה ונוסחה, והמאזין שומע מנוף אחד.",
+      "proposal": { "old": "לשני מנופים: שיעור הרווח, כפול כמות ההכנסות שמפיק כל דולר של נכסים.", "new": "לשני מנופים שמוכפלים זה בזה: שיעור הרווח, וכמות ההכנסות שמפיק כל דולר של נכסים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "קרנץ מניח לג'נרל אלקטריק" },
+      "problem": "'מניח ל' נקרא כ'מרשה ל'. הכוונה להנחות של הדוגמה.",
+      "proposal": { "old": "קרנץ מניח לג'נרל אלקטריק ארבעים סנט", "new": "בדוגמה על ג'נרל אלקטריק קרנץ מניח דיבידנד של ארבעים סנט" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "לקרוא הכול חוץ מהשורה הראשונה" },
+      "problem": "לא ברור מהי 'השורה הראשונה'. בספר הכוונה לדירוג שמופיע בראש הדוח.",
+      "evidence": { "url": "book-copy", "excerpt": "line 9803: investors will look at the top of an analyst report for the stock rating" },
+      "proposal": { "old": "לקרוא הכול חוץ מהשורה הראשונה", "new": "לקרוא הכול חוץ מהדירוג שבראש הדוח" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "כמו ציון במבחן שבו כל הכיתה קיבלה תשעים" },
+      "problem": "הדימוי חסר חוליה: לא נאמר שמדובר בציון תשעים ומדוע הוא אומר מעט.",
+      "proposal": { "old": "שום מספר אינו עומד לבדו, כמו ציון במבחן שבו כל הכיתה קיבלה תשעים.", "new": "שום מספר אינו עומד לבדו: גם ציון תשעים אומר מעט אם כל הכיתה קיבלה אותו." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "מתחרים שהיא לא פגשה קודם" },
+      "problem": "'היא' נשמעת כמוסבת על 'הטכנולוגיה' הסמוכה, ו'אליו' מוסב על הענף. הכוונה לקודאק.",
+      "proposal": { "old": "מתחרים שהיא לא פגשה קודם", "new": "מתחרים שקודאק לא פגשה קודם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "טעויות מיותרות מפסידות משחקים" },
+      "problem": "תרגום שאילה: טעויות אינן 'מפסידות' משחקים.",
+      "proposal": { "old": "טעויות מיותרות מפסידות משחקים", "new": "טעויות מיותרות עולות לשחקן במשחק" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "האשימה את הנהלתה בדחיפת מכירות כזאת" },
+      "problem": "צירוף סמיכות מגושם וקשה להבנה.",
+      "proposal": { "old": "האשימה את הנהלתה בדחיפת מכירות כזאת", "new": "האשימה את הנהלתה שדחפה מכירות בדרך הזאת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "פוזיציות של מי שמהמרים על ירידת המניה" },
+      "problem": "'פוזיציות' היא מילה לועזית, והמבנה כולו מסורבל.",
+      "proposal": { "old": "כשיש הרבה פוזיציות של מי שמהמרים על ירידת המניה", "new": "כשרבים מהמרים על ירידת המניה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "הרווחים עצמו מואץ" },
+      "problem": "'מואץ' מתאר מצב שמישהו אחר מאיץ. כאן הקצב עצמו מאיץ.",
+      "proposal": { "old": "הרווחים עצמו מואץ", "new": "הרווחים עצמו מאיץ" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "ומה כבר מגולם במחיר?" },
+      "problem": "המונח הוא 'גלום במחיר', כמו בפסקה 5. 'מגולם' פירושו אחר.",
+      "proposal": { "old": "ומה כבר מגולם במחיר?", "new": "ומה כבר גלום במחיר?" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 37, "quote": "שינוי כזה בדרך לרווח גבוה יותר" },
+      "problem": "ניסוח מעט מעורפל.",
+      "proposal": { "old": "שינוי כזה בדרך לרווח גבוה יותר מעורר אצלו חשד.", "new": "שינוי כזה, כשהוא מגדיל את הרווח, מעורר אצלו חשד." },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 47, "quote": "מתשעה ושבעים ימים" },
+      "problem": "סדר המספר ארכאי ואינו תואם את 'תשעים ושניים' שבהמשך המשפט.",
+      "proposal": { "old": "מתשעה ושבעים ימים", "new": "משבעים ותשעה ימים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 5, "quote": "ואל שניהם הוא עוד חוזר" },
+      "problem": "'הוא עוד חוזר' פחות טבעי בעברית כתובה.",
+      "proposal": { "old": "ואל שניהם הוא עוד חוזר", "new": "ועוד ישוב אל שניהם" },
+      "confidence": 0.6
+    }
+  ]
+}

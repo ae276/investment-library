@@ -1,0 +1,99 @@
+{
+  "slug": "trading-for-dummies",
+  "copy_edition": "מהדורה שנייה, Wiley Publishing, 2009",
+  "later_editions": [
+    {
+      "edition": "מהדורה שלישית",
+      "year": 2013,
+      "publisher": "John Wiley & Sons",
+      "isbn": "9781118681183",
+      "source_url": "https://www.schweitzer-online.de/en/buch/Griffis/Trading-For-Dummies/9781118681183/A5203944/"
+    },
+    {
+      "edition": "מהדורה רביעית",
+      "year": 2017,
+      "publisher": "John Wiley & Sons",
+      "isbn": "9781119370314",
+      "source_url": "https://www.schweitzer-online.de/en/buch/Epstein/Trading-For-Dummies/9781119370314/B358801/"
+    },
+    {
+      "edition": "מהדורה חמישית",
+      "year": 2023,
+      "publisher": "John Wiley & Sons",
+      "isbn": "9781394161485",
+      "source_url": "https://www.wiley-vch.de/de/fachgebiete/finanzen-wirtschaft-recht/trading-for-dummies-978-1-394-16148-5"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "במהדורה השלישית נוסף פרק על צמצום סיכוני מסחר באמצעות קרנות סל. בתוכן העניינים של השנייה אין פרק כזה.",
+      "source_url": "https://www.schweitzer-online.de/en/buch/Griffis/Trading-For-Dummies/9781118681183/A5203944/",
+      "evidence": "פרק 14: Minimizing Trading Risks Using Exchange-Traded Funds. תוכן המהדורה השנייה: https://www.oreilly.com/library/view/trading-for-dummies-r/9780470438404/"
+    },
+    {
+      "fact_he": "מהמהדורה הרביעית גרייסון רוז הוא המחבר השותף במקום מייקל גריפיס, והפרק על מסחר עבור אחרים ירד.",
+      "source_url": "https://www.schweitzer-online.de/en/buch/Epstein/Trading-For-Dummies/9781119370314/B358801/",
+      "evidence": "המחברים: Lita Epstein, Grayson D. Roze; חלק 5 מסתיים בפרק 20, Going Foreign (Forex)."
+    },
+    {
+      "fact_he": "המהדורה החמישית עוסקת גם במסחר בשוק יורד בזמן מיתון ובהכנה להתאוששות.",
+      "source_url": "https://www.wileyindia.com/trading-for-dummies-5ed.html",
+      "evidence": "\"How to trade in what will likely be a turn toward downward market during a recession\""
+    },
+    {
+      "fact_he": "במהדורה החמישית הורחב פרק קרנות הסל ועודכנו ההסברים על StockCharts.",
+      "source_url": "https://www.wileyindia.com/trading-for-dummies-5ed.html",
+      "evidence": "\"Expand chapter on ETFs, which have become more popular trading vehicles during the turbulent market conditions\""
+    },
+    {
+      "fact_he": "כלל \"סוחר יומי תבניתי\" בוטל: ספירת העסקאות ודרישת ההון של 25,000 דולר הוחלפו בתקן ביטחונות תוך-יומי. בתוקף מ-4.6.2026, עם תקופת מעבר לברוקרים עד 20.10.2027.",
+      "source_url": "https://www.finra.org/rules-guidance/notices/26-10",
+      "evidence": "Regulatory Notice 26-10: הדרישות הישנות הוחלפו \"in their entirety\"; June 4, 2026; October 20, 2027."
+    },
+    {
+      "fact_he": "ה-SEC אישר את השינוי. הוא מבטל גם את \"כוח הקנייה למסחר יומי\", כלומר את המינוף המיוחד שהיה צמוד למעמד.",
+      "source_url": "https://www.federalregister.gov/documents/2026/04/17/2026-07485/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-of",
+      "evidence": "Federal Register, 17.4.2026: \"eliminate provisions relating to 'pattern day traders,' the computation and use of 'day-trading buying power'\""
+    },
+    {
+      "fact_he": "בתקופת המעבר ברוקר רשאי להמשיך לפעול לפי הדרישות הישנות, וגם לקבוע דרישות מחמירות משלו.",
+      "source_url": "https://www.finra.org/investors/insights/intraday-margin-requirements",
+      "evidence": "\"might continue operating under the old day trading margin requirements during the transition\""
+    },
+    {
+      "fact_he": "המינימום הכללי של 2,000 דולר למסחר בביטחונות נשאר.",
+      "source_url": "https://www.finra.org/investors/insights/intraday-margin-requirements",
+      "evidence": "\"$2,000 is the minimum equity required to engage in leveraged trading (trading on margin)\"; גם בנוסח הכלל, סעיף (b)(4), https://www.finra.org/sites/default/files/2026-04/Regulatory-Notice-26-10-Attachment-A.pdf"
+    },
+    {
+      "fact_he": "נכון לדצמבר 2026 זה עדיין המצב.",
+      "source_url": "https://www.finra.org/sites/default/files/2026-12/Q4-2026-FEF.pdf",
+      "evidence": "מסמך FINRA לרבעון הרביעי של 2026: \"Phase-in Period: Ends October 20, 2027.\""
+    },
+    {
+      "fact_he": "סליקת מניות בארצות הברית קוצרה פעמיים: משלושה ימי עסקים לשניים ב-5.9.2017, ומשניים ליום אחד ב-28.5.2024.",
+      "source_url": "https://www.sec.gov/news/press-release/2024-62",
+      "evidence": "הודעת SEC 2024-62: המעבר ל-T+1 ב-28.5.2024, וההיסטוריה T+3 ואז T+2. מועד 2017: https://www.sec.gov/newsroom/press-releases/2017-68-0"
+    },
+    {
+      "fact_he": "העותק אומר שכלל העלייה במכירה בחסר בוטל ב-2007 ואולי יוחזר. ב-2010 אישר ה-SEC גרסה חלופית: אחרי ירידה של 10 אחוזים ביום, המכירה בחסר במניה מוגבלת עד סוף יום המסחר הבא.",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2010-26-sec-approves-short-selling-restrictions",
+      "evidence": "הודעה 2010-26 מ-24.2.2010: \"a stock that has dropped more than 10 percent in one day\""
+    },
+    {
+      "fact_he": "גריפיס מתואר כסוחר פעיל מאמצע שנות השמונים וברוקר מ-1992. הדף בלי תאריך.",
+      "source_url": "https://dummies.com/author/michael-griffis-9549",
+      "evidence": "\"an active trader in the mid 1980s\""
+    },
+    {
+      "fact_he": "רוז מוצג היום כאסטרטג הראשי של StockCharts.",
+      "source_url": "https://stockcharts.com/articles/bios/grayson-roze.html",
+      "evidence": "\"Chief Strategist\""
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "מאז המהדורה השנייה השתנו כמה כללים שהספר מתאר. סליקת מניות בארצות הברית נמשכת היום יום עסקים אחד, ולא שלושה. ולפי הרשות האמריקאית לפיקוח על ברוקרים, FINRA, ביוני אלפיים עשרים ושש בוטלה הדרישה שסוחר יומי פעיל יחזיק לפחות עשרים וחמישה אלף דולר בחשבון. במקומה הברוקר בודק אם ההון בחשבון מכסה את הסיכון במהלך היום. ברוקרים רשאים להמשיך לפי הכלל הישן עד אוקטובר אלפיים עשרים ושבע, ולכן כדאי לבדוק מה נהוג אצל הברוקר שלכם.\n\nגם הספר עצמו עודכן. במהדורה החמישית משנת אלפיים עשרים ושלוש, לפי דף ההוצאה, הורחב הפרק על קרנות סל, ונוספה הדרכה למסחר בשוק יורד בזמן מיתון. את המהדורה הזאת כתבה ליטה אפשטיין עם גרייסון רוז, במקום מייקל גריפיס.",
+  "placement": "פסקה אחרונה לפני סעיף המקורות. אם הסיכום מזכיר סליקה של שלושה ימים או את עשרים וחמישה אלף הדולר, עדיף להצמיד את הפסקה הראשונה לשם.",
+  "sources_md": "- [FINRA Regulatory Notice 26-10: New Intraday Margin Standards](https://www.finra.org/rules-guidance/notices/26-10)\n- [FINRA: Understanding the New Intraday Margin Requirements](https://www.finra.org/investors/insights/intraday-margin-requirements)\n- [SEC: T+1 Settlement Cycle, Press Release 2024-62](https://www.sec.gov/news/press-release/2024-62)\n- [Trading For Dummies, 5th Edition (Wiley India)](https://www.wileyindia.com/trading-for-dummies-5ed.html)\n- [Trading For Dummies, 5th Edition (Wiley-VCH)](https://www.wiley-vch.de/de/fachgebiete/finanzen-wirtschaft-recht/trading-for-dummies-978-1-394-16148-5)",
+  "notes": "לעורך: העותק מציג בהווה סליקה של שלושה ימים (T+3), דרישת 25,000 דולר ומינוף של פי ארבעה לסוחר יומי. שלושתם התיישנו. אם מוזכר כלל העלייה, יש לציין את הכלל החלופי מ-2010. סתירה: תיאור המהדורה השלישית מבטיח פרק חדש על מסחר בתדירות גבוהה, אבל אין פרק בשם הזה בתוכן העניינים, ולכן לא נכלל בהצעה. Wiley India מציינת 2025 למהדורה החמישית (הוצאה מקומית, ISBN 9789373322308); השנה המקורית היא 2023. נתוני המהדורות השלישית והרביעית הם מדף של חנות ספרים (schweitzer-online). לא נמצא דיווח על פטירת גריפיס או אפשטיין, ולא נמצא הסבר לחילופי המחברים. לגבי שניהם לא נמצא מקור מתוארך על תפקידם היום."
+}

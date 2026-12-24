@@ -1,0 +1,32 @@
+{
+  "slug": "essentials-of-foreign-exchange-trading",
+  "copy_edition": "John Wiley & Sons, 2009",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "לא נמצאה מהדורה חדשה. כל הרשומות שנמצאו הן מ-2009, חוץ מאחת מ-2012.",
+      "source_url": "https://openlibrary.org/works/OL4656255W?v=1",
+      "evidence": "ארבע רשומות: שלוש מ-2009 ואחת מ-2012, בלי ציון מהדורה."
+    },
+    {
+      "fact_he": "הפריט מ-2012 הוא גרסה דיגיטלית באותו היקף, בלי ציון מהדורה חדשה.",
+      "source_url": "https://www.schweitzer-online.de/en/software/Chen/Essentials-Foreign-Exchange-Trading/9781118386040/A5083018/",
+      "evidence": "12.3.2012, \"Other digital\", 240 עמודים, ISBN 978-1-118-38604-0, שישה פרקים."
+    },
+    {
+      "fact_he": "מ-18.10.2010 חלה בארצות הברית תקרת מינוף על סוחרי מט\"ח קמעונאיים: פיקדון של 2 אחוזים לפחות במטבעות העיקריים, כלומר עד 50 ל-1, ו-5 אחוזים באחרים, כלומר עד 20 ל-1.",
+      "source_url": "https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrule_qa",
+      "evidence": "\"minimum 2 percent security deposit in the case of major currencies\". יחסי המינוף הם חישוב שלנו מהאחוזים. הכלל עצמו: https://www.cftc.gov/LawRegulation/FederalRegister/finalrules/2010-21729.html"
+    },
+    {
+      "fact_he": "צ'ן היה בעת הכתיבה אסטרטג טכני ראשי ב-FX Solutions. אחר כך עבד ב-Investopedia, ובמרץ 2021 דווח שעבר ל-JPMorgan כראש סטודיו התוכן של ניהול העושר.",
+      "source_url": "https://www.financemagnates.com/executives/moves/james-chen-joins-jpmorgan-as-wealth-content-studio-head/",
+      "evidence": "כתבה מ-12.3.2021: \"James Chen has left Investopedia after three years\""
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "הספר נכתב כשברוקרים הציעו לסוחר הפרטי מינוף של עד ארבע מאות לאחת. מאז אוקטובר אלפיים ועשר, לפי הרשות האמריקאית למסחר בחוזים עתידיים, CFTC, סוחר פרטי בארצות הברית חייב להפקיד לפחות שני אחוזים מערך העסקה במטבעות העיקריים, וחמישה אחוזים במטבעות אחרים. זה מינוף של עד חמישים לאחת ועד עשרים לאחת.",
+  "placement": "מיד אחרי הפסקה שמזכירה מינוף של ארבע מאות לאחת. אם הסיכום אינו מזכיר מינוף כזה, אין צורך בתוספת.",
+  "sources_md": "- [CFTC: Final Rules on Retail Forex, Q&A](https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrule_qa)",
+  "notes": "זו אינה תוספת ממהדורה מאוחרת אלא עדכון רגולטורי ממקור רשמי, ולכן ההחלטה בידי העורך. העותק אומר שמינוף של 50 ל-1 הוא הקצה הנמוך ו-400 ל-1 הקצה הגבוה; היום 50 ל-1 הוא התקרה בארצות הברית. התקרה חלה בארצות הברית; כללים במדינות אחרות לא נבדקו. כללי הסליקה והסוחר היומי של מניות אינם רלוונטיים לספר. לא נמצא דיווח על פטירה, ולא אומת שצ'ן עדיין ב-JPMorgan."
+}

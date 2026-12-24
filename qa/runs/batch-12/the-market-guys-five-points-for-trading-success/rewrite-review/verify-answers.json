@@ -1,0 +1,21 @@
+{
+  "book": "the-market-guys-five-points-for-trading-success",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "גוף הסיכום ופרק המקורות זהים למצב שב-HEAD; השתנה רק ה-front matter, וכל שינוי בו תואם לתשובה ב-decisions.json. year 2008 אומת בדף זכויות היוצרים (שורה 14 בעותק), וכלל האחוז האחד בשורות 633-640. title_he, author_he וה-note הם הנוסח שאושר. ה-blurb תואם לגוף, בלי ציווי ובלי המלצת השקעה. המועמדים למילון נוספו כטיוטה. ה-lint נקי (0). accuracy, fidelity ו-language עולים ל-5 עם סגירת השאלות. structure נשאר 4 בגלל החזרה על קנייה בשיא, שנותרה בגוף."
+}

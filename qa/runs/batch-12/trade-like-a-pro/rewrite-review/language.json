@@ -1,0 +1,137 @@
+{
+  "book": "trade-like-a-pro",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, אחידה במשלבה וטבעית להקראה, והתעתיקים תואמים את המילון. ליקוי מהותי אחד (שני שיעורי תשואה שנשמעים כמספר אחד) ועוד כמה תיקוני דקדוק וניסוח נקודתיים.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 3, "quote": "הייתה בעבר שנים עשר ושבעה אחוזים בשנה" },
+      "problem": "'שנים עשר ושבעה אחוזים' נשמע כמספר אחד (שתים עשרה נקודה שבע, או תשעה עשר). בספר אלה שני נתונים נפרדים: שנים עשר אחוזים למניות ושבעה לאגרות חוב.",
+      "evidence": { "url": "book-copy", "location": "שורות 413-414", "excerpt": "Historically stocks have returned 12 percent annually and bonds have returned 7 percent" },
+      "proposal": { "old": "שלפי הנתונים שלו הייתה בעבר שנים עשר ושבעה אחוזים בשנה", "new": "שלפי הנתונים שלו הייתה בעבר שנים עשר אחוזים בשנה במניות, ושבעה אחוזים באגרות חוב" },
+      "confidence": 0.97
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "מעורר בו חשד" },
+      "problem": "לא ברור למי מתייחס 'בו' (לדרקולן, לקורא או לסוחר עצמו). בספר המחבר ממליץ להתרחק ממי שסוחר כך.",
+      "evidence": { "url": "book-copy", "location": "שורות 10290-10291", "excerpt": "I would steer well clear of anyone who trades as if they are invincible." },
+      "proposal": { "old": "ומי שסוחר כאילו אי אפשר להביס אותו מעורר בו חשד.", "new": "ומכל מי שסוחר כאילו אי אפשר להביס אותו הוא ממליץ להתרחק." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "חובבי הכסף מצפים" },
+      "problem": "'חובבי הכסף' נשמע בהאזנה כמו אוהבי ממון, ולא כמו משקיעים שמאמינים במתכת הכסף.",
+      "proposal": { "old": "חובבי הכסף מצפים", "new": "חובבי מתכת הכסף מצפים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "מבין ארבע מאות שישים ושניים הסוחרים הקבועים" },
+      "problem": "מספר מורכב לפני שם מיודע בצורה לא תקנית ('ושניים הסוחרים').",
+      "proposal": { "old": "מבין ארבע מאות שישים ושניים הסוחרים הקבועים הרוויחו מאה שישים וארבעה.", "new": "מתוך ארבע מאות שישים ושניים סוחרים קבועים, הרוויחו מאה שישים וארבעה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "ועדיין אף אחת מהשתיים אינה עדיפה תמיד" },
+      "problem": "אי התאמה במין: האוּכָּף והסטרנגל הם בלשון זכר בכל הפסקה.",
+      "proposal": { "old": "ועדיין אף אחת מהשתיים אינה עדיפה תמיד לפי דרקולן.", "new": "ועדיין, לפי דרקולן, אף אחד מהשניים אינו עדיף תמיד." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "כבר שווה משהו גם אם תמומש היום" },
+      "problem": "'גם אם' הופך את ההיגיון: הכוונה שהאופציה שווה משהו אם תמומש כבר היום.",
+      "proposal": { "old": "אופציה בתוך הכסף כבר שווה משהו גם אם תמומש היום.", "new": "אופציה בתוך הכסף שווה משהו כבר אם תמומש היום." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "שדרקולן מגדיר בלתי מוגבל" },
+      "problem": "חסרה מילת היחס: 'מגדיר כבלתי מוגבל'.",
+      "proposal": { "old": "להפסד שדרקולן מגדיר בלתי מוגבל", "new": "להפסד שדרקולן מגדיר כבלתי מוגבל" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "כמעט שילש חודש נוסף אחד את מחיר אופציית המֶכֶר" },
+      "problem": "סדר מילים מגושם: הנושא מפריד בין הפועל למושא, ובקריאה ראשונה המשפט לא מובן.",
+      "proposal": { "old": "אבל בטבלאות שלו כמעט שילש חודש נוסף אחד את מחיר אופציית המֶכֶר.", "new": "אבל בטבלאות שלו, חודש נוסף אחד כמעט שילש את מחיר אופציית המֶכֶר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 6, "quote": "חשובה בעיניו, לא פעם, יותר" },
+      "problem": "הפסיקים קוטעים את ההשוואה בהקראה.",
+      "proposal": { "old": "חשובה בעיניו, לא פעם, יותר מהיכולת", "new": "חשובה בעיניו לא פעם יותר מהיכולת" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 12, "quote": "את הפער ממלא אשראי" },
+      "problem": "'פער' משמש בהמשך הספר כמונח לאסטרטגיה (spread). כאן הכוונה להפרש.",
+      "proposal": { "old": "את הפער ממלא אשראי", "new": "את ההפרש ממלא אשראי" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 25, "quote": "בדולר ושמונים וחמישה." },
+      "problem": "חסרה היחידה 'סנט', והסכום נשמע קטוע. במשפטים הסמוכים היא נאמרת.",
+      "proposal": { "old": "נעצר בדולר ושמונים וחמישה.", "new": "נעצר בדולר ושמונים וחמישה סנט." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 48, "quote": "היא הגיעה למאתיים ושבעה עשר." },
+      "problem": "חסרה המילה 'אחוזים' אחרי מספר גדול, והמאזין עלול לחשוב על סכום.",
+      "proposal": { "old": "היא הגיעה למאתיים ושבעה עשר.", "new": "היא הגיעה למאתיים ושבעה עשר אחוזים." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 19, "quote": "לכן הוא משווה את האוּכָּף לאחיו הזול, הסטרנגל." },
+      "problem": "האסטרטגיות ממוספרות בקול (הראשונה, השלישית, החמישית), והשנייה אינה מסומנת, כך שהמאזין עלול לחשוב שדולגה.",
+      "proposal": { "old": "לכן הוא משווה את האוּכָּף לאחיו הזול, הסטרנגל.", "new": "לכן הוא משווה את האוּכָּף לאסטרטגיה השנייה, אחיו הזול, הסטרנגל." },
+      "confidence": 0.65
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Noble DraKoln", "he": "נובל דרקולן", "variants": [] },
+    { "en": "strangle", "he": "סטרנגל", "variants": [] },
+    { "en": "collar", "he": "צווארון", "variants": [] },
+    { "en": "hard stop (option as protection)", "he": "עצירה קשיחה", "variants": ["עצירה קבועה"] },
+    { "en": "ratio spread", "he": "פער יחס", "variants": [] },
+    { "en": "frontspread / backspread", "he": "פער קדמי / פער אחורי", "variants": [] },
+    { "en": "bull call spread", "he": "פער רכש שורי", "variants": ["מרווח שורי"] },
+    { "en": "contract for difference (CFD)", "he": "חוזה הפרשים", "variants": [] }
+  ]
+}

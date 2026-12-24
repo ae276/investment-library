@@ -1,0 +1,109 @@
+{
+  "book": "the-market-guys-five-points-for-trading-success",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: מסחר מצליח הוא משמעת פשוטה של חמישה צעדים (מגמה, תמיכה, כניסה בנקודת הציר, הגבלת כל הפסד לאחוז אחד מחשבון המסחר, ופעולה). הסיכום מציג אותה נכון, מייחס את הכללים למחברים ומסתייג מהוכחת השיטה. לא נמצא תוכן מומצא. שבעת הציטוטים המסומנים תואמים לעותק וקצרים מ-25 מילים. יש טעות מהותית אחת בניסוח (אחוז מדמי הניהול במקום אחוז מהסכום המנוהל) וכמה סייגים שהושמטו.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 21, "quote": "חוסך דמי ניהול, והמחברים מציעים להקדיש כל שנה אחוז אחד מהסכום הזה ללימוד" },
+      "problem": "המאזין יבין שמדובר באחוז אחד מדמי הניהול שנחסכו. בספר זה אחוז אחד מהכסף שהאדם מנהל בעצמו: מי שמנהל עשרים אלף דולר מקדיש מאתיים בשנה.",
+      "evidence": { "url": "book-copy", "line": "4441-4444", "excerpt": "Set aside 1 percent of the amount of money that you're personally managing" },
+      "proposal": { "old": "אחוז אחד מהסכום הזה ללימוד", "new": "ללימוד סכום ששווה לאחוז אחד מהכסף שהוא מנהל" },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "אם הן מתייקרות, הוא חייב לקנות בהפסד" },
+      "problem": "הושמט סייג הסיכון המרכזי של מכירה בחסר. הספר אומר במפורש שההפסד האפשרי אינו מוגבל, כי אין גבול לעליית המחיר. הסיכום מתאר בהמשך עסקת חסר של סוופ, ולכן הסייג נחוץ.",
+      "evidence": { "url": "book-copy", "line": "8644-8648", "excerpt": "you subject yourself to unlimited loss potential because there is no limit to how high a stock can go" },
+      "proposal": { "old": "הוא חייב לקנות בהפסד.", "new": "הוא ייאלץ בסוף לקנות אותן ביוקר, ולפי המחברים אין תקרה להפסד הזה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "לצד המכירה יש תמונת ראי:" },
+      "problem": "הסיכום מציג את השיטה כשיטה של קנייה בלבד, והמאזין לא שומע שהמחברים עצמם פותחים לפיה עסקאות חסר במגמת ירידה. בספר זה חלק מלא של השיטה: נקודת ציר הפוכה, והמלצה להרגיש נוח במכירה בחסר כמו בקנייה.",
+      "evidence": { "url": "book-copy", "line": "5315-5316; גם 3020-3021, 7084-7106", "excerpt": "shorting the market should be as comfortable for you as taking a long position" },
+      "proposal": { "old": "לצד המכירה יש תמונת ראי:", "new": "השיטה אינה מיועדת לקונים בלבד. במגמת ירידה המחברים מוכרים בחסר, לפי אותם כללים בהיפוך. גם לתבניות יש תמונת ראי:" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "המחברים רואים בו תוכנית טובה לפנסיה, בתנאי שהקרן נמצאת במגמת עלייה" },
+      "problem": "הושמט סייג של המחברים: אין להסתמך על מיצוע עלות כמקור יחיד להכנסה בפרישה, אלא אם ההפקדות גדולות מאוד.",
+      "evidence": { "url": "book-copy", "line": "5154-5160", "excerpt": "you should not rely on this investment as a sole source of income for your retirement years" },
+      "proposal": { "old": "בתנאי שהקרן נמצאת במגמת עלייה.", "new": "בתנאי שהקרן נמצאת במגמת עלייה. הם מזהירים שלא להישען עליו כמקור הכנסה יחיד בפרישה, אלא אם מפקידים סכומים גדולים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "בדירוגים של אנליסטים הם מאמינים מעט, במיוחד כשהאנליסט קשור לבנק" },
+      "problem": "הכללה חזקה מהמקור. המחברים מבחינים בין אנליסט עצמאי, שאת דירוגיו הם מציעים ככלי סינון אפשרי, לבין אנליסט שקשור לבנק או לחתם, שלדירוג שלו הם כמעט אינם מייחסים ערך.",
+      "evidence": { "url": "book-copy", "line": "6770-6779", "excerpt": "see which analysts are completely independent and which are tied to a banking or underwriting division" },
+      "proposal": { "old": "בדירוגים של אנליסטים הם מאמינים מעט, במיוחד כשהאנליסט קשור לבנק שמרוויח מהחברה.", "new": "בדירוגים של אנליסטים הם מציעים לבדוק קודם מי עצמאי ומי קשור לבנק שמרוויח מהחברה. לדירוג מהסוג השני הם כמעט אינם מייחסים ערך." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "בלשונם: השתמשו במדדים טכניים כמו ששיכור משתמש בפנס רחוב, לתמיכה ולא להארה" },
+      "problem": "הציטוט מדויק, אבל הסימון בלשונם מציג את הדימוי כהמצאה של המחברים. זו אמרה ותיקה על סטטיסטיקה, שתועדה עשרות שנים לפני הספר. המחברים אינם מציינים זאת.",
+      "evidence": { "url": "https://quoteinvestigator.com/2014/01/15/stats-drunk/", "excerpt": "In conclusion, A. E. Housman can be credited with the statement he wrote in 1903." },
+      "proposal": { "old": "בלשונם: השתמשו", "new": "הם מתאימים לכך אמרה ותיקה על סטטיסטיקה. בלשונם: השתמשו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "אחר הצהריים הוא מנומנם, שוכח שחברה עמדה לפרסם דוחות, ומבטל את פקודת העצירה שהגנה עליו" },
+      "problem": "סדר האירועים בסיפור השתנה, ונוצר קשר סיבתי שאינו בספר. אלכס שכח את הדוחות בבוקר, וביטל את העצירה מיד אחרי ארוחת הצהריים, בזמן פרץ אנרגיה. הנמנום בא רק אחר כך.",
+      "evidence": { "url": "book-copy", "line": "5467-5473, 5496-5508", "excerpt": "Experiencing an energy spike from his lunch break, he decided to pull his stop" },
+      "proposal": { "old": "אחר הצהריים הוא מנומנם, שוכח שחברה עמדה לפרסם דוחות, ומבטל את פקודת העצירה שהגנה עליו.", "new": "בבוקר הוא שוכח שחברה עמדה לפרסם דוחות. אחרי הצהריים הוא מבטל את פקודת העצירה שהגנה עליו, וזמן קצר אחר כך הוא כבר מנומנם." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "והם חוזרים אליו כמעט בכל פרק" },
+      "problem": "הגזמה. בחיפוש בעותק המוטו עצמו מופיע במבוא ובפרקים 1, 2, 3, 4, 5, 10 ו-13, כלומר בכמחצית הפרקים. המחברים עצמם אומרים רק שיחזרו עליו פעמים רבות.",
+      "evidence": { "url": "book-copy", "line": "4665-4666; גם 603, 1219, 2011, 2979, 4091, 4458, 7738, 10037", "excerpt": "We'll repeat our philosophy many times over throughout this book" },
+      "proposal": { "old": "חוזרים אליו כמעט בכל פרק", "new": "חוזרים אליו פעמים רבות לאורך הספר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 36, "quote": "איך הופכים אחוז למספר מניות? מתחילים בנקודת היציאה." },
+      "problem": "כלל המסחר נאמר בקול הסיכום. הייחוס הראשון למחברים בא רק בציטוט, כמה משפטים אחר כך.",
+      "evidence": { "url": "book-copy", "line": "9674-9725", "excerpt": "More volatility in a stock means that you have to give it more room below support" },
+      "proposal": { "old": "מתחילים בנקודת היציאה.", "new": "המחברים מתחילים בנקודת היציאה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 31, "quote": "במוקדם או במאוחר, הוא כותב, כל תבנית טועה לגמרי" },
+      "problem": "כמעט תרגום מילולי, בלי סימון של ציטוט. יש ייחוס לסוופ, ולכן זו הערת סגנון בלבד. ניסוח עצמאי עדיף על ציטוט שמיני, שיביא את הסיכום בדיוק לתקרה.",
+      "evidence": { "url": "book-copy", "line": "7585-7587", "excerpt": "sooner or later they will be completely wrong" },
+      "proposal": { "old": "במוקדם או במאוחר, הוא כותב, כל תבנית טועה לגמרי.", "new": "גם תבנית אהובה, הוא מזהיר, תכשיל יום אחד את מי שסומך עליה." },
+      "confidence": 0.65
+    }
+  ]
+}

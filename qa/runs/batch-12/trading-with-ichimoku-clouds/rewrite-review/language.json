@@ -1,0 +1,129 @@
+{
+  "book": "trading-with-ichimoku-clouds",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, טבעית להקראה ותקינה כמעט כולה. התעתיק של השמות היפניים עקבי: טנקן סן, קיג'ון סן, צ'יקו ספאן, סנקו ספאן איי ובי, קומו ואיצ'ימוקו קינקו היו מופיעים בצורה אחת, והכינויים העבריים לקווים אחידים. נמצאו תיקונים נקודתיים בלבד, בעיקר ניסוחים שעלולים להישמע דו-משמעיים בהאזנה.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ומכאן נקרא לה נקודה" },
+      "problem": "\"מכאן\" נשמע כמו \"לפיכך\", כאילו השם \"נקודה\" נובע מהשם \"פיפ\". הכוונה היא \"מעתה ואילך\".",
+      "proposal": { "old": "ומכאן נקרא לה נקודה", "new": "ומכאן ואילך נקרא לה נקודה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "והלך לישון בלי עצירה" },
+      "problem": "בהאזנה אפשר להבין שישן ללא הפסקה. הכוונה לפקודת עצירה.",
+      "proposal": { "old": "והלך לישון בלי עצירה", "new": "והלך לישון בלי פקודת עצירה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "בפרק שפאטל מכנה כנראה הקטלני ביותר" },
+      "problem": "משפט מגושם: לא ברור אם \"כנראה\" הוא חלק מהכינוי או השערה של הסיכום.",
+      "proposal": { "old": "בפרק שפאטל מכנה כנראה הקטלני ביותר", "new": "בפרק שלדברי פאטל הוא כנראה הקטלני ביותר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "שבו רואים כל דבר בזמנו" },
+      "problem": "\"רואים כל דבר בזמנו\" לא מובן בקריאה ראשונה. בעותק: בגרף היומי הכול זז לאט יותר, וכך אפשר לראות הכול.",
+      "evidence": { "url": "book-copy", "excerpt": "everything moves at a \"slower pace\" than the minute time frame. You can \"see\" everything this way. (שורות 913-914)" },
+      "proposal": { "old": "שבו רואים כל דבר בזמנו", "new": "שבו הכול זז לאט יותר ואפשר לראות כל פרט" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "חשוב לו במיוחד הגבול האיטי כשהוא שטוח" },
+      "problem": "\"לו\" נשמע כמוסב על הצל או על המחיר שנזכרו במשפטים הקודמים, ולא על פאטל.",
+      "proposal": { "old": "חשוב לו במיוחד הגבול האיטי כשהוא שטוח", "new": "פאטל מייחס חשיבות מיוחדת לגבול האיטי כשהוא שטוח" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "בארבעים ושניים או שלושה אחוזים" },
+      "problem": "קיצור מדובר של המספר השני. בהאזנה נשמע כ\"שלושה אחוזים\".",
+      "proposal": { "old": "בארבעים ושניים או שלושה אחוזים", "new": "בארבעים ושניים או בארבעים ושלושה אחוזים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "את השיטה הוא מייחס לגואיצ'י הוסודה, בשנת" },
+      "problem": "\"מייחס ... בשנת\" אינו תקין: חסר הדבר שקרה באותה שנה.",
+      "proposal": { "old": "את השיטה הוא מייחס לגואיצ'י הוסודה, בשנת", "new": "את פיתוח השיטה הוא מייחס לגואיצ'י הוסודה, בשנת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "פאטל כותב שרבים כאלה נכשלו" },
+      "problem": "\"רבים כאלה\" מגושם.",
+      "proposal": { "old": "שרבים כאלה נכשלו", "new": "שרבים מהם נכשלו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "ובשוק נסחרו יותר מחמשת אלפים" },
+      "problem": "חסר שם העצם אחרי המספר, והמאזין צריך לחזור אל \"מניה\" שבמשפט הקודם.",
+      "proposal": { "old": "ובשוק נסחרו יותר מחמשת אלפים", "new": "ובשוק נסחרו יותר מחמשת אלפים מניות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 14, "quote": "גם בעלי הטווח הארוך מימשו" },
+      "problem": "\"בעלי הטווח הארוך\" הוא קיצור לא טבעי.",
+      "proposal": { "old": "גם בעלי הטווח הארוך מימשו", "new": "גם הסוחרים לטווח ארוך מימשו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 14, "quote": "אז בעלי הטווח הארוך יוצאים" },
+      "problem": "כמו language-10, לשמירה על אחידות.",
+      "proposal": { "old": "אז בעלי הטווח הארוך יוצאים", "new": "אז הסוחרים לטווח ארוך יוצאים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 44, "quote": "הוא נזכר באורח בתוכנית של ג'וני קרסון" },
+      "problem": "בלי ניקוד ובהאזנה \"באורח\" עלול להישמע כ\"באופן\".",
+      "proposal": { "old": "הוא נזכר באורח בתוכנית של ג'וני קרסון", "new": "הוא נזכר באדם שהתארח בתוכנית של ג'וני קרסון" },
+      "confidence": 0.65
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Ichimoku Kinko Hyo", "he": "איצ'ימוקו קינקו היו", "variants": [] },
+    { "en": "Tenkan Sen", "he": "טנקן סן", "variants": [] },
+    { "en": "Kijun Sen", "he": "קיג'ון סן", "variants": [] },
+    { "en": "Chikou Span", "he": "צ'יקו ספאן", "variants": [] },
+    { "en": "Senkou Span A", "he": "סנקו ספאן איי", "variants": [] },
+    { "en": "Senkou Span B", "he": "סנקו ספאן בי", "variants": [] },
+    { "en": "Kumo", "he": "קומו", "variants": [] },
+    { "en": "Goichi Hosoda", "he": "גואיצ'י הוסודה", "variants": ["Hosada"] },
+    { "en": "Manesh Patel", "he": "מנש פאטל", "variants": [] },
+    { "en": "Doug Laughlin", "he": "דאג לאפלין", "variants": [] }
+  ]
+}
