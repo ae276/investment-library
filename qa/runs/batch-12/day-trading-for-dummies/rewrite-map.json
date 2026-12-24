@@ -1,0 +1,436 @@
+{
+  "book": "day-trading-for-dummies",
+  "round": "rewrite",
+  "primary_source": {
+    "copy": "/home/claude/book-copies/day-trading-for-dummies.txt",
+    "edition": "3rd Edition, John Wiley & Sons, Hoboken, NJ, copyright 2014 (lines 904-906)",
+    "year": "2014",
+    "isbn": "978-1-118-77960-6 (pbk, line 914)",
+    "line_references": "line numbers below refer to the text copy; its files are not in chapter order"
+  },
+  "reading_scope": {
+    "read_in_full": "The editor read the whole copy, lines 1-4929, from start to end of the file: introduction, chapters 1-21, appendix, part pages, copyright and author pages. The file order is not the book order (chapter 18 follows chapter 1, chapter 16 is last).",
+    "not_read": "Nothing was skipped. Lines 507-867 and 3725-4711 are the table of contents and page lists. The copy has no index.",
+    "limits": "Text only. Charts, some tables (2-1, 2-2) and most equations are images and were not seen; the running text about them was read.",
+    "foreign_material": "No planted links, watermarks or foreign text were found. The web addresses are the publisher's or services named by the author. Lines 2137-2161 are the publisher's promotion. None is repeated in the summary."
+  },
+  "paragraphs": [
+    {
+      "n": 1,
+      "topic": "Opening: book, edition, claim, disclaimer",
+      "lines": "904-906, 454-457, 21, 1823"
+    },
+    {
+      "n": 2,
+      "topic": "The author, limits of the book, the advice business",
+      "lines": "880, 457, 2559, 2627, 1376, 1837, 2896"
+    },
+    {
+      "n": 3,
+      "topic": "Slogans, daily close (quote 1)",
+      "lines": "16, 21-22"
+    },
+    {
+      "n": 4,
+      "topic": "Zero-sum markets, hedgers and speculators",
+      "lines": "25-34, 1195, 1200"
+    },
+    {
+      "n": 5,
+      "topic": "Machines, business, part time, hobby, first luck",
+      "lines": "18, 44-55"
+    },
+    {
+      "n": 6,
+      "topic": "Traits, emotions, gambling",
+      "lines": "60, 70, 77-98, 113"
+    },
+    {
+      "n": 7,
+      "topic": "Success rates",
+      "lines": "125-170, 969, 1808"
+    },
+    {
+      "n": 8,
+      "topic": "Business plan (quote 2)",
+      "lines": "1265-1342, 1815"
+    },
+    {
+      "n": 9,
+      "topic": "Daily trading plan",
+      "lines": "1347-1401"
+    },
+    {
+      "n": 10,
+      "topic": "Orders",
+      "lines": "1402-1409"
+    },
+    {
+      "n": 11,
+      "topic": "Bad trades, longer holding",
+      "lines": "1417-1421, 1452-1465"
+    },
+    {
+      "n": 12,
+      "topic": "Maxims",
+      "lines": "1478-1499"
+    },
+    {
+      "n": 13,
+      "topic": "Liquidity, volatility, budget",
+      "lines": "996-1035, 1292"
+    },
+    {
+      "n": 14,
+      "topic": "Assets, bitcoin",
+      "lines": "61-65, 1110-1118, 1136, 1147, 1163, 1181-1187"
+    },
+    {
+      "n": 15,
+      "topic": "Risk and expected value",
+      "lines": "2789-2797, 2818-2821"
+    },
+    {
+      "n": 16,
+      "topic": "Investing, trading, gambling",
+      "lines": "2781-2783, 2843-2860"
+    },
+    {
+      "n": 17,
+      "topic": "Business and personal risk",
+      "lines": "2868-2874"
+    },
+    {
+      "n": 18,
+      "topic": "History of regulation",
+      "lines": "3220-3230"
+    },
+    {
+      "n": 19,
+      "topic": "Pattern day trader rule, forex oversight",
+      "lines": "1045-1048, 1896, 3284-3288, 3319-3327"
+    },
+    {
+      "n": 20,
+      "topic": "Inside information, crisis rules",
+      "lines": "3330-3352"
+    },
+    {
+      "n": 21,
+      "topic": "Expected return, probability of ruin",
+      "lines": "269-312"
+    },
+    {
+      "n": 22,
+      "topic": "Fixed fractional, Gann, fixed ratio, optimal f",
+      "lines": "350-377, 399-410, 3169-3178, 3187-3188"
+    },
+    {
+      "n": 23,
+      "topic": "Kelly",
+      "lines": "378-390, 3179-3186"
+    },
+    {
+      "n": 24,
+      "topic": "Martingale, Monte Carlo",
+      "lines": "391-398, 3189-3195"
+    },
+    {
+      "n": 25,
+      "topic": "Comparison sheet, profits, pyramiding",
+      "lines": "411-441"
+    },
+    {
+      "n": 26,
+      "topic": "Technical and fundamental research",
+      "lines": "2895-2936"
+    },
+    {
+      "n": 27,
+      "topic": "Trendlines, breakout, moving average",
+      "lines": "2958-3022"
+    },
+    {
+      "n": 28,
+      "topic": "Patterns",
+      "lines": "3027-3070"
+    },
+    {
+      "n": 29,
+      "topic": "Dow, Elliott, Gann, candlesticks",
+      "lines": "3081-3105"
+    },
+    {
+      "n": 30,
+      "topic": "Pitfalls of technical analysis",
+      "lines": "3106-3118"
+    },
+    {
+      "n": 31,
+      "topic": "The other side of the trade",
+      "lines": "3382-3399"
+    },
+    {
+      "n": 32,
+      "topic": "Indicators, news",
+      "lines": "3420-3423, 3441-3450, 3479-3482, 3513-3532"
+    },
+    {
+      "n": 33,
+      "topic": "January effect, contrarian trap",
+      "lines": "3543-3552"
+    },
+    {
+      "n": 34,
+      "topic": "Four styles (quote 3), programming",
+      "lines": "3564-3587"
+    },
+    {
+      "n": 35,
+      "topic": "Leverage",
+      "lines": "1867-1896, 1925-1961"
+    },
+    {
+      "n": 36,
+      "topic": "Short selling",
+      "lines": "1897-1924"
+    },
+    {
+      "n": 37,
+      "topic": "Nerve, borrowing",
+      "lines": "1974-1995"
+    },
+    {
+      "n": 38,
+      "topic": "Arbitrage",
+      "lines": "1666-1670, 1715-1720, 1768-1778"
+    },
+    {
+      "n": 39,
+      "topic": "Scalping (quote 4), costs",
+      "lines": "1697-1714, 1578"
+    },
+    {
+      "n": 40,
+      "topic": "Broker and equipment",
+      "lines": "1538-1544, 1569, 1578, 2274-2319"
+    },
+    {
+      "n": 41,
+      "topic": "Due diligence on training and research",
+      "lines": "2559-2601, 2710-2740"
+    },
+    {
+      "n": 42,
+      "topic": "Cautionary tales",
+      "lines": "240, 2024-2035"
+    },
+    {
+      "n": 43,
+      "topic": "Emotions and outlets",
+      "lines": "2036-2086"
+    },
+    {
+      "n": 44,
+      "topic": "Confidence and ego (quote 5)",
+      "lines": "2117-2119, 2131"
+    },
+    {
+      "n": 45,
+      "topic": "Walk-away money",
+      "lines": "2098-2103"
+    },
+    {
+      "n": 46,
+      "topic": "Taxes: frame, short-term gains, 60/40",
+      "lines": "2365-2371, 2383, 2448-2449, 2463"
+    },
+    {
+      "n": 47,
+      "topic": "Wash sale, trader status",
+      "lines": "2388-2396, 2453-2463, 2514-2525"
+    },
+    {
+      "n": 48,
+      "topic": "Backtesting and simulation",
+      "lines": "4728-4763"
+    },
+    {
+      "n": 49,
+      "topic": "Trading diary, hourly wage",
+      "lines": "4784-4813, 4919-4921"
+    },
+    {
+      "n": 50,
+      "topic": "Calculating returns, benchmarks, other traders",
+      "lines": "4839-4885, 4912-4925"
+    },
+    {
+      "n": 51,
+      "topic": "Lessons for investors",
+      "lines": "3613-3645, 3669-3684, 3706-3711"
+    },
+    {
+      "n": 52,
+      "topic": "Reasons for and against (quote 6)",
+      "lines": "196-240, 935-969"
+    },
+    {
+      "n": 53,
+      "topic": "Ten mistakes (quote 7)",
+      "lines": "1805-1847"
+    },
+    {
+      "n": 54,
+      "topic": "Closing: discipline, sure things (quote 8), synthesis, disclaimer",
+      "lines": "3158-3164, 3196-3199, 1823; the synthesis sentence is the editor's"
+    }
+  ],
+  "quotes": [
+    {
+      "he": "זו גם דרך מצוינת להפסיד המון כסף, לגמרי לבד",
+      "source": "line 16: It's also a great way to lose a ton of money all on your own.",
+      "en_words": 15
+    },
+    {
+      "he": "מי שנכשל בתכנון, מתכנן להיכשל",
+      "source": "lines 1268, 1815: Failing to plan is planning to fail (she calls it a cliche)",
+      "en_words": 7
+    },
+    {
+      "he": "אסטרטגיה טובה רק כמו הסוחר שמבצע אותה",
+      "source": "line 3567: A strategy is only as good as the trader who executes it.",
+      "en_words": 12
+    },
+    {
+      "he": "סקאלפינג הוא כמו להרים פרוטות בזמן שמכבשים דוהרים אליך מכל הצדדים",
+      "source": "line 1707: Nowadays, scalping is like picking up pennies as steamrollers come at you from all sides.",
+      "en_words": 15
+    },
+    {
+      "he": "אני חכם מספיק כדי להבין מה השוק אומר לי / אני חכם יותר מהשוק",
+      "source": "line 2119: I'm smart enough to figure out what the market is telling me / I'm smarter than the market",
+      "en_words": 17
+    },
+    {
+      "he": "מסחר יומי אינו מתאים לכולם. למעשה, הוא רעיון רע לרוב האנשים",
+      "source": "line 935: Day trading isn't right for everyone. In fact, it's a bad idea for most people.",
+      "en_words": 15
+    },
+    {
+      "he": "השוק לא יודע מה העמדה שלך, וגם אם היה יודע, לא היה אכפת לו",
+      "source": "line 1844: The market doesn't know your position; even if it did, it wouldn't care.",
+      "en_words": 13
+    },
+    {
+      "he": "רוב הסוחרים היומיים מפסידים כסף. אל תסכן כסף שאינך יכול להרשות לעצמך להפסיד, ותכנן את הסיכונים שאתה לוקח",
+      "source": "line 1823: Most day traders lose money. Don't risk money you can't afford to lose, and plan for the risks that you take.",
+      "en_words": 21
+    }
+  ],
+  "proportions": {
+    "opening": "1-2",
+    "chapter_1": "3-7",
+    "chapter_2": "8-12",
+    "chapter_3": "13-14",
+    "chapter_4": "15-17",
+    "chapter_5": "18-20",
+    "chapter_6": "21-25",
+    "chapter_7": "26-30",
+    "chapter_8": "31-34",
+    "chapter_9": "35-37",
+    "chapter_10": "38-39",
+    "chapters_11_to_13": "40-41",
+    "chapter_14": "42-45",
+    "chapter_15": "46-47",
+    "chapter_16": "48-50",
+    "chapter_17": "51",
+    "chapters_18_to_21": "52-54"
+  },
+  "background_sources": [],
+  "advice_risk_handling": [
+    "The first and last paragraphs say that the summary is not investment advice; the sources section adds tax advice.",
+    "The author's figures on losses are kept: 80 percent washout, the Taiwan study, the 69 traders, the comparison table, and her note that the data is old.",
+    "The pattern day trader rule and the tax rules are presented as American rules, as described in this edition, from 2014. Tax rules are told in the past tense. No outside check of later changes was made, and the sources section says so.",
+    "No website, broker, course, software or research service is named or recommended.",
+    "Rules and patterns are attributed to Logue or to 'some traders'. The text does not say that they work.",
+    "The comparison in which betting the whole account came out first is given with her warning that it is one example.",
+    "Fixed fractional and Gann are described as the amount placed in the trade, not the loss.",
+    "Second person appears only inside marked quotations.",
+    "The living trader of the London oil firm (lines 2031-2032) is not named. Buffett (lines 91, 2848) is not mentioned."
+  ],
+  "conflicts_with_previous_summary": [],
+  "confirmed_from_previous_summary": [],
+  "book_internal_notes": [
+    "The 1929 crash is given as 13 percent in one day (line 1043) and 12 percent (line 3559). Not used.",
+    "Line 3474 says that a beta of 1.00 moves faster than the market; line 3476 says it moves at the same rate. Not used.",
+    "Lines 296 and 311: the ruin example assumes that a losing trade loses everything, unlike the 1 percent loss of the first example. The body says that the formula assumes a total loss.",
+    "Lines 2385-2386 and 2463 describe the taxation of options differently. The body does not cover it.",
+    "Line 3350: the body follows her on the cancelled bargain trades of May 2010.",
+    "Line 361 rounds 0.57 of a contract up to one, which breaks the 10 percent limit of the example. Not used.",
+    "Line 4859 says that the Modified Dietz method ignores the timing of cash flows. Not used."
+  ],
+  "glossary_candidates": [
+    {
+      "en": "Ann C. Logue",
+      "he": "אן לוג",
+      "note": "existing author_he"
+    },
+    {
+      "en": "Ryan Jones",
+      "he": "ריאן ג'ונס",
+      "note": "fixed-ratio money management"
+    },
+    {
+      "en": "Knight Capital",
+      "he": "נייט קפיטל",
+      "note": "the August 2012 software failure"
+    },
+    {
+      "en": "day trader",
+      "he": "סוחר יומי",
+      "note": "plural סוחרים יומיים"
+    },
+    {
+      "en": "pattern day trader",
+      "he": "סוחר יומי קבוע",
+      "note": "American regulatory category, 2014 edition"
+    },
+    {
+      "en": "zero-sum game",
+      "he": "משחק סכום אפס",
+      "note": "explained at first use"
+    },
+    {
+      "en": "scalping (Logue)",
+      "he": "סקאלפינג",
+      "note": "profits from changes in the bid-ask spread; the Brooks entry scalp is עסקה זריזה"
+    },
+    {
+      "en": "walk-away money",
+      "he": "כסף היציאה",
+      "note": "about three months of expenses in cash"
+    },
+    {
+      "en": "probability of ruin",
+      "he": "הסיכוי להימחק",
+      "note": "chapter 6"
+    },
+    {
+      "en": "range trading",
+      "he": "מסחר בטווח",
+      "note": "chapter 8"
+    },
+    {
+      "en": "pairs trading",
+      "he": "מסחר בזוגות",
+      "note": "chapter 8"
+    },
+    {
+      "en": "paper trading",
+      "he": "מסחר על הנייר",
+      "note": "chapter 16"
+    }
+  ],
+  "word_count_estimate": 5150
+}

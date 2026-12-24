@@ -1,0 +1,175 @@
+{
+  "book": "technical-analysis-of-stock-trends-explained",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: סימן טכני יחיד אינו מספיק, וצריך אישור מסימנים נוספים כדי לשפר את עיתוי הכניסה והיציאה, בלי ודאות מלאה. הסיכום מציג אותה נכון, מייחס את הכללים והשיעורים למחבר, ושמונת הציטוטים נמצאו בעותק. התיקון העיקרי הוא במשפט על הדוג'י (פסקה 18). השאר הם סייגים וחריגים שנשמטו. אין ממצאי סיכון: אין ייעוץ, אין ציטוט ארוך, ואין קידום של קורס ההוצאה או של אתר המחבר. ל-blurb המוצע (שאלה q1) אין הערות נאמנות.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 18, "quote": "לכן, אף שהדוג'י מפורסם, הוא מגדיר אותו כמעט חסר תועלת בפני עצמו." },
+      "problem": "שתי סטיות במשפט אחד. הספר אינו אומר שהדוג'י מפורסם, אלא שהוא בדרך כלל סימן חזק. והמילים 'בפני עצמו' מרמזות שאישור פותר את הבעיה, בעוד שבאותו קטע תומסט כותב ששיעור של חמישים אחוז אינו מצדיק עסקה גם כשיש אישור. זה נוגע ישירות לרעיון המרכזי של הספר.",
+      "evidence": { "url": "book-copy", "line": 173, "excerpt": "that is not enough to spark a trade, even if confirmation is located" },
+      "proposal": {
+        "old": "לכן, אף שהדוג'י מפורסם, הוא מגדיר אותו כמעט חסר תועלת בפני עצמו.",
+        "new": "לכן, אף שהוא מציג את הדוג'י כסימן חזק בדרך כלל, הוא כותב ששיעור כזה הופך אותו לכמעט חסר תועלת, ושאין בו די להצדיק עסקה גם כשנמצא לו אישור."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "ויש גם יוצא מן הכלל: דוג'י עם צל ארוך במיוחד, שחרג מהטווח ונהדף, נראה לו משמעותי יותר." },
+      "problem": "הסיכום מציג חריג יחיד. הספר נותן חריג נוסף ומפורש: שלושה נרות דוג'י או יותר ברצף, במיוחד כשהצללים ארוכים.",
+      "evidence": { "url": "book-copy", "line": 393, "excerpt": "The repetitive doji pattern is exceptionally strong when shadows are lengthened." },
+      "proposal": {
+        "old": "ויש גם יוצא מן הכלל: דוג'י עם צל ארוך במיוחד, שחרג מהטווח ונהדף, נראה לו משמעותי יותר.",
+        "new": "ויש גם יוצאים מן הכלל. דוג'י עם צל ארוך במיוחד, שחרג מהטווח ונהדף, נראה לו משמעותי יותר, וכך גם רצף של שלושה נרות דוג'י או יותר."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "את ההבנה הזאת הוא מיישם קודם במסחר תנודות, שמתבסס על תגובות יתר קצרות." },
+      "problem": "הפתיחה מציגה את מסחר התנודות כיישום של רעיון האישור. בספר זה דווקא המקום שבו מותר לפעול לפי המחיר לבדו, גם אם אישור עדיף. החריג לכלל המרכזי נשמט.",
+      "evidence": { "url": "book-copy", "line": 404, "excerpt": "This version of timing may be based solely on price movement, even without confirmation – although finding confirmation is always preferred." },
+      "proposal": {
+        "old": "את ההבנה הזאת הוא מיישם קודם במסחר תנודות, שמתבסס על תגובות יתר קצרות.",
+        "new": "תומסט מתאר גם מסחר תנודות, שמתבסס על תגובות יתר קצרות. כאן, לדבריו, אפשר לפעול לפי המחיר לבדו, אם כי אישור תמיד עדיף."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "לכן ההסכמה ביניהם שווה בעיניו יותר." },
+      "problem": "הסיכום מציג העדפה חד משמעית לאישור מסוג נתונים אחר, וחוזר עליה בפסקה 39. הספר אכן כותב זאת (שורה 382), אבל מונה גם שתי תבניות נרות סמוכות בין הצירופים החזקים ביותר. הסייג נשמט.",
+      "evidence": { "url": "book-copy", "line": 415, "excerpt": "One of the strongest combinations of signal and confirmation occurs when two candlestick signals appear in close proximity" },
+      "proposal": {
+        "old": "לכן ההסכמה ביניהם שווה בעיניו יותר.",
+        "new": "לכן ההסכמה ביניהם שווה בעיניו יותר. ועם זאת, גם שתי תבניות נרות סמוכות שמרמזות על אותו כיוון הן בעיניו מהצירופים החזקים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "וכשמחיר בעלייה חוזר ונוגע בממוצע הנע שמתחתיו." },
+      "problem": "נשמט התנאי של המחבר: הנגיעה בממוצע משמשת להגדלת הפוזיציה רק אם מגמת העלייה מאושרת. בלי התנאי הכלל נשמע מתירני יותר מהמקור.",
+      "evidence": { "url": "book-copy", "line": 428, "excerpt": "if the uptrend is confirmed, this point may be used to increase the size of the open position" },
+      "proposal": {
+        "old": "וכשמחיר בעלייה חוזר ונוגע בממוצע הנע שמתחתיו.",
+        "new": "וכשמחיר בעלייה חוזר ונוגע בממוצע הנע שמתחתיו, בתנאי שיש אישור למגמה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "הוא מודה שבזמן אמת אנליסטים כמעט אף פעם אינם מסכימים ביניהם מתי מגמה נגמרת" },
+      "problem": "הקצנה: הספר אומר שנדירה הסכמה כללית של כולם, ולא שאנליסטים כמעט אינם מסכימים ביניהם.",
+      "evidence": { "url": "book-copy", "line": 196, "excerpt": "There is rarely universal agreement among analysts when one trend is ending and another one beginning." },
+      "proposal": {
+        "old": "הוא מודה שבזמן אמת אנליסטים כמעט אף פעם אינם מסכימים ביניהם מתי",
+        "new": "הוא מודה שבזמן אמת נדיר שכל האנליסטים מסכימים מתי"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "גם במניית קראפט כמה סימנים חזקים הצביעו יחד על ירידה, ובהם תבנית דובית סמוך לפריצה ומחזור חריג." },
+      "problem": "נשמט שבאותו גרף מתנד ההתכנסות וההתבדרות כבר עבר לתחום חיובי, כלומר היה גם סימן סותר. בלי זה המקרה נראה כהסכמה מלאה שנכשלה.",
+      "evidence": { "url": "book-copy", "line": 393, "excerpt": "Although MACD had moved into positive territory by the conclusion of the chart, the bearish signals were quite strong." },
+      "proposal": {
+        "old": "ובהם תבנית דובית סמוך לפריצה ומחזור חריג.",
+        "new": "ובהם תבנית דובית סמוך לפריצה ומחזור חריג, אף שמתנד אחד כבר היה חיובי."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "את המסר הזהיר הוא מנסח במשפט קצר בסוף. בלשונו: כל ניתוח טכני הוא הערכה." },
+      "problem": "הציטוט מדויק, אבל הוא פותח פסקת סיום בטוחה יותר, שבה תומסט טוען שהסימנים ממשיכים להיות אמינים ומכניסים סדר לעיתוי. הסיכום מביא רק את המשפט הזהיר ומציג אותו כמסר הסיום.",
+      "evidence": { "url": "book-copy", "line": 428, "excerpt": "Although short-term price movement is highly chaotic, charting and signals bring order to the process of timing trades." },
+      "proposal": {
+        "old": "בלשונו: כל ניתוח טכני הוא הערכה.",
+        "new": "בלשונו: כל ניתוח טכני הוא הערכה. ובכל זאת הוא חותם באמונה שהגרפים והסימנים עושים סדר בבחירת העיתוי."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "המסקנה שלו היא שההחלטה הזהירה במצב כזה היא לא לעשות דבר." },
+      "problem": "משפט צמוד ללשון הספר בלי סימון של ציטוט. מכסת שמונת הציטוטים כבר מלאה, ולכן עדיף לנסח מחדש ולא לסמן.",
+      "evidence": { "url": "book-copy", "line": 415, "excerpt": "the prudent decision here would be to take no action" },
+      "proposal": {
+        "old": "המסקנה שלו היא שההחלטה הזהירה במצב כזה היא לא לעשות דבר.",
+        "new": "כשאין הסכמה כזאת, הוא מעדיף להישאר מחוץ לעסקה."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "לכן אין לקרוא קניית יתר כהודעה שהמחיר עומד ליפול." },
+      "problem": "כלל פרשנות למסחר שנאמר בקול הסיכום. הייחוס לתומסט מגיע רק במשפט הבא.",
+      "evidence": { "url": "book-copy", "line": 358, "excerpt": "The extremes do not always signal that reversal is going to occur right away." },
+      "proposal": {
+        "old": "לכן אין לקרוא קניית יתר כהודעה שהמחיר עומד ליפול. לפי תומסט היא אומרת",
+        "new": "לכן תומסט אינו קורא קניית יתר כהודעה שהמחיר עומד ליפול. לדבריו היא אומרת"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "רק בחלק האחרון, הארוך שבהם, כל הכלים נפגשים סביב שאלת האישור." },
+      "problem": "המילה 'רק' מוגזמת: כבר החלק השישי משלב סימנים מערביים עם נרות, והשביעי משלב מתנדים עם נרות, שניהם לשם אישור.",
+      "evidence": { "url": "book-copy", "line": 332, "excerpt": "Candlestick reversal signals, when added to Western reversal indicators, are very strong reversal confirmation tools." },
+      "proposal": {
+        "old": "רק בחלק האחרון, הארוך שבהם, כל הכלים נפגשים",
+        "new": "בחלק האחרון, הארוך שבהם, כל הכלים נפגשים"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 23, "quote": "נטפליקס מדגימה שגם שתיקה היא תשובה." },
+      "problem": "דימוי של הסיכום שאינו בספר, ונשמע כלקח של המחבר. הספר אומר רק שהמדד לא נתן סימן קנייה או מכירה.",
+      "evidence": { "url": "book-copy", "line": 293, "excerpt": "the price range, although broad, did not provide any buy or sell signals" },
+      "proposal": {
+        "old": "נטפליקס מדגימה שגם שתיקה היא תשובה.",
+        "new": "בדוגמה של נטפליקס המדד כמעט לא נתן סימן."
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 15, "quote": "תומסט מודה שזה לא קל, ולכן גם כאן הוא מחכה לסימן נוסף." },
+      "problem": "הספר אינו עקבי: בשורה 118 פערים קשים לפירוש, ובשורה 332 פער תשישות דווקא קל לזיהוי. הסיכום בוחר בגרסה הזהירה, וזה סביר, אבל הסתירה אינה רשומה ב-rewrite-map.json. אין צורך לשנות את הטקסט.",
+      "evidence": { "url": "book-copy", "line": 332, "excerpt": "the exhaustion gap is easily recognized as the last part of a trend" },
+      "proposal": "להוסיף שורה ל-book_internal_notes ב-rewrite-map.json. בלי שינוי בסיכום.",
+      "confidence": 0.7
+    }
+  ]
+}

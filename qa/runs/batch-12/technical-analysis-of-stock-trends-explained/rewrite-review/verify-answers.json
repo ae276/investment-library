@@ -1,0 +1,21 @@
+{
+  "book": "technical-analysis-of-stock-trends-explained",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "גוף הסיכום ופרק המקורות זהים למצב שב-HEAD; השתנה רק ה-front matter, וכל שינוי בו תואם לתשובה ב-decisions.json. year 2012 אומת בדף זכויות היוצרים (שורות 10 ו-451 בעותק). ה-blurb נבדק מול העותק: הדרישה לאישור בשורות 393-404. ה-blurb תואם לגוף, בלי ציווי ובלי המלצת השקעה. המועמדים למילון נוספו כטיוטה. ה-lint נקי (0). accuracy ו-structure עולים ל-5 עם תיקון השנה והוספת ה-blurb."
+}

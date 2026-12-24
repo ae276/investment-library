@@ -2400,6 +2400,146 @@
       },
       "weighted": 4.8
     },
+    "essentials-of-foreign-exchange-trading": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "day-trading-for-dummies": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "trend-trading-for-a-living": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "fundamental-analysis-for-dummies": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "trade-like-a-pro": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 4
+      },
+      "weighted": 4.9
+    },
+    "the-sensible-guide-to-forex": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "the-market-guys-five-points-for-trading-success": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.9
+    },
+    "technical-analysis-of-stock-trends-explained": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "trading-with-ichimoku-clouds": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "trading-for-dummies": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
     "swing-trading-for-dummies": {
       "state": "needs-decision",
       "date": "2026-12-24",

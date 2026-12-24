@@ -1,0 +1,52 @@
+{
+  "book": "the-market-guys-five-points-for-trading-success",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-190 טענות (ספירה משוערת) מול השורות הממופות בעותק הספר, ולא נעשה חיפוש ברשת כי אין בגוף טענות מחוץ לספר. 4 טענות אינן תואמות את העותק: אחת major (הבסיס לחישוב של אחוז הלימוד) ושלוש minor. כל השאר אומתו, ובהן השנים, הסכומים, השמות, תוצאות המסחר, דוגמאות האופציות, חישוב גודל הפוזיציה ושבעת הציטוטים. אין טענה שלא ניתנת לאימות. השנה בגוף, 2008, תואמת לעמוד הזכויות (שורה 14); הפער מול year ב-front matter כבר מכוסה בשאלה q1.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 21, "quote": "אחוז אחד מהסכום הזה ללימוד" },
+      "problem": "\"הסכום הזה\" בא מיד אחרי \"חוסך דמי ניהול\", ולכן נשמע כאילו מדובר באחוז אחד מדמי הניהול שנחסכו. בספר מדובר באחוז אחד מהכסף שהאדם מנהל בעצמו: מי שמנהל עשרים אלף דולר מקדיש מאתיים דולר בשנה. ההבדל בסכום הוא עצום.",
+      "evidence": { "url": "book-copy", "line": "4441-4445", "excerpt": "Set aside 1 percent of the amount of money that you’re personally managing and use that as your training and preparation account." },
+      "proposal": { "old": "אחוז אחד מהסכום הזה ללימוד", "new": "אחוז אחד מהכסף שהוא מנהל בעצמו ללימוד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "אחר הצהריים הוא מנומנם, שוכח שחברה עמדה לפרסם דוחות" },
+      "problem": "סדר האירועים שגוי. אלכס שכח את פרסום הדוחות בבוקר, בעסקה השנייה שלו (שורות 5467-5473). את פקודת העצירה הוא ביטל מיד אחרי ארוחת הצהריים, כשהרגיש עודף אנרגיה (שורות 5496-5501). הנמנום בא רק אחר כך (שורה 5507).",
+      "evidence": { "url": "book-copy", "line": "5499-5500", "excerpt": "Experiencing an energy spike from his lunch break, he decided to pull his stop and actively manage this position." },
+      "proposal": {
+        "old": "אחר הצהריים הוא מנומנם, שוכח שחברה עמדה לפרסם דוחות, ומבטל את פקודת העצירה שהגנה עליו.",
+        "new": "בבוקר הוא שוכח שחברה עמדה לפרסם דוחות. אחרי ארוחת צהריים חטופה הוא מבטל את פקודת העצירה שהגנה עליו, ובהמשך היום הוא מנומנם."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "בין הנקודות משובצים פרקים על תוכנית מסחר" },
+      "problem": "הפרקים על תוכנית המסחר ועל הרגשות הם פרקים 1 ו-2. הם באים לפני הנקודה הראשונה, שנפתחת בפרק 3, ולא בין הנקודות. גם הסיכום עצמו מציג אותם אחר כך בסדר הנכון.",
+      "evidence": { "url": "book-copy", "line": "441-445", "excerpt": "We begin by discussing the business of trading and the importance of a trading plan." },
+      "proposal": { "old": "בין הנקודות משובצים פרקים על תוכנית מסחר", "new": "לפני הנקודות וביניהן משובצים פרקים על תוכנית מסחר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "שמשלמות על אותן אלף מניות" },
+      "problem": "אופציות רכש אינן \"משלמות על\" מניות. לפי הספר הן נותנות זכות לקנות אותן, וכל חוזה מייצג מאה מניות.",
+      "evidence": { "url": "book-copy", "line": "7741-7743, 7817-7818", "excerpt": "A call option gives the owner the right, not the obligation, to buy stock at a specific price" },
+      "proposal": { "old": "שמשלמות על אותן אלף מניות", "new": "שנותנות זכות לקנות אותן אלף מניות" },
+      "confidence": 0.65
+    }
+  ]
+}

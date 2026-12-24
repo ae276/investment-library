@@ -1,0 +1,134 @@
+{
+  "book": "day-trading-for-dummies",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, טבעית ובמשלב אחיד, והשמות תואמים את qa/glossary.yml. הממצאים נקודתיים: שגיאת מילת יחס אחת וכמה ניסוחים שעלולים להישמע דו-משמעיים בהאזנה.",
+  "findings": [
+    {
+      "id": "language-01", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 8, "quote": "מה סוחרים, באילו שעות" },
+      "problem": "חסרה מילת היחס: לסוחרים ב-. 'מה סוחרים' נשמע כמו 'אילו סוחרים'.",
+      "proposal": { "old": "מה סוחרים, באילו שעות", "new": "במה סוחרים, באילו שעות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 5, "quote": "תחביב הוא מסוכן באותה מידה." },
+      "problem": "הכוונה למסחר כתחביב. המשפט כפי שהוא נשמע כאמירה על תחביבים בכלל.",
+      "evidence": { "url": "book-copy", "excerpt": "line 50: Trading as a hobby: A bad idea" },
+      "proposal": { "old": "תחביב הוא מסוכן באותה מידה.", "new": "גם מסחר כתחביב מסוכן באותה מידה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 6, "quote": "להזין את ההתמכרות בדרך שהחברה מקבלת" },
+      "problem": "'בדרך שהחברה מקבלת' קשה להבנה בשמיעה, ו'החברה' עלולה להתפרש כפירמה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 113: as a socially acceptable way to feed their addiction" },
+      "proposal": { "old": "להזין את ההתמכרות בדרך שהחברה מקבלת", "new": "להזין את ההתמכרות בדרך שנחשבת מקובלת מבחינה חברתית" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 9, "quote": "אם היא באה מהמסך או מהבהלה" },
+      "problem": "'באה מהמסך' מקוצר ולא ברור. הכוונה למידע שהסוחר ראה על המסך.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1349: the information that you saw when you were looking at your screen" },
+      "proposal": { "old": "אם היא באה מהמסך או מהבהלה", "new": "אם היא נובעת ממה שנראה על המסך או מבהלה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 9, "quote": "לפני השוק, לוג מציעה לבדוק קודם את הסוחר" },
+      "problem": "'לפני השוק' מקוצר, ו'קודם' כפול אחריו.",
+      "proposal": { "old": "לפני השוק, לוג מציעה לבדוק קודם את הסוחר", "new": "לפני פתיחת המסחר, לוג מציעה לבדוק תחילה את הסוחר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 14, "quote": "שחלק מהחברות אינן כשרות" },
+      "problem": "'כשרות' במובן לגיטימיות הוא לשון דיבור, ועלול להישמע כעניין של כשרות.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1118: Not all OTC Link companies are legitimate." },
+      "proposal": { "old": "שחלק מהחברות אינן כשרות", "new": "שחלק מהחברות אינן לגיטימיות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 15, "quote": "הריבית על מלווה ממשלתי קצר" },
+      "problem": "'מלווה' הוא מונח לא שגור, ובלי ניקוד עלול להיקרא 'מְלַוֶּה'.",
+      "proposal": { "old": "הריבית על מלווה ממשלתי קצר", "new": "הריבית על איגרות חוב ממשלתיות לטווח קצר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 19, "quote": "החריג הוא מי שאצלו אלה שישה אחוזים או פחות מכלל העסקאות באותם ימים" },
+      "problem": "'מי שאצלו אלה' מגושם וקשה לפענוח בשמיעה.",
+      "proposal": { "old": "החריג הוא מי שאצלו אלה שישה אחוזים או פחות מכלל העסקאות באותם ימים", "new": "החריג הוא מי שהעסקאות היומיות שלו הן שישה אחוזים או פחות מכלל עסקאותיו באותם ימים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 19, "quote": "תואר כמעט בלי פיקוח" },
+      "problem": "חסר שם עצם אחרי 'תואר', והמשפט נשמע קטוע.",
+      "proposal": { "old": "תואר כמעט בלי פיקוח", "new": "תואר כשוק כמעט בלי פיקוח" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 21, "quote": "של אחד ושבע עשיריות האחוז" },
+      "problem": "צורה לא טבעית של מספר עשרוני באחוזים.",
+      "proposal": { "old": "של אחד ושבע עשיריות האחוז", "new": "של אחוז ושבע עשיריות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 22, "quote": "מקצה לעסקה אחוז מהחשבון, לעיתים קרובות בין שניים לעשרה" },
+      "problem": "'אחוז מהחשבון' נשמע כאחוז אחד, ואז 'בין שניים לעשרה' נראה כסתירה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3174: a range of fractions that determine how much of your trade capital to risk" },
+      "proposal": { "old": "מקצה לעסקה אחוז מהחשבון, לעיתים קרובות בין שניים לעשרה", "new": "מקצה לעסקה שיעור מסוים מהחשבון, לעיתים קרובות בין שניים לעשרה אחוזים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-12", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 34, "quote": "תוכנית כזאת טובה רק כמו ההוראות שקיבלה" },
+      "problem": "מדובר בתוכנת מחשב. 'תוכנית' משמשת בסיכום לתוכנית המסחר, ולכן ההפניה מבלבלת.",
+      "proposal": { "old": "תוכנית כזאת טובה רק כמו ההוראות שקיבלה", "new": "תוכנה כזאת טובה רק כמו ההוראות שקיבלה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 45, "quote": "היא קוראת לו כסף הפרישה" },
+      "problem": "'כסף הפרישה' נשמע ככספי פנסיה. הכוונה (walk-away money) לסכום שמאפשר לעזוב את המסחר. המונח מופיע גם ב-glossary_candidates של rewrite-map (שאלה q2), ואם משנים אותו יש לעדכן שם.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2099: enough money to let the trader walk away from trading and do something else" },
+      "proposal": { "old": "היא קוראת לו כסף הפרישה", "new": "היא קוראת לו כסף היציאה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 46, "quote": "נחשבו שישים אחוז מהרווח כאילו הם לטווח ארוך" },
+      "problem": "'נחשבו כאילו' מסורבל, ולא נאמר מה 'לטווח ארוך'.",
+      "proposal": { "old": "נחשבו שישים אחוז מהרווח כאילו הם לטווח ארוך", "new": "טופלו שישים אחוז מהרווח כרווח לטווח ארוך" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 51, "quote": "הנטייה של נייר מתחזק להמשיך," },
+      "problem": "'להמשיך' בלי השלמה. המשפט נשמע קטוע.",
+      "proposal": { "old": "הנטייה של נייר מתחזק להמשיך,", "new": "הנטייה של נייר מתחזק להמשיך ולהתחזק," },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-16", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 51, "quote": "ומשקיע שמתפתה לעסקה קצרה ישתמש רק בכסף שמותר לו לאבד" },
+      "problem": "העתיד 'ישתמש' נשמע כתיאור של מה שיקרה ולא כהמלצה של המחברת.",
+      "proposal": { "old": "ומשקיע שמתפתה לעסקה קצרה ישתמש רק", "new": "ומשקיע שמתפתה לעסקה קצרה צריך, לדבריה, להשתמש רק" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 29, "quote": "מול האסכולות המפורסמות היא בוררת" },
+      "problem": "'היא בוררת' עלול להישמע כ'משמשת בוררת'.",
+      "proposal": { "old": "מול האסכולות המפורסמות היא בוררת", "new": "מהאסכולות המפורסמות היא לוקחת בזהירות" },
+      "confidence": 0.6
+    }
+  ],
+  "glossary_candidates": []
+}

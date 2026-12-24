@@ -1,0 +1,109 @@
+{
+  "book": "technical-analysis-of-stock-trends-explained",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית בהירה וטבעית להקראה, במשלב אחיד. שמות התבניות והמתנדים תואמים את הסיכומים המאושרים ואת המילון. נמצאו רק תיקונים קטנים: כמה משפטים דו־משמעיים או מגושמים וחוסר אחידות אחד במונח (מפגר/מאחר).",
+  "glossary_candidates": [
+    { "en": "Michael C. Thomsett", "he": "מייקל תומסט", "variants": [] },
+    { "en": "money flow index", "he": "מדד זרימת הכסף", "variants": [] },
+    { "en": "accumulation/distribution line", "he": "קו האיסוף והפיזור", "variants": [] },
+    { "en": "hidden gap", "he": "פער נסתר", "variants": [] },
+    { "en": "falling wedge", "he": "טריז יורד", "variants": [] },
+    { "en": "Sherwin-Williams", "he": "שרווין ויליאמס", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "ראשונים פועלים מי שיודעים יותר מאחרים" },
+      "problem": "משפט מגושם. בלי ניקוד \"מאחרים\" עלולה להיקרא גם כ\"מאחרים\" מלשון איחור, ו\"הספקולנטים ומגזימים\" נשמע קטוע.",
+      "proposal": { "old": "ראשונים פועלים מי שיודעים יותר מאחרים, אחריהם מצטרף הציבור הרחב, ולבסוף מגיעים הספקולנטים ומגזימים.", "new": "בשלב הראשון פועלים מי שיודעים יותר מהשאר, אחריהם מצטרף הציבור הרחב, ולבסוף מגיעים הספקולנטים, שקונים או מוכרים בהגזמה." },
+      "evidence": { "url": "book-copy", "excerpt": "line 62: \"speculators enter the market and over-buy or over-sell\"" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "את הירידה שבאמצע היה מי שיכול לכנות משנית." },
+      "problem": "מבנה מגושם שקשה להבין בקריאה ראשונה.",
+      "proposal": { "old": "את הירידה שבאמצע היה מי שיכול לכנות משנית.", "new": "אפשר היה לטעון שהירידה שבאמצע היא משנית." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "ולהחליט ברגע הלא נכון דווקא כשהוא מאיץ" },
+      "problem": "לא ברור אם \"הוא\" מוסב על המהלך או על הסוחר, ו\"להחליט\" בלי מושא נשמע קטוע.",
+      "proposal": { "old": "ולהחליט ברגע הלא נכון דווקא כשהוא מאיץ", "new": "ולקבל החלטות ברגע הלא נכון, דווקא כשהמהלך מאיץ" },
+      "evidence": { "url": "book-copy", "excerpt": "line 184: \"as it accelerates, to make decisions at precisely the wrong time\"" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "קו מגמה הוא הכלי הפשוט ביותר לעקוב אחרי מהלך." },
+      "problem": "צירוף \"הכלי ל...\" עם מקור אינו טבעי בעברית כתובה.",
+      "proposal": { "old": "הכלי הפשוט ביותר לעקוב אחרי מהלך.", "new": "הכלי הפשוט ביותר למעקב אחרי מהלך." },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "קו הנפח המאוזן מחבר את המחזור של ימי העלייה ומפחית את זה של ימי הירידה." },
+      "problem": "\"מחבר\" נשמע כמו \"מקשר בין\", ו\"מפחית את זה\" אינו ניסוח טבעי לפעולת חיסור.",
+      "proposal": { "old": "קו הנפח המאוזן מחבר את המחזור של ימי העלייה ומפחית את זה של ימי הירידה.", "new": "קו הנפח המאוזן מוסיף את המחזור של ימי העלייה ומחסיר את המחזור של ימי הירידה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "סימן מאחר עלול להגיע כשהמפנה כבר מאחורינו." },
+      "problem": "חוסר אחידות במונח: בתחילת הפסקה ובפסקת הממוצעים הנעים נאמר \"מפגר\", וכאן \"מאחר\".",
+      "proposal": { "old": "סימן מאחר עלול להגיע", "new": "סימן מפגר עלול להגיע" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "הוא מעריך שהסיכוי יכול להגיע לכל היותר לכשמונים אחוז." },
+      "problem": "\"הסיכוי\" בלי השלמה: לא נאמר הסיכוי למה.",
+      "proposal": { "old": "הוא מעריך שהסיכוי יכול להגיע", "new": "הוא מעריך שהסיכוי להצלחה יכול להגיע" },
+      "evidence": { "url": "book-copy", "excerpt": "line 404: \"the certainty of success can be as high as 80%\"" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "במניות סוערות מאוד קשה יותר לעשות זאת." },
+      "problem": "דו־משמעות בהקראה: \"מאוד\" יכולה להתחבר ל\"סוערות\" או ל\"קשה יותר\".",
+      "proposal": { "old": "במניות סוערות מאוד קשה יותר לעשות זאת.", "new": "כשהמניה סוערת מאוד, קשה יותר לעשות זאת." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 14, "quote": "תומסט מחשיב את הטריזים למועדפים בזכות האמינות שלהם." },
+      "problem": "\"מחשיב ... למועדפים\" מגושם.",
+      "proposal": { "old": "תומסט מחשיב את הטריזים למועדפים בזכות האמינות שלהם.", "new": "הטריזים מועדפים על תומסט בזכות אמינותם." },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 36, "quote": "יציאה אינה חייבת להיות של הכול או לא כלום." },
+      "problem": "\"להיות של הכול או לא כלום\" נשמע כתרגום.",
+      "proposal": { "old": "יציאה אינה חייבת להיות של הכול או לא כלום.", "new": "ביציאה לא חייבים לבחור בין הכול ללא כלום." },
+      "confidence": 0.55
+    }
+  ]
+}

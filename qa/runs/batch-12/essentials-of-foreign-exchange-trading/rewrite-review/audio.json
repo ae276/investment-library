@@ -1,0 +1,152 @@
+{
+ "book": "essentials-of-foreign-exchange-trading",
+ "reviewer": "audio",
+ "run": "batch-12",
+ "round": "rewrite-review",
+ "scores": {
+  "audio": 5
+ },
+ "gates": {
+  "audio": "pass"
+ },
+ "summary": "0 ממצאי lint, 7 ממצאים נוספים, כולם minor. הבולט: \"מדינות הברית\" בפסקה 4 נשמע כמו ארצות הברית. אין ממצא major או critical.",
+ "notes": {
+  "checked": "אין משפט מעל 30 מילים ואין פסקה מעל 150 מילים (52 פסקאות, 4685 מילים). הציטוטים מוכרזים במילים (בלשונו). לשון הפנייה אחידה.",
+  "pronunciation": "ההגייה של טרוויזני לא אומתה (כבר בשאלה q2 ב-decisions.json). מומלץ להאזין לדגימה של: טרוויזני, פרכטר, ניסון, פִּיפּ מול \"חרב פיפיות\", ופסקה 14 שצפופה במספרים."
+ },
+ "findings": [
+  {
+   "id": "audio-01",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 4,
+    "quote": "את המטבעות של מדינות הברית לדולר"
+   },
+   "problem": "בהאזנה \"מדינות הברית\" נשמע כמו ארצות הברית, שנזכרת באותה פסקה. הכוונה לבנות הברית (Allied nations).",
+   "proposal": {
+    "old": "של מדינות הברית",
+    "new": "של בנות הברית"
+   },
+   "confidence": 0.8,
+   "evidence": [
+    {
+     "url": "book-copy",
+     "line": 555,
+     "quote": "representatives of all the Allied nations in Bretton Woods"
+    }
+   ]
+  },
+  {
+   "id": "audio-02",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 28,
+    "quote": "כלי ותיק אחר הוא גרף הנקודה והספרה"
+   },
+   "problem": "\"והספרה\" בלי ניקוד עלול להיקרא וְהַסְּפֵרָה או וְהַסַּפָּרָה במקום וְהַסִּפְרָה, וזה שם הכלי.",
+   "proposal": {
+    "old": "גרף הנקודה והספרה, שמתעלם",
+    "new": "גרף הנקודה והסִּפְרָה, שמתעלם"
+   },
+   "confidence": 0.55
+  },
+  {
+   "id": "audio-03",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 29,
+    "quote": "כשרוצים יותר ממטבע מסוים, או כשיש ממנו פחות"
+   },
+   "problem": "\"יותר ממטבע\" נשמע כמו \"יותר ממטבע אחד\". המאזין צריך לחזור אחורה כדי להבין שמדובר בביקוש למטבע מסוים.",
+   "proposal": {
+    "old": "כשרוצים יותר ממטבע מסוים, או כשיש ממנו פחות, השווי שלו אמור לגדול.",
+    "new": "כשהביקוש למטבע מסוים עולה, או כשההיצע שלו קטן, השווי שלו אמור לגדול."
+   },
+   "confidence": 0.7,
+   "evidence": [
+    {
+     "url": "book-copy",
+     "line": 4061,
+     "quote": "If there is high demand for and/or low supply of a currency, its value should go up."
+    }
+   ]
+  },
+  {
+   "id": "audio-04",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 32,
+    "quote": "שלפי הספר פורסם לפניו, חשוב כי הוא מרמז עליו"
+   },
+   "problem": "שתי כינויות (\"לפניו\", \"עליו\") אחרי שני מדדים. באוזן לא ברור מיד שהכוונה למדד המחירים לצרכן.",
+   "proposal": {
+    "old": "שלפי הספר פורסם לפניו, חשוב כי הוא מרמז עליו.",
+    "new": "שלפי הספר פורסם לפני המדד לצרכן, חשוב כי הוא מרמז על מה שהמדד ההוא יראה."
+   },
+   "confidence": 0.6,
+   "evidence": [
+    {
+     "url": "book-copy",
+     "line": 3704,
+     "quote": "PPI, which is released before the CPI every month, is essentially as a predictor"
+    }
+   ]
+  },
+  {
+   "id": "audio-05",
+   "dimension": "audio",
+   "rule": 10,
+   "severity": "minor",
+   "location": {
+    "paragraph": 21,
+    "quote": "כשמוסיפים קו מקביל מהצד השני מתקבלת תעלה"
+   },
+   "problem": "\"מתקבלת תעלה\" עלול להיקרא תַּעֲלֶה (תעלה למעלה) בהופעה הראשונה של המונח. ניקוד במקום הראשון מספיק.",
+   "proposal": {
+    "old": "מתקבלת תעלה,",
+    "new": "מתקבלת תְּעָלָה,"
+   },
+   "confidence": 0.4
+  },
+  {
+   "id": "audio-06",
+   "dimension": "audio",
+   "rule": 10,
+   "severity": "minor",
+   "location": {
+    "paragraph": 40,
+    "quote": "אד פונסי, מחבר הספר"
+   },
+   "problem": "השם הפרטי Ed בלי ניקוד עלול להיקרא אֵד (אדים) בפתיחת הפסקה.",
+   "proposal": {
+    "old": "אד פונסי, מחבר",
+    "new": "אֶד פונסי, מחבר"
+   },
+   "confidence": 0.55
+  },
+  {
+   "id": "audio-07",
+   "dimension": "audio",
+   "rule": 10,
+   "severity": "minor",
+   "location": {
+    "paragraph": 8,
+    "quote": "קונה, ובשפת הסוחרים נמצא בלונג"
+   },
+   "problem": "\"בלונג\" הוא מונח לועזי שמנוע עלול לקרוא בַּלּוֹנְג. זו ההופעה הראשונה והמגדירה של המונח.",
+   "proposal": {
+    "old": "נמצא בלונג.",
+    "new": "נמצא בְּלוֹנְג."
+   },
+   "confidence": 0.45
+  }
+ ]
+}

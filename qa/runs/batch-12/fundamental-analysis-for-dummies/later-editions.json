@@ -1,0 +1,47 @@
+{
+  "slug": "fundamental-analysis-for-dummies",
+  "copy_edition": "מהדורה ראשונה, Wiley Publishing, 2010 (יצאה לאור באוקטובר 2009)",
+  "later_editions": [
+    {
+      "edition": "מהדורה שנייה",
+      "year": 2016,
+      "publisher": "John Wiley & Sons",
+      "isbn": "9781119263593",
+      "source_url": "https://www.oreilly.com/library/view/fundamental-analysis-for/9781119263593/"
+    },
+    {
+      "edition": "מהדורה שלישית",
+      "year": 2023,
+      "publisher": "John Wiley & Sons",
+      "isbn": "9781394159697",
+      "source_url": "https://www.oreilly.com/library/view/fundamental-analysis-for/9781394159697/"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "במהדורה הראשונה 22 פרקים. בשנייה ובשלישית 21: ירד הפרק עם עשר דוגמאות לניתוח פונדמנטלי שחשף סודות פיננסיים.",
+      "source_url": "https://www.schweitzer-online.de/en/buch/Krantz/Fundamental-Analysis-For-Dummies/9780470506455/A2050665/",
+      "evidence": "פרק 20 בראשונה: Ten Examples of Fundamental Analysis Unearthing Financial Secrets. הוא חסר בתוכן של השנייה: https://www.oreilly.com/library/view/fundamental-analysis-for/9781119263593/"
+    },
+    {
+      "fact_he": "פרקים 1 עד 19 נשארו באותו סדר ובאותם נושאים בשלוש המהדורות.",
+      "source_url": "https://www.oreilly.com/library/view/fundamental-analysis-for/9781394159697/",
+      "evidence": "השוואת תוכן העניינים של המהדורה השלישית לזה של הראשונה והשנייה."
+    },
+    {
+      "fact_he": "תיאור המהדורה השלישית אומר שהיא מעודכנת למציאות ההשקעות של היום, בלי לפרט מה השתנה.",
+      "source_url": "https://www.schweitzer-online.de/en/buch/Krantz/Fundamental-Analysis-For-Dummies-3rd-Edition/9781394159697/B607953/",
+      "evidence": "\"This latest edition is fully updated with coverage of today's investment landscape.\""
+    },
+    {
+      "fact_he": "בעותק קרנץ הוא כתב USA Today. במאי 2019 הוא מונה לעורך המימון האישי והניהול ב-Investor's Business Daily.",
+      "source_url": "https://talkingbiznews.com/they-talk-biz-news/investors-business-daily-hires-krantz/",
+      "evidence": "\"has hired Matt Krantz to become its personal finance and management editor\""
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "יש שתי מהדורות מאוחרות, אבל אין מידע אמין על שינוי מהותי: המבנה כמעט זהה, והתיאור כללי. לכן אין תוספת. לעורך: לכתוב \"בעת כתיבת הספר כתב של USA Today\" ולא בהווה. הדוגמאות והמספרים בעותק הם מ-2009 לערך, ויש לתארך אותם. דרישות סליקה וסוחר יומי לא נמצאו בעותק, ולכן שינויי הכללים אינם נוגעים לסיכום. ב-content/books רשומה השנה 2009 (מועד היציאה), ובדף זכויות היוצרים כתוב 2010. לא נמצא דיווח על פטירה, ולא נמצא מקור מתוארך מ-2026 לתפקיד הנוכחי."
+}

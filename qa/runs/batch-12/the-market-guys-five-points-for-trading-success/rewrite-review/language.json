@@ -1,0 +1,225 @@
+{
+  "book": "the-market-guys-five-points-for-trading-success",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, במשלב אחיד, והתעתיק עקבי ותואם את המילון. ממצא major אחד (אופציות ש\"משלמות\" על מניות), וכמה תקלות נקודתיות של התאמה, משפטים דו-משמעיים בהקראה ותרגום צמוד מדי. כולם ניתנים לתיקון במשפט בודד.",
+  "glossary_candidates": [
+    { "en": "A. J. Monte", "he": "מונטה", "variants": [] },
+    { "en": "Rick Swope", "he": "סוופ", "variants": ["סווופ"] },
+    { "en": "The Market Guys", "he": "אנשי השוק", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 33, "quote": "עשר אופציות רכש, שמשלמות על אותן אלף מניות" },
+      "problem": "אופציות אינן \"משלמות על\" מניות. המאזין יבין שהאופציות מממנות את המניות או משלמות עליהן. הכוונה: עשרה חוזים שחלים על אותה כמות מניות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 8582-8583: Trader B can accomplish the same thing with less risk by buying 10 of the call options." },
+      "proposal": { "old": "שמשלמות על אותן אלף מניות", "new": "שחלות על אותן אלף מניות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "ומי שמחזיק חצי שנה ויותר עשוי להתאים לשניים" },
+      "problem": "היחס התחבירי הפוך: לפי המשפט, המחזיק \"מתאים לשניים\". הכוונה ששני אחוזים עשויים להתאים לו.",
+      "proposal": { "old": "ומי שמחזיק חצי שנה ויותר עשוי להתאים לשניים", "new": "ולמי שמחזיק חצי שנה ויותר עשויים להתאים שני אחוזים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "לכלל הזמן יש חריג" },
+      "problem": "בקריאה ראשונה \"לכלל הזמן\" נשמע כמו \"לכל הזמן\" ולא כ\"לכלל שעוסק בזמן\".",
+      "proposal": { "old": "לכלל הזמן יש חריג", "new": "לכלל של אופק הזמן יש חריג" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "לחכות ללילה אחד" },
+      "problem": "מילת יחס שגויה: \"לחכות ללילה\" פירושו להמתין שיגיע הלילה. הכוונה להמתין במשך לילה.",
+      "proposal": { "old": "לחכות ללילה אחד", "new": "לחכות עוד לילה אחד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "שניהם בין אחת לחמש, ואחת היא הציון הטוב ביותר" },
+      "problem": "\"ואחת היא\" נשמע כביטוי \"אחת היא\" (היינו הך), והמאזין עלול להבין שאין הבדל.",
+      "proposal": { "old": "ואחת היא הציון הטוב ביותר", "new": "והציון הטוב ביותר הוא אחת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "ומשווים אותם למהמר מול מכונה" },
+      "problem": "\"מכונה\" לבדה אינה מובנת. הכוונה למכונת מזל בקזינו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2135-2136: Pavlov's dogs and the Las Vegas gambler sitting at the slot machine" },
+      "proposal": { "old": "ומשווים אותם למהמר מול מכונה", "new": "ומשווים אותם למהמר מול מכונת מזל" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "ואילו הגרף ייתן תמיד לראות בו מה שרוצים" },
+      "problem": "\"הגרף ייתן לראות בו\" הוא תרגום צמוד ומגושם.",
+      "proposal": { "old": "ואילו הגרף ייתן תמיד לראות בו מה שרוצים", "new": "ואילו בגרף אפשר תמיד לראות מה שרוצים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "הוכשר בצדק לא לקבל שום כישלון" },
+      "problem": "\"לא לקבל כישלון\" נשמע כ\"לא לקבל ציון נכשל\". הכוונה שלא להשלים עם כישלון.",
+      "proposal": { "old": "הוכשר בצדק לא לקבל שום כישלון", "new": "הוכשר, ובצדק, לא להשלים עם שום כישלון" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "מכה כזאת מולידה טעות נוספת" },
+      "problem": "ל\"מכה כזאת\" אין למה להתייחס: המשפט הקודם עוסק בתמיכה שהיא אפס, ולא נזכרה מכה.",
+      "proposal": { "old": "מכה כזאת מולידה טעות נוספת", "new": "הפסד כבד כזה מוליד טעות נוספת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "אדם עם אלפיים דולר ביקש להתפרנס מהם, בחמשת אלפים דולר בחודש" },
+      "problem": "\"להתפרנס מהם, בחמשת אלפים דולר בחודש\" אינו תקין, וקשה להבין בקריאה ראשונה שזה הרווח המבוקש.",
+      "proposal": { "old": "אדם עם אלפיים דולר ביקש להתפרנס מהם, בחמשת אלפים דולר בחודש", "new": "אדם עם אלפיים דולר ביקש להתפרנס מהם ולהרוויח חמשת אלפים דולר בחודש" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "מי שמזניח את הסוחר, פוגע גם במסחר" },
+      "problem": "\"מי שמזניח את הסוחר\" נשמע כאילו מדובר באדם אחר, ויש פסיק מיותר בין הנושא לנשוא.",
+      "proposal": { "old": "מי שמזניח את הסוחר, פוגע גם במסחר", "new": "מי שמזניח את הסוחר שבו פוגע גם במסחר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "כי מניה נסחרת מאוד קלה יותר לקנייה ולמכירה" },
+      "problem": "\"נסחרת מאוד\" אינו עברית תקינה.",
+      "proposal": { "old": "כי מניה נסחרת מאוד קלה יותר לקנייה ולמכירה", "new": "כי מניה שנסחרת בהיקף גדול קלה יותר לקנייה ולמכירה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "הוא תכנת מחשב שיזהה את הענן" },
+      "problem": "בלי ניקוד \"תכנת מחשב\" נקרא בקלות כ\"תוכנת מחשב\", והמשפט נשבר.",
+      "proposal": { "old": "הוא תכנת מחשב שיזהה את הענן", "new": "הוא כתב תוכנת מחשב שתזהה את הענן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "כל תבנית טועה לגמרי" },
+      "problem": "אי-התאמה בזמנים: \"במוקדם או במאוחר\" מחייב עתיד.",
+      "proposal": { "old": "כל תבנית טועה לגמרי", "new": "כל תבנית תטעה לגמרי" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "הוא מכר בחסר את מניית דל" },
+      "problem": "בלי ניקוד \"דל\" נקרא כמילה העברית dal. במילון (טיוטה) השם כתוב בניקוד: דֵל.",
+      "proposal": { "old": "הוא מכר בחסר את מניית דל,", "new": "הוא מכר בחסר את מניית דֵל," },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "יפסיד לכל היותר ארבעה דולר ועוד מחיר הביטוח כל עוד הביטוח בתוקף" },
+      "problem": "התנאי בא אחרי \"מחיר הביטוח\" ונדבק אליו, כך שקשה לפענח את המשפט בהאזנה.",
+      "proposal": { "old": "יפסיד לכל היותר ארבעה דולר ועוד מחיר הביטוח כל עוד הביטוח בתוקף", "new": "כל עוד הביטוח בתוקף יפסיד לכל היותר ארבעה דולר ועוד מחיר הביטוח" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "אבל המחיר הוא זמן" },
+      "problem": "\"המחיר הוא זמן\" סתום, ומתבלבל עם מחיר המניה ומחיר המימוש שבאותה פסקה. הכוונה שהמגבלה של האופציה היא הזמן.",
+      "proposal": { "old": "אבל המחיר הוא זמן.", "new": "אבל יש לזה מחיר, והוא הזמן." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "ומספר המניות נחתך בחצי" },
+      "problem": "אי-התאמה בזמנים בתוך משפט תנאי בטל: \"היה מוכפל\" ואחריו \"נחתך\".",
+      "proposal": { "old": "ומספר המניות נחתך בחצי", "new": "ומספר המניות היה נחתך בחצי" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "מה מותר לעשות לפניה?" },
+      "problem": "\"לפניה\" בלי ניקוד נקרא גם כ\"לפנייה\", ולא ברור למה הכינוי מתייחס.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 9779: tasks that may not be done until the stop order is placed" },
+      "proposal": { "old": "מה מותר לעשות לפניה?", "new": "ומה מותר לעשות לפני ששולחים אותה?" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "שבוצעה בעשרים אחרי חדשות רעות בלילה" },
+      "problem": "\"בוצעה בעשרים\" בלי יחידה נשמע כמו תאריך או שעה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 6367: find that you sold it at $20" },
+      "proposal": { "old": "שבוצעה בעשרים אחרי חדשות רעות בלילה", "new": "שבוצעה במחיר של עשרים דולר אחרי חדשות רעות בלילה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "בארי קונה רק מניות בשפל, עד לשפל הבא" },
+      "problem": "\"קונה רק מניות בשפל, עד לשפל הבא\" נשמע כאילו הוא קונה עד שמגיע השפל הבא. הבדיחה היא שהשפל שקנה בו מוחלף בשפל חדש.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 9854-9855: Always Buys the Low (Until It Makes a New Low)" },
+      "proposal": { "old": "בארי קונה רק מניות בשפל, עד לשפל הבא", "new": "בארי קונה רק מניות בשפל, שנשאר שפל רק עד שמגיע שפל חדש" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 8, "quote": "או מנסה להכות מכה אחת גדולה" },
+      "problem": "\"להכות מכה\" הוא תרגום צמוד ונשמע כמו פגיעה במישהו.",
+      "proposal": { "old": "או מנסה להכות מכה אחת גדולה", "new": "או מנסה לזכות בבת אחת ברווח גדול" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 26, "quote": "הפרק השמיני מתחיל בריבה" },
+      "problem": "למאזין \"מתחיל בריבה\" סתום עד סוף המשפט הבא.",
+      "proposal": { "old": "הפרק השמיני מתחיל בריבה.", "new": "הפרק השמיני מתחיל בסיפור על ריבה." },
+      "confidence": 0.7
+    }
+  ]
+}
