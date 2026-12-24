@@ -1,12 +1,13 @@
 ---
 id: 550
 title: "17 Proven Currency Trading Strategies"
-title_he: "17 אסטרטגיות מוכחות למסחר במטבעות"
+title_he: "שבע עשרה אסטרטגיות מוכחות למסחר במטבעות"
 author: Mario Singh
 author_he: מריו סינג
 year: 2013
 category: trading-hedge-funds
 status: planned
+blurb: "מריו סינג מסביר איך פועל שוק המטבעות, ומציע מבחן שמחלק סוחרים לחמישה טיפוסים. לכל טיפוס הוא מתאר שיטות מסחר עם כללי כניסה, עצירה ויציאה, שבע עשרה בסך הכול. הספר מדגים את השיטות בעסקאות נבחרות, ואינו כולל בדיקה סטטיסטית שלהן."
 note: "מסחר במט\"ח: אסטרטגיות לפי סוג הסוחר"
 qa_status: needs-decision
 qa_date: 2026-12-24

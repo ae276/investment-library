@@ -1,0 +1,21 @@
+{
+  "book": "forex-trading-secrets",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "שינויי ה-front matter זהים לנוסח שאסף אישר, והגוף זהה ל-HEAD. ה-blurb (q1) וה-note (q2) נבדקו מול העותק: 'אין גביע קדוש' בשורות 10142-10152, והשיטות החביבות בפרק שמתחיל בשורה 9754. לא נוסף מידע ממהדורות מאוחרות, ולכן לא נדרשה בדיקת מקור חיצוני. lint נקי, וב-blurb אין ציווי או ייעוץ. עדכון qa/glossary.yml עדיין לא נמצא בעץ העבודה בזמן הבדיקה; הוא שלב נפרד של המתזמר ואינו פוגע בספר. מבנה 4 בגלל structure-03 שנדחה."
+}
