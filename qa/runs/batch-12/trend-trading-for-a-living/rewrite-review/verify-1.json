@@ -1,0 +1,9 @@
+{
+  "book": "trend-trading-for-a-living",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 5, "structure": 5, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "החלת כל ההכרעות על before.md נותנת בדיוק את הקובץ הנוכחי: אין שינוי בלי הכרעה ואין הכרעה שלא הוחלה. התשואות הצפויות, שעות העבודה והעמלות, סיכון האוכף וסכומי אי ביי תואמים לעותק, והפסקה על המהדורה השנייה תואמת לשני דפי ההוצאה שנפתחו שוב (דף הכריכה הרכה נקרא מעותק שמור מ-10.10.2026). אין ממצאי lint וה-front matter לא השתנה. מורידים ציון רק הפריטים הפתוחים אצל אסף: year (דיוק, q2), blurb (נאמנות, fidelity-11 שהועבר ל-q1), ו-title_he (לשון, q3)."
+}
