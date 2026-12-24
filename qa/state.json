@@ -2777,6 +2777,20 @@
         "audio": 5
       },
       "weighted": 5
+    },
+    "trading-binary-options": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-15",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.5
     }
   }
 }
