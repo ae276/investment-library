@@ -4,11 +4,12 @@ title: Intermarket Trading Strategies
 title_he: אסטרטגיות מסחר בין-שוקיות
 author: Markos Katsanos
 author_he: מרקוס קצאנוס
-year: 2009
+year: 2008
 category: trading-hedge-funds
 status: planned
+blurb: "מרקוס קצאנוס בודק איך מניות, זהב, מטבעות וסחורות קשורים אלה לאלה, ומה מתאם ורגרסיה יכולים לומר על כך. הוא בונה מדדים ומערכות מסחר ומריץ אותם על נתוני עבר, רובם עד 2007. התוצאות הן הדמיות, והוא מדגיש שהקשרים בין השווקים משתנים ושכל מערכת עלולה להיכשל."
 note: מתאמים בין שווקים ומערכות מסחר שנשענות עליהם
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-24
 ---
 

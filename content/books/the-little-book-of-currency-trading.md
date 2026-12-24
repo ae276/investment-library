@@ -4,11 +4,12 @@ title: The Little Book of Currency Trading
 title_he: הספר הקטן על מסחר במטבעות
 author: Kathy Lien
 author_he: קתי ליין
-year: 2010
+year: 2011
 category: trading-hedge-funds
 status: planned
+blurb: "קתי ליין מסבירה למה שערי מטבע נוגעים גם למי שלא סחר בהם מעולם, מה מזיז אותם ואיך סוחרים בהם. היא מתארת את הכללים שלה לכניסה, ליציאה ולבחירת שיטה שמתאימה לאופי, ומזהירה ממינוף גבוה, מטעויות נפוצות ומהונאות. הנתונים וכללי הפיקוח בספר הם מ-2010 או מוקדם יותר."
 note: "מבוא קצר לשוק המט\"ח"
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-24
 ---
 

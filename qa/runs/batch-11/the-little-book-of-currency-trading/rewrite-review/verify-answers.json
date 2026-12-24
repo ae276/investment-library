@@ -1,0 +1,21 @@
+{
+  "book": "the-little-book-of-currency-trading",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "סבב התשובות: גוף הסיכום ופרק המקורות לא השתנו מאז הסבב הקודם, כפי שנקבע בהוראות. year שונה ל-2011 לפי עמוד הזכויות (שורה 99 בעותק) ותואם לגוף ול-qa/copies.json; נוסף blurb זהה לנוסח שאושר ב-q2, תואם לגוף, בלי ציווי ובלי הבטחת רווח. lint נקי, ואין מידע ממהדורה מאוחרת (later-editions: none). כל שאלות אסף נענו והוחלו, ולכן אינן מורידות עוד ציון."
+}

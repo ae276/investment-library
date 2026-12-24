@@ -1,0 +1,21 @@
+{
+  "book": "candlestick-charting-explained",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הגוף זהה לחלוטין למצב שאחרי סבב 2, ונוסף רק blurb. הוא זהה לנוסח המאושר ותואם לגוף (אלפי מניות, סינון במתנדים, הדרישה לשלב כלים אחרים, הפרק של ליצ'פילד), בלי ציווי ובלי המלצת השקעה. לא נוסף מידע ממהדורות מאוחרות. lint נקי. שתי השאלות נענו ואינן מורידות עוד ציון."
+}
