@@ -1,0 +1,178 @@
+{
+  "book": "dave-landry-on-swing-trading",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: מצטרפים למגמה חזקה רק אחרי תיקון ורק כשהיא מתחדשת, ושום תבנית אינה שווה בלי ניהול הפסדים. הסיכום מציג אותה נכון, והטקסט נבדק מול העותק כולו. לא נמצא תוכן מומצא ולא נמצאה חשיפת סיכון. ממצא major אחד: משפטי הסינתזה בפסקת הסיום הם פרשנות של הסיכום שאינה מסומנת, ואחד מהם אינו מתאים לשתיים מהתבניות.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 51, "quote": "אם מקלפים את השמות, נשאר רעיון אחד בכמה תחפושות. מגמה, מנוחה, התחדשות. הנסיגה הפשוטה, הנוקאאוט, הציר והפפיון הם דרכים שונות לחכות שהחלשים ייצאו, ולהיכנס אחריהם." },
+      "problem": "סינתזה של הסיכום, שמופיעה בלי סימון בין שני משפטים שמיוחסים ללנדרי, ולכן אי אפשר לדעת מי אומר אותה. דימוי התחפושות אינו בספר. ההכללה גם אינה מדויקת: ההמתנה ליציאת החלשים מתארת את הנוקאאוט והציר. בנסיגה הפשוטה נכנסים, לפי הספר, כבר בהתאוששות שעלולה להתברר ככוזבת, והפפיון ממתין לתיקון אחרי היפוך מגמה (כך גם בפסקה 27 של הסיכום). הרצף מגמה, תיקון, התחדשות נתמך בספר.",
+      "evidence": { "url": "book-copy", "line": "2466-2468, 2697-2698, 1868-1869", "excerpt": "With the Simple pullbacks, you actually enter the market on that false rally." },
+      "proposal": {
+        "old": "אם מקלפים את השמות, נשאר רעיון אחד בכמה תחפושות. מגמה, מנוחה, התחדשות. הנסיגה הפשוטה, הנוקאאוט, הציר והפפיון הם דרכים שונות לחכות שהחלשים ייצאו, ולהיכנס אחריהם.",
+        "new": "כהערה של הסיכום: רעיון אחד חוזר ברוב התבניות. מגמה, תיקון, התחדשות. הנוקאאוט והציר מוסיפים לו המתנה עד שהסוחרים ההססנים ייצאו, והפפיון מחיל אותו על מגמה שזה עתה התהפכה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "ההיגיון הוא שמסחר כזה מייצר הרבה רווחים קטנים" },
+      "problem": "הנימוק הוצמד לכלל הלא נכון. בספר הרווחים הקטנים והרשלנות החד פעמית מנמקים את חובת פקודת העצירה (כלל 5), ולא את גבול שני האחוזים מהחשבון (כלל 11). בגלל הסדר גם \"הכלל הזה\" שבסוף הפסקה נשמע כמו גבול שני האחוזים, אף שכלל 17 מפנה לכלל 5.",
+      "evidence": { "url": "book-copy", "line": "469-471, 595-596, 652", "excerpt": "Therefore, protective stops must be used on all trades. Getting careless on just one trade can erase many winners." },
+      "proposal": {
+        "old": "ההיגיון הוא שמסחר כזה מייצר הרבה רווחים קטנים, ורק מדי פעם רווח גדול. רשלנות חד פעמית עלולה למחוק שורה ארוכה של הצלחות. ברשימה של שבעה עשר כללים, האחרון מפנה בחזרה לכלל הזה.",
+        "new": "את החובה להציב עצירה בכל עסקה לנדרי מנמק בכך שמסחר כזה מייצר הרבה רווחים קטנים, ורק מדי פעם רווח גדול. לכן די בעסקה רשלנית אחת כדי למחוק שורה ארוכה של הצלחות. ברשימה של שבעה עשר כללים, האחרון מפנה בחזרה לכלל העצירה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "הגבול השני נוגע לחשבון כולו: בעסקה אחת אין לסכן בדרך כלל יותר משני אחוזים ממנו." },
+      "problem": "כלל מסחר שמנוסח כהוראה בקול הסיכום. צריך לייחס אותו למחבר.",
+      "evidence": { "url": "book-copy", "line": "595-596", "excerpt": "In general, you should not risk more than 2% of your account value on any given trade." },
+      "proposal": {
+        "old": "הגבול השני נוגע לחשבון כולו: בעסקה אחת אין לסכן בדרך כלל יותר משני אחוזים ממנו.",
+        "new": "הגבול השני נוגע לחשבון כולו: בעסקה אחת לנדרי מציע לסכן בדרך כלל לא יותר משני אחוזים ממנו."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "עסקה שלא התחילה להרוויח בתוך יום או יומיים עדיף לרוב לסגור, גם אם העצירה לא הופעלה. ואחרי רצף הפסדים מפסיקים" },
+      "problem": "שני כללי מסחר מנוסחים כהנחיה כללית בקול הסיכום, בלי ייחוס.",
+      "evidence": { "url": "book-copy", "line": "640-646", "excerpt": "A good rule-of-thumb here is to exit positions that aren't profitable within one to two days." },
+      "proposal": {
+        "old": "עסקה שלא התחילה להרוויח בתוך יום או יומיים עדיף לרוב לסגור, גם אם העצירה לא הופעלה. ואחרי רצף הפסדים מפסיקים, ובודקים את השוק, את השיטה ואת הסוחר עצמו.",
+        "new": "עסקה שלא התחילה להרוויח בתוך יום או יומיים הוא מעדיף לרוב לסגור, גם אם העצירה לא הופעלה. ואחרי רצף הפסדים הוא מציע להפסיק, ולבדוק את השוק, את השיטה ואת הסוחר עצמו."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "לנדרי רוצה דווקא את ההפתעות, משום שלדעתו הן נוטות להגיע בכיוון המגמה." },
+      "problem": "הרעיון שייך לג'ף קופר, ולנדרי מצטט אותו בשמו. לנדרי מוסיף שההפתעות באות בכיוון המגמה לאורך כמה ימים. הסיכום מייחס הכול ללנדרי.",
+      "evidence": { "url": "book-copy", "line": "245-248", "excerpt": "as professional trader Jeff Cooper states, \"surprises often happen in the direction of the trend.\"" },
+      "proposal": {
+        "old": "לנדרי רוצה דווקא את ההפתעות, משום שלדעתו הן נוטות להגיע בכיוון המגמה.",
+        "new": "לנדרי רוצה דווקא את ההפתעות. הוא נשען על הסוחר ג'ף קופר, שלפיו הן מגיעות לעיתים קרובות בכיוון המגמה, ומוסיף שזה נמשך כמה ימים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "וניחוש של נקודות קיצון הוא משחק של מפסידנים" },
+      "problem": "תרגום כמעט מילולי של משפט מהספר, בלי סימון של ציטוט בקול.",
+      "evidence": { "url": "book-copy", "line": "459-460", "excerpt": "Trying to pick tops and bottoms is a loser's game." },
+      "proposal": {
+        "old": "וניחוש של נקודות קיצון הוא משחק של מפסידנים",
+        "new": "ומי שמנסה לקלוע לנקודות הקיצון, לדעתו, יפסיד בסופו של דבר"
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "אז מי עוד נשאר כדי לקנות?" },
+      "problem": "שאלה רטורית של המחבר, כמעט מילה במילה, מופיעה כאילו היא של הסיכום.",
+      "evidence": { "url": "book-copy", "line": "541-542", "excerpt": "once it's obvious and the last players are entering the market, who's left to buy?" },
+      "proposal": {
+        "old": "אז מי עוד נשאר כדי לקנות?",
+        "new": "ולכן, לפי לנדרי, כמעט לא נותרו קונים חדשים."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "לנדרי מהמר שהם טעו." },
+      "problem": "דימוי ההימור אינו בספר. כשלנדרי נשאל אם הוא לוקח את הצד הנגדי, הוא עונה \"כן ולא\": הוא נכנס רק אם ההיפוך נכשל.",
+      "evidence": { "url": "book-copy", "line": "2251-2255", "excerpt": "Yes and no. If the reversal is for real, my trade probably won't be triggered." },
+      "proposal": {
+        "old": "לנדרי מהמר שהם טעו.",
+        "new": "לנדרי נערך לאפשרות שהם טעו."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "בגרסה הזעירה כל אחד משני השלבים הראשונים נמשך בין יום אחד לארבעה ימים." },
+      "problem": "נשמט התנאי הראשון של התבנית: מגמה חזקה ושיא חדש של חודשיים. בלעדיו הספל הזעיר נשמע כתבנית שאפשר לחפש בכל גרף.",
+      "evidence": { "url": "book-copy", "line": "2998-3010", "excerpt": "stocks in extremely strong trends often form compressed or \"micro\" cup and handles" },
+      "proposal": {
+        "old": "בגרסה הזעירה כל אחד משני השלבים הראשונים נמשך בין יום אחד לארבעה ימים.",
+        "new": "את הגרסה הזעירה לנדרי מחפש רק במניה שנמצאת במגמה חזקה וקבעה שיא של חודשיים. כל אחד משני השלבים הראשונים נמשך בה בין יום אחד לארבעה ימים."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "אפשרות אחרת היא להשאיר את העצירה מתחתיו ולסחור בפחות מניות." },
+      "problem": "\"לסחור בפחות מניות\" יכול להישמע כמו מסחר בפחות חברות. בספר מדובר ביחידות של אותה מניה, והסיבה, פיצוי על הסיכון הנוסף, חסרה.",
+      "evidence": { "url": "book-copy", "line": "3083-3086", "excerpt": "trade fewer shares to compensate for the added risk" },
+      "proposal": {
+        "old": "אפשרות אחרת היא להשאיר את העצירה מתחתיו ולסחור בפחות מניות.",
+        "new": "אפשרות אחרת היא להשאיר את העצירה מתחתיו, ולקנות כמות קטנה יותר של המניה כדי לפצות על הסיכון הנוסף."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "לדעתו הם בוחרים באופציות זולות למראה, שמחיר המימוש שלהן רחוק מהשוק, ורובן פוקעות בלי ערך." },
+      "problem": "הספר מונה שלוש סיבות להפסדים: אין אסטרטגיה, אין תוכנית לניהול כסף, ונטייה לאופציות מחוץ לכסף. הסיכום מביא רק את האחרונה, ומשמיט דווקא את ניהול הכסף, שהוא התנאי המרכזי של הספר.",
+      "evidence": { "url": "book-copy", "line": "5002-5005", "excerpt": "most who buy options do not have a strategy, a money-management plan in place, and tend to buy extremely speculative out-of-the-money options" },
+      "proposal": {
+        "old": "לדעתו הם בוחרים באופציות זולות למראה, שמחיר המימוש שלהן רחוק מהשוק, ורובן פוקעות בלי ערך.",
+        "new": "לדעתו לרובם אין אסטרטגיה ואין תוכנית לניהול כסף. הם גם נוטים לבחור באופציות זולות למראה, שמחיר המימוש שלהן רחוק מהשוק, ורובן פוקעות בלי ערך."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "במקום עבודה רגיל, מי שעושה את שלו מקבל משכורת." },
+      "problem": "ארבעה משפטים רצופים עוקבים מקרוב אחרי הספר, ואינם מיוחסים למחבר. שמו מופיע רק אחריהם.",
+      "evidence": { "url": "book-copy", "line": "5168-5173, 5189-5191", "excerpt": "as long as you perform your job to the degree expected of you, you'll continue to receive a paycheck on schedule" },
+      "proposal": {
+        "old": "במקום עבודה רגיל, מי שעושה את שלו מקבל משכורת.",
+        "new": "לנדרי משווה בין המסחר למקום עבודה רגיל, שבו מי שעושה את שלו מקבל משכורת."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "לנדרי אינו מבקש שיאמינו לו. הוא מציע לכל קורא" },
+      "problem": "המשפט הראשון אינו בספר. באותו מקום לנדרי דווקא מביע ביטחון שהמדריך כולל כל מה שסוחר סווינג צריך כדי להצליח. ההמלצה לבדוק ולתרגל על נייר נכונה.",
+      "evidence": { "url": "book-copy", "line": "6580-6590", "excerpt": "I strongly believe that I have included everything that a swing trader needs in order to take on the markets and be successful." },
+      "proposal": {
+        "old": "לנדרי אינו מבקש שיאמינו לו. הוא מציע לכל קורא",
+        "new": "לנדרי סבור שהמדריך כולל את כל מה שסוחר סווינג צריך, ובכל זאת הוא מציע לכל קורא"
+      },
+      "confidence": 0.8
+    }
+  ]
+}

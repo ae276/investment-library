@@ -1,0 +1,51 @@
+{
+ "book": "dave-landry-on-swing-trading",
+ "reviewer": "audio",
+ "scores": {
+  "audio": 5
+ },
+ "gates": {
+  "audio": "pass"
+ },
+ "summary": "אין ממצאי lint. הטקסט נקרא היטב; רק ליטושים קטנים.",
+ "findings": [
+  {
+   "id": "audio-01",
+   "dimension": "audio",
+   "rule": 10,
+   "severity": "minor",
+   "location": {
+    "paragraph": 20,
+    "quote": "חברת אופן טי וי"
+   },
+   "problem": "\"אופן טי וי\" עלול להיקרא \"אוֹפֶן\" (צורה)",
+   "proposal": {
+    "old": "חברת אופן טי וי",
+    "new": "חברת אוֹפֶּן טי וי"
+   },
+   "confidence": 0.7
+  },
+  {
+   "id": "audio-02",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 14,
+    "quote": "רק בכשלושים אחוזים מהזמן"
+   },
+   "problem": "\"ולכשלושים\" ו\"בכשלושים\" קשים להגייה ולשמיעה",
+   "proposals": [
+    {
+     "old": "רק בכשלושים אחוזים מהזמן",
+     "new": "רק בערך בשלושים אחוזים מהזמן"
+    },
+    {
+     "old": "למדדים ולכשלושים שווקים",
+     "new": "למדדים ולבערך שלושים שווקים"
+    }
+   ],
+   "confidence": 0.5
+  }
+ ]
+}

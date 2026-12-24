@@ -1,0 +1,23 @@
+{
+  "book": "dave-landry-on-swing-trading",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית טבעית ונקייה, ושמות התבניות אחידים. שני משפטים משבשים כלל ('למחצית הארוכה', 'אפילו השפל היומי'), והשאר תיקוני ניסוח קטנים.",
+  "findings": [
+    {"id": "language-01", "dimension": "language", "severity": "major", "location": {"paragraph": 32, "quote": "נופלת מתחת למחצית הארוכה"}, "problem": "'למחצית הארוכה' פירושו 'לחצי הארוך'. הכוונה למחצית מהתנודתיות הארוכה.", "evidence": {"url": "book-copy", "excerpt": "line 3318: shorter term HV readings dropped below 50% of their longer-term HV readings"}, "proposal": {"old": "נופלת מתחת למחצית הארוכה", "new": "נופלת מתחת למחצית התנודתיות הארוכה"}, "confidence": 0.98},
+    {"id": "language-02", "dimension": "language", "severity": "major", "location": {"paragraph": 36, "quote": "לקנייה, אפילו השפל היומי שלו נמצא מעל הממוצע"}, "problem": "תנאי של הכלל מנוסח כעובדה ('אפילו ... נמצא'), והמאזין לא יבין שזו דרישה.", "proposal": {"old": "לקנייה, אפילו השפל היומי שלו נמצא מעל הממוצע של עשרה ימים. הסגירה גבוהה", "new": "לאיתות קנייה, גם השפל היומי שלו צריך להיות מעל הממוצע של עשרה ימים. הסגירה צריכה להיות גבוהה"}, "confidence": 0.85},
+    {"id": "language-03", "dimension": "language", "severity": "minor", "location": {"paragraph": 4, "quote": "זהו השיעור שבו הצטמק חשבון המסחר"}, "problem": "'השיעור שבו' נשמע כמו לקח או שעת לימוד.", "proposal": {"old": "זהו השיעור שבו הצטמק", "new": "זהו האחוז שבו הצטמק"}, "confidence": 0.8},
+    {"id": "language-04", "dimension": "language", "severity": "minor", "location": {"paragraph": 11, "quote": "וישלם על כך ביותר מגמות שלא יחזיקו מעמד"}, "problem": "'ביותר' נקרא כ'הכי'.", "proposal": {"old": "וישלם על כך ביותר מגמות שלא יחזיקו מעמד", "new": "ובתמורה יקבל יותר מגמות שלא יחזיקו מעמד"}, "confidence": 0.85},
+    {"id": "language-05", "dimension": "language", "severity": "minor", "location": {"paragraph": 28, "quote": "איתות דומה שלא הגיע לכניסה"}, "problem": "איתות לא 'מגיע' לכניסה.", "proposal": {"old": "איתות דומה שלא הגיע לכניסה", "new": "איתות דומה שלא הוביל לכניסה"}, "confidence": 0.85},
+    {"id": "language-06", "dimension": "language", "severity": "minor", "location": {"paragraph": 30, "quote": "היא לצפות בהמון גרפים"}, "problem": "'המון' ממשלב דיבורי.", "proposal": {"old": "לצפות בהמון גרפים", "new": "לצפות בגרפים רבים מאוד"}, "confidence": 0.85},
+    {"id": "language-07", "dimension": "language", "severity": "minor", "location": {"paragraph": 35, "quote": "שעל חוכמה מקובלת כמעט לא מרוויחים"}, "problem": "מילת יחס שגויה: מרוויחים מ-, לא על.", "proposal": {"old": "שעל חוכמה מקובלת כמעט לא מרוויחים", "new": "שמחוכמה מקובלת כמעט לא מרוויחים"}, "confidence": 0.85},
+    {"id": "language-08", "dimension": "language", "severity": "minor", "location": {"paragraph": 41, "quote": "בכפול ממחיר הקנייה"}, "problem": "'בכפול ממחיר' מגושם.", "proposal": {"old": "בכפול ממחיר הקנייה", "new": "במחיר כפול ממחיר הקנייה"}, "confidence": 0.85},
+    {"id": "language-09", "dimension": "language", "severity": "minor", "location": {"paragraph": 42, "quote": "במקום עבודה רגיל, מי שעושה את שלו"}, "problem": "'במקום עבודה' נקרא גם 'במקום לעבוד'.", "proposal": {"old": "במקום עבודה רגיל, מי שעושה את שלו", "new": "בעבודה רגילה, מי שעושה את שלו"}, "confidence": 0.9},
+    {"id": "language-10", "dimension": "language", "severity": "minor", "location": {"paragraph": 45, "quote": "קרוב למיליון הציע לו לנדרי"}, "problem": "'קרוב למיליון' בלי נושא ובלי יחידה: לא ברור בהאזנה שמדובר בשווי החשבון.", "evidence": {"url": "book-copy", "excerpt": "line 5673: As he approached the million-dollar mark, I suggested that he lock in his profits"}, "proposal": {"old": "קרוב למיליון הציע לו לנדרי", "new": "כשהתקרב למיליון דולר, הציע לו לנדרי"}, "confidence": 0.9}
+  ],
+  "glossary_candidates": [
+    {"en": "Mark Boucher", "he": "מארק באוצ'ר", "variants": []},
+    {"en": "Jeff Cooper", "he": "ג'ף קופר", "variants": []},
+    {"en": "Trend Knockout", "he": "נוקאאוט המגמה", "variants": []}
+  ]
+}
