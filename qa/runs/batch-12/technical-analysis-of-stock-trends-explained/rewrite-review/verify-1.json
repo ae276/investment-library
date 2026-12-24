@@ -1,0 +1,9 @@
+{
+  "book": "technical-analysis-of-stock-trends-explained",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 5, "coverage": 5, "structure": 4, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "החלת כל ההכרעות על before.md נותנת בדיוק את הקובץ הנוכחי: אין שינוי בלי הכרעה, ואין הכרעה שלא הוחלה. פסקת הדוג'י (שורות 173, 393, 404) וההסתייגויות שהוחזרו (שורות 196, 393, 404, 415, 428) נבדקו משפט אחר משפט מול העותק ותואמות, וכך גם רצועות בולינגר, קו האיתות וההנחות (שורות 184, 358, 73). ה-front matter לא השתנה, וה-lint נקי. accuracy יורד ל-4 בגלל year 2013 מול 2012 בעותק (q2 פתוחה); structure יורד ל-4 כי עדיין אין blurb (q1 פתוחה)."
+}
