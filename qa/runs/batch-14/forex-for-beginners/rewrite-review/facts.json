@@ -1,0 +1,49 @@
+{
+  "book": "forex-for-beginners",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 63 הפסקאות נבדקו מול עותק הספר, שנקרא במלואו: כ-190 טענות (מספר משוער, לא ספירה מכנית). שתיים אינן מדויקות ביחס לספר, ושתיהן minor; לא נמצאו טענות שאינן ניתנות לאימות. המו\"ל, השנה וה-ISBN אינם בעותק ואומתו בדף המו\"ל וברשומת ספרייה: Apress, 2012, ISBN 978-1-4302-4050-1. שני ממצאים נוספים מציעים להוסיף אותם לפרק המקורות. ב-later-editions.json ההמלצה היא none, ולכן אין בו נוסח proposed_he לבדיקה; פרטי המהדורה שבו תואמים לדף המו\"ל.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "השער יישבר רק כשהזרים ידרשו" },
+      "problem": "הספר מדבר על ירידה של הדולר ועל חזרה לאיזון, לא על שבירה של השער. הניסוח בסיכום חריף יותר, ולא אומר איזה מטבע נחלש.",
+      "evidence": { "url": "book-copy", "location": "עמ' 71, שורות 2221-2224", "excerpt": "at which point the dollar should decline, and both the current and capital accounts should finally return to equilibrium" },
+      "proposal": { "old": "השער יישבר רק כשהזרים ידרשו", "new": "הדולר אמור להיחלש רק כשהזרים ידרשו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "ובהמשך היום המהלך נמחק בהדרגה" },
+      "problem": "הספר כותב שסוחרים בנו מחדש פוזיציות קנייה באירו בהמשך היום. הוא לא אומר שהמהלך כולו נמחק.",
+      "evidence": { "url": "book-copy", "location": "עמ' 186, שורות 5416-5418", "excerpt": "Apparently, the sell-off was too steep, and traders spent the rest of the day building back up long positions." },
+      "proposal": { "old": "ובהמשך היום המהלך נמחק בהדרגה", "new": "ובהמשך היום חזרו סוחרים לקנות אירו" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "השנה 2012 היא השנה הרשומה באתר, והיא מתיישבת עם הטקסט" },
+      "problem": "פרק המקורות, לא טקסט מוקרא. השנה נשענת רק על הרישום באתר ועל הסקה מהטקסט, אבל אפשר לאמת אותה: דף המו\"ל רושם זכויות יוצרים 2012, מהדורה 1, וכריכה רכה מ-15 באוגוסט 2012. הממצא משלים את ההערה שבשדה summary של decisions.json, שלפיה המו\"ל וה-ISBN ממתינים לאימות.",
+      "evidence": { "url": "https://link.springer.com/book/9781430240501", "excerpt": "Copyright Information: Adam Kritzer 2012; Edition Number: 1; Softcover ISBN: 978-1-4302-4050-1 (Published: 15 August 2012)" },
+      "proposal": { "old": "השנה 2012 היא השנה הרשומה באתר, והיא מתיישבת עם הטקסט", "new": "המו\"ל, השנה 2012 וה-ISBN אינם מופיעים בעותק, ואומתו בדף המו\"ל. השנה מתיישבת גם עם הטקסט" },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "- Kritzer, Adam. Forex for Beginners. 2012." },
+      "problem": "פרק המקורות, לא טקסט מוקרא. חסרים כותרת המשנה, המו\"ל וה-ISBN. רשומת ספריית אוניברסיטת פטרס מאשרת אותם: Berkeley, CA: Apress, 2012, מודפס 9781430240501, אלקטרוני 9781430240518 (https://find.library.upatras.gr/Record/978-1-4302-4051-8/Details).",
+      "evidence": { "url": "https://link.springer.com/book/9781430240501", "excerpt": "Book Subtitle: A Comprehensive Guide to Profiting from the Global Currency Markets; Publisher: Apress Berkeley, CA; Softcover ISBN: 978-1-4302-4050-1" },
+      "proposal": { "old": "- Kritzer, Adam. Forex for Beginners. 2012.", "new": "- Kritzer, Adam. [Forex for Beginners: A Comprehensive Guide to Profiting from the Global Currency Markets](https://link.springer.com/book/9781430240501). Apress, 2012. ISBN 978-1-4302-4050-1." },
+      "confidence": 0.95
+    }
+  ]
+}

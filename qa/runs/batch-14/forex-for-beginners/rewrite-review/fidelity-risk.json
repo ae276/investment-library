@@ -1,0 +1,119 @@
+{
+  "book": "forex-for-beginners",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: כדאי לסחור במטבעות במגמות בינוניות, שבהן ניתוח יסודי מספק את הרעיון וניתוח טכני עוזר לתזמן, במינוף נמוך ובמשמעת, כי רוב הסוחרים מפסידים. הסיכום מציג אותה נכון ומייחס אותה לקריצר. כל הפסקאות נבדקו מול העותק: לא נמצאו תוכן מומצא, ייחוס הפוך או קידום של שירותי המחבר. שבעת הציטוטים מסומנים בקול, תואמים למקור וקצרים מ-25 מילים. הממצאים הם סייגים שנשמטו, הכללה אחת, כלל אחד שמיוחס למחבר מעבר למה שכתב ומשפט אחד צמוד ללשון הספר. נוסח ה-blurb שבשאלה q1 נבדק ותואם לספר ולסיכום.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "את המרחק הוא מציע לקבוע לפי התנודתיות האחרונה של הזוג." },
+      "problem": "כלל מסחר שמיוחס למחבר בניסוח חד יותר משכתב. הוא מציע להביט בתנודתיות האחרונה כדי לאמוד את החשיפה, ובעניין העצירה הוא אומר רק להיות מודעים לתנודתיות ולחפש איזון. אין בספר כלל שקובע את מרחק העצירה לפי התנודתיות.",
+      "evidence": { "url": "book-copy", "location": "lines 6880-6882, 6917-6919", "excerpt": "aim to strike a balance between aggressiveness and conservativeness when configuring stop levels" },
+      "proposal": { "old": "את המרחק הוא מציע לקבוע לפי התנודתיות האחרונה של הזוג.", "new": "לכן הוא מציע לבדוק כמה תנודתי היה הזוג לאחרונה, ולחפש איזון בין עצירה צמודה מדי לעצירה רחוקה מדי." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "מרוויח דווקא כשהשער אינו זז." },
+      "problem": "באוכף הקנוי נאמר מה ההפסד המרבי, ובמכירת שתי האופציות מוזכר רק הרווח. המאזין עלול להבין שזו עסקה בלי סיכון. הספר מציין שגם כאן ההפסדים משתנים בהתאם, ובפרק השני שמוכר אופציה חשוף להפסד.",
+      "evidence": { "url": "book-copy", "location": "lines 5510-5520, 1727-1729", "excerpt": "As with a long straddle, potential profits and losses will vary accordingly." },
+      "proposal": { "old": "מרוויח דווקא כשהשער אינו זז.", "new": "מרוויח דווקא כשהשער אינו זז, וחשוף להפסד אם השער זז הרבה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "לכולם חולשה דומה: הקריאה יכולה להישאר קיצונית זמן רב" },
+      "problem": "הכללה. את החולשה הזאת הספר מייחס למתנד הסטוכסטי ולמתנד ההתכנסות וההתבדרות. על מדד העוצמה היחסית הוא אינו אומר זאת, ובגרף שלו הוא דווקא משבח את הדיוק והפשטות של המדד.",
+      "evidence": { "url": "book-copy", "location": "lines 4560-4566, 4592-4595, 4645-4647", "excerpt": "the accuracy and simplicity of the RSI are impressive" },
+      "proposal": { "old": "לכולם חולשה דומה: הקריאה", "new": "לשני האחרונים חולשה דומה: הקריאה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "קשר כלכלי אמיתי, הוא טוען, אינו נחלש כשיותר אנשים מכירים אותו." },
+      "problem": "נשמט הסייג של המחבר על השיטה שהוא מעדיף. באותו קטע הוא מודה שהקשרים הכלכליים מתגלים לפעמים רק בדיעבד, סותרים זה את זה ונעלמים לעיתים קרובות. בלי הסייג ההשוואה לניתוח הטכני חד-צדדית יותר מבספר.",
+      "evidence": { "url": "book-copy", "location": "lines 2807-2810", "excerpt": "They disappear frequently, and reappear just as frequently." },
+      "proposal": { "old": "אינו נחלש כשיותר אנשים מכירים אותו.", "new": "אינו נחלש כשיותר אנשים מכירים אותו. עם זאת הוא מודה שקשרים כאלה נעלמים וחוזרים, ולפעמים ברורים רק בדיעבד." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "והתחזק באלפיים וחמש מאות נקודות בשנה שאחריה." },
+      "problem": "הדוגמה המרכזית נעצרת בשיא. הספר מוסיף מיד שבאפריל 2011 הגיע גל של נתונים שליליים, והאירו החל בירידה שעוד נמשכה כשנכתבו הדברים. בלי זה הדוגמה נשמעת מוצלחת יותר משהיא.",
+      "evidence": { "url": "book-copy", "location": "lines 5155-5158", "excerpt": "the euro began the downward spiral that continues as I write this sentence in April 2012" },
+      "proposal": { "old": "והתחזק באלפיים וחמש מאות נקודות בשנה שאחריה.", "new": "והתחזק באלפיים וחמש מאות נקודות בשנה שאחריה. אחר כך התהפכה המגמה, והירידה עוד נמשכה כשנכתב הספר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "והיֶן איבד חמישה אחוזים ביום מסחר אחד." },
+      "problem": "הסיפור נגמר כאילו ההתערבות הצליחה. לפי הספר המגמה חזרה, והיין המשיך להתחזק לקראת שיאים למרות ההתערבות. זה מתיישב גם עם עמדתו שהתערבות נכשלת בטווח הארוך.",
+      "evidence": { "url": "book-copy", "location": "lines 1003-1005, 2443-2445", "excerpt": "unable to stop the yen from surging toward record highs" },
+      "proposal": { "old": "והיֶן איבד חמישה אחוזים ביום מסחר אחד.", "new": "והיֶן איבד חמישה אחוזים ביום מסחר אחד. גם זה לא עצר אותו, ובהמשך הוא חזר להתחזק." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "החזיקה תשעה חודשים, ונכנעה עם הפסד של עשרים מיליארד." },
+      "problem": "הסיפור נקטע. הספר עצמו מספר שבספטמבר 2011 חזר הבנק המרכזי של שווייץ להתערב וקבע גבול חדש, 1.20 פרנק לאירו. מי ששומע רק על הכניעה מקבל תמונה חלקית של הדוגמה.",
+      "evidence": { "url": "book-copy", "location": "lines 1068-1071", "excerpt": "announced that the franc would not be permitted to rise beyond €1.20" },
+      "proposal": { "old": "החזיקה תשעה חודשים, ונכנעה עם הפסד של עשרים מיליארד.", "new": "החזיקה תשעה חודשים, ונכנעה עם הפסד של עשרים מיליארד. באלפיים ואחת עשרה היא ניסתה שוב, וקבעה לפרנק גבול חדש מול האירו." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "היעד צריך להיות סביר: מי שרוצה להרוויח חמישה עשר אלף דולר בשנה" },
+      "problem": "הקביעה שהיעד סביר נשמעת בקול הסיכום. המספרים שבדוגמה פירושם רווח של עד שלושים אחוזים בשנה, והספר אינו מביא נתונים שתומכים בכך. זו אינה הבטחת תשואה, אבל צריך לייחס את הקביעה למחבר ולומר מה משמעותה.",
+      "evidence": { "url": "book-copy", "location": "lines 7448-7451", "excerpt": "if your goal is to make $15,000 per year, make sure that your trading account is funded with at least $50,000" },
+      "proposal": { "old": "היעד צריך להיות סביר: מי שרוצה להרוויח חמישה עשר אלף דולר בשנה, זקוק לפי הספר לחשבון של חמישים אלף או יותר.", "new": "קריצר דורש שהיעד יהיה סביר. לדוגמה, למי שרוצה להרוויח חמישה עשר אלף דולר בשנה הוא מציב סף של חמישים אלף בחשבון. גם זה יעד של שלושים אחוזים בשנה, והוא אינו מביא נתונים שמראים שאפשר להשיג אותו." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "הניתוח היסודי משמש לחזות מגמה, והטכני לאשר אותה." },
+      "problem": "תרגום כמעט מילולי של משפט מהספר, בלי סימון שזה ציטוט.",
+      "evidence": { "url": "book-copy", "location": "lines 5102-5103", "excerpt": "Fundamental analysis is used to predict trends, and technical analysis is used to confirm them." },
+      "proposal": { "old": "הניתוח היסודי משמש לחזות מגמה, והטכני לאשר אותה.", "new": "את כיוון המגמה גוזרים מהכלכלה, ובגרף מחפשים לו חיזוק." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "כך מוסברות גם מגמות." },
+      "problem": "ההסבר למגמות מוצג כעובדה, וכהמשך של ניתוח הפקודות. בספר זו השערה של כלכלנים על הטיית אישור, שמובאת בסעיף אחר, על גורמים טכניים.",
+      "evidence": { "url": "book-copy", "location": "lines 2447-2451", "excerpt": "Economists have conjectured that these trends are caused by confirmation bias" },
+      "proposal": { "old": "כך מוסברות גם מגמות.", "new": "למגמות מביא קריצר השערה של כלכלנים." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 63, "quote": "הקו שמחבר את הספר פשוט:" },
+      "problem": "זו תמצית של הסיכום ולא משפט של המחבר, ולא ברור מי אומר אותה. התוכן עצמו נאמן לספר.",
+      "evidence": { "url": "book-copy", "location": "lines 8174-8181", "excerpt": "not only the pursuit of gains, but also the limiting of losses" },
+      "proposal": { "old": "הקו שמחבר את הספר פשוט:", "new": "אם מסכמים את הספר במשפט אחד, הקו שלו הוא:" },
+      "confidence": 0.6
+    }
+  ]
+}
