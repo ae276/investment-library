@@ -2399,6 +2399,104 @@
         "audio": 5
       },
       "weighted": 4.8
+    },
+    "forex-trading-secrets": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-14",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.6
+    },
+    "forex-for-beginners": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-14",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.7
+    },
+    "timing-solutions-for-swing-traders": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-14",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.4
+    },
+    "the-10-essentials-of-forex-trading": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-14",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.6
+    },
+    "chart-your-way-to-profits": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-14",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.6
+    },
+    "17-proven-currency-trading-strategies": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-14",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.7
+    },
+    "dave-landry-on-swing-trading": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-14",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.7
     }
   }
 }
