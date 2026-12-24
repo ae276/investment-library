@@ -1,14 +1,15 @@
 ---
 id: 607
 title: "The Market Guys' Five Points for Trading Success"
-title_he: חמש הנקודות של The Market Guys להצלחה במסחר
+title_he: "חמש הנקודות להצלחה במסחר"
 author: A.J. Monte & Rick Swope
-author_he: "איי-ג'יי מונטה וריק סווופ"
-year: 2007
+author_he: "איי ג'יי מונטה וריק סוופ"
+year: 2008
 category: trading-hedge-funds
 status: planned
-note: זיהוי, מיקוד, ביצוע, הגנה ופעולה
-qa_status: needs-decision
+blurb: "איי ג'יי מונטה וריק סוופ מסדרים את המסחר במניות בחמש נקודות: זיהוי מגמה, איתור תמיכה, כניסה עם הקונים, הגנה ופעולה. במרכז ההגנה עומד כלל האחוז האחד, שמגביל את ההפסד המתוכנן בכל עסקה לאחוז אחד מחשבון המסחר. בין הנקודות משולבים פרקים על תוכנית מסחר, רגשות, טעויות נפוצות ואופציות."
+note: "זיהוי המגמה, איתור התמיכה, כניסה עם הקונים, הגנה ופעולה"
+qa_status: approved-after-fixes
 qa_date: 2026-12-24
 ---
 

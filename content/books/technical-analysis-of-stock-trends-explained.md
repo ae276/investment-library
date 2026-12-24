@@ -4,11 +4,12 @@ title: Technical Analysis of Stock Trends Explained
 title_he: "ניתוח טכני של מגמות במניות: הסבר פשוט"
 author: Michael C. Thomsett
 author_he: מייקל תומסט
-year: 2013
+year: 2012
 category: trading-hedge-funds
 status: planned
+blurb: "מייקל תומסט מציג מבוא קצר לניתוח טכני: גרפים, נרות יפניים, מגמות, ממוצעים נעים ומתנדים. הרעיון שמחבר ביניהם הוא אישור: סימן אחד אינו מספיק, ומחפשים סימנים נוספים שתומכים בו. הוא מראה גם מקרים שבהם סימנים חזקים ומאושרים נכשלו."
 note: מבוא קצר לניתוח טכני
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-24
 ---
 

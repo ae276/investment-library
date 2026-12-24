@@ -1,14 +1,15 @@
 ---
 id: 624
 title: Trend Trading for a Living
-title_he: מסחר מגמות למחייתך
+title_he: "מסחר במגמות למחייתך"
 author: Thomas K. Carr
 author_he: תומס קאר
-year: 2007
+year: 2008
 category: trading-hedge-funds
 status: planned
+blurb: "תומס קאר, פרופסור לפילוסופיה ולדת שהוא גם סוחר, מסביר איך הוא מזהה בגרף מניות שכבר נמצאות במגמה ומצטרף אליהן. הוא מפרט עשר תבניות, כללי יציאה ושימוש באופציות. לצד ההבטחות הוא מודה שרוב הקוראים יפסידו, ומספר גם על טעויות יקרות משלו."
 note: מערכות למסחר לפי מגמה
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-24
 ---
 

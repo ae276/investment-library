@@ -25,7 +25,9 @@
         "להוסיף: \"קליף וכטל טוען שכל משקיע חשוף לסיכון מטבע, גם אם לא סחר במטבעות מעולם. הוא מתאר מסחר איטי, עם הפסדים קטנים ותוכנית כתובה, וגם דרכים לפזר השקעות לטווח ארוך בין מטבעות. הנתונים, התחזיות והמוצרים בספר הם מ-2012 או מוקדם יותר.\"",
         "לכתוב נוסח אחר"
       ],
-      "recommendation": "להוסיף את הנוסח המוצע: שלושה משפטים שנבדקו מול העותק, בלי ציווי ובלי המלצת השקעה."
+      "recommendation": "להוסיף את הנוסח המוצע: שלושה משפטים שנבדקו מול העותק, בלי ציווי ובלי המלצת השקעה.",
+      "answered": true,
+      "answer": "מזג (24.12.2026): אסף קיבל את רשימת ההמלצות ואישר למזג; ההמלצה הוחלה."
     },
     {
       "id": "q2",
@@ -38,7 +40,9 @@
         "להוסיף, עם המקורות בפרק המקורות: \"ומכאן מידע מחוץ לספר, כרקע בלבד. באוקטובר אלפיים ושבע עשרה אישרה הכנסת חוק שאוסר להציע מסחר באופציות בינאריות, גם ללקוחות בחוץ לארץ. ביולי אלפיים ושמונה עשרה נכנס לתוקף באיחוד האירופי איסור זמני לשווק אותן ללקוחות פרטיים. הוא פקע כעבור שנה, אחרי שרוב המדינות קבעו איסורים קבועים משלהן.\"",
         "להשאיר את הגוף בלי תוספת, עם העוגן ל-2012 ואזהרות המחבר בלבד"
       ],
-      "recommendation": "להוסיף. בלי ההקשר הזה מאזין בישראל עלול לחשוב שמדובר במוצר זמין ומותר. הנוסח נבדק מול המקורות (ממצא facts-07): נוסח החוק באתר הכנסת (https://fs.knesset.gov.il/20/law/20_ls2_390922.pdf), גלובס (https://en.globes.co.il/en/article-knesset-passes-law-banning-binary-options-1001208897), והודעות ESMA על קביעת האיסור ועל סיומו (https://www.esma.europa.eu/es/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options, https://www.esma.europa.eu/es/press-news/esma-news/esma-ceases-renewal-product-intervention-measure-relating-binary-options). אם התוספת מאושרת, יש לעדכן גם את פרק המקורות."
+      "recommendation": "להוסיף. בלי ההקשר הזה מאזין בישראל עלול לחשוב שמדובר במוצר זמין ומותר. הנוסח נבדק מול המקורות (ממצא facts-07): נוסח החוק באתר הכנסת (https://fs.knesset.gov.il/20/law/20_ls2_390922.pdf), גלובס (https://en.globes.co.il/en/article-knesset-passes-law-banning-binary-options-1001208897), והודעות ESMA על קביעת האיסור ועל סיומו (https://www.esma.europa.eu/es/press-news/esma-news/esma-adopts-final-product-intervention-measures-cfds-and-binary-options, https://www.esma.europa.eu/es/press-news/esma-news/esma-ceases-renewal-product-intervention-measure-relating-binary-options). אם התוספת מאושרת, יש לעדכן גם את פרק המקורות.",
+      "answered": true,
+      "answer": "מזג (24.12.2026): אסף קיבל את רשימת ההמלצות ואישר למזג; ההמלצה הוחלה."
     },
     {
       "id": "q3",
@@ -50,7 +54,9 @@
         "להוסיף כטיוטה, עם scope לספר הזה",
         "לא להוסיף"
       ],
-      "recommendation": "להוסיף עם scope לספר הזה. ההגייה של \"וכטל\" לא אומתה, וכדאי להאזין לדגימה לפני ההקלטה."
+      "recommendation": "להוסיף עם scope לספר הזה. ההגייה של \"וכטל\" לא אומתה, וכדאי להאזין לדגימה לפני ההקלטה.",
+      "answered": true,
+      "answer": "מזג (24.12.2026): אסף קיבל את רשימת ההמלצות ואישר למזג; ההמלצה הוחלה."
     }
   ],
   "summary": "סבב כתיבה: הכרעה אחת (accept) על סיכום חדש מתוך העותק; 3 שאלות לאסף (blurb, הקשר מאוחר על אופציות בינאריות, מועמדים למילון). title_he, author_he, year ו-note תקינים, ואין מהדורה מאוחרת ולכן אין צורך ב-subtitle."

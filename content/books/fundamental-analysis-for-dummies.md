@@ -4,11 +4,12 @@ title: Fundamental Analysis For Dummies
 title_he: ניתוח פונדמנטלי למתחילים
 author: Matt Krantz
 author_he: מאט קרנץ
-year: 2009
+year: 2010
 category: value-investing
 status: planned
+blurb: "מאט קרנץ מסביר איך לקרוא דוח רווח והפסד, מאזן ותזרים מזומנים, ואיך יחסים פיננסיים מחברים ביניהם. הוא מדגים על חברות מוכרות, מג'נרל מוטורס ואנרון ועד קרוקס, אילו סימני אזהרה הופיעו בדוחות. פרק שלם מוקדש למה שניתוח פונדמנטלי אינו יכול לעשות."
 note: קריאת דוחות והערכת חברות, מבוא
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-24
 ---
 

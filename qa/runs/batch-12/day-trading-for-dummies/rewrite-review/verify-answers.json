@@ -1,0 +1,21 @@
+{
+  "book": "day-trading-for-dummies",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "גוף הסיכום זהה ל-HEAD, וב-front matter השתנו רק השדות שאושרו. ה-blurb זהה לנוסח שאושר, נתמך בעותק ובגוף, בלי ציווי ובלי המלצת השקעה. המונחים נוספו למילון כטיוטה, ו-lint החזיר 0 ממצאים. השנה 2014 תואמת לעמוד הזכויות, ונתון שמונים האחוזים מופיע בעותק (שורות 969, 1808). structure עלה ל-5 אחרי המענה ל-q1."
+}

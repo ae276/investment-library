@@ -1,0 +1,21 @@
+{
+  "book": "the-sensible-guide-to-forex",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הפסקה על אופציות בינאריות זהה לנוסח שאושר ב-q2, מסומנת בקול כמידע מחוץ לספר, וכל העובדות בה נתמכות במקורות שנקראו דרך WebFetch (תמצית וציטוטים). ה-blurb זהה לנוסח שאושר ב-q1. הבדיקה הראשונה בסבב הזה נכשלה על בעיה אחת קטנה בפרק המקורות: הצעת החוק תוארה כנוסח החוק. שתי ההחלפות הוחלו במדויק ומתועדות ב-decisions.json, ושום דבר אחר לא השתנה מאז. lint: אפס ממצאים."
+}

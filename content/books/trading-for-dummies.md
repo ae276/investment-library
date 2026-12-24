@@ -4,11 +4,13 @@ title: Trading For Dummies
 title_he: מסחר למתחילים
 author: Michael Griffis & Lita Epstein
 author_he: מייקל גריפיס וליטה אפשטיין
+subtitle: "מהדורה שנייה, 2009"
 year: 2009
 category: trading-hedge-funds
 status: planned
-note: מהדורה שנייה; מבוא למסחר
-qa_status: needs-decision
+blurb: "מייקל גריפיס וליטה אפשטיין מציגים מסחר במניות כעסק: נתונים כלכליים ודוחות לבחירת חברות, גרפים לתזמון, ופקודות עצירה להגבלת הפסדים. הספר מתמקד בהחזקה של שבועות עד חודשים, ומסתפק בהיכרות ובאזהרות לגבי מסחר יומי, אופציות ומטבעות. הדוגמאות והכללים אמריקאיים, מתקופת המשבר של 2008."
+note: "מבוא למסחר במניות אמריקאיות"
+qa_status: approved-after-fixes
 qa_date: 2026-12-24
 ---
 
