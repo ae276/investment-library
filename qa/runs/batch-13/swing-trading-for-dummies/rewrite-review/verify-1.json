@@ -1,0 +1,9 @@
+{
+  "book": "swing-trading-for-dummies",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 5, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל השינויים תואמים הכרעות וכולן הוחלו; השינויים העובדתיים אומתו מול העותק, ה-front matter זהה ו-lint נקי. פסקת אנרון מיוחסת לבסאל ובלי התאריך השגוי, והערת המקורות נתמכת ב-Famous Trials. פסקת העדכון אומתה מול שני דפי FINRA ודפי ההוצאה (2019, 2024), ומסומנת בקול כמידע שאינו מהספר. עברית 4: כתיב שם המחבר ב-front matter (בסל) שונה מהגוף (בסאל), תלוי ב-q1. ה-blurb (q2) עדיין חסר."
+}
