@@ -1,0 +1,21 @@
+{
+  "book": "candlestick-charting-for-dummies",
+  "round": 1,
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "החלת 29 השינויים שב-decisions.json על before.md נותנת את הקובץ הנוכחי, מלבד שני קישורי המקורות של המהדורה השנייה, שמתועדים בהכרעות later-editions. ה-front matter לא השתנה, ו-lint נקי. השינויים העובדתיים אומתו מול העותק. ההערה שהספר אינו מביא בדיקה סטטיסטית של התבניות נכונה לפי חיפוש בכל העותק (back test, statistic, percent, reliable, odds, success ועוד): יש רק אזכורים כלליים של בדיקה לאחור (שורות 3365-3370, 11012-11014, 11241-11245) ואומדן כללי בלי נתונים, עד חמישים אחוז אותות שגויים (11142). היא נשמעת בקול הסיכום, ואינה מיוחסת לרודס. פסקת המהדורה השנייה תואמת לתיאור ההוצאה (cryptocurrency, latest investing technology, יוני 2022) ולמבוא (both profitable and losing trades for each pattern); שני המקורות נבדקו דרך WebFetch, לא בקריאה ישירה של הקבצים. structure הוא 4 כי חסר blurb (q1 פתוחה אצל אסף); שני הממצאים שנדחו הם style ואינם מורידים."
+}
