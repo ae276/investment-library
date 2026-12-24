@@ -1,0 +1,40 @@
+{
+  "slug": "the-10-essentials-of-forex-trading",
+  "copy_edition": "McGraw-Hill, 2007 (ISBN 9780071476881)",
+  "later_editions": [
+    {
+      "edition": "Paperback reissue, still listed as 1st edition, copyright 2007",
+      "year": 2023,
+      "publisher": "McGraw Hill",
+      "isbn": "9781265860608",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/10-essentials-forex-trading-pb.html"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "ב-20 ביוני 2023 הוציאה McGraw Hill את הספר בכריכה רכה. הדף מציין מהדורה ראשונה וזכויות יוצרים 2007, ואינו מזכיר עדכון תוכן.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/10-essentials-forex-trading-pb.html",
+      "evidence": "1st Edition, (c) 2007, publication date June 20, 2023, ISBN 9781265860608."
+    },
+    {
+      "fact_he": "בנובמבר 2014 תיאר בלומברג את מרטינז כמייסד Market Traders Institute, בית הספר הוותיק והגדול מסוגו בארצות הברית. כלומר, למחבר יש עניין מסחרי בהוראת מסחר במט\"ח.",
+      "source_url": "https://www.bloomberg.com/news/2014-11-12/leverage-as-high-as-50-1-lures-otc-forex-traders-who-mostly-lose.html",
+      "evidence": "Visible opening of the article: founder of Market Traders Institute Inc.; oldest and largest such school in the U.S. The rest is behind a paywall."
+    },
+    {
+      "fact_he": "ב-30 באוגוסט 2010 הודיעה ה-CFTC על כללים סופיים למסחר קמעונאי במט\"ח בארצות הברית, בתוקף מ-18 באוקטובר 2010. הם כוללים חובות רישום למי שמציע את המסחר, משדל לקוחות או מנהל עבורם כסף.",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/5883-10",
+      "evidence": "Press release 5883-10: FCM or RFED registration for counterparties; IB, CTA, CPO or AP registration for others."
+    },
+    {
+      "fact_he": "הכללים קובעים פיקדון ביטחון של 2 אחוזים לפחות במטבעות העיקריים ו-5 אחוזים בשאר, ומחייבים את החברות לגלות מדי רבעון איזה שיעור מחשבונות הלקוחות הרוויח.",
+      "source_url": "https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrulefactsheet",
+      "evidence": "\"minimum 2 percent security deposit in the case of major currencies\"; quarterly disclosure of \"the percentage of non-discretionary accounts that realized a profit\""
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "copy_edition comes from qa/copies.json and the task, because the summary had not been written yet. The 2023 paperback appears to be a reprint: the publisher's page keeps the first edition and the 2007 copyright. Its table of contents could not be read, so this is an inference. REGULATORY CHECK: general web searches only, plus the pages listed here. NFA BASIC, the SEC and CFTC case databases were not queried directly, so 'nothing found' is not a clearance and must not be written in the summary as one. No CFTC, NFA, SEC or FTC action naming Jared F. Martinez or Market Traders Institute was found. Only the opening of the Bloomberg article was readable, so what it says further on about the company is unknown. No report of a death was found; his current role was not verified (his own site could not be opened). OPTIONAL FOR THE EDITOR, not an edition change: the book predates the 2010 US rules. If the summary mentions leverage, one sentence would keep it accurate: 'מאז שהספר יצא, בשנת אלפיים ועשר, קבעה הרשות האמריקאית למסחר בחוזים עתידיים כללים חדשים למסחר קמעונאי במטבע חוץ, ובהם פיקדון של שני אחוזים לפחות במטבעות העיקריים.' Sources: https://www.cftc.gov/PressRoom/PressReleases/5883-10 and https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrulefactsheet"
+}

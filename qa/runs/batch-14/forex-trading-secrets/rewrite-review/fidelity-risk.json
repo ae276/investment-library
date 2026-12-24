@@ -1,0 +1,113 @@
+{
+  "book": "forex-trading-secrets",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: אין נוסחה סודית למסחר במט\"ח, ושיטה טובה מועילה רק יחד עם תוכנית כתובה, ניהול כספים ושליטה עצמית. הסיכום מציג אותה נכון, מייחס את הכללים למחבר ומגלה את העניין העסקי שלו. שני תיקונים מהותיים: ציפיות הרווח של המחבר מוצגות צנועות יותר מבספר, והאזהרה שלו מפני ברוקרים שמנצלים החלקה ופערים נשמטה ובמקומה נוסף ניסוח מרגיע שאינו שלו. אין ממצאי סיכון.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 19, "quote": "והתוצאה הזאת מספקת אותו. בפרק הבא הוא נדיב יותר, וכותב שמשמעת וניהול טוב יכולים להביא שניים עד חמישה אחוזים בחודש." },
+      "problem": "ציפיות הרווח של המחבר מוצגות צנועות יותר מבספר. נשמטה טענתו שהוא רואה מדי יום אנשים שמרוויחים סכומי עתק ושגם הוא חי כך, ונשמט שהוא עצמו מתרגם חמישה אחוזים בחודש לכשמונים אחוז בשנה. בלי התרגום המאזין לא מבין כמה הטווח הזה רחוק מיעד של עשרים אחוז, ומי שטוען זאת מוכר תוכנה והדרכה.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 3285-3286: people make huge returns in the FOREX. I see it every day. In fact, I live it as well. | lines 3812-3814: 80 percent if you compound the profits made monthly" },
+      "proposal": {
+        "old": "והתוצאה הזאת מספקת אותו. בפרק הבא הוא נדיב יותר, וכותב שמשמעת וניהול טוב יכולים להביא שניים עד חמישה אחוזים בחודש.",
+        "new": "והתוצאה הזאת מספקת אותו. לצד זה הוא טוען שהוא רואה בכל יום אנשים שמרוויחים הרבה מאוד. בפרק הבא הוא נדיב יותר, וכותב שמשמעת וניהול טוב יכולים להביא שניים עד חמישה אחוזים בחודש. הקצה העליון, לפי חישובו, הוא כשמונים אחוז בשנה כשהרווחים נצברים."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 20, "quote": "דיקס רואה בשניהם חלק טבעי מהמסחר, ולא בהכרח תרמית." },
+      "problem": "המילים \"ולא בהכרח תרמית\" אינן במקום הזה בספר, והן מרגיעות יותר ממנו. בפרק הברוקרים דיקס מזהיר במפורש שיש ברוקרים שמרחיבים פערים, משתמשים בהחלקה ואפילו מנתקים את השרת. האזהרה הזאת לא מופיעה בסיכום, גם לא בפסקה 10.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 2303-2305: some brokers widen the spreads, use slippage, or even 'disconnect' the trading server during heavy volatility | lines 3586-3588: Spreads and slippage are a natural part of the trading scene" },
+      "proposal": {
+        "old": "דיקס רואה בשניהם חלק טבעי מהמסחר, ולא בהכרח תרמית.",
+        "new": "דיקס רואה בשניהם חלק טבעי מהמסחר. אבל בפרק על הברוקרים הוא מזהיר שיש כאלה שמרחיבים פערים, מנצלים החלקה ואפילו מנתקים את השרת בזמן סערה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "חריג אחד הוא מסחר זריז עם שיעור הצלחה של כתשעים אחוז, שבו ההפסד הבודד יכול להיות גדול מהרווח." },
+      "problem": "נשמט הסייג של המחבר: שיעור הצלחה כזה אפשרי, אבל כנראה לא יחזיק מעמד זמן רב, כי השווקים משתנים. בלי הסייג נשמע שתשעים אחוז הם מצב רגיל.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 1795-1802: 90 percent record of winning trades, which is possible but probably won't last for very long because the markets change" },
+      "proposal": {
+        "old": "חריג אחד הוא מסחר זריז עם שיעור הצלחה של כתשעים אחוז, שבו ההפסד הבודד יכול להיות גדול מהרווח.",
+        "new": "חריג אחד הוא מסחר זריז עם שיעור הצלחה של כתשעים אחוז, שבו ההפסד הבודד יכול להיות גדול מהרווח. אבל שיעור כזה, הוא מעיר, כנראה לא יחזיק זמן רב."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "יש גם דרך להגדיל עסקה מצליחה בלי להגדיל את הסיכון." },
+      "problem": "הטענה נאמרת בקול הסיכום, כעובדה. זו טענה של דיקס, והיא נכונה רק אם העצירות מתבצעות במחיר שנקבע. נשמט גם התנאי שלו: עסקאות קטנות וסיכון של אחוז או שניים לכל היותר.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 2633-2634: Position trading should be attempted with small position sizes and no more than 1 or 2 percent capital risk" },
+      "proposal": {
+        "old": "יש גם דרך להגדיל עסקה מצליחה בלי להגדיל את הסיכון.",
+        "new": "דיקס מתאר גם דרך להגדיל עסקה מצליחה, לדבריו בלי להגדיל את הסיכון. הוא מגביל אותה לעסקאות קטנות, ולסיכון של אחוז או שניים מההון."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "דיקס ממליץ גם על קשרים עם סוחרים אחרים, כי זו עבודה בודדה, אבל משאיר את ההחלטה בידי הסוחר עצמו." },
+      "problem": "ההמלצה על קשרים משמשת בספר גם לקידום רשת הסוחרים של המחבר, שאליה הוא מזמין את הקורא באותו קטע. פסקה 2 מזכירה את הרשת באופן כללי, אבל כאן העניין העסקי אינו נראה, בניגוד לפסקה 46 שבה הוא צוין.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 5169-5172: This is one of the big reasons that I created the James Dicks FOREX Network ... I encourage you to check it out" },
+      "proposal": {
+        "old": "דיקס ממליץ גם על קשרים עם סוחרים אחרים, כי זו עבודה בודדה, אבל משאיר את ההחלטה בידי הסוחר עצמו.",
+        "new": "דיקס ממליץ גם על קשרים עם סוחרים אחרים, כי זו עבודה בודדה, ומזמין את הקורא לרשת שהוא עצמו הקים. את ההחלטה הוא משאיר בידי הסוחר."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "מקבל בדרך כלל את שכרו מתוך הפער שבין מחיר הקנייה למחיר המכירה." },
+      "problem": "חסר החלק שחשוב ללקוח: דיקס מודה שבמקרים מסוימים הפער מורחב כדי לממן את ההפניה, וטוען שאצלו זה לא קורה. זה לב ניגוד העניינים של עסק מפנה.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 2217-2219: an FCM actually may increase the spread to compensate the IB for its referral. I do not allow this to be part of my IB" },
+      "proposal": {
+        "old": "מקבל בדרך כלל את שכרו מתוך הפער שבין מחיר הקנייה למחיר המכירה.",
+        "new": "מקבל בדרך כלל את שכרו מתוך הפער שבין מחיר הקנייה למחיר המכירה. לפעמים, הוא מודה, הפער מורחב כדי לממן את ההפניה, אבל לדבריו לא אצלו."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "כלומר עד שנים עשר אחוזים לשישה." },
+      "problem": "הסיכון הכולל בשיטה הזאת חורג מהתקרה שהמחבר עצמו קבע, חמישה עד עשרה אחוזים (פסקה 21 בסיכום). rewrite-map.json רשם את הסתירה והשאיר אותה בלי הערה, אף שפרק המקורות אומר שמקומות לא אחידים בספר מסומנים. למאזין זו נקודת סיכון ממשית.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3394: Never risk more than 5 to 10 percent of your equity total | lines 10058-10059: 12 percent for six pairs" },
+      "proposal": {
+        "old": "כלומר עד שנים עשר אחוזים לשישה.",
+        "new": "כלומר עד שנים עשר אחוזים לשישה. זה יותר מהתקרה הכוללת שהוא עצמו קבע קודם, אבל הוא אינו מתייחס לכך."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הוא רואה כלי מוצלח מאוד לחיזוי." },
+      "problem": "דיקס כותב שהתוצאות כבר הוכיחו את הצלחת הרשתות בחיזוי, אבל אינו מביא תוצאה אחת. בפסקאות 19, 29, 35 ו-51 הסיכום מציין חוסר כזה, וכאן לא, אף שמדובר בתחום שבו למחבר יש מוצר.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 9237-9239: The results have proven that neural networks can be implemented very successfully to forecast the movements" },
+      "proposal": {
+        "old": "הוא רואה כלי מוצלח מאוד לחיזוי.",
+        "new": "הוא רואה כלי מוצלח מאוד לחיזוי, אבל תוצאות שמוכיחות זאת אינן מופיעות בפרק."
+      },
+      "confidence": 0.8
+    }
+  ]
+}

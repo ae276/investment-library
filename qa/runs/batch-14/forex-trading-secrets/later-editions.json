@@ -1,0 +1,32 @@
+{
+  "slug": "forex-trading-secrets",
+  "copy_edition": "McGraw-Hill, 2010 (ISBN 9780071664226)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "רשומת ספרייה מתארת את הספר כהוצאת McGraw-Hill מ-2010, בלי ציון מהדורה. לא נמצאה מהדורה מאוחרת יותר.",
+      "source_url": "https://libopac.nuk.edu.tw/toread/opac/bibliographic_view/250876",
+      "evidence": "New York: McGraw-Hill, c2010; xviii, 318 p.; ISBN 9780071664226."
+    },
+    {
+      "fact_he": "באתר החברה דיקס מוצג כנשיא ומנכ\"ל Premierefx וכמייסד 4x Made Easy, כלומר יש לו עניין מסחרי בתוכנה ובהדרכה למסחר במט\"ח. הדף אינו מתוארך.",
+      "source_url": "https://www.premierefx.com/team.html",
+      "evidence": "Team page: President/CEO of Premierefx, LLC and founder of 4x Made Easy; risk disclaimer refers to the company's software and training."
+    },
+    {
+      "fact_he": "ב-30 באוגוסט 2010 הודיעה ה-CFTC על כללים סופיים למסחר קמעונאי במט\"ח בארצות הברית, בתוקף מ-18 באוקטובר 2010. הם כוללים חובות רישום למי שמציע את המסחר, משדל לקוחות או מנהל עבורם כסף.",
+      "source_url": "https://www.cftc.gov/PressRoom/PressReleases/5883-10",
+      "evidence": "Press release 5883-10: FCM or RFED registration for counterparties; IB, CTA, CPO or AP registration for others."
+    },
+    {
+      "fact_he": "הכללים קובעים פיקדון ביטחון של 2 אחוזים לפחות במטבעות העיקריים ו-5 אחוזים בשאר, ומחייבים את החברות לגלות מדי רבעון איזה שיעור מחשבונות הלקוחות הרוויח.",
+      "source_url": "https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrulefactsheet",
+      "evidence": "\"minimum 2 percent security deposit in the case of major currencies\"; quarterly disclosure of \"the percentage of non-discretionary accounts that realized a profit\""
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "copy_edition comes from qa/copies.json and the task, because the summary had not been written yet. No later edition surfaced; that is absence of evidence, not confirmation. The publisher's product page now redirects to a general McGraw Hill page. REGULATORY CHECK: general web searches only, plus the pages listed here. NFA BASIC, the SEC and CFTC case databases were not queried directly, so 'nothing found' is not a clearance and must not be written in the summary as one. No published CFTC, NFA or SEC action naming this James Dicks was found. Three SEC pages that a search returned (34-53555, lr-14825, 34-53210) carry other names (James R. Dickey, John C. Hicks, James G. Lewis); do not link them to the author. No report of a death was found, but no source was seen that shows his current status either. FOR THE EDITOR: the CFTC rules took effect on 18 October 2010. If the summary gives leverage or registration rules as the book states them, check them against the two CFTC findings and date them to the book."
+}

@@ -1,0 +1,133 @@
+{
+  "book": "chart-your-way-to-profits",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: גרף המחירים הוא התמונה הנאמנה ביותר של מאזן הקונים והמוכרים, ומי שממתין לתבנית שלמה ועובד תמיד עם פקודת עצירה משפר את החלטות הכניסה והיציאה. הסיכום מציג אותה נאמנה, עם הכישלונות והסייגים של המחבר. לא נמצאו תוכן מומצא, ייחוס הפוך או ייעוץ השקעות. שבעת הציטוטים המסומנים תואמים לעותק וקצרים מ-25 מילים. התיקון העיקרי: בתיאור גודל העמדות נשמטו עמדות קרנות הסל, הגדולות פי עשרה ויותר. נבדקו מול העותק הקטעים שבמפת הכתיבה; פרקי הפעלת התוכנה לא נקראו במלואם.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 48, "quote": "ובאופציות חצי מזה, כדי שהפתעה אחת לא תפגע בתיק" },
+      "problem": "נשמט חריג מהותי באותו משפט בריאיון: בקרנות סל הוא מחזיק עמדות של מאה אלף עד מאתיים וחמישים אלף דולר, לפי עוצמת הדעה שלו על הכיוון. בלי זה נדמה שכל העמדות קטנות ואחידות, והפיזור נשמע זהיר יותר משהיה. החריג גם מסייג את הכלל של גודל עמדה אחיד שבפסקה 44. הנימוק של הפתעה אחת נאמר בספר על מניה בודדת.",
+      "evidence": { "url": "book-copy", "location": "lines 12633-12640", "excerpt": "ETF positions at anywhere from $100,000 to $250,000, depending on how strongly I feel about its potential direction" },
+      "proposal": {
+        "old": "ובאופציות חצי מזה, כדי שהפתעה אחת לא תפגע בתיק",
+        "new": "ובאופציות חצי מזה, כדי שהפתעה במניה אחת לא תפגע בתיק. בקרנות סל העמדות שלו היו גדולות בהרבה, בין מאה אלף למאתיים וחמישים אלף דולר, לפי מידת הביטחון שלו בכיוון"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "כשנכתב הספר הוא סחר באופן פעיל" },
+      "problem": "הסיכום אומר שהחברה נמכרה, ומשתמע שהקשר של המחבר לתוכנה הסתיים. בריאיון שבנספח הוא אומר שהוא שם מאז הייסוד, ושהוא עובד על תכונות חדשות של המוצר. זה גילוי רלוונטי בספר שמלמד את התוכנה הזאת. הערה לעורך: proposed_he ב-later-editions.json כולל פרט דומה מהאתר של המחבר (תפקיד בכיר עד 2010). אם הוא מתקבל, לא לכפול.",
+      "evidence": { "url": "book-copy", "location": "lines 12379-12381, 12817-12818", "excerpt": "1992 when I founded Prophet, which is where I've been ever since" },
+      "proposal": {
+        "old": "כשנכתב הספר הוא סחר באופן פעיל",
+        "new": "בריאיון משנת אלפיים ותשע, שמצורף לספר, הוא מספר שהוא עדיין עובד על תכונות חדשות למוצר. כשנכתב הספר הוא סחר באופן פעיל"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "מניה שזינקה בלי תחנות צפויה ליפול מהר, וזו שטיפסה במדרגות תיעצר בהן גם בירידה" },
+      "problem": "כלל תחזית בקול הסיכום ובלשון ודאית. הספר מדבר על נטייה ועל סבירות גבוהה יותר.",
+      "evidence": { "url": "book-copy", "location": "lines 8944-8948", "excerpt": "it is more likely that the stock will pause during its descent at those levels as well" },
+      "proposal": {
+        "old": "מניה שזינקה בלי תחנות צפויה ליפול מהר, וזו שטיפסה במדרגות תיעצר בהן גם בירידה",
+        "new": "לדבריו, מניה שזינקה בלי תחנות נוטה ליפול מהר, וזו שטיפסה במדרגות עשויה להתעכב בהן גם בירידה"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "המהלך הבא צפוי לדבריו להיות חזק יותר" },
+      "problem": "נשמט הסייג של המחבר: במניה שאינה הולכת לשום כיוון הסרט נשאר דחוס והוא רעש בלבד. בלי הסייג, צפיפות נשמעת תמיד כסימן למהלך חזק.",
+      "evidence": { "url": "book-copy", "location": "lines 3626-3628", "excerpt": "The Ribbon Study is just noise for a stock that isn't heading in any particular direction" },
+      "proposal": {
+        "old": "המהלך הבא צפוי לדבריו להיות חזק יותר",
+        "new": "המהלך הבא צפוי לדבריו להיות חזק יותר. אבל במניה שאין לה כיוון, הסרט הדחוס הוא בעיניו רעש בלבד"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "נייט מבהיר שהן אינן חוזות את ההמשך" },
+      "problem": "חד יותר מהספר. נייט כותב שהרצועות אינן מועילות במיוחד לחיזוי, ומוסיף מיד שהן מלמדות איזה כיוון סביר יותר.",
+      "evidence": { "url": "book-copy", "location": "lines 3563-3572", "excerpt": "aren't particularly useful for ascertaining future price movements" },
+      "proposal": {
+        "old": "נייט מבהיר שהן אינן חוזות את ההמשך",
+        "new": "נייט מבהיר שהן אינן מועילות במיוחד לחיזוי ההמשך"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "גם לאחר תבנית יורדת וגם לאחר עולה, צורה גדולה וארוכה, שבאה אחרי מהלך ניכר, נחשבת אצלו חזקה יותר" },
+      "problem": "המהלך שלפני התבנית מוצג כתוספת עוצמה. בספר הוא תנאי: בלעדיו אין לשבירה פוטנציאל של ממש. גם הפתיחה, לאחר תבנית יורדת, אינה ברורה: הכוונה לשתי הגרסאות של התבנית.",
+      "evidence": { "url": "book-copy", "location": "lines 8629-8633, 9113-9125", "excerpt": "A vital prerequisite for fat profit potential with the H&S pattern is a major increase in price preceding the pattern" },
+      "proposal": {
+        "old": "גם לאחר תבנית יורדת וגם לאחר עולה, צורה גדולה וארוכה, שבאה אחרי מהלך ניכר, נחשבת אצלו חזקה יותר",
+        "new": "בשתי הגרסאות, צורה ארוכה נחשבת אצלו חזקה יותר, ומהלך ניכר לפניה הוא תנאי לרווח גדול"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "שמפחית מקו הצוואר את גובה הראש" },
+      "problem": "החישוב אינו ברור. מפחיתים את ההפרש שבין הפסגה לקו הצוואר, ולא את מחיר הפסגה. לפי הניסוח הנוכחי אפשר להבין שהתוצאה שלילית תמיד, וזו בדיוק הטענה שהסיכום מביא נגד השיטה.",
+      "evidence": { "url": "book-copy", "location": "lines 8415-8428", "excerpt": "taking the difference between the peak of the stock and the value of the stock at the neckline" },
+      "proposal": {
+        "old": "שמפחית מקו הצוואר את גובה הראש",
+        "new": "שמפחית מקו הצוואר את המרחק בינו לבין פסגת הראש"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "שפירושו לצפות" },
+      "problem": "לצפות נשמע גם כניבוי או ציפייה, וזה הפוך מכוונת המחבר: הספקולנט מתבונן במה שלפניו.",
+      "evidence": { "url": "book-copy", "location": "lines 8152-8156", "excerpt": "the Latin verb speculare, which means \"to observe.\" It does not mean \"to gamble.\"" },
+      "proposal": { "old": "שפירושו לצפות", "new": "שפירושו להתבונן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "ורווחים קטנים אינם מכסים הפסדים גדולים" },
+      "problem": "כמעט תרגום מילולי של משפט מהספר, בקול הסיכום ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 12126-12127", "excerpt": "small profits can never pay for large losses" },
+      "proposal": {
+        "old": "ורווחים קטנים אינם מכסים הפסדים גדולים",
+        "new": "ולדברי נייט, מי שנוהג כך רואה את התיק שלו מתכווץ"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 42, "quote": "המינוף הוא חרב פיפיות" },
+      "problem": "דימוי של המחבר בקול הסיכום, בלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 11654-11656", "excerpt": "leverage is a two-edged sword" },
+      "proposal": { "old": "המינוף הוא חרב פיפיות", "new": "את המינוף הוא מכנה חרב פיפיות" },
+      "confidence": 0.75
+    }
+  ]
+}

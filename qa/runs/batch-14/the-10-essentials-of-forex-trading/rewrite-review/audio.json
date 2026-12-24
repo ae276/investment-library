@@ -1,0 +1,80 @@
+{
+ "book": "the-10-essentials-of-forex-trading",
+ "reviewer": "audio",
+ "scores": {
+  "audio": 4
+ },
+ "gates": {
+  "audio": "pass"
+ },
+ "summary": "ממצא lint אחד, שגוי (הספרות בשם הספר המקורי בפתיחה). הבעיה הבולטת: \"מתארך\".",
+ "findings": [
+  {
+   "id": "lint-01",
+   "dimension": "audio",
+   "rule": 1,
+   "severity": "major",
+   "location": {
+    "paragraph": 1,
+    "quote": "10"
+   },
+   "problem": "ה-lint סימן את הספרות בשם הספר המקורי בפתיחה, שמותר בלועזית",
+   "lint_false_positive": true,
+   "confidence": 0.95
+  },
+  {
+   "id": "audio-01",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "major",
+   "location": {
+    "paragraph": 8,
+    "quote": "את הגרסה המודרנית שלו מתארך מרטינז לשנת אלף תשע מאות שבעים ושלוש בערך."
+   },
+   "problem": "\"מתארך\" עלול להיקרא \"מִתְאָרֵך\" (נעשה ארוך) במקום \"מְתַאֲרֵך\" (קובע תאריך)",
+   "proposal": {
+    "old": "את הגרסה המודרנית שלו מתארך מרטינז לשנת אלף תשע מאות שבעים ושלוש בערך.",
+    "new": "לפי מרטינז, הגרסה המודרנית שלו מתחילה בערך בשנת אלף תשע מאות שבעים ושלוש."
+   },
+   "confidence": 0.85
+  },
+  {
+   "id": "audio-02",
+   "dimension": "audio",
+   "rule": 10,
+   "severity": "minor",
+   "location": {
+    "paragraph": 9,
+    "quote": "ביחידה שנקראת פיפ,"
+   },
+   "problem": "\"פיפ\" בלי ניקוד עלול להיקרא \"פִיף\"",
+   "proposal": {
+    "old": "ביחידה שנקראת פיפ,",
+    "new": "ביחידה שנקראת פִּיפּ,"
+   },
+   "confidence": 0.7
+  },
+  {
+   "id": "audio-03",
+   "dimension": "audio",
+   "rule": 11,
+   "severity": "minor",
+   "location": {
+    "paragraph": 22,
+    "quote": "הגיע לכשלוש מאות ושישים מיליון דולר"
+   },
+   "problem": "צירופים שקשים להגייה ולשמיעה",
+   "proposals": [
+    {
+     "old": "הגיע לכשלוש מאות ושישים מיליון דולר",
+     "new": "הגיע לבערך שלוש מאות ושישים מיליון דולר"
+    },
+    {
+     "old": "הוא מזכיר ששמשת המכונית גדולה",
+     "new": "הוא מזכיר שהשמשה הקדמית של המכונית גדולה"
+    }
+   ],
+   "confidence": 0.55
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "book": "the-10-essentials-of-forex-trading",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית טבעית וקולחת, והמונחים עקביים. כל הממצאים קטנים, ובראשם ״מניח״ בהוראה של הצבת פקודה וכמה משפטים מגושמים.",
+  "findings": [
+    {"id": "language-01", "dimension": "language", "severity": "minor", "location": {"paragraph": 28, "quote": "מניח, לפי הספר, את העצירה"}, "problem": "״מניח, לפי הספר״ נשמע כ״משער״. על פקודה עדיף ״מציב״.", "proposal": {"old": "מניח, לפי הספר, את העצירה מעל השיא האחרון", "new": "מציב, לפי הספר, את העצירה מעל השיא האחרון"}, "confidence": 0.85},
+    {"id": "language-02", "dimension": "language", "severity": "minor", "location": {"paragraph": 16, "quote": "לכן את פקודת העצירה הוא מניח מראש"}, "problem": "״להניח פקודה״ אינו צירוף טבעי.", "proposal": {"old": "לכן את פקודת העצירה הוא מניח מראש", "new": "לכן את פקודת העצירה הוא מציב מראש"}, "confidence": 0.75},
+    {"id": "language-03", "dimension": "language", "severity": "minor", "location": {"paragraph": 33, "quote": "ומניחים את פקודת הרווח"}, "problem": "״להניח פקודה״ אינו צירוף טבעי. אותו דבר בפסקאות 21, 40 ו־41.", "proposal": {"old": "ומניחים את פקודת הרווח", "new": "ומציבים את פקודת הרווח"}, "confidence": 0.75},
+    {"id": "language-04", "dimension": "language", "severity": "minor", "location": {"paragraph": 40, "quote": "מניחים פקודת קנייה חמש עשרה נקודות מעל התחום"}, "problem": "״מניחים פקודה״ אינו טבעי.", "proposal": {"old": "מניחים פקודת קנייה חמש עשרה נקודות", "new": "מציבים פקודת קנייה חמש עשרה נקודות"}, "confidence": 0.75},
+    {"id": "language-05", "dimension": "language", "severity": "minor", "location": {"paragraph": 41, "quote": "וגם לא הניח עצירה"}, "problem": "״להניח עצירה״ אינו טבעי.", "proposal": {"old": "וגם לא הניח עצירה", "new": "וגם לא הציב עצירה"}, "confidence": 0.75},
+    {"id": "language-06", "dimension": "language", "severity": "minor", "location": {"paragraph": 21, "quote": "מי שמכר בחסר הניח את ההגנה שלו"}, "problem": "״הניח את ההגנה״ אינו טבעי.", "proposal": {"old": "מי שמכר בחסר הניח את ההגנה שלו", "new": "מי שמכר בחסר הציב את ההגנה שלו"}, "confidence": 0.7},
+    {"id": "language-07", "dimension": "language", "severity": "minor", "location": {"paragraph": 8, "quote": "אין לו בניין או רצפת מסחר"}, "problem": "״לו״ בא מיד אחרי אזכור שוק האג״ח ושוק המניות, ולא ברור לאיזה שוק הכוונה.", "proposal": {"old": "אין לו בניין או רצפת מסחר", "new": "לשוק המטבעות אין בניין או רצפת מסחר"}, "confidence": 0.85},
+    {"id": "language-08", "dimension": "language", "severity": "minor", "location": {"paragraph": 11, "quote": "בית שישיג רק מאה ושישים"}, "problem": "״בית שישיג״ קשה להבנה: נשמע כאילו הבית משיג משהו.", "proposal": {"old": "הוא חייב לקנות במאה ושמונים אלף בית שישיג רק מאה ושישים", "new": "הוא חייב לקנות במאה ושמונים אלף בית שאפשר למכור רק במאה ושישים אלף"}, "confidence": 0.9},
+    {"id": "language-09", "dimension": "language", "severity": "minor", "location": {"paragraph": 17, "quote": "מספרות אותו סיפור"}, "problem": "חסרה מילת היחס ״את״.", "proposal": {"old": "מספרות אותו סיפור", "new": "מספרות את אותו סיפור"}, "confidence": 0.9},
+    {"id": "language-10", "dimension": "language", "severity": "minor", "location": {"paragraph": 19, "quote": "הסגירה שלו היא קנייה"}, "problem": "״סגירה״ משמשת כאן לסגירת עסקה, בזמן שבפסקאות הנרות היא מחיר הסגירה. המשפט מבלבל בשמיעה.", "proposal": {"old": "הסגירה שלו היא קנייה, ולכן היא מוסיפה דלק לתפנית", "new": "כדי לסגור אותה הוא קונה, ולכן הוא מוסיף דלק לתפנית"}, "confidence": 0.7},
+    {"id": "language-11", "dimension": "language", "severity": "minor", "location": {"paragraph": 40, "quote": "ולשיטתו הכול תלוי בכך שבאמת צפויה הודעה"}, "problem": "״לשיטתו״ נשמע כ״לדעתו״, אבל הכוונה לשיטת המסחר שמתוארת.", "proposal": {"old": "ולשיטתו הכול תלוי בכך שבאמת צפויה הודעה", "new": "והשיטה כולה תלויה בכך שבאמת צפויה הודעה"}, "confidence": 0.75},
+    {"id": "language-12", "dimension": "language", "severity": "minor", "location": {"paragraph": 44, "quote": "דורש אחר כך פי חמישה זמן"}, "problem": "״פי חמישה זמן״ מגושם.", "proposal": {"old": "דורש אחר כך פי חמישה זמן כדי להתאושש", "new": "דורש אחר כך זמן התאוששות ארוך פי חמישה"}, "confidence": 0.85},
+    {"id": "language-13", "dimension": "language", "severity": "style", "location": {"paragraph": 9, "quote": "ביחידה שנקראת פיפ"}, "problem": "בסיכומים אחרים המונח כתוב בניקוד, ״פִּיפּ״.", "proposal": {"old": "ביחידה שנקראת פיפ,", "new": "ביחידה שנקראת פִּיפּ,"}, "confidence": 0.6}
+  ],
+  "glossary_candidates": []
+}

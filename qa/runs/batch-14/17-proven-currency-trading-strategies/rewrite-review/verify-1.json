@@ -1,0 +1,9 @@
+{
+  "book": "17-proven-currency-trading-strategies",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 4, "structure": 5, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "החלת כל השינויים שב-decisions.json על before.md נותנת בדיוק את הקובץ הנוכחי: אין שינוי בלי הכרעה, אין הכרעה שלא הוחלה, וה-front matter לא השתנה. השינויים העובדתיים אומתו בעותק, ו-lint נקי. הגילוי על תפקידי המחבר תואם את דף ההוצאה, ניטרלי, בלשון עבר, מסומן בקול כפרט שאינו בספר, ובלי שם הברוקר. דף ההוצאה נקרא דרך WebFetch, שהחזיר פרפרזה של עותק שמור ולא ציטוט מילולי; גישה ישירה לדף נחסמה. הציונים 4 נובעים מהשאלות הפתוחות לאסף: כיסוי בגלל blurb חסר (q2), ועברית בגלל הספרות ב-title_he (q1)."
+}

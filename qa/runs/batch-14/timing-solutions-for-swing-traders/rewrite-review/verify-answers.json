@@ -1,0 +1,21 @@
+{
+  "book": "timing-solutions-for-swing-traders",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "השינוי היחיד בגוף ובפרק המקורות הוא אישימוקו שנכתב איצ'ימוקו, פעם אחת בכל אחד; הוא מכוסה בהכרעת answers ולא נשאר מופע ישן. שדה author (q2) תואם לעותק (שורות 265-266, 5770, 5790), וה-blurb (q1) זהה לנוסח שאושר ונבדק מול העותק: נתוני סוף יום (207), פרק האסטרולוגיה של טרייד (165) והסתייגויות (269-285). לא נוסף מידע ממהדורות מאוחרות, ולכן לא נדרשה בדיקת מקור חיצוני. lint נקי, וב-blurb אין ציווי או ייעוץ. qa/glossary.yml נבדק אחרי העדכון: לכל מועמד שמופיע בגוף יש ערך שחל על הספר."
+}

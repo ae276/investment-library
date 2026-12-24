@@ -1,0 +1,39 @@
+{
+  "book": "dave-landry-on-swing-trading",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "העותק נקרא במלואו, וכל 51 הפסקאות נבדקו מולו (כ-180 טענות, ספירה משוערת). לא נמצאה טענה שסותרת את הספר בעובדה מרכזית או משנית. 2 אי-דיוקים קלים והערת ניסוח אחת; כל השאר אומת, ואין טענה שלא ניתנת לאימות. תאריכי הגרפים וטבלאות התוצאות שה-OCR שיבש נבדקו על תמונות העמודים (עמודי PDF 15, 27, 37, 43, 54, 101-103, 145, 150, 155) ונמצאו נכונים. ב-later-editions.json ההמלצה היא none ו-proposed_he ריק, ולכן לא היה בו נוסח לבדיקה. לא נעשו חיפושים ברשת.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "ברשימה של שבעה עשר כללים, האחרון מפנה בחזרה לכלל הזה." },
+      "problem": "כלל 17 מפנה לכלל 5, הגבלת הפסדים בפקודת עצירה. בפסקה, הכלל האחרון שהוצג לפני המשפט הוא גבול שני האחוזים מהחשבון, שהוא כלל 11 בספר. המאזין עלול להבין ש'הכלל הזה' הוא גבול שני האחוזים.",
+      "evidence": { "url": "book-copy", "location": "שורות 462-471, 595-596, 652", "excerpt": "17. Re-Read Rule #5!" },
+      "proposal": { "old": "האחרון מפנה בחזרה לכלל הזה", "new": "האחרון מפנה בחזרה לכלל של פקודת העצירה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "מחיר המניה צריך להיות מעל עשרים דולר, ורצוי מעל שלושים" },
+      "problem": "הסף בספר כולל את המספרים עצמם: עשרים דולר, ורצוי שלושים או יותר. 'מעל' מוציא אותם. ההבדל קטן ואינו משנה את הטיעון.",
+      "evidence": { "url": "book-copy", "location": "שורות 1061-1062, עמוד PDF 43", "excerpt": "I suggest only trading in stocks priced $20 and preferable $30 or higher." },
+      "proposal": { "old": "צריך להיות מעל עשרים דולר, ורצוי מעל שלושים", "new": "צריך להיות עשרים דולר לפחות, ורצוי שלושים ומעלה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 34, "quote": "הראשונה משתמשת במתנד שפרסמה לינדה ראשקי" },
+      "problem": "הספר אומר שראשקי הפכה את המתנד לפופולרי. 'פרסמה' יכול להישמע כאילו היא זו שהציגה אותו לראשונה, והספר אינו טוען זאת.",
+      "evidence": { "url": "book-copy", "location": "שורות 3649-3652", "excerpt": "This oscillator, popularized by Linda Raschke, co-author of Street Smarts" },
+      "proposal": { "old": "במתנד שפרסמה לינדה ראשקי", "new": "במתנד שהתפרסם בזכות לינדה ראשקי" },
+      "confidence": 0.6
+    }
+  ]
+}

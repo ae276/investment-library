@@ -1,0 +1,21 @@
+{
+  "book": "forex-for-beginners",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "שינויי ה-front matter זהים לנוסח שאסף אישר, והגוף זהה ל-HEAD. ה-blurb (q1) נבדק מול העותק: אופק של 3 עד 12 שבועות ושילוב ניתוח יסודי וטכני (שורות 5067-5077), מינוף מופרז ומסחר יתר (6855, 6925-6927). לא נוסף מידע ממהדורות מאוחרות, ולכן לא נדרשה בדיקת מקור חיצוני. lint נקי, וב-blurb אין ציווי או ייעוץ. qa/glossary.yml נבדק אחרי העדכון: לכל מועמד שמופיע בגוף יש ערך שחל על הספר. ההגייה של 'קריצר' לא אומתה, וכדאי להאזין לדגימה לפני ההקלטה."
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "17-proven-currency-trading-strategies",
+  "copy_edition": "Wiley, 2013 (ISBN 9781118385517)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "בדף ההוצאה מופיעה מהדורה ראשונה בלבד, מפברואר 2013. לא נמצאה מהדורה מאוחרת יותר.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/17-proven-currency-trading-strategies-978-1-118-38551-7",
+      "evidence": "1st edition, February 2013, 272 pages, hardcover, ISBN 978-1-118-38551-7."
+    },
+    {
+      "fact_he": "בזמן צאת הספר היה סינג מנכ\"ל FX1 Academy, חברת הדרכה למסחר במט\"ח, וגם מנהל ההדרכה של הברוקר FXPRIMUS. כלומר, היה לו עניין מסחרי בתחום.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/17-proven-currency-trading-strategies-978-1-118-38551-7",
+      "evidence": "Author note: founder and CEO of FX1 Academy; director of training and education at FXPRIMUS, a forex broker."
+    },
+    {
+      "fact_he": "ספרו המאוחר יותר, על 12 מפתחות לחופש בפורקס, הוא ספר נפרד. ביוני 2016 הושק בסין תרגום של הספר ההוא, ולא של הספר שלנו.",
+      "source_url": "https://www.financemagnates.com/forex/brokers/fullerton-markets-ceo-mario-singh-on-fx-book-launch-in-china/",
+      "evidence": "Finance Magnates, 11 July 2016: the 12-keys book follows 17 Proven Currency Trading Strategies; Chinese edition from China Machine Press."
+    },
+    {
+      "fact_he": "לפי אתר החדשות FX News Group, סינג ייסד את הברוקר Fullerton Markets ב-2015, היה המנכ\"ל שלו ומ-2022 היושב ראש. בינואר 2026 דווח שהוא עזב את התפקידים השוטפים לטובת השקעות בחברות צעירות.",
+      "source_url": "https://fxnewsgroup.com/forex-news/retail-forex/mario-singh-leaves-fullerton-markets-roles-for-vc-investments-via-masha-ventures",
+      "evidence": "Article of January 19, 2026, based on his LinkedIn profile; now focused on Masha Ventures, Singapore."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "copy_edition comes from qa/copies.json and the task, because the summary had not been written yet. No edition change, so nothing to add. The January 2026 role change rests on one trade news site that relied on LinkedIn; the article itself says he probably still controls the company. If the summary mentions his role, write 'at the time the book was written'. REGULATORY CHECK: general web searches only, plus the pages listed here. NFA BASIC, the SEC and CFTC case databases were not queried directly, so 'nothing found' is not a clearance and must not be written in the summary as one. No published finding against Mario Singh was found. MAS Investor Alert List: NOT VERIFIED. The site returned only 10 of 927 entries or an empty page, so whether Fullerton Markets or FX1 Academy is on it must be checked by hand at mas.gov.sg. CFTC RED List (names of foreign entities, copy of 23 December 2026): Fullerton Markets, FX1 Academy and FXPRIMUS do not appear in the part read, which covers names up to the letter U. The Malaysian Securities Commission update of 3 December 2026 does not name them, but it lists only that update's additions. No report of a death was found."
+}

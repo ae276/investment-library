@@ -1,0 +1,79 @@
+{
+  "book": "chart-your-way-to-profits",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו מול העותק כל הטענות בנות הבדיקה ב-51 הפסקאות, כ-200 לפי אומדן: שנים, מחירים, אחוזים, שמות, כיווני תנועה, תוצאות המסחר של המחבר ושבעת הציטוטים. חמישה ניסוחים אינם מדויקים (כולם minor), והשאר תואמים לעותק. אין טענה בגוף הסיכום שלא ניתנת לאימות. שני ממצאים נוספים עוסקים ב-proposed_he: מומלץ לקצר אותו למשפט אחד ולא להוסיף אותו כלשונו. לא נמצאה מהדורה שלישית בחיפוש.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "פחד מופיע לא פעם לפני תפנית לטובתנו, ויהירות לפני תפנית לרעתנו" },
+      "problem": "הספר אומר שהפחד והיהירות מלווים את התפניות, ולא שהם קודמים להן. הניסוח בסיכום הופך את הכלל לסימן מנבא.",
+      "evidence": { "url": "book-copy", "line": "11944-11946", "excerpt": "fear often accompanies reversals in your favor and hubris often accompanies reversals against your positions" },
+      "proposal": { "old": "פחד מופיע לא פעם לפני תפנית לטובתנו, ויהירות לפני תפנית לרעתנו", "new": "פחד מלווה לא פעם תפנית לטובתנו, ויהירות מלווה לא פעם תפנית לרעתנו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "שמפחית מקו הצוואר את גובה הראש" },
+      "problem": "החישוב מפחית מקו הצוואר את ההפרש בין השיא לקו, ולא את גובה הראש. לפי הניסוח הנוכחי היעד היה יוצא שלילי תמיד, ולא רק בדוגמה אחת.",
+      "evidence": { "url": "book-copy", "line": "8416-8428", "excerpt": "the difference between the peak of the stock and the value of the stock at the neckline and then subtracting that value" },
+      "proposal": { "old": "שמפחית מקו הצוואר את גובה הראש", "new": "שמפחית ממחיר קו הצוואר את המרחק בינו לבין פסגת הראש" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "רצוי מיליון ביום ומעלה" },
+      "problem": "חסרה היחידה. בספר מדובר במיליון מניות ביום, ובפסקה שעוסקת כולה בדולרים המאזין עלול להבין מיליון דולר.",
+      "evidence": { "url": "book-copy", "line": "12041-12043", "excerpt": "securities that trade at least a million shares a day are best" },
+      "proposal": { "old": "הוא מחפש מניות סחירות, רצוי מיליון ביום ומעלה", "new": "הוא מחפש ניירות סחירים, רצוי כאלה שמחזור המסחר בהם הוא מיליון מניות ביום ומעלה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "שפירושו לצפות, ולא להמר" },
+      "problem": "המילה לצפות נשמעת גם במובן של ציפייה לעתיד, ובהקשר של ספקולציה זה המובן הטבעי. בספר הכוונה להתבוננות.",
+      "evidence": { "url": "book-copy", "line": "8152-8154", "excerpt": "which means “to observe.” It does not mean “to gamble.”" },
+      "proposal": { "old": "שפירושו לצפות, ולא להמר", "new": "שפירושו להתבונן, ולא להמר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "יודע טוב יותר מתי להיכנס לעסקה ומתי לצאת" },
+      "problem": "במקום שממנו לקוחה הטענה נייט כותב כמה זמן להישאר בעסקה ומתי לצאת ממנה, ולא מתי להיכנס. הכניסה נדונה בהמשך הספר, ולכן זה אי-דיוק בייחוס בלבד.",
+      "evidence": { "url": "book-copy", "line": "265-267", "excerpt": "how long they should remain in a trade and when they should exit" },
+      "proposal": { "old": "יודע טוב יותר מתי להיכנס לעסקה ומתי לצאת", "new": "יודע טוב יותר כמה זמן להישאר בעסקה ומתי לצאת ממנה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "שנמכרה בשנת אלפיים וחמש" },
+      "problem": "בדיקת proposed_he ב-later-editions.json: לא להוסיף כלשונו. (א) המאומת: שתי הרשומות באתר של נייט, מ-12 וב-29 באפריל 2017, אומרות שהתוכנה עומדת להיסגר וקוראות לשמור את רשימות המעקב. (ב) לא מבוסס: הרמז בסוף הפסקה הראשונה שהתוכנה אינה זמינה היום. הרשומות מודיעות על כוונה, ואין בהן תאריך סגירה. בנוסף, הספר מונה שתי דרכי גישה, Investools ו-thinkorswim (שורות 957-959), ובלוג של TrendSpider, גם הוא מתחרה, כתב רק ב-25 ביוני 2019 ש-thinkorswim החליטה לאחרונה להסיר אותה. (ג) מיותר: הפסקה השנייה חוזרת על הייסוד ועל המכירה, שכבר מופיעים בפסקה 2. החדש בה הוא רק התפקיד עד 2010, שמאומת בביוגרפיה אך אינו נחוץ. (ד) לנייט יש עניין: באחת הרשומות יש הפניה ל-SlopeCharts. לכן די במשפט אחד, מסומן כמידע מחוץ לספר, בלי שם של מוצר חלופי. אפשר גם לוותר עליו, כי הסיכום ממילא מדלג על הוראות ההפעלה. אם מוסיפים, יש להוסיף את שתי הרשומות לפרק המקורות ולהחיל גם את facts-07.",
+      "evidence": { "url": "https://slopeofhope.com/?p=65410", "excerpt": "is going to be eliminated from existence by those who bought it a dozen years ago" },
+      "proposal": { "old": "שנמכרה בשנת אלפיים וחמש.", "new": "שנמכרה בשנת אלפיים וחמש. ומידע מחוץ לספר: באפריל אלפיים ושבע עשרה כתב נייט באתר שלו שהתוכנה עומדת להיסגר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "לא נוספו לגוף הסיכום טענות מחוץ לספר." },
+      "problem": "תלוי ב-facts-06 בלבד: אם מוסיפים את המשפט על סגירת התוכנה, ההצהרה הזאת בפרק המקורות נעשית שגויה. אם לא מוסיפים, אין מה לשנות.",
+      "evidence": { "url": "https://slopeofhope.com/?p=64816", "excerpt": "the technology bought from me a dozen years ago is being put to death" },
+      "proposal": { "old": "לא נוספו לגוף הסיכום טענות מחוץ לספר.", "new": "לגוף הסיכום נוספה טענה אחת מחוץ לספר, על סגירת התוכנה. היא נשענת על רשומות באתר של המחבר, שמפנה שם גם לתוכנת גרפים אחרת, SlopeCharts. מועד הסגירה בפועל לא נבדק." },
+      "confidence": 0.85
+    }
+  ]
+}

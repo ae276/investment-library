@@ -1,0 +1,37 @@
+{
+  "slug": "chart-your-way-to-profits",
+  "copy_edition": "2nd edition, Wiley, 2010 (ISBN 9780470620021)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "המהדורה השנייה יצאה ב-Wiley באוגוסט 2010. לא נמצאה מהדורה שלישית.",
+      "source_url": "https://www.oreilly.com/library/view/chart-your-way/9780470620021/",
+      "evidence": "Second Edition, August 2010, Wiley, ISBN 9780470620021; 18 chapters and two appendices."
+    },
+    {
+      "fact_he": "באפריל 2017 כתב נייט באתרו ש-ProphetCharts, התוכנה שעליה בנוי הספר, עומדת להיסגר בידי מי שקנו אותה.",
+      "source_url": "https://slopeofhope.com/?p=65410",
+      "evidence": "Post of April 29, 2017: \"going to be eliminated from existence by those who bought it a dozen years ago.\""
+    },
+    {
+      "fact_he": "הודעה של Investools על סוף התוכנה החלה להופיע ב-11 באפריל 2017. נייט קרא למשתמשים לייצא את רשימות המעקב שלהם, ועדכון בראש הרשומה מפנה ל-SlopeCharts.",
+      "source_url": "https://slopeofhope.com/?p=64816",
+      "evidence": "Post of April 12, 2017: the notice began appearing the day before; users urged to export watch lists; update points to SlopeCharts."
+    },
+    {
+      "fact_he": "נייט ייסד את Prophet ב-1992. החברה נמכרה ל-Investools בינואר 2005, והוא היה שם סגן נשיא בכיר לטכנולוגיה עד 2010, השנה שבה יצאה המהדורה השנייה.",
+      "source_url": "https://slopeofhope.com/help-about-tim-knight",
+      "evidence": "Author biography: Prophet founded 1992, acquired January 2005; Senior Vice President of Technology at Investools, 2005 to 2010."
+    },
+    {
+      "fact_he": "נייט מנהל את אתר Slope of Hope ומגיש תוכנית יומית ב-tastylive.",
+      "source_url": "https://slopeofhope.com/help-about-tim-knight",
+      "evidence": "Biography: runs Slope of Hope since March 29, 2005; hosts \"Trading Charts with Tim Knight\" (page copy retrieved October 2026)."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "עדכון חשוב למי שרוצה לתרגל לפי הספר נוגע לתוכנה עצמה. באפריל אלפיים ושבע עשרה, כשבע שנים אחרי המהדורה הזאת, כתב טים נייט באתר שלו שתוכנת פרופט צ'ארטס עומדת להיסגר בידי מי שקנו אותה, וקרא למשתמשים לייצא את רשימות המעקב שלהם. לכן כדאי להתייחס להוראות ההפעלה שבספר כאל תיעוד של כלי מאותה תקופה, ולא כאל מדריך לתוכנה שזמינה היום.\n\nגם הקשר של המחבר לתוכנה חשוב להבנת הספר. לפי הביוגרפיה באתר שלו, נייט ייסד את חברת פרופט, החברה נמכרה בשנת אלפיים וחמש, והוא נשאר בתפקיד בכיר אצל הרוכשת עד שנת אלפיים ועשר.",
+  "placement": "Immediately before the heading '## מקורות והיקף הסקירה', or right after the paragraph that introduces ProphetCharts if there is one. The summary was not written yet, so no opening words can be quoted.",
+  "sources_md": "- [Tim Knight, The Death of ProphetCharts, Slope of Hope, 29.4.2017](https://slopeofhope.com/?p=65410)\n- [Tim Knight, Attention ProphetCharts Users, Slope of Hope, 12.4.2017](https://slopeofhope.com/?p=64816)\n- [About Tim Knight, Slope of Hope](https://slopeofhope.com/help-about-tim-knight)",
+  "notes": "copy_edition comes from qa/copies.json and the task, because the summary had not been written yet. This is not a new edition. It is recommended because a listener would otherwise look for a program that its author says was being shut down. The posts announce the closure; the exact shutdown date was not found, so the text says 'about to close' and not 'closed on'. The only source is the author's own site, and he offers a competing product (SlopeCharts), so the text does not recommend it. The biography page lists later books on other subjects, such as Panic, Prosperity, and Progress; they are not editions of this one. REGULATORY CHECK: general web searches only, plus the pages listed here. NFA BASIC, the SEC and CFTC case databases were not queried directly, so 'nothing found' is not a clearance and must not be written in the summary as one. No regulatory action or report of a death surfaced for Tim Knight, but no dedicated regulator search was made for him. If the summary already mentions the closure of ProphetCharts or his link to the company, trim the addition to avoid repetition."
+}
