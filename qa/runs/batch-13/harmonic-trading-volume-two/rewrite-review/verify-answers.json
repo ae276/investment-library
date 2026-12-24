@@ -1,0 +1,21 @@
+{
+  "book": "harmonic-trading-volume-two",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הגוף זהה לחלוטין ל-HEAD. ב-front matter נוסף רק blurb, מילה במילה הנוסח שאושר ב-q1. הוא אומת מול העותק: שוקי הדובים של 2000 ו-2008 (שורות 607-608), התבנית כתמרור ולא כאיתות יחיד (626-628), והתבניות החדשות (228-232). אין בו ציווי או המלצה. lint: 0 ממצאים; 7 ציטוטים, עד 23 מילים. language עלה ל-5 כי המונחים אושרו ב-q2. פתוח מחוץ לקובץ הספר, באחריות המתזמר: ב-qa/glossary.yml אין עדיין אף ערך עם scope לספר הזה, אף שקובץ ההנחיות אומר שהמילון עודכן, וב-q2 אושר להוסיף לו את המונחים."
+}

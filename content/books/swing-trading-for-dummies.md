@@ -3,10 +3,11 @@ id: 592
 title: Swing Trading For Dummies
 title_he: מסחר סווינג למתחילים
 author: Omar Bassal
-author_he: עומר בסל
+author_he: "עומר בסאל"
 year: 2008
 category: trading-hedge-funds
 status: planned
+blurb: "עומר בסאל, שניהל קרנות וכספי לקוחות, מסביר איך סוחרים במהלכים קצרים של ימים עד שבועות. הוא משלב קריאת גרפים עם בדיקה של נתוני החברה, ומקדיש את הפרק שהוא מגדיר כחשוב ביותר לניהול הסיכון. את שלבי המסחר הוא מדגים בשתי עסקאות מאפריל 2008, אחת מהן מפסידה."
 note: מבוא למסחר סווינג
 qa_status: needs-decision
 qa_date: 2026-12-24

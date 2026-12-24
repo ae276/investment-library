@@ -1,0 +1,29 @@
+{
+  "book": "candlestick-and-pivot-point-trading-triggers",
+  "round": "answers",
+  "result": "fail",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [
+    {
+      "id": "verify-answers-01",
+      "severity": "major",
+      "location": "qa/glossary.yml",
+      "problem": "q3 נענתה, וב-decisions.json כתוב שההמלצה הוחלה, אבל מועמדי המילון של הספר לא נוספו: הקובץ לא השתנה מאז HEAD ואין בו אף רשומה מ-batch-13.",
+      "fix": "המתזמר יוסיף כטיוטה, עם scope לספר, את glossary_candidates שב-rewrite-map.json, ויבדוק מול הגוף. אין לשנות את content/books/candlestick-and-pivot-point-trading-triggers.md."
+    }
+  ],
+  "summary": "הגוף זהה תו בתו ל-HEAD, lint נקי, וה-blurb זהה לנוסח שאסף אישר, בלי ציווי או ייעוץ. year שונה ל-2007, כמו בעמוד הזכויות (שורה 75) ובגוף. ה-blurb תואם לעותק: שלוש תבניות המסחר (6655-6658), יציאה בחלקים (8160-8171) ובדיקה על נתוני 2003 עד 2006 (8870-8885). דיוק ומבנה עלו ל-5 כי year תוקן וה-blurb נוסף. הערה שאינה חוסמת: ב-qa/copies.json ה-edition של הספר עדיין 2006, וכדאי לתקן ל-2007 כמו בשני הספרים האחרים שהשנה שלהם תוקנה. result הוא fail רק בגלל המילון; בקובץ הספר אין מה לתקן."
+}

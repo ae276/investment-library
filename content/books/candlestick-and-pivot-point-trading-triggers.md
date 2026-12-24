@@ -4,9 +4,10 @@ title: Candlestick and Pivot Point Trading Triggers
 title_he: "נרות יפניים ונקודות ציר: טריגרים למסחר"
 author: John L. Person
 author_he: "ג'ון פרסון"
-year: 2006
+year: 2007
 category: trading-hedge-funds
 status: planned
+blurb: "ג'ון פרסון משלב נקודות ציר, רמות מחיר שמחושבות מהתקופה הקודמת, עם נרות יפניים. הוא מגדיר שלוש תבניות מסחר, ומסביר מתי לדעתו להיכנס, היכן לקבוע עצירה ואיך לצאת בחלקים. בספר יש גם תוצאות של בדיקות שערך על נתוני עבר."
 note: "מערכי מסחר למניות, מט\"ח וחוזים עתידיים"
 qa_status: needs-decision
 qa_date: 2026-12-24

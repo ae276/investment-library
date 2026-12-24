@@ -1,0 +1,29 @@
+{
+  "book": "inside-the-currency-market",
+  "round": "answers",
+  "result": "fail",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 4,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [
+    {
+      "id": "verify-answers-01",
+      "severity": "major",
+      "location": "qa/glossary.yml",
+      "problem": "q3 נענתה, וב-decisions.json כתוב שההמלצה הוחלה, אבל מועמדי המילון של הספר לא נוספו: הקובץ לא השתנה מאז HEAD ואין בו אף רשומה מ-batch-13.",
+      "fix": "המתזמר יוסיף כטיוטה, עם scope לספר, את glossary_candidates שב-rewrite-map.json, ויבדוק מול הגוף. אין לשנות את content/books/inside-the-currency-market.md."
+    }
+  ],
+  "summary": "הגוף זהה תו בתו ל-HEAD, lint נקי, וה-blurb זהה לנוסח שאסף אישר, בלי ציווי או ייעוץ. year שונה ל-2012, כמו בעמוד הזכויות (שורה 27), וגם edition ב-qa/copies.json. ה-blurb תואם לעותק: סדר הפרקים (הקדמה, 225-275), והאזהרה שרווחים בשוק אחד אינם מבטיחים רווחים באחר (9800). \"2010 בערך\" סביר, אף שיש בספר גם נתונים מעטים מ-2011. הקראה עלתה ל-5 כי q3 נענתה; עדיין כדאי להאזין לדגימה של השם טוומי לפני ההקלטה. result הוא fail רק בגלל המילון; בקובץ הספר אין מה לתקן."
+}

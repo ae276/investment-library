@@ -1,0 +1,29 @@
+{
+  "book": "candlestick-charting-for-dummies",
+  "round": "answers",
+  "result": "fail",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [
+    {
+      "id": "verify-answers-01",
+      "severity": "major",
+      "location": "qa/glossary.yml",
+      "problem": "q2 נענתה, וב-decisions.json כתוב שההמלצה הוחלה, אבל מועמדי המילון של הספר לא נוספו: הקובץ לא השתנה מאז HEAD ואין בו אף רשומה מ-batch-13.",
+      "fix": "המתזמר יוסיף כטיוטה, עם scope לספר, את glossary_candidates שב-rewrite-map.json, ויבדוק מול הגוף. אין לשנות את content/books/candlestick-charting-for-dummies.md."
+    }
+  ],
+  "summary": "הגוף זהה תו בתו ל-HEAD, lint נקי, וה-blurb זהה לנוסח שאסף אישר, בלי ציווי או ייעוץ. ה-blurb תואם לעותק: דוגמה שנכשלה לכל תבנית שהצליחה (שורות 5757-5758), ויציאה שחשובה כמו הכניסה (9954-9955). השנה 2008 תואמת לעמוד הזכויות (28). מבנה עלה ל-5 כי ה-blurb נוסף. result הוא fail רק בגלל המילון; בקובץ הספר אין מה לתקן."
+}
