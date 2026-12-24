@@ -1,0 +1,19 @@
+{
+  "book": "candlestick-and-pivot-point-trading-triggers",
+  "round": 1,
+  "result": "fail",
+  "scores": { "accuracy": 4, "fidelity": 5, "coverage": 5, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [
+    {
+      "severity": "minor",
+      "check": 2,
+      "decision": ["facts-07", "facts-08"],
+      "location": { "paragraph": 55, "quote": "הוא מתייחס שם גם למוצרים שהופיעו רק אחרי המהדורה הראשונה, כמו קרנות סל על תנודתיות ומטבעות קריפטוגרפיים." },
+      "problem": "\"שם\" מפנה למבוא, אבל במקור הדברים נמצאים בפתיחת הפרק הראשון (עמ' 7), לא במבוא. במבוא מוזכרים מוצרי תנודתיות וחוזי מיקרו בלבד, ומטבעות קריפטוגרפיים אינם מוזכרים בו. רק הכלים החדשים (מחזור, חוזק יחסי, רוחב שוק) אכן מופיעים במבוא.",
+      "evidence": { "url": "https://content.e-bookshelf.de/media/reading/L-14368787-204a3d3dcf.pdf", "location": "Chapter 1, לפני הכותרת Importance of a Rule-Based Approach", "excerpt": "the new batch of innovative products, such as Volatility ETFs like the ($VXX)" },
+      "proposal": { "old": "הוא מתייחס שם גם למוצרים שהופיעו", "new": "בפרק הראשון שלה הוא מתייחס גם למוצרים שהופיעו" }
+    }
+  ],
+  "summary": "כל השינויים תואמים את ההכרעות, ה-front matter לא השתנה ו-lint נקי. השינויים העובדתיים אומתו מול העותק, ובהם פסקה 35 (132 מתוך 255 הם 51.8 אחוז, קצת יותר ממחצית). נתוני CFTC (שני אחוזים, בתוקף מ-18.10.2010) אומתו. נמצאה טעות קטנה אחת בפסקה החדשה: מטבעות קריפטוגרפיים וקרנות סל על תנודתיות מופיעים בפרק הראשון של המהדורה השנייה ולא במבוא. ציון הדיוק 4 בשל הטעות הזאת ובשל שדה year (2006 במקום 2007, q1 פתוחה). שני המקורות ברשת נקראו דרך WebFetch, שמחזיר תשובה על הדף ולא את הטקסט המלא."
+}

@@ -1,0 +1,17 @@
+{
+  "book": "candlestick-and-pivot-point-trading-triggers",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית נקייה וברורה, ושמות תבניות הנרות תואמים את המילון. נדרשים רק תיקונים קטנים: משפט שבור אחד בפסקה 36, שמות חברות שנשמעים כמילים עבריות, וכמה ניסוחים.",
+  "findings": [
+    {"id": "language-01", "dimension": "language", "severity": "minor", "location": {"paragraph": 36, "quote": "ומסביר עם הדולר הקנדי"}, "problem": "משפט שבור: \"ומסביר עם\", בלי מושא.", "evidence": {"url": "book-copy", "excerpt": "in the case of the Canadian dollar, saying \"40 percent of bottoms are hammers\" is not equivalent (lines 6616-6617)"}, "proposal": {"old": "ומסביר עם הדולר הקנדי", "new": "ומסביר אותו בדוגמה של הדולר הקנדי"}, "confidence": 0.95},
+    {"id": "language-02", "dimension": "language", "severity": "minor", "location": {"paragraph": 8, "quote": "אפל הייתה צד הקנייה, ודל צד המכירה"}, "problem": "\"ודל\" יישמע כ\"וְדַל\", ו\"אפל\" עלול להיקרא \"אָפֵל\".", "proposal": {"old": "בדוגמה שלו אפל הייתה צד הקנייה, ודל צד המכירה.", "new": "בדוגמה שלו מניית אפל הייתה צד הקנייה, ומניית דל צד המכירה."}, "confidence": 0.9},
+    {"id": "language-03", "dimension": "language", "severity": "minor", "location": {"paragraph": 15, "quote": "אותו סימן משמש אותו גם להפך"}, "problem": "\"אותו סימן משמש אותו ... להפך\" קשה להבנה בשמיעה.", "proposal": {"old": "אותו סימן משמש אותו גם להפך.", "new": "באותו סימן הוא משתמש גם בכיוון ההפוך."}, "confidence": 0.85},
+    {"id": "language-04", "dimension": "language", "severity": "minor", "location": {"paragraph": 45, "quote": "מתחת לשפל הנמוך של עשר התקופות"}, "problem": "חסרה צורת ההפלגה: \"השפל הנמוך ביותר\".", "proposal": {"old": "מתחת לשפל הנמוך של עשר התקופות האחרונות", "new": "מתחת לשפל הנמוך ביותר של עשר התקופות האחרונות"}, "confidence": 0.95},
+    {"id": "language-05", "dimension": "language", "severity": "minor", "location": {"paragraph": 50, "quote": "והעסקה הגרועה הפסידה"}, "problem": "חסרה צורת ההפלגה: \"העסקה הגרועה ביותר\".", "proposal": {"old": "והעסקה הגרועה הפסידה", "new": "והעסקה הגרועה ביותר הפסידה"}, "confidence": 0.95},
+    {"id": "language-06", "dimension": "language", "severity": "style", "location": {"paragraph": 40, "quote": "בקיץ אלפיים וחמש נתנו נתוני יוני"}, "problem": "\"נתנו נתוני\" מכשיל בהקראה.", "proposal": {"old": "נתנו נתוני יוני של טול ברדרס התנגדות שנייה של", "new": "לפי נתוני יוני של טול ברדרס, ההתנגדות השנייה עמדה על"}, "confidence": 0.6}
+  ],
+  "glossary_candidates": [
+    {"en": "John L. Person", "he": "ג'ון פרסון", "variants": []}
+  ]
+}
