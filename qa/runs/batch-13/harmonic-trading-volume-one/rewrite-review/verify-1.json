@@ -1,0 +1,9 @@
+{
+  "book": "harmonic-trading-volume-one",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "החלת 28 ההכרעות (17 accept, 11 modify) על before.md נותנת את הקובץ הנוכחי, חוץ מניקוד הלמ\"ד ב'לְהֶרְסְט', שהוא הנוסח שהוצע ב-audio-02 שהתקבל. ה-front matter לא השתנה וה-lint נקי. השינויים העובדתיים נבדקו מול העותק ונמצאו תואמים. פסקה 29 תואמת לשורות 4057-4125: תיאור ההיסוס מיוחס להרסט, וההיסוס ככישלון ביצוע וההכנה כעזרה מיוחסים לקרני. טענות הדיוק שתוקנו (פסקאות 17, 19, 24, 26, 33) מיוחסות למחבר. structure נשאר 4 כי לספר אין blurb (q1 פתוחה)."
+}

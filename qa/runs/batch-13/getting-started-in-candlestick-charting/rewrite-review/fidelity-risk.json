@@ -1,0 +1,104 @@
+{
+  "book": "getting-started-in-candlestick-charting",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: עדיף ללמוד היטב מעט תבניות היפוך, להבין את הפסיכולוגיה שמאחוריהן, ולקרוא אותן בתוך ההקשר של הניתוח הטכני המערבי. הסיכום מציג אותה נכון, הייחוס למחברת ברור, ולא נמצא תוכן מומצא. ממצא מהותי אחד: בפסקה 24 כלל היציאה של לוגן, שנאמר על מניה שהתרחקה מעל הממוצע, מוצמד למניה שנמצאת הרחק מתחתיו, והכיוון מתהפך. שאר הממצאים הם סייגים שנשמטו. שמונת הציטוטים נבדקו מול העותק, כולם קצרים מ-25 מילים. אין ייעוץ, אין קידום של שירותי המחברת ואין טענה פוגענית על אדם חי.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 24, "quote": "לכן סוחר תנודות שכבר מחזיק את המניה יכול, לדעתה, לשקול יציאה או מכירה חלקית" },
+      "problem": "המשפט בא מיד אחרי מניה שירדה הרחק מתחת לממוצע ושצפויה לחזור כלפי מעלה, והמילים 'את המניה' מפנות אליה. המאזין יבין שלוגן מציעה למכור דווקא שם. בספר הכלל נאמר על מי שמחזיק פוזיציית קנייה במניה שהתרחקה כלפי מעלה, ואינו רוצה לעבור איתה נסיגה.",
+      "evidence": { "url": "book-copy", "line": "4793-4801", "excerpt": "does not wish to hold it through a pullback, once price catches air it may be time to exit, or start scaling out" },
+      "proposal": {
+        "old": "לכן סוחר תנודות שכבר מחזיק את המניה יכול, לדעתה, לשקול יציאה או מכירה חלקית",
+        "new": "במניה שהתרחקה מעל הממוצע המסקנה הפוכה בכיוונה: סוחר תנודות שכבר מחזיק בה, ואינו רוצה לעבור נסיגה, יכול לדעתה לשקול יציאה או מכירה חלקית"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "היא מזהירה גם מפני המסחר שלפני הפתיחה, שבו המסחר עלול להיות דליל בהרבה, וההפרש בין הצעות הקנייה להצעות המכירה רחב יותר" },
+      "problem": "הוצג רק חצי מהעמדה. לוגן מבקשת זהירות, אבל כותבת שיציאה לפני הפתיחה אפשרית במקרים רבים, אם המניה נסחרת אז באופן פעיל.",
+      "evidence": { "url": "book-copy", "line": "5827-5831", "excerpt": "exiting in premarket is a viable option in many instances" },
+      "proposal": {
+        "old": "היא מזהירה גם מפני המסחר שלפני הפתיחה, שבו המסחר עלול להיות דליל בהרבה, וההפרש בין הצעות הקנייה להצעות המכירה רחב יותר",
+        "new": "במסחר שלפני הפתיחה היא מבקשת זהירות, כי הוא עלול להיות דליל בהרבה, וההפרש בין הצעות הקנייה להצעות המכירה רחב יותר. ובכל זאת, אם המניה נסחרת אז באופן פעיל, יציאה בשלב הזה היא בעיניה אפשרות סבירה במקרים רבים"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "ולכן היא מציעה לבדוק כמה אחוזים מייצג המרחק בין שני קווי רשת בגרף" },
+      "problem": "נשמט התנאי שבלעדיו הבדיקה אינה עובדת: סולם לוגריתמי. בסולם הרגיל המרחק בין קווי הרשת קבוע בנקודות, ולא באחוזים.",
+      "evidence": { "url": "book-copy", "line": "3928-3929, 3944-3950", "excerpt": "The logarithmic scale displays the price change as a percentage." },
+      "proposal": {
+        "old": "ולכן היא מציעה לבדוק כמה אחוזים מייצג המרחק בין שני קווי רשת בגרף",
+        "new": "ולכן היא מציעה להציג את הגרף בסולם לוגריתמי, שמודד שינוי באחוזים, ולבדוק כמה אחוזים מייצג המרחק בין שני קווי רשת"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "שבהן המחיר הגיב דווקא לשנייה" },
+      "problem": "המילה 'דווקא' מציגה את הממוצע המעריכי כמי שגבר על הפשוט. במניה שלוגן מביאה כדוגמה המחיר הגיב לשניהם, והמסקנה שלה היא שכדאי לעקוב אחרי שתי הגרסאות.",
+      "evidence": { "url": "book-copy", "line": "6279-6287", "excerpt": "a tendency to obey both the 200-day SMA and the 200-day EMA" },
+      "proposal": { "old": "שבהן המחיר הגיב דווקא לשנייה", "new": "שבהן המחיר הגיב גם לשנייה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "גם אם לא מעל השיא." },
+      "problem": "נשמט הסייג של המחברת: הגרסה הגמישה של ענן כהה מכסה קבילה, אבל האות חזק יותר כשהפתיחה מעל השיא.",
+      "evidence": { "url": "book-copy", "line": "1301-1302, 2053-2055", "excerpt": "it is an acceptable variation, although not quite as strong in some cases" },
+      "proposal": { "old": "גם אם לא מעל השיא.", "new": "גם אם לא מעל השיא, אף שהאות עשוי להיות אז חלש מעט יותר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "מוקדש לניתוח הטכני המערבי שסביבם: מחזור מסחר, מגמות, פערים, תמיכה והתנגדות" },
+      "problem": "החלק השני אינו עוסק רק בניתוח המערבי. הפרק העשירי עוסק בשימוש בתבניות הנרות עצמן, והפרק האחרון הוא תרגול שמשלב את שתי השיטות.",
+      "evidence": { "url": "book-copy", "line": "229-231, 238-240", "excerpt": "Part II of the book shows you how to put candlestick charting to work." },
+      "proposal": {
+        "old": "מוקדש לניתוח הטכני המערבי שסביבם: מחזור מסחר, מגמות, פערים, תמיכה והתנגדות",
+        "new": "מוקדש בעיקר לניתוח הטכני המערבי שסביבם, כלומר מחזור מסחר, מגמות, פערים, תמיכה והתנגדות, ולשילוב שלו עם הנרות"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 14, "quote": "כבר לא נחשב בעיניה אות היפוך" },
+      "problem": "חריף מעט מהמקור. לוגן כותבת שלכוכב הנופל הייתה משמעות מועטה כאות היפוך, ולא שאינו אות.",
+      "evidence": { "url": "book-copy", "line": "2902-2904", "excerpt": "so it had little significance as a bearish reversal signal" },
+      "proposal": { "old": "כבר לא נחשב בעיניה אות היפוך", "new": "כבר היה בעיניה חסר משמעות כמעט כאות היפוך" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 22, "quote": "מי שרואה מגמה אחת צריך לזכור שהיא מורכבת ממגמות קטנות יותר" },
+      "problem": "הנחיה בקול הסיכום, בלי ייחוס. בספר זו אבחנה של המחברת, והיא מסויגת: כך בדרך כלל, ולא תמיד.",
+      "evidence": { "url": "book-copy", "line": "4505-4510", "excerpt": "you’ll usually find that it is really several intermediate-term trends and periods of consolidation strung together" },
+      "proposal": {
+        "old": "מי שרואה מגמה אחת צריך לזכור שהיא מורכבת ממגמות קטנות יותר",
+        "new": "לוגן מזכירה גם שמגמה ארוכה מורכבת בדרך כלל ממגמות קטנות יותר"
+      },
+      "confidence": 0.7
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "book": "harmonic-trading-volume-one",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-170 טענות (ספירה משוערת) מול העותק, שנקרא מתחילת הספר ועד סוף פרק הסיום. 5 אי-דיוקים קטנים (minor), אף טענה לא נשארה בלתי ניתנת לאימות, וכל השאר אומתו. כל יחסי פיבונאצ'י נבדקו לכל תבנית ונמצאו נכונים: הברק (נסיגה 0.382 עד 0.886; חלופי 1.27 או 1.618; מושלם 0.618), העטלף (נקודת אמצע מתחת ל-0.618, רצוי 0.50; סיום 0.886; מושלם 0.50), גרטלי (0.618 ו-0.786, ברק שווה), הסרטן (0.618 או פחות; 1.618), הסרטן העמוק (0.886 או מעט יותר; 1.618), הפרפר (0.786; 1.27, בלי 1.618). שבעת הציטוטים, התאריכים, המחירים וכיווני התנועה בדוגמאות תואמים לעותק. לא נעשה חיפוש ברשת: אין בגוף הסיכום טענה מחוץ לספר, וב-later-editions.json ההמלצה היא none ו-proposed_he ריק, ולכן לא היה נוסח לבדוק ומקורותיו לא נפתחו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "ושלישי מהשוואת האורך של שני המהלכים שמובילים אל הסיום" },
+      "problem": "היעד השלישי הוא AB=CD, כלומר השוואה בין המהלך השני למהלך הרביעי. הניסוח 'שני המהלכים שמובילים אל הסיום' עלול להישמע כשני המהלכים האחרונים, השלישי והרביעי, וזו אינה ההשוואה שבספר.",
+      "evidence": { "url": "book-copy", "line": "1366-1367 (page 52)", "excerpt": "the initial price segment is partially retraced and followed by an equidistant move from the completion of the pullback" },
+      "proposal": { "old": "ושלישי מהשוואת האורך של שני המהלכים שמובילים אל הסיום", "new": "ושלישי מהשוואת האורך של המהלך השני והמהלך הרביעי, שהולכים באותו כיוון" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "שגלי מחיר סמוכים נוטים להיות קשורים זה לזה ביחס של מספר שלם וקטן" },
+      "problem": "העיקרון של הרסט עוסק במשכי המחזור (periods) של הגלים, לא בגלים או בגודלם. קרני הוא שמרחיב אותו למהלכי מחיר.",
+      "evidence": { "url": "book-copy", "line": "1274-1275 (page 49)", "excerpt": "The periods of neighboring waves in price action tend to be related by a small whole number." },
+      "proposal": { "old": "שגלי מחיר סמוכים נוטים להיות קשורים", "new": "שמשכי הזמן של גלי מחיר סמוכים נוטים להיות קשורים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "הוא מספר שהחמיץ תבניות גדולות במסחר היומי" },
+      "problem": "בספר מדובר בתבניות תוך-יומיות. 'במסחר היומי' מתבלבל עם 'תבנית בגרף יומי', שמופיעה באותה פסקה במשמעות אחרת.",
+      "evidence": { "url": "book-copy", "line": "4044-4046 (page 187)", "excerpt": "missed an anticipated completion of a major intra-day pattern in the index futures like the S&P 500" },
+      "proposal": { "old": "תבניות גדולות במסחר היומי", "new": "תבניות חשובות שנבנו בתוך יום מסחר אחד" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "והזניח את שני האחרים" },
+      "problem": "ההודאה חזקה מזו שבספר. קרני כותב ששני התחומים לא טופלו די הצורך, לא שהוזנחו.",
+      "evidence": { "url": "book-copy", "line": "335-336 (page 16)", "excerpt": "Admittedly, the other two aspects of Harmonic Trading, trade execution and trade management, were not sufficiently addressed." },
+      "proposal": { "old": "והזניח את שני האחרים", "new": "ולא הרחיב די בשני האחרים" },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "לכרך השני, שהיה אז בהכנה, הוא הבטיח" },
+      "problem": "העותק סותר את עצמו: פרק הסיום אומר שהכרך השני בשלבי פיתוח (שורה 5774), אבל דף המחבר מונה גרסה קודמת של שני הכרכים, מ-2004 ומ-2007. כדאי לייחס את הקביעה למחבר ולא לקבוע אותה כעובדה.",
+      "evidence": { "url": "book-copy", "line": "139-141 (page 10)", "excerpt": "Harmonic Trading of the Financial Markets: Volume One (2004), and Harmonic Trading of the Financial Markets: Volume Two (2007)" },
+      "proposal": { "old": "לכרך השני, שהיה אז בהכנה, הוא הבטיח", "new": "לכרך השני, שלדבריו כבר היה בהכנה, הוא הבטיח" },
+      "confidence": 0.7
+    }
+  ]
+}

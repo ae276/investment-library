@@ -1,0 +1,26 @@
+{
+  "book": "harmonic-trading-volume-one",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית תקינה, רהוטה ואחידה. שמות התבניות (הברק, גרטלי, הפרפר, שלוש הדחיפות) תואמים את trade-what-you-see ואת המילון. נמצאו כמה תיקוני מילים וניסוח קטנים.",
+  "findings": [
+    {"id": "language-01", "dimension": "language", "severity": "minor", "location": {"paragraph": 44, "quote": "הפערים הישנים ונפח המסחר"}, "problem": "המונח המקובל בספרי הספרייה הוא 'מחזור המסחר'.", "proposal": {"old": "ונפח המסחר", "new": "ומחזור המסחר"}, "confidence": 0.9},
+    {"id": "language-02", "dimension": "language", "severity": "minor", "location": {"paragraph": 34, "quote": "ובחודש שבא אחר כך יותר מהכפילה את עצמה"}, "problem": "'המניה הכפילה את עצמה' אינו ניסוח תקין; מה שהוכפל הוא המחיר.", "evidence": {"url": "book-copy", "excerpt": "שורות 4693-4694: RHAT eventually rallied considerably higher, more than doubling in the following month."}, "proposal": {"old": "ובחודש שבא אחר כך יותר מהכפילה את עצמה", "new": "ובחודש שבא אחר כך מחירה יותר מהוכפל"}, "confidence": 0.85},
+    {"id": "language-03", "dimension": "language", "severity": "minor", "location": {"paragraph": 31, "quote": "מכאן העצות הנפשיות שלו"}, "problem": "'עצות נפשיות' אינו צירוף תקין.", "proposal": {"old": "מכאן העצות הנפשיות שלו.", "new": "מכאן העצות שלו בצד הנפשי."}, "confidence": 0.85},
+    {"id": "language-04", "dimension": "language", "severity": "minor", "location": {"paragraph": 24, "quote": "בשבוע שבו המחיר בחן את האזור, הוא גם סיים את השבוע מתחתיו"}, "problem": "'בשבוע שבו... הוא גם סיים את השבוע' כפול ומגושם.", "proposal": {"old": "בשבוע שבו המחיר בחן את האזור, הוא גם סיים את השבוע מתחתיו", "new": "באותו שבוע שבו המחיר בחן את האזור, הוא גם נסגר מתחתיו"}, "confidence": 0.85},
+    {"id": "language-05", "dimension": "language", "severity": "minor", "location": {"paragraph": 42, "quote": "מכירה של נייר שְׁאוּל"}, "problem": "'נייר שאול' עלול להישמע כדף נייר; המונח הוא 'נייר ערך'.", "proposal": {"old": "מכירה של נייר שְׁאוּל", "new": "מכירה של נייר ערך שְׁאוּל"}, "confidence": 0.85},
+    {"id": "language-06", "dimension": "language", "severity": "minor", "location": {"paragraph": 42, "quote": "פרפר של קנייה קפץ תשעה דולר"}, "problem": "חסרה מילת יחס, וגם 'פרפר קפץ' מטעה: המניה היא שעלתה.", "proposal": {"old": "פרפר של קנייה קפץ תשעה דולר", "new": "אחרי פרפר של קנייה המחיר קפץ בתשעה דולר"}, "confidence": 0.85},
+    {"id": "language-07", "dimension": "language", "severity": "minor", "location": {"paragraph": 38, "quote": "המניה פתחה בפער כלפי מעלה"}, "problem": "מניה 'נפתחת' בפער, כמו בשאר הספרים.", "proposal": {"old": "המניה פתחה בפער כלפי מעלה", "new": "המניה נפתחה בפער כלפי מעלה"}, "confidence": 0.9},
+    {"id": "language-08", "dimension": "language", "severity": "style", "location": {"paragraph": 19, "quote": "כאן ברור היכן טעו"}, "problem": "'היכן טעו' בלי נושא ברור.", "proposal": {"old": "כאן ברור היכן טעו:", "new": "כאן ברור מתי מדובר בטעות:"}, "confidence": 0.6},
+    {"id": "language-09", "dimension": "language", "severity": "style", "location": {"paragraph": 45, "quote": "הפרפר חורג למאה עשרים ושבעה, והסרטן למאה שישים ושניים"}, "problem": "'חורג ל' אינו צירוף תקין.", "proposal": {"old": "הפרפר חורג למאה עשרים ושבעה", "new": "הפרפר חורג עד מאה עשרים ושבעה אחוזים"}, "confidence": 0.65},
+    {"id": "language-10", "dimension": "language", "severity": "style", "location": {"paragraph": 40, "quote": "ולקצץ אותם כשהם עדיין קטנים"}, "problem": "את ההפסד 'קוטעים'; 'לקצץ' פירושו להקטין.", "proposal": {"old": "ולקצץ אותם כשהם עדיין קטנים", "new": "ולקטוע אותם כשהם עדיין קטנים"}, "confidence": 0.65}
+  ],
+  "glossary_candidates": [
+    {"en": "Scott M. Carney", "he": "סקוט קרני", "variants": []},
+    {"en": "Jim Kane", "he": "ג'ים קיין", "variants": []},
+    {"en": "Bat pattern", "he": "העטלף", "variants": []},
+    {"en": "Crab pattern", "he": "הסרטן", "variants": []},
+    {"en": "Potential Reversal Zone", "he": "אזור ההיפוך האפשרי", "variants": []},
+    {"en": "Terminal Price Bar", "he": "עמודת הסיום", "variants": []}
+  ]
+}

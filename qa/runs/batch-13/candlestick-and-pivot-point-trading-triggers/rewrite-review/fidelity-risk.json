@@ -1,0 +1,179 @@
+{
+  "book": "candlestick-and-pivot-point-trading-triggers",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: נקודות ציר מסמנות מראש אזורי תמיכה והתנגדות, ונרות יפניים (בעיקר דוג'י, פטיש וכוכב נופל) מספקים בסגירה את הטריגר לפעולה. הסיכום מציג אותה נכון, עם ייחוס ברור בדרך כלל, ואינו מקדם את שירותי המחבר. נותרו תיקונים קטנים: ניסוחים מוחלטים מדי, כמה כללי מסחר בלי ייחוס ודימוי אחד מהספר שאינו מסומן. שבעת הציטוטים נבדקו מול העותק ונמצאו נאמנים וקצרים. לא נמצאו ייעוץ השקעות בקול הסיכום, הבטחת תשואה או טענה פוגענית על אדם חי. אין blurb בקובץ, ולכן הוא לא נבדק (ראו q2).",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "רק כששני הכלים נפגשים, ורק אחרי שהנר נסגר, הוא פועל." },
+      "problem": "ניסוח מוחלט מדי. בפרק 12 המחבר מתאר מצב שבו הוא מקדים את האות, וגם הסיכום עצמו מספר על כך בפסקה 53.",
+      "evidence": { "url": "book-copy", "line": "9764-9782", "excerpt": "under these certain conditions, it is apropriate to anticipate a trade" },
+      "proposal": { "old": "רק כששני הכלים נפגשים, ורק אחרי שהנר נסגר, הוא פועל.", "new": "ככלל, הוא פועל רק כששני הכלים נפגשים, ואחרי שהנר נסגר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "ניהל בית השקעות" },
+      "problem": "המחבר ניהל חברת ברוקרים. בעברית \"בית השקעות\" הוא גוף שמנהל כספי לקוחות, וזה תיאור אחר.",
+      "evidence": { "url": "book-copy", "line": "875-876", "excerpt": "I have been a broker, managed a brokerage firm, owned a trading firm" },
+      "proposal": { "old": "ניהל בית השקעות", "new": "ניהל חברת ברוקרים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "ומאפשר מינוף של עד פי מאה אצל חלק מהחברות" },
+      "problem": "נתון של 2006 מוצג בזמן הווה, כאילו הוא תקף היום. לפי later-editions.json הכללים האמריקאיים השתנו ב-2010. העוגן נחוץ גם אם הפסקה המוצעת שם לא תתווסף.",
+      "evidence": { "url": "book-copy", "line": "2162-2165", "excerpt": "some firms offer as much as 100-to-1 leverage" },
+      "proposal": { "old": "ומאפשר מינוף של עד פי מאה אצל חלק מהחברות", "new": "וכשנכתב הספר אפשר מינוף של עד פי מאה אצל חלק מהחברות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "כמו סלע שנופל מצוק אחרי שדחפו אותו לאט במעלה ההר" },
+      "problem": "דימוי של המחבר, צמוד ללשון הספר, מופיע בקול הסיכום בלי ייחוס.",
+      "evidence": { "url": "book-copy", "line": "3697-3699", "excerpt": "it falls at a speed that is much greater than the speed of the boulder being pushed up a hill" },
+      "proposal": { "old": "הירידה שבאה אחר כך מהירה יותר, כמו סלע שנופל מצוק אחרי שדחפו אותו לאט במעלה ההר.", "new": "הירידה שבאה אחר כך מהירה יותר. פרסון מדמה אותה לסלע שנופל מצוק, אחרי שדחפו אותו לאט במעלה ההר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "כל מתנד, אומר פרסון, מגיב באיחור" },
+      "problem": "הספר מדבר על רוב הכלים הטכניים, לא על כל מתנד. ההכללה מיוחסת למחבר במפורש.",
+      "evidence": { "url": "book-copy", "line": "4141", "excerpt": "If most technical tools are lagging indicators" },
+      "proposal": { "old": "כל מתנד, אומר פרסון, מגיב באיחור, כי הוא מחושב ממחירים שכבר עברו.", "new": "רוב הכלים הטכניים, אומר פרסון, מגיבים באיחור, כי הם מחושבים ממחירים שכבר עברו." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "מי שמחשב את כל הרמות ואת נקודות האמצע שביניהן" },
+      "problem": "שלושה עשר מספרים מתקבלים רק עם הרמות השלישיות. הסיכום הסביר ארבע רמות ואמר שהמחבר מוותר על השלישית, ולכן החשבון לא יסתדר למאזין.",
+      "evidence": { "url": "book-copy", "line": "4291-4294", "excerpt": "how the R-3 down to the S-3 levels would line up" },
+      "proposal": { "old": "מי שמחשב את כל הרמות ואת נקודות האמצע שביניהן", "new": "מי שמחשב את כל הרמות, כולל השלישיות, ואת נקודות האמצע שביניהן" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "הדוגמה הבולטת היא חוזה המיני" },
+      "problem": "דירוג שאינו בספר. דוגמת הדאו היא אחת מכמה דוגמאות למקבץ (ין, אג\"ח, אס אנד פי, אלקואה).",
+      "evidence": { "url": "book-copy", "line": "4769-4779", "excerpt": "mini-Dow chart in Figure 5.20 shows, the monthly target resistance R-2 was 11105" },
+      "proposal": { "old": "הדוגמה הבולטת היא חוזה המיני", "new": "אחת הדוגמאות היא חוזה המיני" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "פרסון אינו נשען עליהן כאותות עצמאיים, כי קשה לתרגם אותן לכללים מדויקים." },
+      "problem": "הסיבתיות אינה בספר. הוא משתמש בתבניות כדי לראות היכן נסגר המחיר ביחס למחירים קודמים. הקושי לתכנת אותן הוא הערה נפרדת.",
+      "evidence": { "url": "book-copy", "line": "758-762, 6123-6126", "excerpt": "I generally only use them to help identify where the market closes" },
+      "proposal": { "old": "פרסון אינו נשען עליהן כאותות עצמאיים, כי קשה לתרגם אותן לכללים מדויקים.", "new": "פרסון אינו נשען עליהן כאותות עצמאיים. הן עוזרות לו בעיקר לראות היכן נסגר המחיר, והוא מעיר שגם קשה לתכנת אותן במדויק." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "התבנית הראשונה והעיקרית היא דוג'י עם סגירה גבוהה" },
+      "problem": "הספר אינו מציב את התבנית הזאת מעל האחרות. הוא מדרג אותה יחד עם הדוג'י עם סגירה נמוכה.",
+      "evidence": { "url": "book-copy", "line": "5030-5033", "excerpt": "This pattern and the high close doji [...] are the highest probability trade signals I use" },
+      "proposal": { "old": "התבנית הראשונה והעיקרית היא", "new": "התבנית הראשונה היא" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "הכניסה נעשית בסגירה הזאת או בפתיחה הבאה." },
+      "problem": "כלל מסחר בקול הסיכום, בלי ייחוס. צריך להיות ברור שזה הכלל של המחבר.",
+      "evidence": { "url": "book-copy", "line": "6752-6754", "excerpt": "Buy on the close or on the next open after a new closing high is made" },
+      "proposal": { "old": "הכניסה נעשית בסגירה הזאת או בפתיחה הבאה.", "new": "פרסון נכנס בסגירה הזאת או בפתיחה הבאה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "העצירה, כלומר המחיר שבו יוצאים בהפסד, נקבעת מתחת לשפל של הדוג'י." },
+      "problem": "כלל מסחר בקול הסיכום, בלי ייחוס, בתחילת פסקה.",
+      "evidence": { "url": "book-copy", "line": "6755-6757", "excerpt": "Place stops below the lowest low point of the doji" },
+      "proposal": { "old": "העצירה, כלומר המחיר שבו יוצאים בהפסד, נקבעת מתחת לשפל של הדוג'י.", "new": "את העצירה, כלומר המחיר שבו יוצאים בהפסד, פרסון קובע מתחת לשפל של הדוג'י." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "כאן הכניסה מהירה יותר: בסגירה של הפטיש עצמו או בפתיחה הבאה." },
+      "problem": "כלל מסחר בקול הסיכום. המחבר מוזכר רק שלושה משפטים אחר כך.",
+      "evidence": { "url": "book-copy", "line": "7570-7571", "excerpt": "Buy on the close of the hammer or the next time periods' open" },
+      "proposal": { "old": "כאן הכניסה מהירה יותר: בסגירה של הפטיש עצמו או בפתיחה הבאה.", "new": "כאן פרסון נכנס מהר יותר: בסגירה של הפטיש עצמו או בפתיחה הבאה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "מקובל לסכן שניים עד חמישה אחוזים מהחשבון בעסקה" },
+      "problem": "\"מקובל\" נשמע כקביעה של הסיכום על נוהג רצוי. זה הטווח שהמחבר מציין.",
+      "evidence": { "url": "book-copy", "line": "7869-7870", "excerpt": "can be 2 percent up to as much as 5 percent of the overall account" },
+      "proposal": { "old": "מקובל לסכן שניים עד חמישה אחוזים מהחשבון בעסקה", "new": "הטווח שהוא מציין לסיכון בעסקה הוא שניים עד חמישה אחוזים מהחשבון" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "ושכל אחוז כזה צריך לבדוק על נתוני עבר" },
+      "problem": "הספר אומר שאפשר לבחור ולבדוק כל אחוז, לא שחובה.",
+      "evidence": { "url": "book-copy", "line": "7966-7968", "excerpt": "you can select and back-test any percentage variable" },
+      "proposal": { "old": "ושכל אחוז כזה צריך לבדוק על נתוני עבר", "new": "ושכל אחוז כזה אפשר לבדוק על נתוני עבר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "ההבדל ביניהן נראה בגרף יומי של זהב. עצירה מתחת לשני הנרות האחרונים הייתה" },
+      "problem": "\"ביניהן\" מתייחס לשתי הגרסאות שהוצגו (הנר האחרון עם סגירה גבוהה, ועשר תקופות), אבל 528 שייך לשיטה שלישית, השפל של שתי התקופות האחרונות, שלא הוצגה.",
+      "evidence": { "url": "book-copy", "line": "8042-8051", "excerpt": "Using the two-period lowest-low method, you would have been stopped out at 528" },
+      "proposal": { "old": "ההבדל ביניהן נראה בגרף יומי של זהב. עצירה מתחת לשני הנרות האחרונים הייתה", "new": "הספר משווה כמה מרחקים בגרף יומי של זהב. עצירה קרובה, מתחת לשפל של שני הנרות האחרונים, הייתה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "נרשמו מאתיים חמישים ושמונה עסקאות" },
+      "problem": "\"נרשמו עסקאות\" ו\"הרוויחו\" נשמעים כמסחר אמיתי. אלה תוצאות של הרצת המערכת על נתוני עבר, והבהרה כאן גם מקטינה את הסיכון שהרווח יישמע כתשואה שהושגה בפועל.",
+      "evidence": { "url": "book-copy", "line": "8873-8881", "excerpt": "I feel this was a good sample period to back-test" },
+      "proposal": { "old": "נרשמו מאתיים חמישים ושמונה עסקאות", "new": "הניבה ההרצה על נתוני העבר מאתיים חמישים ושמונה עסקאות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "מסחר מדומה מתאים בעיניו רק להכרת התוכנה, כי אין בו רגש אמיתי." },
+      "problem": "\"רק\" אינו מדויק. המחבר אומר שמסחר מדומה יכול לעזור גם בבדיקת שיטה, אבל לא בבדיקת התגובה הרגשית.",
+      "evidence": { "url": "book-copy", "line": "9983-9984", "excerpt": "Simulated trading can help you test a trading method, but what about testing your emotional response" },
+      "proposal": { "old": "מסחר מדומה מתאים בעיניו רק להכרת התוכנה, כי אין בו רגש אמיתי.", "new": "מסחר מדומה מתאים בעיניו להכרת התוכנה, ויכול לעזור גם בבדיקת שיטה, אבל הוא אינו בוחן את הרגש." },
+      "confidence": 0.85
+    }
+  ]
+}

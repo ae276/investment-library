@@ -1,0 +1,149 @@
+{
+  "book": "swing-trading-for-dummies",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: קריאת גרפים לבדה אינה מספיקה לסוחר סווינג, וההצלחה תלויה יותר בניהול סיכון, בתוכנית כתובה ובמשמעת, בשילוב ניתוח טכני ויסודי. הסיכום מציג אותה נכון, עם הסייגים והדוגמאות הכושלות של המחבר, ולא נמצא בו תוכן מומצא. שמונת הציטוטים המסומנים נמצאו בעותק, כולם מתחת ל-25 מילים, והמכסה (8) מלאה: משפטים צמודים ללשון הספר צריך לנסח מחדש ולא לסמן כציטוט נוסף. אין המלצה למאזין לקנות או למכור, וניסוחי הסיכון על אנשים חיים (נידרהופר) נשענים על הספר ומיוחסים לו. שמות הברוקרים והשירותים לא מקודמים. ה-blurb המוצע ב-q2 תואם לעותק. כתובת ABC7 על פטירת באפט לא נפתחה בסביבה הזאת, ולכן לא אומתה כאן.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "לכן, לפי בסאל, היא לא בהכרח נראתה יקרה." },
+      "problem": "הדוגמה מביאה רק את החצי שמצדיק את המחיר. באותה פסקה בסאל מסכים עם הכלל שמכפיל צריך להיות דומה לקצב הצמיחה, ולפיו המכפיל המתאים לגוגל היה 33, לעומת 50 בפועל. בלי זה המאזין מקבל תמונה חיובית יותר מזו שבספר. הסתירה כבר תועדה ב-rewrite-map (book_internal_notes), אבל לא בטקסט ולא בפרק המקורות.",
+      "evidence": { "url": "book-copy", "excerpt": "Google’s shares should trade at 33 times earnings, all else being equal. (שורות 8845-8846; ראו גם 8820-8827, 8835-8836)" },
+      "proposal": { "old": "לכן, לפי בסאל, היא לא בהכרח נראתה יקרה.", "new": "לכן, לפי בסאל, היא לא בהכרח נראתה יקרה ביחס לענף. אבל לפי כלל אחר שהוא מקבל, מכפיל שדומה לקצב הצמיחה החזוי, המכפיל המתאים היה שלושים ושלושה, ולא חמישים כמו בפועל." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "פירוש הדבר שלוש מאות שבעים וחמישה דולר." },
+      "problem": "הושמט הסייג המחמיר של המחבר עצמו: המקסימום לעסקה אחת, לדעתו, הוא חצי אחוז. מי שרק מאזין שומע טווח של עד שני אחוזים ודוגמה של אחוז אחד. אי האחידות מוזכרת רק בפרק המקורות, שאינו מוקרא.",
+      "evidence": { "url": "book-copy", "excerpt": "The maximum amount you should risk in a single position, in my opinion, is 0.5 percent. (שורות 9575-9576)" },
+      "proposal": { "old": "פירוש הדבר שלוש מאות שבעים וחמישה דולר.", "new": "פירוש הדבר שלוש מאות שבעים וחמישה דולר. בהמשך הפרק הוא מחמיר יותר, וכותב שהמקסימום לעסקה, לדעתו, הוא חצי אחוז." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "הוא מרחיק מתחילים, כי המינוף הקיצוני עלול למחוק את רוב החשבון" },
+      "problem": "האזהרה רוככה. בספר ההמלצה להימנע מהמינוף הקיצוני מופנית לכולם, ומתחילים מוזכרים כמי שזה נוגע להם במיוחד. הספר גם מזהיר מאובדן של הרוב ואף של הכול.",
+      "evidence": { "url": "book-copy", "excerpt": "I strongly recommend avoiding the use of such extreme leverage... Newcomers in particular should avoid using leverage. (שורות 1159-1162)" },
+      "proposal": { "old": "מחוזים עתידיים, שבהם מפקידים חלק קטן מהסכום ושולטים בכולו, הוא מרחיק מתחילים, כי המינוף הקיצוני עלול למחוק את רוב החשבון.", "new": "בחוזים עתידיים מפקידים חלק קטן מהסכום ושולטים בכולו. מהמינוף הקיצוני הזה הוא מזהיר את כולם, ומתחילים במיוחד, כי הוא עלול למחוק את רוב החשבון ואפילו את כולו." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "גם עלונים שמכתיבים מה לקנות אינם מתאימים, כי כל המנויים מקבלים את אותה הוראה." },
+      "problem": "שתי בעיות. הנימוק שכל המנויים מקבלים אותה המלצה נאמר בספר על תוכנה, ואילו על עלונים הנימוק הוא שסוחר צריך להיות עצמאי. בנוסף, המשפט נאמר בקול הסיכום בלי ייחוס.",
+      "evidence": { "url": "book-copy", "excerpt": "As a swing trader, you must be independent. (שורה 2752); anyone who subscribes to that service is going to get the same recommendations (שורות 2767-2768, על תוכנה)" },
+      "proposal": { "old": "גם עלונים שמכתיבים מה לקנות אינם מתאימים, כי כל המנויים מקבלים את אותה הוראה.", "new": "גם עלונים ותוכנות שמכתיבים מה לקנות אינם מתאימים, לדעתו. סוחר אמור להחליט בעצמו, ומי שפועל לפי המלצה שנשלחה לכל המנויים לא יכול להקדים אותם." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "מתחיל, להערכתו, יגיע במקרה הטוב לתשואה של השוק או מעט מעליה." },
+      "problem": "אחרי הציטוט המסומן באים שלושה משפטים שעוקבים אחרי הספר משפט מול משפט, באותו סדר ובאותן מילים כמעט. יחד עם הציטוט זה משחזר קטע רצוף מההקדמה בלי סימון. מוצע ניסוח עצמאי עם אותם נתונים.",
+      "evidence": { "url": "book-copy", "excerpt": "At best, as a novice swing trader, you’ll produce market returns in line or slightly above the overall market. (שורות 517-518; ההמשך עד 521)" },
+      "proposal": { "old": "מתחיל, להערכתו, יגיע במקרה הטוב לתשואה של השוק או מעט מעליה. מי שעוקף את השוק בהרבה אולי לוקח סיכון מופרז, שבסוף ימחק לו את החשבון. וגם סוחר מצטיין צריך לכוון לעשרים אחוז בשנה, אולי שלושים.", "new": "הציפיות שהוא מציב צנועות. למתחיל הוא חוזה, לכל היותר, תוצאה דומה לזו של השוק או טובה ממנה במעט. פער גדול לטובת הסוחר נראה לו דווקא סימן אזהרה, כי אולי הושג בסיכון מופרז שיכול למחוק בסוף את החשבון. גם למצטיינים הוא מדבר על עשרים אחוז בשנה, אולי שלושים." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "כל הסוחרים מפסידים, הוא כותב, והתגובה הגרועה היחידה היא לא להגיב." },
+      "problem": "תרגום כמעט מילולי של משפט מהספר, עם \"הוא כותב\" אבל בלי סימון הציטוט הקבוע (\"בלשונו\"). מכסת שמונת הציטוטים מלאה, ולכן מוצע ניסוח עצמאי.",
+      "evidence": { "url": "book-copy", "excerpt": "Remember that all traders face losses, and the only poor way to respond is to not respond at all. (שורות 10221-10223)" },
+      "proposal": { "old": "כל הסוחרים מפסידים, הוא כותב, והתגובה הגרועה היחידה היא לא להגיב.", "new": "הפסד, לפי בסאל, הוא חלק מהעבודה של כל סוחר. הטעות היא לראות את סימן היציאה ולהישאר בפנים." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "סוחרים שמאבדים מיליארדים בבנקים גדולים, לדבריו, מתחילים לעיתים קרובות בהפסד קטן, ואז מנסים להוכיח שצדקו." },
+      "problem": "תרגום צמוד של משפט מהספר, מיד אחרי ציטוט מסומן מאותו קטע, בלי סימון.",
+      "evidence": { "url": "book-copy", "excerpt": "Traders who lose billions of dollars at major banks often start out losing a small amount and then try to break even or prove themselves right. (שורות 12437-12438)" },
+      "proposal": { "old": "סוחרים שמאבדים מיליארדים בבנקים גדולים, לדבריו, מתחילים לעיתים קרובות בהפסד קטן, ואז מנסים להוכיח שצדקו.", "new": "גם מאחורי הפסדי ענק בבנקים הוא רואה הרבה פעמים את אותו סיפור: הפסד קטן שסוחר התעקש למחוק, או סירב להודות שטעה בו." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "לפני כל כניסה הוא ממלא דף עם כמה שאלות קבועות:" },
+      "problem": "בסאל כותב שהוא ממלא שאלון שפיתח, אבל השאלות המפורטות לקוחות משאלון לדוגמה שהוא נותן לקוראים (\"Trader Joe's Sample\"). הסיכום מציג אותן כשאלון האישי שלו.",
+      "evidence": { "url": "book-copy", "excerpt": "I provide a sample questionnaire in Figure 14-1 to help get you started (שורות 12343-12344; כותרת השאלון בשורה 12363)" },
+      "proposal": { "old": "לפני כל כניסה הוא ממלא דף עם כמה שאלות קבועות:", "new": "לפני כל כניסה הוא ממלא שאלון קבוע. בשאלון לדוגמה שהוא נותן לקוראים מופיעות שאלות כאלה:" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "חצייה של הקו הזה כלפי מעלה היא אות קנייה, כל עוד השוק במגמה." },
+      "problem": "כלל מסחר בקול הסיכום, בלי ייחוס למחבר באותו משפט או בסמוך לו. גם לא ברור מה חוצה את מה.",
+      "evidence": { "url": "book-copy", "excerpt": "When the MACD line crosses above this moving average, you have a buy signal (assuming trending markets). (שורות 4872-4874)" },
+      "proposal": { "old": "חצייה של הקו הזה כלפי מעלה היא אות קנייה, כל עוד השוק במגמה.", "new": "בסאל רואה אות קנייה כשהמתנד חוצה את הקו הזה כלפי מעלה, ורק כשיש מגמה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "נותן משקל רב יותר לימים הקרובים" },
+      "problem": "\"הימים הקרובים\" בעברית הם בדרך כלל ימים שעוד יבואו. בספר מדובר במחירים האחרונים, ולכן המשמעות עלולה להתהפך.",
+      "evidence": { "url": "book-copy", "excerpt": "they weight recent price action more heavily than older price action (שורות 4577-4578)" },
+      "proposal": { "old": "נותן משקל רב יותר לימים הקרובים", "new": "נותן משקל רב יותר למחירים האחרונים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "ומי שמחפש ריגוש בלבד יקבל ממנו עצה קצרה: לך לשחק באולינג." },
+      "problem": "אחרי נקודתיים, בגוף שני, המשפט נשמע כציטוט של המחבר. זה לא לשונו: העצה הקצרה בספר היא \"אל תעשה זאת\", ואחריה המלצה לחפש ריגוש באולם באולינג או במגרש כדורסל.",
+      "evidence": { "url": "book-copy", "excerpt": "my advice is: don’t. I recommend that you get your kicks at a bowling alley or basketball court. (שורות 1051-1052)" },
+      "proposal": { "old": "ומי שמחפש ריגוש בלבד יקבל ממנו עצה קצרה: לך לשחק באולינג.", "new": "ולמי שמחפש רק ריגוש הוא ממליץ לוותר על המסחר, ולמצוא אותו באולם באולינג או במגרש כדורסל." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 45, "quote": "מחברות זעירות וממניות של פחות מחמישה דולר הוא מעדיף להתרחק, כי שמועה אחת מקפיצה אותן." },
+      "problem": "באותו פרק המחבר מציב לעצמו רף גבוה יותר: בדרך כלל אינו סוחר במניות של פחות מעשרה דולר. הסיכום מביא רק את הרף הנמוך.",
+      "evidence": { "url": "book-copy", "excerpt": "I usually don’t trade stocks below $10 per share. (שורות 9122-9123)" },
+      "proposal": { "old": "מחברות זעירות וממניות של פחות מחמישה דולר הוא מעדיף להתרחק, כי שמועה אחת מקפיצה אותן.", "new": "מחברות זעירות וממניות של פחות מחמישה דולר הוא מעדיף להתרחק, כי שמועה אחת מקפיצה אותן. הוא עצמו, בדרך כלל, נמנע גם ממניות של פחות מעשרה דולר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 29, "quote": "שבה הכלי נשאר בקיצון במשך שבועות" },
+      "problem": "הספר אומר כמה ימים או שבועות. הסיכום השאיר רק את הקצה הארוך.",
+      "evidence": { "url": "book-copy", "excerpt": "stochastics remains overbought or oversold for several days or weeks (שורה 5016)" },
+      "proposal": { "old": "שבה הכלי נשאר בקיצון במשך שבועות", "new": "שבה הכלי נשאר בקיצון כמה ימים ואפילו שבועות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "חלק מהספר עוסק בכללים אמריקאיים של שנת אלפיים ושמונה, ומאז ייתכן שהשתנו." },
+      "problem": "כלל עשרים וחמישה אלף הדולר כבר השתנה, ולכן \"ייתכן\" חלש מדי. דף FINRA נבדק ותומך בטענה שב-later-editions.json. אם מוסיפים את הפסקה המוצעת שם, צריך לתקן באותה עריכה גם את פרק המקורות, שכותב על הכללים \"ולא נבדק מה תוקפם היום\" ומצהיר שלא נוסף מידע מחוץ לספר.",
+      "evidence": { "url": "https://www.finra.org/investors/insights/intraday-margin-requirements", "excerpt": "no $25,000 minimum equity requirement; will become effective June 4, 2026; through October 20, 2027" },
+      "proposal": { "old": "חלק מהספר עוסק בכללים אמריקאיים של שנת אלפיים ושמונה, ומאז ייתכן שהשתנו.", "new": "חלק מהספר עוסק בכללים אמריקאיים של שנת אלפיים ושמונה, ומאז חלקם השתנו." },
+      "confidence": 0.85
+    }
+  ]
+}

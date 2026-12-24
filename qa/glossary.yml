@@ -6442,7 +6442,7 @@ people:
   - en: "Daiwa"
     he: "דאיווה"
     variants: []
-    scope: ["beyond-candlesticks", "candlestick-and-pivot-point-trading-triggers", "candlestick-charting-explained", "candlestick-charting-for-dummies", "getting-started-in-candlestick-charting", "japanese-candlestick-charting-techniques", "the-candlestick-course"]
+    scope: ["beyond-candlesticks", "candlestick-and-pivot-point-trading-triggers", "candlestick-charting-explained", "candlestick-charting-for-dummies", "cryptoassets", "getting-started-in-candlestick-charting", "japanese-candlestick-charting-techniques", "the-candlestick-course"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-09, japanese-candlestick-charting-techniques)"
@@ -6757,7 +6757,7 @@ people:
   - en: "H. M. Gartley"
     he: "גרטלי"
     variants: []
-    scope: ["encyclopedia-of-chart-patterns", "new-frontiers-in-technical-analysis", "technical-analysis-and-stock-market-profits", "technical-analysis-explained", "technical-analysis-for-dummies", "technical-analysis-for-the-trading-professional", "technical-analysis-of-stock-trends", "technical-analysis-of-stock-trends-explained", "technical-analysis-the-complete-resource", "the-visual-investor", "visual-guide-to-chart-patterns"]
+    scope: ["encyclopedia-of-chart-patterns", "harmonic-trading-volume-two", "new-frontiers-in-technical-analysis", "technical-analysis-and-stock-market-profits", "technical-analysis-explained", "technical-analysis-for-dummies", "technical-analysis-for-the-trading-professional", "technical-analysis-of-stock-trends", "technical-analysis-of-stock-trends-explained", "technical-analysis-the-complete-resource", "the-visual-investor", "visual-guide-to-chart-patterns"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-09, technical-analysis-explained)"
@@ -8199,6 +8199,490 @@ people:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-12, fundamental-analysis-for-dummies)"
+  # --- batch-13 (24.12.2026) ---
+  - en: "Omar Bassal"
+    he: "בסאל"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "author; pointed at first mention: עוֹמַר בַּסָאל. The form בסל reads like 'in a basket'; pronunciation unverified, see q1 בגוף מנוקד 1 פעמים ובלי ניקוד 59. (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "Ian Woodward"
+    he: "אִיאָן וודוורד"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "trader, the author's mentor (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "Colin Nicholson"
+    he: "קולין ניקולסון"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "Australian trader (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "The Beardstown Ladies"
+    he: "הגברות מבירדסטאון"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "investment club (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "Emulex"
+    he: "אמולקס"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "false press release, August 2000 (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "Vonage"
+    he: "וונאג'"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "internet telephone company (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "Akamai"
+    he: "אקמאי"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "example stock (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "Lennar"
+    he: "לנאר"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "homebuilder, example stock (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "Marvel Entertainment"
+    he: "מארוול"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "example of financial statements (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "Brian Twomey"
+    he: "בריאן טוומי"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "as author_he; pronunciation unverified, listen to a sample before recording (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "Mrs. Watanabe"
+    he: "גברת ווטאנאבה"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "כינוי לסוחרים פרטיים ביפן (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "Gustav Cassel"
+    he: "גוסטב קסל"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "economist, purchasing power parity (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "Robert Mundell"
+    he: "רוברט מַנְדֵל"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "economist (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "Marcus Fleming"
+    he: "מרקוס פלמינג"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "economist (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "J. M. Hurst"
+    he: "ג'יי אֶם הֶרְסְט"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "author on market cycles; surname as in the existing entry מעריך הרסט (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "Special Drawing Rights (SDR)"
+    he: "זכויות המשיכה המיוחדות"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "same as in the-dollar-trap (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "Tina Logan"
+    he: "טינה לוגן"
+    variants: []
+    scope: ["getting-started-in-candlestick-charting"]
+    seen: [0]
+    status: draft
+    why: "matches author_he (נוסף מ-batch-13, getting-started-in-candlestick-charting)"
+  - en: "Herbert Otto"
+    he: "הרברט אוטו"
+    variants: []
+    scope: ["getting-started-in-candlestick-charting"]
+    seen: [0]
+    status: draft
+    why: "veteran trader quoted at the end of the book (נוסף מ-batch-13, getting-started-in-candlestick-charting)"
+  - en: "Sunoco"
+    he: "סונוקו"
+    variants: []
+    scope: ["getting-started-in-candlestick-charting"]
+    seen: [0]
+    status: draft
+    why: "first case study in chapter 11 (נוסף מ-batch-13, getting-started-in-candlestick-charting)"
+  - en: "Russell Rhoads"
+    he: "ראסל רודס"
+    variants: []
+    scope: ["candlestick-charting-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "matches author_he (נוסף מ-batch-13, candlestick-charting-for-dummies)"
+  - en: "Edward A. Toppel"
+    he: "אדוארד טוֹפֶּל"
+    variants: []
+    scope: ["candlestick-charting-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "author of Zen in the Markets, quoted once (נוסף מ-batch-13, candlestick-charting-for-dummies)"
+  - en: "John L. Person"
+    he: "ג'ון פרסון"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "as author_he; also the author of a-complete-guide-to-technical-trading-tactics (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "Henry Wheeler Chase"
+    he: "הנרי וילר צ'ייס"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "credited by the author with the pivot point formula (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "Chester Keltner"
+    he: "צ'סטר קלטנר"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "matches the entry Keltner channels (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "Thomas Bayes"
+    he: "תומאס בייס"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "check against other books that mention Bayes (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "Toll Brothers"
+    he: "טול ברדרס"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "American home builder (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "American Eagle Outfitters"
+    he: "אמריקן איגל"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "clothing retailer (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "Greg Michalowski"
+    he: "גרג מיכלובסקי"
+    variants: []
+    scope: ["attacking-currency-trends"]
+    seen: [0]
+    status: draft
+    why: "לפי author_he. ההגייה לא אומתה: להאזין לדגימה לפני ההקלטה (נוסף מ-batch-13, attacking-currency-trends)"
+  - en: "FXDD"
+    he: "אֶף אקס די די"
+    variants: []
+    scope: ["attacking-currency-trends"]
+    seen: [0]
+    status: draft
+    why: "חברת התיווך שבה עבד המחבר (נוסף מ-batch-13, attacking-currency-trends)"
+  - en: "Drysdale Government Securities"
+    he: "דרייסדייל"
+    variants: []
+    scope: ["attacking-currency-trends"]
+    seen: [0]
+    status: draft
+    why: "קריסה בשנת 1982 (נוסף מ-batch-13, attacking-currency-trends)"
+  - en: "Citibank"
+    he: "סיטיבנק"
+    variants: []
+    scope: ["attacking-currency-trends"]
+    seen: [0]
+    status: draft
+    why: "הבנק, לא קבוצת סיטיגרופ (נוסף מ-batch-13, attacking-currency-trends)"
+  - en: "Chris Burniske"
+    he: "כריס ברניסקה"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "current author_he; pronunciation unverified, ברניסקי may be closer. See q1 (נוסף מ-batch-13, cryptoassets)"
+  - en: "Jack Tatar"
+    he: "ג'ק טטר"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "as author_he; pronunciation unverified, listen to a sample (נוסף מ-batch-13, cryptoassets)"
+  - en: "The DAO"
+    he: "דה דאו"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "one mention; not Dow (דאו) (נוסף מ-batch-13, cryptoassets)"
+  - en: "Steemit"
+    he: "סטימיט"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "OneCoin"
+    he: "וואן קוין"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "Satoshi Nakamoto"
+    he: "סאטושי נקמוטו"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "surname as in digital-gold (נוסף מ-batch-13, cryptoassets)"
+  - en: "Vitalik Buterin"
+    he: "ויטליק בוטרין"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "David Chaum"
+    he: "דייוויד צ'אום"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "pronunciation unverified (נוסף מ-batch-13, cryptoassets)"
+  - en: "Charlie Lee"
+    he: "צ'רלי לי"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "Silk Road"
+    he: "דרך המשי"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "online market (נוסף מ-batch-13, cryptoassets)"
+  - en: "Mt. Gox"
+    he: "מאונט גוקס"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "Bitfinex"
+    he: "ביטפינקס"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "Coinbase"
+    he: "קוינבייס"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "Grayscale"
+    he: "גרייסקייל"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "ARK Investment Management"
+    he: "ארק"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "Robert Greer"
+    he: "רוברט גריר"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "Nout Wellink"
+    he: "נאוּט וֶלִינְק"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "Dutch name, pronunciation unverified (נוסף מ-batch-13, cryptoassets)"
+  - en: "Carmen Reinhart"
+    he: "כרמן ריינהארט"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "Kenneth Rogoff"
+    he: "קנת רוגוף"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "check against author_he of his own books (נוסף מ-batch-13, cryptoassets)"
+  - en: "Joel Monegro"
+    he: "ג'ואל מונגרו"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "pronunciation unverified (נוסף מ-batch-13, cryptoassets)"
+  - en: "Rob Booker"
+    he: "רוֹבּ בּוּקֶר"
+    variants: []
+    scope: ["adventures-of-a-currency-trader"]
+    seen: [0]
+    status: draft
+    why: "בטקסט המוקרא תמיד בניקוד, כדי שלא ייקרא כמו המילים 'רוב' ו'בוקר'. ב-author_he בלי ניקוד. (נוסף מ-batch-13, adventures-of-a-currency-trader)"
+  - en: "Harry Banes"
+    he: "הארי ביינס"
+    variants: []
+    scope: ["adventures-of-a-currency-trader"]
+    seen: [0]
+    status: draft
+    why: "הגיבור הבדוי. אחרי האזכור הראשון 'ביינס' בלבד, כי 'הארי' עלול להישמע כמו שם החיה. (נוסף מ-batch-13, adventures-of-a-currency-trader)"
+  - en: "Harvey Winklestein"
+    he: "הארווי וינקלשטיין"
+    variants: []
+    scope: ["adventures-of-a-currency-trader"]
+    seen: [0]
+    status: draft
+    why: "המנטור הבדוי. בהמשך 'וינקלשטיין', כדי שלא יתבלבל עם הארי. (נוסף מ-batch-13, adventures-of-a-currency-trader)"
+  - en: "George Sisler (Booker)"
+    he: "ג'ורג' סיסלר"
+    variants: []
+    scope: ["adventures-of-a-currency-trader"]
+    seen: [0]
+    status: draft
+    why: "מנהל קרן בדוי (נוסף מ-batch-13, adventures-of-a-currency-trader)"
+  - en: "Craig Taylor (Booker)"
+    he: "קרייג"
+    variants: []
+    scope: ["adventures-of-a-currency-trader"]
+    seen: [0]
+    status: draft
+    why: "סוחר בדוי, מוזכר בשם הפרטי בלבד (נוסף מ-batch-13, adventures-of-a-currency-trader)"
+  - en: "Gini Banes"
+    he: "ג'יני"
+    variants: []
+    scope: ["adventures-of-a-currency-trader"]
+    seen: [0]
+    status: draft
+    why: "אשתו של הגיבור (נוסף מ-batch-13, adventures-of-a-currency-trader)"
+  - en: "Winnipeg George"
+    he: "ג'ורג' מוויניפג"
+    variants: []
+    scope: ["adventures-of-a-currency-trader"]
+    seen: [0]
+    status: draft
+    why: "סוחר בדוי (נוסף מ-batch-13, adventures-of-a-currency-trader)"
+  - en: "Roddy"
+    he: "רודי"
+    variants: []
+    scope: ["adventures-of-a-currency-trader"]
+    seen: [0]
+    status: draft
+    why: "סוחר בדוי (נוסף מ-batch-13, adventures-of-a-currency-trader)"
+  - en: "Chevron-Texaco"
+    he: "שֶבְרוֹן טקסקו"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "pointed in the body so that it is not read as the Hebrew word for fracture (נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "Home Depot"
+    he: "הום דיפו"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "check for an existing form (נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "Adobe"
+    he: "אדובי"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "the company (נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "Chicago Mercantile Exchange"
+    he: "הבורסה המסחרית של שיקגו"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "check for an existing form (נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "Scott Carney"
+    he: "קרני"
+    variants: []
+    scope: ["harmonic-trading-volume-one", "harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "first name סקוט at first mention, as in author_he; for both volumes (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Jim Kane"
+    he: "ג'ים קיין"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "J. M. Hurst"
+    he: "הֶרְסְט"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "same spelling as in מעריך הרסט, but a different person (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Red Hat"
+    he: "רד האט"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "the company (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Jeffrey Hirsch"
+    he: "ג'ף הירש"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "בנו של ייל הירש; בגוף \"ייל הירש ובנו ג'ף\". (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "Intercontinental Exchange"
+    he: "בורסת אינטרקונטיננטל"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "בלי ראשי תיבות. (נוסף מ-batch-13, harmonic-trading-volume-two)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -10069,7 +10553,7 @@ terms:
   - en: "retracement"
     he: "נסיגה"
     variants: []
-    scope: ["the-complete-trading-course", "the-trend-following-bible", "trading-with-ichimoku-clouds"]
+    scope: ["harmonic-trading-volume-one", "the-complete-trading-course", "the-trend-following-bible", "trading-with-ichimoku-clouds"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-10, the-complete-trading-course)"
@@ -10146,7 +10630,7 @@ terms:
   - en: "trailing stop"
     he: "עצירה נגררת"
     variants: []
-    scope: ["the-trend-following-bible"]
+    scope: ["harmonic-trading-volume-one", "the-trend-following-bible"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-10, the-trend-following-bible)"
@@ -10595,14 +11079,14 @@ terms:
   - en: "three inside up / down"
     he: "השלושה מבפנים"
     variants: []
-    scope: ["candlestick-charting-explained"]
+    scope: ["candlestick-charting-explained", "candlestick-charting-for-dummies"]
     seen: [0]
     status: draft
     why: "harami with a confirming third day (נוסף מ-batch-11, candlestick-charting-explained)"
   - en: "three outside up / down"
     he: "השלושה מבחוץ"
     variants: []
-    scope: ["candlestick-charting-explained"]
+    scope: ["candlestick-charting-explained", "candlestick-charting-for-dummies"]
     seen: [0]
     status: draft
     why: "engulfing pattern with a confirming third day (נוסף מ-batch-11, candlestick-charting-explained)"
@@ -10812,7 +11296,7 @@ terms:
   - en: "AB=CD pattern (Pesavento)"
     he: "הברק"
     variants: []
-    scope: ["trade-what-you-see"]
+    scope: ["harmonic-trading-volume-one", "harmonic-trading-volume-two", "trade-what-you-see"]
     seen: [0]
     status: draft
     why: "the book's nickname, lightning bolt; the formal name is said once as it sounds (נוסף מ-batch-11, trade-what-you-see)"
@@ -10826,14 +11310,14 @@ terms:
   - en: "Butterfly pattern (Pesavento)"
     he: "הפרפר"
     variants: []
-    scope: ["trade-what-you-see"]
+    scope: ["harmonic-trading-volume-one", "harmonic-trading-volume-two", "trade-what-you-see"]
     seen: [0]
     status: draft
     why: "not the options strategy (נוסף מ-batch-11, trade-what-you-see)"
   - en: "Three Drives pattern (Pesavento)"
     he: "שלוש הדחיפות"
     variants: []
-    scope: ["trade-what-you-see"]
+    scope: ["harmonic-trading-volume-one", "trade-what-you-see"]
     seen: [0]
     status: draft
     why: "coined for the summary (נוסף מ-batch-11, trade-what-you-see)"
@@ -11198,7 +11682,7 @@ terms:
   - en: "swing trader"
     he: "סוחר תנודות"
     variants: []
-    scope: ["essentials-of-foreign-exchange-trading"]
+    scope: ["essentials-of-foreign-exchange-trading", "getting-started-in-candlestick-charting"]
     seen: [0]
     status: draft
     why: "same form as in the-art-and-science-of-technical-analysis-adam-grimes (נוסף מ-batch-12, essentials-of-foreign-exchange-trading)"
@@ -11874,3 +12358,718 @@ terms:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-12, trading-for-dummies)"
+  # --- batch-13 (24.12.2026) ---
+  - en: "swing trading"
+    he: "מסחר סווינג"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "as in title_he; explained once as a trade on a short price move (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "short selling"
+    he: "מכירה בחסר"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "explained at first mention (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "expansion phase (Bassal)"
+    he: "התרחבות"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "rising stage of the price cycle, not range expansion (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "contraction phase (Bassal)"
+    he: "התכווצות"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "falling stage of the price cycle, not range contraction (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "day of strength"
+    he: "יום של חוזק"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "entry after three lower daily highs (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "catalyst (stocks)"
+    he: "זרז"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "event that makes investors revalue a share (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "time-weighted return"
+    he: "תשואה משוקללת בזמן"
+    variants: []
+    scope: ["swing-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "explained in the text (נוסף מ-batch-13, swing-trading-for-dummies)"
+  - en: "Bank for International Settlements (BIS)"
+    he: "הבנק להסדרים בינלאומיים"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "same as in the-little-book-of-currency-trading (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "TIBOR"
+    he: "טיבור"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "Tokyo interbank rate (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "EURIBOR"
+    he: "יוריבור"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "euro interbank rate (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "repurchase agreement (repo)"
+    he: "הסכם רכישה חוזרת, ריפו"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "the full term once, then ריפו (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "forward points"
+    he: "נקודות אקדמה"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "based on the existing form חוזה אקדמה (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "currency-pair code (Twomey)"
+    he: "קוד זוגות המטבעות"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "the author's own term; also הצופן (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "Ichimoku"
+    he: "איצ'ימוקו"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "same as title_he of trading-with-ichimoku-clouds (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "TOPIX"
+    he: "טוֹפִּיקְס"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "pointed at the only mention (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "Baltic Dry Index"
+    he: "המדד הבלטי"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "shipping rates (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "swap lines"
+    he: "קווי החלף"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "morning gap (Logan)"
+    he: "פער הבוקר"
+    variants: []
+    scope: ["getting-started-in-candlestick-charting"]
+    seen: [0]
+    status: draft
+    why: "an opening gap that is filled the same day (נוסף מ-batch-13, getting-started-in-candlestick-charting)"
+  - en: "true gap (Logan)"
+    he: "פער אמיתי"
+    variants: []
+    scope: ["getting-started-in-candlestick-charting"]
+    seen: [0]
+    status: draft
+    why: "a gap that stays open on the daily chart (נוסף מ-batch-13, getting-started-in-candlestick-charting)"
+  - en: "tail (long shadow)"
+    he: "זנב"
+    variants: []
+    scope: ["getting-started-in-candlestick-charting"]
+    seen: [0]
+    status: draft
+    why: "nickname for a long shadow (נוסף מ-batch-13, getting-started-in-candlestick-charting)"
+  - en: "catching air (Logan)"
+    he: "תפס אוויר"
+    variants: []
+    scope: ["getting-started-in-candlestick-charting"]
+    seen: [0]
+    status: draft
+    why: "price far from its 20-day average (נוסף מ-batch-13, getting-started-in-candlestick-charting)"
+  - en: "marubozu"
+    he: "מָרוּבּוֹזוּ"
+    variants: []
+    scope: ["candlestick-charting-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "candle without a shadow at one end or both (נוסף מ-batch-13, candlestick-charting-for-dummies)"
+  - en: "thrusting line (Rhoads)"
+    he: "קו הדחיפה"
+    variants: []
+    scope: ["candlestick-charting-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "two-day continuation pattern; second candle closes on the near side of the midpoint (נוסף מ-batch-13, candlestick-charting-for-dummies)"
+  - en: "neck lines (candlestick pattern, Rhoads)"
+    he: "תבניות הצוואר"
+    variants: []
+    scope: ["candlestick-charting-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "on neck and in neck; not the neckline of head and shoulders (נוסף מ-batch-13, candlestick-charting-for-dummies)"
+  - en: "squeeze alert (Rhoads)"
+    he: "התרעת הדחיסה"
+    variants: []
+    scope: ["candlestick-charting-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "three candles, each inside the previous one (נוסף מ-batch-13, candlestick-charting-for-dummies)"
+  - en: "side-by-side black lines"
+    he: "הקווים השחורים הצמודים"
+    variants: []
+    scope: ["candlestick-charting-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "three-day continuation pattern with a gap (נוסף מ-batch-13, candlestick-charting-for-dummies)"
+  - en: "tasuki gap"
+    he: "טאסוקי"
+    variants: []
+    scope: ["candlestick-charting-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "third candle enters the gap without closing it (נוסף מ-batch-13, candlestick-charting-for-dummies)"
+  - en: "gap filled pattern (Rhoads)"
+    he: "תבנית הפער הסגור"
+    variants: []
+    scope: ["candlestick-charting-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "third candle closes the gap, the trend holds (נוסף מ-batch-13, candlestick-charting-for-dummies)"
+  - en: "time stop"
+    he: "עצירת זמן"
+    variants: []
+    scope: ["candlestick-charting-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "exit because the expected move did not come (נוסף מ-batch-13, candlestick-charting-for-dummies)"
+  - en: "high close doji (Person)"
+    he: "דוג'י עם סגירה גבוהה"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "a close above the high of a doji at support (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "low close doji (Person)"
+    he: "דוג'י עם סגירה נמוכה"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "a close below the low of a doji at resistance (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "jackhammer (Person)"
+    he: "פטיש האוויר"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "a hammer that is a secondary intraday low (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "confluence (Person)"
+    he: "מקבץ"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "several pivot levels in one price area; התכנסות is already used for Nison's convergence (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "conditional change (Person)"
+    he: "שינוי תנאים"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "the first close beyond a prior high or low against the trend (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "trigger (Person)"
+    he: "טריגר"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "as in title_he (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "scaling out"
+    he: "יציאה בחלקים"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "closing part of a position (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "stop-close-only order"
+    he: "עצירה לפי סגירה"
+    variants: []
+    scope: ["candlestick-and-pivot-point-trading-triggers"]
+    seen: [0]
+    status: draft
+    why: "elected only by the close; not עצירה קבועה, which is a hard stop (נוסף מ-batch-13, candlestick-and-pivot-point-trading-triggers)"
+  - en: "borderline (Michalowski)"
+    he: "קו גבול"
+    variants: []
+    scope: ["attacking-currency-trends"]
+    seen: [0]
+    status: draft
+    why: "רמה שמפרידה בין נטייה לעלייה לנטייה לירידה (נוסף מ-batch-13, attacking-currency-trends)"
+  - en: "remembered line (Michalowski)"
+    he: "קו זכור"
+    variants: []
+    scope: ["attacking-currency-trends"]
+    seen: [0]
+    status: draft
+    why: "קו אופקי דרך מחירי מפנה קודמים (נוסף מ-batch-13, attacking-currency-trends)"
+  - en: "If . . . Should rule (Michalowski)"
+    he: "כלל התגובה הצפויה"
+    variants: []
+    scope: ["attacking-currency-trends"]
+    seen: [0]
+    status: draft
+    why: "מוסבר בגוף באזכור הראשון (נוסף מ-batch-13, attacking-currency-trends)"
+  - en: "fear of success (Michalowski)"
+    he: "הפחד מהצלחה"
+    variants: []
+    scope: ["attacking-currency-trends"]
+    seen: [0]
+    status: draft
+    why: "סגירה מוקדמת של עסקה מרוויחה (נוסף מ-batch-13, attacking-currency-trends)"
+  - en: "bias (Michalowski)"
+    he: "נטייה"
+    variants: []
+    scope: ["attacking-currency-trends"]
+    seen: [0]
+    status: draft
+    why: "נטייה לעלייה או לירידה, לא הטיה פסיכולוגית (נוסף מ-batch-13, attacking-currency-trends)"
+  - en: "Fibonacci retracements"
+    he: "נסיגות פיבונאצ'י"
+    variants: []
+    scope: ["attacking-currency-trends"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, attacking-currency-trends)"
+  - en: "cryptoassets"
+    he: "נכסי קריפטו"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "the term used in the body. See q1 (נוסף מ-batch-13, cryptoassets)"
+  - en: "cryptotokens"
+    he: "אסימונים"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "third family in the authors' taxonomy (נוסף מ-batch-13, cryptoassets)"
+  - en: "blockchain"
+    he: "בלוקצ'יין"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "already used in the-bitcoin-standard and number-go-up (נוסף מ-batch-13, cryptoassets)"
+  - en: "miners (cryptoassets)"
+    he: "כּוֹרִים"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "pointed every time; without vowels it can be read 'reactors' (נוסף מ-batch-13, cryptoassets)"
+  - en: "private key"
+    he: "מַפְתֵּחַ פרטי"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "pointed; without vowels it can be read 'developer' (נוסף מ-batch-13, cryptoassets)"
+  - en: "Bitcoin"
+    he: "ביטקוין"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "the form used across the library (נוסף מ-batch-13, cryptoassets)"
+  - en: "Ethereum"
+    he: "אתריום"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "ether (cryptoasset)"
+    he: "אִית'ר"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "pointed every time; pronunciation to be checked with the recording engine (נוסף מ-batch-13, cryptoassets)"
+  - en: "Litecoin"
+    he: "לייטקוין"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "Ripple"
+    he: "ריפל"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "Dogecoin"
+    he: "דוג'קוין"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "Auroracoin"
+    he: "אורורהקוין"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "Monero"
+    he: "מוֹנֵרוֹ"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "pointed at the only mention (נוסף מ-batch-13, cryptoassets)"
+  - en: "Dash (cryptoasset)"
+    he: "דאש"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "Zcash"
+    he: "זי קאש"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "two words, as it sounds (נוסף מ-batch-13, cryptoassets)"
+  - en: "Cameron and Tyler Winklevoss"
+    he: "קמרון וטיילר וינקלווס"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "white paper"
+    he: "נייר לבן"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "explained as the asset's founding document (נוסף מ-batch-13, cryptoassets)"
+  - en: "hot wallet"
+    he: "ארנק חם"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "cold storage"
+    he: "אחסון קר"
+    variants: []
+    scope: ["cryptoassets"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, cryptoassets)"
+  - en: "revenge trading"
+    he: "מסחר נקמה"
+    variants: []
+    scope: ["adventures-of-a-currency-trader"]
+    seen: [0]
+    status: draft
+    why: "עסקה שנועדה להחזיר הפסד קודם (נוסף מ-batch-13, adventures-of-a-currency-trader)"
+  - en: "daylight limit"
+    he: "גבול יומי"
+    variants: []
+    scope: ["adventures-of-a-currency-trader"]
+    seen: [0]
+    status: draft
+    why: "תקרת ההפסד היומית של סוחר בבנק (נוסף מ-batch-13, adventures-of-a-currency-trader)"
+  - en: "5-0 pattern (Carney)"
+    he: "חמש אפס"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "feminine (תבנית) (נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "Reciprocal AB=CD pattern (Carney)"
+    he: "הברק ההדדי"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "follows הברק from volume one (נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "Alternate Bat pattern (Carney)"
+    he: "העטלף החלופי"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "completes at a 1.13 extension (נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "The Failed Wave, 1.13 extension (Carney)"
+    he: "הגל הכושל"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "Extreme Harmonic Impulse Wave (Carney)"
+    he: "גל הדחף הקיצוני"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "BAMM, Bat Action Magnet Move (Carney)"
+    he: "מהלך המגנט"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "no initials (נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "RSI BAMM (Carney)"
+    he: "מגנט העוצמה"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "a nickname made for listening, declared in the text and in the sources section (נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "impulsive RSI structure (Carney)"
+    he: "מבנה חד"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "complex RSI structure (Carney)"
+    he: "מבנה מורכב"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "RSI BAMM Trigger Bar (Carney)"
+    he: "עמודת ההפעלה"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "price bar is עמודה as in volume one (נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "RSI BAMM Confirmation Point (Carney)"
+    he: "נקודת האישור"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "Acceleration Trigger (Carney)"
+    he: "איתות ההאצה"
+    variants: []
+    scope: ["harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-two)"
+  - en: "harmonic trading (Carney)"
+    he: "מסחר הרמוני"
+    variants: []
+    scope: ["harmonic-trading-volume-one", "harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "as in title_he (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Potential Reversal Zone, PRZ (Carney)"
+    he: "אזור ההיפוך האפשרי"
+    variants: []
+    scope: ["harmonic-trading-volume-one", "harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "in the body also 'האזור' after first mention; no initials (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Alternate AB=CD pattern (Carney)"
+    he: "הברק החלופי"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Bat pattern (Carney)"
+    he: "העטלף"
+    variants: []
+    scope: ["harmonic-trading-volume-one", "harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "completes at a 0.886 retracement (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Gartley pattern (Carney)"
+    he: "גרטלי"
+    variants: []
+    scope: ["harmonic-trading-volume-one", "harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "same name as in trade-what-you-see; feminine; midpoint 0.618, completion 0.786 (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Crab pattern (Carney)"
+    he: "הסרטן"
+    variants: []
+    scope: ["harmonic-trading-volume-one", "harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "first mention says 'על שם בעל החיים', because the word also names the disease (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Deep Crab pattern (Carney)"
+    he: "הסרטן העמוק"
+    variants: []
+    scope: ["harmonic-trading-volume-one", "harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "B point, mid-point (Carney)"
+    he: "נקודת האמצע"
+    variants: []
+    scope: ["harmonic-trading-volume-one", "harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "X, initial point (Carney)"
+    he: "נקודת המוצא"
+    variants: []
+    scope: ["harmonic-trading-volume-one", "harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "as in trade-what-you-see (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "D point, completion point (Carney)"
+    he: "נקודת הסיום"
+    variants: []
+    scope: ["harmonic-trading-volume-one", "harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "as in trade-what-you-see (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "price leg"
+    he: "מהלך"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "as swing in trade-what-you-see (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Fibonacci projection or extension (Carney)"
+    he: "הארכה"
+    variants: []
+    scope: ["harmonic-trading-volume-one", "harmonic-trading-volume-two"]
+    seen: [0]
+    status: draft
+    why: "the measure, not the pattern family (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Terminal Price Bar, T-bar (Carney)"
+    he: "עמודת הסיום"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "price bar is עמודה (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Initial Profit Objective, IPO (Carney)"
+    he: "יעד הרווח הראשון"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "never the initials, which mean a public offering (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Profit Protection Zone (Carney)"
+    he: "אזור ההגנה על הרווח"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Stop Loss Zone (Carney)"
+    he: "אזור עצירת ההפסד"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "equivalent time projection (Carney)"
+    he: "הזמן השווה"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "duration from X to B repeated from B to D (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Persimmon Effect (Hurst)"
+    he: "אפקט האפרסמון"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "hesitation at the buy signal (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "price of the next tick (Carney)"
+    he: "המחיר של הטיק הבא"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "trade journal"
+    he: "יומן מסחר"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "check for an existing form (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "barrier option"
+    he: "אופציית מחסום"
+    variants: []
+    scope: ["inside-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "בגוף ברבים: אופציות מחסום. (נוסף מ-batch-13, inside-the-currency-market)"
+  - en: "side-by-side white lines"
+    he: "הקווים הלבנים הצמודים"
+    variants: []
+    scope: ["candlestick-charting-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, candlestick-charting-for-dummies)"
+  - en: "harmonic pattern (Carney)"
+    he: "התבנית ההרמונית"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "Perfect AB=CD pattern (Carney)"
+    he: "הברק המושלם"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "retracement pattern (Carney)"
+    he: "תבנית נסיגה"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "העטלף וגרטלי. (נוסף מ-batch-13, harmonic-trading-volume-one)"
+  - en: "extension pattern (Carney)"
+    he: "תבנית התרחבות"
+    variants: []
+    scope: ["harmonic-trading-volume-one"]
+    seen: [0]
+    status: draft
+    why: "הסרטן והפרפר. (נוסף מ-batch-13, harmonic-trading-volume-one)"

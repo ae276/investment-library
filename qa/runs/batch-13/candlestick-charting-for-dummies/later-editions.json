@@ -1,0 +1,45 @@
+{
+  "slug": "candlestick-charting-for-dummies",
+  "copy_edition": "מהדורה ראשונה, Wiley, 2008",
+  "later_editions": [
+    {
+      "edition": "מהדורה שנייה",
+      "year": 2022,
+      "publisher": "John Wiley & Sons",
+      "isbn": "9781119869955",
+      "source_url": "https://oreilly.com/library/view/candlestick-charting-for/9781119869955"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה השנייה יצאה ביוני 2022, ולפי תיאורה היא עוסקת גם בטכנולוגיית השקעות עדכנית, במטבעות קריפטוגרפיים ובסביבת שוק פחות צפויה.",
+      "source_url": "https://oreilly.com/library/view/candlestick-charting-for/9781119869955",
+      "evidence": "\"covers the latest investing technology, cryptocurrency, and today’s somewhat-less-predictable market environment\""
+    },
+    {
+      "fact_he": "המבנה נשאר: חמישה חלקים, 17 פרקים, מנר יחיד לצמדים, שלישיות ושילוב עם מתנדים. בחלק מהתרשימים מופיעים חוזים על ביטקוין.",
+      "source_url": "https://content.e-bookshelf.de/media/reading/L-18392304-58029e26af.pdf",
+      "evidence": "קטע הקריאה של Wiley: תוכן העניינים וכותרות תרשימים. המבנה בראשונה: https://www.oreilly.com/library/view/candlestick-charting-for/9781118051900/"
+    },
+    {
+      "fact_he": "במבוא למהדורה השנייה המחבר מספר שספג ביקורת אחרי הראשונה, ושהוא ממשיך להראות גם עסקאות מפסידות לצד מרוויחות.",
+      "source_url": "https://content.e-bookshelf.de/media/reading/L-18392304-58029e26af.pdf",
+      "evidence": "מתוך המבוא למהדורה השנייה."
+    },
+    {
+      "fact_he": "כלל \"סוחר יומי תבניתי\" ודרישת ההון של 25,000 דולר הוחלפו בדרישת ביטחונות תוך-יומית. בתוקף מ-4.6.2026. ברוקרים רשאים לפעול לפי הכלל הישן עד 20.10.2027.",
+      "source_url": "https://www.finra.org/investors/insights/intraday-margin-requirements",
+      "evidence": "\"no $25,000 minimum equity requirement for day trading\"; בדף גם מועד התחילה 4.6.2026 ותקופת מעבר עד 20.10.2027."
+    },
+    {
+      "fact_he": "המחבר הוא כיום פרופסור חבר קליני לניהול פיננסי בבית הספר קלי באוניברסיטת אינדיאנה, ומנהל המחקר של United Ethos Wealth Partners.",
+      "source_url": "https://www.nasdaq.com/authors/russell-rhoads-phd-cfa",
+      "evidence": "דף המחבר ב-Nasdaq: Associate Clinical Professor of Financial Management. נשלף באוקטובר 2026."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "הסיכום הזה מבוסס על המהדורה הראשונה, משנת אלפיים ושמונה. במהדורה השנייה, משנת אלפיים עשרים ושתיים, לפי תיאור ההוצאה, יש התייחסות גם לטכנולוגיה עדכנית ולמטבעות קריפטוגרפיים. מבנה הספר נשאר דומה, והמחבר ממשיך להראות בו גם עסקאות שהפסידו.\n\nועוד עדכון. הספר אומר שמסחר יומי במניות מחייב חשבון של עשרים וחמישה אלף דולר לפחות. לפי הרשות האמריקאית לפיקוח על ברוקרים, FINRA, הדרישה הזאת הוחלפה ביוני אלפיים עשרים ושש בבדיקה של ההון מול הסיכון במהלך היום. ברוקרים רשאים להמשיך לפי הכלל הישן עד אוקטובר אלפיים עשרים ושבע.",
+  "placement": "פסקאות אחרונות לפני סעיף המקורות. את הפסקה השנייה להוסיף רק אם הסיכום מזכיר את דרישת עשרים וחמישה אלף הדולר.",
+  "sources_md": "- [Candlestick Charting For Dummies, 2nd Edition (Wiley, 2022)](https://oreilly.com/library/view/candlestick-charting-for/9781119869955)\n- [קטע קריאה מהמהדורה השנייה, Wiley](https://content.e-bookshelf.de/media/reading/L-18392304-58029e26af.pdf)\n- [FINRA: Understanding the New Intraday Margin Requirements](https://www.finra.org/investors/insights/intraday-margin-requirements)",
+  "notes": "המבוא למהדורה השנייה אינו מפרט רשימת חידושים; העניין בקריפטו בא מתיאור הספר ומכותרות התרשימים. דף Wiley-VCH נפתח בלי פרטי הספר. לא נמצא דיווח על פטירה או ממצא רגולטורי."
+}

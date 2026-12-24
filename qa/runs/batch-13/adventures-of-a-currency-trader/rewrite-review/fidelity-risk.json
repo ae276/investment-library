@@ -1,0 +1,149 @@
+{
+  "book": "adventures-of-a-currency-trader",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: הצלחה במסחר תלויה בציות לשלושה חוקי התנהגות (תקרת הפסד, בדיקה מוקדמת, דין וחשבון לאדם נוסף) ולא בכניסות וביציאות. הסיכום מציג אותה נכון, ומבהיר היטב שהספר הוא משל בדיוני. שני ממצאים מהותיים: המורה מוצג כמי שכופה על התלמיד חזרה לעבודה, אף שבספר הוא אומר במפורש שאינו כופה, ותוחלת חיובית מיוחסת בקול הסיכום לכל שיטה שנבדקה. שאר הממצאים קטנים. אין ממצאי סיכון. ה-blurb המוצע ב-decisions.json (q1) נבדק מול העותק ותואם לספר ולגוף הסיכום.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 24, "quote": "המורה דורש ממנו להרוויח בעבודה רגילה את חמשת אלפי הדולרים שהפסיד." },
+      "problem": "בספר ביינס אומר למורה שהוא כופה עליו את החזרה לעבודה, והמורה מכחיש: אין חובה, והבחירה בידי ביינס. זהו תנאי להמשך הלימודים, לא דרישה. ההבדל נוגע ללב הפרק, משמעת עצמית מול משמעת כפויה, שהסיכום עצמו מתאר בפסקה 22.",
+      "evidence": { "url": "book-copy", "line": "6297-6303, 6007-6008", "excerpt": "No, I'm not. You don't have to go back to work." },
+      "proposal": { "old": "המורה דורש ממנו להרוויח בעבודה רגילה את חמשת אלפי הדולרים שהפסיד.", "new": "המורה מבהיר שאינו כופה עליו דבר, אבל זה התנאי להמשך הלימודים: להרוויח בעבודה רגילה את חמשת אלפי הדולרים שהפסיד." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 29, "quote": "לשיטה שנבדקה יש תוחלת חיובית, כלומר ציפייה לרווח לאורך זמן." },
+      "problem": "המשפט נאמר בקול הסיכום ככלל: כל שיטה שנבדקה צפויה להרוויח. בספר ביינס מדבר על השיטה שהוא עצמו פיתח ובדק, ובדיקה כשלעצמה אינה יוצרת תוחלת חיובית. צריך לייחס לדמות ולצמצם לשיטה שלה, גם כדי שלא יישמע כהבטחת רווח.",
+      "evidence": { "url": "book-copy", "line": "7762-7767", "excerpt": "Testing showed me that I could develop a system, test it, and give myself a positive expectancy of gains." },
+      "proposal": { "old": "לשיטה שנבדקה יש תוחלת חיובית, כלומר ציפייה לרווח לאורך זמן.", "new": "מהבדיקה הוא מסיק שלשיטה שלו יש תוחלת חיובית, כלומר ציפייה לרווח לאורך זמן." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "בשלב הזה נכנס לסיפור המנטור, הארווי וינקלשטיין, האיש שלימד גם את קרייג." },
+      "problem": "לא נכון עלילתית: המנטור כבר נכנס לסיפור. הסוחר הוותיק מהאולם השקט בפסקה 11 הוא וינקלשטיין עצמו, בשם בדוי. מותר לא לגלות את התפנית (כך הוחלט ב-rewrite-map), אבל לא לומר דבר שסותר אותה. הניסוח המוצע נכון ואינו מגלה.",
+      "evidence": { "url": "book-copy", "line": "4180-4183, 3261", "excerpt": "This wasn't Samuel Wilson. This was Harvey Winklestein." },
+      "proposal": { "old": "בשלב הזה נכנס לסיפור המנטור, הארווי וינקלשטיין, האיש שלימד גם את קרייג.", "new": "בשלב הזה מתחילים הלימודים אצל המנטור, הארווי וינקלשטיין, האיש שלימד גם את קרייג." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "כשיש שיטה, הפסד בודד כבר אינו אסון." },
+      "problem": "כלל מסחר בקול הסיכום, והסייג של המורה נשמט: זה נכון רק כשהשיטה צפויה להרוויח לאורך זמן.",
+      "evidence": { "url": "book-copy", "line": "4482-4484", "excerpt": "as long as you understand that over time the system is going to return profits" },
+      "proposal": { "old": "כשיש שיטה, הפסד בודד כבר אינו אסון.", "new": "לדברי המורה, כשיש שיטה שמרוויחה לאורך זמן, הפסד בודד כבר אינו אסון." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "אנשים מהמרים או מתמכרים לריגוש, ומשכנעים את עצמם שהם רוצים כסף." },
+      "problem": "בספר זו השוואה: אנשים רוצים לבצע עסקאות כמו מהמר שרוצה למשוך בידית, ואינם רציניים לגבי כסף. הטענה שהם משכנעים את עצמם שהם רוצים כסף אינה בספר, והמשפט נאמר בלי ייחוס.",
+      "evidence": { "url": "book-copy", "line": "4491-4494", "excerpt": "They are doing it for the sake of getting the rush. They are not serious about making money." },
+      "proposal": { "old": "אנשים מהמרים או מתמכרים לריגוש, ומשכנעים את עצמם שהם רוצים כסף.", "new": "רבים, הוא אומר, מחפשים את הריגוש שבעסקה, כמו מהמרים, ולא באמת מתכוונים להרוויח." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "ארבע מאות עסקאות בשנה, עם פער של ארבע נקודות בין קנייה למכירה, פירושן שישה עשר אלף דולר לברוקר." },
+      "problem": "נשמטה ההנחה שעליה נשען הסכום: עסקה בגודל שבו כל נקודה שווה עשרה דולרים. בלעדיה הסכום נשמע ככלל לכל סוחר, גם קטן.",
+      "evidence": { "url": "book-copy", "line": "4898-4906", "excerpt": "And that's ten dollars every time it moves 1 pip." },
+      "proposal": { "old": "ארבע מאות עסקאות בשנה, עם פער של ארבע נקודות בין קנייה למכירה, פירושן שישה עשר אלף דולר לברוקר.", "new": "כשכל נקודה שווה עשרה דולרים, ארבע מאות עסקאות בשנה, עם פער של ארבע נקודות בין קנייה למכירה, פירושן שישה עשר אלף דולר לברוקר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "אדם פרטי צריך לבנות לעצמו גבול כזה." },
+      "problem": "כלל מסחר בקול הסיכום. זו עמדת המורה, וצריך לסמן זאת.",
+      "evidence": { "url": "book-copy", "line": "6163-6171", "excerpt": "You want to develop the ability to be a self-directed and responsible trader." },
+      "proposal": { "old": "אדם פרטי צריך לבנות לעצמו גבול כזה.", "new": "לשיטתו, אדם פרטי צריך לבנות לעצמו גבול כזה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "הוא פותח גרף של ארבע שעות, מנקה אותו ומשרטט קו אופקי אחד, במחיר של דולר ועשרים ושניים סנט לאירו." },
+      "problem": "שני אי דיוקים. ניקוי הגרף אינו בספר: ביינס יושב מול מחשב של סוחרת אחרת, עובר לגרף של ארבע שעות ומשרטט קו. בנוסף, המחיר אינו תגלית שלו אלא זה ששמע מקרייג ומהמורה, והוא מודה שהרעיון לא היה כולו שלו. בלי זה נשמע שגילה את הרמה לבדו.",
+      "evidence": { "url": "book-copy", "line": "6579-6582, 3984, 5297, 6877-6879", "excerpt": "okay, it was not fully my idea, but it sure felt like it at the time" },
+      "proposal": { "old": "הוא פותח גרף של ארבע שעות, מנקה אותו ומשרטט קו אופקי אחד, במחיר של דולר ועשרים ושניים סנט לאירו.", "new": "הוא פותח גרף של ארבע שעות ומשרטט בו קו אופקי אחד, במחיר של דולר ועשרים ושניים סנט לאירו, המחיר ששמע עליו מקרייג ומהמורה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "ביינס מופתע לגלות שקו פשוט עזר לו יותר מכל הכלים שערם קודם." },
+      "problem": "ההשוואה לכלים הקודמים היא של הסיכום ולא של ביינס. בספר הוא מופתע רק מכך שדבר פשוט כל כך הספיק. בנספח השני הוא אף מוסיף מתנד לקווים, ולכן הרושם שהכלים מיותרים מטעה.",
+      "evidence": { "url": "book-copy", "line": "6877-6881, 8585-8588", "excerpt": "something as simple as a support/resistance line was powerful enough to create pips" },
+      "proposal": { "old": "ביינס מופתע לגלות שקו פשוט עזר לו יותר מכל הכלים שערם קודם.", "new": "ביינס מופתע שדבר פשוט כמו קו אופקי הספיק לו כדי לתכנן את העסקה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "הוא מבין גם שהגרף הקצר פנה אל תאוות הבצע שלו, והארוך דרש סבלנות ותגמל על ניתוח." },
+      "problem": "תרגום כמעט מילולי של שני משפטים בספר, בלי סימון כציטוט. עדיף לנסח מחדש, כי בסיכום כבר יש שבעה ציטוטים.",
+      "evidence": { "url": "book-copy", "line": "6745-6747", "excerpt": "The short-term charts appealed to my greed. The long-term charts required patience, rewarded analysis" },
+      "proposal": { "old": "הוא מבין גם שהגרף הקצר פנה אל תאוות הבצע שלו, והארוך דרש סבלנות ותגמל על ניתוח.", "new": "הוא מבין גם שבגרף הקצר הוא נמשך לרווח מהיר, ושהגרף הארוך מתאים לו יותר, כי שם הוא נאלץ לחכות ולחשוב." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "חבריו של ביינס מוסיפים מסקנה מנתונים של שנים רבות:" },
+      "problem": "הניסוח נשמע כמו ממצא מחקרי אמיתי על ריבית ושערי מטבע. זו מצגת של דמויות בדויות. כדאי להזכיר זאת, כפי שנעשה בפסקאות 23 ו-29.",
+      "evidence": { "url": "book-copy", "line": "7925-7927, 7957-7966, 8401-8403", "excerpt": "interest rate differentials lead cross currency values by several months if not more" },
+      "proposal": { "old": "חבריו של ביינס מוסיפים מסקנה מנתונים של שנים רבות:", "new": "חבריו של ביינס מוסיפים מסקנה מבדיקה שערכו, גם היא בתוך הסיפור:" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "גם שכר הטרחה של המנטור מתגלה ברגע הזה, והוא אינו כסף." },
+      "problem": "שכר הטרחה אינו מתגלה ברגע הזה: הצעת הכסף היא בפרק 22, והשיחה על התשלום בפרק 23, יותר משבועיים אחר כך ובמקום אחר. הניסוח קושר בין שני אירועים נפרדים.",
+      "evidence": { "url": "book-copy", "line": "8246, 8309-8314", "excerpt": "Two more weeks passed." },
+      "proposal": { "old": "גם שכר הטרחה של המנטור מתגלה ברגע הזה, והוא אינו כסף.", "new": "כמה שבועות אחר כך מתגלה גם שכר הטרחה של המנטור, והוא אינו כסף." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "אבל התשובה שלו מראה מדוע עשיית הדבר הנכון נכנסה לכותרת המשנה של הספר." },
+      "problem": "המחבר אינו מסביר את בחירת כותרת המשנה. זו פרשנות של הסיכום שמוצגת כעובדה על כוונת המחבר.",
+      "evidence": { "url": "book-copy", "line": "8218-8238, 8347-8421", "excerpt": "I can't accept this from you. I have too much to lose." },
+      "proposal": { "old": "אבל התשובה שלו מראה מדוע עשיית הדבר הנכון נכנסה לכותרת המשנה של הספר.", "new": "אבל אפשר לקשור את התשובה שלו למילים שבכותרת המשנה, עשיית הדבר הנכון." },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 35, "quote": "לדבריו מסחר למחיה עשוי להיות הקריירה הרווחית בעולם, והוא עלול גם להיות זו שמחירה גבוה מכולן." },
+      "problem": "המשפט מיוחס למחבר, אבל צמוד מאוד ללשונו בלי סימון כציטוט. מומלץ ניסוח חופשי יותר.",
+      "evidence": { "url": "book-copy", "line": "8361-8363", "excerpt": "although trading for a living could be the most profitable career in the world, it could also be the most expensive" },
+      "proposal": { "old": "לדבריו מסחר למחיה עשוי להיות הקריירה הרווחית בעולם, והוא עלול גם להיות זו שמחירה גבוה מכולן.", "new": "הוא סבור שמי שמתפרנס ממסחר יכול להרוויח יותר מבכל מקצוע אחר, אבל גם להפסיד יותר, ומעיד שלמד זאת בדרך הקשה." },
+      "confidence": 0.6
+    }
+  ]
+}

@@ -2539,6 +2539,146 @@
         "audio": 5
       },
       "weighted": 5
+    },
+    "swing-trading-for-dummies": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-13",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "inside-the-currency-market": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-13",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.9
+    },
+    "getting-started-in-candlestick-charting": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-13",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "candlestick-charting-for-dummies": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-13",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "candlestick-and-pivot-point-trading-triggers": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-13",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "attacking-currency-trends": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-13",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "cryptoassets": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-13",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.8
+    },
+    "adventures-of-a-currency-trader": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-13",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "harmonic-trading-volume-two": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-13",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "harmonic-trading-volume-one": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-24",
+      "run": "batch-13",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
     }
   }
 }

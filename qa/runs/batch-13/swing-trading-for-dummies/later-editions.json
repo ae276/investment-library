@@ -1,0 +1,55 @@
+{
+  "slug": "swing-trading-for-dummies",
+  "copy_edition": "מהדורה ראשונה, Wiley, 2008",
+  "later_editions": [
+    {
+      "edition": "מהדורה שנייה",
+      "year": 2019,
+      "publisher": "John Wiley & Sons",
+      "isbn": "9781119565086",
+      "source_url": "https://oreilly.com/library/view/swing-trading-for/9781119565086"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה השנייה (אפריל 2019) מעדכנת כללי חשבונאות, את חוק המס של 2018, מסחר בשווקים בינלאומיים ומסחר אלגוריתמי, ומוסיפה את השפעת הרשתות החברתיות על מחירים.",
+      "source_url": "https://oreilly.com/library/view/swing-trading-for/9781119565086",
+      "evidence": "\"In this updated edition, you'll find expert guidance on new accounting rules, the 2018 tax law\"; המשך התיאור מונה את היתר."
+    },
+    {
+      "fact_he": "המבוא למהדורה השנייה מסביר את העדכון בשינויים מאז 2008: חוקי מס, חברות חדשות, סוגי פקודות והרשתות החברתיות. המבנה נשאר של טכני, פונדמנטלי וניהול סיכון.",
+      "source_url": "https://content.e-bookshelf.de/media/reading/L-12522273-e36f02b83b.pdf",
+      "evidence": "קטע הקריאה של Wiley, סעיף \"Important updates\" במבוא ותוכן העניינים (15 פרקים)."
+    },
+    {
+      "fact_he": "מס רווחי הון לטווח ארוך לפי המהדורה השנייה: 0% עד 20% ב-2019; רווח קצר טווח ממוסה כהכנסה רגילה, עד 37%. העותק מדבר על 15% שיפוג בסוף 2010.",
+      "source_url": "https://content.e-bookshelf.de/media/reading/L-12522273-e36f02b83b.pdf",
+      "evidence": "תיבת המס בפרק 1 של המהדורה השנייה."
+    },
+    {
+      "fact_he": "כלל \"סוחר יומי תבניתי\" ודרישת ההון של 25,000 דולר הוחלפו בדרישת ביטחונות תוך-יומית. בתוקף מ-4.6.2026. ברוקרים רשאים לפעול לפי הכלל הישן עד 20.10.2027.",
+      "source_url": "https://www.finra.org/investors/insights/intraday-margin-requirements",
+      "evidence": "\"no $25,000 minimum equity requirement for day trading\"; בדף גם מועד התחילה 4.6.2026 ותקופת מעבר עד 20.10.2027."
+    },
+    {
+      "fact_he": "לצורכי מס בארה\"ב מעמד \"סוחר\" נקבע לפי אופי הפעילות, היקפה ורציפותה, ולא לפי הכינוי. המרת רווחים והפסדים להכנסה רגילה מחייבת בחירה מראש לפי סעיף 475(f).",
+      "source_url": "https://www.irs.gov/taxtopics/tc429",
+      "evidence": "IRS Topic 429: שלושה תנאים מצטברים למעמד סוחר; הכינוי day trader אינו משנה; הבחירה מוגשת עד מועד הדוח של השנה הקודמת."
+    },
+    {
+      "fact_he": "המחזור היומי הממוצע במט\"ח: 9.6 טריליון דולר באפריל 2025, לעומת 7.5 טריליון ב-2022.",
+      "source_url": "https://www.bis.org/statistics/rpfx25_fx.htm",
+      "evidence": "סקר BIS התלת-שנתי 2025: $9.6 trillion, עלייה של 28% מ-$7.5 trillion."
+    },
+    {
+      "fact_he": "המחבר הוא כיום המייסד והמנהל של Shukr Investments. בעותק הוא ראש ניהול הנכסים ב-NBK Capital.",
+      "source_url": "https://www.dummies.com/author/omar-bassal-10506/",
+      "evidence": "דף המחבר באתר dummies.com (של Wiley): founder and managing director of Shukr Investments. הדף ללא תאריך."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "הסיכום הזה מבוסס על המהדורה הראשונה, משנת אלפיים ושמונה. במהדורה השנייה, משנת אלפיים ותשע עשרה, לפי תיאור ההוצאה, עודכנו כללי החשבונאות והמס, ונוספו מסחר אלגוריתמי והשפעת הרשתות החברתיות על מחירי מניות.\n\nגם כלל מוכר שהספר מזכיר השתנה. לפי הרשות האמריקאית לפיקוח על ברוקרים, FINRA, מיוני אלפיים עשרים ושש כבר אין דרישה כללית להחזיק עשרים וחמישה אלף דולר כדי לסחור מסחר יומי. במקומה נבדק אם ההון בחשבון מכסה את הסיכון במהלך היום. ברוקרים רשאים להמשיך לפי הכלל הישן עד אוקטובר אלפיים עשרים ושבע.",
+  "placement": "פסקאות אחרונות לפני סעיף המקורות. את הפסקה השנייה להוסיף רק אם הסיכום מזכיר את כלל הסוחר היומי או את עשרים וחמישה אלף הדולר, ועדיף בצמוד לשם.",
+  "sources_md": "- [Swing Trading For Dummies, 2nd Edition (Wiley, 2019)](https://oreilly.com/library/view/swing-trading-for/9781119565086)\n- [FINRA: Understanding the New Intraday Margin Requirements](https://www.finra.org/investors/insights/intraday-margin-requirements)",
+  "notes": "לעורך: העותק (עמ' 10 בספר) קושר בין מעמד \"סוחר יומי תבניתי\" של הברוקרים לבין הטבת מס, וגם המהדורה השנייה חוזרת על כך. לפי ה-IRS המבחן למס הוא אחר. אין להציג את הקשר הזה כעובדה בסיכום; אם הוא נחוץ, להשתמש ב-IRS Topic 429. גם \"15 אחוז עד סוף 2010\", מחזור מט\"ח של 3.21 טריליון והבורסה AMEX הם נתוני 2008. תיאור המהדורה מפלטפורמת O'Reilly, שמציגה את טקסט ההוצאה. לא נמצא דיווח על פטירת המחבר או ממצא רגולטורי הנוגע לספר."
+}

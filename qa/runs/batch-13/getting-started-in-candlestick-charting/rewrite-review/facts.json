@@ -1,0 +1,49 @@
+{
+  "book": "getting-started-in-candlestick-charting",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 42 הפסקאות נבדקו מול פרקים 1 עד 11, הסיום ופרטי המחברת בעותק: כ-250 טענות (ספירה משוערת). כולן אומתו חוץ מ-4 אי-דיוקים קטנים: 3 סותרים את העותק בפרט משני, ואחד הוא מיקום לא מדויק של דברים בספר. אין טענות שלא ניתנות לאימות, ואין ממצא critical או major. כל התאריכים, האחוזים, המחירים וכיווני התנועה תואמים לעותק, וכך גם שמונת הציטוטים. הסיכום מסביר מכירה בחסר (פסקאות 8, 9, 22 ו-39) אבל אינו מזכיר את כלל העלייה או את ביטולו, ולכן proposed_he שב-later-editions.json אינו רלוונטי ואין מה להוסיף. הנוסח עצמו נבדק מול הודעת ה-SEC 2010-26 ונמצא נכון; אם ישמש בעתיד, כדאי לדייק שהירידה של עשרה אחוזים נמדדת מול מחיר הסגירה של היום הקודם.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "מי שנדהם פעם מגודל ההפסד אחרי תזוזה שנראתה קטנה" },
+      "problem": "לוגן מדברת על שינוי ברווח או בהפסד שעל הנייר, לא רק על הפסד. הנקודה שלה היא שהתנודתיות פועלת בשני הכיוונים.",
+      "evidence": { "url": "book-copy", "location": "שורות 3978-3980, פרק 6", "excerpt": "shocked by the change in your unrealized profit or loss on a trade after what appeared to be a small move" },
+      "proposal": { "old": "מי שנדהם פעם מגודל ההפסד אחרי תזוזה שנראתה קטנה", "new": "מי שנדהם פעם מגודל הרווח או ההפסד אחרי תזוזה שנראתה קטנה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "ולוגן משיבה בדוגמאות שבהן המחיר הגיב דווקא לשנייה" },
+      "problem": "לוגן מביאה שתי דוגמאות. בראשונה, מניית Shaw Group, המחיר הגיב לשתי הגרסאות, הפשוטה והמעריכית. רק בשנייה, מדד נאסד\"ק (שורות 6289-6306), היא מצביעה על הגרסה המעריכית. המילה \"דווקא\" אינה נכונה לדוגמה הראשונה.",
+      "evidence": { "url": "book-copy", "location": "שורות 6279-6283, פרק 9", "excerpt": "this stock has had a tendency to obey both the 200-day SMA and the 200-day EMA" },
+      "proposal": { "old": "ולוגן משיבה בדוגמאות שבהן המחיר הגיב דווקא לשנייה", "new": "ולוגן משיבה בשתי דוגמאות: מניה שהגיבה לשתי הגרסאות, ומדד שנבלם בגרסה המעריכית" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "ואחר כך צללים עליונים ארוכים שמראים פריצה שלא החזיקה עד הסגירה" },
+      "problem": "רק הצל של 19 ביוני מתואר כפריצה תוך יומית שלא החזיקה. את הצל של 13 ביולי לוגן מתארת כסימן למכירות ליד ההתנגדות (שורות 6492-6494), בלי פריצה.",
+      "evidence": { "url": "book-copy", "location": "שורות 6473-6476, פרק 9", "excerpt": "That shadow showed that there was an intraday breakout above the May high but the bulls were not able to sustain the breakout." },
+      "proposal": { "old": "ואחר כך צללים עליונים ארוכים שמראים פריצה שלא החזיקה עד הסגירה", "new": "ואחר כך שני צללים עליונים ארוכים, שאחד מהם מראה פריצה שלא החזיקה עד הסגירה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "ניתוח גרפים ישנים עוזר ללמוד, אבל החלטות אמיתיות מתקבלות בקצה הימני של הגרף" },
+      "problem": "הפסקה נפתחת במילים \"בדברי הסיום\", אבל הדברים על גרפים ישנים ועל מה שמגלים כשמסכנים כסף מופיעים בסעיף האחרון של פרק 11, פרק התרגול, ולא בפרק הסיום (שמתחיל בשורה 7524).",
+      "evidence": { "url": "book-copy", "location": "שורות 7506-7517, סוף פרק 11", "excerpt": "Analyzing charts in the “rearview mirror” is helpful for learning." },
+      "proposal": { "old": "ניתוח גרפים ישנים עוזר ללמוד, אבל החלטות", "new": "כבר בסוף פרק התרגול היא מזכירה שניתוח גרפים ישנים עוזר ללמוד, אבל החלטות" },
+      "confidence": 0.8
+    }
+  ]
+}

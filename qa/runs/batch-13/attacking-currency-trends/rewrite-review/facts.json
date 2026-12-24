@@ -1,0 +1,125 @@
+{
+  "book": "attacking-currency-trends",
+  "reviewer": "facts",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-150 טענות בטקסט המוקרא מול עותק הספר (הגוף והפרק על המחבר נקראו ברצף; האינדקס לא). שתיים סותרות: חישוב רצף ההפסדים בפסקה 17, שבו הספר עצמו טועה והסיכום חוזר על הטעות, וסכום הריבית של דרייסדייל בפסקה 3, שבו הספר סותר דיווחים מ-1982. כל השאר אומתו, ואין טענה שלא ניתנה לאימות. שלושה ממצאים נוספים (facts-03 עד facts-05) נוגעים לתוספת המוצעת ב-later-editions.json ולא לטקסט הקיים. נפתחו ההודעות 6697-13, 6725-13 ו-7009-14 ושני הצווים מ-18.9.2013 ומ-24.9.2014: התאריכים והסכומים שבקובץ נכונים, והמחבר אינו נזכר באף אחד מהם. הצו מ-30.9.2013 עצמו לא נפתח, רק ההודעה עליו. כללי המינוף של ה-CFTC מ-2010, שאינם בנוסח המוצע, לא נבדקו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": {
+        "paragraph": 17,
+        "quote": "חמישה הפסדים רצופים בגודל כזה מוחקים יותר משמונה עשר אחוזים מהחשבון."
+      },
+      "problem": "טעות חשבון של הספר שהסיכום חוזר עליה בקולו. 18.55 ו-11.47 אחוזים הם ההפסד אחרי ארבע עסקאות, לא חמש. בטבלאות 3.1 ו-3.2 הסכומים 8,145.06 ו-8,852.93 הם יתרת הפתיחה של העסקה החמישית, לפני ההפסד החמישי. אחרי חמישה הפסדים נשארים 7,737.81 דולר (ירידה של 22.6 אחוזים) או 8,587.34 דולר (ירידה של 14.1 אחוזים). לכן המשפט הבא, שלפיו רצף של חמישה הפסדים של שלושה אחוזים גורע פחות משנים עשר, אינו נכון.",
+      "evidence": {
+        "url": "book-copy",
+        "line": "3764-3790 (טבלה 3.1), 3792-3828 (טבלה 3.2)",
+        "excerpt": "a string of five consecutive losses of 5 percent would take a $10,000 account down to $8,145 or −18.55 percent"
+      },
+      "proposal": {
+        "old": "חמישה הפסדים רצופים בגודל כזה",
+        "new": "ארבעה הפסדים רצופים בגודל כזה"
+      },
+      "note": "שינוי המילה האחת מתקן גם את המשפט הבא (\"אותו רצף גורע פחות משנים עשר\"). כדאי להוסיף לפרק המקורות: בספר כתוב חמישה הפסדים, אבל לפי הטבלאות שלו השיעורים מתאימים לארבעה. הטעות אינה רשומה ב-book_internal_notes שב-rewrite-map.json.",
+      "confidence": 0.97
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": {
+        "paragraph": 3,
+        "quote": "החברה לא עמדה בתשלום ריבית של מאתיים וחמישים מיליון דולר."
+      },
+      "problem": "שני מקורות סותרים. הספר (שורות 355-356) כותב 250 מיליון דולר, והסיכום מוסר זאת בקולו. שתי כתבות של Christian Science Monitor ממאי 1982 (20.5 ו-27.5) נוקבות ב-160 מיליון דולר של ריבית שלא שולמה לצ'ייס מנהטן. לא נמצא מקור רשמי שמכריע, ואיני מכריע. ההצעה מייחסת את הסכום לספר.",
+      "evidence": {
+        "url": "https://www.csmonitor.com/1982/0527/052716.html",
+        "excerpt": "that it could not meet $160 million in interest payments due on the issues"
+      },
+      "evidence_2": {
+        "url": "book-copy",
+        "line": "353-356",
+        "excerpt": "the boutique firm defaulted on an interest payment totaling $250 million"
+      },
+      "proposal": {
+        "old": "החברה לא עמדה בתשלום ריבית של מאתיים וחמישים מיליון דולר.",
+        "new": "לפי הספר, החברה לא עמדה בתשלום ריבית של מאתיים וחמישים מיליון דולר."
+      },
+      "note": "אפשרות אחרת: להשמיט את הסכום (\"החברה לא עמדה בתשלומי הריבית שלה\"). אם הסכום נשאר, כדאי לציין את הפער בפרק המקורות.",
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "major",
+      "target": "later-editions.json: proposed_he, פסקה ראשונה",
+      "location": {
+        "paragraph": null,
+        "quote": "כשהמחיר זז לטובת הלקוח, פקודות נדחו, וכשהוא זז לטובת החברה, הן בוצעו."
+      },
+      "problem": "הנוסח המוצע אינו מדויק בשלושה דברים. א. הדחייה חלה רק כשהמחיר זז ביותר משתי נקודות לטובת הלקוח, ולא על כל תזוזה. ב. כשהמחיר זז לטובת החברה הפקודה בוצעה במחיר המקורי, וזה עיקר הפגיעה; \"בוצעו\" לבדו אינו מסביר אותה. ג. חסר שהצו ניתן בהסכמה, בלי שהחברה הודתה בממצאים או הכחישה אותם. נוסף על כך הצו מ-2014 אינו בנוסח, אף שהוא בעובדות שבקובץ, והכתיב CFTC ו-FXDD באותיות לטיניות אינו מותר בטקסט המוקרא.",
+      "evidence": {
+        "url": "https://www.cftc.gov/sites/default/files/idc/groups/public/@lrenforcementactions/documents/legalpleading/enffxddorder091813.pdf",
+        "excerpt": "If the price slipped more than 2 pips in the customer's favor"
+      },
+      "evidence_2": {
+        "url": "https://www.cftc.gov/sites/default/files/idc/groups/public/@lrenforcementactions/documents/legalpleading/enffxddorder091813.pdf",
+        "excerpt": "Without admitting or denying any of the findings and conclusions herein, FXDD consents to the entry of this Order."
+      },
+      "proposal": {
+        "old": null,
+        "new": "ועדכון שאינו מן הספר. מיכלובסקי כתב אותו כשעבד באף אקס די די, והספר מפנה לאתרים שלה. בספטמבר אלפיים ושלוש עשרה קבעה הרשות האמריקאית לפיקוח על המסחר בחוזים עתידיים שהחברה לא פיקחה כראוי על פלטפורמת המסחר שלה. לפי הצו, כשהמחיר זז ביותר משתי נקודות לטובת הלקוח, הפקודה נדחתה. כשהוא זז לטובת החברה, הפקודה בוצעה במחיר המקורי. החברה הסכימה לצו בלי להודות בממצאים ובלי להכחיש אותם, וחויבה להשיב ללקוחות יותר ממיליון ושמונה מאות אלף דולר. בשנת אלפיים וארבע עשרה היא נקנסה בשש מאות אלף דולר, על הפרת דרישות ההון ועל פיקוח לקוי, ונאסר עליה להירשם מחדש אצל הרשות במשך שלוש שנים. הצווים האלה אינם מזכירים את המחבר, והוא כבר אינו עובד שם."
+      },
+      "note": "מיקום מוצע: פסקה נפרדת לפני פסקת הסיכום. אם התוספת מתקבלת, יש לתקן בפרק המקורות את המשפט \"לגוף הטקסט לא נוסף מידע מחוץ לספר\" ולהוסיף את הקישורים להודעות ולצווים. משפט הלקח שבנוסח המקורי (\"כדאי לבדוק אותו לפני שפותחים חשבון\") הוא עצה של העורך ולא עובדה, ולכן הושמט כאן.",
+      "confidence": 0.93
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "target": "later-editions.json: findings, הפריט על 24.9.2014",
+      "location": {
+        "paragraph": null,
+        "quote": "בשל הון חסר, פיקוח לקוי והפרת הצו הקודם."
+      },
+      "problem": "\"הצו הקודם\" אינו הצו מ-18.9.2013 על פלטפורמת המסחר, כפי שמשתמע מסדר הפריטים, אלא צו שלישי מ-30.9.2013 על הון חסר, עם קנס של 275,000 דולר (הודעה 6725-13). הצו הזה חסר בקובץ. אין לכתוב בסיכום שהחברה הפרה את הצו על הפלטפורמה. הסכום 600,000 דולר, התאריך ואיסור הרישום לשלוש שנים נכונים.",
+      "evidence": {
+        "url": "https://www.cftc.gov/PressRoom/PressReleases/7009-14",
+        "excerpt": "failing to comply with a prior CFTC administrative order dated September 30, 2013 (Prior Order)"
+      },
+      "evidence_2": {
+        "url": "https://www.cftc.gov/PressRoom/PressReleases/6725-13",
+        "excerpt": "The Order imposes a $275,000 civil monetary penalty and a cease and desist order against FXDD for its violations."
+      },
+      "proposal": {
+        "old": null,
+        "new": "בשל הון חסר, פיקוח לקוי והפרת צו קודם מ-30.9.2013, שעסק גם הוא בהון חסר (הודעה 6725-13, קנס של 275,000 דולר)."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "target": "later-editions.json: proposed_he, פסקה שנייה",
+      "location": {
+        "paragraph": null,
+        "quote": "לעומת שלושה עד ארבעה טריליון שהספר מזכיר"
+      },
+      "problem": "הנתונים עצמם נכונים: 9.6 טריליון דולר ביום באפריל 2025 לפי הבנק להסדרי סליקה, ו-3 עד 4 טריליון בספר (שורות 5652-5653). אבל הסיכום אינו מזכיר בשום מקום את גודל השוק, ולכן ההשוואה תלויה בנתון שהמאזין לא שמע. לפי הערת ה-placement שבקובץ, במצב כזה אפשר להשמיט את הפסקה.",
+      "evidence": {
+        "url": "https://www.bis.org/statistics/rpfx25_fx.htm",
+        "excerpt": "Trading in OTC FX markets reached $9.6 trillion per day in April 2025"
+      },
+      "proposal": {
+        "old": null,
+        "new": "להשמיט את הפסקה השנייה של proposed_he."
+      },
+      "confidence": 0.85
+    }
+  ]
+}

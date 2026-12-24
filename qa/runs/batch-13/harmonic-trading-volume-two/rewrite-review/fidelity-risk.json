@@ -1,0 +1,149 @@
+{
+  "book": "harmonic-trading-volume-two",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: תבנית הרמונית היא תמרור ולא איתות שעומד לבדו, ולכן קוראים אותה מול המגמה ומצליבים אותה עם מבנה של מדד העוצמה היחסית. הסיכום מציג אותה נכון, עם הסייגים והכישלונות של המחבר, ולא נמצא תוכן מומצא או ייעוץ השקעות. הממצאים הם תיקונים נקודתיים: השם \"מגנט העוצמה\" (מסומן כשם של הסיכום, אך נכנס גם לתוך ציטוט), סדר אירועים אחד, סיבתיות אחת, וכמה כללים בקול הסיכום. מספרי הפסקאות לפי הקובץ בפועל: 41, כי שורות 57-58 אינן מופרדות בשורה ריקה.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "בספר השם שלה מורכב מראשי תיבות, וכאן היא תיקרא מגנט העוצמה." },
+      "problem": "קשור לשאלה q2. המאזין אמנם שומע \"וכאן היא תיקרא\", אבל לא נאמר לו במפורש שהשם הומצא לסיכום, ולא מה פירוש השם המקורי. השם בספר שקוף: שם המדד ועוד מהלך המגנט מהפרק הקודם. שם נאמן יותר קיים: \"מהלך המגנט של מדד העוצמה\". הוא ארוך לשימוש חוזר, ולכן מוצע לומר פעם אחת ממה מורכב השם המקורי, ולהציג את \"מגנט העוצמה\" כקיצור של הסיכום.",
+      "evidence": { "url": "book-copy", "line": "4378, 3811-3812", "excerpt": "RSI + BAMM = RSI BAMM; BAMM is an abbreviation for Bat Action Magnet Move" },
+      "proposal": { "old": "בספר השם שלה מורכב מראשי תיבות, וכאן היא תיקרא מגנט העוצמה.", "new": "השם שלה בספר מחבר את ראשי התיבות של מדד העוצמה היחסית ושל מהלך המגנט. כאן היא תיקרא בקיצור מגנט העוצמה, שם שנבחר לסיכום ואינו של קרני." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "בלשונו: לא הייתי ממליץ לבצע עסקה של מגנט העוצמה בלי תבנית." },
+      "problem": "הסימון \"בלשונו\" מבטיח מילים של קרני, אבל השם שבתוך הציטוט הוא של הסיכום. עדיף דיווח עקיף. אם משנים, מספר הציטוטים המסומנים יורד לשישה, ויש לעדכן את rewrite-map.json.",
+      "evidence": { "url": "book-copy", "line": "7746", "excerpt": "I would not recommend executing an RSI BAMM setup without a pattern." },
+      "proposal": { "old": "בלשונו: לא הייתי ממליץ לבצע עסקה של מגנט העוצמה בלי תבנית.", "new": "הוא כותב שלא היה ממליץ לפעול לפי השיטה החדשה כשאין לצידה תבנית." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "ובכל זאת הוא לא מיהר. גם אחרי הבדיקה הראשונה של האזור נשארה עמדתו שלילית" },
+      "problem": "הסדר מתהפך. מהטקסט נשמע שקרני ראה את העטלף ובכל זאת נשאר שלילי. בספר העמדה השלילית היא מנובמבר 2002, אחרי הבדיקה הראשונה ולפני העטלף. העטלף נוצר אחר כך, ובאפריל 2003 העמדה עברה לניטרלית.",
+      "evidence": { "url": "book-copy", "line": "884-902, 926-931", "excerpt": "After the S&P 500 bounced sharply on the initial test... the index formed a distinct Bullish Bat" },
+      "proposal": { "old": "ובכל זאת הוא לא מיהר. גם אחרי הבדיקה הראשונה של האזור נשארה עמדתו שלילית", "new": "לפני כן הוא לא מיהר. אחרי הבדיקה הראשונה של האזור, בנובמבר אלפיים ושתיים, נשארה עמדתו שלילית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "סימנו לפי קרני את הפסגה ואת המשך הנפילה." },
+      "problem": "סייג של המחבר שנשמט: בדוח ממרץ 2000 הוא קרא לתבנית הראשונה גרטלי, ורק בספר סיווג אותה מחדש כעטלף. בפרק שמציג דוחות מזמן אמת זה הבדל שהמאזין צריך לדעת.",
+      "evidence": { "url": "book-copy", "line": "1026-1031", "excerpt": "I had not released the Bat yet, and I was calling this a Gartley." },
+      "proposal": { "old": "סימנו לפי קרני את הפסגה ואת המשך הנפילה.", "new": "סימנו לפי קרני את הפסגה ואת המשך הנפילה. את הראשון מהם, הוא מציין, כינה בזמן אמת גרטלי, כי את העטלף עוד לא פרסם." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "ומבטיח שניסה הכול במסחר אמיתי." },
+      "problem": "הפסקה מביאה את הביקורת של קרני על מי שמוכרים סמינרים ותוכנות, אבל לא את מה שהוא עצמו אומר באותה הקדמה: גם הוא מציע סדרת ספרים ותוכנה, ולדבריו אינו תלוי בהכנסות ממכירת ספרים. בלי זה התמונה חד-צדדית לטובת המחבר.",
+      "evidence": { "url": "book-copy", "line": "342-344, 388-390", "excerpt": "I have put together a series of books and a software program" },
+      "proposal": { "old": "ומבטיח שניסה הכול במסחר אמיתי.", "new": "ומבטיח שניסה הכול במסחר אמיתי. גם הוא מציע לקוראים סדרת ספרים ותוכנה, אבל לדבריו פרנסתו אינה תלויה במכירת ספרים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "האיץ ירידה ארוכה שבסופה קרסה החברה" },
+      "problem": "הסיכום מייחס לקרני סיבתיות: כישלון התבנית האיץ את הירידה. בספר הכישלון סימן את ההאצה.",
+      "evidence": { "url": "book-copy", "line": "2921-2923", "excerpt": "it marked an acceleration of the long-term downtrend that eventually resulted in the demise of the company" },
+      "proposal": { "old": "האיץ ירידה ארוכה שבסופה קרסה החברה", "new": "סימן האצה של ירידה ארוכה, שבסופה קרסה החברה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "השלב השישי קובע עד היכן תגיע הנשימה האחרונה" },
+      "problem": "נשמע שההארכה היא גבול. אצל קרני היחס של 113 אחוזים הוא רמת מינימום, והמחיר יכול להמשיך ממנה עד סוף התבנית. זה גם מסביר למה הפרפר בפסקה הבאה נגמר אחרי הנקודה.",
+      "evidence": { "url": "book-copy", "line": "5010-5011, 5045-5046", "excerpt": "the 1.13 extension is merely a critical minimum price level at the RSI BAMM Confirmation Point" },
+      "proposal": { "old": "השלב השישי קובע עד היכן תגיע הנשימה האחרונה", "new": "השלב השישי קובע לאן הנשימה האחרונה אמורה להגיע לכל הפחות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "יורדת כמעט עד המוצא, נעצר" },
+      "problem": "הדוגמה של אפל היא תבנית מכירה, ובה נקודת האמצע עולה חזרה לעבר המוצא ולא יורדת. גם לא נאמר למאזין שזו תבנית מכירה.",
+      "evidence": { "url": "book-copy", "line": "3631-3634", "excerpt": "Apple formed a Deep Bearish Crab within a defined downtrend" },
+      "proposal": { "old": "יורדת כמעט עד המוצא, נעצר", "new": "חוזרת כמעט עד המוצא, הופיע שם כתבנית מכירה ונעצר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "כשמדד את החריגות האלה, גילה שרבות מהן נגמרות" },
+      "problem": "הספר אינו מתאר מדידה שיטתית של החריגות. קרני כותב שחיפש רמה עקבית, אימץ את היחס כגבול לעצירה, ושהיפוכים כאלה מגיעים לרוב סביבו. הניסוח נותן לכלל בסיס בדיקתי שאין בספר.",
+      "evidence": { "url": "book-copy", "line": "1970-1973, 1981-1984", "excerpt": "After I applied the 1.13 as a defining stop loss limit, the price area... was clearly defined" },
+      "proposal": { "old": "כשמדד את החריגות האלה, גילה שרבות מהן נגמרות", "new": "הוא חיפש גבול עקבי יותר, והגיע למסקנה שחריגות כאלה נגמרות בדרך כלל" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "פריצה שנבלמת במקום הזה חשודה כמזויפת" },
+      "problem": "כלל מסחר בקול הסיכום, בלי ייחוס. קרני מופיע רק במשפט הבא, עם ההסתייגות.",
+      "evidence": { "url": "book-copy", "line": "1976-1982", "excerpt": "It has been my experience that price action that exceeds a critical 1.13 extension level frequently will continue farther" },
+      "proposal": { "old": "פריצה שנבלמת במקום הזה חשודה כמזויפת", "new": "מניסיונו, פריצה שנבלמת במקום הזה חשודה כמזויפת" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "עטלף של מכירה, שאמור להסתיים בפסגה, מייצר" },
+      "problem": "כלל מסחר (עסקת קנייה ועסקת מכירה) נאמר כעובדה בקול הסיכום. יש לייחס אותו לקרני.",
+      "evidence": { "url": "book-copy", "line": "3914-3916, 4017-4020", "excerpt": "the Bearish Bat is utilized in the Bullish BAMM" },
+      "proposal": { "old": "עטלף של מכירה, שאמור להסתיים בפסגה, מייצר", "new": "אצל קרני, עטלף של מכירה, שאמור להסתיים בפסגה, מייצר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "תעלות מלמדות אם" },
+      "problem": "בפסקת הסיום יכולות הכלים מנוסחות כעובדות בקול הסיכום (מסביר, מלמדות, מנצל, בודק אם הכוח באמת נחלש), בזמן שהפסקה עצמה אומרת בסוף שהסיכום אינו קובע שהתבניות עובדות.",
+      "evidence": { "url": "book-copy", "line": "3789-3793, 7676-7680", "excerpt": "The concept of divergence is quantified effectively by the RSI BAMM approach" },
+      "proposal": { "old": "תעלות מלמדות אם", "new": "לפי קרני, תעלות מלמדות אם" },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "לא נוספו לגוף הסיכום טענות מחוץ לספר." },
+      "problem": "פרק המקורות: המשפט אינו מדויק. פסקאות 2 ו-3 נשענות גם על הכרך הראשון, כפי שכתוב ב-rewrite-map.json (\"volume one copy\") ובפסקה השנייה של פרק המקורות עצמו. הכרך הראשון גם אינו מופיע ברשימת המקורות, ויש להוסיף אותו שם.",
+      "evidence": { "url": "book-copy", "line": "7720", "excerpt": "Scott M. Carney, Harmonic Trading: Volume One [FT Press 2010]" },
+      "proposal": { "old": "לא נוספו לגוף הסיכום טענות מחוץ לספר.", "new": "מלבד תזכורת מושגי היסוד בפתיחה, שנשענת גם על הכרך הראשון (Harmonic Trading, Volume One, FT Press, 2010), לא נוספו לגוף הסיכום טענות מחוץ לספר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 23, "quote": "כשהרוח בגבו." },
+      "problem": "אין שורה ריקה בין שורה 57 לשורה 58, ולכן פסקת התעלות מתמזגת עם פסקת הפתיחה של הפרק. בקובץ יש 41 פסקאות, ולא 42 כמו במפה וב-decisions.json, והמספור במפה זז באחת מהפסקה ה-24 והלאה.",
+      "evidence": { "url": "content/books/harmonic-trading-volume-two.md", "line": "57-58", "excerpt": "כשהרוח בגבו. / הכלי כאן הוא תעלה" },
+      "proposal": { "old": "כשהרוח בגבו.\nהכלי כאן הוא תעלה", "new": "כשהרוח בגבו.\n\nהכלי כאן הוא תעלה" },
+      "confidence": 0.95
+    }
+  ]
+}

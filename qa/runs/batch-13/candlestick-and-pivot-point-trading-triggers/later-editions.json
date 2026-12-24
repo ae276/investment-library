@@ -1,0 +1,60 @@
+{
+  "slug": "candlestick-and-pivot-point-trading-triggers",
+  "copy_edition": "John Wiley & Sons, זכויות יוצרים 2007",
+  "later_editions": [
+    {
+      "edition": "מהדורה שנייה, + Website",
+      "year": 2021,
+      "publisher": "John Wiley & Sons",
+      "isbn": "9781119295570",
+      "source_url": "https://content.e-bookshelf.de/media/reading/L-14368787-204a3d3dcf.pdf"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה השנייה (זכויות יוצרים 2021) מוסיפה מתנד נפח, כלי לחוזק יחסי ומתנד רוחב שוק מותאם.",
+      "source_url": "https://content.e-bookshelf.de/media/reading/L-14368787-204a3d3dcf.pdf",
+      "evidence": "\"a volume indicator, a Relative Strength tool, and a modified breadth indicator\""
+    },
+    {
+      "fact_he": "נוספו מוצרים חדשים: קרנות סל על תנודתיות, מטבעות קריפטוגרפיים וחוזי מיקרו E-mini שהושקו ב-2019.",
+      "source_url": "https://content.e-bookshelf.de/media/reading/L-14368787-204a3d3dcf.pdf",
+      "evidence": "\"the new batch of innovative products, such as Volatility ETFs like the ($VXX), and, as mentioned above, cryptocurrencies\""
+    },
+    {
+      "fact_he": "פרק 12 במהדורה השנייה כולל סעיף \"Changes Since the 1st Edition\". תוכנו אינו בקטע הפתוח.",
+      "source_url": "https://content.e-bookshelf.de/media/reading/L-14368787-204a3d3dcf.pdf",
+      "evidence": "תוכן העניינים, עמ' 322."
+    },
+    {
+      "fact_he": "הספרייה הבריטית רושמת מהדורה שנייה ב-Wiley.",
+      "source_url": "https://eld.bl.uk/catalog/018544668",
+      "evidence": "Second edition, ISBN 9781119295570. הרשומה נושאת שנת 2017 ומבוססת על נתוני טרום-פרסום."
+    },
+    {
+      "fact_he": "כלל \"סוחר יומי תבניתי\" ודרישת ההון של 25,000 דולר הוחלפו בדרישת ביטחונות תוך-יומית. בתוקף מ-4.6.2026. ברוקרים רשאים לפעול לפי הכלל הישן עד 20.10.2027.",
+      "source_url": "https://www.finra.org/investors/insights/intraday-margin-requirements",
+      "evidence": "\"no $25,000 minimum equity requirement for day trading\"; בדף גם מועד התחילה 4.6.2026 ותקופת מעבר עד 20.10.2027."
+    },
+    {
+      "fact_he": "כללי ה-CFTC מ-2010 קובעים לסוחר מט\"ח פרטי ביטחונות של 2% לפחות במטבעות העיקריים ו-5% בשאר, כלומר מינוף של עד 50 ועד 20 בהתאמה (ההמרה למינוף היא חישוב שלי).",
+      "source_url": "https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrule_qa",
+      "evidence": "מסמך השאלות והתשובות של CFTC: פיקדון מזערי של 2 אחוז במטבעות עיקריים ו-5 אחוז ביתר. תחילה ב-18.10.2010: https://www.cftc.gov/PressRoom/PressReleases/5883-10"
+    },
+    {
+      "fact_he": "המחזור היומי הממוצע במט\"ח: 9.6 טריליון דולר באפריל 2025, לעומת 7.5 טריליון ב-2022.",
+      "source_url": "https://www.bis.org/statistics/rpfx25_fx.htm",
+      "evidence": "סקר BIS התלת-שנתי 2025: $9.6 trillion, עלייה של 28% מ-$7.5 trillion."
+    },
+    {
+      "fact_he": "המחבר מוצג היום כמייסד JP Alpha Matrix LLC. במהדורה השנייה הוצג כמייסד J. Person Asset Management.",
+      "source_url": "https://moneyshow.com/expert/b0d8ad9825c74e93b606b3b4af0f26ea",
+      "evidence": "דף המרצה ב-MoneyShow, ללא תאריך."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "הסיכום הזה מבוסס על המהדורה הראשונה. במהדורה השנייה, משנת אלפיים עשרים ואחת, המחבר מספר במבוא שהוסיף כלים חדשים: מתנד נפח, כלי לחוזק יחסי ומתנד לרוחב השוק. הוא מתייחס גם למוצרים שכמעט לא היו כשהספר נכתב, כמו קרנות סל על תנודתיות, מטבעות קריפטוגרפיים וחוזים עתידיים קטנים במיוחד על מדדי מניות.\n\nגם חלק מהכללים שבספר התיישנו. לפי הרשות האמריקאית לפיקוח על ברוקרים, FINRA, מיוני אלפיים עשרים ושש כבר אין דרישה כללית להחזיק עשרים וחמישה אלף דולר כדי לסחור מסחר יומי במניות, אם כי ברוקרים רשאים להמשיך לפי הכלל הישן עד אוקטובר אלפיים עשרים ושבע. ובמטבע חוץ, הכללים האמריקאיים מאלפיים ועשר דורשים ביטחונות של שני אחוזים לפחות במטבעות העיקריים, כלומר מינוף של עד פי חמישים, ולא פי מאה כמו בספר.",
+  "placement": "פסקאות אחרונות לפני סעיף המקורות. בפסקה השנייה להשאיר רק את הכללים שהסיכום מזכיר בפועל.",
+  "sources_md": "- [Candlestick and Pivot Point Trading Triggers, Second Edition, קטע קריאה (Wiley, 2021)](https://content.e-bookshelf.de/media/reading/L-14368787-204a3d3dcf.pdf)\n- [FINRA: Understanding the New Intraday Margin Requirements](https://www.finra.org/investors/insights/intraday-margin-requirements)\n- [CFTC: Final Retail Forex Rule, Questions and Answers](https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrule_qa)",
+  "notes": "סתירה בשנת המהדורה השנייה: 2017 ברשומת הספרייה הבריטית לעומת זכויות יוצרים 2021 בספר עצמו; 2021 עדיפה, כי הספר מזכיר מוצר מ-2019. לעורך: העותק כותב שחשבון קטן מוגבל לחמש עסקאות יומיות בשבוע \"לפי כללי ה-SEC\". זה לא מדויק גם לזמנו: הכלל היה של FINRA וקודמותיה, והסף היה ארבע עסקאות בחמישה ימי עסקים. לא להציג את הנתון הזה כעובדה. הביטוי \"כמעט לא היו\" הוא ניסוח שלי. לא נמצא דיווח על פטירה או הליך נגד המחבר בחיפוש; לא נבדק מאגר BASIC של NFA."
+}

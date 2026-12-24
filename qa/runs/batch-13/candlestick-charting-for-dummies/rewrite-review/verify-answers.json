@@ -1,0 +1,21 @@
+{
+  "book": "candlestick-charting-for-dummies",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הגוף זהה תו בתו למצב שלפני סבב התשובות, lint נקי, וה-blurb זהה לנוסח שאסף אישר, בלי ציווי או ייעוץ. ה-blurb תואם לעותק: דוגמה שנכשלה לכל תבנית שהצליחה (שורות 5757-5758), ויציאה שחשובה כמו הכניסה (9954-9955). השנה 2008 תואמת לעמוד הזכויות (28). מבנה עלה ל-5 כי ה-blurb נוסף. כל מועמדי המילון שאושרו נמצאים עכשיו ב-qa/glossary.yml עם scope לספר, והבעיה מהבדיקה הקודמת נסגרה."
+}

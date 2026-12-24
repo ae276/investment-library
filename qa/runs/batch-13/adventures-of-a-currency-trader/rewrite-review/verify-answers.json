@@ -1,0 +1,21 @@
+{
+  "book": "adventures-of-a-currency-trader",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הגוף זהה לחלוטין ל-HEAD. ב-front matter נוסף רק blurb, מילה במילה הנוסח שאושר ב-q1. הוא אומת מול העותק: פקיד תיוק במנהטן (שורות 417-418), ושלושת החוקים שלפי המחבר אינם קשורים לכניסות וליציאות (8395-8400). q2: הניקוד של שם המחבר כבר בגוף, ו-author_he בלי ניקוד. אין ב-blurb ציווי או המלצה. lint: 0 ממצאים; 7 ציטוטים, עד 19 מילים. פתוח מחוץ לקובץ הספר, באחריות המתזמר: ב-qa/glossary.yml אין עדיין אף ערך עם scope לספר הזה, אף שקובץ ההנחיות אומר שהמילון עודכן."
+}

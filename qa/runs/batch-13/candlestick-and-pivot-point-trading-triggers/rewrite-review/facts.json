@@ -1,0 +1,92 @@
+{
+  "book": "candlestick-and-pivot-point-trading-triggers",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-170 טענות מול העותק (הספירה מקורבת). כולן אומתו מלבד שש: אחת שגויה חשבונית (שגיאה של הספר שהסיכום חוזר עליה), ארבע אי-דיוקים קטנים ואחת שחסר בה עוגן זמן. אין טענה שלא ניתנה לאימות. נוסחת נקודת הציר וארבע הרמות (P, R1, S1, R2, S2) נכונות, וגם ההסבר של תמונת הראי נכון. הרמות בדוגמאות S&P, דאו והליש\"ט חושבו מחדש ומתאימות; הרמות של טול ברדרס, גוגל ואמריקן איגל אומתו מול הטקסט בלבד, כי נתוני הבסיס שלהן אינם בעותק הטקסט. הטענה על חמש עסקאות יומיות בשבוע לפי ה-SEC אינה מופיעה בסיכום. ב-proposed_he העובדות אומתו במקורות הרשמיים, אבל נדרשים שני תיקונים (facts-07, facts-08). הערה: ה-ISBN 9781119295570 שב-later-editions.json הוא של ה-ePub; הכריכה הרכה היא 9781119295532.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 35, "quote": "במאה שלושים ושניים ימים, כלומר בחמישים ושלושה אחוזים מהם" },
+      "problem": "132 חלקי 255 הם 51.8 אחוז, לא 53. זו שגיאת חישוב של הספר עצמו (הוא כותב 0.528), והסיכום חוזר עליה כאילו שני המספרים שקולים. זה הנתון המרכזי של הבדיקה, והשגיאה לא נרשמה ב-book_internal_notes של rewrite-map.json. מוצע להשאיר את מספר הימים ולוותר על האחוז השגוי.",
+      "evidence": { "url": "book-copy", "location": "שורות 6399-6401", "excerpt": "We took 132 and divided by 255, getting 0.528, which is 53 percent." },
+      "proposal": { "old": "כלומר בחמישים ושלושה אחוזים מהם", "new": "כלומר בקצת יותר ממחצית הימים" },
+      "confidence": 0.97
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "כל מתנד, אומר פרסון, מגיב באיחור" },
+      "problem": "הספר מדבר על רוב הכלים הטכניים ורוב המדדים, לא על כל מתנד. ההכללה המלאה אינה שלו.",
+      "evidence": { "url": "book-copy", "location": "שורות 8540-8541; וגם 4141", "excerpt": "Considering that most indicators are lagging, you need a signal that identifies turning points as they occur" },
+      "proposal": { "old": "כל מתנד, אומר פרסון, מגיב באיחור, כי הוא מחושב ממחירים שכבר עברו", "new": "רוב המדדים הטכניים, אומר פרסון, מגיבים באיחור, כי הם מחושבים ממחירים שכבר עברו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "את האות השימושי ביותר נותנים שניהם כשהם חולקים על המחיר" },
+      "problem": "הספר אינו מדרג את הסטייה כאות השימושי ביותר. הוא אומר שבמתנד ההתכנסות וההתבדרות זו שיטה מהימנה יותר לזיהוי מפנה במגמה, ובסטוכסטי הוא מציג אותה כשיטה נוספת.",
+      "evidence": { "url": "book-copy", "location": "שורות 3580-3582", "excerpt": "Another method useful with the MACD indicator, and one that is more reliable for determining a trend reversal" },
+      "proposal": { "old": "את האות השימושי ביותר נותנים שניהם כשהם חולקים על המחיר", "new": "שניהם נותנים אות נוסף, למפנה אפשרי, כשהם חולקים על המחיר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "מי שמחשב את כל הרמות ואת נקודות האמצע שביניהן מקבל שלושה עשר מספרים" },
+      "problem": "שלושה עשר המספרים כוללים גם את הרמה השלישית משני הצדדים: שבע רמות ושש נקודות אמצע. לפי ארבע הרמות שהסיכום לימד לחשב, המאזין יקבל רק תשעה מספרים.",
+      "evidence": { "url": "book-copy", "location": "שורות 4291-4294", "excerpt": "how the R-3 down to the S-3 levels would line up based on a previous session's high, low, and close data" },
+      "proposal": { "old": "מי שמחשב את כל הרמות ואת נקודות האמצע שביניהן", "new": "מי שמחשב את כל הרמות, כולל הרמה השלישית, ואת נקודות האמצע שביניהן" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "ומאפשר מינוף של עד פי מאה אצל חלק מהחברות" },
+      "problem": "הנתון נכון לספר, אבל כתוב בהווה בלי עוגן זמן. בארה\"ב, מאז 18.10.2010, הביטחונות המזעריים ללקוח פרטי הם 2 אחוז במטבעות העיקריים, כלומר מינוף של עד פי 50. בספר (שורות 2162-2164): some firms offer as much as 100-to-1 leverage.",
+      "evidence": { "url": "https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrule_qa", "excerpt": "release specifies a minimum 2 percent security deposit in the case of major currencies" },
+      "proposal": { "old": "ומאפשר מינוף של עד פי מאה אצל חלק מהחברות", "new": "וכשנכתב הספר איפשר מינוף של עד פי מאה אצל חלק מהחברות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "ניהל בית השקעות" },
+      "problem": "פרסון ניהל חברת ברוקרים, לא בית השקעות. בעברית בית השקעות הוא גוף שמנהל כספים.",
+      "evidence": { "url": "book-copy", "location": "שורות 875-876", "excerpt": "I have been a broker, managed a brokerage firm, owned a trading firm" },
+      "proposal": { "old": "ניהל בית השקעות", "new": "ניהל חברת ברוקרים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "file": "../later-editions.json", "field": "proposed_he", "quote": "שכמעט לא היו כשהספר נכתב" },
+      "problem": "proposed_he: המוצרים האלה לא היו קיימים כלל כשהספר נכתב (2005-2006), ולכן המילה 'כמעט' אינה מדויקת. VXX הושק בינואר 2009 וחוזי המיקרו E-mini ב-2019. שאר הפסקה הראשונה אומתה בקטע הקריאה של Wiley: מהדורה שנייה, זכויות יוצרים 2021, מתנד נפח, כלי לחוזק יחסי ומתנד רוחב.",
+      "evidence": { "url": "https://content.e-bookshelf.de/media/reading/L-14368787-204a3d3dcf.pdf", "excerpt": "futures products with the micro E-mini futures that launched in 2019", "additional": "https://marketswiki.com/wiki/Barclays_iPath_S%26P_500_VIX_Short-Term_Futures_ETN: \"first of its kind when it launched in January 2009\"" },
+      "proposal": { "old": "שכמעט לא היו כשהספר נכתב", "new": "שהופיעו רק אחרי המהדורה הראשונה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "file": "../later-editions.json", "field": "proposed_he", "quote": "ובמטבע חוץ, הכללים האמריקאיים מאלפיים ועשר" },
+      "problem": "proposed_he, פסקה שנייה: הנתונים על FINRA ועל CFTC אומתו, אבל הסיכום אינו מזכיר את דרישת 25,000 הדולר או את מגבלת העסקאות, ולכן המשפט על FINRA מתקן דבר שהמאזין לא שמע. מוצע להשמיט אותו, ואת המקור שלו מ-sources_md. בנוסף, 'פי מאה כמו בספר' אינו מדויק: הספר אומר שחלק מהחברות הציעו עד פי מאה. מוצע להחליף את כל הפסקה השנייה.",
+      "evidence": { "url": "https://cftc.gov/CFTC/PressRoom/PressReleases/forexfinalrule_qa", "excerpt": "release specifies a minimum 2 percent security deposit in the case of major currencies" },
+      "proposal": {
+        "old": "גם חלק מהכללים שבספר התיישנו. לפי הרשות האמריקאית לפיקוח על ברוקרים, FINRA, מיוני אלפיים עשרים ושש כבר אין דרישה כללית להחזיק עשרים וחמישה אלף דולר כדי לסחור מסחר יומי במניות, אם כי ברוקרים רשאים להמשיך לפי הכלל הישן עד אוקטובר אלפיים עשרים ושבע. ובמטבע חוץ, הכללים האמריקאיים מאלפיים ועשר דורשים ביטחונות של שני אחוזים לפחות במטבעות העיקריים, כלומר מינוף של עד פי חמישים, ולא פי מאה כמו בספר.",
+        "new": "גם נתוני המינוף שבספר התיישנו. מאז אלפיים ועשר דורשים הכללים בארה\"ב מסוחרים פרטיים במטבע חוץ ביטחונות של שני אחוזים לפחות במטבעות העיקריים. פירוש הדבר מינוף של עד פי חמישים, לעומת עד פי מאה שהציעו חלק מהחברות כשהספר נכתב."
+      },
+      "confidence": 0.85
+    }
+  ]
+}

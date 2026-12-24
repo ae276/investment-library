@@ -1,0 +1,21 @@
+{
+  "book": "harmonic-trading-volume-one",
+  "round": 2,
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "ארבע הכרעות סבב 2 הוחלו: 'שקרני' הוחלף ב'שהמחבר' בפסקאות על היחס של שמונים ותשעה אחוזים, על הדאו, על הפרפר ועל הסייג, ולא נשאר אף מופע. החלת כל ההכרעות על before.md נותנת את הקובץ הנוכחי, חוץ מניקוד הלמ\"ד ב'לְהֶרְסְט' שכבר אושר בסבב 1. ה-front matter זהה ו-lint נקי. המשפטים נשמעים היטב, וגם ליד גילמור ברור ש'המחבר' הוא קרני. structure נשאר 4 כי אין blurb (q1 פתוחה)."
+}

@@ -1,0 +1,29 @@
+{
+  "book": "candlestick-charting-for-dummies",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, אחידה וטבעית להקראה. שמות התבניות תואמים את המילון ואת the-candlestick-course ו-candlestick-charting-explained. נמצאו כמה תיקוני דקדוק וניסוח נקודתיים, אין ליקוי שמצריך שכתוב.",
+  "findings": [
+    {"id": "language-01", "dimension": "language", "severity": "minor", "location": {"paragraph": 8, "quote": "הנר הלבן הארוך הוא השורי שבהם"}, "problem": "חסרה המילה 'ביותר'. 'השורי שבהם' אינו ביטוי להפלגה ונשמע כאילו שאר הנרות אינם שוריים.", "evidence": {"url": "book-copy", "excerpt": "שורה 3447: The most bullish of patterns is the long white candle."}, "proposal": {"old": "הנר הלבן הארוך הוא השורי שבהם", "new": "הנר הלבן הארוך הוא השורי ביותר שבהם"}, "confidence": 0.95},
+    {"id": "language-02", "dimension": "language", "severity": "minor", "location": {"paragraph": 15, "quote": "אחרי פטיש היא צריכה להיות גבוהה מהסגירה שלו"}, "problem": "התאמת מין: 'היא' מוסבת על 'מחיר הפתיחה' (זכר) מהמשפט הקודם.", "proposal": {"old": "אחרי פטיש היא צריכה להיות גבוהה מהסגירה שלו, ואחרי האיש התלוי היא צריכה להיות נמוכה ממנה.", "new": "אחרי פטיש הפתיחה הזאת צריכה להיות גבוהה מהסגירה שלו, ואחרי האיש התלוי היא צריכה להיות נמוכה מהסגירה."}, "confidence": 0.9},
+    {"id": "language-03", "dimension": "language", "severity": "minor", "location": {"paragraph": 14, "quote": "בגרף של היין היפני"}, "problem": "שם המטבע נכתב 'ין'. 'היין היפני' נקרא בהקראה כמשקה (היַיִן).", "evidence": {"url": "book-copy", "excerpt": "שורה 4623: trades on the Japanese Yen."}, "proposal": {"old": "בגרף של היין היפני", "new": "בגרף של היֵן היפני"}, "confidence": 0.9},
+    {"id": "language-04", "dimension": "language", "severity": "minor", "location": {"paragraph": 18, "quote": "תבנית הָרָאמִי הפוכה בסדר"}, "problem": "'הפוכה בסדר' מגושם ואינו מובן בקריאה ראשונה.", "proposal": {"old": "תבנית הָרָאמִי הפוכה בסדר:", "new": "בתבנית הָרָאמִי הסדר הפוך:"}, "confidence": 0.85},
+    {"id": "language-05", "dimension": "language", "severity": "minor", "location": {"paragraph": 25, "quote": "סביר בעיניו שגם הראשונה תיבחן"}, "problem": "ל'הראשונה' אין שם עצם שאליו היא מוסבת. לפני כן נזכרו 'רמות' ברבים ו'היום הראשון' בזכר.", "proposal": {"old": "סביר בעיניו שגם הראשונה תיבחן", "new": "סביר בעיניו שגם רמות היום הראשון ייבחנו"}, "confidence": 0.85},
+    {"id": "language-06", "dimension": "language", "severity": "minor", "location": {"paragraph": 45, "quote": "היתרון של סוחר חלקי"}, "problem": "'סוחר חלקי' אינו צירוף תקין. הכוונה למי שסוחר במשרה חלקית.", "evidence": {"url": "book-copy", "excerpt": "שורה 6179: you’re a new or part-time trader"}, "proposal": {"old": "היתרון של סוחר חלקי", "new": "היתרון של סוחר במשרה חלקית"}, "confidence": 0.95},
+    {"id": "language-07", "dimension": "language", "severity": "style", "location": {"paragraph": 13, "quote": "ולרודס יש בו העדפה אישית"}, "problem": "'יש בו העדפה' אינו צירוף טבעי.", "proposal": {"old": "ולרודס יש בו העדפה אישית", "new": "ולרודס יש לגביו העדפה אישית"}, "confidence": 0.75},
+    {"id": "language-08", "dimension": "language", "severity": "style", "location": {"paragraph": 12, "quote": "אפשר להפר את הכללים ולצאת מזה בשלום"}, "problem": "במקור אותו פועל (break) משמש בשני חלקי הציטוט. 'להפר' ו'ישברו' מאבדים את משחק המילים.", "evidence": {"url": "book-copy", "excerpt": "שורות 4211-4212: You can break the rules and get away with it. Eventually the rules break you"}, "proposal": {"old": "אפשר להפר את הכללים ולצאת מזה בשלום", "new": "אפשר לשבור את הכללים ולצאת מזה בשלום"}, "confidence": 0.7},
+    {"id": "language-09", "dimension": "language", "severity": "style", "location": {"paragraph": 15, "quote": "הפטיש והאיש התלוי נראים אותו דבר"}, "problem": "'נראים אותו דבר' הוא ניסוח דיבורי.", "proposal": {"old": "הפטיש והאיש התלוי נראים אותו דבר", "new": "הפטיש והאיש התלוי נראים זהים"}, "confidence": 0.7},
+    {"id": "language-10", "dimension": "language", "severity": "style", "location": {"paragraph": 38, "quote": "אותו מדד משמש אותו גם ביציאה, ובכלל מעשי."}, "problem": "'מדד משמש אותו' ואחריו 'ובכלל מעשי' מגושם.", "proposal": {"old": "אותו מדד משמש אותו גם ביציאה, ובכלל מעשי.", "new": "באותו מדד הוא משתמש גם ביציאה, לפי כלל מעשי."}, "confidence": 0.75},
+    {"id": "language-11", "dimension": "language", "severity": "style", "location": {"paragraph": 21, "quote": "שהעלייה כבר איבדה מהמומנטום שלה"}, "problem": "מילה לועזית שיש לה מקבילה מקובלת.", "proposal": {"old": "איבדה מהמומנטום שלה", "new": "איבדה מהתנופה שלה"}, "confidence": 0.65}
+  ],
+  "glossary_candidates": [
+    {"en": "Russell Rhoads", "he": "ראסל רודס", "variants": []},
+    {"en": "Edward A. Toppel", "he": "אדוארד טופל", "variants": []},
+    {"en": "marubozu", "he": "מָרוּבּוֹזוּ", "variants": ["מרובוזו"]},
+    {"en": "three inside up/down", "he": "השלושה מבפנים", "variants": []},
+    {"en": "three outside up/down", "he": "השלושה מבחוץ", "variants": []},
+    {"en": "thrusting lines (Rhoads)", "he": "קו הדחיפה", "variants": []},
+    {"en": "neck lines", "he": "תבניות הצוואר", "variants": []},
+    {"en": "squeeze alert (Rhoads)", "he": "התרעת הדחיסה", "variants": []}
+  ]
+}
