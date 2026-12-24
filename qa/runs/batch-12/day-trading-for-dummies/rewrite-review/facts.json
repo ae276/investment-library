@@ -1,0 +1,114 @@
+{
+  "book": "day-trading-for-dummies",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-190 טענות (הערכה) ב-54 הפסקאות מול העותק. כולן נתמכות בו, מלבד שלושה אי-דיוקים קטנים (facts-01 עד facts-03), שאחד מהם הוא פישוט של המחברת עצמה. אין טענה שנשארה בלי בדיקה מול העותק; טבלאות ותרשימים שהם תמונות לא נראו. חמשת הממצאים האחרים (facts-04 עד facts-08) אינם על הטקסט הקיים אלא על הפסקה המוצעת ב-later-editions.json ועל פרק המקורות אם היא תתווסף. ה-major היחיד הוא על ההצעה, ולכן אינו מוריד את ציון הסיכום. בהצעה אומתו: הביטול ביוני 2026, סוף תקופת המעבר באוקטובר 2027, וסליקה של יום עסקים אחד במקום שלושה. לא נפתח מסמך FINRA לרבעון הרביעי של 2026 שמצוטט שם.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "עובד של חברת נפט בלונדון" },
+      "problem": "לפי העותק הוא היה סוחר אנרגיה בחברה שעוסקת בחוזי נפט, ולא עובד של חברת נפט.",
+      "evidence": { "url": "book-copy", "excerpt": "line 2032: an energy trader who worked for PVM Oil Futures, a London-based firm" },
+      "proposal": { "old": "עובד של חברת נפט בלונדון", "new": "סוחר בחברה לחוזי נפט בלונדון" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "והיא ניצלה רק כי מתחרה רכשה אותה" },
+      "problem": "כך כותבת לוג (שורה 2034), אבל המשפט נאמר בקול הסיכום וכעובדה. לפי דיווח החברה ל-SEC, ב-6 באוגוסט 2012 היא גייסה 400 מיליון דולר ממשקיעים, והמיזוג עם גטקו הושלם רק ב-1 ביולי 2013. לפי פוקס ביזנס גטקו הייתה בין המשקיעים. מוצע לייחס את הקביעה ללוג.",
+      "evidence": { "url": "https://www.sec.gov/Archives/edgar/data/1569391/000156939113000006/kcg201363010q.htm", "excerpt": "raised $400.0 million in equity financing through a convertible preferred stock offering to certain investors" },
+      "evidence_more": [
+        { "url": "https://www.sec.gov/Archives/edgar/data/1569391/000156939113000006/kcg201363010q.htm", "excerpt": "the Mergers were completed on July 1, 2013" },
+        { "url": "book-copy", "excerpt": "line 2034: The firm would have folded if it had not been taken over by a competitor, GETCO." }
+      ],
+      "proposal": { "old": "והיא ניצלה רק כי מתחרה רכשה אותה", "new": "ולפי לוג היא הייתה קורסת אילולא רכשה אותה מתחרה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "הסוחרים, לדעתה, לא נכשלים כי הם טועים בכיוון. הם נכשלים כי הם רשלנים ואינם מגבילים הפסדים." },
+      "problem": "לוג מסייגת: הטעות בכיוון אינה הסיבה העיקרית. הסיכום הופך את זה לשלילה מוחלטת.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3544: isn't so much that they're wrong about the trend; it's because they're sloppy in their trading and don't limit their losses" },
+      "proposal": { "old": "הסוחרים, לדעתה, לא נכשלים כי הם טועים בכיוון. הם נכשלים כי הם רשלנים ואינם מגבילים הפסדים.", "new": "הבעיה העיקרית, לדעתה, אינה טעות בכיוון. הסוחרים מפסידים בעיקר כי הם רשלנים ואינם מגבילים הפסדים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "major",
+      "target_file": "qa/runs/batch-12/day-trading-for-dummies/later-editions.json (proposed_he)",
+      "location": { "paragraph": 19, "quote": "הכלל שנוגע ישירות לסוחרים יומיים הוא כלל אמריקאי" },
+      "problem": "ההצעה נכונה אבל חלקית, ומי ששומע אותה אחרי פסקה 19 יטעה. היא מזכירה רק את ביטול 25,000 הדולר. בפועל בוטלו גם ספירת העסקאות, המעמד של סוחר יומי קבוע וכוח הקנייה המיוחד, כלומר גם ארבע העסקאות וההלוואה המוגדלת שפסקה 19 מתארת. חסר גם מה נשאר: מינימום של 2,000 דולר למסחר בהלוואה, וזכות הברוקר לדרוש יותר. תאריכים מדויקים: בתוקף מ-4 ביוני 2026, מעבר עד 20 באוקטובר 2027. מוצע להצמיד את הפסקה לפסקה 19.",
+      "evidence": { "url": "https://www.finra.org/rules-guidance/notices/26-10", "excerpt": "replace in their entirety the outdated day trading margin requirements" },
+      "evidence_more": [
+        { "url": "https://www.finra.org/rules-guidance/notices/26-10", "excerpt": "over a period of 18 months, until October 20, 2027" },
+        { "url": "https://www.federalregister.gov/documents/2026/04/17/2026-07485/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-of", "excerpt": "no longer depend on counting trades over several days to determine pattern day trader status" },
+        { "url": "https://www.finra.org/investors/insights/intraday-margin-requirements", "excerpt": "$2,000 is the minimum equity required to engage in leveraged trading" },
+        { "url": "https://www.finra.org/investors/insights/intraday-margin-requirements", "excerpt": "Your firm has the authority to impose higher requirements if they choose." }
+      ],
+      "proposal": {
+        "old": "ביוני אלפיים עשרים ושש בוטל הכלל שחייב סוחר יומי פעיל להחזיק לפחות עשרים וחמישה אלף דולר בחשבון.",
+        "new": "בארבעה ביוני אלפיים עשרים ושש בוטל הכלל הזה כולו. בוטלו ספירת העסקאות, המעמד של סוחר יומי קבוע, הדרישה לעשרים וחמישה אלף דולר, וכוח הקנייה המיוחד שהיה צמוד למעמד. מי שסוחר בהלוואה מהברוקר עדיין צריך לפחות אלפיים דולר בחשבון, וברוקר רשאי לדרוש יותר."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "target_file": "qa/runs/batch-12/day-trading-for-dummies/later-editions.json (proposed_he)",
+      "location": { "paragraph": 19, "quote": "הכלל שנוגע ישירות לסוחרים יומיים הוא כלל אמריקאי" },
+      "problem": "שני דיוקים. הראשון: מה שנמדד הוא החשיפה במהלך היום, אבל הברוקר אינו חייב לבדוק בזמן אמת ורשאי לחשב פעם אחת בסוף היום. השני: תקופת המעבר נועדה לברוקרים שזקוקים לזמן נוסף, ומסתיימת ב-20 באוקטובר 2027. דף FINRA למשקיעים אומר שברוקר עשוי לפעול בינתיים לפי הדרישות הישנות, לא שכולם עושים זאת.",
+      "evidence": { "url": "https://www.federalregister.gov/documents/2026/04/17/2026-07485/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-of", "excerpt": "Alternatively, members could, at the end of the day, compute each customer's intraday margin deficit" },
+      "evidence_more": [
+        { "url": "https://www.finra.org/investors/insights/intraday-margin-requirements", "excerpt": "Your firm might continue operating under the old day trading margin requirements during the transition" }
+      ],
+      "proposal": {
+        "old": "במקומו הברוקר בודק אם ההון בחשבון מכסה את הסיכון של הפוזיציות במהלך היום. ברוקרים רשאים להמשיך לפי הכלל הישן עד אוקטובר אלפיים עשרים ושבע, ולכן כדאי לבדוק מה נהוג אצל הברוקר שלכם.",
+        "new": "במקומו נבדק אם ההון בחשבון מכסה את החשיפה שנוצרה במהלך היום. הברוקר יכול לבדוק זאת בזמן אמת, או בחישוב אחד בסוף היום. ברוקרים שזקוקים לזמן נוסף רשאים להחיל את השינוי בהדרגה, עד העשרים באוקטובר אלפיים עשרים ושבע. עד אז ייתכן שחלקם עדיין פועלים לפי הכלל הישן."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "target_file": "qa/runs/batch-12/day-trading-for-dummies/later-editions.json (proposed_he)",
+      "location": { "paragraph": 14, "quote": "הביטקוין מופיע במהדורה הזאת כחידוש" },
+      "problem": "ההצעה אומרת שמטבעות קריפטוגרפיים נוספו במהדורה החמישית. לפי דף המהדורה הרביעית (2019) הם נוספו כבר בה, וכך כתוב גם בממצא הראשון של later-editions.json. תיאור החמישית אומר שהיא מכסה אותם, לא שהם חדשים בה.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/day-trading-for/9781119554080/", "excerpt": "New trading products such as cryptocurrencies" },
+      "proposal": {
+        "old": "במהדורה החמישית משנת אלפיים עשרים וארבע, לפי תיאור הספר, נוספו מטבעות קריפטוגרפיים, בינה מלאכותית ומניות מם.",
+        "new": "לפי תיאורי הספר, המהדורה הרביעית, משנת אלפיים ותשע עשרה, הוסיפה מטבעות קריפטוגרפיים. החמישית, משנת אלפיים עשרים וארבע, עוסקת גם בבינה מלאכותית ובמניות מם."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "ולא נבדק אם השתנו מאז" },
+      "problem": "בפרק המקורות. אם הפסקה המעודכנת תתווסף, המשפט הזה יהיה שגוי לגבי כללי הביטחונות והסליקה. כללי המס לא נבדקו. יש להוסיף גם את המקורות שב-sources_md, ואת דף המהדורה הרביעית אם facts-06 מתקבל.",
+      "evidence": { "url": "https://www.finra.org/rules-guidance/notices/26-10", "excerpt": "The effective date of the amendments is June 4, 2026, 45 days from publication of this Notice." },
+      "proposal": { "old": "ולא נבדק אם השתנו מאז", "new": "כללי הביטחונות לסוחרים יומיים ומועד הסליקה עודכנו בגוף הטקסט לפי FINRA וה-SEC, נכון לדצמבר 2026; כללי המס ושאר כללי הרגולציה לא נבדקו מאז" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "פרט להם לא נוסף לגוף הטקסט מידע מחוץ לספר" },
+      "problem": "בפרק המקורות. גם המשפט הזה יהיה שגוי אם הפסקה המעודכנת תתווסף. הסיכום עצמו אינו מזכיר היום סליקה, ולכן משפט הסליקה בהצעה צריך לומר שהמהדורה השלישית תיארה שלושה ימים (שורות 1052, 1886).",
+      "evidence": { "url": "book-copy", "excerpt": "line 1052: Because it takes three days for a securities trade to settle" },
+      "proposal": { "old": "פרט להם לא נוסף לגוף הטקסט מידע מחוץ לספר", "new": "פרט להם ולעדכון על הכללים ועל המהדורות המאוחרות, לא נוסף לגוף הטקסט מידע מחוץ לספר" },
+      "confidence": 0.9
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "day-trading-for-dummies",
+  "copy_edition": "מהדורה שלישית, John Wiley & Sons, 2014",
+  "later_editions": [
+    {
+      "edition": "מהדורה רביעית",
+      "year": 2019,
+      "publisher": "John Wiley & Sons",
+      "isbn": "9781119554080",
+      "source_url": "https://www.oreilly.com/library/view/-/9781119554080/"
+    },
+    {
+      "edition": "מהדורה חמישית",
+      "year": 2024,
+      "publisher": "John Wiley & Sons",
+      "isbn": "9781394227563",
+      "source_url": "https://www.schweitzer-online.de/en/buch/Logue/Day-Trading-For-Dummies/9781394227563/B643084/"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה הרביעית הוסיפה מטבעות קריפטוגרפיים, מידע מעודכן על כללי ה-SEC והמס, אופציות לניהול סיכון והרחבה על תכנות מסחר.",
+      "source_url": "https://www.oreilly.com/library/view/day-trading-for/9781119554080/",
+      "evidence": "\"New trading products such as cryptocurrencies\"; \"Expanded information on programming\""
+    },
+    {
+      "fact_he": "המהדורה החמישית הוסיפה בינה מלאכותית, מניות מם וכלי אופציות חדשים.",
+      "source_url": "https://www.schweitzer-online.de/en/buch/Logue/Day-Trading-For-Dummies/9781394227563/B643084/",
+      "evidence": "\"This new edition covers crypto, AI, meme stocks, new trading options, and the latest strategies.\""
+    },
+    {
+      "fact_he": "במהדורה החמישית יש פרק על מטבעות וקריפטו, ופרק המסחר הממוחשב נקרא על שם הבינה המלאכותית. בתוכן העניינים של השלישית אין פרקים כאלה.",
+      "source_url": "https://www.schweitzer-online.de/en/buch/Logue/Day-Trading-For-Dummies/9781394227563/B643084/",
+      "evidence": "פרק 5: Assets 103: Currencies and Crypto; פרק 11: AI or DIY: Eliminating Emotion with Program Trading. תוכן המהדורה השלישית: https://www.powells.com/book/day-trading-for-dummies-9781118779606"
+    },
+    {
+      "fact_he": "כלל \"סוחר יומי תבניתי\" בוטל: ספירת העסקאות ודרישת ההון של 25,000 דולר הוחלפו בתקן ביטחונות תוך-יומי. בתוקף מ-4.6.2026, עם תקופת מעבר לברוקרים עד 20.10.2027.",
+      "source_url": "https://www.finra.org/rules-guidance/notices/26-10",
+      "evidence": "Regulatory Notice 26-10: הדרישות הישנות הוחלפו \"in their entirety\"; June 4, 2026; October 20, 2027."
+    },
+    {
+      "fact_he": "ה-SEC אישר את השינוי. הוא מבטל גם את \"כוח הקנייה למסחר יומי\", כלומר את המינוף המיוחד שהיה צמוד למעמד.",
+      "source_url": "https://www.federalregister.gov/documents/2026/04/17/2026-07485/self-regulatory-organizations-financial-industry-regulatory-authority-inc-notice-of-filing-of",
+      "evidence": "Federal Register, 17.4.2026: \"eliminate provisions relating to 'pattern day traders,' the computation and use of 'day-trading buying power'\""
+    },
+    {
+      "fact_he": "בתקופת המעבר ברוקר רשאי להמשיך לפעול לפי הדרישות הישנות, וגם לקבוע דרישות מחמירות משלו.",
+      "source_url": "https://www.finra.org/investors/insights/intraday-margin-requirements",
+      "evidence": "\"might continue operating under the old day trading margin requirements during the transition\""
+    },
+    {
+      "fact_he": "המינימום הכללי של 2,000 דולר למסחר בביטחונות נשאר.",
+      "source_url": "https://www.finra.org/investors/insights/intraday-margin-requirements",
+      "evidence": "\"$2,000 is the minimum equity required to engage in leveraged trading (trading on margin)\"; גם בנוסח הכלל, סעיף (b)(4), https://www.finra.org/sites/default/files/2026-04/Regulatory-Notice-26-10-Attachment-A.pdf"
+    },
+    {
+      "fact_he": "נכון לדצמבר 2026 זה עדיין המצב.",
+      "source_url": "https://www.finra.org/sites/default/files/2026-12/Q4-2026-FEF.pdf",
+      "evidence": "מסמך FINRA לרבעון הרביעי של 2026: \"Phase-in Period: Ends October 20, 2027.\""
+    },
+    {
+      "fact_he": "סליקת מניות בארצות הברית קוצרה פעמיים: משלושה ימי עסקים לשניים ב-5.9.2017, ומשניים ליום אחד ב-28.5.2024.",
+      "source_url": "https://www.sec.gov/news/press-release/2024-62",
+      "evidence": "הודעת SEC 2024-62: המעבר ל-T+1 ב-28.5.2024, וההיסטוריה T+3 ואז T+2. מועד 2017: https://www.sec.gov/newsroom/press-releases/2017-68-0"
+    },
+    {
+      "fact_he": "לוג מוצגת כמרצה למימון באוניברסיטת אילינוי בשיקגו, כמו בעותק. הדף בלי תאריך.",
+      "source_url": "https://penguinrandomhouse.com/authors/2281025/ann-c-logue",
+      "evidence": "\"She is a lecturer in finance at the University of Illinois at Chicago\""
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "מאז המהדורה השלישית השתנו כמה כללים שהספר נשען עליהם. לפי הרשות האמריקאית לפיקוח על ברוקרים, FINRA, ביוני אלפיים עשרים ושש בוטל הכלל שחייב סוחר יומי פעיל להחזיק לפחות עשרים וחמישה אלף דולר בחשבון. במקומו הברוקר בודק אם ההון בחשבון מכסה את הסיכון של הפוזיציות במהלך היום. ברוקרים רשאים להמשיך לפי הכלל הישן עד אוקטובר אלפיים עשרים ושבע, ולכן כדאי לבדוק מה נהוג אצל הברוקר שלכם. גם סליקת מניות בארצות הברית התקצרה: היום היא נמשכת יום עסקים אחד, ולא שלושה.\n\nגם הספר עצמו עודכן. במהדורה החמישית משנת אלפיים עשרים וארבע, לפי תיאור הספר, נוספו מטבעות קריפטוגרפיים, בינה מלאכותית ומניות מם.",
+  "placement": "פסקה אחרונה לפני סעיף המקורות. אם הסיכום מזכיר את עשרים וחמישה אלף הדולר או סליקה של שלושה ימים, עדיף להצמיד את הפסקה הראשונה לשם.",
+  "sources_md": "- [FINRA Regulatory Notice 26-10: New Intraday Margin Standards](https://www.finra.org/rules-guidance/notices/26-10)\n- [FINRA: Understanding the New Intraday Margin Requirements](https://www.finra.org/investors/insights/intraday-margin-requirements)\n- [SEC: T+1 Settlement Cycle, Press Release 2024-62](https://www.sec.gov/news/press-release/2024-62)\n- [Day Trading For Dummies, 5th Edition (Wiley, 2024)](https://www.schweitzer-online.de/en/buch/Logue/Day-Trading-For-Dummies/9781394227563/B643084/)",
+  "notes": "לעורך: העותק מציג כתקפים את כלל 25,000 הדולר, מינוף של פי ארבעה לסוחר יומי וסליקה של שלושה ימים. שלושתם התיישנו. אין להציג אותם בהווה. בחשבון מזומן העותק ממליץ לשלם בתוך שלושה ימים כדי להימנע מ-free riding; גם זה נשען על הסליקה הישנה. דף המונחים pattern day trader באתר investor.gov עדיין מזכיר 25,000 דולר לצד הודעה על הכלל החדש, ולכן יש להעדיף את FINRA. תיאור המהדורה החמישית ותוכן העניינים נלקחו מדף של חנות ספרים (schweitzer-online), ותוכן השלישית מ-Powells; לא נפתח דף Wiley עצמו. לא נמצא דיווח על פטירת המחברת."
+}
