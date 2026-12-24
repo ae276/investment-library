@@ -2399,6 +2399,146 @@
         "audio": 5
       },
       "weighted": 4.8
+    },
+    "essentials-of-foreign-exchange-trading": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.8
+    },
+    "day-trading-for-dummies": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.9
+    },
+    "trend-trading-for-a-living": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.4
+    },
+    "fundamental-analysis-for-dummies": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.5
+    },
+    "trade-like-a-pro": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.7
+    },
+    "the-sensible-guide-to-forex": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 4
+      },
+      "weighted": 4.4
+    },
+    "the-market-guys-five-points-for-trading-success": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.3
+    },
+    "technical-analysis-of-stock-trends-explained": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.6
+    },
+    "trading-with-ichimoku-clouds": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 5,
+        "audio": 4
+      },
+      "weighted": 4.8
+    },
+    "trading-for-dummies": {
+      "state": "needs-decision",
+      "date": "2026-12-24",
+      "run": "batch-12",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.8
     }
   }
 }
