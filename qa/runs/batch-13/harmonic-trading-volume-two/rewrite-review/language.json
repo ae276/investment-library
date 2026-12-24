@@ -1,0 +1,157 @@
+{
+  "book": "harmonic-trading-volume-two",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה וטבעית, והמונחים המשותפים תואמים את הכרך הראשון. נמצאו תיקונים קטנים בלבד: כמה שגיאות התאמה ותחביר, מעט ניסוחים מגושמים, ושתי פסקאות שהתאחדו בלי שורה ריקה. מספרי הפסקאות הם לפי שורות ריקות, ולכן מפסקה 24 ואילך הם קטנים באחד מאלה שב-rewrite-map.json.",
+  "findings": [
+    {
+      "id": "language-01", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 3, "quote": "הפרפר והסרטן, על שם בעל החיים, הן תבניות התרחבות" },
+      "problem": "\"על שם בעל החיים\" ביחיד נצמד לשני שמות, ונשמע כאילו גם הפרפר והסרטן נקראים על שם חיה אחת.",
+      "proposal": { "old": "הפרפר והסרטן, על שם בעל החיים, הן", "new": "הפרפר, וכן הסרטן שעל שם בעל החיים, הן" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-02", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 4, "quote": "שיתף בפתיחות את רעיונותיו באתרים" },
+      "problem": "\"שיתף את רעיונותיו\" הוא משלב דיבורי.",
+      "proposal": { "old": "שיתף בפתיחות את רעיונותיו באתרים", "new": "פרסם בפתיחות את רעיונותיו באתרים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 4, "quote": "גם הוא, הוא מודה, הוציא בתחילת דרכו" },
+      "problem": "הרצף \"גם הוא, הוא מודה\" נשמע כגמגום.",
+      "proposal": { "old": "גם הוא, הוא מודה, הוציא בתחילת דרכו", "new": "ומודה שגם הוא הוציא בתחילת דרכו", "note": "להחיל יחד עם החלפת הנקודה שלפני המשפט בפסיק: \"בלשונו: אין גורואים של שוק. הוא מודה שגם הוא הוציא\" היא חלופה בלי שינוי פיסוק." },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-04", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 6, "quote": "באלף ושלוש מאות הסתיים ברק של קנייה" },
+      "problem": "בהקראה \"באלף ושלוש מאות\" נשמע כשנה ולא כרמת מדד, בתוך פסקה שיש בה גם שנים.",
+      "proposal": { "old": "באלף ושלוש מאות הסתיים ברק של קנייה", "new": "ברמה של אלף ושלוש מאות נקודות הסתיים ברק של קנייה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 8, "quote": "קרני מספר שהתהייה שלו באותם ימים הייתה אם זה יכול להיות גרוע יותר" },
+      "problem": "ניסוח מגושם.",
+      "proposal": { "old": "קרני מספר שהתהייה שלו באותם ימים הייתה אם זה יכול להיות גרוע יותר", "new": "קרני מספר שבאותם ימים תהה אם המצב יכול להיות גרוע יותר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 9, "quote": "בממוצע דאו ג'ונס הוא הסתכן במספר" },
+      "problem": "\"הסתכן במספר\" לא מובן בקריאה ראשונה.",
+      "proposal": { "old": "בממוצע דאו ג'ונס הוא הסתכן במספר", "new": "לגבי ממוצע דאו ג'ונס הוא הסתכן ונקב במספר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 12, "quote": "חזרה אל הרמה שמוחקת שמונים ותשעה אחוזים מהירידה הגדולה" },
+      "problem": "רמה אינה \"מוחקת\". בפסקה 20 כתוב נכון: \"הרמה שבה נמחקו\".",
+      "proposal": { "old": "חזרה אל הרמה שמוחקת שמונים ותשעה אחוזים מהירידה הגדולה", "new": "חזרה אל הרמה שבה נמחקים שמונים ותשעה אחוזים מהירידה הגדולה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 17, "quote": "והתבנית מסתיימת כשנמחקה מחצית מהזינוק" },
+      "problem": "אי התאמה בזמנים: \"מסתיימת\" בהווה ו\"כשנמחקה\" בעבר, בתיאור כללי.",
+      "proposal": { "old": "והתבנית מסתיימת כשנמחקה מחצית מהזינוק", "new": "והתבנית מסתיימת כשנמחקת מחצית מהזינוק" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 19, "quote": "במקרים אחרים, הוא מודה, שכיח יותר שהמחיר חוזר" },
+      "problem": "\"במקרים אחרים ... שכיח יותר\" הוא משפט שבור: ההשוואה היא בין ההיפוך הנקי לבין חזרה לאזור, לא בתוך \"מקרים אחרים\".",
+      "evidence": { "url": "book-copy", "excerpt": "line 2581: \"clean\" reversal from a single test of a PRZ is ideal, it is more common for price action to retest" },
+      "proposal": { "old": "במקרים אחרים, הוא מודה, שכיח יותר", "new": "אבל, הוא מודה, שכיח יותר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 20, "quote": "ומה אם היא נכשלת?" },
+      "problem": "הפסקה פותחת בכינוי \"היא\" בלי מושא ברור; המשפט הקודם מדבר על המחיר (\"הוא\").",
+      "proposal": { "old": "ומה אם היא נכשלת?", "new": "ומה אם התבנית נכשלת?" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-11", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 20, "quote": "תבנית מכירה במניית הבורסה אינטרקונטיננטל החזיקה" },
+      "problem": "\"הבורסה אינטרקונטיננטל\" נשמע כשם עם התאמה שגויה. סמיכות טבעית: \"בורסת אינטרקונטיננטל\". נוגע גם לרשימת המועמדים למילון (שאלה q2).",
+      "proposal": { "old": "בכיוון ההפוך, תבנית מכירה במניית הבורסה אינטרקונטיננטל", "new": "בכיוון ההפוך, תבנית מכירה במניית בורסת אינטרקונטיננטל" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-12", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 39, "quote": "כך קרה גם בתבנית מכירה במניית הבורסה אינטרקונטיננטל" },
+      "problem": "אותו שם כמו בממצא language-11. לאחד את הצורה.",
+      "proposal": { "old": "כך קרה גם בתבנית מכירה במניית הבורסה אינטרקונטיננטל", "new": "כך קרה גם בתבנית מכירה במניית בורסת אינטרקונטיננטל" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-13", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 21, "quote": "ונפלט. המחיר חצה בקצת את נקודת המוצא" },
+      "problem": "\"ונפלט\" הוא עגת סוחרים ולא ברור למאזין.",
+      "proposal": { "old": "אחוזים, ונפלט.", "new": "אחוזים, והעצירה הוציאה אותו מהעסקה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 23, "quote": "כשהרוח בגבו.\nהכלי כאן הוא תעלה" },
+      "problem": "חסרה שורה ריקה בין שתי פסקאות. הן נספרות ומוקראות כפסקה אחת (ב-rewrite-map.json הן פסקאות 23 ו-24).",
+      "proposal": { "old": "כשהרוח בגבו.\nהכלי כאן הוא תעלה", "new": "כשהרוח בגבו.\n\nהכלי כאן הוא תעלה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-15", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 23, "quote": "שני קווים מקבילים בערך שהמחיר נע ביניהם" },
+      "problem": "\"מקבילים בערך\" נשמע בקריאה ראשונה כ\"שווים בערכם\".",
+      "proposal": { "old": "שני קווים מקבילים בערך שהמחיר נע ביניהם", "new": "שני קווים כמעט מקבילים שהמחיר נע ביניהם" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-16", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 23, "quote": "במניית דיסני כל תיקון נמשך בערך שתי נקודות" },
+      "problem": "\"נמשך\" מתאר משך זמן, לא גודל בנקודות.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3406: consistently reversed at two-point corrective declines" },
+      "proposal": { "old": "במניית דיסני כל תיקון נמשך בערך שתי נקודות", "new": "במניית דיסני כל תיקון היה בן כשתי נקודות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-17", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 24, "quote": "גרטלי והעטלף נבנות בדרך כלל" },
+      "problem": "שגיאת התאמה במין: \"העטלף\" זכר, ולכן הנושא המצורף בלשון זכר (כמו בפסקה 35: \"גרטלי והעטלף הרגיל מסתיימים\").",
+      "proposal": { "old": "גרטלי והעטלף נבנות בדרך כלל", "new": "גרטלי והעטלף נבנים בדרך כלל" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-18", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 27, "quote": "קרני מסתכל על התבנית בגרף ארוך, ומבצע בטווח קצר יותר" },
+      "problem": "\"ומבצע\" בלי מושא.",
+      "proposal": { "old": "ומבצע בטווח קצר יותר", "new": "ומבצע את העסקה בטווח קצר יותר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 35, "quote": "הכי קשה לשלב, לדבריו, את חמש אפס" },
+      "problem": "\"הכי קשה\" בראש משפט הוא משלב דיבורי.",
+      "proposal": { "old": "הכי קשה לשלב, לדבריו, את חמש אפס, כי היא", "new": "הקשה ביותר לשילוב, לדבריו, היא חמש אפס, כי היא" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-20", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 39, "quote": "קובע קריאה קיצונית מהקודמת" },
+      "problem": "בהקראה ברור יותר עם \"יותר\".",
+      "proposal": { "old": "קובע קריאה קיצונית מהקודמת", "new": "קובע קריאה קיצונית יותר מהקודמת" },
+      "confidence": 0.8
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "5-0 pattern (Carney)", "he": "חמש אפס", "variants": [] },
+    { "en": "Alternate Bat (Carney)", "he": "העטלף החלופי", "variants": [] },
+    { "en": "BAMM (Carney)", "he": "מהלך המגנט", "variants": [] },
+    { "en": "RSI BAMM (Carney)", "he": "מגנט העוצמה", "variants": [] },
+    { "en": "Intercontinental Exchange", "he": "בורסת אינטרקונטיננטל", "variants": ["הבורסה אינטרקונטיננטל"] }
+  ]
+}
