@@ -1,0 +1,72 @@
+{
+  "book": "adventures-of-a-currency-trader",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "עברית טבעית, בהירה וטובה להקראה, והתעתיק עקבי. שני משפטים מגושמים עד כדי שיבוש המשמעות (פסקאות 6 ו-13), ועוד ארבעה תיקונים נקודתיים.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 6, "quote": "ואילו במקצועי שלו מסתפקים לפעמים בפי שניים" },
+      "problem": "\"במקצועי שלו\" אינו צירוף עברי, ולא ברור למה הכוונה. בספר קרייג מדבר על החברה שבה הוא עובד.",
+      "evidence": { "url": "book-copy", "excerpt": "At Ernest Wellington, we might use 2-to-1 leverage. (line 1759)" },
+      "proposal": { "old": "ואילו במקצועי שלו מסתפקים", "new": "ואילו בחברה שלו מסתפקים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 13, "quote": "אם כן תסחר, לא תרוויח שום כסף" },
+      "problem": "בהקראה \"אם כן תסחר\" נשמע כמו \"אם כך, תסחר\", כלומר עצה לסחור. הכוונה היא \"אם דווקא תסחר\". הציטוט רשום גם ב-rewrite-map.json ויש לעדכנו בהתאם.",
+      "evidence": { "url": "book-copy", "excerpt": "Harry, if you do trade, you won't make any money. (lines 4403-4404)" },
+      "proposal": { "old": "אם כן תסחר, לא תרוויח שום כסף", "new": "אם תסחר, לא תרוויח שום כסף" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "והמנטור רוצה שהוא ילמד ממנו להסתפק במועט" },
+      "problem": "לא ברור מי \"הוא\" (ביינס או האורח) וממה הוא אמור ללמוד.",
+      "evidence": { "url": "book-copy", "excerpt": "I'm trying to teach him the lesson on scaling down. (lines 8329-8330)" },
+      "proposal": { "old": "והמנטור רוצה שהוא ילמד ממנו להסתפק במועט", "new": "והמנטור רוצה שהאורח ילמד ממנו להסתפק במועט" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "צריך להיות מוכן לתת גם לרווחים" },
+      "problem": "המשפט קטוע: \"לתת לרווחים\" נשמע כמו לתרום לרווחים. חסר \"לגדול\".",
+      "proposal": { "old": "צריך להיות מוכן לתת גם לרווחים.", "new": "צריך להיות מוכן לתת גם לרווחים לגדול." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "שולח אותו להתנצל מיד לפני הפקידה" },
+      "problem": "\"מיד לפני\" נשמע כציון זמן או סדר (\"רגע לפני הפקידה\").",
+      "proposal": { "old": "שולח אותו להתנצל מיד לפני הפקידה", "new": "שולח אותו מיד להתנצל בפני הפקידה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 16, "quote": "נדרש להפסיק עד מחר" },
+      "problem": "בסיפור בעבר מתאים \"עד למחרת\".",
+      "proposal": { "old": "נדרש להפסיק עד מחר", "new": "נדרש להפסיק עד למחרת" },
+      "confidence": 0.8
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Rob Booker", "he": "רוֹבּ בּוּקֶר", "variants": ["רוב בוקר"] },
+    { "en": "Harry Banes", "he": "הארי ביינס", "variants": [] },
+    { "en": "Harvey Winklestein", "he": "הארווי וינקלשטיין", "variants": [] },
+    { "en": "George Sisler (Booker)", "he": "ג'ורג' סיסלר", "variants": [] },
+    { "en": "revenge trading", "he": "מסחר נקמה", "variants": [] }
+  ]
+}
