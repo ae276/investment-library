@@ -1,0 +1,69 @@
+{
+  "book": "building-reliable-trading-systems",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 58 הפסקאות נבדקו מול העותק, כולל המספרים מול הטבלאות: כ-200 טענות (ספירה משוערת). שש אינן מדויקות, כולן minor, והשאר אומתו. אין טענה שאינה ניתנת לאימות ואין טענה שלא נבדקה. הסתירות הפנימיות של הספר טופלו נכון: בפרק 8 שנת הבדיקה היא 2011 (כותרת טבלה 8.9 ושורה 6299, מול 2010 בשורות 6300-6301), ובפרק 9 הסיכום הולך אחרי טבלאות 9.9 עד 9.11 ושורה 6769, ולא אחרי משפט הסיכום בשורה 6793. גם 23 מתוך 32 השנים בפרק 10 אומתו בספירה של טבלה 10.4 (שנת 1999 מופיעה שם פעמיים, והשורה הכפולה אינה משנה את הספירה). לא נעשה חיפוש ברשת, כי אין בטקסט המוקרא מידע מחוץ לספר. later-editions.json לא קיים ולכן דולג.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "מכמה מאות ועד אלפים" },
+      "problem": "הספר דורש מאות רבות ועד אלפים, ולא 'כמה מאות'. הניסוח מקטין את הרף התחתון, בנקודה שהיא הטיעון המרכזי של הפרק.",
+      "evidence": { "url": "book-copy", "line": "1018-1020", "excerpt": "you need many hundreds to thousands of trades in your back-test to minimize the effects of curve-fitting" },
+      "proposal": { "old": "מכמה מאות ועד אלפים", "new": "ממאות רבות ועד אלפים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "נע מדד המניות ביותר מאחוז" },
+      "problem": "הנתון (83.6 אחוז מהימים, 1997 עד 2003) מודד את הטווח היומי, ההפרש בין הגבוה לנמוך, ולא את שינוי המחיר מיום ליום. המאזין יבין שהמדד עלה או ירד ביותר מאחוז בארבעה מכל חמישה ימים, וזה לא מה שנמדד.",
+      "evidence": { "url": "book-copy", "line": "2005-2010", "excerpt": "had a daily range exceeding 1 percent of closing price 83.6 percent of the time" },
+      "proposal": { "old": "נע מדד המניות ביותר מאחוז", "new": "עבר הטווח היומי של מדד המניות, כלומר ההפרש בין המחיר הגבוה לנמוך, אחוז אחד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "עצירה במרחק קבוע בדולרים כמעט לא השפיעה" },
+      "problem": "לפי טבלה 5.10 העצירה כמעט לא שינתה את הירידות, אבל כן פגעה ברווח: בעצירה של אלף דולר הרווח לעסקה ירד מ-387 ל-319 דולר. 'כמעט לא השפיעה' רחב מדי.",
+      "evidence": { "url": "book-copy", "line": "3850-3851, 3867-3868", "excerpt": "Even with a stop $5,000 away from the entry point, draw-down is not curtailed." },
+      "proposal": { "old": "עצירה במרחק קבוע בדולרים כמעט לא השפיעה", "new": "עצירה במרחק קבוע בדולרים כמעט לא הקטינה את הירידות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "התוצאות היו דומות." },
+      "problem": "בטבלה 9.15 התוצאות אינן דומות בכל הרמות. בהחזקה של חמישה ימים הרווח לעסקה היה 0.39 אחוז בנסיגה של 5 אחוזים ו-0.43 בנסיגה של 10, לעומת 0.65 בנסיגת פיבונאצ'י של 23.6 (טבלה 9.12). רק סביב 20 עד 25 אחוזים הן קרובות (0.63 ו-0.58). המסקנה של המחבר נשארת בתוקף, כי השיא נמצא ב-21 אחוזים.",
+      "evidence": { "url": "book-copy", "line": "6931, 6982-6985, 6993-7009", "excerpt": "Table 9.15 shows that the best retracement level probably lies between 20 and 25 percent in all cases." },
+      "proposal": { "old": "התוצאות היו דומות.", "new": "גם הן הרוויחו, והטובות ביותר היו בסביבות עשרים עד עשרים וחמישה אחוזים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "עסקאות של אותו ענף נכשלות יחד באותו יום" },
+      "problem": "הסיכום מחבר שתי דוגמאות נפרדות. הטענה על אותו ענף נאמרה על קבוצות סחורות (מתכות, אנרגיה), והדוגמה של ספטמבר עד דצמבר 2008 היא על מערכת המניות, שבה הפסידו רוב הקניות בכל הסל ולא בענף אחד.",
+      "evidence": { "url": "book-copy", "line": "7530-7544", "excerpt": "When the market was crumbling in September through December 2008, the vast majority of the \"enter on weakness\" trades from the strategy would be losers" },
+      "proposal": { "old": "עסקאות של אותו ענף נכשלות יחד באותו יום", "new": "עסקאות רבות נכשלות יחד באותו זמן" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "הכלי החזק ביותר לדעתו הוא פיזור" },
+      "problem": "המחבר קורא לפיזור טכניקה חזקה, פעמיים, אבל אינו מדרג אותו מעל הכלים האחרים. ה'חזק ביותר לדעתו' אינו בספר.",
+      "evidence": { "url": "book-copy", "line": "8884-8885, 9028", "excerpt": "Diversification is a powerful money management technique for the small-account trader." },
+      "proposal": { "old": "הכלי החזק ביותר לדעתו הוא פיזור", "new": "פיזור הוא לדעתו כלי חזק" },
+      "confidence": 0.85
+    }
+  ]
+}

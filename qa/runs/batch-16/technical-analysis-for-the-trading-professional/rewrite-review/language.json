@@ -1,0 +1,87 @@
+{
+  "book": "technical-analysis-for-the-trading-professional",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית טבעית ומשלב אחיד, והשמות תואמים את הצורות שבמילון. יש כמה משפטים שבהם ההפניה או המילה עלולות להטעות בקריאה ראשונה.",
+  "glossary_candidates": [
+    { "en": "Constance Brown", "he": "קונסטנס בראון", "variants": [] },
+    { "en": "Manning Stoller", "he": "מנינג סטולר", "variants": [] },
+    { "en": "Composite Index (Brown)", "he": "המדד המורכב", "variants": [] },
+    { "en": "range rules (Brown)", "he": "כללי הטווח", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "מי שפיתח את המתנד הסטוכסטי, שהלך לעולמו לפני המהדורה הזאת" },
+      "problem": "\"שהלך לעולמו\" נצמד למתנד ולא לאדם.",
+      "proposal": { "old": "את ההקדמה לספר כתב ג'ורג' ליין, מי שפיתח את המתנד הסטוכסטי, שהלך לעולמו לפני המהדורה הזאת.", "new": "את ההקדמה לספר כתב ג'ורג' ליין, מפתח המתנד הסטוכסטי. ליין הלך לעולמו לפני שיצאה המהדורה הזאת." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "היא עצמה אינה משתמשת בו, אבל רק אחרי שבדקה אותו לעומק" },
+      "problem": "המשפט שבור לוגית: \"אינה משתמשת, אבל רק אחרי שבדקה\".",
+      "evidence": { "url": "book-copy", "line": 2502, "excerpt": "I do not use the MACD because my Composite oscillator added to the RSI are better indicators" },
+      "proposal": { "old": "היא עצמה אינה משתמשת בו, אבל רק אחרי שבדקה אותו לעומק.", "new": "היא עצמה אינה משתמשת בו, אבל החליטה כך רק אחרי שבדקה אותו לעומק." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "את המהדורה הראשונה מתארכת המחברת" },
+      "problem": "\"מתארכת\" נדיר, ובלי ניקוד נקרא \"מִתְאָרֶכֶת\".",
+      "proposal": { "old": "את המהדורה הראשונה מתארכת המחברת לשנת אלף תשע מאות תשעים ושמונה.", "new": "לדברי המחברת, המהדורה הראשונה יצאה בשנת אלף תשע מאות תשעים ושמונה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "מלמדים בטעות את שיטות בנו" },
+      "problem": "\"בנו\" נקרא בקלות \"בָּנוּ\", ולא ברור בנו של מי.",
+      "proposal": { "old": "מלמדים בטעות את שיטות בנו.", "new": "מלמדים בטעות את שיטותיו של בנו של גאן." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "צעק לעברה חזיר" },
+      "problem": "חסר פיסוק לפני הקריאה, והמשפט נשמע כאילו צעק לעבר חזיר.",
+      "proposal": { "old": "ונהג שבא ממול צעק לעברה חזיר.", "new": "ונהג שבא ממול צעק לעברה: \"חזיר!\"." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "הרשת מונחת במקום הלא נכון" },
+      "problem": "\"הרשת\" לא הוצגה קודם.",
+      "proposal": { "old": "הרשת מונחת במקום הלא נכון.", "new": "רשת הקווים של היחסים מונחת אצלו במקום הלא נכון." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "ובראון קוראת בכך חוזק סמוי" },
+      "problem": "\"קוראת בכך\" אינו ניסוח תקין כאן.",
+      "proposal": { "old": "ובראון קוראת בכך חוזק סמוי", "new": "ובראון רואה בכך חוזק סמוי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 16, "quote": "הקונים הם שטועים" },
+      "problem": "ניסוח לא טבעי.",
+      "proposal": { "old": "הקונים הם שטועים", "new": "הקונים הם הטועים" },
+      "confidence": 0.7
+    }
+  ]
+}

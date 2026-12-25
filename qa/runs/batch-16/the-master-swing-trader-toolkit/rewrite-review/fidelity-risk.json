@@ -1,0 +1,99 @@
+{
+  "book": "the-master-swing-trader-toolkit",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: תוכנות מסחר השתלטו על תנועת המחירים ומלאו את השוק במלכודות, ולכן סוחר פרטי צריך קודם כול לשרוד: לשלוט בסיכון, לזהות מי עומד להילכד ולפעול רק כשיש לו יתרון. הסיכום מציג אותה נכון. כל 62 הפסקאות נבדקו מול העותק. לא נמצאו עמדה הפוכה, דוגמה מומצאת, ייעוץ השקעות, ציטוט ארוך או קידום של שירותי המחבר. הטענות על השפעת מוסדות ותוכנות, על רשות ניירות הערך, על ברוקרים למטבעות, על נייט קפיטל ועל בר סטרנס מיוחסות לפארלי ואינן חזקות מהכתוב בספר. הממצאים הם תיקונים נקודתיים: המשך לא מדויק לציטוט מסומן, סייגים שנשמטו, פרט שגוי אחד וכמה הגזמות. ה-blurb המוצע ב-q1 תואם לספר ולגוף הסיכום.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 60, "quote": "אין סודות בכל הנוגע לניהול סיכונים. יש רק יישום." },
+      "problem": "אחרי 'ובלשונו' באים שני משפטים, והמאזין שומע את שניהם כציטוט. המשפט השני אינו לשון הספר: פארלי כותב שזו שאלה של משמעת מיושמת. המילה משמעת, שהיא עיקר הטענה שלו, נעלמה. ב-rewrite-map רק המשפט הראשון רשום כציטוט. מומלץ להחיל גם אם ממצאים אחרים נדחים.",
+      "evidence": { "url": "book-copy", "line": "11615-11617", "excerpt": "there are no secrets when it comes to risk management. It's just an issue of applied discipline" },
+      "proposal": { "old": "יש רק יישום.", "new": "זו רק שאלה של משמעת מיושמת." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "הנזק של מסחר מיותר הוא בעיקר למשמעת ולחדות" },
+      "problem": "הסייג נשמט, והסיכון נשמע קטן מכפי שהוא בספר. פארלי כותב שברוב המקרים לא ייגרם הפסד עצום, אבל שהמסחר הזה מכין את הקרקע לנפילה הגדולה.",
+      "evidence": { "url": "book-copy", "line": "1229-1232", "excerpt": "it will hurt your discipline, dull your senses, and set you up for the big fall" },
+      "proposal": { "old": "הנזק של מסחר מיותר הוא בעיקר למשמעת ולחדות.", "new": "מסחר מיותר לא תמיד גורם הפסד גדול מיד, אבל הוא פוגע במשמעת ובחדות, ומכין את הקרקע לנפילה גדולה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "לדעתו הכללים האלה פוררו את זרם הפקודות" },
+      "problem": "הסיכום מייחס את אותן תוצאות לשני הכללים יחד. בספר יש הפרדה: את ביטול ההגבלה על מכירה בחסר פארלי קושר לזינוק בתנודתיות, ואת פירור הפקודות ואת צמיחת המערכות הסמויות הוא מייחס רק לכלל של המחיר הטוב ביותר.",
+      "evidence": { "url": "book-copy", "line": "1290-1303, 1326-1335", "excerpt": "The trade-through rule is also responsible for the rapid growth of dark pools" },
+      "proposal": { "old": "לדעתו הכללים האלה פוררו את זרם הפקודות, האיצו את המעבר למערכות מסחר סמויות מהציבור, ונתנו למעט מוסדות עשירים כוח", "new": "לדעתו השינוי הראשון תרם לזינוק בתנודתיות. הכלל השני פורר את זרם הפקודות, האיץ את המעבר למערכות מסחר סמויות מהציבור, ונתן למעט מוסדות עשירים כוח" },
+      "confidence": 0.88
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "רוב הצרות, לפי פארלי, נולדות בשלב האמצעי" },
+      "problem": "הגזמה בכמות. פארלי כותב שתנודות השווא אחראיות להרבה מההפסדים בתיק טיפוסי, ולא לרובם.",
+      "evidence": { "url": "book-copy", "line": "1887-1891", "excerpt": "whipsaws are responsible for many of the losses in a typical trading portfolio" },
+      "proposal": { "old": "רוב הצרות, לפי פארלי, נולדות בשלב האמצעי.", "new": "הרבה מההפסדים, לפי פארלי, נולדים בשלב האמצעי." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "ולהפסיק ליום שלם כשהרווח או ההפסד מגיעים לסף" },
+      "problem": "הכלל בספר הוא לצאת מהשוק עד סוף אותו יום, ולא להפסיק ליום שלם.",
+      "evidence": { "url": "book-copy", "line": "4489-4491", "excerpt": "Get out of the market for the rest of the day as soon as either threshold gets hit" },
+      "proposal": { "old": "ולהפסיק ליום שלם כשהרווח", "new": "ולהפסיק עד סוף היום כשהרווח" },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "להצמיד אותה לגרף קצר יותר ולהיכנס מחדש כשצריך" },
+      "problem": "נשמט התנאי שמגביל את הסיכון. פארלי מתיר כניסות חוזרות רק עד שההפסד המצטבר מגיע לגבול שהסוחר מוכן לשאת. בלי התנאי זה נשמע ככניסות חוזרות ללא הגבלה.",
+      "evidence": { "url": "book-copy", "line": "8113-8115", "excerpt": "Keep reentering, as needed, until the total loss hits risk tolerance" },
+      "proposal": { "old": "ולהיכנס מחדש כשצריך.", "new": "ולהיכנס מחדש כשצריך, עד שההפסד המצטבר מגיע לגבול שנקבע." },
+      "confidence": 0.92
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 23, "quote": "נמצא במקום המסוכן ביותר" },
+      "problem": "דירוג שאינו בספר. פארלי כותב שהמצב מסוכן במיוחד למי שמחזיק יום עד שלושה ימים, ולא שהוא המסוכן ביותר.",
+      "evidence": { "url": "book-copy", "line": "3147-3150", "excerpt": "This dichotomy is especially dangerous for swing traders who utilize one- to three-day holding periods" },
+      "proposal": { "old": "נמצא במקום המסוכן ביותר", "new": "חשוף לסכנה מיוחדת" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 45, "quote": "הנושא הקשה ביותר הוא העצירה" },
+      "problem": "דירוג שאינו בספר ואינו מיוחס. פארלי כותב שמיקום העצירה הוא מיומנות שקשה ללמוד.",
+      "evidence": { "url": "book-copy", "line": "8092-8093", "excerpt": "Stop placement is a difficult trading skill to learn and a lifetime exercise in frustration" },
+      "proposal": { "old": "הנושא הקשה ביותר הוא העצירה.", "new": "נושא שקשה במיוחד ללמוד, לדבריו, הוא העצירה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 37, "quote": "שיטה פשוטה יותר בפרק היא טווח השעה הראשונה" },
+      "problem": "ההשוואה 'פשוטה יותר' היא של הסיכום. פארלי מתאר את השיטה כיעילה לרווח קצר טווח, ולא מדרג אותה מול האחרות.",
+      "evidence": { "url": "book-copy", "line": "5893-5896", "excerpt": "is an effective technique to capture short-term profits" },
+      "proposal": { "old": "שיטה פשוטה יותר בפרק היא", "new": "שיטה נוספת בפרק היא" },
+      "confidence": 0.7
+    }
+  ]
+}

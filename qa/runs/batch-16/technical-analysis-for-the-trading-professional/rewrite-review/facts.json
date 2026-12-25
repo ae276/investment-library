@@ -1,0 +1,74 @@
+{
+  "book": "technical-analysis-for-the-trading-professional",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-190 טענות (אומדן, לא ספירה מכנית) מול העותק, בכל 54 הפסקאות. כולן אומתו פרט לחמש: ארבע אינן תואמות במדויק את העותק (אחת major, שלוש minor), ואחת היא פער בין תיארוך המחברת לקטלוגים (minor). אין טענה שלא ניתנה לאימות. חמשת הציטוטים המסומנים תואמים את המקור. מספרים נבדקו גם מול צילומי העמודים pdf 20, 97, 111, 112 ו-192. הקובץ later-editions.json לא היה קיים בזמן הבדיקה, ולכן לא נבדק.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 7, "quote": "כדי שלא ייראה כאילו התאימה את המחוון לכל גרף" },
+      "problem": "הנימוק אינו הנימוק של הספר. בראון אכן מכחישה שהתאימה תקופה לכל גרף, אבל הסיבה שהיא נותנת לשימוש בארבע עשרה תקופות היא יכולת גזירת יעדי מחיר, שמתאימה במיוחד לחישוב הזה.",
+      "evidence": { "url": "book-copy", "location": "שורות 1010-1020, עמ' 24 (pdf 20R, נבדק בצילום)", "excerpt": "RSI has a specific price projection capability that is best applied to a 14-period RSI. For this reason all of these charts use the same interval" },
+      "proposal": {
+        "old": "בכל הדוגמאות החישוב הוא על ארבע עשרה תקופות, כדי שלא ייראה כאילו התאימה את המחוון לכל גרף.",
+        "new": "בכל הדוגמאות החישוב הוא על ארבע עשרה תקופות. היא מדגישה שלא התאימה תקופה אחרת לכל גרף, ומסבירה שהחישוב הזה הוא המתאים ביותר לגזירת יעדי מחיר."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "עדיף בעיניה להניח אותן מעבר לאזור יעד מחושב, שגודלו ידוע מראש." },
+      "problem": "מה שניתן למדידה לפי הספר הוא הסיכון, כלומר המרחק עד אזור היעד הבא, ולא גודלו של האזור.",
+      "evidence": { "url": "book-copy", "location": "שורות 3139-3147, עמ' 103-104", "excerpt": "Your risk exposure is to the next target zone, thereby making it measurable." },
+      "proposal": {
+        "old": "מעבר לאזור יעד מחושב, שגודלו ידוע מראש.",
+        "new": "מעבר לאזור יעד מחושב, כי כך אפשר למדוד את הסיכון עד האזור הבא."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "ובהם פרק המחזורים, פרק פיבונאצ'י והפרק על גאן, נכתבו מחדש" },
+      "problem": "רק הפרק על גאן הוחלף כולו. בפרק המחזורים נשאר קטע הניקיי מהמהדורה הראשונה בלי שינוי, ובפרק פיבונאצ'י נשארה הדוגמה מיולי 1998, שהסיכום עצמו מביא בפסקה 26.",
+      "evidence": { "url": "book-copy", "location": "שורות 1149-1154, עמ' 30; גם 4190-4201 ו-7153-7154", "excerpt": "Read this section without changes so it can be used as a comparison of cycle convention versus the changes that followed" },
+      "proposal": {
+        "old": "ובהם פרק המחזורים, פרק פיבונאצ'י והפרק על גאן, נכתבו מחדש.",
+        "new": "ובהם פרק המחזורים ופרק פיבונאצ'י, עודכנו בהרחבה, והפרק על גאן הוחלף כולו."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "וגם אנליסטים טובים נתפסו בצד הלא נכון" },
+      "problem": "המילה \"טובים\" אינה בספר. בראון מאשרת שאנליסטים נתפסו בצד הלא נכון, ומודה שגם היא טעתה, בלי לדרג אותם.",
+      "evidence": { "url": "book-copy", "location": "שורות 6948-6951 ו-6964-6968, עמ' 254-255", "excerpt": "analysts have been caught on the wrong side of the market or with diametrically opposing views about the Dow Jones Industrial Average." },
+      "proposal": {
+        "old": "וגם אנליסטים טובים נתפסו בצד הלא נכון",
+        "new": "ואנליסטים אכן נתפסו בצד הלא נכון"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "ההקדמה מאת George C. Lane." },
+      "problem": "הטקסט המוקרא מייחס נכון למחברת את התיארוך 1998 (שורות 362, 4344 ו-6751 בעותק), ואין צורך לשנות אותו. אבל קטלוג ספריית אוניברסיטת טקסס A&M רושם את המהדורה הראשונה ב-1999, וכך גם רישום ב-AbeBooks. כדאי לציין את הפער בפרק המקורות בלבד.",
+      "evidence": { "url": "https://libcat.library.tamu.edu/Record/in00001490726", "excerpt": "New York McGraw-Hill, [1999]" },
+      "proposal": {
+        "old": "ההקדמה מאת George C. Lane.",
+        "new": "ההקדמה מאת George C. Lane. המחברת מתארכת את המהדורה הראשונה ל-1998, ובקטלוג ספריית אוניברסיטת Texas A&M היא רשומה בשנת 1999."
+      },
+      "confidence": 0.8
+    }
+  ]
+}

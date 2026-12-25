@@ -1,0 +1,123 @@
+{
+  "book": "the-master-swing-trader",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית כתובה, בהירה וטבעית, והמונחים המשותפים תואמים ברובם לספר ההמשך. יש תיקונים קטנים בלבד: כמה מילים ומשפטים שמכשילים בהאזנה, וחוסר אחידות אחד מול ספר ההמשך (\"מדדים\" כאן, \"אינדיקטורים\" שם), כש\"מדד\" משמש כאן גם לאינדקס.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "בקורס של הישרדות וגישוש ברוח הילידים האמריקאים" },
+      "problem": "tracking הוא התחקות אחר עקבות. \"גישוש\" נשמע כמו מישוש באפלה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 458: Native American survival and tracking techniques" },
+      "proposal": { "old": "בקורס של הישרדות וגישוש ברוח", "new": "בקורס של הישרדות וגששות ברוח" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "ובשיטות הישנות כבר קשה לסמוך עליהם" },
+      "problem": "משפט שבור: \"ובשיטות\" ו\"עליהם\" מתחרים על מושא הפועל \"לסמוך\", ובקריאה ראשונה לא ברור על מה אי אפשר לסמוך.",
+      "proposal": { "old": "ובשיטות הישנות כבר קשה לסמוך עליהם", "new": "ובדרך הישנה כבר קשה להסתמך עליהם" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "הוא מונה במהלך אלף תשע מאות תשעים ותשע שש עשרה תנודות מהירות כאלה ומעלה" },
+      "problem": "השנה והמספר נצמדים (\"תשעים ותשע שש עשרה\"), ו\"ומעלה\" אחרי שם העצם מסורבל. קשה להבין בהאזנה.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 3872-3873: in 1999. Note at least 16 quick swings of 10 or more points" },
+      "proposal": { "old": "במניית לייקוס הוא מונה במהלך אלף תשע מאות תשעים ותשע שש עשרה תנודות מהירות כאלה ומעלה, של עשר נקודות או יותר.", "new": "בשנת אלף תשע מאות תשעים ותשע, כך הוא מונה, היו במניית לייקוס לפחות שש עשרה תנודות מהירות כאלה, של עשר נקודות או יותר." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "ששוקי החגים בארה\"ב נסגרו בעלייה" },
+      "problem": "\"שוקי החגים\" נשמע כמו ירידים של חג. הכוונה לימי המסחר של תקופות החגים.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 8060-8062: Holiday and preholiday trading sessions... U.S. holiday markets finished up 83%" },
+      "proposal": { "old": "ששוקי החגים בארה\"ב נסגרו בעלייה", "new": "שימי המסחר של תקופות החג בארה\"ב נסגרו בעלייה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "מדדים טכניים הם חישובים שנעשים מתוך המחיר ומחזור המסחר" },
+      "problem": "ספר ההמשך משתמש ב\"אינדיקטורים\", וכאן \"מדדים\", מילה שמשמשת בסיכום גם לאינדקס (אס אנד פי). הגדרה אחת בתחילת הפרק תקשור בין המונחים. אחרי התיקון כדאי להחליף גם בהמשך הפסקה: \"כל אינדיקטור\", \"אינדיקטורים שעוקבים אחרי מגמה\", \"לפי אותו אינדיקטור\".",
+      "proposal": { "old": "מדדים טכניים הם חישובים שנעשים", "new": "אינדיקטורים, או מדדים טכניים, הם חישובים שנעשים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "רוב המדדים המתמטיים מתיישרים באותו רגע לאמצע" },
+      "problem": "אותו חוסר אחידות מול ספר ההמשך. \"מדדים\" כאן עלול להישמע כמדדי מניות.",
+      "proposal": { "old": "רוב המדדים המתמטיים", "new": "רוב האינדיקטורים המתמטיים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "ממוצע נע ומדד שמחושב מאותו ממוצע אינם נחשבים לאימות" },
+      "problem": "אותו מונח: אינדיקטור, ולא מדד.",
+      "proposal": { "old": "ממוצע נע ומדד שמחושב מאותו ממוצע", "new": "ממוצע נע ואינדיקטור שמחושב מאותו ממוצע" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "אם הקצב, השעה והמדדים אינם תומכים, הוא מוותר" },
+      "problem": "לא ברור אם \"המדדים\" הם אינדיקטורים או מדדי מניות. בספר, במקום הזה, נזכרים הזמן, הקהל, תנועת המגמה, הגרף בזמן אמת וזרם העסקאות. לבדיקת הנאמנות.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 11484-11485: When the real-time chart and tape action don't support the intended trade, pass it up" },
+      "proposal": { "old": "אם הקצב, השעה והמדדים אינם תומכים", "new": "אם הגרף בזמן אמת וזרם העסקאות אינם תומכים" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 22, "quote": "סימן מוקדם יותר הוא מכנה כישלון ראשון" },
+      "problem": "המושא המוקדם בלי \"את\" או \"ל\" נשמע בתחילה כמו \"סימן מוקדם יותר הוא...\".",
+      "proposal": { "old": "סימן מוקדם יותר הוא מכנה כישלון ראשון", "new": "לסימן מוקדם יותר הוא קורא כישלון ראשון" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 25, "quote": "אירוע נדיר אחד הוא מכנה האזעקה השקטה" },
+      "problem": "אותו מבנה מגושם.",
+      "proposal": { "old": "אירוע נדיר אחד הוא מכנה האזעקה השקטה", "new": "לאירוע נדיר אחד הוא קורא האזעקה השקטה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 28, "quote": "נעצרת לדבריו ברוב המקרים לפני שישים ושניים אחוז מהירידה הקודמת" },
+      "problem": "\"לפני שישים ושניים אחוז\" נשמע בתחילה כביטוי של זמן. הכוונה לרמת ההחזרה.",
+      "proposal": { "old": "לפני שישים ושניים אחוז מהירידה הקודמת", "new": "לפני שהמחיר מחזיר שישים ושניים אחוז מהירידה הקודמת" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Pattern Cycles (Farley)", "he": "מחזורי התבניות", "variants": [] },
+    { "en": "trend relativity (Farley)", "he": "יחסיות המגמה", "variants": [] },
+    { "en": "trend-range axis (Farley)", "he": "ציר המגמה והטווח", "variants": [] },
+    { "en": "cross-verification (Farley)", "he": "אימות צולב", "variants": [] },
+    { "en": "empty zone (Farley)", "he": "האזור הריק", "variants": [] },
+    { "en": "7-Bells (Farley)", "he": "שבעת הפעמונים", "variants": [] },
+    { "en": "Tony Oz", "he": "טוני עוז", "variants": [] },
+    { "en": "John Yurko", "he": "ג'ון יורקו", "variants": [] },
+    { "en": "Atmel", "he": "אטמל", "variants": [] },
+    { "en": "Lycos", "he": "לייקוס", "variants": [] }
+  ]
+}

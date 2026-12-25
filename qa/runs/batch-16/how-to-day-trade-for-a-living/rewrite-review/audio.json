@@ -1,0 +1,117 @@
+{
+  "book": "how-to-day-trade-for-a-living",
+  "reviewer": "audio",
+  "scores": {
+    "audio": 4
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "אין ממצאי lint. שישה ממצאים נוספים. הבולט: 'ללמד אותו מספר', שנשמע 'מִסְפָּר' במקום 'מתוך ספר'. השאר שמות לועזיים ומחירים בלי יחידה.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 29,
+        "quote": "קשה מאוד ללמד אותו מספר"
+      },
+      "problem": "כלל 11: 'מספר' ייקרא ככל הנראה 'מִסְפָּר' ולא 'מִסֵּפֶר', והמשפט מאבד משמעות.",
+      "confidence": 0.95,
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "it is very difficult to teach it to new traders, especially in a book (line 1748)"
+      },
+      "proposal": {
+        "old": "ללמד אותו מספר",
+        "new": "ללמד אותו מתוך ספר"
+      }
+    },
+    {
+      "id": "audio-02",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 31,
+        "quote": "הוא מביא את אמרנת"
+      },
+      "problem": "Amaranth בלי ניקוד נראה כמו צורה של 'אמר' ועלול להשתבש בהקראה.",
+      "confidence": 0.7,
+      "proposal": {
+        "old": "הוא מביא את אמרנת",
+        "new": "הוא מביא את אָמָרַנְת"
+      }
+    },
+    {
+      "id": "audio-03",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 2,
+        "quote": "בשם בר בול טריידרס"
+      },
+      "problem": "'בר' ייקרא 'בַּר' ולא 'בֵּר' (Bear).",
+      "confidence": 0.85,
+      "proposal": {
+        "old": "בשם בר בול טריידרס",
+        "new": "בשם בֵּר בּוּל טריידרס"
+      }
+    },
+    {
+      "id": "audio-04",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 34,
+        "quote": "מניות של בד באת' אנד ביונד"
+      },
+      "problem": "'בד' ייקרא 'בַּד' (אריג) ולא 'בֶּד' (Bed).",
+      "confidence": 0.85,
+      "proposal": {
+        "old": "של בד באת' אנד ביונד",
+        "new": "של בֶּד באת' אנד ביונד"
+      }
+    },
+    {
+      "id": "audio-05",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 32,
+        "quote": "לתשעה וארבעים, ונסוגה לשמונה ועשרה"
+      },
+      "problem": "מחירים בלי 'דולר' ו'סנט' נשמעים כמספרים שלמים ('תשעה וארבעים' נשמע כמו ארבעים ותשעה). אותה בעיה בפסקה 42.",
+      "confidence": 0.85,
+      "proposals": [
+        {
+          "old": "משבעה דולר ושבעים לתשעה וארבעים, ונסוגה לשמונה ועשרה",
+          "new": "משבעה דולר ושבעים סנט לתשעה דולר וארבעים סנט, ונסוגה לשמונה דולר ועשרה סנט"
+        },
+        {
+          "old": "סביב שמונה עשר דולר ועשרים,",
+          "new": "סביב שמונה עשר דולר ועשרים סנט,"
+        },
+        {
+          "old": "בערך בשבעה עשר וארבעים,",
+          "new": "בערך בשבעה עשר דולר וארבעים סנט,"
+        }
+      ]
+    },
+    {
+      "id": "audio-06",
+      "dimension": "audio",
+      "severity": "style",
+      "location": {
+        "paragraph": 41,
+        "quote": "שעה וחצי מהפתיחה הן הזמן"
+      },
+      "problem": "עלול להישמע כ'שעה וחצי אחרי הפתיחה'.",
+      "confidence": 0.85,
+      "proposal": {
+        "old": "שעה וחצי מהפתיחה הן הזמן",
+        "new": "השעה וחצי הראשונות מהפתיחה הן הזמן"
+      }
+    }
+  ]
+}

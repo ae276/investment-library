@@ -1,0 +1,67 @@
+{
+  "book": "technical-analysis-for-the-trading-professional",
+  "reviewer": "coverage",
+  "scores": { "coverage": 4, "structure": 4 },
+  "summary": "מבנה הספר לפי תוכן העניינים שבעותק (שורות 55-207): שלושה חלקים ושלושה-עשר פרקים, מפרק המתנדים ועד תפיסת העומק. הרעיונות המרכזיים: כללי הטווח של המתנדים (פסקאות 5-8), מחזורים שאינם סימטריים בזמן (9-11, הניסוח המפורש חסר שם ומופיע רק ב-32), בחירת התקופה (12-13), קווי מגמה (14-18), איתותים שאינם קיימים בזמן אמת (19-21), יעדי פיבונאצ'י במקבצים (22-27), הנדסה לאחור והיפוכים (28-30), גאן (32-36), גלי אליוט (37-45), המדד המורכב (47-49) ותפיסת עומק (52). כולם בסיכום. 4,807 מילים ב-54 פסקאות (ספירה שהתקבלה מהמתזמר), בתוך הטווח. יש פתיחה וסיום. אין חזרות של ממש.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "הטעות הנפוצה היא לחפש פרקי זמן שווים, רק משום שכך בנויים הכלים בתוכנות." },
+      "problem": "הטענה שבכותרת פרק 2, שמחזורים אינם סימטריים בזמן ומתרחבים ומתכווצים, לא נאמרת בפסקאות המחזורים. המאזין שומע שטעות לחפש פרקי זמן שווים, ולא שומע מה היא מציבה במקומם. הרעיון מופיע רק בפסקה 32, בהקשר של גאן.",
+      "evidence": { "url": "book-copy", "excerpt": "Fixed period cycles fail to adjust to natural rhythms of expansion and contraction characteristics within markets. (שורות 1131-1132; כותרת הפרק בשורות 68-69)" },
+      "proposal": { "old": "הטעות הנפוצה היא לחפש פרקי זמן שווים, רק משום שכך בנויים הכלים בתוכנות.", "new": "הטעות הנפוצה היא לחפש פרקי זמן שווים, רק משום שכך בנויים הכלים בתוכנות. לדבריה מחזורים בשוק אינם סימטריים בזמן: הם מתרחבים ומתכווצים." },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "לפי ספירת הגלים שלה, הירידה עוד לא הושלמה" },
+      "problem": "\"ספירת הגלים\" משמשת כנימוק לפני שהשיטה מוסברת (פסקה 37). עד כאן נאמר רק שמה (פסקה 2).",
+      "evidence": { "url": "book-copy", "excerpt": "Using Oscillators with the Elliott Wave Principle (פרק 10, שורות 152-153), מאוחר מדוגמת הזהב שבפרק 6 (שורות 4436-4481)" },
+      "proposal": { "old": "לפי ספירת הגלים שלה, הירידה עוד לא הושלמה", "new": "לפי ספירת הגלים שלה, בשיטת אליוט שתוסבר בהמשך, הירידה עוד לא הושלמה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "זהו ספר למתקדמים, עמוס בגרפים" },
+      "problem": "הסיכום מכריז על \"החלק השני\" (פסקה 22) ועל \"החלק השלישי\" (פסקה 46), אך לא אומר בפתיחה שיש שלושה חלקים, ולא מסמן את הראשון.",
+      "evidence": { "url": "book-copy", "excerpt": "Part 1 Dispelling some common beliefs about indicators; Part 2 Calculating market price objectives; Part 3 New methods (שורות 59-176)" },
+      "proposal": { "description": "להוסיף בסוף פסקה 1 או בתחילת פסקה 3 משפט אחד: הספר בנוי משלושה חלקים, קריאה נכונה של מחוונים, חישוב יעדי מחיר, ושיפור העיתוי והסינון." },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 43, "quote": "ואז היא יצאה מהקצב." },
+      "problem": "פסקאות 42-43 עוקבות אחר היומן של 1998 תאריך אחר תאריך ויעד אחר יעד. בהאזנה קשה לעקוב, והלקח עצמו נמצא בפסקה 44. אפשר לקצר בערך בשליש.",
+      "evidence": { "url": "book-copy", "excerpt": "A market move that requires several days to develop is used to walk readers through a real-time, step-by-step progression (שורות 154-156)" },
+      "proposal": { "description": "לקצר את פסקאות 42-43: להשאיר את הסירוב לקרוא לירידה שלמה, פגיעת היעד, ההודאה \"תבנית שגויה\" והאיתות מהסטוכסטי. להשמיט חלק מהתאריכים והיעדים." },
+      "confidence": 0.5
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הספר הפעם הוא ניתוח טכני לסוחר המקצועי" },
+      "problem": "הטקסט ארוך מ-4,000 מילים. הצעה לחלוקה לפרקים.",
+      "evidence": { "url": "book-copy", "excerpt": "תוכן העניינים, שורות 55-207" },
+      "proposal": { "chapters": [
+        { "title": "המחברת והטענה המרכזית", "paragraph": 1 },
+        { "title": "מתנדים וכללי הטווח", "paragraph": 3 },
+        { "title": "מחזורים", "paragraph": 9 },
+        { "title": "הגדרות, קווי מגמה ואיתותים בזמן אמת", "paragraph": 12 },
+        { "title": "יעדי מחיר: פיבונאצ'י, הנדסה לאחור והיפוכים", "paragraph": 22 },
+        { "title": "השיטות של גאן", "paragraph": 32 },
+        { "title": "גלי אליוט", "paragraph": 37 },
+        { "title": "המדד המורכב, תפיסת עומק וסיכום", "paragraph": 46 }
+      ] },
+      "confidence": 0.8
+    }
+  ]
+}

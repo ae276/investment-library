@@ -1,0 +1,30 @@
+{
+  "slug": "technical-analysis-for-the-trading-professional",
+  "copy_edition": "מהדורה שנייה, McGraw-Hill, 2012 (ISBN 978-0-07-175914-4)",
+  "later_editions": [
+    {
+      "edition": "מהדורה שנייה, הוצאה בכריכה רכה (לא מהדורה חדשה)",
+      "year": 2023,
+      "publisher": "McGraw Hill",
+      "isbn": "9781265905873",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/technical-analysis-trading-professional-2e-pb.html"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "ביוני 2023 יצאה המהדורה השנייה בכריכה רכה. ההוצאה עדיין מסמנת אותה כמהדורה שנייה, עם שנת זכויות יוצרים 2011.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/technical-analysis-trading-professional-2e-pb.html",
+      "evidence": "דף McGraw Hill: 2nd Edition, Publication date June 20, 2023, copyright 2011."
+    },
+    {
+      "fact_he": "תיאור הכריכה הרכה מונה את החידושים של המהדורה השנייה עצמה: המדד המשולב, ניתוח גאן, פיבונאצ'י ומחזורים לא סימטריים. אותם נושאים מופיעים בדף של מהדורת 2012.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/technical-analysis-trading-professional-second-edition-strategies-techniques-todays-turbulent-global-financial-markets.html",
+      "evidence": "השוואת התיאורים בשני דפי ההוצאה. בדף של 2012: © 2012, תאריך פרסום 18.11.2011."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "- [Technical Analysis for the Trading Professional, Second Edition (McGraw-Hill, 2012)](https://www.mheducation.com/highered/mhp/product/technical-analysis-trading-professional-second-edition-strategies-techniques-todays-turbulent-global-financial-markets.html)",
+  "notes": "לא נמצאה מהדורה שלישית. אין בדפי ההוצאה סימן לתוכן חדש בכריכה הרכה מ-2023. הניסוח שם על \"העשור האחרון\" הוא התיאור הישן של המהדורה השנייה מול הראשונה, ואין להציג אותו כעדכון מ-2023. שנת זכויות היוצרים שונה בין הדפים (2011 מול 2012); בעותק מודפס 2012."
+}

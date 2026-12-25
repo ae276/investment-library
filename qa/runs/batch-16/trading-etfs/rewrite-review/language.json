@@ -1,0 +1,88 @@
+{
+  "book": "trading-etfs",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית ברורה וטבעית, משלב אחיד ומונחים מוסברים. נמצאו רק תיקונים קטנים, בעיקר מקומות שבהם הקורא עלול להבין בתחילה אחרת.",
+  "glossary_candidates": [
+    { "en": "Deron Wagner", "he": "דרון וגנר", "variants": [] },
+    { "en": "HOLDRS", "he": "הולדרס", "variants": [] },
+    { "en": "PowerShares", "he": "פאוור שיירס", "variants": [] },
+    { "en": "Morpheus Capital", "he": "מורפיאוס קפיטל", "variants": [] },
+    { "en": "ETN", "he": "אי טי אן", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "ביולי אלפיים ואחת עשרה ספר וגנר" },
+      "problem": "\"ספר וגנר\" נקרא בקלות כ\"הספר של וגנר\".",
+      "proposal": { "old": "ספר וגנר בארצות הברית יותר מאלף קרנות", "new": "מנה וגנר בארצות הברית יותר מאלף קרנות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "ויצא בקרן האחת כשלושים סנט" },
+      "problem": "\"בקרן האחת\" מבטיח קרן שנייה שלא מגיעה.",
+      "evidence": { "url": "book-copy", "line": 5054, "excerpt": "only about $0.30 below the original stop price. The same applied to DXD" },
+      "proposal": { "old": "ויצא בקרן האחת כשלושים סנט מתחת לתוכנית המקורית.", "new": "ובקרן האחת יצא רק כשלושים סנט מתחת לתוכנית המקורית, וכך קרה גם בשנייה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "ולכן כמה מהן תפחו עם הזמן" },
+      "problem": "\"מהן\" יכול להתייחס לקרנות או למניות. הכוונה למניות.",
+      "proposal": { "old": "ולכן כמה מהן תפחו עם הזמן", "new": "ולכן כמה מהמניות תפחו עם הזמן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "והאופי קובע גם הוא" },
+      "problem": "לא ברור של מי האופי: של השוק או של הסוחר.",
+      "proposal": { "old": "והאופי קובע גם הוא.", "new": "וגם אופיו של הסוחר קובע." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "קרן נאמנות על אג\"ח, למשל" },
+      "problem": "מילת יחס: \"קרן נאמנות של אג\"ח\", לא \"על\".",
+      "proposal": { "old": "קרן נאמנות על אג\"ח", "new": "קרן נאמנות של אג\"ח" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "הוא טוען שבכל זאת, סריקה יומית" },
+      "problem": "פסיק מפריד בין \"שבכל זאת\" להמשך הפסוקית ומשבש את ההקראה.",
+      "proposal": { "old": "הוא טוען שבכל זאת, סריקה יומית", "new": "הוא טוען שבכל זאת סריקה יומית" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 52, "quote": "בכמה נקודות נע נייר ביום רגיל" },
+      "problem": "\"נייר\" לבדו נשמע כמילה אחרת. עדיף \"נייר ערך\".",
+      "proposal": { "old": "בכמה נקודות נע נייר ביום רגיל", "new": "בכמה נקודות נע נייר ערך ביום רגיל" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 17, "quote": "הדרישה לשניים אינה קטנונית בעיניו" },
+      "problem": "לא ברור מיד למה מתייחס \"לשניים\".",
+      "proposal": { "old": "הדרישה לשניים אינה קטנונית בעיניו.", "new": "הדרישה לשניים מכל סוג אינה קטנונית בעיניו." },
+      "confidence": 0.65
+    }
+  ]
+}

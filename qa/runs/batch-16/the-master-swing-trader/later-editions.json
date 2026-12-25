@@ -1,0 +1,27 @@
+{
+  "slug": "the-master-swing-trader",
+  "copy_edition": "McGraw-Hill, 2001 (לפי הגדרת המשימה; לא נמצא דף זכויות יוצרים בטקסט העותק)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "ההוצאה מציגה את הספר כמהדורה ראשונה, עם זכויות יוצרים משנת 2001, ואינה מזכירה מהדורה חדשה יותר. התאריך בדף הוא 13 בדצמבר 2000.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/master-swing-trader-tools-techniques-profit-outstanding-short-term-trading-opportunities.html",
+      "evidence": "\"© 2001 Published December 13, 2000\"; 1st Edition; ISBN הספר האלקטרוני 9780071380133."
+    },
+    {
+      "fact_he": "ב-Open Library הפריטים המאוחרים היחידים הם גרסאות שמע מקוצרות משנת 2004, ולא מהדורה חדשה של הספר.",
+      "source_url": "https://openlibrary.org/works/OL282110W",
+      "evidence": "רשומות American Media International, 2004: תקליטור וקלטת, מקוצרים."
+    },
+    {
+      "fact_he": "ב-2010 יצא ספר המשך של פארלי, The Master Swing Trader Toolkit. ההוצאה מציגה אותו כספר נלווה, ולא כמהדורה מעודכנת.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/master-swing-trader-toolkit-market-survival-guide.html",
+      "evidence": "הדף: 1st Edition, 2010, ISBN 9780071664004; מתואר כספר נלווה לספר הקודם."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "- [The Master Swing Trader, McGraw Hill](https://www.mheducation.com/highered/mhp/product/master-swing-trader-tools-techniques-profit-outstanding-short-term-trading-opportunities.html)",
+  "notes": "אין מהדורה שנייה. ספר ההמשך מ-2010 נמצא בספרייה בפני עצמו (the-master-swing-trader-toolkit), ולכן אפשר להפנות אליו במשפט, אבל לא להציג את תוכנו כעדכון של הספר הזה. לשנה: 2001 היא שנת זכויות היוצרים, והספר יצא לאור בדצמבר 2000."
+}

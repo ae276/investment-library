@@ -1,0 +1,16 @@
+{
+  "book": "option-volatility-and-pricing",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 5, "coverage": 5, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "preexisting_problems": [
+    {
+      "location": "content/books/option-volatility-and-pricing.md, שתי השורות האחרונות בקובץ, אחרי </div>",
+      "problem": "נשארו בקובץ שתי שורות תגיות זרות: </content> ו-</invoke>. הן היו כבר ב-before.md, ולכן העורך לא הכניס אותן, ואף סוקר ו-lint לא תפסו אותן.",
+      "action": "למחוק את שתי השורות לפני ה-PR. אין לכך השפעה על הטקסט המוקרא."
+    }
+  ],
+  "summary": "כל שינוי תואם הכרעה, כל ההכרעות שהתקבלו הוחלו, ה-front matter לא השתנה ו-lint נקי. השינויים העובדתיים אומתו מול העותק, ובהם האזהרות על מכירת תנודתיות (שורות 6754-6757, 6786-6787, 6845-6846, 19357-19361, 19374-19375), תנאי האופציות האירופיות (10173-10174), והסיום (20239-20243, 20319-20322). פסקת 2015 נבדקה דרך WebFetch: דף ההוצאה אומר revised, updated, and expanded ואינו מפרט מה נוסף, ובתוכן העניינים יש 25 פרקים, פרק 24 על הטיה ופרק 25 על חוזי תנודתיות עם סעיף על ה-VIX. הפסקה אומרת בקול שההבדלים הם השוואה שלנו ושהמהדורה לא נקראה. דיוק 4 בגלל שאלת השנה וה-subtitle (q2) שפתוחה אצל אסף. גם q1 (blurb) פתוחה."
+}

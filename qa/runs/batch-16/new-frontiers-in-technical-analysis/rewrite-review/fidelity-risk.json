@@ -1,0 +1,199 @@
+{
+  "book": "new-frontiers-in-technical-analysis",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "תזת הספר: הכלים המוכרים של הניתוח הטכני עדיין משמשים, ומעליהם נבנה דור חדש של כלים שמוסיפים השוואה, הסתברות, עונתיות ורקע של כמה טווחי זמן. הסיכום מציג אותה נאמנה, מייחס כל טענה לכותב הפרק ומגלה את הקשרים המסחריים בלי קידום. כל 59 הפסקאות נבדקו מול העותק. ממצא מהותי אחד: דוגמת הזהב בפסקה 48 ממקמת את הדשדוש סביב 1,315 דולר, אף שזה הגבול התחתון שלו. היתר הם תיקוני ייחוס, תקופה וסייגים. אין ממצאי סיכון, ושבעת הציטוטים קצרים ונאמנים למקור.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 48, "quote": "שדשדש סביב אלף שלוש מאות וחמישה עשר דולר, ומתחתיו חור" },
+      "problem": "בספר 1,315 דולר הוא רצפת התמיכה של אזור האיזון, ולא המקום שסביבו המחיר דשדש. בנוסח הנוכחי לא ברור מהו ה\"גבול\" שבו קונים או שנשבר, והתוכנית בעלת שתי האפשרויות מאבדת את ההיגיון שלה.",
+      "evidence": { "url": "book-copy", "line": "10075-10077, 10109-10133", "excerpt": "On a break below the $1,315 support, the bias becomes bearish" },
+      "proposal": { "old": "שדשדש סביב אלף שלוש מאות וחמישה עשר דולר, ומתחתיו חור", "new": "שדשדש מעל גבול תחתון של אלף שלוש מאות וחמישה עשר דולר, ומתחת לגבול היה חור" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "הסתכם בטבלה שלו ברווח של יותר ממאה ושבעה אחוזים" },
+      "problem": "הנתון 107.58 הוא חיבור פשוט של שבעת אחוזי העסקאות בטבלה 3.6, ולא תשואה מצטברת. לידו מוצגת קנייה והחזקה, שהיא תשואה אמיתית לתקופה, והמאזין ישווה ביניהן כאילו הן אותו מדד. בנוסף, הרווח בקטעי הירידה בטבלה מחושב ביחס למחיר הסגירה (1314.95 חלקי 963.80), חישוב שמגדיל אותו.",
+      "evidence": { "url": "book-copy", "line": "4266-4270, 4279-4294", "excerpt": "Moving with the Bias = 107.58%" },
+      "proposal": { "old": "הסתכם בטבלה שלו ברווח של יותר ממאה ושבעה אחוזים", "new": "הניב בטבלה שלו יותר ממאה ושבעה אחוזים, בחיבור פשוט של תוצאות שבע העסקאות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "על נתונים שמתחילים באלף תשע מאות שמונים ושבע" },
+      "problem": "לתוצאת הבדיקה חסר סוף התקופה. הספר מציין שההמלצות שנבדקו הן מ-1987 עד 2003.",
+      "evidence": { "url": "book-copy", "line": "2900-2901", "excerpt": "look at all the recommendations (1987–2003 = 16 × 12 = 192 months" },
+      "proposal": { "old": "על נתונים שמתחילים באלף תשע מאות שמונים ושבע", "new": "על נתונים מאלף תשע מאות שמונים ושבע ועד אלפיים ושלוש" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "בדיקה נוספת הפתיעה אותו." },
+      "problem": "הספר אינו אומר שדה קמפנאר הופתע, אלא שהתוצאה הייתה מעניינת מאוד. זה רגש שנוסף לכותב.",
+      "evidence": { "url": "book-copy", "line": "2904-2907", "excerpt": "But what was very interesting to see was that the average excess return" },
+      "proposal": { "old": "בדיקה נוספת הפתיעה אותו.", "new": "בדיקה נוספת עניינה אותו במיוחד." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "הוא מחליט אם להעדיף מניות או אגרות חוב" },
+      "problem": "הטקסט מייחס למנהל קרן אחד את כל שלבי ההחלטה. לפי הספר, במוסד גדול ההקצאה בין אזורים נקבעת מעליו, אצל מנהל ההשקעות הראשי או בוועדת השקעות, ולעיתים יש מנהל נפרד לכל ענף.",
+      "evidence": { "url": "book-copy", "line": "2219-2225", "excerpt": "is not the manager’s decision but instead comes from a chief investment officer or an investment committee" },
+      "proposal": { "old": "הוא מחליט אם להעדיף מניות או אגרות חוב", "new": "בגוף כזה מחליטים, לעיתים בוועדת השקעות, אם להעדיף מניות או אגרות חוב" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "לדבריו, העמלות היו בולעות כמעט את כולו." },
+      "problem": "ארלנגר אומר דבר חריף יותר: הרווח הזה בקושי מספיק לתשלום העמלות. הנוסח בסיכום רומז שנשאר רווח גם אחרי העמלות.",
+      "evidence": { "url": "book-copy", "line": "3737-3739", "excerpt": "hardly enough to pay for commissions" },
+      "proposal": { "old": "לדבריו, העמלות היו בולעות כמעט את כולו.", "new": "לדבריו, זה בקושי מספיק לתשלום העמלות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "כמעט כולם מהמרים נגד מניה" },
+      "problem": "הגזמה. בספר די במכירות בחסר מעל הממוצע, או בעודף של רגש שלילי.",
+      "evidence": { "url": "book-copy", "line": "4190-4192, 5507-5510", "excerpt": "the setup for a stock is above average short interest" },
+      "proposal": { "old": "כמעט כולם מהמרים נגד מניה", "new": "רבים מהרגיל מהמרים נגד מניה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "למסחר הן נותנות כלל ברור:" },
+      "problem": "כלל כניסה ועצירה מובא בקול הסיכום (\"ניתן לקנות ולשים את העצירה\"), בלי ייחוס לקייס. גם התואר \"ברור\" הוא הערכה שאינה שלה.",
+      "evidence": { "url": "book-copy", "line": "6031-6104", "excerpt": "when prices exceed the middle swing high, a long trade may be taken" },
+      "proposal": { "old": "למסחר הן נותנות כלל ברור:", "new": "למסחר היא גוזרת מהן כלל:" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": ", במקום לבחור עצירה צרה מדי ולקוות לטוב" },
+      "problem": "הניגוד הזה אינו בדיון של קייס על גודל העסקה. זו הערה של הסיכום שנשמעת כדבריה.",
+      "evidence": { "url": "book-copy", "line": "6411-6420", "excerpt": "The reason is that risk is proportional to the square root of time" },
+      "proposal": { "old": ", במקום לבחור עצירה צרה מדי ולקוות לטוב", "new": "" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "כך מתקבלות נקודות שיא מובחנות, ולא אזור מעורפל." },
+      "problem": "טענת יתרון של מפתחת הכלי על הכלי שהיא מספקת מובאת כעובדה בקול הסיכום.",
+      "evidence": { "url": "book-copy", "line": "7073-7081", "excerpt": "rather than moving into a nebulous overbought or oversold condition" },
+      "proposal": { "old": "כך מתקבלות נקודות שיא מובחנות, ולא אזור מעורפל.", "new": "לטענתה, כך מתקבלות נקודות שיא מובחנות, ולא אזור מעורפל." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "אלה תוצאות של מפתחת הכלים." },
+      "problem": "לנתוני 75 מול 48 אחוזים אין תקופה, וגם בפרק היא אינה מצוינת ליד התוצאות. כשנתוני ביצועים מובאים בלי תקופה, כדאי לומר זאת.",
+      "evidence": { "url": "book-copy", "line": "7214-7217, 7289-7294", "excerpt": "Studies show that two traditional indicators are effective in terms of catching turns" },
+      "proposal": { "old": "אלה תוצאות של מפתחת הכלים.", "new": "אלה תוצאות של מפתחת הכלים, והיא אינה מציינת לידן את התקופה שנבדקה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "בדוגמה אחת, במניית גוגל," },
+      "problem": "ההכפלה של הרווח התאורטי היא מעסקה בודדת, שנפתחה ב-1 במרץ 2011 ונהפכה למחרת. בלי זה היא נשמעת כמו תוצאה של שיטה.",
+      "evidence": { "url": "book-copy", "line": "8019-8039", "excerpt": "So this trade would have yielded a $12.86 theoretical gain versus the $6.50" },
+      "proposal": { "old": "בדוגמה אחת, במניית גוגל,", "new": "בדוגמה של עסקה אחת במניית גוגל, בתחילת מרץ אלפיים ואחת עשרה," },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "הכלל הראשון שלו, בלשונו:" },
+      "problem": "אצל קזלי \"כלל מספר אחת\" הוא לציית לכללים, וכך גם נאמר בפסקה 51. המשפט המצוטט כאן הוא כלל היסוד שממנו מתחילים.",
+      "evidence": { "url": "book-copy", "line": "8191-8194, 10275-10277", "excerpt": "Rule Number 1 is: follow the rules" },
+      "proposal": { "old": "הכלל הראשון שלו, בלשונו:", "new": "כלל היסוד שלו, בלשונו:" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "תוכנות מסחר עדיפות בנקודה אחת: הן אינן מתווכחות עם הכללים." },
+      "problem": "קזלי מונה כמה יתרונות של תוכנות מסחר ומכנה את הציות לכללים החשוב שבהם. \"בנקודה אחת\" מצמצם את עמדתו, והמשפט גם אינו מיוחס לו.",
+      "evidence": { "url": "book-copy", "line": "8281-8292", "excerpt": "And most important, the computers running automated trading systems don’t question rules" },
+      "proposal": { "old": "תוכנות מסחר עדיפות בנקודה אחת: הן אינן מתווכחות עם הכללים.", "new": "היתרון החשוב של תוכנות מסחר, לדעתו, הוא שהן אינן מתווכחות עם הכללים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "עדיף לזהות את סוף הדשדוש." },
+      "problem": "הושמט סייג של קזלי: בסוף הדשדוש יודעים שמהלך מהיר מתקרב, אבל פחות ברור לאיזה כיוון. בגלל זה הוא כותב שככלל הוא מעדיף דווקא לסחור במעבר ממהיר לאיטי.",
+      "evidence": { "url": "book-copy", "line": "9178-9183", "excerpt": "from slow, the next move is fast—but we have less certainty which direction will prevail" },
+      "proposal": { "old": "עדיף לזהות את סוף הדשדוש.", "new": "עדיף לזהות את סוף הדשדוש, אף שבשלב הזה, הוא מודה, הכיוון עדיין פחות ודאי." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "בהכנסת גרף הנרות של סטיב ניסון למסכים בצפון אמריקה" },
+      "problem": "הניסוח נשמע כאילו ניסון המציא את גרף הנרות. לפי הספר הוא למד את השיטה כשעבד בטוקיו.",
+      "evidence": { "url": "book-copy", "line": "10493-10503", "excerpt": "while working for Merrill Lynch in Tokyo in the late 1980s, learned a new charting method" },
+      "proposal": { "old": "בהכנסת גרף הנרות של סטיב ניסון למסכים בצפון אמריקה", "new": "בהכנסת גרף הנרות, שסטיב ניסון למד בטוקיו, למסכים בצפון אמריקה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "מספר שהמוכרים קיבלו הזדמנות והחמיצו אותה" },
+      "problem": "צמוד ללשון הספר בלי סימון ציטוט ובלי ייחוס. מוצע ניסוח עצמאי.",
+      "evidence": { "url": "book-copy", "line": "4780-4782", "excerpt": "the sellers had their chance and failed" },
+      "proposal": { "old": "מספר שהמוכרים קיבלו הזדמנות והחמיצו אותה", "new": "נחשב אצלו לסימן חיובי, כי לחץ המכירה לא החזיק" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "הקונים עדיין דוחפים, רק לאט יותר." },
+      "problem": "תרגום כמעט מילולי של משפט מהספר, בלי ייחוס לסיאנה.",
+      "evidence": { "url": "book-copy", "line": "1152-1155", "excerpt": "still pushing price higher but not as fast as they were when price was cheaper" },
+      "proposal": { "old": "הקונים עדיין דוחפים, רק לאט יותר.", "new": "סיאנה רואה בכך עלייה שמאבדת קצב." },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "והמתנד השני חצה את קו האפס שוב ושוב בלי תוצאה" },
+      "problem": "לא נאמר באיזה מדד מדובר. עד כאן הוזכרו שני מתנדים, והמאזין עלול לחשוב על הסטוכסטי. בספר זה מתנד ההתכנסות וההתבדרות.",
+      "evidence": { "url": "book-copy", "line": "2045-2047", "excerpt": "RSI oscillated between 62 and 33 and MACD frequently whipsawed around the baseline" },
+      "proposal": { "old": "והמתנד השני חצה את קו האפס שוב ושוב בלי תוצאה", "new": "ומתנד ההתכנסות וההתבדרות חצה את קו האפס שוב ושוב בלי תוצאה" },
+      "confidence": 0.85
+    }
+  ]
+}

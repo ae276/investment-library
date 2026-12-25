@@ -1,0 +1,109 @@
+{
+  "book": "the-master-swing-trader-toolkit",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל שישים ושתיים הפסקאות נבדקו מול שורות העותק שבמיפוי, כ-200 טענות לפי הערכה (לא ספירה מכנית). חמש אינן מדויקות מול העותק, כולן minor. השאר אומתו, ובהן התאריכים, האחוזים, הסכומים, שמות החברות ותוצאות המסחר. מתוך שמונת הציטוטים המסומנים, שבעה תואמים, ובאחד (פסקה 60) המשפט השני מקוצר ומאבד את המשמעת. אין טענות שלא ניתנות לאימות ולא נשארו טענות לא בדוקות. לא נעשו חיפושים ברשת, כי אין בטקסט המוקרא מידע מחוץ לספר. לספר הזה אין later-editions.json, ולכן הבדיקה שלו דולגה.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": {
+        "paragraph": 11,
+        "quote": "לדעתו הכללים האלה פוררו את זרם הפקודות"
+      },
+      "problem": "הסיכום מייחס את פירור זרם הפקודות, את הצמיחה של המערכות הסמויות ואת הכוח של המוסדות לשני הכללים יחד. בספר כל אלה הם תוצאה של כלל המחיר הטוב ביותר בלבד (Regulation NMS). לביטול ההגבלה על מכירה בחסר פארלי מייחס דבר אחר, עלייה בתנודתיות (שורות 1290-1296).",
+      "evidence": {
+        "url": "book-copy",
+        "location": "שורות 1301-1302, 1326-1335",
+        "excerpt": "The trade-through rule is also responsible for the rapid growth of dark pools and other stealthy, off-exchange systems"
+      },
+      "proposal": {
+        "old": "לדעתו הכללים האלה פוררו את זרם הפקודות, האיצו את המעבר למערכות מסחר סמויות מהציבור, ונתנו",
+        "new": "לדעתו הכלל האחרון פורר את זרם הפקודות, האיץ את המעבר למערכות מסחר סמויות מהציבור, ונתן"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": {
+        "paragraph": 14,
+        "quote": "רוב הצרות, לפי פארלי, נולדות בשלב האמצעי."
+      },
+      "problem": "הספר אינו אומר שרוב הצרות נולדות בשלב התגובה. הוא אומר שתנודות השווא אחראיות להרבה מההפסדים בתיק טיפוסי, ושהן משתלטות כששלב התגובה אינו מסודר.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "שורות 1887-1891",
+        "excerpt": "whipsaws are responsible for many of the losses in a typical trading portfolio"
+      },
+      "proposal": {
+        "old": "רוב הצרות, לפי פארלי, נולדות בשלב האמצעי.",
+        "new": "הרבה מההפסדים, לפי פארלי, נולדים כשהשלב האמצעי אינו מסודר."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": {
+        "paragraph": 26,
+        "quote": "שלפי הניסיון שלו נוטה להפוך את התנועה של יום שני"
+      },
+      "problem": "ברשימת סימני ההיפוך פארלי כותב שהסיכוי להיפוך גדל ביום שלישי, בעיקר כשמגמה נמשכת מהשבוע הקודם. הוא אינו מגביל זאת לתנועה של יום שני, ואינו מציג זאת כאן כניסיון אישי.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "שורות 3636-3637",
+        "excerpt": "The odds for a reversal increase on Tuesday, especially after a trend carries over from the prior week."
+      },
+      "proposal": {
+        "old": "שלפי הניסיון שלו נוטה להפוך את התנועה של יום שני",
+        "new": "שבו, לדבריו, הסיכוי להיפוך גדל, בעיקר כשהמגמה נמשכת מהשבוע הקודם"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": {
+        "paragraph": 30,
+        "quote": "ולהפסיק ליום שלם כשהרווח"
+      },
+      "problem": "פארלי מציע לצאת מהשוק לשארית אותו יום, ולא להפסיק ליום שלם.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "שורות 4489-4491",
+        "excerpt": "Get out of the market for the rest of the day as soon as either threshold gets hit."
+      },
+      "proposal": {
+        "old": "ולהפסיק ליום שלם כשהרווח",
+        "new": "ולהפסיק עד סוף היום כשהרווח"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": {
+        "paragraph": 60,
+        "quote": "יש רק יישום."
+      },
+      "problem": "המשפט נשמע כחלק מהציטוט שנפתח ב\"ובלשונו\", אבל בספר כתוב שמדובר במשמעת מיושמת. המילה משמעת, שהיא עיקר הטענה, נשמטה. המיפוי מתעד כציטוט רק את המשפט הראשון.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "שורות 11615-11617",
+        "excerpt": "there are no secrets when it comes to risk management. It's just an issue of applied discipline"
+      },
+      "proposal": {
+        "old": "יש רק יישום.",
+        "new": "זו רק שאלה של משמעת ביישום."
+      },
+      "confidence": 0.85
+    }
+  ]
+}

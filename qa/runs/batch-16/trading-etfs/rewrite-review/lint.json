@@ -1,0 +1,19 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 1,
+      "quote": "ETF"
+    },
+    "problem": "\"ETF\" במקום \"קרן סל\" (ETF)",
+    "proposal": {
+      "old": "ETF",
+      "new": "קרן סל"
+    },
+    "confidence": 1
+  }
+]

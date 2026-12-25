@@ -1,0 +1,78 @@
+{
+  "book": "trading-etfs",
+  "reviewer": "qa-audio",
+  "scores": {
+    "audio": 5
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "ממצאי lint: 1, שגוי (שם הספר המקורי בפתיחה). נוספו 3, כולם minor: שני ניסוחים מספריים שקשה לעקוב אחריהם באוזן ושם לועזי אחד.",
+  "findings": [
+    {
+      "id": "lint-01",
+      "reviewer": "qa-audio",
+      "dimension": "audio",
+      "rule": 4,
+      "severity": "minor",
+      "location": {
+        "paragraph": 1,
+        "quote": "Trading ETFs"
+      },
+      "problem": "\"ETF\" הוא חלק משם הספר המקורי, המותר פעם אחת בפתיחה.",
+      "lint_false_positive": true,
+      "confidence": 1
+    },
+    {
+      "id": "audio-01",
+      "reviewer": "qa-audio",
+      "dimension": "audio",
+      "rule": "judgment",
+      "severity": "minor",
+      "location": {
+        "quote": "כשש נקודות תמורת כארבע עשרה",
+        "paragraph": 31
+      },
+      "problem": "באוזן לא ברור ששש הן ההפסד האפשרי וארבע עשרה הרווח האפשרי; גם \"כשש\" קשה להגייה.",
+      "proposal": {
+        "old": "הייתה מסכנת כשש נקודות תמורת כארבע עשרה.",
+        "new": "הייתה מסכנת בערך שש נקודות, כדי להרוויח בערך ארבע עשרה."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "audio-02",
+      "reviewer": "qa-audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "quote": "נמוכה בעוד עשר",
+        "paragraph": 46
+      },
+      "problem": "בלי שם עצם, \"בעוד עשר\" נשמע כזמן (\"בעוד עשר דקות\").",
+      "proposal": {
+        "old": "היא הייתה נמוכה בעוד עשר.",
+        "new": "היא הייתה נמוכה בעוד עשר נקודות."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "audio-03",
+      "reviewer": "qa-audio",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "quote": "ניקולס דרבאס",
+        "paragraph": 59
+      },
+      "problem": "השם Darvas נהגה ב-v. \"דרבאס\" עלול להיקרא בב' דגושה. הצורה היא טיוטה במילון, ולכן מוצע ניקוד בלבד.",
+      "proposal": {
+        "old": "ניקולס דרבאס",
+        "new": "ניקולס דַּרְבַאס"
+      },
+      "confidence": 0.6
+    }
+  ]
+}

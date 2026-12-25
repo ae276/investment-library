@@ -1,0 +1,243 @@
+{
+  "book": "the-master-swing-trader",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: מתחת לכל הגרפים פועל מחזור אחד, מגמה ודשדוש שמונעים מחמדנות ומפחד של הקהל, וסוחר שמזהה את השלב ושומר מרחק מהקהל מוצא כניסות בסיכון נמוך. הסיכום מציג אותה נכון, וכל 54 הפסקאות נבדקו מול העותק. לא נמצאו תוכן מומצא, ייחוס הפוך או ייעוץ בקול הסיכום. יש שני ממצאי major: משפט צמוד ללשון הספר בלי ייחוס (פסקה 29), ואזהרה על כניסה חוזרת שנשמטה (פסקה 50). השאר תיקונים קטנים: ניסוחים צמודים, כללים בלי ייחוס וסייגים שנשמטו. ששת הציטוטים המסומנים תואמים לעותק וקצרים מ-25 מילים. ה-blurb המוצע ב-q1 תואם לספר.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 29, "quote": "עסקאות של ימים מלמדות את המיומנויות הנחוצות, אבל בקצב שהמוח מסוגל לעכל." },
+      "problem": "תרגום כמעט מילולי של משפט מהספר, בלי סימון כציטוט ובלי ייחוס. הוא נשמע כקביעה של הסיכום. ההצעה מביאה את אותו רעיון דרך טענה אחרת של המחבר מהפסקה הסמוכה.",
+      "evidence": { "url": "book-copy", "location": "lines 5152-5153; proposal: 5148-5150", "excerpt": "Position trading teaches all of the skills required for successful day trading but at a pace that the brain can easily assimilate." },
+      "proposal": {
+        "old": "עסקאות של ימים מלמדות את המיומנויות הנחוצות, אבל בקצב שהמוח מסוגל לעכל.",
+        "new": "רוב הסוחרים התוך יומיים המצליחים, לדבריו, התחילו בהחזקות ארוכות יותר, ועברו לטווח הקצר רק אחרי שצברו ניסיון."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 50, "quote": "תמיד ניתן להיכנס שוב, אחרי חישוב חדש." },
+      "problem": "המחבר מתיר כניסה חוזרת, אבל מזהיר מיד שכניסות כאלה נוטות להיכשל. האזהרה נשמטה, והמשפט נשמע מעודד יותר מהמקור. הוא גם חסר ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 11988-11991", "excerpt": "Keep in mind that trade reentry tends to fail because an initial shakeout often signals a pattern failure and change in trend." },
+      "proposal": {
+        "old": "תמיד ניתן להיכנס שוב, אחרי חישוב חדש.",
+        "new": "לדבריו אפשר תמיד להיכנס שוב אחרי חישוב חדש, אבל כניסות חוזרות נוטות להיכשל, משום שהיציאה הראשונה רומזת לא פעם שהתבנית עצמה קרסה."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "בסוף הכאב נעשה בלתי נסבל. הם נכנעים ויוצאים, ממש כשהשוק מתהפך." },
+      "problem": "הסיום עוקב אחרי משפט של הספר איבר אחר איבר, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 907-909", "excerpt": "The subsequent decline finally becomes unbearable and the tortured shareholder sells, just as the market reverses." },
+      "proposal": {
+        "old": "בסוף הכאב נעשה בלתי נסבל. הם נכנעים ויוצאים, ממש כשהשוק מתהפך.",
+        "new": "רבים מהם מוכרים לבסוף סמוך לנקודת ההיפוך, אחרי שהלחץ הכריע אותם."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "האם יצא כשהייתה הזדמנות לצאת, האם התקווה באה במקום שיקול הדעת, והאם הכללים נשמרו." },
+      "problem": "שלוש השאלות של המחבר מתורגמות כמעט מילה במילה ובאותו סדר, בלי סימון.",
+      "evidence": { "url": "book-copy", "location": "lines 1533-1535", "excerpt": "Were exits taken when offered? Did hope replace good judgment? Were personal rules followed" },
+      "proposal": {
+        "old": "האם יצא כשהייתה הזדמנות לצאת, האם התקווה באה במקום שיקול הדעת, והאם הכללים נשמרו.",
+        "new": "הבדיקה נוגעת ליציאות שהוחמצו, להחלטות שנבעו מתקווה ולמידת הנאמנות לכללים שקבע לעצמו."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "והזיכרון אינו נצחי. עם הזמן, עקבות ישנים מתחזקים או מיטשטשים לפי מה שבא אחריהם." },
+      "problem": "שני משפטים עוקבים של הספר מובאים כמעט כלשונם, בלי סימון ובלי ייחוס. ההצעה מוסרת את תוכן הסייג עצמו.",
+      "evidence": { "url": "book-copy", "location": "lines 3776-3782", "excerpt": "Mirrors have a finite shelf life. As time passes, individual characteristics of prior trends reinforce or soften through subsequent price discovery." },
+      "proposal": {
+        "old": "והזיכרון אינו נצחי. עם הזמן, עקבות ישנים מתחזקים או מיטשטשים לפי מה שבא אחריהם.",
+        "new": "פארלי גם מדרג את האזורים האלה. אזור שהחזיק במבחנים חוזרים נחשב אצלו חזק יותר, ועם אירוע בודד מהעבר הוא נוהג בזהירות."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "העצה הטובה ביותר שלו לימים האלה היא לכבות את המחשב וללכת לים." },
+      "problem": "תרגום מילולי של משפט מהספר. הוא מיוחס למחבר, אבל אינו מסומן כציטוט כמו שאר הציטוטים בסיכום.",
+      "evidence": { "url": "book-copy", "location": "lines 8070-8071", "excerpt": "The best advice during these holiday periods is to turn off the computer and go to the beach." },
+      "proposal": {
+        "old": "העצה הטובה ביותר שלו לימים האלה היא לכבות את המחשב וללכת לים.",
+        "new": "לכן הוא ממליץ פשוט לצאת לחופשה בימים האלה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "גם אמן, לפי פארלי, לוקח את מה שהשוק נותן, בענווה ובהומור טוב." },
+      "problem": "משפט הסיום של הספר מובא כמעט כלשונו, בלי סימון כציטוט.",
+      "evidence": { "url": "book-copy", "location": "lines 12916-12917", "excerpt": "Even the master swing trader must take what the market gives with humility, acceptance, and good humor." },
+      "proposal": {
+        "old": "גם אמן, לפי פארלי, לוקח את מה שהשוק נותן, בענווה ובהומור טוב.",
+        "new": "פארלי מסיים בקריאה לצניעות, שתקפה לדבריו גם למי שכבר שולט במלאכה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "סוחר צריך להתרגל גם לתקופות ארוכות של שעמום" },
+      "problem": "כלל התנהגות של המחבר מובא בקול הסיכום, בלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 1403-1406", "excerpt": "Prepare to experience long periods of boredom between frantic surges of concentration." },
+      "proposal": {
+        "old": "סוחר צריך להתרגל גם לתקופות ארוכות של שעמום",
+        "new": "הוא מכין את הסוחר גם לתקופות ארוכות של שעמום"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "התוכנית האישית נכתבת לפני העסקה. היא קובעת" },
+      "problem": "הפסקה נפתחת בהוראה של המחבר בלי ייחוס. שמו מופיע רק במשפט השלישי.",
+      "evidence": { "url": "book-copy", "location": "lines 5028-5031", "excerpt": "Swing traders must define a personal style, write it down, and update it frequently." },
+      "proposal": {
+        "old": "התוכנית האישית נכתבת לפני העסקה. היא קובעת",
+        "new": "פארלי דורש מהסוחר לכתוב תוכנית אישית עוד לפני העסקה. היא קובעת"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "עסקה שלא התקדמה בתקופה שהוקצתה לה נסגרת." },
+      "problem": "כלל מסחר בקול הסיכום. צריך להיות ברור שזה הנוהג של המחבר.",
+      "evidence": { "url": "book-copy", "location": "lines 11997-11999", "excerpt": "Target a predetermined holding period and dispose quickly of nonperforming trades." },
+      "proposal": {
+        "old": "עסקה שלא התקדמה בתקופה שהוקצתה לה נסגרת.",
+        "new": "אם עסקה לא התקדמה בתקופה שהקצה לה, הוא סוגר אותה."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "לכן בפעם הראשונה הוא סוחר נגד הכיוון, ובהמשך איתו." },
+      "problem": "חסר החריג שהמחבר מצמיד לכלל הזה: כשהניסיון הראשון נכשל עוד לפני שהגיע למחסום, ניסיון שני נעשה לא סביר.",
+      "evidence": { "url": "book-copy", "location": "lines 1610-1615", "excerpt": "If price cannot reach the horizontal barrier before rolling over, a second test becomes unlikely" },
+      "proposal": {
+        "old": "לכן בפעם הראשונה הוא סוחר נגד הכיוון, ובהמשך איתו.",
+        "new": "לכן בפעם הראשונה הוא סוחר נגד הכיוון, ובהמשך איתו. לכלל יש חריג: כשהניסיון הראשון נחלש עוד לפני שהגיע לשיא, פארלי כבר אינו מצפה לניסיון נוסף בקרוב."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "פארלי רואה בה מיומנות הכרחית, אבל תובענית יותר מקנייה." },
+      "problem": "נשמטה האזהרה המפורשת למי שחסר ניסיון: מכירה בחסר נגד מגמה עולה דורשת מיומנות מתקדמת, וסוחרים חדשים נפגעים בה.",
+      "evidence": { "url": "book-copy", "location": "lines 4810-4814", "excerpt": "Newer traders consistently sell short too early into these patterns and get ripped apart." },
+      "proposal": {
+        "old": "פארלי רואה בה מיומנות הכרחית, אבל תובענית יותר מקנייה.",
+        "new": "פארלי רואה בה מיומנות הכרחית, אבל תובענית יותר מקנייה. מכירה בחסר נגד מגמה עולה הוא משאיר למנוסים, כי חדשים, לדבריו, נכנסים מוקדם מדי ונפגעים קשה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "נוסף על חסכונות למחיה." },
+      "problem": "הסכום מוצג כתנאי היחיד למסחר כפרנסה. המחבר מוסיף תנאי: לא להתחיל בכך לפני רצף מוכח של תוצאות ואופי יציב.",
+      "evidence": { "url": "book-copy", "location": "lines 5409-5410", "excerpt": "This commitment level should not be attempted until a consistent track record demonstrates significant talent" },
+      "proposal": {
+        "old": "נוסף על חסכונות למחיה.",
+        "new": "נוסף על חסכונות למחיה, וגם זאת רק למי שכבר הוכיח עקביות לאורך זמן."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "אבל רק למנוסים שיודעים לנהל סיכון." },
+      "problem": "נשמר הסייג על ניסיון, אבל נשמטו שתי אזהרות מאותה פסקה בספר: להימנע מכניסה ממש בפתיחה, ולבדוק קודם את החדשות.",
+      "evidence": { "url": "book-copy", "location": "lines 6238-6243", "excerpt": "Avoid execution right at the open whenever possible." },
+      "proposal": {
+        "old": "אבל רק למנוסים שיודעים לנהל סיכון.",
+        "new": "אבל רק למנוסים שיודעים לנהל סיכון. גם להם הוא מציע לא להיכנס ממש בפתיחה, ולברר קודם אילו חדשות גרמו לירידה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "לקראת הסגירה הוא חדל לסחור נגד המגמה ומצטרף אליה." },
+      "problem": "חסרה האזהרה מפני כניסות חדשות בדקות האחרונות. בלעדיה נשמע שהמחבר מצטרף למגמה עד הסגירה.",
+      "evidence": { "url": "book-copy", "location": "lines 7965-7969, 12670-12671", "excerpt": "Avoid new positions during these last minutes unless a specific overnight strategy manages them." },
+      "proposal": {
+        "old": "לקראת הסגירה הוא חדל לסחור נגד המגמה ומצטרף אליה.",
+        "new": "בשעה האחרונה הוא חדל לסחור נגד המגמה ומצטרף אליה, אבל ברבע השעה שלפני הסגירה הוא נמנע בדרך כלל מכניסות חדשות."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "אבל האות עצמו אינו מגלה כיוון." },
+      "problem": "נשמט תנאי שמגדיר את התבנית: המחבר מחפש אותה במניות חזקות, כדי להטות את הסיכוי לפריצה כלפי מעלה. בלי זה לא ברור במה היא נבדלת מהגרסה השנייה של חיבוק הדוב בפסקה 47.",
+      "evidence": { "url": "book-copy", "location": "lines 9131-9137, 8565-8567", "excerpt": "The coiled spring requires high relative strength to filter opportunities toward long side breakouts." },
+      "proposal": {
+        "old": "אבל האות עצמו אינו מגלה כיוון.",
+        "new": "אבל האות עצמו אינו מגלה כיוון. פארלי מחפש אותו במניות חזקות, שבהן גדל לדעתו הסיכוי לפריצה כלפי מעלה, ובכל זאת נערך לשני הכיוונים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "האות משמעותי בעיניו כשהנר ארוך מהרגיל, וקרוב לתמיכה," },
+      "problem": "המשפט חל על שלוש התבניות, אבל בספר דרישת האורך נוגעת רק לדוג'י ולפטיש. בהראמי המחבר מחפש דווקא נר קצר מהממוצע.",
+      "evidence": { "url": "book-copy", "location": "lines 9591-9592", "excerpt": "look for dojis or hammers that print well above average and haramis that print well below average." },
+      "proposal": {
+        "old": "האות משמעותי בעיניו כשהנר ארוך מהרגיל, וקרוב לתמיכה,",
+        "new": "דוג'י או פטיש משמעותיים בעיניו כשהם ארוכים מהרגיל, ותבנית הָרָאמִי דווקא כשהנר השני קצר. בכולן הוא מחפש קרבה לתמיכה,"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "לכך, הוא מודה, אין תשובה פשוטה. הוא מציע לבדוק היכן יישברו הנמהרים" },
+      "problem": "חיבור של שני דיונים נפרדים. על השאלה איך מבחינים בין הטעיה לשינוי מגמה עונה המחבר בצללים של הנרות ובניהול סיכון הגנתי. ההמתנה לנקודת השבירה של הנמהרים שייכת לדיון קודם, על פריצות שווא.",
+      "evidence": { "url": "book-copy", "location": "lines 12618-12622; 12571-12582", "excerpt": "Use candlestick shadows after the event to interpret overshoots whenever possible and always exercise defensive risk management." },
+      "proposal": {
+        "old": "לכך, הוא מודה, אין תשובה פשוטה. הוא מציע לבדוק היכן יישברו הנמהרים",
+        "new": "לכך, הוא מודה, אין תשובה פשוטה, ולכן הוא נעזר בצללים של הנרות ושומר על סיכון קטן. מול פריצות שווא הוא מציע לבדוק היכן יישברו הנמהרים"
+      },
+      "confidence": 0.8
+    }
+  ]
+}

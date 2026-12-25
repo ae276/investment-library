@@ -1,0 +1,179 @@
+{
+  "book": "trading-in-the-zone-mark-douglas",
+  "round": "rewrite",
+  "primary_source": {
+    "copy": "/home/claude/book-copies/trading-in-the-zone-mark-douglas.txt",
+    "edition": "Mark Douglas, Trading in the Zone: Master the Market with Confidence, Discipline and a Winning Attitude. New York Institute of Finance, an imprint of Prentice Hall Press. (c) 2000 by Prentice Hall. ISBN 0-7352-0144-7 (cloth). Printing line ends in 1 (first printing). Foreword by Thom Hartle.",
+    "year": 2000,
+    "pages": 144,
+    "page_markers": "=== page N === (pages of the copy, not printed page numbers; the contents list shows a printed book of about 209 pages plus index)",
+    "same_edition_as_site": true,
+    "text_quality": "OCR. A few garbled lines (e.g. 762, 1387, 1737, 1877, 3073-3074, 4756) were read from context; no number or name in the summary depends on a garbled line."
+  },
+  "reading_scope": {
+    "read_in_full": "The whole copy, lines 1-5316: title and copyright pages, dedication, contents, foreword, preface, attitude survey, acknowledgments, chapters 1-11 including the trading exercise, the final note, and the reprinted survey.",
+    "skimmed_or_skipped": "Nothing. The index named in the contents is not in the copy.",
+    "not_used": "No secondary source was used for the read-aloud text."
+  },
+  "paragraphs": [
+    {"n": 1, "topic": "Opening: book, author, copyright 2000, what the zone is, central claim, no trading system, not advice", "lines": "7-29, 204-206, 277-286, 580-582, 1272-1284"},
+    {"n": 2, "topic": "Foreword: 95 percent statistic, buy and hold, skills that do not transfer, thinking in probabilities", "lines": "174-208"},
+    {"n": 3, "topic": "Preface: Douglas's biography, 1978-1983, losses, first book, consulting firm", "lines": "213-233"},
+    {"n": 4, "topic": "Five objectives; 30-question attitude survey, taken twice", "lines": "257-271, 287-407, 411-413"},
+    {"n": 5, "topic": "Ch. 1: fundamental vs technical analysis", "lines": "438-501"},
+    {"n": 6, "topic": "Psychological gap; Earth and moon; who the consistent losers are; analysts", "lines": "503-576"},
+    {"n": 7, "topic": "Paradox; taking risk vs accepting risk", "lines": "610-671"},
+    {"n": 8, "topic": "Trading errors, neutral market, 95 percent and four fears, black hole of analysis", "lines": "672-769"},
+    {"n": 9, "topic": "Ch. 2: 1994 conference, unlimited freedom, childhood and denied impulses", "lines": "802-994"},
+    {"n": 10, "topic": "Boundary-less market vs gambling games; passive loser; internal structure", "lines": "996-1051"},
+    {"n": 11, "topic": "Four problems: rules, responsibility, random rewards, control", "lines": "1053-1196"},
+    {"n": 12, "topic": "Ch. 3: consistency is in the mind; two traders; restraint", "lines": "1199-1265"},
+    {"n": 13, "topic": "The zone in sport; cannot be willed; winning attitude", "lines": "1266-1291"},
+    {"n": 14, "topic": "The novice trader: carefree state, first loss, childhood association", "lines": "1292-1404"},
+    {"n": 15, "topic": "Market owes nothing; zero-sum; full responsibility and its limit; two obstacles", "lines": "1405-1510, 1757-1760"},
+    {"n": 16, "topic": "Learning for the wrong reason; pain-avoidance; vicious cycle", "lines": "1511-1622"},
+    {"n": 17, "topic": "Three groups; euphoria and self-sabotage; market as mirror", "lines": "1624-1729"},
+    {"n": 18, "topic": "Ch. 4: consistency as a state of mind; accepting risk defined; fear is rational", "lines": "1790-1919"},
+    {"n": 19, "topic": "Snake example; courage; awareness vs belief; software analogy", "lines": "1920-2045"},
+    {"n": 20, "topic": "Ch. 5: mental energy theory with the author's caveat; first price chart", "lines": "2096-2250"},
+    {"n": 21, "topic": "The boy and the dog; association", "lines": "2251-2434"},
+    {"n": 22, "topic": "The same mechanism in traders; statistically independent trades", "lines": "2318-2328, 2435-2511"},
+    {"n": 23, "topic": "Ch. 6: uncertainty principle; second definition of the zone; birds and fish", "lines": "2518-2591"},
+    {"n": 24, "topic": "Two hurdles; left and right brain; no felt need to adapt", "lines": "2591-2659"},
+    {"n": 25, "topic": "Anything can happen: three forces, hidden variables", "lines": "2662-2717, 2768-2783"},
+    {"n": 26, "topic": "The analyst, the chairman and the soybean market", "lines": "2717-2757"},
+    {"n": 27, "topic": "Three habits of the best traders; the belief that anything can happen", "lines": "2758-2828"},
+    {"n": 28, "topic": "Ch. 7: casino, 4.5 percent blackjack edge, micro and macro levels", "lines": "2833-2908, 2960-2964"},
+    {"n": 29, "topic": "Known and unknown variables in trading; every pattern unique", "lines": "2911-2996"},
+    {"n": 30, "topic": "Bob the trading advisor", "lines": "2997-3051"},
+    {"n": 31, "topic": "Taking every edge; not predefining risk; coin flip", "lines": "3051-3135"},
+    {"n": 32, "topic": "Neutral information; insults; nothing at stake; rigid rules, flexible expectations", "lines": "3137-3316"},
+    {"n": 33, "topic": "Five fundamental truths; expecting something to happen; losses as cost", "lines": "3319-3420"},
+    {"n": 34, "topic": "First seven chapters as a limited edition; ch. 8 definitions", "lines": "419-421, 3425-3538"},
+    {"n": 35, "topic": "Truths applied: 12 of 20, other evidence, coin, moving toward the zone", "lines": "3541-3671"},
+    {"n": 36, "topic": "Ch. 9: memory vs belief; origins; four functions", "lines": "3676-3825"},
+    {"n": 37, "topic": "Free money sign, 1987; truth is whatever works", "lines": "3827-3983"},
+    {"n": 38, "topic": "Ch. 10: three characteristics; awareness theory; de-activation; Santa Claus", "lines": "3988-4111"},
+    {"n": 39, "topic": "The boy again: gradual approach, active contradiction, the trader's dilemma", "lines": "4171-4320"},
+    {"n": 40, "topic": "Unconscious beliefs; self-valuation; negative zone", "lines": "4372-4376, 4396-4451"},
+    {"n": 41, "topic": "Ch. 11: pattern recognition numbers game; three stages", "lines": "4456-4497"},
+    {"n": 42, "topic": "Self-observation; bridge over the Grand Canyon; mistakes", "lines": "4538-4645"},
+    {"n": 43, "topic": "Self-discipline as a technique; running story", "lines": "4662-4790"},
+    {"n": 44, "topic": "Seven principles of consistency; desire for consistency", "lines": "4793-4899"},
+    {"n": 45, "topic": "The exercise: setup, testing, 20 trades without deviation", "lines": "4901-4955, 5100-5111, 5145-5161"},
+    {"n": 46, "topic": "Taking profits by scaling out; risk-free opportunity and its caveat; 3:1", "lines": "4985-5073"},
+    {"n": 47, "topic": "Sample size; edges fade; accepting a loss on all 20; simulation", "lines": "5075-5143"},
+    {"n": 48, "topic": "Conflicts during the exercise; when to move on; final note", "lines": "5163-5209"},
+    {"n": 49, "topic": "Closing: the argument, what the book assumes, status of theory and numbers, not advice", "lines": "whole book; 277-281, 2139-2154, 4001-4008"}
+  ],
+  "quotes": [
+    {"he": "הסוחרים הטובים ביותר אינם פוחדים.", "source": "Ch. 1, copy page 23, line 686", "en_words": 5},
+    {"he": "אקראיות היא חופש בלי מבנה ובלי אחריות.", "source": "Ch. 2, copy page 34, line 1105", "en_words": 6},
+    {"he": "מהות ההימצאות בזוֹן היא שהתודעה והשוק מסונכרנים.", "source": "Ch. 6, copy page 73, line 2579 (possessive 'your' dropped in translation)", "en_words": 20},
+    {"he": "עלינו להיות נוקשים בכללים שלנו וגמישים בציפיות שלנו.", "source": "Ch. 7, copy page 92, line 3309", "en_words": 13},
+    {"he": "הפסדים הם פשוט העלות של עשיית עסקים.", "source": "Ch. 7, copy page 95, lines 3411-3412 (first part of the sentence)", "en_words": 8},
+    {"he": "כל מה שעובד.", "source": "Ch. 9, copy page 109, line 3953", "en_words": 2}
+  ],
+  "proportions": {
+    "front_matter_foreword_preface_survey": {"copy_pages": 7, "paragraphs": "2-4 (3)"},
+    "ch1": {"copy_pages": 10, "paragraphs": "5-8 (4)"},
+    "ch2": {"copy_pages": 11, "paragraphs": "9-11 (3)"},
+    "ch3": {"copy_pages": 16, "paragraphs": "12-17 (6)"},
+    "ch4": {"copy_pages": 8, "paragraphs": "18-19 (2)"},
+    "ch5": {"copy_pages": 12, "paragraphs": "20-22 (3)"},
+    "ch6": {"copy_pages": 9, "paragraphs": "23-27 (5)"},
+    "ch7": {"copy_pages": 15, "paragraphs": "28-33 (6)"},
+    "ch8": {"copy_pages": 7, "paragraphs": "34-35 (2)"},
+    "ch9": {"copy_pages": 8, "paragraphs": "36-37 (2)"},
+    "ch10": {"copy_pages": 12, "paragraphs": "38-40 (3)"},
+    "ch11": {"copy_pages": 20, "paragraphs": "41-48 (8)"},
+    "opening_and_closing": {"paragraphs": "1, 49 (2)"},
+    "note": "Chapters 5 and 10 are slightly under-weighted because they repeat the same examples at length. The book itself repeats its main points in most chapters; each idea is told once, where the book develops it."
+  },
+  "background_sources": [
+    {
+      "claim": "The publisher's page lists January 1, 2001 as the publication date.",
+      "url": "https://www.penguinrandomhouse.com/books/350665/trading-in-the-zone-by-mark-douglas/",
+      "verified": "Checked by the orchestrator (later-editions.json in this folder). Not fetched again by the editor.",
+      "where_used": "Sources section only."
+    }
+  ],
+  "advice_risk_handling": [
+    "Every position is attributed to Douglas, or to Hartle for the foreword. Where the book uses 'you', the text uses the third person.",
+    "The exercise is described as Douglas's proposal, at the level of its principles. The S&P and Treasury bond tick settings, the entry and stop rules and the scaling numbers are left out, except the 45,000 dollar worst case, which carries his warning about accepting the risk.",
+    "'Risk-free opportunity' appears with his own caveat about a limit move through the stop.",
+    "His suggestion to use a simulated service without real money is included.",
+    "The vendor sites and services he refers readers to are left out.",
+    "The energy theory of beliefs is presented as his theory, with his own statement that he does not know if it is scientifically proven. No therapeutic claim is made.",
+    "His remarks on tears as negatively charged ions, on drunk driving, on religion and money, and on his own depression are left out as unnecessary to the argument."
+  ],
+  "conflicts_with_previous_summary": [
+    {
+      "previous": "The summary was based on reviews and publisher data, and said the book had not been read in full.",
+      "book": "A full copy is available and was read in full.",
+      "resolution": "Rewritten from the copy; reviewers' opinions and attributions removed."
+    },
+    {
+      "previous": "The book is dated 2001, and mentions of 2000 were said not to override the publisher's data.",
+      "book": "Copyright page: (c) 2000 by Prentice Hall (line 25). The Library of Congress call number on the same page ends in 2001 (line 23).",
+      "resolution": "The body says that the copyright page carries the year 2000. Question q1."
+    },
+    {
+      "previous": "The zone was described as focus and presence, with no need to see in it a mysterious state or an ability to sense the future.",
+      "book": "Ch. 6 says that in the zone the mind and the market are in sync and that the trader senses what the market is about to do, compared with a flock of birds; he calls it seemingly magical (lines 2579-2592).",
+      "resolution": "Paragraphs 13 and 23 give both definitions, with his conditional wording and his remark that it may sound strange."
+    },
+    {
+      "previous": "The point that odds in markets change and that a method can stop working was presented as the critics' limit on the casino image.",
+      "book": "Douglas says it himself: variables that work well may lose effectiveness as participants change, and the 20-trade sample is meant to detect this (lines 5087-5098).",
+      "resolution": "Paragraph 47 presents it as his argument."
+    },
+    {
+      "previous": "The book was said not to give a way to tell patience with a sound process from loyalty to an untested idea.",
+      "book": "He requires testing the method before the exercise and judging it on samples of at least 20 trades (lines 5075-5111).",
+      "resolution": "Paragraphs 45 and 47."
+    },
+    {
+      "previous": "Energy language was described as something Douglas uses at times, according to critical reviews.",
+      "book": "It is a central theory that runs through chapters 5, 9, 10 and 11 and is meant literally (lines 2132-2179, 3733-3767, 4001-4111).",
+      "resolution": "Paragraphs 20, 38 and 39 present it as his theory, with his own caveats."
+    },
+    {
+      "previous": "The exercise was mentioned only in general terms, and the previous text declined to describe it.",
+      "book": "It is the longest part of the last chapter and the practical goal of the book (lines 4901-5197).",
+      "resolution": "Paragraphs 45-48 describe it with attribution."
+    }
+  ],
+  "confirmed_from_previous_summary": [
+    "The book does not teach a trading system and assumes that the reader already has an edge (lines 277-281).",
+    "It distinguishes taking a risk from accepting it (lines 622-649).",
+    "The market is neutral and owes the trader nothing (lines 679-684, 1422-1428).",
+    "The first and second fundamental truths, and the uniqueness of each moment (lines 3330-3338).",
+    "The boy and the dog illustrate association (lines 2251-2434).",
+    "Seven principles of consistency (lines 4802-4815).",
+    "Self-discipline is a technique for change, not a punishment or a trait (lines 4664-4670).",
+    "Euphoria is as dangerous as fear (lines 1240-1244, 1638-1692)."
+  ],
+  "book_internal_notes": [
+    "The foreword writer's name reads 'Thorn Hartle' in the OCR (line 12). Taken as Thom Hartle, a common 'm' / 'rn' OCR error. The foreword text itself is not signed in the copy. Verify against the page image if possible.",
+    "Lines 3583-3589: he writes that every loss puts the trader closer to a win. This does not fit his own claim that trades are statistically independent (lines 2954-2959, 3614-3617). Left out of the summary.",
+    "Lines 5116-5118: he writes that losing all 20 trades is as likely as winning all 20. True only when the win rate is 50 percent. The summary says only that he calls it unlikely.",
+    "Lines 936-937: 'Nature abhors a vacuum' is attributed to Spinoza as the originator. The attribution was not checked and is not used.",
+    "Years of experience differ: 18 years in the dedication and ch. 6 (lines 57, 2524), 17 years in the preface and ch. 1 (lines 236, 610). Not used.",
+    "Chapter 2's first problem is titled 'The Unwillingness to Create Rules' in the contents (line 88) and 'The willingness' in the body (line 1053), an OCR or print error.",
+    "The three groups in ch. 3 (under 10, 30-40 and 40-50 percent) are given as his own estimate with 'probably' (lines 1651-1664). The hedge is kept.",
+    "The 95 percent figure appears twice with different meanings: in the foreword, futures traders who lose all their money in the first year (line 190); in chs. 1 and 4, trading errors that come from attitudes or fear (lines 692-694, 1871-1872). The summary keeps them apart.",
+    "The S&P example checks out: 3 points, 3 contracts, 2,250 dollars per trade, 45,000 dollars for 20 trades (lines 5121-5125)."
+  ],
+  "glossary_candidates": [
+    {"en": "Mark Douglas", "he": "מארק דאגלס", "scope": ["trading-in-the-zone-mark-douglas", "the-disciplined-trader", "way-of-the-turtle-curtis-faith"], "why": "As in author_he of both of his books."},
+    {"en": "the zone (Douglas's term)", "he": "הזוֹן", "scope": ["trading-in-the-zone-mark-douglas"], "why": "Partial niqqud so that it is read 'zone' and not 'zun' or 'zan'. Depends on q2."},
+    {"en": "The Disciplined Trader (title)", "he": "הסוחר הממושמע", "scope": ["trading-in-the-zone-mark-douglas", "the-disciplined-trader"], "why": "As in title_he of that book."},
+    {"en": "Thom Hartle", "he": "תום הארטל", "scope": ["trading-in-the-zone-mark-douglas"], "why": "New. OCR shows 'Thorn'; pronunciation not verified."},
+    {"en": "Prentice Hall", "he": "פרנטיס הול", "scope": ["trading-in-the-zone-mark-douglas"], "why": "New."},
+    {"en": "Merrill Lynch", "he": "מריל לינץ'", "scope": ["trading-in-the-zone-mark-douglas"], "why": "Existing draft entry; extend scope."},
+    {"en": "S&P 500", "he": "אס אנד פי חמש מאות", "scope": ["trading-in-the-zone-mark-douglas"], "why": "Existing approved entry, applies to the whole library. The book says 'S&P futures'."},
+    {"en": "edge", "he": "יתרון", "scope": ["trading-in-the-zone-mark-douglas"], "why": "Same rendering as in way-of-the-turtle-curtis-faith."}
+  ],
+  "word_count_estimate": 4850
+}

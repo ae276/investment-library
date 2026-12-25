@@ -1,0 +1,79 @@
+{
+  "book": "how-to-day-trade-for-a-living",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 51 הפסקאות נבדקו מול העותק המלא, כ-170 טענות (ספירה מקורבת). כל התאריכים, המחירים, הכמויות, האחוזים, כיווני התנועה, 11 הכללים וארבעת הציטוטים תואמים לעותק. אפס טענות סותרות. טענה אחת לא ניתנת לאימות בעותק (סדר הזמנים בין המחקר למסחר, minor). שני ממצאי minor נוספים נוגעים לעדכון מחוץ לספר: כלל 25,000 הדולר הוחלף ביוני 2026, ואומת בשני דפים של FINRA. later-editions.json לא היה קיים בזמן הבדיקה, ולכן proposed_he לא נבדק. לא נותרו טענות לא בדוקות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": {
+        "paragraph": 23,
+        "quote": "גם במקרה כזה לא היה ממליץ להתחיל עם פחות מחמשת אלפים דולר."
+      },
+      "problem": "הפסקה מתארת נכון את הכלל כפי שחל כשנכתב הספר, אבל המאזין לא יודע שהוא הוחלף. לפי FINRA, תקן חדש שנכנס לתוקף ב-4 ביוני 2026 החליף את כל דרישות הסוחר היומי, כולל המינימום של 25,000 דולר, וברוקרים רשאים להחיל אותו בהדרגה עד 20 באוקטובר 2027. עד אז ייתכן שחלקם פועלים לפי הכלל הישן. העדכון תואם לסיכום המאושר day-trading-for-dummies. מוצע משפט אחד בסוף הפסקה, מסומן בקול כמידע מחוץ לספר. אם מתקבל, יש להחיל גם את facts-02.",
+      "evidence": {
+        "url": "https://www.finra.org/investors/insights/intraday-margin-requirements",
+        "excerpt": "There's no $25,000 minimum equity requirement for day trading.",
+        "additional": [
+          {
+            "url": "https://www.finra.org/rules-guidance/notices/26-10",
+            "excerpt": "The effective date of the amendments is June 4, 2026, 45 days from publication of this Notice."
+          },
+          {
+            "url": "book-copy",
+            "location": "שורה 1044",
+            "excerpt": "If you are in the U.S., you will need a minimum of $25,000 in your account for day trading"
+          }
+        ]
+      },
+      "proposal": {
+        "old": "גם במקרה כזה לא היה ממליץ להתחיל עם פחות מחמשת אלפים דולר.",
+        "new": "גם במקרה כזה לא היה ממליץ להתחיל עם פחות מחמשת אלפים דולר. מידע מחוץ לספר: לפי גוף הפיקוח האמריקאי, הכלל הוחלף ביוני אלפיים עשרים ושש והדרישה לעשרים וחמישה אלף דולר בוטלה, אבל ברוקרים רשאים להשלים את המעבר עד אוקטובר אלפיים עשרים ושבע."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": {
+        "paragraph": null,
+        "section": "מקורות והיקף הסקירה",
+        "quote": "הברוקרים, העמלות, המינוף והכלל האמריקאי על 25,000 דולר מתוארים כפי שהיו כשנכתב הספר, ולא נבדקו מול המצב היום."
+      },
+      "problem": "תלוי ב-facts-01: אם העדכון נכנס לגוף, המשפט הזה כבר לא נכון לגבי הכלל. יש להוסיף גם לרשימת המקורות את שני דפי FINRA: https://www.finra.org/rules-guidance/notices/26-10 ו-https://www.finra.org/investors/insights/intraday-margin-requirements (אותם קישורים כמו ב-day-trading-for-dummies).",
+      "evidence": {
+        "url": "https://www.finra.org/rules-guidance/notices/26-10",
+        "excerpt": "The new intraday margin rule replaces the outdated requirements in their entirety."
+      },
+      "proposal": {
+        "old": "הברוקרים, העמלות, המינוף והכלל האמריקאי על 25,000 דולר מתוארים כפי שהיו כשנכתב הספר, ולא נבדקו מול המצב היום.",
+        "new": "הברוקרים, העמלות והמינוף מתוארים כפי שהיו כשנכתב הספר, ולא נבדקו מול המצב היום. הכלל האמריקאי על 25,000 דולר מתואר כפי שהיה אז, ובגוף הטקסט נוסף משפט אחד מחוץ לספר: לפי FINRA, הכלל הוחלף ב-4 ביוני 2026, עם תקופת מעבר לברוקרים עד 20 באוקטובר 2027."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": {
+        "paragraph": 2,
+        "quote": "שעבד כמדען מחקר לפני שעבר למסחר"
+      },
+      "problem": "לא ניתן לאימות בעותק. עזיז כותב שעבד כמדען מחקר, אבל אינו כותב שזה היה לפני המסחר. הוא מספר שכשהתחיל לסחור היה מובטל, ושאחר כך מצא עבודה (שורה 2682), בלי לומר איזו. לכן סדר הזמנים הוא השלמה של הסיכום.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "שורה 2780",
+        "excerpt": "I have a Ph.D. in chemical engineering and I have worked as a research scientist at a world class facility."
+      },
+      "proposal": {
+        "old": "שעבד כמדען מחקר לפני שעבר למסחר",
+        "new": "שעבד גם כמדען מחקר"
+      },
+      "confidence": 0.8
+    }
+  ]
+}

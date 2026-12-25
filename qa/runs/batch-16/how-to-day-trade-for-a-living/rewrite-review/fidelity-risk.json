@@ -1,0 +1,194 @@
+{
+  "book": "how-to-day-trade-for-a-living",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: מסחר יומי הוא מקצוע קשה שרבים נכשלים בו, וההצלחה בו תלויה בניהול סיכון ובמשמעת יותר מאשר באסטרטגיה. הסיכום מציג אותה נכון, והאזהרות באות לפני האסטרטגיות וחוזרות בסיום. כל 51 הפסקאות נבדקו מול העותק (שורות 25 עד 3003, עד סוף רשימת הכללים; מילון המונחים לא נקרא). ארבעת הציטוטים קיימים בעותק וקצרים מ-25 מילים. אין תוכן מומצא, אין ייעוץ בקול הסיכום ואין טענה על אדם חי שחזקה מזו שבספר; הסוחר של אמרנת אינו נקוב בשם. שלושה ממצאי major: ההכנסה בפסקה 5 מנוסחת חזק מהספר, המחבר מוצג שם כמי שמצנן את ההתלהבות אף שהוא כותב ההפך, ובפסקה 23 טענה משפטית על ברוקרים זרים נאמרת בקול הסיכום.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 5, "quote": "הוא מעריך שסוחר יומי מצליח מרוויח בממוצע בין חמש מאות לאלף דולר ביום" },
+      "problem": "הספר כותב שסוחר מצליח ממוצע 'יכול' להרוויח את הסכום. הסיכום כותב שהוא 'מרוויח בממוצע', כלומר הכנסה קבועה. בספר שכותרתו מבטיחה פרנסה זה חיזוק של טענת הכנסה.",
+      "evidence": { "url": "book-copy", "line": 198, "excerpt": "An average successful day trader can make between $500 and $1,000 every day." },
+      "proposal": {
+        "old": "הוא מעריך שסוחר יומי מצליח מרוויח בממוצע בין חמש מאות לאלף דולר ביום",
+        "new": "הוא מעריך שסוחר יומי מצליח מן השורה יכול להרוויח בין חמש מאות לאלף דולר ביום"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 5, "quote": "עזיז עצמו מיד מקרר את ההתלהבות." },
+      "problem": "המשפט בא אחרי הנתון על יותר מאלפיים דולר ביום, אבל שם הספר אינו מקרר: הוא קורא למיומנות 'רישיון להדפיס כסף', ורק מוסיף שדרושים זמן וניסיון. ההשוואה לרופאים באה בספר קודם, אחרי הנתון הראשון. הסיכום מציג מחבר זהיר יותר מכפי שהוא, והמאזין אינו יודע שהטון של הספר בנקודה הזאת שיווקי.",
+      "evidence": { "url": "book-copy", "line": 204, "excerpt": "Essentially, this is a license to print money. But it takes time and experience to develop skills for this new career." },
+      "proposal": {
+        "old": "עזיז עצמו מיד מקרר את ההתלהבות. רופאים",
+        "new": "הוא אף משווה את המיומנות הזאת לרישיון להדפיס כסף, דימוי שקשה ליישב עם שיעור הכישלון שהביא קודם. לצד זה הוא מסייג. רופאים"
+      },
+      "confidence": 0.8,
+      "note": "אם העורך מעדיף לא להזכיר את הדימוי, די להחליף את המשפט ב'לצד זה הוא מסייג.'"
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 23, "quote": "הכלל לא חל על ברוקרים מחוץ למדינה, ועזיז מציין שיש סוחרים שפנו אליהם." },
+      "problem": "קביעה משפטית בקול הסיכום, שנשמעת כדרך לעקוף כלל הגנה. בספר היא של עזיז, ונשענת על ברוקר זר אחד שהוא ממליץ עליו בשמו (שורות 1044 עד 1050). ה-SEC תבע ב-2021 את הברוקר הזה על פעילות בארצות הברית בלי רישום, וב-2024 חבר מושבעים מצא את בעל השליטה בו אחראי. לא נבדק אם היו הליכים מאוחרים יותר, ולכן אין להכניס את הפרשה לטקסט. די לייחס את הטענה לספר.",
+      "evidence": { "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-25058", "excerpt": "solicited thousands of U.S.-based customers to open accounts with and trade through SureTrader", "also": ["book-copy, line 1044: unless you use non-U.S. based brokers such as SureTrader", "https://www.sec.gov/newsroom/speeches-statements/sanjay-wadhwa-guy-gentile-verdict-07022024"] },
+      "proposal": {
+        "old": "הכלל לא חל על ברוקרים מחוץ למדינה, ועזיז מציין שיש סוחרים שפנו אליהם.",
+        "new": "לפי עזיז, הכלל לא חל על ברוקרים מחוץ למדינה, ויש סוחרים שפנו אליהם. זה תיאור של המחבר מאותו זמן, ולא הנחיה."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "הוא מזכיר גם כלל אמריקאי שחל אז" },
+      "problem": "הכלל על 25,000 דולר הוחלף ב-4 ביוני 2026, עם תקופת מעבר לחברי FINRA עד 20 באוקטובר 2027. המילה 'אז' נכונה אך אינה אומרת למאזין שהכלל הוחלף, ופרק המקורות אומר שהוא 'לא נבדק מול המצב היום'. הסיכום המאושר day-trading-for-dummies כבר מביא את העדכון. הנושא מופיע רק בהערות של rewrite-map.json, ולא בשאלות לאסף.",
+      "evidence": { "url": "https://www.finra.org/rules-guidance/notices/26-10", "excerpt": "FINRA has adopted new intraday margin standards to replace in their entirety the outdated day trading margin requirements" },
+      "proposal": {
+        "old": "נדרש להחזיק בחשבון עשרים וחמישה אלף דולר או יותר.",
+        "new": "נדרש להחזיק בחשבון עשרים וחמישה אלף דולר או יותר. מידע שאינו בספר: ביוני אלפיים עשרים ושש נכנס לתוקף כלל חדש שהחליף אותו."
+      },
+      "confidence": 0.85,
+      "note": "אם מתקבל: להוסיף לפרק המקורות את FINRA Regulatory Notice 26-10, ולהוציא את הכלל מהמשפט 'ולא נבדקו מול המצב היום'."
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "הוא טוען שהאסטרטגיות שלו מרוויחות לאורך זמן אם מבצעים אותן נכון." },
+      "problem": "הטענה מיוחסת, אבל זו טענת רווחיות. הספר אומר שהדבר 'הוכח' ואינו מציג נתונים, רק עסקאות לדוגמה. בפסקה 5 הסיכום מעיר הערה כזאת על נתוני ההכנסה, וכאן היא חסרה.",
+      "evidence": { "url": "book-copy", "line": 506, "excerpt": "All of the strategies outlined in Chapter 7 have been demonstrated, if executed properly, to show positive expectancy." },
+      "proposal": {
+        "old": "הוא טוען שהאסטרטגיות שלו מרוויחות לאורך זמן אם מבצעים אותן נכון. אבל גם הטובה שבהן אינה מבטיחה עסקה מסוימת",
+        "new": "הוא טוען שהאסטרטגיות שלו מרוויחות לאורך זמן אם מבצעים אותן נכון, אבל הספר מביא לכך דוגמאות ולא נתונים מסודרים. גם הטובה שבהן, הוא מודה, אינה מבטיחה עסקה מסוימת"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "אלף דולר יכולים להפוך בהן לעשרת אלפים בעסקה אחת, ובאותה קלות לעשרה דולר." },
+      "problem": "אפשרות של רווח פי עשרה נאמרת בקול הסיכום, ונשמט הסייג של המחבר שאצל מתחילים התוצאה הסבירה יותר היא מחיקת הסכום.",
+      "evidence": { "url": "book-copy", "line": 803, "excerpt": "they would more likely turn their $1,000 into nothing in a matter of days" },
+      "proposal": {
+        "old": "אלף דולר יכולים להפוך בהן לעשרת אלפים בעסקה אחת, ובאותה קלות לעשרה דולר.",
+        "new": "לפי עזיז, אלף דולר יכולים להפוך בהן לעשרת אלפים בעסקה אחת, ובאותה קלות לעשרה דולר. אצל מתחיל, הוא מזהיר, סביר יותר שהסכום יימחק בתוך ימים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "כשההפסד משתווה לסכום שהסוחר הפקיד, הברוקר דורש להגדיל את הביטחונות" },
+      "problem": "ההגדרה היא של המחבר, אך נאמרת כעובדה כללית. היא מפשטת: דרישת ביטחונות באה בדרך כלל כשההון יורד מתחת לסף, עוד לפני שההפקדה נמחקה כולה (ידע כללי, לא אומת כאן במקור). מאזין עלול להבין שיש לו יותר מרווח ממה שיש.",
+      "evidence": { "url": "book-copy", "line": 1056, "excerpt": "It means that your loss is now equal to the original money you had in your account." },
+      "proposal": {
+        "old": "כשההפסד משתווה לסכום שהסוחר הפקיד, הברוקר דורש",
+        "new": "לפי ההסבר שלו, כשההפסד משתווה לסכום שהסוחר הפקיד, הברוקר דורש"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "עזיז ממליץ לא לסחור לבד, ולהצטרף לקהילת סוחרים, שלו או של אחרים. בקהילה שואלים, לומדים, ורואים שגם ותיקים מפסידים." },
+      "problem": "המשפט השני מונה את יתרונות הקהילה בקול הסיכום, ולכן נשמע כהמלצה של הסיכום עצמו. המאזין גם אינו מקבל כאן תזכורת שלמחבר יש עניין בהמלצה: הוא מנהל קהילה כזאת (נאמר רק בפסקה 2).",
+      "evidence": { "url": "book-copy", "line": 1497, "excerpt": "We would like to grow our chatroom slightly and therefore everyone who is reading this book is welcome to join with us." },
+      "proposal": {
+        "old": "עזיז ממליץ לא לסחור לבד, ולהצטרף לקהילת סוחרים, שלו או של אחרים. בקהילה שואלים, לומדים, ורואים שגם ותיקים מפסידים.",
+        "new": "עזיז, שמנהל בעצמו קהילת סוחרים ולכן יש לו עניין בדבר, ממליץ לא לסחור לבד. לדבריו, בקהילה אפשר לשאול, ללמוד ולראות שגם ותיקים מפסידים."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "הם אולי יתפסו יחד כמה מגמות, ויפלו יחד כשהמגמה תתהפך." },
+      "problem": "שני משפטים רצופים צמודים ללשון הספר כמעט מילה במילה, בלי סימון ציטוט.",
+      "evidence": { "url": "book-copy", "line": 1503, "excerpt": "Chatroom members may catch a few trends together, but they will also get killed together when trends reverse." },
+      "proposal": {
+        "old": "אנשים שמצטרפים לקהל נעשים אימפולסיביים יותר ומחפשים מנהיג לחקות. הם אולי יתפסו יחד כמה מגמות, ויפלו יחד כשהמגמה תתהפך.",
+        "new": "בתוך קבוצה, הוא חושש, קל להפסיק לחשוב ולהיגרר אחרי מי שנראה בטוח בעצמו. גם אם זה מצליח כמה פעמים, תפנית אחת בשוק פוגעת בכולם."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "שעבד כמדען מחקר לפני שעבר למסחר" },
+      "problem": "הסדר הזה אינו בספר. עזיז כותב רק שעבד כמדען מחקר, ובמקום אחר שכשהתחיל לסחור היה מובטל ואז מצא עבודה. הסיכום עצמו מביא זאת בפסקה 45, ולכן ייתכן שהמחקר היה גם במקביל למסחר.",
+      "evidence": { "url": "book-copy", "line": 2682, "excerpt": "When I started day trading, I was unemployed. Then I had to find a job to pay the bills", "also": ["book-copy, line 2780: I have worked as a research scientist at a world class facility"] },
+      "proposal": {
+        "old": "שעבד כמדען מחקר לפני שעבר למסחר",
+        "new": "שמספר שעבד גם כמדען מחקר"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "מתחת לעשר, המניה נחשבת מכורה מדי. מעל תשעים, קנויה מדי." },
+      "problem": "הספים 10 ו-90 הם של עזיז, ואצלו הסורק עצמו מסמן כבר מ-20 ומ-80. 'נחשבת' מציג אותם כהגדרה מקובלת של המדד.",
+      "evidence": { "url": "book-copy", "line": 1943, "excerpt": "An RSI above 90 or below 10 will pique my interest.", "also": ["book-copy, line 1946: highlight RSIs lower than 20 and higher than 80"] },
+      "proposal": {
+        "old": "מתחת לעשר, המניה נחשבת מכורה מדי. מעל תשעים, קנויה מדי.",
+        "new": "לפי הספים של עזיז, מתחת לעשר המניה מכורה מדי, ומעל תשעים היא קנויה מדי."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 39, "quote": "יעד ונקודת יציאה צריך לקבוע בנפרד." },
+      "problem": "כלל מסחר בקול הסיכום. כדאי לייחס.",
+      "evidence": { "url": "book-copy", "line": 2309, "excerpt": "The ORB is an entry signal only" },
+      "proposal": {
+        "old": "יעד ונקודת יציאה צריך לקבוע בנפרד.",
+        "new": "את היעד ואת נקודת היציאה, מדגיש עזיז, קובעים בנפרד."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 44, "quote": "ובסימולטור צריך לסחור באותם סכומים שיהיו אחר כך בחשבון." },
+      "problem": "הנחיה בקול הסיכום. כדאי לייחס.",
+      "evidence": { "url": "book-copy", "line": 2670, "excerpt": "Practice with the amounts of money that you will be trading in real life." },
+      "proposal": {
+        "old": "ובסימולטור צריך לסחור באותם סכומים שיהיו אחר כך בחשבון.",
+        "new": "ובסימולטור הוא דורש לסחור באותם סכומים שיהיו אחר כך בחשבון."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 47, "quote": "צריך גם מחיר כניסה שמשאיר יחס טוב בין סיכון לסיכוי." },
+      "problem": "כלל מסחר בקול הסיכום בסוף הפסקה. כדאי לייחס.",
+      "evidence": { "url": "book-copy", "line": 2774, "excerpt": "Entry price is extremely important." },
+      "proposal": {
+        "old": "מניה חזקה אינה מספיקה. צריך גם מחיר כניסה",
+        "new": "מניה חזקה, לפי עזיז, אינה מספיקה. צריך גם מחיר כניסה"
+      },
+      "confidence": 0.7
+    }
+  ]
+}

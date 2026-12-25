@@ -1,0 +1,245 @@
+{
+  "book": "trading-in-the-zone-mark-douglas",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית בהירה, במשלב כתוב ואחיד, והתעתיק עקבי. אין שגיאה מהותית. התיקונים הם משפטים שמטעים בשמיעה ראשונה (הפניה לא ברורה, צירוף שנקרא בשתי דרכים), כמה תרגומי שאילה ושתי שגיאות דקדוק קטנות. הערה מחוץ לתחום, ל-qa-facts: בפסקה 42 הסכום שלושים ואחד אלף וחמש מאות דולר מופיע כך בעותק (שורה 4572), אף ש-1,000 חוזי T-bond לפי טיק של 1/32 שווים 31,250.",
+  "glossary_candidates": [
+    { "en": "Mark Douglas", "he": "מארק דאגלס", "variants": ["מארק דגלס"] },
+    { "en": "Thom Hartle", "he": "תום הארטל", "variants": [] },
+    { "en": "The Disciplined Trader", "he": "הסוחר הממושמע", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "התחיל לכתוב את הסוחר הממושמע, הספר הראשון שלו" },
+      "problem": "בשמיעה, את הסוחר הממושמע נשמע כמו מושא רגיל ולא כשם ספר.",
+      "proposal": { "old": "התחיל לכתוב את הסוחר הממושמע, הספר הראשון שלו.", "new": "התחיל לכתוב את ספרו הראשון, הסוחר הממושמע." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 3, "quote": "למד המון על עצמו" },
+      "problem": "המון הוא משלב דיבורי.",
+      "proposal": { "old": "למד המון על עצמו", "new": "למד רבות על עצמו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "ורק לעיתים רחוקות סוחרים מתחילים מתאמנים בה" },
+      "problem": "סוחרים מתחילים מתאמנים נקרא גם כ'סוחרים מתחילים להתאמן'.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 663: it's rare that developing traders focus" },
+      "proposal": { "old": "ורק לעיתים רחוקות סוחרים מתחילים מתאמנים בה.", "new": "ורק לעיתים רחוקות סוחרים בתחילת דרכם משקיעים בה מאמץ." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "מהיחס לארבעה פחדים" },
+      "problem": "יחס לפחדים, ואחריו רשימה של לטעות ולהפסיד, אינו ברור. בספר מדובר בעמדות כלפי טעות, הפסד, החמצה והשארת כסף, ואלה מכונים ארבעת הפחדים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 693-694: attitudes about being wrong, losing money, missing out, and leaving money on the table" },
+      "proposal": { "old": "נובעים לטענתו מהיחס לארבעה פחדים: לטעות, להפסיד כסף, להחמיץ, ולהשאיר כסף על השולחן.", "new": "נובעים לטענתו מהעמדות של הסוחר כלפי טעות, הפסד כסף, החמצה והשארת כסף על השולחן. אלה בלשונו ארבעת פחדי המסחר." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "נופל למה שהוא מכנה החור השחור של הניתוח" },
+      "problem": "הוא נשמע כמתייחס לסוחר שמנסה לסלק סיכון, ולא לדאגלס.",
+      "proposal": { "old": "נופל למה שהוא מכנה החור השחור של הניתוח.", "new": "נופל למה שדאגלס מכנה החור השחור של הניתוח." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "דחפים שנחסמו כך ולא יושבו מצטברים" },
+      "problem": "יושבו בלי ניקוד עלול להיקרא יָשְׁבוּ.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 993: unreconciled, denied impulses" },
+      "proposal": { "old": "דחפים שנחסמו כך ולא יושבו מצטברים", "new": "דחפים שנחסמו כך ולא באו על פתרונם מצטברים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "אפילו הימורים מסוכנים פחות בעיניו" },
+      "problem": "נשמע בתחילה כ'אפילו הימורים מסוכנים', ולא ברור פחות ממה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1014-1015: Even gambling games ... a lot less dangerous" },
+      "proposal": { "old": "אפילו הימורים מסוכנים פחות בעיניו, כי יש להם מבנה.", "new": "בעיניו אפילו הימורים מסוכנים פחות ממסחר, כי יש להם מבנה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "מתקדמים בקלות אל מעבר לטעויות שלהם" },
+      "problem": "תרגום שאילה מגושם.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1289-1290: easily move beyond their mistakes" },
+      "proposal": { "old": "מתקדמים בקלות אל מעבר לטעויות שלהם", "new": "מתגברים בקלות על טעויותיהם וממשיכים הלאה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "מרגיש דומה, בלי שפיתח את הגישה עצמה" },
+      "problem": "מרגיש דומה הוא תרגום שאילה.",
+      "proposal": { "old": "מרגיש דומה, בלי שפיתח את הגישה עצמה", "new": "חווה תחושה דומה, בלי שפיתח את הגישה עצמה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "זו קבוצה של אנשים שכל אחד מהם" },
+      "problem": "אחרי 'כמו החברה האנושית, שבה...', זו ואותה נשמעים כמתייחסים לחברה האנושית ולא לשוק, והמשמעות מתהפכת.",
+      "proposal": { "old": "זו קבוצה של אנשים שכל אחד מהם מנסה להוציא כסף מהאחרים, והוא מכנה אותה משחק סכום אפס.", "new": "השוק הוא קבוצה של אנשים שכל אחד מהם מנסה להוציא כסף מהאחרים, ודאגלס מכנה זאת משחק סכום אפס." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "מי שלוקח פחות מאחריות מלאה" },
+      "problem": "תרגום שאילה.",
+      "proposal": { "old": "מי שלוקח פחות מאחריות מלאה", "new": "מי שאינו לוקח אחריות מלאה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 20, "quote": "ומגיע אליו בדרך השלילה" },
+      "problem": "לא ברור למה מתייחס אליו.",
+      "proposal": { "old": "ומגיע אליו בדרך השלילה", "new": "והוא מסיק זאת על דרך השלילה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "מי שמזיז מחירים הם סוחרים" },
+      "problem": "חוסר התאמה: מי שמזיז (יחיד), הם (רבים).",
+      "proposal": { "old": "מי שמזיז מחירים הם סוחרים", "new": "את המחירים מזיזים סוחרים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "הסוחר הטיפוסי אינו עושה זאת משום שאינו חושב שזה נחוץ" },
+      "problem": "זאת עלול להתפרש כמתייחס לוויתור שבמשפט הקודם, ואז המשמעות הפוכה.",
+      "proposal": { "old": "הסוחר הטיפוסי אינו עושה זאת משום שאינו חושב שזה נחוץ.", "new": "הסוחר הטיפוסי אינו מקפיד על שלושתם, משום שאינו חושב שזה נחוץ." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "יישארו לו ארבעה וחצי מיליון" },
+      "problem": "לו עלול להתפרש כמתייחס לשחקן, שמוזכר אחרון.",
+      "proposal": { "old": "יישארו לו ארבעה וחצי מיליון", "new": "יישארו לקזינו ארבעה וחצי מיליון" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "הצביעה לדעתו על מאה וחמישים עד מאתיים" },
+      "problem": "חסרה המילה אחוז, ומאה וחמישים נשמע כסכום.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 3019: an annual return of 150 to 200 percent" },
+      "proposal": { "old": "מאה וחמישים עד מאתיים.", "new": "מאה וחמישים עד מאתיים אחוז." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 32, "quote": "מי שצופה בשוק שאינו סוחר בו" },
+      "problem": "בקריאה ראשונה אפשר להבין 'שוק שאינו סוחר'.",
+      "proposal": { "old": "מי שצופה בשוק שאינו סוחר בו", "new": "מי שצופה בשוק בלי לסחור בו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "למשל למשפט החיים נפלאים או למשפט החיים אינם הוגנים" },
+      "problem": "בלי פיסוק קשה להבחין היכן מתחיל המשפט המצוטט.",
+      "proposal": { "old": "למשל למשפט החיים נפלאים או למשפט החיים אינם הוגנים", "new": "למשל למשפט: החיים נפלאים, או למשפט: החיים אינם הוגנים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "ולרוב האמונות שמקשות עלינו יותר מכול נרכשו כך" },
+      "problem": "ולרוב האמונות נקרא תחילה כ'ולמרבית האמונות'.",
+      "proposal": { "old": "ולרוב האמונות שמקשות עלינו יותר מכול נרכשו כך", "new": "ובדרך כלל האמונות שמקשות עלינו יותר מכול נרכשו כך" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "את ארבע הדרכים הוא מדגים בתוכנית טלוויזיה מקומית" },
+      "problem": "נשמע כאילו דאגלס הדגים זאת בעצמו בשידור. הכוונה לדוגמה שלקוחה מתוכנית.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3831-3832: I was watching a locally produced television program" },
+      "proposal": { "old": "את ארבע הדרכים הוא מדגים בתוכנית טלוויזיה מקומית", "new": "את ארבע הדרכים הוא מדגים בעזרת תוכנית טלוויזיה מקומית" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "כשקבע יעד: חמישה מייל עד סוף הקיץ" },
+      "problem": "אחרי מספר משתי יחידות עד עשר בא שם ברבים: חמישה מיילים.",
+      "proposal": { "old": "כשקבע יעד: חמישה מייל עד סוף הקיץ", "new": "כשקבע יעד: חמישה מיילים עד סוף הקיץ" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "עד סוף הקיץ הגיע לחמישה מייל" },
+      "problem": "אותה שגיאה: חמישה מיילים.",
+      "proposal": { "old": "הגיע לחמישה מייל,", "new": "הגיע לחמישה מיילים," },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "את האמונה אני מנצח עקבי" },
+      "problem": "בלי נקודתיים נשמע כ'את האמונה אני מנצח'.",
+      "proposal": { "old": "את האמונה אני מנצח עקבי,", "new": "את האמונה: אני מנצח עקבי," },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "או כדי לצדוק ימצא" },
+      "problem": "חסר פסיק בסוף פסוקית הנושא.",
+      "proposal": { "old": "או כדי לצדוק ימצא", "new": "או כדי לצדוק, ימצא" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "סדרה של עשרים עסקאות לפחות גדולה לדעתו מספיק" },
+      "problem": "לפחות גדולה נקרא כצירוף אחד.",
+      "proposal": { "old": "סדרה של עשרים עסקאות לפחות גדולה לדעתו מספיק", "new": "סדרה של לפחות עשרים עסקאות גדולה לדעתו מספיק" },
+      "confidence": 0.9
+    }
+  ]
+}

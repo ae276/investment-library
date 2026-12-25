@@ -1,0 +1,185 @@
+{
+  "book": "building-reliable-trading-systems",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: מערכות מסחר נכשלות במסחר אמיתי בעיקר כי הותאמו יתר על המידה למעט מדי עסקאות, ולכן יש לפתח אותן על אלפי עסקאות ולשפוט כל כלל לפי הרווח ביחס לירידה מהשיא. הסיכום מציג אותה נכון, והתוצאות מוצגות כבדיקות לאחור של המחבר עם התקופה. כל 58 הפסקאות נבדקו מול העותק. שני סייגים מהותיים הושמטו (הסכנה בהוספה לעסקה מפסידה, והמינוף שמאחורי תוצאות חשבון המניות הקטן), ויש כמה דירוגים והסברים שהמחבר לא כתב. אין ממצאי סיכון: אין המלצה למאזין, שישה ציטוטים קצרים, וההאשמה כלפי חברות התוכנה מסומנת ככללית ובלי שמות.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 42, "quote": "אסור להוסיף לעסקה מפסידה? לא תמיד. אם ההוספה היא הזדמנות טובה בזכות עצמה" },
+      "problem": "הסייג המרכזי של המחבר הושמט. לפני הדוגמה הוא מזהיר שמי שממשיך להוסיף לעסקה מפסידה מסתכן במחיקה ובדרישה להגדלת ביטחונות. בלי האזהרה, הפסקה נשמעת כהיתר להגדיל הפסד.",
+      "evidence": { "url": "book-copy", "line": "7700-7702", "excerpt": "Clearly the danger is risk of ruin if you continue to add to the loser." },
+      "proposal": {
+        "old": "לא תמיד. אם ההוספה היא",
+        "new": "לא תמיד, אבל פיטשן פותח באזהרה: מי שממשיך להוסיף לעסקה שנעה נגדו מסתכן במחיקת החשבון ובדרישה להגדלת ביטחונות. ובכל זאת, אם ההוספה היא"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 50, "quote": "עם ירידה מרבית של שלושים אחוז" },
+      "problem": "התוצאה של כשלושים וארבעה אחוזים בשנה מוצגת בלי התנאי שהיא נשענת עליו, מינוף. חמש קניות ושתי עסקאות גידור של 5,000 דולר הן 35,000 דולר, בחשבון של 20,000. המחבר כותב שהחשבון נסחר במינוף של הברוקר, והטבלה דורשת לפחות 17,500 דולר לכיסוי הביטחונות.",
+      "evidence": { "url": "book-copy", "line": "9973-9978, 10147-10151", "excerpt": "with a $20,000 account, a client could control up to $40,000 in stock" },
+      "proposal": {
+        "old": "עם ירידה מרבית של שלושים אחוז.",
+        "new": "עם ירידה מרבית של שלושים אחוז. החישוב כולל מינוף: שבע עסקאות של חמשת אלפים דולר גדולות יחד מההון שבחשבון, ואפשר להחזיק בהן רק בזכות האשראי של הברוקר."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "ככל שהתיקים גדלו, היחס השתפר" },
+      "problem": "חסר תנאי חשוב לתשואה הגבוהה בפסקה (יותר מתשעים אחוז). הסחורות לתיקים נבחרו לפי הרווח שלהן באותה בדיקה עצמה, כלומר בדיעבד. גם העסקאות הן אלה של פרק 6, בממוצע 387 דולר לעסקה, לפני עלויות. באותה דרך הוצאו מהחשבון הגדול שלוש הסחורות המפסידות.",
+      "evidence": { "url": "book-copy", "line": "9163-9164; גם 8973-8975, 8968, 3309-3310, 10298-10300", "excerpt": "The smallest portfolio was built by selecting the lowest-risk, best-performing commodities." },
+      "proposal": {
+        "old": "ככל שהתיקים גדלו, היחס השתפר",
+        "new": "חשוב לזכור שאת הסחורות לתיקים בחר פיטשן לפי התוצאות שלהן באותה בדיקה עצמה, ושהסכומים הם לפני עלויות מסחר. ככל שהתיקים גדלו, היחס השתפר"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "הכלי החזק ביותר לדעתו הוא פיזור" },
+      "problem": "דירוג שמיוחס למחבר ואינו בספר. הוא קורא לפיזור כלי חזק, ולא החזק ביותר.",
+      "evidence": { "url": "book-copy", "line": "8884-8885, 9028", "excerpt": "Diversification is a powerful money management technique for the small-account trader." },
+      "proposal": {
+        "old": "בחשבון קטן של סחורות הכלי החזק ביותר לדעתו הוא פיזור.",
+        "new": "בחשבון קטן של סחורות, פיזור הוא לדעתו כלי רב עוצמה."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "שתי המערכות פועלות בדרכים שונות, ולכן לא נפלו באותו זמן." },
+      "problem": "המחבר לא כתב שהמערכות לא נפלו באותו זמן. הוא כותב רק שהירידות קטנו מאוד, ושמערכות שכדאי לצרף צריכות להיות שונות זו מזו. הטבלאות שלו אף מראות ירידות גדולות בשתיהן באותה שנה, 2011: כ-16.4 אחוזים במניות (סיכון של 0.6 אחוז) ו-19.4 בסחורות (סיכון של אחוז אחד).",
+      "evidence": { "url": "book-copy", "line": "11069-11071, 11130-11135; טבלאות 10615, 10956", "excerpt": "That performance increase is due to a large reduction in average annual max draw-down and max draw-down." },
+      "proposal": {
+        "old": "שתי המערכות פועלות בדרכים שונות, ולכן לא נפלו באותו זמן.",
+        "new": "שתי המערכות פועלות בדרכים שונות, והשילוב ביניהן ריכך את הירידות."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "מכמה מאות ועד אלפים" },
+      "problem": "הסף רוכך. המחבר כותב על מאות רבות עד אלפים, ומראה שגם 300 עסקאות משאירות טעות גדולה. זו התזה המרכזית של הספר.",
+      "evidence": { "url": "book-copy", "line": "1017-1020; גם 877-881", "excerpt": "you need many hundreds to thousands of trades in your back-test" },
+      "proposal": { "old": "מכמה מאות ועד אלפים", "new": "ממאות רבות ועד אלפים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "הציון של היום הוא התשואה הממוצעת של ימים דומים בעבר." },
+      "problem": "המילה בעבר אינה מדויקת וסותרת את פסקה 34. בשיטה כפי שנבנתה, הציון מחושב מכל הנתונים, גם מימים שבאו אחרי היום הנמדד. זה בדיוק מקור התאמת היתר שהמחבר מודה בה.",
+      "evidence": { "url": "book-copy", "line": "6292-6297", "excerpt": "we used all the bars we hadn't seen yet in real trading to assign its score" },
+      "proposal": {
+        "old": "הציון של היום הוא התשואה הממוצעת של ימים דומים בעבר.",
+        "new": "הציון של כל יום הוא התשואה הממוצעת של הימים הדומים לו בכל הנתונים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "הוא מעולם לא השתמש בעצירת אסון." },
+      "problem": "החריג הושמט. המחבר מוסיף שאם אסטרטגיה מסכנת את כל ההון בכל עסקה, למשל בקרן סל אחת, כנראה יש מקום לעצירה כזאת.",
+      "evidence": { "url": "book-copy", "line": "3560-3563", "excerpt": "then some sort of catastrophic stop would probably be warranted" },
+      "proposal": {
+        "old": "הוא מעולם לא השתמש בעצירת אסון.",
+        "new": "הוא מעולם לא השתמש בעצירת אסון. אבל כשכל ההון נמצא בעסקה אחת, הוא מוסיף, כנראה יש בה צורך."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "הסל הוא מאה המניות שהרכיבו את מדד נאסדק מאה בסוף אלפיים ואחת עשרה" },
+      "problem": "הסל נבחר לפי הרכב המדד בסוף התקופה ונבדק משנת 2000, כך שהטיית ההישרדות שהוסברה בפסקה 16 נוגעת גם לתוצאות מערכת המניות. המחבר מזכיר את ההטיה בסל הרחב, ובפרק 5 אינו חוזר עליה. מומלץ להזכיר זאת בקול הסיכום ובסימון ברור.",
+      "evidence": { "url": "book-copy", "line": "3305-3307; גם 1563-1569", "excerpt": "we'll use the stocks that comprised the Nasdaq 100 at the end of 2011" },
+      "proposal": {
+        "old": "וכל עסקה היא בחמשת אלפים דולר.",
+        "new": "וכל עסקה היא בחמשת אלפים דולר. כאן ראוי להעיר, והערה זו היא של הסיכום, שגם הסל הזה נבחר לפי סוף התקופה, ולכן הטיית ההישרדות עלולה לייפות את התוצאות."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "עסקאות של אותו ענף נכשלות יחד באותו יום, כפי שקרה בסתיו אלפיים ושמונה" },
+      "problem": "שתי דוגמאות של המחבר מוזגו. בסחורות של אותו ענף הוא אומר שעסקאות מצליחות או נכשלות יחד. הדוגמה של ספטמבר עד דצמבר 2008 היא על מערכת המניות, ולא על ענף.",
+      "evidence": { "url": "book-copy", "line": "7532-7542", "excerpt": "When the market was crumbling in September through December 2008, the vast majority of the enter on weakness trades" },
+      "proposal": {
+        "old": "עסקאות של אותו ענף נכשלות יחד באותו יום, כפי שקרה בסתיו אלפיים ושמונה, וההגרלה",
+        "new": "עסקאות דומות מצליחות או נכשלות יחד, כמו קניות המניות במפולת של סתיו אלפיים ושמונה, וההגרלה"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "התוצאות היו דומות." },
+      "problem": "הניסוח גורף מדי. בטבלה, נסיגה של 5 אחוזים נתנה בחמישה ימים 0.39 אחוז לעסקה, לעומת 0.65 בנסיגה של 23.6. רק נסיגה של 20 אחוזים הייתה קרובה מאוד (0.63). המחבר טוען שהשיא נמצא בין 20 ל-25, ולא שכל השיעורים דומים.",
+      "evidence": { "url": "book-copy", "line": "6931, 6982-6983, 6993-7012", "excerpt": "the best retracement level probably lies between 20 and 25 percent in all cases" },
+      "proposal": {
+        "old": "התוצאות היו דומות.",
+        "new": "גם הן הרוויחו, והטובות ביותר היו בין עשרים לעשרים וחמישה אחוזים."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "המטרה של הפרק, הוא מזכיר, אינה לאמץ את הרעיונות האלה, אלא ללמד איך בודקים." },
+      "problem": "המחבר כותב שהמטרה אינה לתמוך בטענות או להכפיש אותן. הוא אינו אומר שלא לאמץ אותן, ובאותו פרק הוא אף מציין שחלקן עשויות להתאים למערכת.",
+      "evidence": { "url": "book-copy", "line": "7206-7209", "excerpt": "The point really wasn't to support or defame the claims." },
+      "proposal": {
+        "old": "אינה לאמץ את הרעיונות האלה, אלא ללמד איך בודקים.",
+        "new": "אינה לתמוך בטענות האלה או לפסול אותן, אלא ללמד איך בודקים."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "המלכודת המפתה ביותר היא הפקודה המוגבלת" },
+      "problem": "דירוג בקול הסיכום שאינו בספר. המחבר מתאר את הפיתוי, אבל אינו מדרג אותו מול מלכודות אחרות.",
+      "evidence": { "url": "book-copy", "line": "1370-1373", "excerpt": "nearly every trader sees a potential golden goose in limit orders" },
+      "proposal": { "old": "המלכודת המפתה ביותר היא", "new": "מלכודת מפתה אחרת היא" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 53, "quote": "בחירה נכונה אחת אין, הוא כותב. כל אחד צריך לבחור מה מתאים לו." },
+      "problem": "שני המשפטים צמודים למשפט אחד של המחבר בלי סימון ציטוט, והשני נשמע כהנחיה למאזין בקול הסיכום.",
+      "evidence": { "url": "book-copy", "line": "10882-10883", "excerpt": "There is no right choice, only what's right for you." },
+      "proposal": {
+        "old": "בחירה נכונה אחת אין, הוא כותב. כל אחד צריך לבחור מה מתאים לו.",
+        "new": "את ההכרעה בין השיעורים פיטשן משאיר לסוחר, לפי מידת הסיכון שהוא מוכן לשאת."
+      },
+      "confidence": 0.7
+    }
+  ]
+}

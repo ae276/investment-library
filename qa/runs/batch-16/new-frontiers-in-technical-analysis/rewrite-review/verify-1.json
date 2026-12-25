@@ -1,0 +1,9 @@
+{
+  "book": "new-frontiers-in-technical-analysis",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 5, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "החלה מחדש של ההכרעות על before.md משחזרת בדיוק את הקובץ הנוכחי: כל שינוי מתועד, כל הכרעה הוחלה, וה-front matter זהה. השינויים העובדתיים אומתו בעותק: 1,315 דולר כתמיכה בתחתית הטווח (שורות 10075-10130), סכום שבע העסקאות 107.58 (חושב מחדש, טבלה 3.6), 1987-2003 (שורות 2900-2901), עסקת גוגל 1-2 במרץ 2011 (שורות 8019-8039), היעדר תקופה ליד 75 מול 48 אחוזים (שורות 7214-7294) ו-long squeeze (שורות 5499-5525). הייחוס בכל שינוי הוא לכותב הפרק הנכון, ו-lint נקי. מורידים ציון: שדות author ו-note (q1, q2, fidelity), blurb חסר (q3, coverage), והגיית השמות (q4, language ו-audio)."
+}

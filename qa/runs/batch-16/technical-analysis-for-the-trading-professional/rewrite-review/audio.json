@@ -1,0 +1,81 @@
+{
+  "book": "technical-analysis-for-the-trading-professional",
+  "reviewer": "qa-audio",
+  "scores": {
+    "audio": 4
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "ממצאי lint: 0. נוספו 4, כולם minor: שני שמות לועזיים ושתי מילים שאפשר לקרוא בשתי דרכים.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "reviewer": "qa-audio",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "quote": "סמואל בנר",
+        "paragraph": 10
+      },
+      "problem": "Benner בלי ניקוד עלול להיקרא \"בַּנֵּר\".",
+      "proposal": {
+        "old": "סמואל בנר",
+        "new": "סמואל בֶּנֶר"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "audio-02",
+      "reviewer": "qa-audio",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "quote": "ג'רלד אפל",
+        "paragraph": 13
+      },
+      "problem": "Appel בלי ניקוד עלול להיקרא \"אָפֵל\" או \"אֵפֶל\".",
+      "proposal": {
+        "old": "ג'רלד אפל",
+        "new": "ג'רלד אַפֶּל"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "audio-03",
+      "reviewer": "qa-audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "quote": "לכן העריכה אז",
+        "paragraph": 31
+      },
+      "problem": "\"העריכה\" עלולה להיקרא כשם עצם (הָעֲרִיכָה) לפני שמגיעים להמשך.",
+      "proposal": {
+        "old": "לכן העריכה אז",
+        "new": "לכן היא העריכה אז"
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "audio-04",
+      "reviewer": "qa-audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "quote": "ושבלי המרות מתאימות",
+        "paragraph": 35
+      },
+      "problem": "\"ושבלי המרות\" עלול להיקרא \"שִׁבֳּלֵי\" או \"הַמָּרוֹת\".",
+      "proposal": {
+        "old": "ושבלי המרות מתאימות הוא לא יתאים לכל סוג של מחיר.",
+        "new": "ושאם לא ממירים את המספרים כראוי, הוא לא יתאים לכל סוג של מחיר."
+      },
+      "confidence": 0.65
+    }
+  ]
+}

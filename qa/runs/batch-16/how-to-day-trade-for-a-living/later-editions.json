@@ -1,0 +1,57 @@
+{
+  "slug": "how-to-day-trade-for-a-living",
+  "copy_edition": "ספר אלקטרוני בהוצאה עצמית, בלי שנה ובלי מספר מהדורה. הדוגמאות המאוחרות בו ממרץ 2017, ולכן הוא מ-2017 לכל המוקדם",
+  "later_editions": [
+    {
+      "edition": "גרסה מעודכנת (\"2020 Updated Version\")",
+      "year": 2020,
+      "publisher": "Independently Published",
+      "isbn": "9798552930944",
+      "source_url": "https://blackwells.co.uk/bookshop/product/How-to-Day-Trade-for-a-Living-Tools-Tactics-Money-Management-Discipline-and-Trading-Psychology-by-Aziz-Andrew/9798552930944"
+    },
+    {
+      "edition": "ספר שמע בהקלטה חדשה (הדף אינו מציין מהדורה)",
+      "year": 2021,
+      "publisher": "AMS Publishing",
+      "isbn": "",
+      "source_url": "https://www.audible.com/pd/B08X13Q37F"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "יש גרסה מאוחרת יותר, שמסומנת אצל מוכר הספרים כגרסה מעודכנת משנת 2020, עם 384 עמודים.",
+      "source_url": "https://blackwells.co.uk/bookshop/product/How-to-Day-Trade-for-a-Living-Tools-Tactics-Money-Management-Discipline-and-Trading-Psychology-by-Aziz-Andrew/9798552930944",
+      "evidence": "\"2020 Updated Version\", ISBN 9798552930944. תאריך הפרסום בדף, יולי 2016, אינו מתיישב עם הסימון."
+    },
+    {
+      "fact_he": "קובץ התרשימים הנלווה, באתר של המחבר, כולל דוגמאות עד יוני 2020 והשוואה בין השוק העולה של 2019 לשוק היורד של 2020. מספור התרשימים מגיע לפרק עשירי; בעותק יש תשעה פרקים.",
+      "source_url": "https://bearbulltraders.com/docs/AndrewAziz-How_to_Day_Trade_for_a_Living_AUDIOBOOK-FIGS.pdf",
+      "evidence": "תרשימים 1.1 ו-1.2 (הקורונה), 4.2 (1.6.2020), 7.4 (15.6.2020), 10.1 (DKS, שבעותק הוא 9.1)."
+    },
+    {
+      "fact_he": "בטבלת הברוקרים של אותו קובץ SureTrader, שהעותק ממליץ עליו, כבר אינו מופיע.",
+      "source_url": "https://bearbulltraders.com/docs/AndrewAziz-How_to_Day_Trade_for_a_Living_AUDIOBOOK-FIGS.pdf",
+      "evidence": "הטבלה: Interactive Brokers, Lightspeed, TD Ameritrade, Alliance Trader, CMEG."
+    },
+    {
+      "fact_he": "הכלל האמריקאי שחייב סוחר יומי להחזיק 25,000 דולר הוחלף ב-4.6.2026 בדרישת ביטחונות תוך-יומית. לברוקרים יש תקופת מעבר עד 20.10.2027.",
+      "source_url": "https://www.finra.org/investors/insights/intraday-margin-requirements",
+      "evidence": "\"no $25,000 minimum equity requirement for day trading\"; בדף גם שני התאריכים."
+    },
+    {
+      "fact_he": "ב-2024 קבע חבר מושבעים ש-SureTrader, ברוקר מאיי בהאמה, פעל בארצות הברית בלי רישום כנדרש.",
+      "source_url": "https://sec.gov/newsroom/speeches-statements/sanjay-wadhwa-guy-gentile-verdict-07022024",
+      "evidence": "הודעת ה-SEC מ-2.7.2024: SureTrader פעל כ-unregistered broker-dealer; האחריות הוטלה על בעל השליטה."
+    },
+    {
+      "fact_he": "באוקטובר 2025 חייב בית המשפט את SureTrader ואת בעליו, ביחד ולחוד, להחזיר כ-13.1 מיליון דולר ועוד כ-3.4 מיליון ריבית.",
+      "source_url": "https://www.sec.gov/files/judg21-cv-21079gentile.pdf",
+      "evidence": "פסק דין מ-17.10.2025, המחוז הדרומי של פלורידה, תיק 21-cv-21079."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "מאז שנכתב העותק הזה השתנה הכלל האמריקאי. לפי הרשות האמריקאית לפיקוח על ברוקרים, FINRA, מיוני אלפיים עשרים ושש אין עוד דרישה כללית להחזיק עשרים וחמישה אלף דולר כדי לסחור מסחר יומי. במקומה באה דרישת ביטחונות שנבדקת במהלך היום. ברוקרים שזקוקים לזמן יכולים להשלים את המעבר עד אוקטובר אלפיים עשרים ושבע. גם הדרך העוקפת התבררה כמסוכנת. ברוקר זר שעזיז המליץ עליו בספר, מאיי בהאמה, פעל בארצות הברית בלי רישום כנדרש. כך קבע חבר מושבעים באלפיים עשרים וארבע, לפי רשות ניירות הערך האמריקאית.\n\nלספר יצאה גם גרסה מאוחרת יותר. לפי קובץ התרשימים שבאתר של עזיז, נוספו בה דוגמאות מתחילת מגפת הקורונה ועד יוני אלפיים ועשרים, והברוקר ההוא כבר אינו ברשימת הברוקרים.",
+  "placement": "הפסקה הראשונה: מיד אחרי הפסקה שפותחת ב\"הפרק החמישי עובר על הכלים\", שמזכירה את 25,000 הדולר ואת הברוקרים מחוץ לארצות הברית. הפסקה השנייה: לפני סעיף המקורות. אם מעדיפים מקום אחד, שתיהן יחד לפני סעיף המקורות.",
+  "sources_md": "- [How to Day Trade for a Living, קובץ התרשימים של הגרסה המאוחרת, מאתר המחבר](https://bearbulltraders.com/docs/AndrewAziz-How_to_Day_Trade_for_a_Living_AUDIOBOOK-FIGS.pdf)\n- [רשומת הספר ב-Open Library](https://openlibrary.org/books/OL19730523W)\n- [FINRA: Understanding the New Intraday Margin Requirements](https://www.finra.org/investors/insights/intraday-margin-requirements)\n- [SEC: הודעה על פסיקת המושבעים בעניין SureTrader, יולי 2024](https://sec.gov/newsroom/speeches-statements/sanjay-wadhwa-guy-gentile-verdict-07022024)\n- [פסק הדין בעניין SureTrader, אוקטובר 2025](https://www.sec.gov/files/judg21-cv-21079gentile.pdf)",
+  "notes": "זיהוי העותק: ב-qa/copies.json כתוב \"מהדורה שלישית\", וזה כנראה לא נכון. לפי Open Library (https://openlibrary.org/books/OL19730523W) המהדורה השלישית היא מ-2016, 136 עמודים, ובתוכן העניינים שלה אין Red-to-Green ואין Opening Range Breakout. בעותק יש את שתי האסטרטגיות ודוגמאות ממרץ 2017, כלומר הוא מאוחר ממנה. לא נמצאה רשומת קטלוג לעותק עצמו; הרשומה שבמקורות היא של הספר בכלל. לשאלה q2: דף ספר השמע הראשון (https://audible.com/pd/How-to-Day-Trade-for-a-Living-Audiobook/B074TRRNFQ) נושא זכויות יוצרים משנת 2015 (ההקלטה מ-2017), וזה תומך ב-2015 כשנת הספר הראשונה.\n\nמגבלות: אין דף הוצאה, כי הספר בהוצאה עצמית, ולא נמצאה רשימה רשמית של השינויים. מה שידוע על הגרסה המאוחרת נלמד מקובץ התרשימים, שאינו נושא שנה או מספר מהדורה. הקישור בינו לבין גרסת 2020 הוא הסקה מתאריכי הדוגמאות. הקובץ נקרא דרך WebFetch בלבד. Blackwell's הוא מוכר ספרים ולא מקור מהרשימה המותרת, ולכן שימש רק לזיהוי ואינו ב-sources_md. אתר מידע אחד מזכיר גם \"Revised 2022\", בלי פירוט; לא אומת.\n\nלעורך: אם מוסיפים את העדכון, יש לתקן את סעיף המקורות, שבו כתוב שהכלל על 25,000 דולר \"לא נבדק מול המצב היום\". שם הברוקר ושם בעליו הושמטו מהנוסח המוצע בכוונה. לא נבדק אם הוגש ערעור על פסק הדין. בקובץ התרשימים יש גם נתוני תשואה של סוחר מהקהילה; אלה נתוני המחבר שלא אומתו, ולא נכללו."
+}

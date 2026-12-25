@@ -1,0 +1,96 @@
+{
+  "book": "option-volatility-and-pricing",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כל 69 הפסקאות מול העותק, כ-230 טענות (הערכה, לא ספירה מכנית). כמעט כולן אומתו. 5 אי-דיוקים קטנים בגוף, בלי ממצא critical או major, ואין בגוף טענה שלא ניתנת לאימות. עוד 3 ממצאים קטנים נוגעים לפסקת המהדורה המאוחרת, שעדיין אינה בטקסט. כל הדוגמאות המספריות חושבו מחדש ויצאו נכונות: רולטה, חמישה מחירים, חלוקה בשש עשרה, גידור עם התאמות (62.81), הקזינו, פער זמן, סטרנגלים (42 מול 27), פערים אנכיים, המרה, ביטוח מטבע, איזון דולרי בין שווקים, 46 פחות 22, וקפיצת האוכף (7 אחוז ופי 5.95). ערכי מודל (0.96, 18.5 אחוז, 3.88, 14.6 אחוז, 2.55) הושוו לספר ולבדיקת הקוראים, ולא הורצו כאן במודל. נבדקו בתמונת העמוד: pdf 161, 382, 383, 461. אף אחת מטעויות הדפוס שברשימות הקוראים לא עברה לסיכום. שמונת הציטוטים תואמים לעותק. לשאלה q2: שנת המהדורה הראשונה, 1988, אומתה בקטלוג ספרייה (Probus, Chicago, 1988): https://folio.caval.edu.au/Record/c000404965.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "באותו מחיר מימוש ולאותו מועד, יקנה את הנכס במחיר הזה בכל מקרה" },
+      "problem": "חסר תנאי. הספר קובע את הזהות הזאת לאופציות אירופיות, בלי מימוש מוקדם. באופציה אמריקאית הצד השני יכול לממש לפני הפקיעה, ולכן 'בכל מקרה' רחב מדי. מימוש מוקדם נדון רק בפרק 12.",
+      "evidence": { "url": "book-copy", "location": "lines 10173-10174", "excerpt": "Suppose a trader has the following position where all options are European (no early exercise permitted)" },
+      "proposal": { "old": "באותו מחיר מימוש ולאותו מועד, יקנה את הנכס במחיר הזה בכל מקרה.", "new": "באותו מחיר מימוש ולאותו מועד, יקנה את הנכס במחיר הזה בכל מקרה, כל עוד לא ניתן לממש אותן לפני הפקיעה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "ובכל אחת מהן היא החטיאה בחלק מהתקופה, פעם כמעט בארבע נקודות אחוז" },
+      "problem": "ניסוח ממעיט. באחת משלוש הסדרות, מרס 1993, הגלומה הייתה גבוהה מדי כמעט לכל אורך חיי האופציה, ולא רק בחלק מהתקופה. הפער של כמעט ארבע נקודות הוא מאותה סדרה.",
+      "evidence": { "url": "book-copy", "location": "lines 14554-14558", "excerpt": "In Figure 14-9B the implied volatility turned out to be much too high over almost all of the option’s life." },
+      "proposal": { "old": "ובכל אחת מהן היא החטיאה בחלק מהתקופה, פעם כמעט בארבע נקודות אחוז.", "new": "ובכל אחת מהן היא החטיאה לפחות בחלק מהתקופה. באחת מהן היא הייתה גבוהה מדי כמעט לכל אורך הדרך, ובשיא הפער בכמעט ארבע נקודות אחוז." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "אלא כדי להחזיק מעמד" },
+      "problem": "הנימוק בספר אחר. לפי נטנברג קונים ביטוח בשביל השקט הנפשי. הישרדות עסקית מופיעה שם רק במקרה שהמגן ייאלץ לצאת מהעסקים, והסיכום כבר הביא את המקרה הזה קודם בפסקה.",
+      "evidence": { "url": "book-copy", "location": "lines 12568-12570", "excerpt": "He is purchasing it for the peace of mind which it affords. The same philosophy should apply to the purchase of options." },
+      "proposal": { "old": "אלא כדי להחזיק מעמד.", "new": "אלא בשביל השקט הנפשי." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "למי שמשלם עמלות גבוהות כדאי להתאים פחות" },
+      "problem": "הספר מתאר מה לקוח פרטי יעשה כנראה, ואינו ממליץ. הניסוח 'כדאי' הופך תיאור לעצה, בלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "lines 4293-4295", "excerpt": "a retail customer who establishes the same hedge will probably not adjust, or will adjust less frequently" },
+      "proposal": { "old": "למי שמשלם עמלות גבוהות כדאי להתאים פחות.", "new": "מי שמשלם עמלות גבוהות יתאים כנראה פחות, או לא יתאים כלל." },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "כעוד דרך לסחור במניות" },
+      "problem": "הספר אומר מניות או סחורות. ההשמטה מצמצמת את הביקורת שלו על הספרות.",
+      "evidence": { "url": "book-copy", "location": "lines 274-275", "excerpt": "a simplistic approach presenting options as just another way of trading stocks or commodities" },
+      "proposal": { "old": "כעוד דרך לסחור במניות.", "new": "כעוד דרך לסחור במניות או בסחורות." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "file": "qa/runs/batch-16/option-volatility-and-pricing/later-editions.json", "field": "proposed_he", "quote": "ולכן אנחנו מוסרים רק מה נוסף בה, ולא מה נטנברג אומר שם" },
+      "problem": "הטקסט מציג מסקנה כעובדה. ההוצאה אומרת רק שהמהדורה תוקנה, עודכנה והורחבה, ואינה מפרטת תוספות. תוכן העניינים מראה שמות של פרקים וסעיפים, ולא איזה חומר חדש. גם המילים 'אפשר ללמוד על כך' ו'התוספת הבולטת' הן מסקנה מהשוואת תוכני העניינים. שאר הפרטים אומתו בתוכן העניינים: 25 פרקים, פרק 18 בלאק-שולס, פרק 19 המודל הבינומי, פרק 24 הטיית התנודתיות, פרק 25 חוזי תנודתיות עם סעיף על הוויקס. 18 הפרקים של 1994 אומתו בעותק.",
+      "evidence": { "url": "https://www.mheducation.com/highered/mhp/product/option-volatility-pricing-advanced-trading-strategies-techniques-2nd-edition.html", "excerpt": "revised, updated, and expanded second edition" },
+      "proposal": {
+        "target": "later-editions.json, השדה proposed_he, ולא קובץ הסיכום. שלוש החלפות.",
+        "replacements": [
+          { "old": "ההוצאה אינה מפרטת מה נוסף, אבל אפשר ללמוד על כך מתוכן העניינים: עשרים וחמישה פרקים, לעומת שמונה עשר במהדורה שלפנינו.", "new": "דף ההוצאה אינו מפרט מה נוסף. מהשוואה שלנו בין תוכני העניינים עולה שיש בה עשרים וחמישה פרקים, לעומת שמונה עשר במהדורה שלפנינו." },
+          { "old": "התוספת הבולטת היא פרק על חוזי תנודתיות", "new": "ההבדל הבולט בין תוכני העניינים הוא פרק על חוזי תנודתיות" },
+          { "old": "ולכן אנחנו מוסרים רק מה נוסף בה, ולא מה נטנברג אומר שם.", "new": "ולכן אנחנו מתארים רק את ההבדלים בין תוכני העניינים. שם של פרק אינו מוכיח שכל תוכנו חדש." }
+        ]
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "file": "qa/runs/batch-16/option-volatility-and-pricing/later-editions.json", "field": "proposed_he", "quote": "היא סעיף בסוף הפרק האחרון" },
+      "problem": "אי-דיוק קטן. אחרי הסעיף על הטיית התנודתיות, שמתחיל בעמוד 405, בא עוד סעיף שסוגר את הפרק, A Final Thought, בעמוד 416.",
+      "evidence": { "url": "book-copy", "location": "lines 220-221", "excerpt": "Volatility Skews 405 A Final Thought 416" },
+      "proposal": { "target": "later-editions.json, השדה proposed_he, ולא קובץ הסיכום.", "old": "היא סעיף בסוף הפרק האחרון", "new": "היא סעיף לקראת סוף הפרק האחרון" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "section": "מקורות והיקף הסקירה", "quote": "אין בסיכום מידע מחוץ לספר" },
+      "problem": "המשפט נכון היום. הוא יהיה שגוי ברגע שתיכנס לגוף הפסקה על המהדורה של 2015, שנשענת על דף ההוצאה ועל תוכן עניינים מקוון. יש לשנות אותו רק יחד עם הוספת הפסקה, ולהוסיף אז את המקורות שלה.",
+      "evidence": { "url": "https://toc.uni.li/FLMF058876.pdf", "excerpt": "Trading the VIX" },
+      "proposal": { "condition": "רק אם הפסקה על המהדורה של 2015 נוספת לגוף", "old": "אין בסיכום מידע מחוץ לספר.", "new": "המידע היחיד מחוץ לעותק הוא הפסקה על המהדורה של 2015, שנשענת על דף ההוצאה ועל תוכן העניינים שלה. המהדורה עצמה לא נקראה." },
+      "confidence": 0.95
+    }
+  ]
+}

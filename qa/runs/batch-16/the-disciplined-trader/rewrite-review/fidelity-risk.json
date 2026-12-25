@@ -1,0 +1,139 @@
+{
+  "book": "the-disciplined-trader",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: השוק הוא סביבה כמעט בלי מבנה שאי אפשר לשלוט בה, ולכן הסוחר צריך לשנות את האמונות והפחדים שלו ולבנות משמעת ואמון עצמי. הסיכום מציג אותה נכון. כל 58 הפסקאות נבדקו מול העותק המלא. לא נמצאו עמדה הפוכה, דוגמה מומצאת, ייעוץ השקעות או ציטוט ארוך. ששת הציטוטים המסומנים תואמים למקור. הממצאים הם תיקונים קטנים: תאריך אחד בהקדמה, סייגים של המחבר שנשמטו וכמה משפטים בלי ייחוס.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "ומאז דיבר עם אלפי סוחרים וברוקרים" },
+      "problem": "סלייטר כותב שהוא משוחח עם אלפי סוחרים מאז 1979, ולא מאז 1960. ב-1960 התחיל רק לסחור לחשבונו. הניסוח מוסיף כ-19 שנה לניסיון שעליו נשענת ההערכה של שמונים ועשרים אחוז.",
+      "evidence": { "url": "book-copy", "line": "115-120", "excerpt": "question thousands of traders, brokers, and trading advisors since 1979" },
+      "proposal": { "old": "ומאז דיבר עם אלפי סוחרים וברוקרים", "new": "ושמשנת אלף תשע מאות שבעים ותשע שוחח עם אלפי סוחרים וברוקרים" },
+      "confidence": 0.98
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "ביוני של אותה שנה כבר התחיל להרוויח ללקוחות" },
+      "problem": "תוצאות מסחר שרק המחבר מדווח עליהן מובאות כעובדה. צריך ייחוס.",
+      "evidence": { "url": "book-copy", "line": "772-775", "excerpt": "By June 1982 I was starting to make consistent money for my customers" },
+      "proposal": { "old": "ביוני של אותה שנה כבר התחיל", "new": "לדבריו, ביוני של אותה שנה כבר התחיל" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 7, "quote": "המשיך לסחור בכסף של לקוחות" },
+      "problem": "דאגלס מציין שלא סיפר ללקוחות ולמשרד שהגיש בקשה לפשיטת רגל. ההשמטה מציגה את ההמשך כמובן מאליו. זו הודאה של המחבר עצמו, ולכן אין בה סיכון. לשיקול העורך, כי הפרק האישי אמור להישאר קצר.",
+      "evidence": { "url": "book-copy", "line": "696-700", "excerpt": "I certainly wasn't about to announce to my customers or anyone in the office that I had just filed for bankruptcy" },
+      "proposal": { "old": "המשיך לסחור בכסף של לקוחות", "new": "המשיך לסחור בכסף של לקוחות, בלי לספר להם על פשיטת הרגל" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "דאגלס אמר לו שזה לא נבון." },
+      "problem": "חסר פרט שמשנה את התמונה. דאגלס ציפה ליום של הפסד גדול ולא אמר זאת לסוחר, אלא הסתפק בהערה כללית. בנוסח הנוכחי נראה שהזהיר אותו במלואו.",
+      "evidence": { "url": "book-copy", "line": "2609-2617", "excerpt": "I knew he was setting himself up for a big losing day, although I didn't indicate this to him" },
+      "proposal": { "old": "דאגלס אמר לו שזה לא נבון.", "new": "דאגלס אמר לו שזה לא נבון, אבל לא סיפר לו שהוא צופה יום של הפסד גדול." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "הוא לא ייסר את עצמו על החמצה. הוא הסיק שעדיין אינו משוחרר מדעות של אחרים, ושזה הדבר הבא שעליו לעבוד עליו." },
+      "problem": "הסיכום מייחס לסוחר מסקנה שאינה בסיפור, שזה הדבר הבא שעליו לעבוד עליו. בספר הוא רק ראה באירוע דוגמה לכך שעוד לא השתחרר לגמרי מדעות של אחרים. הרעיון שהתוצאה מראה על מה לעבוד הוא הכללה של דאגלס אחרי הסיפור.",
+      "evidence": { "url": "book-copy", "line": "2649-2651, 2661-2664", "excerpt": "He viewed it as an example of how he hadn't, as of yet, completely released himself from other people's opinions" },
+      "proposal": { "old": "הוא לא ייסר את עצמו על החמצה. הוא הסיק שעדיין אינו משוחרר מדעות של אחרים, ושזה הדבר הבא שעליו לעבוד עליו.", "new": "הוא לא ראה בזה הזדמנות שהוחמצה, אלא סימן לכך שעדיין אינו משוחרר לגמרי מדעות של אחרים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "גם ידע טוב מתיישן. הסביבה משתנה כל הזמן" },
+      "problem": "טענה פסיכולוגית, שאמונות נשארות בלי שינוי לכל החיים ומנהלות את ההתנהגות, מובאת בקול הסיכום. הייחוס לדאגלס מגיע רק בהמשך הפסקה.",
+      "evidence": { "url": "book-copy", "line": "4647-4654", "excerpt": "can remain unchanged for years or a lifetime" },
+      "proposal": { "old": "גם ידע טוב מתיישן. הסביבה", "new": "גם ידע טוב מתיישן, לפי דאגלס. הסביבה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "כל ההחלטות היו של הסוחר, ולכן" },
+      "problem": "נשמט החריג של דאגלס: פוזיציה שחברת הברוקרים סוגרת בגלל מחסור בביטחונות. בלי החריג המילה כל גורפת יותר מהספר.",
+      "evidence": { "url": "book-copy", "line": "5182-5184", "excerpt": "unless a position is liquidated by a brokerage firm for lack of margin" },
+      "proposal": { "old": "כל ההחלטות היו של הסוחר, ולכן", "new": "כל ההחלטות היו של הסוחר, חוץ ממקרה שבו חברת הברוקרים סוגרת עסקה מפני שאין בחשבון מספיק ביטחונות. לכן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "דאגלס מראה שכולם כבר עושים זאת." },
+      "problem": "הפועל מראה מציג את התאוריה של ניהול אנרגיה נפשית כדבר שהוכח. בספר זו טענה עם דוגמאות.",
+      "evidence": { "url": "book-copy", "line": "5238-5240", "excerpt": "There are many ways that we already manage mental energy" },
+      "proposal": { "old": "דאגלס מראה שכולם כבר עושים זאת.", "new": "דאגלס טוען שכולם כבר עושים זאת." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "וגם המרחק שבחר בדוגמה עשוי לא להספיק." },
+      "problem": "הסיכום מתאר הוראה שסוגרת עסקה מפסידה, ובהמשך כללים להגדרת הפסד מראש, אבל משמיט בכל הטקסט אזהרה של דאגלס: המחיר יכול לדלג מעבר להוראת העצירה, ולכן הסיכון אינו ידוע גם למי שמשתמש בה. בלי הסייג נוצר רושם שהפסד שהוגדר מראש הוא גם מוגבל.",
+      "evidence": { "url": "book-copy", "line": "2258-2260", "excerpt": "even if you are disciplined enough to use stops, because the market could gap through your stops" },
+      "proposal": { "old": "וגם המרחק שבחר בדוגמה עשוי לא להספיק.", "new": "וגם המרחק שבחר בדוגמה עשוי לא להספיק. בפרק השמיני הוא מזהיר שהמחיר יכול לדלג מעבר להוראת עצירה, ולכן גם מי שמשתמש בה אינו יודע בוודאות כמה יפסיד." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "אבל המחירים ימשיכו לזוז, ותבוא הזדמנות אחרת." },
+      "problem": "הבטחה כללית על הזדמנות נוספת בשוק נשמעת בקול הסיכום. זו טענה של דאגלס וצריך לייחס אותה.",
+      "evidence": { "url": "book-copy", "line": "6811-6814", "excerpt": "As long as the price keeps changing, there will always be another opportunity" },
+      "proposal": { "old": "אבל המחירים ימשיכו לזוז, ותבוא הזדמנות אחרת.", "new": "אבל כל עוד המחירים זזים, טוען דאגלס, תבוא הזדמנות אחרת." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "כשהכול נקבע מראש אין על מה להתלבט, ואין פיתוי." },
+      "problem": "המשפט צמוד למשפט בספר, בלי סימון ציטוט ובלי ייחוס, ונשמע ככלל מסחר בקול הסיכום.",
+      "evidence": { "url": "book-copy", "line": "6883-6885", "excerpt": "there is nothing to consider, weigh, or judge and consequently nothing to tempt yourself with" },
+      "proposal": { "old": "כשהכול נקבע מראש אין על מה להתלבט, ואין פיתוי.", "new": "לפי דאגלס, החלטה שהתקבלה עוד לפני העסקה חוסכת התלבטות בזמן לחץ, ומגינה מפני הפיתוי לחכות." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "גם אם היא נראית מבטיחה מאוד." },
+      "problem": "נשמט החריג של דאגלס: אפשר לא לוותר על העסקה אם ניתן לשנות את התנאים שלה באופן מציאותי, כך שיתאימו להפסד שהסוחר מסוגל לשאת.",
+      "evidence": { "url": "book-copy", "line": "7226-7229", "excerpt": "unless you can realistically change the foregoing parameters to fit your capacity for a potential loss" },
+      "proposal": { "old": "גם אם היא נראית מבטיחה מאוד.", "new": "גם אם היא נראית מבטיחה מאוד, אלא אם אפשר לשנות את תנאיה באופן מציאותי, כך שיתאימו ליכולת שלו." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 58, "quote": "האמונות והפחדים של הסוחר קובעים מה הוא יראה ומה יעשה." },
+      "problem": "הטענה הפסיכולוגית המרכזית של הספר מופיעה בסיכום הסופי כעובדה. הייחוס לדאגלס נמצא רק במשפט הקודם, על השוק.",
+      "evidence": { "url": "book-copy", "line": "2320-2322", "excerpt": "Your beliefs will interact with your perception of environmental information" },
+      "proposal": { "old": "האמונות והפחדים של הסוחר קובעים מה הוא יראה ומה יעשה.", "new": "האמונות והפחדים של הסוחר, לטענתו, קובעים מה הוא יראה ומה יעשה." },
+      "confidence": 0.8
+    }
+  ]
+}

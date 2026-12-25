@@ -1,0 +1,78 @@
+{
+  "book": "trading-in-the-zone-mark-douglas",
+  "reviewer": "coverage",
+  "scores": { "coverage": 5, "structure": 4 },
+  "summary": "מקור מבנה הספר: תוכן העניינים שבעותק (שורות 64-171): הקדמה, פתח דבר, סקר עמדות, 11 פרקים, תרגיל והערה מסכמת. הרעיונות המרכזיים וכולם מכוסים: (1) העקביות היא עניין של חשיבה ולא של ניתוח, פסקאות 1, 5-6, 8; (2) אחריות ושוק ניטרלי, 15-17; (3) קבלת הסיכון, 7, 18-19; (4) הזון, 13, 23, 35; (5) תפיסה, אסוציאציה ומנגנוני הימנעות מכאב, 16, 20-22; (6) חשיבה בהסתברויות והקזינו, 28-31; (7) חמש האמיתות, 33, 35; (8) טבען של אמונות, חבלה עצמית וביטול אמונה, 36-40; (9) שלושה שלבים, משמעת עצמית ושבעת העקרונות, 41-44; (10) תרגיל עשרים העסקאות ולקיחת רווחים, 45-48. לא נמצא רעיון מרכזי חסר, והפרופורציה תואמת את הספר. מבנה: הסיכום עוקב אחר סדר הפרקים, יש בו פתיחה וסיום. 4858 מילים ב-49 פסקאות (ספירה מכנית שנמסרה), בתוך הטווח. נמצאו תיקוני רצף ובהירות קטנים בלבד.",
+  "findings": [
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "למה דווקא סדרה, ולמה עשרים?" },
+      "problem": "פסקה 45 מסתיימת בהתחייבות לעשרים עסקאות, פסקה 46 עוברת ללקיחת רווחים, ופסקה 47 חוזרת לשאלה למה עשרים. למאזין זה קטוע. זה סדר הספר, אבל בטקסט המוקרא ההסבר צריך לבוא מיד אחרי ההתחייבות.",
+      "evidence": { "url": "book-copy", "excerpt": "Trading in Sample Sizes. The typical trader practically lives or dies (emotionally) on the results of the most recent trade.", "lines": "5075-5076" },
+      "proposal": "להחליף את המקומות של פסקאות 46 ו-47: אחרי פסקה 45 תבוא הפסקה שפותחת ב'למה דווקא סדרה', אחריה הפסקה על לקיחת רווחים, ואז פסקה 48. אין צורך לשנות ניסוח.",
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "אחרי החלק השני הוא מעביר את נקודת היציאה אל מחיר הכניסה." },
+      "problem": "המאזין שומע מתי ממומש החלק הראשון, אבל לא מתי ממומש השני. בספר החלק השני ממומש ביעד רווח שנקבע מראש.",
+      "evidence": { "url": "book-copy", "excerpt": "I take the next third of the position off at some predetermined profit objective.", "lines": "5039-5043" },
+      "proposal": { "old": "אחרי החלק השני הוא מעביר את נקודת היציאה אל מחיר הכניסה.", "new": "את החלק השני הוא מממש ביעד רווח שנקבע מראש, ואז מעביר את נקודת היציאה אל מחיר הכניסה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "התכונה השלישית מסבירה חבלה עצמית." },
+      "problem": "שלוש התכונות נמנות בפסקה 38, ואחריהן באה פסקה שלמה על הילד והכלב. כשמגיעים ל'התכונה השלישית' המאזין כבר לא זוכר מהי.",
+      "evidence": { "url": "book-copy", "excerpt": "Beliefs keep on working regardless of whether we are consciously aware of their existence", "lines": "4372-4373" },
+      "proposal": { "old": "התכונה השלישית מסבירה חבלה עצמית.", "new": "התכונה השלישית, שאמונה ממשיכה לפעול בלי שאנחנו מודעים לה, מסבירה חבלה עצמית." },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "דאגלס משווה את החשיבה של סוחר לתוכנת מחשב, שבה תו אחד במקום הלא נכון יכול לשבש מערכת שלמה." },
+      "problem": "דימוי התוכנה מגיע מיד אחרי דוגמת הנחש בלי קישור, ולא ברור מהי התקלה. בספר התקלות הן אמונות סותרות ומודעות שלא נעשתה אמונה.",
+      "evidence": { "url": "book-copy", "excerpt": "Contradictory beliefs and nonfunctional awareness represent flawed mental software code", "lines": "2042-2043" },
+      "proposal": { "old": "דאגלס משווה את החשיבה של סוחר לתוכנת מחשב,", "new": "אמונות סותרות, ומודעות שלא נעשתה אמונה, הן בעיניו תקלות בתוכנה. דאגלס משווה את החשיבה של סוחר לתוכנת מחשב," },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-05",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 18, "quote": "התנאי לכך הוא קבלת הסיכון, שדאגלס מגדיר כקבלה של תוצאות העסקאות בלי אי נוחות רגשית ובלי פחד." },
+      "problem": "קבלת הסיכון כבר הוסברה בפסקה 7, כולל 'בלי שמץ של אי נוחות רגשית'. הספר חוזר ומגדיר אותה בפרק 4, ולכן זו הערה בלבד. אפשר לסמן למאזין שזו חזרה מכוונת.",
+      "evidence": { "url": "book-copy", "excerpt": "Accepting the risk means accepting the consequences of your trades without emotional discomfort or fear.", "lines": "1890-1891" },
+      "proposal": { "old": "התנאי לכך הוא קבלת הסיכון, שדאגלס מגדיר כקבלה", "new": "התנאי לכך הוא אותה קבלת סיכון שהוזכרה קודם, וכאן דאגלס מגדיר אותה כקבלה" },
+      "confidence": 0.5
+    },
+    {
+      "id": "structure-06",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הספר הפעם הוא מסחר באזור" },
+      "problem": "הטקסט ארוך מ-4,000 מילים ואין בו חלוקה לפרקים. זו הצעה בלבד. זמני ההתחלה ייקבעו אחרי ההקלטה.",
+      "evidence": { "url": "book-copy", "excerpt": "TABLE OF CONTENTS", "lines": "64-171" },
+      "proposal": {
+        "chapters": [
+          { "title": "הספר, ההקדמה והמחבר", "paragraph": 1 },
+          { "title": "מניתוח שוק לניתוח מנטלי", "paragraph": 5 },
+          { "title": "הפיתוי, הסכנות ולקיחת אחריות", "paragraph": 9 },
+          { "title": "עקביות ותפיסה", "paragraph": 18 },
+          { "title": "נקודת המבט של השוק וחשיבה בהסתברויות", "paragraph": 23 },
+          { "title": "אמונות ואיך משנים אותן", "paragraph": 34 },
+          { "title": "לחשוב כמו סוחר: העקרונות והתרגיל", "paragraph": 41 }
+        ]
+      },
+      "confidence": 0.6
+    }
+  ]
+}

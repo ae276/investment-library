@@ -813,7 +813,18 @@
       "state": "pending"
     },
     "liars-poker-michael-lewis": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 4
+      },
+      "weighted": 4.9
     },
     "lifecycle-investing": {
       "state": "pending"
@@ -1796,7 +1807,18 @@
       "state": "pending"
     },
     "trading-in-the-zone-mark-douglas": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
     },
     "trend-following-michael-covel": {
       "state": "approved-after-fixes",
@@ -2791,6 +2813,146 @@
         "audio": 5
       },
       "weighted": 4.8
+    },
+    "option-volatility-and-pricing": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "the-disciplined-trader": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "the-master-swing-trader": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "the-master-swing-trader-toolkit": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.9
+    },
+    "option-spread-strategies": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.9
+    },
+    "building-reliable-trading-systems": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.8
+    },
+    "new-frontiers-in-technical-analysis": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "trading-etfs": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 4
+      },
+      "weighted": 4.9
+    },
+    "technical-analysis-for-the-trading-professional": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
+    },
+    "how-to-day-trade-for-a-living": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
     }
   }
 }

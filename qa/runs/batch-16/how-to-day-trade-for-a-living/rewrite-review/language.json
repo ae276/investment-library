@@ -1,0 +1,21 @@
+{
+  "book": "how-to-day-trade-for-a-living",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה וטבעית, והמונחים תואמים את Day Trading For Dummies ואת המילון. יש תיקונים נקודתיים של בהירות, והבולט בהם הוא משפט הקפה והאלכוהול. מחוץ לתחום הלשון, לבדיקת סוקר העובדות: הסיכום של Dummies מציין שכלל 25,000 הדולר הוחלף ביוני 2026, וכאן הוא מוזכר רק כ\"חל אז\".",
+  "findings": [
+    {"id": "language-01", "dimension": "language", "severity": "minor", "location": {"paragraph": 43, "quote": "לא יגלה שליטה עצמית קלה יותר"}, "problem": "\"לא יגלה שליטה עצמית קלה יותר\" אינו מובן.", "evidence": {"url": "book-copy", "excerpt": "שורה 2582: \"self-control in trading will not be any easier to accomplish\""}, "proposal": {"old": "אבל מי שלא יעמוד בזה, לא יגלה שליטה עצמית קלה יותר מול עסקה מפסידה.", "new": "אבל מי שינסה ולא יעמוד בזה, שלא יצפה שהשליטה העצמית מול עסקה מפסידה תהיה קלה יותר."}, "confidence": 0.9},
+    {"id": "language-02", "dimension": "language", "severity": "minor", "location": {"paragraph": 22, "quote": "סוחרים מרוויחים, לפי ההתרשמות שלו"}, "problem": "נשמע כמו \"סוחרים מרוויחים\" (פועל). הכוונה לסוחרים הרווחיים.", "proposal": {"old": "סוחרים מרוויחים, לפי ההתרשמות שלו,", "new": "סוחרים רווחיים, לפי ההתרשמות שלו,"}, "confidence": 0.85},
+    {"id": "language-03", "dimension": "language", "severity": "style", "location": {"paragraph": 29, "quote": "הארוך בספר"}, "problem": "בצורת ההפלגה חסר \"ביותר\".", "proposal": {"old": "הארוך בספר", "new": "הארוך ביותר בספר"}, "confidence": 0.75},
+    {"id": "language-04", "dimension": "language", "severity": "minor", "location": {"paragraph": 37, "quote": "וזה מתחשב גם בכמות המניות"}, "problem": "\"וזה\" אינו מבהיר לאיזה ממוצע הכוונה.", "proposal": {"old": "וזה מתחשב גם בכמות המניות", "new": "והממוצע הזה מתחשב גם בכמות המניות"}, "confidence": 0.85},
+    {"id": "language-05", "dimension": "language", "severity": "minor", "location": {"paragraph": 41, "quote": "שעה וחצי מהפתיחה הן הזמן"}, "problem": "משפט מגושם שקשה לפענח בהאזנה.", "proposal": {"old": "שעה וחצי מהפתיחה הן הזמן שבו עזיז מרוויח הכי הרבה, ובהן הוא סוחר בכמויות הגדולות.", "new": "בשעה וחצי הראשונות אחרי הפתיחה עזיז מרוויח הכי הרבה, ואז הוא סוחר בכמויות הגדולות."}, "confidence": 0.85},
+    {"id": "language-06", "dimension": "language", "severity": "minor", "location": {"paragraph": 45, "quote": "המינימום שהוא מציב"}, "problem": "התמורה באמצע המשפט קוטעת אותו, ולא ברור מה המינימום.", "proposal": {"old": "מי שאינו פנוי בשעה הראשונה של המסחר, המינימום שהוא מציב, כנראה", "new": "מי שאינו פנוי אפילו בשעה הראשונה של המסחר, שהיא המינימום לדבריו, כנראה"}, "confidence": 0.8},
+    {"id": "language-07", "dimension": "language", "severity": "minor", "location": {"paragraph": 48, "quote": "אומר מי שפרסם מחקרים בננוטכנולוגיה"}, "problem": "המאזין אינו יודע שמדובר בעזיז.", "proposal": {"old": "אומר מי שפרסם מחקרים בננוטכנולוגיה,", "new": "אומר עזיז, שפרסם מחקרים בננוטכנולוגיה,"}, "confidence": 0.85}
+  ],
+  "glossary_candidates": [
+    {"en": "Andrew Aziz", "he": "אנדרו עזיז", "variants": []},
+    {"en": "Bear Bull Traders", "he": "בר בול טריידרס", "variants": []},
+    {"en": "Stocks in Play", "he": "מניות במשחק", "variants": []},
+    {"en": "ABCD pattern", "he": "תבנית ארבע הנקודות", "variants": []}
+  ]
+}

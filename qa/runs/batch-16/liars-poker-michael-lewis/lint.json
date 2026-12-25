@@ -1,0 +1,119 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 1,
+    "severity": "major",
+    "location": {
+      "paragraph": 1,
+      "quote": "1989."
+    },
+    "problem": "ספרות בטקסט המוקרא; לכתוב במילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 1,
+    "severity": "major",
+    "location": {
+      "paragraph": 4,
+      "quote": "1985"
+    },
+    "problem": "ספרות בטקסט המוקרא; לכתוב במילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-03",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 1,
+    "severity": "major",
+    "location": {
+      "paragraph": 4,
+      "quote": "1988."
+    },
+    "problem": "ספרות בטקסט המוקרא; לכתוב במילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-04",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 1,
+    "severity": "major",
+    "location": {
+      "paragraph": 28,
+      "quote": "1987,"
+    },
+    "problem": "ספרות בטקסט המוקרא; לכתוב במילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-05",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 1,
+    "severity": "major",
+    "location": {
+      "paragraph": 31,
+      "quote": "1987"
+    },
+    "problem": "ספרות בטקסט המוקרא; לכתוב במילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-06",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 1,
+    "severity": "major",
+    "location": {
+      "paragraph": 32,
+      "quote": "ב-1987"
+    },
+    "problem": "ספרות בטקסט המוקרא; לכתוב במילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-07",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 1,
+    "severity": "major",
+    "location": {
+      "paragraph": 34,
+      "quote": "1988"
+    },
+    "problem": "ספרות בטקסט המוקרא; לכתוב במילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-08",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 1,
+    "severity": "major",
+    "location": {
+      "paragraph": 35,
+      "quote": "ב-1989,"
+    },
+    "problem": "ספרות בטקסט המוקרא; לכתוב במילים",
+    "confidence": 1
+  },
+  {
+    "id": "lint-09",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 1,
+    "severity": "major",
+    "location": {
+      "paragraph": 35,
+      "quote": "2008."
+    },
+    "problem": "ספרות בטקסט המוקרא; לכתוב במילים",
+    "confidence": 1
+  }
+]

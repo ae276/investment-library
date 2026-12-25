@@ -1,0 +1,21 @@
+{
+  "book": "building-reliable-trading-systems",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 4,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הגוף זהה לחלוטין למצב שאחרי סבב 1. ב-front matter נוסף רק blurb, זהה לנוסח שאושר ב-q1. נבדק מול העותק: 90 אחוז מהכישלונות מהתאמת יתר (שורות 1251-1252), מעט מדי עסקאות (132-146), ופרקי האמרות 9 ו-10. מונחי q2 נוספו ל-glossary.yml כטיוטות ומופיעים בגוף באותה צורה. lint נקי. נאמנות נשארת 4 בגלל fidelity-09 (minor) שנדחה."
+}

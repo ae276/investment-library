@@ -1,0 +1,22 @@
+{
+  "slug": "new-frontiers-in-technical-analysis",
+  "copy_edition": "מהדורה ראשונה, Bloomberg Press / Wiley, 2011 (ISBN 978-1-57660-376-5)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "הספר יצא בספטמבר 2011 ב-Bloomberg Press, ובו שישה פרקים. הדף אינו מציין מהדורה נוספת.",
+      "source_url": "https://www.oreilly.com/library/view/new-frontiers-in/9781576603765/",
+      "evidence": "דף הספר ב-O'Reilly: September 2011, ISBN 9781576603765, שישה פרקים."
+    },
+    {
+      "fact_he": "רשומת הספרייה היא לשנת 2011, בלי ציון מהדורה.",
+      "source_url": "https://find.library.upatras.gr/Record/ocn758687533/TOC?lng=en",
+      "evidence": "רשומת הקטלוג של אוניברסיטת פטרס: Bloomberg Press, Hoboken, 2011."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "- [New Frontiers in Technical Analysis (Bloomberg Press / Wiley, 2011)](https://www.oreilly.com/library/view/new-frontiers-in/9781576603765/)\n- [רשומת קטלוג, אוניברסיטת פטרס](https://find.library.upatras.gr/Record/ocn758687533/TOC?lng=en)",
+  "notes": "לא נמצאה מהדורה מאוחרת. גם Barnes & Noble מציג רק כריכה קשה עם אותו ISBN וספר אלקטרוני. זו היעדרות ממצא ולא אישור מפורש של ההוצאה. דף O'Reilly מציג את טקסט ההוצאה."
+}
