@@ -1,0 +1,106 @@
+{
+  "book": "the-disciplined-trader",
+  "reviewer": "audio",
+  "scores": {
+    "audio": 4
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "אין ממצאי lint. חמישה ממצאים נוספים. הבולט: 'הוא פשוט ישנו' בתוך ציטוט, שמנוע הקראה עלול לקרוא כ'יָשְׁנוּ' ולהפוך את המשמעות. ממצא אחד (מנהל חשבונות) הוא דיוק תרגום ולא הקראה.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "dimension": "audio",
+      "severity": "major",
+      "location": {
+        "paragraph": 13,
+        "quote": "הוא פשוט ישנו"
+      },
+      "problem": "כלל 11: 'ישנו' בלי ניקוד עלול להיקרא 'יָשְׁנוּ' (ישנו שינה). זה לב הציטוט: השוק פשוט קיים.",
+      "confidence": 0.85,
+      "proposal": {
+        "old": "הוא פשוט ישנו",
+        "new": "הוא פשוט יֶשְׁנוֹ"
+      },
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "The market is never wrong in what it does; it just is. (line 1431)"
+      }
+    },
+    {
+      "id": "audio-02",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 19,
+        "quote": "מפני עמדה שבתחתיתה"
+      },
+      "problem": "'עמדה' נקראת גם 'עָמְדָה', ו'עמדה בשירותים' לא מובנת בהאזנה. בספר מדובר במשתנה. הניקוד מונע את הקריאה 'מִשְׁתַּנָּה'.",
+      "confidence": 0.85,
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "he then pointed to a penny that was at the bottom of the urinal (line 1915)"
+      },
+      "proposal": {
+        "old": "מפני עמדה שבתחתיתה",
+        "new": "מפני מַשְׁתָּנָה שבתחתיתה"
+      }
+    },
+    {
+      "id": "audio-03",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 48,
+        "quote": "ולכן הוא נבהל ונס"
+      },
+      "problem": "'ונס' עלול להיקרא 'וְנֵס' (פלא).",
+      "confidence": 0.85,
+      "proposal": {
+        "old": "ולכן הוא נבהל ונס",
+        "new": "ולכן הוא נבהל ובורח"
+      }
+    },
+    {
+      "id": "audio-04",
+      "dimension": "audio",
+      "severity": "minor",
+      "location": {
+        "paragraph": 45,
+        "quote": "ועל קווין קוי"
+      },
+      "problem": "השם Koy עלול להיקרא כמו 'קַוֵּי' (קווים של).",
+      "confidence": 0.7,
+      "proposal": {
+        "old": "ועל קווין קוי",
+        "new": "ועל קווין קוֹי"
+      }
+    },
+    {
+      "id": "audio-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": {
+        "paragraph": 6,
+        "quote": "כמנהל חשבונות בחטיבת הסחורות"
+      },
+      "problem": "מחוץ לתחום ההקראה, לתשומת לב העורך: account executive הוא איש קשרי לקוחות בברוקר. 'מנהל חשבונות' נשמע כמו חשב או מנהל ספרים.",
+      "confidence": 0.9,
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "only one of the account executives had any experience (line 605)"
+      },
+      "proposals": [
+        {
+          "old": "כמנהל חשבונות בחטיבת",
+          "new": "כמנהל תיקי לקוחות בחטיבת"
+        },
+        {
+          "old": "רק אחד ממנהלי החשבונות במשרד",
+          "new": "רק אחד ממנהלי התיקים במשרד"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "book": "the-disciplined-trader",
+  "run": "batch-16",
+  "round": 1,
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 4,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "weighted_average": 4.8,
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "36 הכרעות: 21 accept, 14 modify, 1 reject. הרצה חוזרת שלהן על before.md נותנת את הקובץ הנוכחי, וההבדל היחיד שנותר הוא שני הקישורים בפרק המקורות, שמכוסים בהכרעה later-editions. אין שינוי בלי הכרעה.",
+    "facts_vs_copy": [
+      {
+        "finding": "facts-01, fidelity-01 (פסקה 2)",
+        "evidence": {
+          "url": "book-copy",
+          "page": "שורות 115-121",
+          "excerpt": "thousands of traders, brokers, and trading advisors since 1979"
+        }
+      },
+      {
+        "finding": "audio-01 (פסקה 13)",
+        "evidence": {
+          "url": "book-copy",
+          "page": "שורה 1431",
+          "excerpt": "The market is never wrong in what it does; it just is."
+        }
+      },
+      {
+        "finding": "fidelity-07 (פסקה 36)",
+        "evidence": {
+          "url": "book-copy",
+          "page": "שורות 5182-5184",
+          "excerpt": "unless a position is liquidated by a brokerage firm for lack of margin"
+        }
+      },
+      {
+        "finding": "fidelity-09 (פסקה 47)",
+        "evidence": {
+          "url": "book-copy",
+          "page": "שורות 2258-2260, פרק 8",
+          "excerpt": "because the market could gap through your stops"
+        }
+      },
+      {
+        "finding": "language-03 (פסקה 48)",
+        "evidence": {
+          "url": "book-copy",
+          "page": "שורות 6600-6601",
+          "excerpt": "the general public has the least tolerance for risk"
+        }
+      },
+      {
+        "finding": "fidelity-12 (פסקה 54)",
+        "evidence": {
+          "url": "book-copy",
+          "page": "שורות 7226-7229",
+          "excerpt": "unless you can realistically change the foregoing parameters to fit your capacity for a potential loss"
+        }
+      },
+      {
+        "finding": "fidelity-04",
+        "evidence": {
+          "url": "book-copy",
+          "page": "שורות 2609-2617",
+          "excerpt": "I knew he was setting himself up for a big losing day, although I didn't indicate this to him"
+        }
+      },
+      {
+        "finding": "fidelity-05, structure-01",
+        "evidence": {
+          "url": "book-copy",
+          "page": "שורות 2649-2664",
+          "excerpt": "he did not view this experience as a missed opportunity"
+        }
+      },
+      {
+        "finding": "coverage-01",
+        "evidence": {
+          "url": "book-copy",
+          "page": "שורות 3877-3879",
+          "excerpt": "They limit our awareness of data so that we can learn in stages."
+        }
+      },
+      {
+        "finding": "facts-04",
+        "evidence": {
+          "url": "book-copy",
+          "page": "שורות 6305-6311",
+          "excerpt": "fewer trades outside the value or balance area"
+        }
+      },
+      {
+        "finding": "fidelity-11",
+        "evidence": {
+          "url": "book-copy",
+          "page": "שורות 6883-6885",
+          "excerpt": "When losses are predefined and executed without hesitation"
+        }
+      },
+      {
+        "finding": "language-14",
+        "evidence": {
+          "url": "book-copy",
+          "page": "שורות 7416-7418",
+          "excerpt": "take what you have off until you become more objective"
+        }
+      }
+    ],
+    "other_facts": "גם facts-02, facts-03, fidelity-02, 03, 06, 08, 10 ו-language-01, 02, 04, 07, 08, 09, 13 נבדקו מול השורות שבהכרעות ותואמים.",
+    "sources_section": "שני הקישורים החדשים נבדקו ב-WebFetch (עותק שמור): Tarcher, אפריל 1990, ISBN 9780132157575; ובקטלוג UiTM: New York Institute of Finance, 1990, ISBN 0132157578.",
+    "meaning_preserved": "תיקוני הלשון וההקראה לא שינו טענה.",
+    "front_matter": "לא השתנה.",
+    "lint": "[] כמו ב-lint.json. 58 פסקאות, כ-5,150 מילים, הפסקה הארוכה ביותר 128 מילים.",
+    "open_questions": "q1 (blurb) פתוחה אצל אסף."
+  },
+  "score_basis": {
+    "accuracy": "כל הממצאים תוקנו ואומתו.",
+    "fidelity": "כל הממצאים תוקנו.",
+    "coverage": "coverage-01 תוקן. יורד רק בגלל q1: אין blurb, minor פתוח.",
+    "structure": "structure-01 תוקן. structure-02 נדחה, והוא style.",
+    "language": "כל הממצאים תוקנו.",
+    "audio": "כל הממצאים תוקנו ו-lint נקי."
+  },
+  "summary": "כל ההכרעות הוחלו, אין שינוי בלי הכרעה, והשינויים העובדתיים אומתו מול העותק. לא נמצאה בעיה חדשה. נשארה פתוחה רק שאלת ה-blurb."
+}

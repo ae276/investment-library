@@ -1,0 +1,89 @@
+{
+  "book": "the-disciplined-trader",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל חמישים ושמונה הפסקאות נבדקו מול העותק המלא, כ-150 טענות לפי הערכה (לא ספירה מכנית). ארבע אינן תואמות את העותק: אחת major (מאז מתי סלייטר מדבר עם סוחרים) ושלוש minor. השאר אומתו, ובהן כל התאריכים, הסכומים, מספרי הטיקים וששת הציטוטים. אין טענות שלא ניתנות לאימות ולא נשארו טענות לא בדוקות. לא נעשו חיפושים ברשת, כי אין בטקסט המוקרא מידע מחוץ לספר. לקובץ later-editions.json אין גרסה לספר הזה, ולכן דילגתי עליו. שגיאות הקלדה בעותק: cake במקום take (שורה 2062), tightness במקום rightness (5132), corning במקום coming (6578), he במקום be (1255, 5106). אף אחת מהן אינה משפיעה על הסיכום. חוסר התאמה פנימי בספר: eight months (639) מול יוני 1981 עד מרץ 1982 (566-568); המספר אינו בסיכום.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": {
+        "paragraph": 2,
+        "quote": "הוא מספר שהתחיל לסחור בשנת אלף תשע מאות ושישים, ומאז דיבר עם אלפי סוחרים וברוקרים."
+      },
+      "problem": "הסיכום מחבר שני תאריכים נפרדים. סלייטר התחיל לסחור ב-1960, אבל את השיחות עם אלפי הסוחרים, הברוקרים ויועצי המסחר הוא מתארך מ-1979. המילה \"ומאז\" מקדימה אותן ב-19 שנים. שני המספרים נראים תקינים בעותק ולא כשגיאת הקלדה.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "שורות 115-121",
+        "excerpt": "talk to and question thousands of traders, brokers, and trading advisors since 1979"
+      },
+      "proposal": {
+        "old": "ומאז דיבר עם אלפי סוחרים וברוקרים.",
+        "new": "ושמאז שנת אלף תשע מאות שבעים ותשע דיבר עם אלפי סוחרים וברוקרים."
+      },
+      "confidence": 0.97
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": {
+        "paragraph": 9,
+        "quote": "היצמדות לעסקה שאיבדה את הסיכוי שלה"
+      },
+      "problem": "בספר הסיכוי של העסקה הצטמצם מאוד, והסוחר כבר הודה בכך. הסיכום כותב שהסיכוי אבד לגמרי.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "שורות 919-920",
+        "excerpt": "even after you have acknowledged the trade's potential is greatly diminished"
+      },
+      "proposal": {
+        "old": "היצמדות לעסקה שאיבדה את הסיכוי שלה",
+        "new": "היצמדות לעסקה מפסידה גם כשברור שהסיכוי שלה הצטמצם מאוד"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": {
+        "paragraph": 41,
+        "quote": "בזכות כישרון במסחר"
+      },
+      "problem": "בספר מדובר בכישורי מסחר עדיפים ולא בכישרון. ההבדל חשוב כאן, כי הספר טוען שהכישורים נרכשים.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "שורות 5740-5741",
+        "excerpt": "taking money from other people as a result of your superior trading skills"
+      },
+      "proposal": {
+        "old": "בזכות כישרון במסחר",
+        "new": "בזכות כישורי מסחר טובים משלהם"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": {
+        "paragraph": 45,
+        "quote": "לכן העסקאות שמחוצה לו מפחידות יותר, ולכן הן גם, לדעת השניים, ההזדמנויות הטובות ביותר."
+      },
+      "problem": "המשפט מייחס לסטיידלמאייר ולקוי את הנימוק שההזדמנויות טובות משום שהן מפחידות. לפי הספר הם אומרים רק שאלה ההזדמנויות הטובות ביותר, לקנות או למכור הרחק מהערך. ההסבר דרך פחד ונוחות הוא של דאגלס.",
+      "evidence": {
+        "url": "book-copy",
+        "location": "שורות 6306-6311",
+        "excerpt": "as Steidlmayer and Koy say, these trades represent the best opportunities to make money, \"to buy or sell away from value.\""
+      },
+      "proposal": {
+        "old": "לכן העסקאות שמחוצה לו מפחידות יותר, ולכן הן גם, לדעת השניים, ההזדמנויות הטובות ביותר.",
+        "new": "לכן, לפי דאגלס, העסקאות שמחוצה לו מעטות ומפחידות יותר. ודווקא הן, לדעת השניים, ההזדמנויות הטובות ביותר."
+      },
+      "confidence": 0.6
+    }
+  ]
+}

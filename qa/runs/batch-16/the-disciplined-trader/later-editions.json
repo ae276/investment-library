@@ -1,0 +1,32 @@
+{
+  "slug": "the-disciplined-trader",
+  "copy_edition": "New York Institute of Finance, 1990, ISBN 0-13-215757-8 (לפי דף זכויות היוצרים בעותק; הסיכום נכתב במקביל)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "קטלוג ספרייה אקדמית מתאר את מהדורת העותק: New York Institute of Finance, ניו יורק, 1990, ‏239 עמודים ועוד עמודי פתיחה.",
+      "source_url": "https://search.library.uitm.edu.my/Record/wils-149682/Description",
+      "evidence": "שדות הרשומה: 1990, ISBN 0132157578, xvii, 239 p."
+    },
+    {
+      "fact_he": "דף ההוצאה הנוכחי (Tarcher, מקבוצת Penguin Random House) מציג את הספר באותו ISBN ובתאריך 1 באפריל 1990, ואינו מציג מהדורה נפרדת עם תאריך מאוחר יותר.",
+      "source_url": "https://www.penguinrandomhouse.com/books/352442/the-disciplined-trader-by-mark-douglas-and-paula-t-webb/9780132157575",
+      "evidence": "שדות הדף: Published by Tarcher, Apr 01, 1990, 256 עמודים, ISBN 9780132157575, כריכה קשה בלבד."
+    },
+    {
+      "fact_he": "תיאור ההוצאה טוען שהספר עודכן לסוחרים ולמשקיעים של היום, ומוסיף את פאולה ט. ווב כמחברת שותפה. הוא אינו אומר מה עודכן ומתי.",
+      "source_url": "https://www.penguinrandomhouse.com/books/352442/the-disciplined-trader-by-mark-douglas-and-paula-t-webb/9780132157575",
+      "evidence": "\"now updated for today's traders and investors\". אין בדף רשימת שינויים, פרק חדש או מבוא חדש."
+    },
+    {
+      "fact_he": "גם ב-Open Library כל הרשומות של הספר הן משנת 1990.",
+      "source_url": "https://openlibrary.org/works/OL4461572W",
+      "evidence": "שתי רשומות, שתיהן 1990; אין בהן תוכן עניינים."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "- [The Disciplined Trader, Penguin Random House (Tarcher)](https://www.penguinrandomhouse.com/books/352442/the-disciplined-trader-by-mark-douglas-and-paula-t-webb/9780132157575)\n- [The Disciplined Trader, New York Institute of Finance, 1990. רשומת קטלוג, ספריית UiTM](https://search.library.uitm.edu.my/Record/wils-149682/Description)",
+  "notes": "אי אפשר לשלול שקיימת הדפסה מעודכנת: ההוצאה כותבת שהספר \"מעודכן\", אבל ה-ISBN והתאריך הם של 1990 ואין שום פירוט. לכן אין מה להוסיף, ואין לכתוב בסיכום שיצאה מהדורה חדשה או מה השתנה בה. המחבר: בדף השער ובזכויות היוצרים של העותק מופיע מארק דאגלס לבדו, והספר מוקדש לפאולה ווב. ייחוס הספר לשניהם הוא מדף ההוצאה המאוחר, ולכן יש להשאיר את דאגלס כמחבר יחיד. מספרי העמודים אינם אחידים בין המקורות (239 או 236 בקטלוגים, 256 אצל ההוצאה). בקטלוג UiTM שדה המחבר ריק."
+}
