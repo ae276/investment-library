@@ -1,0 +1,146 @@
+{
+  "book": "trading-binary-options",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית תקינה, בהירה ובמשלב אחיד, והמונחים והשמות עקביים. נשארו כמה משפטים שמטעים בשמיעה ראשונה ('יש לדעת קופנס', 'המון אנשים') ועוד כמה ניסוחים מגושמים; כולם ניתנים לתיקון נקודתי.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 77, "quote": "באופציות הזולות ביותר יש לדעת קופנס היגיון של פוליסת ביטוח" },
+      "problem": "'יש לדעת קופנס' נשמע בהקראה כ'צריך להכיר את קופנס', והמשפט מתפרק.",
+      "proposal": { "old": "באופציות הזולות ביותר יש לדעת קופנס היגיון של פוליסת ביטוח.", "new": "לדעת קופנס, באופציות הזולות ביותר יש היגיון של פוליסת ביטוח." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "ושבתוך המון אנשים מאבדים משהו משיקול הדעת הפרטי שלהם" },
+      "problem": "'המון אנשים' נשמע כ'אנשים רבים', והכוונה היא לאנשים שבתוך קהל.",
+      "proposal": { "old": "ושבתוך המון אנשים מאבדים משהו משיקול הדעת הפרטי שלהם", "new": "ושבתוך ההמון אדם מאבד משהו משיקול הדעת הפרטי שלו" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "השווה קופנס אופציה על הדולר האוסטרלי למחשבון מקצועי של אופציות" },
+      "problem": "לפי הניסוח משווים אופציה למחשבון. ההשוואה היא בין מחירי האופציה בנאדקס לבין המחירים שהמחשבון מפיק.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 655-657: 'a comparison of the bid and ask pricing at Nadex with an advanced option calculator'" },
+      "proposal": { "old": "השווה קופנס אופציה על הדולר האוסטרלי למחשבון מקצועי של אופציות", "new": "השווה קופנס את מחיריה של אופציה על הדולר האוסטרלי לאלה שהפיק מחשבון אופציות מקצועי" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "לפי המחשבון, הטווח היה בין קצת פחות משמונה דולרים לקרוב לעשרים. בנאדקס הוצעו שישה עשר ועשרים ואחד וחצי." },
+      "problem": "'בין ... לקרוב ל' מסורבל, ו'שישה עשר ועשרים ואחד וחצי' נשמע כרצף אחד של מספרים. לא ברור שאלה הצעת הקנייה והצעת המכירה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 661: 'shows a bid of 16 and an ask of 21.5'" },
+      "proposal": { "old": "לפי המחשבון, הטווח היה בין קצת פחות משמונה דולרים לקרוב לעשרים. בנאדקס הוצעו שישה עשר ועשרים ואחד וחצי.", "new": "לפי המחשבון, הטווח נע מקצת פחות משמונה דולרים עד קרוב לעשרים. בנאדקס הצעת הקנייה הייתה שישה עשר, והצעת המכירה עשרים ואחד וחצי." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "על חברות מחוץ לפיקוח של ארצות הברית, לונדון ואוסטרליה הוא כותב" },
+      "problem": "אין הפרדה בין סוף הנושא לבין 'הוא כותב', ו'ואוסטרליה הוא כותב' נשמע כהמשך אחד.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 320-321: 'offshore firms (not regulated in United States, London, or Australia)'" },
+      "proposal": { "old": "על חברות מחוץ לפיקוח של ארצות הברית, לונדון ואוסטרליה הוא כותב", "new": "על חברות שאינן מפוקחות בארצות הברית, בלונדון או באוסטרליה, הוא כותב" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "קופנס מבחין בין שני סוגים." },
+      "problem": "לא נאמר סוגים של מה, והפסקה הקודמת עסקה בקנייה ובמכירה.",
+      "proposal": { "old": "קופנס מבחין בין שני סוגים.", "new": "קופנס מבחין בין שני סוגים של אופציות בינאריות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 63, "quote": "כלומר ההפרש בין הריבית לעשר שנים לריבית לשלושה חודשים" },
+      "problem": "'לעשר שנים לריבית לשלושה חודשים' הוא רצף של למ\"ד, וקשה לשמוע היכן מתחיל הצד השני של ההפרש.",
+      "proposal": { "old": "בין הריבית לעשר שנים לריבית לשלושה חודשים", "new": "בין הריבית לעשר שנים לבין הריבית לשלושה חודשים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "והוא מציע להשוות לרצפים שהופיעו בשבוע שעבר" },
+      "problem": "'בשבוע שעבר' נשמע כשבוע שלפני ההאזנה. הכוונה לשבוע שקדם לבדיקה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3310-3311: 'scan the sequences that have appeared over the previous week'" },
+      "proposal": { "old": "לרצפים שהופיעו בשבוע שעבר", "new": "לרצפים שהופיעו בשבוע הקודם" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 65, "quote": "בדרך הוא מסכם תהליך עבודה בחמישה שלבים." },
+      "problem": "'בדרך' אינו ברור: בדרך לאן. אחרי פסקה שפותחת ב'בסוף הפרק' השומע לא יודע היכן הוא.",
+      "proposal": { "old": "בדרך הוא מסכם תהליך עבודה בחמישה שלבים.", "new": "באותו פרק הוא גם מסכם תהליך עבודה בחמישה שלבים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "ג'ון אוסטין, שהיה עושה שוק ומי שהספר מציג כאחד ממפתחי המוצר, מדגים זאת." },
+      "problem": "'ומי שהספר מציג' אינו תקין בתוך פסוקית לוואי.",
+      "proposal": { "old": "שהיה עושה שוק ומי שהספר מציג כאחד ממפתחי המוצר", "new": "שהיה עושה שוק, ושהספר מציג אותו כאחד ממפתחי המוצר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "נרות של ארבע שעות ושל יום אמינים בעיניו מנרות של דקה" },
+      "problem": "ההשוואה בלי 'יותר', כשביניהם 'בעיניו', מתפענחת רק בסוף המשפט.",
+      "proposal": { "old": "אמינים בעיניו מנרות של דקה", "new": "אמינים בעיניו יותר מנרות של דקה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 27, "quote": "מי שמשלם שמונים דולר קונה אירוע שההמון נותן לו בערך שמונים אחוזי סיכוי" },
+      "problem": "קונים אופציה על אירוע, לא את האירוע.",
+      "proposal": { "old": "קונה אירוע שההמון נותן לו בערך שמונים אחוזי סיכוי", "new": "קונה אופציה על אירוע שההמון נותן לו בערך שמונים אחוזי סיכוי" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 103, "quote": "והספר מביא לה שבועות נבחרים, ולא רצף של שנים" },
+      "problem": "'מביא לה' אינו טבעי בהקשר של ראיות.",
+      "proposal": { "old": "והספר מביא לה שבועות נבחרים, ולא רצף של שנים", "new": "והספר תומך בה בשבועות נבחרים, ולא ברצף של שנים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 107, "quote": "שהן נשענות לרוב על שיטות פשטניות, שלא ממש הוכחו" },
+      "problem": "'לא ממש' שייך ללשון הדיבור.",
+      "proposal": { "old": "שלא ממש הוכחו", "new": "שלא הוכחו של ממש" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Abe Cofnas", "he": "אייב קופנס", "variants": [] },
+    { "en": "Nadex (North American Derivatives Exchange)", "he": "נאדקס", "variants": [] },
+    { "en": "John Austin (binary options market maker)", "he": "ג'ון אוסטין", "variants": [] },
+    { "en": "Agora Financial", "he": "אגורה פיננשל", "variants": [] },
+    { "en": "binary option", "he": "אופציה בינארית", "variants": [] },
+    { "en": "at-the-money (Cofnas)", "he": "סביב הכסף", "variants": ["בכסף"] }
+  ]
+}

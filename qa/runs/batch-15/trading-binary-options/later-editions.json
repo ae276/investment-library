@@ -1,0 +1,32 @@
+{
+  "slug": "trading-binary-options",
+  "copy_edition": "Second Edition, John Wiley & Sons, 2016, ISBN 978-1-119-19417-0",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "דף ההוצאה מציג את המהדורה השנייה מ-2016, ואינו מזכיר מהדורה חדשה יותר.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/trading-binary-options-978-1-119-19417-0",
+      "evidence": "Wiley-VCH page: 2. Edition, September 2016, 240 pages, hardcover, ISBN 978-1-119-19417-0; no newer edition mentioned."
+    },
+    {
+      "fact_he": "גם ברשימת ספרי האופציות של Wiley מופיעה המהדורה השנייה.",
+      "source_url": "https://books.wiley.com/series/wiley_trading/options",
+      "evidence": "Series page lists 'Trading Binary Options: Strategies and Tactics, 2nd Edition', August 2016 (undated stored copy)."
+    },
+    {
+      "fact_he": "בקטלוג Open Library רשומות שמונה הוצאות של הספר, והמאוחרות שבהן מ-2016.",
+      "source_url": "https://openlibrary.org/books/OL39895508M",
+      "evidence": "Editions table: 8 records, dated 2011, 2012 and 2016 (three records); none after 2016."
+    },
+    {
+      "fact_he": "בקטלוג הספרייה הבריטית רשומה המהדורה השנייה, 2016, בלי אזכור למהדורה מאוחרת.",
+      "source_url": "https://eld.bl.uk/catalog/017899678",
+      "evidence": "Catalogue record: Second edition, 2016, John Wiley & Sons, Hoboken; related record is the print version, ISBN 9781119194170."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "",
+  "notes": "WHY NONE: no edition or reissue after 2016 was found, so the copy is the latest edition known. LIMITS: absence is inferred from catalogues; the wiley.com product page could not be opened, and the Wiley series page was an undated stored copy. DATE: Wiley-VCH gives September 2016, the Wiley series page August 2016, OverDrive (e-book) 1 February 2016; the year is the same in all, so the summary is unaffected. WARNING: the table of contents shown by Wiley-VCH and the British Library belongs to a different book (value-based pricing); do not use it, including to fill in the Introduction missing from the copy. OTHER BOOK: OverDrive's creator page lists Planet Forex (2018) by Cofnas, a separate title, not an edition of this one. Regulation was not researched, as instructed."
+}
