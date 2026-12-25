@@ -1,0 +1,171 @@
+{
+  "book": "the-innovators-dilemma",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "gates": {},
+  "summary": "העברית בהירה, אחידה וטבעית להקראה. יש ביטוי אחד שמשנה משמעות (\"המנהל היחיד\") ועוד כמה תיקוני דקדוק ובהירות נקודתיים. התעתיק \"ביוסיירוס אירי\" תקין ומשקף את ההגייה byoo-SY-rus EE-ree. אין בסיכום צורה שנייה שלו. אם ההקלטה תקרא אותו לא נכון, אפשר לנקד \"ביוּסַיירוּס\".",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 42, "quote": "שברוב החברות המנהל היחיד מאמין שאסור לו להיכשל" },
+      "problem": "\"המנהל היחיד\" נשמע כאילו יש בחברה רק מנהל אחד. הכוונה היא למנהל כפרט (individual managers).",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 8099: \"individual managers in most organizations believe that they cannot fail\"" },
+      "proposal": { "old": "המנהל היחיד מאמין שאסור לו להיכשל", "new": "כל מנהל כשלעצמו מאמין שאסור לו להיכשל" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "ואיחרה בשנים את הופעתם של מחשבי המיני" },
+      "problem": "\"איחרה את הופעתם\" נשמע כאילו איי בי אם עיכבה את הופעתם. הכוונה היא שהחמיצה אותה בשנים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 268-269: \"missed by years the emergence of minicomputers\"" },
+      "proposal": { "old": "ואיחרה בשנים את הופעתם של מחשבי המיני", "new": "והחמיצה במשך שנים את עלייתם של מחשבי המיני" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "גם מי שהצליחה להגן על עצמה קיבלה בעיקר הישרדות, ואף אחת מהן" },
+      "problem": "\"מי שהצליחה\" ביחיד, ואחריו \"אף אחת מהן\" ברבים, בלי שם עצם שאליו הדברים מוסבים.",
+      "proposal": { "old": "גם מי שהצליחה להגן על עצמה קיבלה בעיקר הישרדות", "new": "גם החברות שהצליחו להגן על עצמן קיבלו בעיקר הישרדות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "היא בנתה כלאיים של כבלים והידראוליקה, הציעה אותו" },
+      "problem": "\"כלאיים\" הוא צורת זוגי, ו\"אותו\" אינו מתאים לו.",
+      "proposal": { "old": "היא בנתה כלאיים של כבלים והידראוליקה, הציעה אותו", "new": "היא בנתה מכונת כלאיים של כבלים והידראוליקה, הציעה אותה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "היא לא הצליחה למכור אף אחד מהם." },
+      "problem": "ל\"מהם\" אין מוסב ברור: המשפט הקודם מדבר על \"כונן כזה\" ועל \"הדור הרביעי\" ביחיד.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 4806: \"But we haven't sold any.\"" },
+      "proposal": { "old": "היא לא הצליחה למכור אף אחד מהם.", "new": "היא לא הצליחה למכור אפילו כונן אחד כזה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "למפעלים המשולבים כמעט הוקל להיפטר ממנו" },
+      "problem": "\"הוקל להיפטר\" אינו צירוף תקין, וקשה להבין אותו בשמיעה ראשונה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 5023-5024: \"were almost relieved to be\" rid of the business" },
+      "proposal": { "old": "למפעלים המשולבים כמעט הוקל להיפטר ממנו", "new": "המפעלים המשולבים כמעט שמחו להיפטר ממנו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "כחוויה המתישה בחייו" },
+      "problem": "בצורת ההפלגה חסרה המילה \"ביותר\".",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 5783-5784: \"the most exhausting of his life\"" },
+      "proposal": { "old": "כחוויה המתישה בחייו", "new": "כחוויה המתישה ביותר בחייו" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "הדרישה נדחתה אחר כך." },
+      "problem": "\"נדחתה\" מתפרש גם כ\"בוטלה או לא התקבלה\". לפי הספר מועד היישום נדחה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 10966-10967: \"delayed implementation of this requirement until the year 2002\"" },
+      "proposal": { "old": "הדרישה נדחתה אחר כך.", "new": "מועד היישום של הדרישה נדחה אחר כך." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "על הקטנה של הכונן הם לא היו מוכנים לשלם דבר" },
+      "problem": "\"הקטנה של הכונן\" נשמע בקריאה כמו \"הַקְּטַנָּה\". צורת הסמיכות מבהירה.",
+      "proposal": { "old": "על הקטנה של הכונן", "new": "על הקטנת הכונן" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "הפרמיה על הקטנה נוספת כמעט נעלמה" },
+      "problem": "\"על הקטנה נוספת\" נשמע כמו \"על הַקְּטַנָּה הנוספת\", ולא מובן בשמיעה ראשונה.",
+      "proposal": { "old": "הפרמיה על הקטנה נוספת כמעט נעלמה", "new": "הפרמיה על הקטנת הכונן עוד יותר כמעט נעלמה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "כי עכשיו הגודל הוא שהיה חסר" },
+      "problem": "\"עכשיו\" אינו מתאים לזמן עבר.",
+      "proposal": { "old": "כי עכשיו הגודל הוא שהיה חסר", "new": "כי באותו שלב הגודל הוא שהיה חסר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "כמו צ'ארלס שוואב" },
+      "problem": "לפי רשומה מאושרת במילון השם Charles נכתב \"צ'רלס\" (מופיע גם ב-lint-01).",
+      "proposal": { "old": "צ'ארלס שוואב", "new": "צ'רלס שוואב" },
+      "confidence": 1
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 28, "quote": "שלושה מקרים של חברה ותיקה שהצליחה לעבור." },
+      "problem": "\"לעבור\" בלי יעד. המאזין צריך להשלים לאן.",
+      "proposal": { "old": "חברה ותיקה שהצליחה לעבור.", "new": "חברה ותיקה שהצליחה לעבור לטכנולוגיה המשבשת." },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 8, "quote": "והכיל רק חמישה מגה בייט, יחידת מידה לכמות הנתונים." },
+      "problem": "התמורה נשמעת כאילו \"חמישה מגה בייט\" הם יחידת המידה.",
+      "proposal": { "old": "והכיל רק חמישה מגה בייט, יחידת מידה לכמות הנתונים.", "new": "והכיל רק חמישה מגה בייט. מגה בייט הוא יחידת מידה לכמות נתונים." },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 47, "quote": "כדי להשיב לטויוטה" },
+      "problem": "\"להשיב לטויוטה\" עלול להישמע כהחזרת דבר לטויוטה.",
+      "proposal": { "old": "כדי להשיב לטויוטה", "new": "כדי להתמודד עם טויוטה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 57, "quote": "התובנה השביעית והאחרונה" },
+      "problem": "הפסקה הקודמת קוראת להם \"לקחים\" ואינה ממספרת אותם, ולכן \"התובנה השביעית\" מפתיעה.",
+      "proposal": { "old": "התובנה השביעית והאחרונה", "new": "הלקח השביעי והאחרון" },
+      "confidence": 0.6
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Bucyrus Erie", "he": "ביוסיירוס אירי", "variants": [] },
+    { "en": "sustaining technology (Christensen)", "he": "טכנולוגיה מְשַׁמֶּרֶת", "variants": [] },
+    { "en": "disruptive technology (Christensen)", "he": "טכנולוגיה משבשת", "variants": [] },
+    { "en": "value network", "he": "רשת ערך", "variants": [] },
+    { "en": "Seagate", "he": "סיגייט", "variants": [] },
+    { "en": "Conner Peripherals", "he": "קונר פריפרלס", "variants": [] },
+    { "en": "Quantum Corporation (disk drives)", "he": "קוונטום", "variants": [] },
+    { "en": "Digital Equipment Corporation", "he": "דיגיטל אקוויפמנט", "variants": [] },
+    { "en": "Woolco", "he": "וולקו", "variants": [] },
+    { "en": "Nucor", "he": "נוקור", "variants": [] }
+  ]
+}

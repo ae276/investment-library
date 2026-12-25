@@ -1,0 +1,119 @@
+{
+  "book": "oaktree",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של המזכרים: אי אפשר לחזות את הכלכלה והשווקים, ולכן בוחנים מחיר מול ערך, נושאים סיכון במודע ומתאימים את ההתנהגות בקצוות. הסיכום מציג אותה נאמנה, עם תאריכים, סייגים וייחוס ברור של דברי קלוד למודל. שני ניסוחים משנים את עמדתו של מארקס (פסקאות 34 ו-46), ובכמה מקומות שיפוט של הסיכום או דברי מקור אחר נשמעים כשלו. אין ממצאי סיכון. נפתחו 31 מזכרים רשמיים ב-WebFetch ואף כתובת לא נחסמה. שמונת הציטוטים המסומנים אומתו. הכלי מחזיר תשובת מודל ולא טקסט גולמי, ולכן גם האימות הזה מוגבל. השמטת blurb כבר מכוסה ב-q1.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 34, "quote": "את החברות הגדולות והמבוססות לא ראה כמועמדות להתרסקות מחיר" },
+      "problem": "חזק מדברי מארקס. הוא כתב שלא סביר שהמחירים יתבררו כמוגזמים באופן הרסני, וגם שייתכן שהחברות מתומחרות ביתר או בחסר. הנוסח הנוכחי נשמע כהרגעה שמחירן לא יקרוס.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/ai-hurtles-ahead.pdf?sfvrsn=a5f12f66_3", "excerpt": "\"unlikely that today's prices for enormously profitable companies… are going to turn out to have been ruinously excessive\"; הסייג על תמחור ביתר או בחסר התקבל בפרפרזה של הכלי. oaktree-4.md:312" },
+      "proposal": { "old": "את החברות הגדולות והמבוססות לא ראה כמועמדות להתרסקות מחיר", "new": "על החברות הגדולות והרווחיות כתב שאולי הן יקרות ואולי זולות, אבל לא סביר שמחירן יתברר כמופרז באופן הרסני" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 46, "quote": "אולי אסור ללוות בכלל" },
+      "problem": "חסרה תשובתו של מארקס. הוא העלה את האפשרות שלא ילוו כלל כתוצאה של דרישה מופרזת, וכתב שאי אפשר לנהל עסק לפי המקרה הגרוע ביותר ושדי להתכונן לאירועים של פעם בדור. הוא אכן הודה שאין תשובה קלה.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/2008-12-17-volatility-leverage-dynamite.pdf?sfvrsn=2", "excerpt": "\"It should suffice to be prepared for once-in-a-generation events.\" ; oaktree-2.md:277 מביא רק את השאלה" },
+      "proposal": { "old": "אולי אסור ללוות בכלל.", "new": "אולי אסור ללוות בכלל. דרישה כזאת נראתה לו מופרזת, ולדעתו די להתכונן לאירועים של פעם בדור, אבל הוא הודה שאין תשובה קלה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 58, "quote": "שבו מארקס משנה את דעתו יותר מבכל מזכר אחר שנקרא כאן" },
+      "problem": "הדירוג הוא של הכותב. המילים \"שנקרא כאן\" רומזות לכך, אבל מאזין עלול להבין שמארקס עצמו אמר זאת. במזכר הוא מתאר מחשבה שמתפתחת ואינו מדרג אותה מול מזכרים אחרים.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/something-of-value.pdf", "excerpt": "\"It's just the current state of my thinking\"; הדירוג מופיע רק בהערות הקורא, oaktree-3.md:418" },
+      "proposal": { "old": "משהו בעל ערך, שבו מארקס משנה את דעתו יותר מבכל מזכר אחר שנקרא כאן.", "new": "משהו בעל ערך. לפי שיפוטו של הסיכום, ולא לפי דברי מארקס, זה המזכר שבו שינה את דעתו יותר מבכל מזכר אחר שנקרא כאן." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "הדוגמה הטובה ביותר היא האשראי" },
+      "problem": "דירוג שנשמע כשל מארקס. במזכר לא נמצאה קביעה שהאשראי הוא הדוגמה הטובה ביותר למחזור.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/2001-11-20-you-cant-predict-you-can-prepare.pdf?sfvrsn=bc00f65_6", "excerpt": "\"It takes only a small fluctuation in the economy to produce a large fluctuation in the availability of credit.\" ; oaktree-1.md:194-198" },
+      "proposal": { "old": "הדוגמה הטובה ביותר היא האשראי.", "new": "אחד המחזורים שתיאר הוא מחזור האשראי." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "קרנות שמחזיקות חברות פרטיות דיווחו על רווח קטן" },
+      "problem": "ההשוואה בין הקרנות הפרטיות למניות העולם באה מכתבה של רובין ויגלסוורת' בפייננשל טיימס, שמארקס מצטט. בטקסט היא נשמעת כבדיקה שלו.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/what-really-matters.pdf?sfvrsn=6b574266_8", "excerpt": "הכלי: כתבת FT מ-2 בנובמבר 2022, רווח 1.6% ברבעון הראשון מול ירידה של 22%; oaktree-4.md:87" },
+      "proposal": { "old": "קרנות שמחזיקות חברות פרטיות דיווחו על רווח קטן", "new": "לפי כתבה בפייננשל טיימס שמארקס ציטט, קרנות שמחזיקות חברות פרטיות דיווחו על רווח קטן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "מארקס השאיר את העניין פתוח." },
+      "problem": "מארקס השאיר פתוחה את השאלה אם זו חשיבה, אבל הסכים במפורש לטיעון של קלוד שגם הוא למד מאחרים. בלי זה התגובה שלו חסרה.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/ai-hurtles-ahead.pdf?sfvrsn=a5f12f66_3", "excerpt": "\"Of course, this is completely true.\" ; \"Is this thinking? Or something else?\" ; oaktree-4.md:303" },
+      "proposal": { "old": "מארקס השאיר את העניין פתוח.", "new": "מארקס הסכים שכך אכן למד, אבל השאיר פתוחה את השאלה אם זו חשיבה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "הוא הביא גם דעות אופטימיות יותר, והזמין את בעליהן להוכיח שהוא טועה." },
+      "problem": "ההזמנה לאופטימיים היא מהנספח של דצמבר 2025. מיקומה אחרי פברואר, בפסקה על מזכר נובמבר 2026, מייחס אותה למועד הלא נכון.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/is-it-a-bubble.pdf?sfvrsn=d4a92866_3", "excerpt": "\"Will the optimists please explain why I'm wrong?\" ; oaktree-4.md:284" },
+      "proposal": { "old": "הוא הביא גם דעות אופטימיות יותר, והזמין את בעליהן להוכיח שהוא טועה.", "new": "במזכר של דצמבר הוא הביא גם דעה אופטימית יותר, וביקש מהאופטימיים להסביר לו מדוע הוא טועה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "הוא ניסח את הכלל הסמוי שלהם: לעולם לא לקנות מדבר אחד כמות שתביך אותנו אם ייכשל." },
+      "problem": "כמעט תרגום מילולי, בגוף ראשון רבים, בלי \"בלשונו\". בסיכום כבר יש שמונה ציטוטים מסומנים, שהם המכסה, ולכן עדיפה פרפרזה.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/2014-04-08-dare-to-be-great-ii.pdf?sfvrsn=44b60f65_6", "excerpt": "\"We would never buy so much of something that if it doesn't work, we'll look bad.\" ; oaktree-3.md:126" },
+      "proposal": { "old": "הוא ניסח את הכלל הסמוי שלהם: לעולם לא לקנות מדבר אחד כמות שתביך אותנו אם ייכשל.", "new": "הוא תיאר כלל סמוי שמנחה אותם: גודל ההחזקה נקבע כך שכישלון לא יביך את המוסד." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "מארקס הסביר שהוא נולד בעולם של איגרות חוב" },
+      "problem": "בהאזנה \"הוא נולד\" נשמע כאילו מארקס נולד בעולם של איגרות חוב. הכוונה למוטו.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/fewer-losers-more-winner.pdf?sfvrsn=674d5266_3", "excerpt": "oaktree-4.md:165: המוטו אומץ כשמארקס ושותפיו היו בעיקר משקיעי אג\"ח בתשואה גבוהה" },
+      "proposal": { "old": "מארקס הסביר שהוא נולד בעולם של איגרות חוב.", "new": "מארקס הסביר שהמוטו נולד בעולם של איגרות חוב." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "בכלי קריאה שמחזיר תיאור מפורט של התוכן ולא את הטקסט מילה במילה" },
+      "problem": "פרק המקורות גלוי לגבי מגבלת הקריאה, אבל לא אומר שהתיאור הוא תשובה של מודל שפה. זה מידע נוסף לשאלה q5, שההמלצה בה נשענת על הגילוי הזה.",
+      "evidence": { "url": "https://www.oaktreecapital.com/insights/memo/the-best-of", "excerpt": "oaktree-1.md:7: \"returns a small model's answer and not the raw page\"; כך גם oaktree-4.md:6" },
+      "proposal": { "old": "בכלי קריאה שמחזיר תיאור מפורט של התוכן ולא את הטקסט מילה במילה", "new": "בכלי קריאה מבוסס מודל שפה, שמחזיר תיאור מפורט של התוכן ולא את הטקסט מילה במילה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 69, "quote": "מה השתנה, אם כן, בשלושים ושש שנים?" },
+      "problem": "הפסקה היא סינתזה של הסיכום. מארקס לא הציג את ההתפתחות הזאת כמהלך אחד. כדאי לומר זאת בקול.",
+      "evidence": { "url": "https://www.oaktreecapital.com/insights/memo/the-best-of", "excerpt": "oaktree-1.md:34, 421: אין בהערות המבוא הצהרה על שינוי דעה, והמעבר מתואר כמשהו שמארקס לא הציג ככזה" },
+      "proposal": { "old": "מה השתנה, אם כן, בשלושים ושש שנים?", "new": "מה השתנה, אם כן, בשלושים ושש שנים? התשובה כאן היא של הסיכום, מתוך השוואה בין המזכרים." },
+      "confidence": 0.7
+    }
+  ]
+}

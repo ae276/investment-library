@@ -1,0 +1,137 @@
+{
+  "book": "oaktree",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 70 הפסקאות נבדקו מול ארבעת קובצי ההערות (כ-280 טענות, הערכה ולא ספירה מדויקת). מתוך חמישים המזכרים נפתחו שוב ב-WebFetch 48 קובצי PDF רשמיים, וגם דף האוסף, דף ההנהלה והודעת ברוקפילד; נבדקו בהם הציטוטים והנתונים המרכזיים. שני מזכרים לא נפתחו שוב ונבדקו רק מול ההערות: The Realist's Creed ו-What's Your Game Plan. שמונה טענות לא מדויקות או לא נתמכות: שבע אינן תואמות את המזכר במלואן ואחת אינה ניתנת לאימות. כולן minor. שמונת הציטוטים של מארקס תואמים את המקור; בציטוט של פסקה 42 רק החצי הראשון חזר מילה במילה בקריאה הזאת, והשני חזר כפרפרזה ומאושר בהערות. פסקה 14 אומתה: מנהל ב' (פלוס חמישה, מינוס חמישה) מתואר כמנהל בלי אלפא עם בטא של חצי, ומנהל ה' (פלוס תשעה, מינוס שלושה) כמנהל הגנתי עם אלפא; גם נתוני הקרנות הפרטיות והתקופות השונות נכונים. האוסף אכן כולל 45 מזכרים. מגבלה: הכלי מחזיר תשובת מודל על המסמך ולא את הטקסט המלא. מספר הקריאות ברשת חרג מתקרת 40 השאילתות שבהגדרת הסוכן.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 62, "quote": "שגם הוא נזקף לזכותו של אנדרו: כסף נעשה ממה שמחזיקים" },
+      "problem": "במזכר It's Not Easy המשפט על מה שמחזיקים הוא של מארקס עצמו. לאנדרו הוא מייחס רעיון סמוך ואחר: להביט בגרף של מניה שעלתה עשרים שנה ולחשוב בכמה ימים היה צריך לשכנע את עצמך לא למכור. נבדק בשתי קריאות נפרדות. ההערות (oaktree-3.md, שורה 218) מצמידות את שני הרעיונות, ומשם כנראה הטעות.",
+      "evidence": {
+        "url": "https://www.oaktreecapital.com/docs/default-source/memos/2015-09-09-its-not-easy.pdf?sfvrsn=47bb0f65_7",
+        "excerpt": "think about how many days there were when you would've had to talk yourself out of selling"
+      },
+      "proposal": {
+        "old": "במזכר זה לא קל, שגם הוא נזקף לזכותו של אנדרו: כסף נעשה ממה שמחזיקים, יותר מאשר ממה שקונים ומוכרים.",
+        "new": "במזכר זה לא קל: כסף נעשה ממה שמחזיקים, יותר מאשר ממה שקונים ומוכרים. באותו מזכר הביא מארקס גם רעיון של אנדרו: מי שמביט במניה שעלתה במשך עשרים שנה צריך לחשוב כמה פעמים היה מתפתה למכור אותה בדרך."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 62, "quote": "המחצית האחרת לא." },
+      "problem": "לא ניתן לאימות. המזכר אומר שכמחצית מהחברות, אלה שצמיחתן הייתה עמידה באמת, הניבו תשואה נאה, ואינו מפרט מה קרה לשאר. המשפט הוא היסק של ההערות (oaktree-3.md, שורה 453).",
+      "evidence": {
+        "url": "https://www.oaktreecapital.com/docs/default-source/memos/something-of-value.pdf",
+        "excerpt": "the truly durable growth companies among the Nifty Fifty – about half of them – compiled respectable returns for 25 years"
+      },
+      "proposal": {
+        "old": "המחצית האחרת לא.",
+        "new": "על המחצית האחרת המזכר אינו מפרט."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הוא הקדים מאוד באזהרותיו" },
+      "problem": "במקור כתוב too soon, בלי הגדרה עד כמה, ומיד אחר כך מארקס מציע אפשרות שנייה: אולי העיתוי היה סביר והתוצאות הרעות פשוט התעכבו. הסיכום מחזק את ההודאה ומשמיט את הסייג.",
+      "evidence": {
+        "url": "https://www.oaktreecapital.com/docs/default-source/memos/taking-the-temperature.pdf?sfvrsn=93bb5366_6%27",
+        "excerpt": "or maybe my timing was reasonable but the negative consequences just took longer to develop than they should have"
+      },
+      "proposal": {
+        "old": "הוא הקדים מאוד באזהרותיו, אם כי לדעתו ההיגיון שמאחוריהן היה נכון.",
+        "new": "הוא הקדים מדי באזהרותיו, או שאולי העיתוי היה סביר והתוצאות הרעות פשוט התעכבו. לדעתו ההיגיון שמאחוריהן היה נכון."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "מי שינסה חמישים פעם יפעל לרוב באזור האמצע" },
+      "problem": "המשפט נשמע כהמשך דבריו של אנדרו. לפי המזכר, אנדרו אמר רק שזה קרה חמש פעמים בחמישים שנה, והמחשבה על חמישים או חמש מאות ניסיונות היא של הווארד מארקס.",
+      "evidence": {
+        "url": "https://www.oaktreecapital.com/docs/default-source/memos/taking-the-temperature.pdf?sfvrsn=93bb5366_6%27",
+        "excerpt": "By definition, I would have been making judgments about markets that were closer to the middle ground."
+      },
+      "proposal": {
+        "old": "מי שינסה חמישים פעם יפעל לרוב באזור האמצע",
+        "new": "מארקס עצמו הוסיף שמי שינסה חמישים פעם יפעל לרוב באזור האמצע"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "מתחילת אלפיים ועד השפל של אלפיים ושתיים" },
+      "problem": "הירידה של ארבעים ושישה אחוזים נמדדה מהשיא של שנת אלפיים, ולא מתחילת השנה.",
+      "evidence": {
+        "url": "https://www.oaktreecapital.com/docs/default-source/memos/taking-the-temperature.pdf?sfvrsn=93bb5366_6%27",
+        "excerpt": "The Standard & Poor's 500 Index fell by 46% from its 2000 high to the low in 2002"
+      },
+      "proposal": {
+        "old": "מתחילת אלפיים ועד השפל של אלפיים ושתיים",
+        "new": "מהשיא של שנת אלפיים ועד השפל של אלפיים ושתיים"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 61, "quote": "שדחק באנדרו למכור" },
+      "problem": "המילה דחק חזקה מהמקור. מארקס מספר ששאל את אנדרו כמה פעמים בשנה האחרונה על מכירת חלק מההחזקות שעלו. ההודאה שהבן הראה לו את הטעות נכונה.",
+      "evidence": {
+        "url": "https://www.oaktreecapital.com/docs/default-source/memos/something-of-value.pdf",
+        "excerpt": "The results haven't been pretty; he has made plain my error."
+      },
+      "proposal": {
+        "old": "שדחק באנדרו למכור",
+        "new": "שהציע לאנדרו כמה פעמים למכור"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "חזר מארקס לאותו רעיון, כמעט עשרים שנה אחרי המזכר הזה" },
+      "problem": "במקום שבו המשפט עומד, אותו רעיון הוא הסיכון האישי של הגמלאי וקרן הפנסיה. לפי הקריאה, המזכר מ-2024 אינו מזכיר גמלאים או קרנות פנסיה. מה שחוזר בו הוא הרעיון שטווח התוצאות מתרחב עם הסיכון.",
+      "evidence": {
+        "url": "https://www.oaktreecapital.com/docs/default-source/default-document-library/ruminating-on-asset-allocation.pdf?sfvrsn=67775566_2",
+        "excerpt": "the range of possible outcomes becomes wider and the bad outcomes become worse. That's risk!"
+      },
+      "proposal": {
+        "old": "חזר מארקס לאותו רעיון, כמעט עשרים שנה אחרי המזכר הזה",
+        "new": "חזר מארקס לרעיון שטווח התוצאות מתרחב עם הסיכון, כמעט עשרים שנה אחרי המזכר הזה"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "ביטוח נגד אש קונים לפני השריפה." },
+      "problem": "הדימוי במזכר אומר דבר מעט אחר: מי ששילם פרמיה בשנה שבה הבית לא נשרף לא טעה. הקריאה לנהל סיכון כל הזמן נכונה, אבל הניסוח על קנייה לפני השריפה לא נמצא במזכר.",
+      "evidence": {
+        "url": "https://www.oaktreecapital.com/docs/default-source/memos/2015-06-08-risk-revisited-again.pdf?sfvrsn=7bb70f65_8",
+        "excerpt": "do you consider it a mistake to have paid the premium in a year in which your house didn't burn down?"
+      },
+      "proposal": {
+        "old": "ביטוח נגד אש קונים לפני השריפה.",
+        "new": "מי ששילם על ביטוח נגד אש לא טעה רק משום שהבית לא נשרף באותה שנה."
+      },
+      "confidence": 0.75
+    }
+  ]
+}
