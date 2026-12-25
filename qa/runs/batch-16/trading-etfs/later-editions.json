@@ -1,0 +1,27 @@
+{
+  "slug": "trading-etfs",
+  "copy_edition": "מהדורה שנייה, Bloomberg Press / Wiley, 2012 (ISBN 978-1-118-10913-7)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "המהדורה השנייה יצאה בינואר 2012, והיא העדכנית ביותר שנמצאה.",
+      "source_url": "https://www.oreilly.com/library/view/trading-etfs-gaining/9781118109137/",
+      "evidence": "דף הספר ב-O'Reilly: Second Edition, January 2012, ISBN 9781118109137."
+    },
+    {
+      "fact_he": "גם בקטלוג הספרייה המהדורה היא השנייה, משנת 2012.",
+      "source_url": "https://libcat.library.tamu.edu/Record/in00002785890/TOC",
+      "evidence": "קטלוג Texas A&M: \"2nd ed.\", Bloomberg Press/Wiley, 2012."
+    },
+    {
+      "fact_he": "בספטמבר 2012 יצא ספר נפרד של וגנר עם שני מחברים נוספים, Advanced Technical Analysis of ETFs. הוא מרחיב אסטרטגיה מספרו הקודם, ואינו מהדורה של הספר הזה.",
+      "source_url": "https://www.oreilly.com/library/view/advanced-technical-analysis/9781118237311/",
+      "evidence": "תיאור הספר: September 2012, הרחבה של האסטרטגיה מהספר הקודם; מחברים Wagner, Balog, Sincere."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "- [Trading ETFs, Second Edition (Bloomberg Press / Wiley, 2012)](https://www.oreilly.com/library/view/trading-etfs-gaining/9781118109137/)\n- [רשומת קטלוג, Texas A&M University Libraries](https://libcat.library.tamu.edu/Record/in00002785890/TOC)",
+  "notes": "לא נמצאה מהדורה שלישית. זו היעדרות ממצא ולא אישור מפורש של ההוצאה. ספר ההמשך מספטמבר 2012 הוא ספר אחר, ולכן לא הומלץ להוסיף אותו לסיכום. דף O'Reilly מציג את טקסט ההוצאה."
+}
