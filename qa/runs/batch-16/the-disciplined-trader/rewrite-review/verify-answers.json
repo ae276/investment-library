@@ -1,0 +1,53 @@
+{
+  "book": "the-disciplined-trader",
+  "run": "batch-16",
+  "round": "answers",
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "checks": {
+    "body": "זהה ל-HEAD, כולל פרק המקורות. לכן אין הכרעות answers, והציטוטים לא השתנו.",
+    "front_matter": "blurb (q1) בלבד, מילה במילה לפי ההמלצה.",
+    "blurb_vs_copy": [
+      {
+        "url": "book-copy",
+        "page": "שורות 209-211",
+        "excerpt": "the mental resources you use to get what you want in your everyday life will not work in the trading environment"
+      },
+      {
+        "url": "book-copy",
+        "page": "שורה 999",
+        "excerpt": "I do not offer a trading system in this book."
+      },
+      {
+        "url": "book-copy",
+        "page": "שורות 6764-7384",
+        "excerpt": "STEP ONE: STAYING FOCUSED ON ... STEP SEVEN: LEARNING TO"
+      }
+    ],
+    "risk": "ב-blurb אין ציווי לקורא ואין המלצת השקעה.",
+    "later_editions": "לא נוסף מידע ממהדורות מאוחרות בסבב הזה.",
+    "glossary": "נוספו ערכי batch-16 כטיוטות. הצורות תואמות לגוף, עד כדי יידוע, ריבוי וניקוד. שום ערך קיים לא נמחק ולא שונה, מלבד הרחבת scope.",
+    "lint": "[]"
+  },
+  "score_basis": "coverage ירד רק בגלל ה-blurb החסר, ועכשיו 5.",
+  "notes": [
+    "במילון נוסף \"הערכה עצמית\"; בגוף הצורה מיודעת (\"ההערכה העצמית\"). תקין."
+  ],
+  "summary": "הגוף לא השתנה. נוסף blurb לפי ההמלצה, וכל טענה בו נמצאת בעותק ובגוף. lint נקי וכל השערים עוברים."
+}

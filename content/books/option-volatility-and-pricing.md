@@ -4,9 +4,11 @@ title: Option Volatility and Pricing
 title_he: תנודתיות ותמחור אופציות
 author: Sheldon Natenberg
 author_he: שלדון נטנברג
+subtitle: "המהדורה השנייה, 1994"
 year: 1988
 category: derivatives-quant
 status: planned
+blurb: "שלדון נטנברג, שכתב את הספר כסוחר ברצפת המסחר, מסביר למה באופציות לא מספיק לצדוק לגבי הכיוון. הוא מראה איך התנודתיות קובעת את ערכה של אופציה, איך מודדים את הסיכונים ומשאירים מרחב לטעות. בסוף הוא בוחן היכן המודלים עצמם נשברים."
 note: אופציות מעיני סוחר
 qa_status: needs-decision
 qa_date: 2026-12-25

@@ -1,0 +1,53 @@
+{
+  "book": "liars-poker-michael-lewis",
+  "run": "batch-16",
+  "round": "answers",
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "checks": {
+    "body": "זהה ל-HEAD, כולל פרק המקורות. לכן אין הכרעות answers, והציטוטים לא השתנו.",
+    "front_matter": "blurb (q1) ו-note (q2) בלבד, מילה במילה לפי ההמלצות. q3 (הסתמכות על העותק) לא דרשה שינוי.",
+    "blurb_vs_copy": [
+      {
+        "url": "book-copy",
+        "page": "שורות 8229, 8649",
+        "excerpt": "when it fired Lewie Ranieri, it scattered the shards"
+      },
+      {
+        "url": "book-copy",
+        "page": "שורה 8834",
+        "excerpt": "From this lofty promontory, I watched the crash of 1987."
+      },
+      {
+        "url": "book-copy",
+        "page": "אפילוג, עמודים 235-236",
+        "excerpt": "having lost my need to stay at Salomon Brothers, I discovered a need to leave"
+      }
+    ],
+    "risk": "ב-blurb אין ציווי לקורא ואין המלצת השקעה.",
+    "later_editions": "לא נוסף מידע ממהדורות מאוחרות בסבב הזה.",
+    "glossary": "נוספו ערכי batch-16 כטיוטות. הצורות תואמות לגוף, עד כדי יידוע, ריבוי וניקוד. שום ערך קיים לא נמחק ולא שונה, מלבד הרחבת scope.",
+    "lint": "[]"
+  },
+  "score_basis": "q1 ו-q2 נסגרו, ולכן נאמנות ולשון 5. הקראה 4 בגלל audio-15 (פיברו) ו-audio-16 (ווט), minor שנדחו.",
+  "notes": [
+    "במילון נוסף AT&T בכתיב \"איי טי אנד טי\", כמו בגוף, לצד ערך קיים (draft, לספר אחר) בכתיב \"אי טי אנד טי\". כדאי לאחד בהמשך. אינו מוריד ציון."
+  ],
+  "summary": "הגוף לא השתנה. ה-blurb וה-note הוחלפו לפי ההמלצות ותואמים לגוף ולעותק. lint נקי וכל השערים עוברים."
+}

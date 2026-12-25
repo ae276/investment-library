@@ -1,0 +1,58 @@
+{
+  "book": "the-master-swing-trader",
+  "run": "batch-16",
+  "round": "answers",
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "checks": {
+    "body": "זהה ל-HEAD, כולל פרק המקורות. לכן אין הכרעות answers, והציטוטים לא השתנו.",
+    "front_matter": "blurb (q1) בלבד, מילה במילה לפי ההמלצה. q2 (מילון): כל 28 המועמדים שב-rewrite-map.json נמצאים ב-qa/glossary.yml.",
+    "blurb_vs_copy": [
+      {
+        "url": "book-copy",
+        "page": "שורות 502-503",
+        "excerpt": "this complex world of chart patterns was really built upon a single unified structure"
+      },
+      {
+        "url": "book-copy",
+        "page": "שורה 892",
+        "excerpt": "The twin engines of greed and fear fuel the creation of market opportunity."
+      },
+      {
+        "url": "book-copy",
+        "page": "שורות 5205-5206",
+        "excerpt": "never enter a trade without knowing the exit"
+      },
+      {
+        "url": "book-copy",
+        "page": "שורות 8554-8608",
+        "excerpt": "7-BELLS CHARACTERISTICS, ובו שבע תבניות"
+      }
+    ],
+    "risk": "ב-blurb אין ציווי לקורא ואין המלצת השקעה.",
+    "later_editions": "לא נוסף מידע ממהדורות מאוחרות בסבב הזה.",
+    "glossary": "נוספו ערכי batch-16 כטיוטות. הצורות תואמות לגוף, עד כדי יידוע, ריבוי וניקוד. שום ערך קיים לא נמחק ולא שונה, מלבד הרחבת scope.",
+    "lint": "[]"
+  },
+  "score_basis": "כיסוי 4 ירד בגלל ה-blurb החסר ולשון 4 בגלל אישור המונחים. שתי השאלות נסגרו.",
+  "notes": [
+    "מונחי q2 נרשמו במילון ב-status: draft, כמו כל תוספות הסבב, אף שהשאלה הייתה על אישורם. אם הנוהג הוא לסמן approved אחרי תשובה, זה עדכון של המתזמר."
+  ],
+  "summary": "הגוף לא השתנה. נוסף blurb לפי ההמלצה, וכל טענה בו נמצאת בעותק ובגוף. מונחי פארלי נוספו למילון. lint נקי וכל השערים עוברים."
+}

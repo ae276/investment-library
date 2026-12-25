@@ -1,0 +1,21 @@
+{
+  "book": "how-to-day-trade-for-a-living",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הגוף זהה לחלוטין למצב שאחרי סבב 1. ה-blurb וה-subtitle זהים לנוסחים שאושרו (q1, q2), ו-year נשאר 2015. נבדק מול העותק: 16 אחוז אחרי חצי שנה (שורה 172), תשע אסטרטגיות (114-123), ודוגמאות עד 9 במרץ 2017 (2317). ב-blurb אין הבטחת רווח או המלצה. מונחי הספר נוספו ל-glossary.yml כטיוטות. lint נקי."
+}

@@ -1,0 +1,60 @@
+{
+  "book": "option-volatility-and-pricing",
+  "run": "batch-16",
+  "round": "answers",
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "checks": {
+    "body": "זהה ל-HEAD, כולל פרק המקורות. לכן אין הכרעות answers, והציטוטים לא השתנו.",
+    "front_matter": "blurb (q1) ו-subtitle (q2) בלבד, מילה במילה לפי ההמלצות. year נשאר 1988, לפי q2.",
+    "blurb_vs_copy": [
+      {
+        "url": "book-copy",
+        "page": "pdf 11, הקדמה למהדורה הראשונה",
+        "excerpt": "colored by the author's personal experiences as a floor trader"
+      },
+      {
+        "url": "book-copy",
+        "page": "pdf 49, שורות 1922-1923",
+        "excerpt": "not only must he be right about market direction, he must also be right about market speed"
+      },
+      {
+        "url": "book-copy",
+        "page": "שורות 12, 42, 435",
+        "excerpt": "© 1994; Preface to the Second Edition; June 1994"
+      },
+      {
+        "url": "book-copy",
+        "page": "שורה 208, תוכן העניינים",
+        "excerpt": "Models and the Real World 385"
+      }
+    ],
+    "risk": "ב-blurb אין ציווי לקורא ואין המלצת השקעה.",
+    "later_editions": "לא נוסף מידע ממהדורות מאוחרות בסבב הזה.",
+    "glossary": "נוספו ערכי batch-16 כטיוטות. הצורות תואמות לגוף, עד כדי יידוע, ריבוי וניקוד. שום ערך קיים לא נמחק ולא שונה, מלבד הרחבת scope.",
+    "lint": "[]"
+  },
+  "score_basis": "דיוק עלה ל-5 כי q2 נסגרה.",
+  "notes": [
+    "הפרט ב-blurb שנטנברג כתב כסוחר ברצפת המסחר נכון לפי העותק (הקדמה למהדורה הראשונה), אבל אינו נאמר בגוף. אין סתירה, ולכן אינו מוריד ציון.",
+    "שתי שורות התגיות הזרות שדווחו ב-verify-1 כבר אינן בסוף הקובץ.",
+    "במילון נוסף Black-Scholes (Natenberg) בכתיב \"בלאק ושולס\", כמו בגוף, לצד ערך קיים (draft, לספר אחר) בכתיב \"בלק ושולס\". כדאי לאחד בהמשך. אינו מוריד ציון."
+  ],
+  "summary": "הגוף לא השתנה. נוספו blurb ו-subtitle לפי ההמלצות. שניהם תואמים לעותק ואינם סותרים את הגוף. lint נקי וכל השערים עוברים."
+}

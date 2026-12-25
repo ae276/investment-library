@@ -1,0 +1,21 @@
+{
+  "book": "technical-analysis-for-the-trading-professional",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הגוף זהה לחלוטין למצב שאחרי סבב 1. ה-blurb וה-note זהים לנוסחים שאושרו (q1, q2). נבדק מול העותק: טווחי RSI בשוק עולה ויורד (שורות 560-575), יעדי מחיר (פרקים 8 עד 10), והמדד המורכב שנחשף במלואו (184-185, 463). החוסר בעמודים 400-401 התקבל ב-q3 וכתוב בפרק המקורות. מונחי הספר נוספו ל-glossary.yml כטיוטות. lint נקי."
+}

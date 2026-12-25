@@ -1,0 +1,21 @@
+{
+  "book": "trading-etfs",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "הגוף זהה לחלוטין למצב שאחרי סבב 1. ב-front matter נוסף רק blurb, זהה לנוסח שאושר ב-q1. נבדק מול העותק: קרן הגידור מורפיאוס (שורה 253), ועשר קניות ועשר מכירות בחסר בכסף אמיתי (303-307). ההפסדים אומתו בסבב 1. מונחי הספר נוספו ל-glossary.yml כטיוטות. ממצא ה-lint היחיד, ETF, הוא חלק משם הספר המקורי והתקבל. הקראה נשארת 4 בגלל audio-03 (minor) שנדחה."
+}
