@@ -1,0 +1,9 @@
+{
+  "book": "building-reliable-trading-systems",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 5, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל שינוי בקובץ תואם הכרעה, כל ההכרעות שהתקבלו הוחלו, ה-front matter לא השתנה ו-lint נקי. השינויים העובדתיים אומתו מול העותק, ובהם האזהרה על הוספה לעסקה מפסידה (שורות 7700-7702), המינוף שמאחורי 34 האחוזים (9973-9975, 10130-10151), פחות עסקאות לטווח קצר (1001-1005) וטבלאות 5.10, 9.15 ו-16.1. שני קישורי המקורות נבדקו ומתארים את הספר הזה. נאמנות 4 בגלל fidelity-09 שנדחה (minor), ועברית 4 כי שאלת המונחים q2 עדיין פתוחה אצל אסף. גם q1 (blurb) פתוחה."
+}

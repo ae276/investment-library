@@ -1,0 +1,47 @@
+{
+  "book": "building-reliable-trading-systems",
+  "reviewer": "qa-audio",
+  "scores": {
+    "audio": 4
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "ממצאי lint: 0. נוספו 2. הבולט: \"מכר של פיטשן\" עלול להיקרא \"מֶכֶר\".",
+  "findings": [
+    {
+      "id": "audio-01",
+      "reviewer": "qa-audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "quote": "הדוגמה הראשונה היא מכר של פיטשן",
+        "paragraph": 6
+      },
+      "problem": "\"מכר\" בלי ניקוד נקרא בקלות מֶכֶר או מָכַר, וההקשר לא מכריע לפני סוף המשפט הבא.",
+      "proposal": {
+        "old": "הדוגמה הראשונה היא מכר של פיטשן. הוא פיתח",
+        "new": "הדוגמה הראשונה היא של אדם שפיטשן מכיר. האיש פיתח"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "audio-02",
+      "reviewer": "qa-audio",
+      "dimension": "audio",
+      "rule": "judgment",
+      "severity": "minor",
+      "location": {
+        "quote": "ומדבר ממש על קשר",
+        "paragraph": 12
+      },
+      "problem": "באוזן \"קשר\" נשמע כזיקה או חיבור, ולא כקנוניה.",
+      "proposal": {
+        "old": "ומדבר ממש על קשר.",
+        "new": "ומדבר ממש על קנוניה."
+      },
+      "confidence": 0.75
+    }
+  ]
+}

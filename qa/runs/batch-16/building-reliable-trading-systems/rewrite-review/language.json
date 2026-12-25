@@ -1,0 +1,59 @@
+{
+  "book": "building-reliable-trading-systems",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "עברית מדויקת וקריאה, והמונחים מוסברים. משפט אחד על גודל המדגם עלול להישמע הפוך מהכוונה, ויש כמה בחירות מילים לתיקון.",
+  "glossary_candidates": [
+    { "en": "Keith Fitschen", "he": "קית' פיטשן", "variants": [] },
+    { "en": "Build, Rebuild, and Compare", "he": "מבחן הבנייה מחדש", "variants": [] },
+    { "en": "gain-to-pain ratio", "he": "יחס הרווח לכאב", "variants": [] },
+    { "en": "start-trade draw-down", "he": "הירידה מתחילת המסחר", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 9, "quote": "ולכן היא זקוקה לפחות עסקאות כדי להיות אמינה" },
+      "problem": "\"לפחות עסקאות\" נקרא \"לְפָחוֹת\" (לכל הפחות), והמשמעות מתהפכת או נשברת.",
+      "proposal": { "old": "ולכן היא זקוקה לפחות עסקאות כדי להיות אמינה", "new": "ולכן די לה בפחות עסקאות כדי להיות אמינה" },
+      "confidence": 0.88
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "נתונים הם משאב חסר" },
+      "problem": "\"משאב חסר\" פירושו משאב שאיננו. הכוונה למשאב מוגבל.",
+      "proposal": { "old": "נתונים הם משאב חסר", "new": "נתונים הם משאב נדיר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "ומדבר ממש על קשר" },
+      "problem": "\"קשר\" נשמע כ\"חיבור\", ולא ברור שהכוונה לקנוניה.",
+      "proposal": { "old": "ומדבר ממש על קשר.", "new": "ומדבר ממש על קנוניה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 5, "quote": "צריכה לעבור את הירידה המרבית" },
+      "problem": "לגבי גודל, \"לעלות על\" ברור יותר מ\"לעבור\".",
+      "proposal": { "old": "צריכה לעבור את הירידה המרבית", "new": "צריכה לעלות על הירידה המרבית" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 26, "quote": "יחס הרווח לכאב עבר בעקבות שני הכללים" },
+      "problem": "\"עבר מ... ל...\" פחות ברור מ\"עלה\".",
+      "proposal": { "old": "יחס הרווח לכאב עבר בעקבות שני הכללים", "new": "יחס הרווח לכאב עלה בעקבות שני הכללים" },
+      "confidence": 0.75
+    }
+  ]
+}
