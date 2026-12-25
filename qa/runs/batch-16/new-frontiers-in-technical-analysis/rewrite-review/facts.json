@@ -1,0 +1,59 @@
+{
+  "book": "new-frontiers-in-technical-analysis",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 59 הפסקאות נבדקו מול הקטעים המתאימים בעותק: כ-230 טענות (הערכה, לא ספירה מדויקת). 3 סותרות את העותק (אחת major, שתיים minor), 2 אינן מדויקות בניסוח (minor), 0 לא ניתנות לאימות, והשאר אומתו. הייחוס לכותב הפרק נכון בכל הפסקאות, ושבעת הציטוטים נמצאו בעותק אצל הדובר הנכון. לא נדרש חיפוש ברשת. ב-later-editions.json ההמלצה היא none ואין proposed_he, ולכן לא היה מה לבדוק שם. לא נקראו קטעים בעותק שהמיפוי אינו מפנה אליהם (למשל שורות 985-1090, 4505-4660, 5420-5685, 8400-8560).",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 48, "quote": "שדשדש סביב אלף שלוש מאות וחמישה עשר דולר, ומתחתיו חור" },
+      "problem": "1,315 דולר אינו המחיר שסביבו הזהב דשדש. בספר זו התמיכה בגבול התחתון של דשדוש בן כמה חודשים, שהמחיר יורד לבדוק, והחור נמצא מתחתיה. הניסוח הנוכחי גם מטשטש את התוכנית שאחריו, כי 'הגבול' שבה הוא בדיוק המחיר הזה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 10075-10076: \"Gold has been in a multimonth consolidation and is testing the unfair lows\"; שורה 10130: \"On a break below the $1,315 support\"" },
+      "proposal": { "old": "שדשדש סביב אלף שלוש מאות וחמישה עשר דולר, ומתחתיו חור", "new": "שדשדש כמה חודשים וירד עד לתמיכה באלף שלוש מאות וחמישה עשר דולר, ומתחתיה חור" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "כי כל דור של משקיעים לומד מחדש את טעויות קודמו" },
+      "problem": "סיאנה כותב שהדור החדש חוזר על החלטות קודמיו, גם הנכונות וגם השגויות. הסיכום משאיר רק את הטעויות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 499-501: \"repeat many of the same investment and trading decisions, both correct and incorrect, as did previous generations\"" },
+      "proposal": { "old": "כי כל דור של משקיעים לומד מחדש את טעויות קודמו", "new": "כי כל דור של משקיעים חוזר על רבות מההחלטות של קודמו, נכונות ושגויות כאחד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "מרכזי במיוחד הוא מתנד מהיר" },
+      "problem": "נוקס מייחס את החשיבות הגדולה ביותר לקו חוזק המגמה (TSB) ולא למתנד המהיר. את המתנד המהיר הוא מתאר כאחד הרכיבים העיקריים של האיתותים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 10577-10578: \"ATM Trigger TSB (Trend Strength Bar) Line, the last of which is the most important\"; שורות 10692-10693: \"one of the main components of the X Signals\"" },
+      "proposal": { "old": "מרכזי במיוחד הוא מתנד מהיר", "new": "אחד הרכיבים העיקריים הוא מתנד מהיר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "הסתכם בטבלה שלו ברווח של יותר ממאה ושבעה אחוזים" },
+      "problem": "המספר נכון לפי הטבלה, אבל הוא חיבור פשוט של אחוזי שבע התקופות (5.70- ועוד 36.43 ועוד 42.59 ועוד 39.17 ועוד 4.38 פחות 12.89 ועוד 3.60) ולא תשואה מצטברת. המשפט הבא משווה אותו לתשואת קנייה והחזקה, ולכן המאזין ישווה שני גדלים שונים. המיפוי מציין זאת, אך הטקסט המוקרא לא.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4283-4294, טבלה 3.6: \"Moving with the Bias = 107.58%\", \"Buy and Hold= –12.09%\"" },
+      "proposal": { "old": "מעבר בין החזקה למכירה בחסר במדד האס אנד פי חמש מאות הסתכם בטבלה שלו ברווח של יותר ממאה ושבעה אחוזים.", "new": "הוא בדק מעבר בין החזקה למכירה בחסר במדד האס אנד פי חמש מאות. סכום האחוזים של שבע התקופות בטבלה שלו הוא יותר ממאה ושבעה. זה חיבור פשוט, ולא תשואה מצטברת." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "בהכנסת גרף הנרות של סטיב ניסון למסכים בצפון אמריקה" },
+      "problem": "הניסוח נשמע כאילו ניסון המציא את גרף הנרות. לפי נוקס, ניסון למד שיטה קיימת כשעבד בטוקיו וחיפש ספק גרפים שיאמץ אותה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 10494-10495: \"while working for Merrill Lynch in Tokyo in the late 1980s, learned a new charting method unknown in the United States and Europe\"" },
+      "proposal": { "old": "בהכנסת גרף הנרות של סטיב ניסון למסכים בצפון אמריקה", "new": "בהכנסת גרף הנרות, שסטיב ניסון למד בטוקיו, למסכים בצפון אמריקה" },
+      "confidence": 0.75
+    }
+  ]
+}

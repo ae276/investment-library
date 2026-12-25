@@ -1,0 +1,71 @@
+{
+  "book": "new-frontiers-in-technical-analysis",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית בהירה ואחידה, והשמות תואמים את הצורות שכבר במילון. נמצאו כמה מילים דו-משמעיות בלי ניקוד ושגיאת תחביר קטנה.",
+  "glossary_candidates": [
+    { "en": "Paul Ciana", "he": "פול סיאנה", "variants": [] },
+    { "en": "Julius de Kempenaer", "he": "יוליוס דה קמפנאר", "variants": [] },
+    { "en": "Philip Erlanger", "he": "פיליפ ארלנגר", "variants": [] },
+    { "en": "Cynthia Kase", "he": "סינתיה קייס", "variants": [] },
+    { "en": "Andrew Kezeli", "he": "אנדרו קזלי", "variants": [] },
+    { "en": "Rick Knox", "he": "ריק נוקס", "variants": [] },
+    { "en": "Relative Rotation Graph", "he": "גרף הרוטציה היחסית", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "בכל חצי שעה מקבלת אות" },
+      "problem": "תחביר: עם \"בכל\" אין למשפט נושא.",
+      "proposal": { "old": "בכל חצי שעה מקבלת אות", "new": "כל חצי שעה מקבלת אות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "בתחילה הוא סימן מגמה בעזרת שני ממוצעים" },
+      "problem": "\"הוא סימן מגמה\" נקרא \"הוא סִימָן למגמה\".",
+      "proposal": { "old": "בתחילה הוא סימן מגמה בעזרת", "new": "בתחילה הוא זיהה מגמה בעזרת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "שבעים וחמישה אחוזים מהפניות" },
+      "problem": "\"מהפניות\" נקרא בקלות כ\"פְּנִיּוֹת\" (בקשות). בהמשך הפסקה כתוב \"תפניות\".",
+      "proposal": { "old": "שבעים וחמישה אחוזים מהפניות", "new": "שבעים וחמישה אחוזים מהתפניות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "קנה, והצבעים נשארו דוביים?" },
+      "problem": "\"קנה\" בראש משפט שאלה נקרא כציווי או כשם עצם.",
+      "proposal": { "old": "קנה, והצבעים נשארו דוביים?", "new": "ומה אם קנה, והצבעים נשארו דוביים?" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "סיאנה עבד כשנכתב הספר בבלומברג" },
+      "problem": "סדר מילים: נשמע כאילו הספר נכתב בבלומברג.",
+      "proposal": { "old": "סיאנה עבד כשנכתב הספר בבלומברג", "new": "כשנכתב הספר עבד סיאנה בבלומברג" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 50, "quote": "גם על שלב ההבשלה של האיזון נדרש לדבריו שיקול דעת" },
+      "problem": "מילת היחס \"על\" מגושמת כאן.",
+      "proposal": { "old": "גם על שלב ההבשלה של האיזון", "new": "גם בשלב ההבשלה של האיזון" },
+      "confidence": 0.75
+    }
+  ]
+}
