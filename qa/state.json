@@ -813,7 +813,18 @@
       "state": "pending"
     },
     "liars-poker-michael-lewis": {
-      "state": "pending"
+      "state": "needs-decision",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.6
     },
     "lifecycle-investing": {
       "state": "pending"
@@ -1796,7 +1807,18 @@
       "state": "pending"
     },
     "trading-in-the-zone-mark-douglas": {
-      "state": "pending"
+      "state": "needs-decision",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.4
     },
     "trend-following-michael-covel": {
       "state": "approved-after-fixes",
@@ -2777,6 +2799,146 @@
         "audio": 5
       },
       "weighted": 5
+    },
+    "option-volatility-and-pricing": {
+      "state": "needs-decision",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.7
+    },
+    "the-disciplined-trader": {
+      "state": "needs-decision",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.8
+    },
+    "the-master-swing-trader": {
+      "state": "needs-decision",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.7
+    },
+    "the-master-swing-trader-toolkit": {
+      "state": "needs-decision",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.9
+    },
+    "option-spread-strategies": {
+      "state": "needs-decision",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.7
+    },
+    "building-reliable-trading-systems": {
+      "state": "needs-decision",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.7
+    },
+    "new-frontiers-in-technical-analysis": {
+      "state": "needs-decision",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.4
+    },
+    "trading-etfs": {
+      "state": "needs-decision",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 5,
+        "audio": 4
+      },
+      "weighted": 4.7
+    },
+    "technical-analysis-for-the-trading-professional": {
+      "state": "needs-decision",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.8
+    },
+    "how-to-day-trade-for-a-living": {
+      "state": "needs-decision",
+      "date": "2026-12-25",
+      "run": "batch-16",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.7
     }
   }
 }
