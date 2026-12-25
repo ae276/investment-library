@@ -14,7 +14,7 @@ audio:
   file: liars-poker-michael-lewis.mp3
 cover: liars-poker-michael-lewis.jpg
 added: 2026-11-17
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-25
 ---
 

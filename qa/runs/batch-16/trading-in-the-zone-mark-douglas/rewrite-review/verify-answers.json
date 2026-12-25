@@ -1,0 +1,36 @@
+{
+  "book": "trading-in-the-zone-mark-douglas",
+  "run": "batch-16",
+  "round": "answers",
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "baseline": "ההשוואה נעשתה מול origin/qa/batch-16, כי התשובות כבר נכנסו לקומיט.",
+    "body": "שלושה שינויים בלבד, כולם מ-q2 וכולם מכוסים בהכרעות answers: שם הספר במשפט הפותח, הסבר הכותרת, ושם הספר בפסקת הסיום. פרק המקורות לא השתנה ואינו מזכיר את השם הישן. השם הישן לא נשאר בקובץ.",
+    "front_matter": "year: 2000 (q1), title_he: מסחר בזון (q2) ו-blurb (q3), מילה במילה לפי ההמלצות. שום שדה אחר לא השתנה.",
+    "facts_vs_copy": [
+      { "change": "year", "evidence": { "url": "book-copy", "page": "דף הזכויות, שורה 25", "excerpt": "© 2000 by Prentice Hall" } },
+      { "change": "הזוֹן כמצב נפשי שמוכר מהספורט", "evidence": { "url": "book-copy", "page": "39-40, שורות 1272-1278", "excerpt": "similar to the state of mind many great athletes describe as a \"zone.\"" } },
+      { "change": "blurb: דרך החשיבה", "evidence": { "url": "book-copy", "page": "שורה 215", "excerpt": "the consistent winners think differently from everyone" } },
+      { "change": "blurb: אינו מציע שיטה, ומניח שיש אחת", "evidence": { "url": "book-copy", "page": "12, שורות 278-280", "excerpt": "I do not offer a trading system ... I assume that you already have your own system" } },
+      { "change": "blurb: חמש אמיתות יסוד", "evidence": { "url": "book-copy", "page": "שורה 3330", "excerpt": "consists of five fundamental truths" } },
+      { "change": "blurb: שבעה עקרונות", "evidence": { "url": "book-copy", "page": "שורה 4815", "excerpt": "These beliefs are the seven principles of consistency." } },
+      { "change": "blurb: עשרים עסקאות", "evidence": { "url": "book-copy", "page": "שורה 5080", "excerpt": "a sample size of 20 trades or more" } }
+    ],
+    "risk": "ב-blurb אין ציווי לקורא ואין המלצת השקעה, והוא תואם לגוף. שלושה משפטים, לפי הכלל.",
+    "later_editions": "לא נוסף מידע ממהדורות מאוחרות (recommendation: none).",
+    "glossary": "שני הערכים קיימים: \"Trading in the Zone (title)\" = מסחר בַּזוֹן, ו-\"the zone (Douglas's term)\" = הזוֹן. הם תואמים לגוף, והקובץ תקין כ-YAML.",
+    "lint": "0 ממצאים. הניקוד החלקי אחיד, ולא נוספו ציטוטים."
+  },
+  "score_basis": "ב-verify-1 ירדו accuracy בגלל q1, fidelity בגלל q3 ו-language בגלל q2. שלוש השאלות נענו והוחלו, ולכן שלושתם 5. שאר הציונים ללא שינוי.",
+  "notes": [
+    "ידוע ומכוון: trade-what-you-see, שכבר הוקלט כגרסה סופית, עדיין אומר \"מסחר באזור\".",
+    "בזמן הבדיקה ערכי batch-16 ב-qa/glossary.yml היו רק בעותק העבודה, ועדיין לא בקומיט.",
+    "סגנון, לא חוסם, מ-verify-1: \"הוא רואה בתרגיל הוצאה על לימודים\" עלול להישמע כמתייחס לסוחר. לא השתנה."
+  ],
+  "summary": "שלוש התשובות של אסף הוחלו במדויק, ואין שינוי אחר בגוף או ב-front matter. כל טענה ב-blurb נמצאת בעותק, lint נקי וכל השערים עוברים."
+}
