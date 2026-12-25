@@ -1,0 +1,67 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 5,
+    "severity": "minor",
+    "location": {
+      "paragraph": 13,
+      "quote": "הליש\"ט"
+    },
+    "problem": "ראשי תיבות שאינם ברשימת המוכרים; לכתוב במלואם",
+    "confidence": 1
+  },
+  {
+    "id": "lint-02",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 5,
+    "severity": "minor",
+    "location": {
+      "paragraph": 13,
+      "quote": "הליש\"ט"
+    },
+    "problem": "ראשי תיבות שאינם ברשימת המוכרים; לכתוב במלואם",
+    "confidence": 1
+  },
+  {
+    "id": "lint-03",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 5,
+    "severity": "minor",
+    "location": {
+      "paragraph": 13,
+      "quote": "הליש\"ט"
+    },
+    "problem": "ראשי תיבות שאינם ברשימת המוכרים; לכתוב במלואם",
+    "confidence": 1
+  },
+  {
+    "id": "lint-04",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 5,
+    "severity": "minor",
+    "location": {
+      "paragraph": 33,
+      "quote": "הליש\"ט"
+    },
+    "problem": "ראשי תיבות שאינם ברשימת המוכרים; לכתוב במלואם",
+    "confidence": 1
+  },
+  {
+    "id": "lint-05",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 5,
+    "severity": "minor",
+    "location": {
+      "paragraph": 72,
+      "quote": "הליש\"ט"
+    },
+    "problem": "ראשי תיבות שאינם ברשימת המוכרים; לכתוב במלואם",
+    "confidence": 1
+  }
+]
