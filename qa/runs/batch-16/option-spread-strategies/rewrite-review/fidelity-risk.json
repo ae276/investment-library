@@ -1,0 +1,229 @@
+{
+  "book": "option-spread-strategies",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: לכל מבנה של אופציות מתאימה תחזית של כיוון, עוצמה, זמן ותנודתיות, וכשהתחזית מתבדה יוצאים. הסיכום מציג אותה נכון. כל 44 הפסקאות נבדקו מול העותק: לא נמצאו תוכן מומצא, עמדה הפוכה או ייעוץ, ושבעת הציטוטים קצרים ונאמנים. הפסד בלתי מוגבל או ניכר נאמר בפסקאות של כל המבנים הפתוחים, אבל המפה שבפסקה 43 מזכירה סיכון פתוח רק בפער יחס, וזה הממצא המהותי היחיד. שאר הממצאים הם סייגים שנשמטו, כללים בלי ייחוס וניסוחים.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 43, "quote": "או צווארון כשהתזמון אינו ודאי." },
+      "problem": "המפה מסמנת סיכון פתוח רק בפער יחס, ולכן משתמע ששאר המבנים בה מוגבלים. לפי הספר, בצווארון כהימור ההפסד בעלייה אינו מוגבל, ובצווארון הפוך הוא ניכר. זה הקטע שהמאזין יזכור כמדריך בחירה, ולכן הסיכון צריך להיאמר גם כאן.",
+      "evidence": { "url": "book-copy", "location": "chapter 3, lines 3604, 4275-4277", "excerpt": "this comes at a price: the severe risk of a naked short option position in the opposite direction of the forecast" },
+      "proposal": { "old": "או צווארון כשהתזמון אינו ודאי.", "new": "או צווארון כשהתזמון אינו ודאי, למי שמוכן לסיכון פתוח בכיוון ההפוך." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "או פער זמן מכור." },
+      "problem": "פער זמן מכור מופיע במפה לצד אוכף וסטרנגל קנויים, שהפסדם ידוע מראש, בלי לציין שההפסד בו אינו ידוע מראש ושאחרי הפקיעה הקרובה הוא עלול להיות בלתי מוגבל.",
+      "evidence": { "url": "book-copy", "location": "chapter 6, lines 7878-7880, 9022-9024", "excerpt": "a short calendar spread involves potentially unlimited (for calls) or substantial (for puts) risk after the expiration of the near-term long option" },
+      "proposal": { "old": "או פער זמן מכור.", "new": "או פער זמן מכור, שההפסד בו אינו ידוע מראש, ועלול להיות בלתי מוגבל אם מחזיקים אותו אחרי הפקיעה הקרובה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "והשלישי מעדיף שתתחזק." },
+      "problem": "אוכף וסטרנגל מכורים, המבנים המסוכנים ביותר לשוק מדשדש, חסרים מהמפה. מי שמשתמש בה לא ישמע שהם מתאימים לאותה תחזית, אך בסיכון בלתי מוגבל.",
+      "evidence": { "url": "book-copy", "location": "chapter 4, lines 5982-5984", "excerpt": "They also have unlimited risk and limited profit potential, but have positive time decay" },
+      "proposal": { "old": "והשלישי מעדיף שתתחזק.", "new": "והשלישי מעדיף שתתחזק. גם מכירה של אוּכָּף או סטרנגל נשענת על דשדוש, אבל הסיכון בה אינו מוגבל." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "מוצא את מקומו ברכש המכוסה." },
+      "problem": "המשפט מציג את הרכש המכוסה כמקום הטבעי של מחזיק מניות, בלי הסיכון שהמחברים מדגישים. זה גם הניסוח הקרוב ביותר להמלצה בסיכום, אם כי אינו ייעוץ.",
+      "evidence": { "url": "book-copy", "location": "chapter 1, lines 1547-1550", "excerpt": "This means there can be large risk to the downside with limited upside potential" },
+      "proposal": { "old": "מוצא את מקומו ברכש המכוסה.", "new": "הוא מי שהמחברים מכוונים אליו את הרכש המכוסה, אבל בירידה חדה ההפסד שלו עלול להיות גדול." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "כשמחברים את הפרקים מתקבלת מפה לפי תחזית." },
+      "problem": "המפה היא ריכוז של הסיכום ואינה בספר. זה נאמר רק בפרק המקורות, שאינו מוקרא, והמאזין עלול לחשוב שזו טבלה של המחברים.",
+      "evidence": { "url": "book-copy", "location": "synthesis of lines 1044-1062, 1699-1708, 3588-3594, 4968-4978, 6379-6386, 8421-8479, 9338-9355, 10778-10793", "excerpt": "Vertical spreads are directional strategies typically employed under the following circumstances" },
+      "proposal": { "old": "כשמחברים את הפרקים מתקבלת מפה לפי תחזית.", "new": "המפה הבאה אינה מופיעה בספר. זהו ריכוז של הסיכום, לפי התחזית שהמחברים מתאימים לכל מבנה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "אירוע שגורם לקפיצה בין יום ליום עלול לא להשאיר זמן לתגובה." },
+      "problem": "הספר קושר לאירוע כזה הפסדים גדולים. בסיכום נשארה רק היעדר ההזדמנות להגיב, בלי התוצאה.",
+      "evidence": { "url": "book-copy", "location": "chapter 7, lines 10269-10272", "excerpt": "leaving no chance to exit the trade or manage risk and exposing the trader to large losses" },
+      "proposal": { "old": "אירוע שגורם לקפיצה בין יום ליום עלול לא להשאיר זמן לתגובה.", "new": "אירוע שגורם לקפיצה בין יום ליום עלול לא להשאיר זמן לתגובה, ולהסתיים בהפסדים גדולים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "גם כאן הסיכון פתוח." },
+      "problem": "הביטוי סיכון פתוח לא הוסבר, והוא חלש מדברי הספר על סטרנגל מכור: הפסד בלתי מוגבל בעלייה וניכר בירידה.",
+      "evidence": { "url": "book-copy", "location": "chapter 4, lines 5251-5252", "excerpt": "Unlimited to the upside; substantial to the downside" },
+      "proposal": { "old": "גם כאן הסיכון פתוח.", "new": "גם כאן ההפסד אינו מוגבל בעלייה, וניכר מאוד בירידה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "וההפסד גדל עם נפילת המניה." },
+      "problem": "לא נאמר עד היכן ההפסד בצווארון הפוך מגיע. בדוגמה של הספר הוא כמעט כל מחיר המימוש של אופציית המכר, 94.75 דולר.",
+      "evidence": { "url": "book-copy", "location": "chapter 3, lines 3675-3676", "excerpt": "Below put strike, then put strike -/+ credit/debit ($95.00 - $0.25 = $94.75)" },
+      "proposal": { "old": "וההפסד גדל עם נפילת המניה.", "new": "וההפסד גדל עם נפילת המניה, עד אפס." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ואם התחזית השתנתה לגמרי, המבנה אינו מתאים עוד וצריך לסגור אותו." },
+      "problem": "נשמטה הדחיפות: המחברים דורשים לנהל את סיכון הירידה בקשיחות, ולצאת או לנטרל מיד כשהתחזית מתבדה.",
+      "evidence": { "url": "book-copy", "location": "chapter 1, lines 1550-1554", "excerpt": "is proven wrong, the trader must exit or neutralize the position immediately" },
+      "proposal": { "old": "ואם התחזית השתנתה לגמרי, המבנה אינו מתאים עוד וצריך לסגור אותו.", "new": "ואם התחזית התבדתה, המחברים דורשים לסגור או לנטרל את העסקה מיד, כי ההפסד בירידה עלול להיות גדול." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "לכן ההמלצה היא לסגור או לגלגל עד יום הפקיעה" },
+      "problem": "שני דברים: לא ברור של מי ההמלצה, ונשמט סיכון שהמחברים מציינים, מימוש מוקדם של האופציה שנמכרה כשהיא עמוק בתוך הכסף. הסיכום אינו מזכיר מימוש מוקדם בשום מקום.",
+      "evidence": { "url": "book-copy", "location": "chapter 6, lines 8805-8806, 9156-9158", "excerpt": "The risk of early exercise of a short deep-in-the-money leg of a time spread also exists" },
+      "proposal": { "old": "לכן ההמלצה היא לסגור או לגלגל עד יום הפקיעה", "new": "המחברים מזכירים גם שאופציה מכורה שנמצאת עמוק בתוך הכסף עלולה להיות ממומשת עוד לפני הפקיעה. לכן הם ממליצים לסגור או לגלגל עד יום הפקיעה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "לפי תיאורם לא קרה שום נזק." },
+      "problem": "הייחוס נכון, אבל בלי סייג המשפט נשמע כעסקה ללא עלות. בפרק עצמו כתוב שהסיכון בכיוון הזה הוא עלות הכניסה.",
+      "evidence": { "url": "book-copy", "location": "chapter 8, lines 11371-11374, 11519-11520", "excerpt": "have risk that is limited to the initial cost of the spread on a large move through the short option strike" },
+      "proposal": { "old": "לפי תיאורם לא קרה שום נזק.", "new": "לפי תיאורם לא קרה שום נזק, אבל אם שולם סכום בכניסה הוא עלול לאבוד." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "ההפסד מתחיל כשהנכס חוצה את מחיר המימוש הנמוך ומתרחק ממנו, והוא עלול" },
+      "problem": "במחיר המימוש הנמוך נמצא הרווח המרבי. ההפסד מתחיל רק מתחת לנקודת האיזון. בדוגמה של הספר מחיר המימוש הוא 855 ונקודת האיזון 848.50.",
+      "evidence": { "url": "book-copy", "location": "chapter 7, lines 9489-9496, 9530-9533", "excerpt": "On the downside: ... / (2 - 1) = $848.50" },
+      "proposal": { "old": "ההפסד מתחיל כשהנכס חוצה את מחיר המימוש הנמוך ומתרחק ממנו, והוא עלול", "new": "מתחת למחיר המימוש הנמוך הרווח הולך ונשחק, וכשהוא נגמר מתחיל הפסד. ההפסד הזה עלול" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "מאותה סיבה הם אינם נותנים נקודת איזון." },
+      "problem": "הספר פשוט אינו מביא נקודת איזון לפער זמן, ואינו מסביר מדוע. הסיבה היא מסקנה של הסיכום, אבל היא מוצגת כנימוק של המחברים.",
+      "evidence": { "url": "book-copy", "location": "chapter 6, lines 7848-7887 (no breakeven line; no mention of break-even in chapter 6)", "excerpt": "Maximum Profit: Cannot be determined" },
+      "proposal": { "old": "מאותה סיבה הם אינם נותנים נקודת איזון.", "new": "גם נקודת איזון אינה מופיעה בפרק." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "הסכנה הגדולה במבנה מצליח היא עוד יום אחד." },
+      "problem": "הקטע, כולל עשרה סנט מול שלושה דולר, צמוד ללשון הספר ונאמר בקול הסיכום. צריך ייחוס.",
+      "evidence": { "url": "book-copy", "location": "chapter 5, lines 7394-7398", "excerpt": "in trying to capture 0.10 worth of time decay ... the trader loses $3.00 worth of accumulated profits" },
+      "proposal": { "old": "הסכנה הגדולה במבנה מצליח היא עוד יום אחד.", "new": "המחברים מתארים פיתוי מוכר במבנה מצליח: להישאר עוד יום אחד." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "את האופציה שנמכרה בצד השני צריך לסגור" },
+      "problem": "כלל מסחר בקול הסיכום, בלי ייחוס למחברים.",
+      "evidence": { "url": "book-copy", "location": "chapter 3, lines 4603-4607", "excerpt": "it is never a good idea to leave short option positions open" },
+      "proposal": { "old": "את האופציה שנמכרה בצד השני צריך לסגור", "new": "את האופציה שנמכרה בצד השני המחברים דורשים לסגור" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "את היציאה צריך לתכנן לפני הכניסה." },
+      "problem": "כלל מסחר בקול הסיכום, בלי ייחוס למחברים.",
+      "evidence": { "url": "book-copy", "location": "chapter 2, line 3101", "excerpt": "Good traders have their exits planned before they enter the trade." },
+      "proposal": { "old": "את היציאה צריך לתכנן לפני הכניסה.", "new": "המחברים דורשים תוכנית יציאה עוד לפני הכניסה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "בחירת המבנה מתחילה בארבעה נתונים" },
+      "problem": "כל הפסקה היא הנחיות בחירה, ואין בה אף ייחוס למחברים.",
+      "evidence": { "url": "book-copy", "location": "chapter 2, lines 2743-2758", "excerpt": "So, how should one structure a vertical spread strategy?" },
+      "proposal": { "old": "בחירת המבנה מתחילה בארבעה נתונים", "new": "לפי המחברים, בחירת המבנה מתחילה בארבעה נתונים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "את האופציות הקנויות ממקמים ליד הגבולות" },
+      "problem": "הנחיות למיקום מחירי המימוש נאמרות בקול הסיכום. הייחוס למחברים מגיע רק לקראת סוף הפסקה.",
+      "evidence": { "url": "book-copy", "location": "chapter 5, lines 7284-7292", "excerpt": "It is also important to locate the wings (the long outer strikes) near the support and resistance levels" },
+      "proposal": { "old": "את האופציות הקנויות ממקמים ליד הגבולות", "new": "לפי המחברים, את האופציות הקנויות ממקמים ליד הגבולות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "גם כאן נדרשים שני גבולות, מחיר וזמן" },
+      "problem": "כלל יציאה בקול הסיכום, בלי ייחוס למחברים.",
+      "evidence": { "url": "book-copy", "location": "chapter 8, lines 11771-11775", "excerpt": "it is important to have both price and time stop-loss levels" },
+      "proposal": { "old": "גם כאן נדרשים שני גבולות, מחיר וזמן", "new": "גם כאן המחברים דורשים שני גבולות, מחיר וזמן" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-20",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "והכללים שלהם לניהול" },
+      "problem": "המילה שלהם מתייחסת תחבירית למבנים שבמשפט הקודם, ולא למחברים. הייחוס של כללי הניהול, שחותמים את הסיכום, נעלם.",
+      "evidence": { "url": "book-copy", "location": "chapter 2, lines 3116-3119", "excerpt": "The simplest and most effective rule in risk management is this" },
+      "proposal": { "old": "והכללים שלהם לניהול", "new": "והכללים של המחברים לניהול" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-21",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "קודם לכן היה הסוחר עלול להישאר עם חלק אחד בלבד ביד." },
+      "problem": "הניסוח מציג את הסיכון להישאר עם חלק אחד כנחלת העבר. בגילויים שבפתח הספר נאמר שלעתים לא ניתן לבצע את כל החלקים יחד, ושסגירה של צד אחד מגדילה את הסיכון.",
+      "evidence": { "url": "book-copy", "location": "Important Disclosures, lines 137-142", "excerpt": "it may be impossible at times to simultaneously execute transactions in all of the options involved in the combination" },
+      "proposal": { "old": "קודם לכן היה הסוחר עלול להישאר עם חלק אחד בלבד ביד.", "new": "בלי זה הסוחר עלול להישאר עם חלק אחד בלבד ביד, וגילוי בפתח הספר מזהיר שגם היום ביצוע של כל החלקים יחד אינו תמיד אפשרי." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-22",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 0, "quote": "blurb (decisions.json, q1)" },
+      "problem": "מידע נוסף לשאלה q1. בנוסח המוצע ל-blurb כתוב שלכל מבנה המחברים מראים כמה ניתן להרוויח ולהפסיד בו. זה אינו נכון בפערי זמן: הרווח המרבי של הקנוי וההפסד המרבי של המכור מוגדרים בספר כבלתי ניתנים לקביעה. שאר הנוסח תואם לספר ולגוף הסיכום.",
+      "evidence": { "url": "book-copy", "location": "chapter 6, lines 7863, 7887", "excerpt": "Maximum Loss: Cannot be determined" },
+      "proposal": "בנוסח שב-q1, במקום \"לכל מבנה הם מראים לאיזו תחזית הוא מתאים, כמה ניתן להרוויח ולהפסיד בו\" לכתוב: \"לכל מבנה הם מראים לאיזו תחזית הוא מתאים, מה הסיכוי ומה הסיכון בו\". להעביר לאסף עם q1.",
+      "confidence": 0.8
+    }
+  ]
+}

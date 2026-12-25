@@ -1,0 +1,9 @@
+{
+  "book": "option-spread-strategies",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 5, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל שינוי תואם הכרעה וכל שינוי עובדתי אומת מול העותק: המפה המסכמת (סיכון מוגבל או פתוח בכל מבנה, ונאמר בקול שהיא סידור של הסיכום), דוגמת הקופסה (4.95 פחות 2.60 הם 2.35, מול 2.45 בשוק) והמספרים שהשתנו. ה-front matter לא השתנה ו-lint נקי. הנאמנות נשארת 4 בגלל שאלת ה-blurb הפתוחה (q1), והעברית 4 בגלל ממצא minor שנדחה (language-03). דף ויילי שנוסף לפרק המקורות לא נפתח בבדיקה הזו (חסום ברשת); פרטיו נבדקו רק מול later-editions.json."
+}

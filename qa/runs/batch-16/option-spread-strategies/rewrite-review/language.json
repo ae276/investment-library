@@ -1,0 +1,25 @@
+{
+  "book": "option-spread-strategies",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית נקייה, והמונחים (פער, אוכף, סטרנגל, צווארון, פער יחס, פער אחורי, וגה) תואמים את Trade Like a Pro. יש רק תיקונים קטנים של בהירות וניסוח.",
+  "findings": [
+    {"id": "language-01", "dimension": "language", "severity": "minor", "location": {"paragraph": 2, "quote": "המונח שבשם הספר מציין"}, "problem": "המאזין אינו יודע על איזה מונח מדובר, כי \"מרווח\" אינו נאמר כאן, ומיד אחר כך נבחרת המילה \"פער\".", "proposal": {"old": "המונח שבשם הספר מציין", "new": "המילה מִרווח, שבשם הספר, מציינת"}, "confidence": 0.85},
+    {"id": "language-02", "dimension": "language", "severity": "minor", "location": {"paragraph": 2, "quote": "היו גדולים יותר מפי שלושה"}, "problem": "כפל השוואה: \"גדולים יותר מפי שלושה מאשר\".", "proposal": {"old": "היו גדולים יותר מפי שלושה מאשר בשנת אלפיים", "new": "היו יותר מפי שלושה מאשר בשנת אלפיים"}, "confidence": 0.85},
+    {"id": "language-03", "dimension": "language", "severity": "minor", "location": {"paragraph": 1, "quote": "בבורסת האופציות של שיקגו"}, "problem": "ב-Trade Like a Pro אותו גוף נקרא \"הבורסה לאופציות בשיקגו\".", "proposal": {"old": "בבורסת האופציות של שיקגו", "new": "בבורסה לאופציות בשיקגו"}, "confidence": 0.75},
+    {"id": "language-04", "dimension": "language", "severity": "minor", "location": {"paragraph": 9, "quote": "של תשכח מזה ותראה"}, "problem": "\"תשכח מזה\" בעברית מדוברת פירושו \"אין סיכוי\". הכוונה ל\"להפעיל ולשכוח\".", "evidence": {"url": "book-copy", "excerpt": "שורות 1263-1264: \"forget about it and watch the money roll in\""}, "proposal": {"old": "אינו האסטרטגיה של תשכח מזה ותראה איך הכסף זורם פנימה", "new": "אינו האסטרטגיה של להפעיל, לשכוח ולראות איך הכסף זורם פנימה"}, "confidence": 0.8},
+    {"id": "language-05", "dimension": "language", "severity": "minor", "location": {"paragraph": 12, "quote": "אותה עמדה ניתן לבנות"}, "problem": "מושא מוקדם ומיודע בלי \"את\".", "proposal": {"old": "אותה עמדה ניתן לבנות גם", "new": "את אותה עמדה ניתן לבנות גם"}, "confidence": 0.9},
+    {"id": "language-06", "dimension": "language", "severity": "style", "location": {"paragraph": 13, "quote": "לפי הכלל, עדיף כאן"}, "problem": "\"לפי הכלל\", אבל הכלל עצמו לא נוסח קודם. אם אפשר לנסח אותו מהעותק, כדאי לעשות זאת במקום ההפניה. לשיקול סוקר העובדות.", "confidence": 0.6},
+    {"id": "language-07", "dimension": "language", "severity": "minor", "location": {"paragraph": 15, "quote": "כך אפשרי לשלב"}, "problem": "\"אפשרי לשלב\" אינו תקני בכתיבה.", "proposal": {"old": "כך אפשרי לשלב", "new": "כך אפשר לשלב"}, "confidence": 0.9},
+    {"id": "language-08", "dimension": "language", "severity": "minor", "location": {"paragraph": 22, "quote": "לפני ההודעה קונים הימרו"}, "problem": "\"קונים\" נקרא תחילה כפועל (אנחנו קונים).", "proposal": {"old": "לפני ההודעה קונים הימרו", "new": "לפני ההודעה הקונים הימרו"}, "confidence": 0.85},
+    {"id": "language-09", "dimension": "language", "severity": "minor", "location": {"paragraph": 40, "quote": "להתחיל להפסיד מהתחזקות"}, "problem": "לא נאמר מה מתחזק. לפי ההקשר, הנכס.", "proposal": {"old": "להתחיל להפסיד מהתחזקות.", "new": "להתחיל להפסיד כשהנכס מתחזק."}, "confidence": 0.8},
+    {"id": "language-10", "dimension": "language", "severity": "style", "location": {"paragraph": 43, "quote": "לתנועה איטית שהתנודתיות נחלשת בה"}, "problem": "סדר מילים מסורבל.", "proposal": {"old": "לתנועה איטית שהתנודתיות נחלשת בה", "new": "לתנועה איטית שבה התנודתיות נחלשת"}, "confidence": 0.7}
+  ],
+  "glossary_candidates": [
+    {"en": "Anthony J. Saliba", "he": "אנתוני סליבה", "variants": []},
+    {"en": "Joseph C. Corona", "he": "ג'וזף קורונה", "variants": []},
+    {"en": "Karen E. Johnson", "he": "קארן ג'ונסון", "variants": []},
+    {"en": "jelly roll", "he": "ג'לי רול", "variants": []},
+    {"en": "box", "he": "קופסה", "variants": []}
+  ]
+}

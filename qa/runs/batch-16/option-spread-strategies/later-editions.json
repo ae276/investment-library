@@ -1,0 +1,27 @@
+{
+  "slug": "option-spread-strategies",
+  "copy_edition": "Bloomberg Press, 2009 (לפי העותק; אנתוני ג'יי סליבה עם ג'וזף קורונה וקארן ג'ונסון)",
+  "later_editions": [],
+  "findings": [
+    {
+      "fact_he": "ויילי, שמוכרת היום את הספר, מציגה אותו כמהדורה ראשונה ממרץ 2009, ואינה מזכירה מהדורה חדשה יותר.",
+      "source_url": "https://www.wiley-vch.de/en/areas-interest/finance-economics-law/option-spread-strategies-978-1-57660-260-7",
+      "evidence": "שדות הדף: 1st edition, March 2009, ISBN 978-1-57660-260-7, ‏288 עמודים."
+    },
+    {
+      "fact_he": "הפריטים משנת 2010 הם גרסה דיגיטלית של אותו ספר.",
+      "source_url": "https://www.bookwire.com/book/USA/Option-Spread-Strategies-9780470883983-Saliba-Anthony-J-32434614",
+      "evidence": "רשומת Bowker: Digital download, John Wiley & Sons, המותג Bloomberg Press, מאי 2010, ISBN 978-0-470-88398-3. אין ציון של מהדורה חדשה."
+    },
+    {
+      "fact_he": "ב-Open Library יש גם רשומות ויילי מ-2010 ומ-2012 באותו שם, בלי סימן לתוכן חדש.",
+      "source_url": "https://openlibrary.org/books/OL22560238M",
+      "evidence": "רשימת המהדורות: שנה, הוצאה ושם בלבד, בלי ISBN ובלי מספר עמודים."
+    }
+  ],
+  "recommendation": "none",
+  "proposed_he": "",
+  "placement": "",
+  "sources_md": "- [Option Spread Strategies, Wiley (Bloomberg Press)](https://www.wiley-vch.de/en/areas-interest/finance-economics-law/option-spread-strategies-978-1-57660-260-7)",
+  "notes": "אין מהדורה מתוקנת. לא הצלחתי לברר מהי רשומת 2012 ב-Open Library; היא חסרת פרטים, ולכן לא נרשמה כמהדורה. בעותק השם Bloomberg Press מופיע לבדו; ויילי היא המפיצה המאוחרת. תאריך הדפוס מ-1 באוגוסט 2008 באחת הרשומות סותר את דף ויילי ואת העותק, ואין להשתמש בו."
+}
