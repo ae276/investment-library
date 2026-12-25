@@ -1,0 +1,9 @@
+{
+  "book": "the-master-swing-trader-toolkit",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל ההכרעות שהתקבלו או שונו הוחלו, ואין שינוי בלי הכרעה. שתי הפסקאות החדשות, הציטוט המתוקן (17 מילים במקור), ההפרדה בין שני הכללים ושאר השינויים העובדתיים נבדקו מול העותק ותואמים לו. ה-front matter לא השתנה ו-lint נקי. מבנה 4: נוסף משפט על מבנה הספר, אבל המעבר בין ספירת חלקים לספירת פרקים נשאר (structure-01). q1 (blurb) ו-q2 (subtitle) פתוחות אצל אסף ואינן נוגעות לשערים."
+}

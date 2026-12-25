@@ -1,0 +1,47 @@
+{
+  "book": "the-master-swing-trader-toolkit",
+  "reviewer": "qa-audio",
+  "scores": {
+    "audio": 4
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "ממצאי lint: 0. נוספו 2. הבולט: \"עדיף לדעת פארלי\" נשמע כ\"עדיף לָדַעַת\".",
+  "findings": [
+    {
+      "id": "audio-01",
+      "reviewer": "qa-audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "quote": "עדיף לדעת פארלי לא לסחור אז",
+        "paragraph": 49
+      },
+      "problem": "בקריאה בקול \"לדעת\" נשמע כשם פועל (לָדַעַת), והמשפט מתפרק: \"עדיף לדעת את פארלי\".",
+      "proposal": {
+        "old": "ולכן במקרים רבים עדיף לדעת פארלי לא לסחור אז, אלא להתבונן.",
+        "new": "ולכן, לדעתו של פארלי, במקרים רבים עדיף לא לסחור אז, אלא להתבונן."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "audio-02",
+      "reviewer": "qa-audio",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "quote": "כשוויקס נבלם",
+        "paragraph": 23
+      },
+      "problem": "הצירוף כ' השימוש עם \"ויקס\" יוצר ו' כפולה, ומנוע TTS עלול לקרוא \"כשוִויקס\" או \"כש-ו-יקס\".",
+      "proposal": {
+        "old": "כשוויקס נבלם",
+        "new": "כשמדד ויקס נבלם"
+      },
+      "confidence": 0.6
+    }
+  ]
+}

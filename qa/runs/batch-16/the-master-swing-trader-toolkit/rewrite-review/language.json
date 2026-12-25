@@ -1,0 +1,66 @@
+{
+  "book": "the-master-swing-trader-toolkit",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, אחידה ונוחה להקראה, והמונחים תואמים את המילון. משפט אחד על גודל פוזיציה נשבר ומשנה משמעות, ויש כמה תיקונים קטנים.",
+  "glossary_candidates": [
+    { "en": "Alan Farley", "he": "אלן פארלי", "variants": [], "note": "קיימת טיוטה; להוסיף את the-master-swing-trader-toolkit ל-scope" }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 42, "quote": "ובמניה איטית ביותר ולזמן ארוך יותר" },
+      "problem": "המשפט אליפטי ולא תקין: \"ביותר\" נקרא כהפלגה (\"המניה האטית ביותר\"), והרעיון של כמות גדולה יותר נעלם.",
+      "evidence": { "url": "book-copy", "line": 7253, "excerpt": "trade larger size with slower-moving stocks, and draw out your holding period" },
+      "proposal": { "old": "במניה תנודתית הוא סוחר בפחות, ובמניה איטית ביותר ולזמן ארוך יותר.", "new": "במניה תנודתית הוא סוחר בכמות קטנה יותר, ובמניה איטית בכמות גדולה יותר ולזמן ארוך יותר." },
+      "confidence": 0.93
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "מוטב להתאים את המשך להזדמנות" },
+      "problem": "\"את המשך\" בלי ניקוד נקרא \"את ההֶמְשֵׁך\".",
+      "proposal": { "old": "מוטב להתאים את המשך להזדמנות", "new": "מוטב להתאים את משך ההחזקה להזדמנות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "עצירות קצרות נתפסות בקלות רבה יותר" },
+      "problem": "בשאר הסיכום עצירה צמודה למחיר נקראת \"עצירה קרובה\". \"עצירה קצרה\" נשמעת כהפסקה קצרה.",
+      "proposal": { "old": "עצירות קצרות נתפסות", "new": "עצירות קרובות נתפסות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 7, "quote": "את הדשדוש הוא מעריך בכשמונים אחוז מהזמן" },
+      "problem": "\"ואת המגמות בכעשרים\" מגושם בהקראה.",
+      "proposal": { "old": "את הדשדוש הוא מעריך בכשמונים אחוז מהזמן, ואת המגמות בכעשרים.", "new": "להערכתו, הדשדוש תופס כשמונים אחוז מהזמן, והמגמות כעשרים." },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 31, "quote": "בתיקון של השוק, לסוחר שרגיל להרוויח מעליות" },
+      "problem": "סדר המילים קשה בקריאה ראשונה.",
+      "proposal": { "old": "בתיקון של השוק, לסוחר שרגיל להרוויח מעליות, פארלי מציע חמישה צעדים", "new": "לסוחר שרגיל להרוויח מעליות ונקלע לתיקון בשוק, פארלי מציע חמישה צעדים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 47, "quote": "איזה יום בשבוע היום" },
+      "problem": "\"יום... היום\" מגושם.",
+      "proposal": { "old": "איזה יום בשבוע היום", "new": "באיזה יום בשבוע מדובר" },
+      "confidence": 0.6
+    }
+  ]
+}
