@@ -12,6 +12,7 @@ const draft = isDraft(book);
   <div class="cover-box">
     <a href={bookUrl(book)} tabindex="-1" aria-hidden="true"><Cover book={book} cats={cats} summary={dur} /></a>
     {draft && <span class="draft-tag">טיוטה</span>}
+    <button type="button" class="info-btn" data-peek-open aria-label={`תקציר: ${book.data.title_he}`}>i</button>
     <PlayButton book={book} cats={cats} />
   </div>
   <a class="card-link" href={bookUrl(book)}>
