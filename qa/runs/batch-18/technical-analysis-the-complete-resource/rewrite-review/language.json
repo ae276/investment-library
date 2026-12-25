@@ -1,0 +1,179 @@
+{
+  "book": "technical-analysis-the-complete-resource",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "gates": {},
+  "summary": "עברית בהירה וטבעית, במשלב אחיד ובתעתיק עקבי. משפט אחד (פסקה 3, היתרון של השיטה) מסורבל עד שינוי משמעות. שאר הממצאים נקודתיים: הפניות לא ברורות, כמה צירופים מגושמים ומונח אחד.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 3, "quote": "יתרון אחד הם מייחסים לשיטה שלהם יותר מלכל שיטה אחרת." },
+      "problem": "המשפט משובש. אפשר להבין ממנו שגם לשיטות אחרות יש היתרון, רק במידה פחותה. בספר היתרון אינו קיים בשיטות אחרות.",
+      "evidence": { "url": "book-copy", "excerpt": "L1355: \"This ability is not available to other methods of investment.\"" },
+      "proposal": { "old": "יתרון אחד הם מייחסים לשיטה שלהם יותר מלכל שיטה אחרת.", "new": "יש גם יתרון שלדבריהם קיים בשיטה שלהם ואינו קיים באף שיטה אחרת." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "אבל הפער נסגר בתוך שישה ימים" },
+      "problem": "'הפער' מיודע, אבל שום פער לא הוזכר קודם בפסקה. המאזין לא יודע על איזה פער מדובר.",
+      "evidence": { "url": "book-copy", "excerpt": "L14678-14679: \"At (2), another gap occurs\". L14687: \"Within six days, the gap is indeed filled.\"" },
+      "proposal": { "old": "אבל הפער נסגר בתוך שישה ימים", "new": "אבל פער המחירים שנפתח בו כלפי מטה נסגר בתוך שישה ימים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "השם האנגלי של האסון הקטן הזה בא ממסור יערנים לשני אנשים" },
+      "problem": "מוזכר 'השם האנגלי', אבל השם עצמו לא נאמר, והמאזין ממתין לו.",
+      "evidence": { "url": "book-copy", "excerpt": "L10054-10055: \"The word 'whipsaw' comes from the timber industry\"" },
+      "proposal": { "old": "השם האנגלי של האסון הקטן הזה בא ממסור יערנים לשני אנשים", "new": "באנגלית, האסון הקטן הזה קרוי על שם תנועתו של מסור יערנים לשני אנשים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "שכבר באלפיים וארבע היה יותר ממחצית המסחר בבורסת ניו יורק מסחר ממוחשב" },
+      "problem": "סדר מילים מגושם: בקריאה ראשונה 'היה יותר ממחצית המסחר' נשמע כמשפט שלם.",
+      "proposal": { "old": "שכבר באלפיים וארבע היה יותר ממחצית המסחר בבורסת ניו יורק מסחר ממוחשב", "new": "שכבר באלפיים וארבע יותר ממחצית המסחר בבורסת ניו יורק היה מסחר ממוחשב" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "חלק מכלליו עסקו בכלל בהגבלת הפסדים" },
+      "problem": "'בכלל' כאן נשמע כ'באופן כללי' או 'בכלל לא', והכוונה היא 'דווקא'.",
+      "proposal": { "old": "חלק מכלליו עסקו בכלל בהגבלת הפסדים", "new": "חלק מכלליו עסקו דווקא בהגבלת הפסדים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "התשובה של המחברים גלויה." },
+      "problem": "'תשובה גלויה' אינו צירוף טבעי. הכוונה לתשובה כנה.",
+      "proposal": { "old": "התשובה של המחברים גלויה.", "new": "המחברים עונים בכנות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "צונח מקרוב לארבעת אלפים דולר אל שבע מאות ושלושים" },
+      "problem": "'מקרוב ל' נשמע בהקראה כ'מטווח קצר' ומטעה בקריאה ראשונה.",
+      "proposal": { "old": "צונח מקרוב לארבעת אלפים דולר אל שבע מאות ושלושים", "new": "צונח מכמעט ארבעת אלפים דולר אל שבע מאות ושלושים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "לצפות למחצית הרווח ולכפליים הירידה מהשיא" },
+      "problem": "'כפליים הירידה' אינו תקין.",
+      "proposal": { "old": "לצפות למחצית הרווח ולכפליים הירידה מהשיא", "new": "לצפות למחצית הרווח ולירידה כפולה מהשיא" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "בשוק נופל גם המניה הטובה ביותר" },
+      "problem": "בלי פסיק נשמע 'בשוק נופל גם', כלומר השוק גם נופל.",
+      "proposal": { "old": "בשוק נופל גם המניה הטובה ביותר", "new": "בשוק נופל, גם המניה הטובה ביותר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "סימן נוסף רק כשהמחיר עבר מרחק קבוע מראש" },
+      "problem": "'סימן נוסף' נשמע כ'סימן אחר' ולא כפועל 'מתווסף'.",
+      "proposal": { "old": "סימן נוסף רק כשהמחיר עבר מרחק קבוע מראש", "new": "סימון חדש מתווסף בו רק כשהמחיר עבר מרחק קבוע מראש" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "הם מייחסים את הרווח הגדול ביותר" },
+      "problem": "'הם' בפתח פסקה, אחרי משפט על תבניות, בלי נושא ברור.",
+      "proposal": { "old": "הם מייחסים את הרווח הגדול ביותר", "new": "המחברים מייחסים את הרווח הגדול ביותר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "והם רואים בכך אמת חלקית" },
+      "problem": "'הם' עלול להתפרש כמי שמודדים בתאוריה הפיננסית, ולא כמחברים.",
+      "proposal": { "old": "והם רואים בכך אמת חלקית", "new": "והמחברים רואים בכך אמת חלקית" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "על כל דולר היא החזיקה עסקאות" },
+      "problem": "לא נאמר דולר של מה. הכוונה לדולר של הון.",
+      "proposal": { "old": "על כל דולר היא החזיקה עסקאות", "new": "על כל דולר של הון היא החזיקה עסקאות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "ג'וזף גרנוויל הציע קו נפח מאוזן." },
+      "problem": "לאורך הפסקה המונח הוא 'מחזור', וכאן מופיע 'נפח' בלי קשר. ברשומה on-balance volume במילון (טיוטה) הצורה היא 'קו הנפח המאוזן'.",
+      "proposal": { "old": "ג'וזף גרנוויל הציע קו נפח מאוזן.", "new": "ג'וזף גרנוויל הציע את קו הנפח המאוזן, ונפח הוא שם נוסף למחזור." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "תובע נוכחות יום יומית" },
+      "problem": "כתיב: 'יומיומית' מילה אחת. בשתי מילים היא עלולה להיקרא בהפסקה.",
+      "proposal": { "old": "תובע נוכחות יום יומית", "new": "תובע נוכחות יומיומית" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 42, "quote": "הם משיבים שאינם יודעים" },
+      "problem": "אחרי משפט על מחקר, ברור יותר לנקוב בנושא.",
+      "proposal": { "old": "הם משיבים שאינם יודעים", "new": "המחברים משיבים שאינם יודעים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 46, "quote": "שמניות מצטיינות של שלושה עד שנים עשר חודשים" },
+      "problem": "'מצטיינות של חודשים' מגושם.",
+      "proposal": { "old": "שמניות מצטיינות של שלושה עד שנים עשר חודשים", "new": "שמניות שהצטיינו בתקופה של שלושה עד שנים עשר חודשים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 52, "quote": "עוקפת בהרבה את הקנייה וההחזקה" },
+      "problem": "תשואה מושווית לתשואה, לא לפעולה.",
+      "proposal": { "old": "עוקפת בהרבה את הקנייה וההחזקה", "new": "עוקפת בהרבה את זו של קנייה והחזקה" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Charles D. Kirkpatrick", "he": "קירקפטריק", "variants": [] },
+    { "en": "Julie R. Dahlquist", "he": "דלקוויסט", "variants": [] },
+    { "en": "Didier Sornette", "he": "דידייה סורנט", "variants": [] }
+  ]
+}

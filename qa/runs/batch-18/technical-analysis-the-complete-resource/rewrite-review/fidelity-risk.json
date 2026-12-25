@@ -1,0 +1,209 @@
+{
+  "book": "technical-analysis-the-complete-resource",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: מחירים נעים במגמות, והרווח תלוי בזיהוי מוקדם, בהגבלת הסיכון ובניהול הכסף, יותר מאשר בכלי הכניסה. הסיכום מציג אותה נאמנה, כולל הביקורת העצמית של המחברים. לא נמצאו עמדה הפוכה, דוגמה מומצאת, המלצה על נייר ערך או טענה פוגענית על אדם חי. הממצאים הם סייגים שנשמטו, כללים שנאמרים בקול הסיכום, ומשפטים צמודים ללשון הספר. שמונת הציטוטים המסומנים נבדקו מול העותק, ואף אחד מהם אינו עובר 25 מילים. נוסח ה-blurb שב-decisions.json (q1) מתאים לספר (שורות 6301-6308, 12262-12263, 21856-21864). ל-q3: דף הזכויות בעותק נושא את השנה 2007 (שורה 74), וב-qa/copies.json רשום למהדורה הראשונה 2006.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "קירקפטריק ניהל בעבר קרן גידור, סחר באופציות והוציא עלון למשקיעים." },
+      "problem": "הסיכום מציג את העלון כחלק מן העבר. לפי הספר, קירקפטריק עדיין הוציא אותו כשהספר נכתב. זה חשוב לשקיפות, כי בפסקה 46 מוזכרת רשימת מניות שלו שנמכרה בתשלום.",
+      "evidence": { "url": "book-copy", "line": "1003-1006", "excerpt": "Mr. Kirkpatrick still publishes a stock market newsletter that includes his award-winning listing of stocks. In the past, he has been a hedge fund manager" },
+      "proposal": { "old": "קירקפטריק ניהל בעבר קרן גידור, סחר באופציות והוציא עלון למשקיעים.", "new": "קירקפטריק ניהל בעבר קרן גידור וסחר באופציות, וכשנכתב הספר עדיין הוציא עלון למשקיעים." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "בסקר משנת אלפיים וחמש דירגו מרצים ואנשי שוק עשרים נושאים, מאחת עד חמש." },
+      "problem": "לא נאמר מה דורג, והמאזין יבין שזה ציון לתועלת. המרצים דירגו כמה זמן הם מקדישים לנושא בכיתה, ואנשי השוק דירגו כמה הם משתמשים בו.",
+      "evidence": { "url": "book-copy", "line": "2188-2194", "excerpt": "how much emphasis they placed on each of 20 topics in their investment courses" },
+      "proposal": { "old": "בסקר משנת אלפיים וחמש דירגו מרצים ואנשי שוק עשרים נושאים, מאחת עד חמש.", "new": "סקר משנת אלפיים וחמש הציג עשרים נושאים למרצים ולאנשי שוק. המרצים דירגו, מאחת עד חמש, כמה זמן הם מקדישים לכל נושא בכיתה, ואנשי השוק דירגו כמה הם משתמשים בו." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "מה שמטריד את סורנט עוד יותר הוא הרצף." },
+      "problem": "הסיכום מייחס לסורנט רגש. בספר המחברים הם שאומרים שהרצף משמעותי יותר מן הנפילה הבודדת, וסורנט חקר רצפים כאלה.",
+      "evidence": { "url": "book-copy", "line": "2366-2372", "excerpt": "even more significant is the fact that October 19 was preceded by three days of market losses" },
+      "proposal": { "old": "מה שמטריד את סורנט עוד יותר הוא הרצף.", "new": "סורנט בוחן גם את הרצף." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 9, "quote": "סיכון גרוע יותר, סיכון החורבן." },
+      "problem": "הדירוג \"גרוע יותר\" אינו בספר. המחברים כותבים שהמינוף מוסיף סיכון נוסף, מעבר לתנודתיות.",
+      "evidence": { "url": "book-copy", "line": "3085-3086", "excerpt": "Leverage introduced another risk, over the risk of volatility" },
+      "proposal": { "old": "סיכון גרוע יותר, סיכון החורבן.", "new": "סיכון מסוג אחר, סיכון החורבן." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "הם מודים שאינם יודעים למה." },
+      "problem": "נשמט המשך הממצא. המחברים קיצרו את הממוצע של אותו מדד, והאותות שבו להרוויח, בצד הקנייה בלבד. בלי זה נשמע שהמדד מת.",
+      "evidence": { "url": "book-copy", "line": "6293-6297", "excerpt": "using a moving average between four and six days, we found that the original signal limits were profitable again for longs only" },
+      "proposal": { "old": "הם מודים שאינם יודעים למה.", "new": "הם מודים שאינם יודעים למה. כשקיצרו את הממוצע שעליו הוא נשען, הוא שב להרוויח, אבל רק באותות קנייה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "המסקנה שלהם היא ששום אינדיקטור אינו מרוויח לנצח" },
+      "problem": "הפסקה מתארת את כישלון מדדי הרוחב, אבל לא אומרת מה נשאר מהם לדעת המחברים. הם מסמנים במפורש את הסטייה, שתוארה בפסקה 17, כשימוש הטוב ביותר שנותר. ההצעה אינה כוללת את הטענה שהיא טרם נכשלה, כי הספר עצמו מטיל בה ספק (שורות 5927-5929).",
+      "evidence": { "url": "book-copy", "line": "6309-6310", "excerpt": "Apparently, the best remaining breadth usage is the old Ayres-Hughes negative divergence analysis." },
+      "proposal": { "old": "המסקנה שלהם היא ששום אינדיקטור אינו מרוויח לנצח", "new": "מכל השימושים ברוחב, הסטייה נראית להם הטובה ביותר מאלה שנותרו. המסקנה הכללית שלהם היא ששום אינדיקטור אינו מרוויח לנצח" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "להזיז אותה בכיוון המגמה מותר. להרחיק אותה כשהמחיר מתקרב אסור, כי זה בדרך כלל סירוב להודות בטעות." },
+      "problem": "\"מותר\" ו\"אסור\" נשמעים ככלל מסחר של הסיכום. זהו כלל של המחברים.",
+      "evidence": { "url": "book-copy", "line": "10060-10072", "excerpt": "they should never be moved away from the trend of the security" },
+      "proposal": { "old": "להזיז אותה בכיוון המגמה מותר. להרחיק אותה כשהמחיר מתקרב אסור, כי זה בדרך כלל סירוב להודות בטעות.", "new": "הם מתירים לקדם אותה עם המגמה, ופוסלים כל הרחקה שלה כשהמחיר מתקרב. בהרחקה כזאת הם רואים בדרך כלל סירוב להודות בטעות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "אחרת מוכרים בירידה קטנה, והיא חוזרת וממריאה." },
+      "problem": "נשמט החריג של המחברים לאזהרה מפני עצירה צמודה: לקראת היפוך של השוק כולו, עצירה נגררת צמודה מאוד מוצדקת לפעמים.",
+      "evidence": { "url": "book-copy", "line": "10084-10086", "excerpt": "a trailing stop very close to the current price is sometimes warranted" },
+      "proposal": { "old": "אחרת מוכרים בירידה קטנה, והיא חוזרת וממריאה.", "new": "אחרת מוכרים בירידה קטנה, והיא חוזרת וממריאה. המחברים מביאים גם חריג: כשהשוק כולו נראה קרוב להיפוך, והמניה מראה סימני עייפות, הם מוכנים לפעמים להצמיד את העצירה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "עיקרון משלים הוא יחס של שלושה לאחד, מינימום, בין הרווח הצפוי להפסד הצפוי. ביחס כזה ניתן לטעות בשתי עסקאות מתוך שלוש ועדיין להרוויח." },
+      "problem": "כלל מסחר בקול הסיכום, בלי התנאי שבספר: העסקה השלישית צריכה להשיג בפועל רווח של פי שלושה.",
+      "evidence": { "url": "book-copy", "line": "10308-10314", "excerpt": "even when two out of three trades fail, assuming the third action provides a three-to-one gain" },
+      "proposal": { "old": "עיקרון משלים הוא יחס של שלושה לאחד, מינימום, בין הרווח הצפוי להפסד הצפוי. ביחס כזה ניתן לטעות בשתי עסקאות מתוך שלוש ועדיין להרוויח.", "new": "המחברים מוסיפים דרישה ליחס של שלושה לאחד, מינימום, בין הרווח הצפוי להפסד הצפוי. לפי החישוב שלהם, מי שטועה בשתי עסקאות מתוך שלוש עדיין מרוויח, בתנאי שהשלישית השיגה את כל הרווח שתוכנן לה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "מחקר משנת אלף תשע מאות תשעים ושתיים מצא שלאותות כאלה יש ערך." },
+      "problem": "המחברים מציינים שהמחקר שנוי במחלוקת, ושחוקרים אחרים אימתו אותו. הסיכום מביא רק את התוצאה.",
+      "evidence": { "url": "book-copy", "line": "10631-10634", "excerpt": "Even though some have since criticized their study, other researchers have validated their results." },
+      "proposal": { "old": "מחקר משנת אלף תשע מאות תשעים ושתיים מצא שלאותות כאלה יש ערך.", "new": "מחקר משנת אלף תשע מאות תשעים ושתיים מצא שלאותות כאלה יש ערך. הוא ספג ביקורת, אבל לפי הספר היו גם חוקרים שהגיעו לתוצאות דומות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "גם הכישלון נחשב הזדמנות." },
+      "problem": "נשמטו התנאי והמקור. ההזדמנות קיימת רק למי שלא פעל מוקדם מדי, והטענה על הרווחיות מובאת בשם שוואגר.",
+      "evidence": { "url": "book-copy", "line": "13243-13247", "excerpt": "it also is an opportunity, provided the analyst had not anticipated a breakdown and acted prematurely" },
+      "proposal": { "old": "גם הכישלון נחשב הזדמנות.", "new": "גם הכישלון נחשב הזדמנות, למי שלא מיהר לפעול לפני השבירה. כאן המחברים נשענים על שוואגר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "גם הם לא הצטיינו בבדיקות, וההפסדים בדרך עלו על הרווח." },
+      "problem": "נשמט סייג של המחברים: הבדיקות מעטות, ורבות מהן מדדו תקופות ארוכות מדי לתבניות קצרות. הם מוסיפים שגם בתקופות קצרות התוצאות חלשות.",
+      "evidence": { "url": "book-copy", "line": "15305-15316", "excerpt": "many of the existing studies are flawed in that the signal outcomes are often assumed to last longer than they should" },
+      "proposal": { "old": "גם הם לא הצטיינו בבדיקות, וההפסדים בדרך עלו על הרווח.", "new": "לפי המחברים, הם נבדקו מעט, ולעיתים קרובות על פני תקופות ארוכות מדי. אבל גם בתקופות קצרות הם לא הצטיינו, וההפסדים בדרך עלו על הרווח." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "השוק בדרך כלל עלה." },
+      "problem": "נשמטה המגבלה השנייה של המחקר שדלקוויסט השתתפה בו: הבדיקה לא הביאה בחשבון את הסיכון הנמוך בזמן שהכסף היה במזומן. המגבלה חשובה כי זה מחקר של אחת המחברות.",
+      "evidence": { "url": "book-copy", "line": "16626-16628", "excerpt": "did not account for the reduction in risk when in cash. Nevertheless, the results were \"disappointing.\"" },
+      "proposal": { "old": "השוק בדרך כלל עלה.", "new": "השוק בדרך כלל עלה. הבדיקה גם לא זקפה לזכות השיטות את הסיכון הנמוך יותר בזמן שהכסף הוחזק במזומן." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "שעל עבודתו נשען רוב הפרק, הראה שעוצמת הגלים משתנה מהר, ואורכם משתנה לאט יותר." },
+      "problem": "שני ייחוסים לא מדויקים. הספר מייחס להרסט את העיקרון שתכונות הגלים משתנות, אבל ההשוואה בין קצב השינוי של העוצמה לזה של האורך היא של המחברים. גם הקביעה שרוב הפרק נשען עליו אינה בספר, שמזכיר לצידו את אהלרס, טילמן ואחרים.",
+      "evidence": { "url": "book-copy", "line": "17288-17295, 17539, 18064", "excerpt": "Hurst calls this the principle of \"variation.\" ... Amplitude appears to change quickly at times, but period appears to change more slowly." },
+      "proposal": { "old": "שעל עבודתו נשען רוב הפרק, הראה שעוצמת הגלים משתנה מהר, ואורכם משתנה לאט יותר.", "new": "שהספר מכנה אבי ניתוח המחזורים בשוק המניות, קבע שתכונות הגלים אינן קבועות. המחברים מוסיפים שעוצמתם משתנה לפעמים מהר, ואורכם משתנה לאט יותר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "שלושה כללים מגדירים את החמישה." },
+      "problem": "הספר מונה שישה כללים שאין להפר בגלי דחף. שלושת הכללים שבסיכום הם הגרסה המקוצרת של קוני בראון, והסיכום מציג אותם ככללי התאוריה כולה.",
+      "evidence": { "url": "book-copy", "line": "18230-18240, 18550-18555", "excerpt": "She simplifies Elliott's basic rules into a five-wave pattern" },
+      "proposal": { "old": "שלושה כללים מגדירים את החמישה.", "new": "הספר מונה לחמישה כללים רבים, ומביא גם גרסה מקוצרת של שלושה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "מתחיל עדיף שיפתח בשווקים האיטיים, שהסיכון בהם נמוך." },
+      "problem": "עצה למתחילים בקול הסיכום. היא אינה נוגעת לנייר ערך מסוים, ולכן אינה ממצא סיכון, אבל צריך לייחס אותה למחברים.",
+      "evidence": { "url": "book-copy", "line": "18933-18934", "excerpt": "For beginners in technical trading, the slowest and least risky markets are the best." },
+      "proposal": { "old": "מתחיל עדיף שיפתח בשווקים האיטיים, שהסיכון בהם נמוך.", "new": "למתחילים הם ממליצים על השווקים האיטיים, שהסיכון בהם נמוך." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "כל מערכת, כותבים המחברים, ניתן לגרום לה להיראות רווחית." },
+      "problem": "תרגום כמעט מילולי בלי סימון ציטוט. שמונת הציטוטים המותרים כבר נוצלו, ולכן צריך לנסח מחדש.",
+      "evidence": { "url": "book-copy", "line": "20589-20590", "excerpt": "Any system could be made to look profitable if optimized" },
+      "proposal": { "old": "כל מערכת, כותבים המחברים, ניתן לגרום לה להיראות רווחית.", "new": "המחברים מזהירים שכוונון עקשני מייפה גם מערכת חסרת ערך." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "דרושות שלושים עסקאות, מינימום, ועדיף חמישים." },
+      "problem": "דרישה מוחלטת בקול הסיכום. בספר זה כלל אצבע.",
+      "evidence": { "url": "book-copy", "line": "20718-20719", "excerpt": "The rule of thumb is between 30 and 50 trades, with 50 or more being the ideal." },
+      "proposal": { "old": "דרושות שלושים עסקאות, מינימום, ועדיף חמישים.", "new": "כלל האצבע שלהם הוא שלושים עסקאות, מינימום, ועדיף חמישים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "ועשרה הפסדים בעשרה שווקים כואבים כמו עשרה הפסדים באחד." },
+      "problem": "המשפט משחזר את משפט הספר עם אותם מספרים ואותו מבנה, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "line": "21621-21622", "excerpt": "Ten losing trades in different markets is the same as ten consecutive losses in one market." },
+      "proposal": { "old": "ועשרה הפסדים בעשרה שווקים כואבים כמו עשרה הפסדים באחד.", "new": "ורצף של הפסדים פוגע בחשבון באותה מידה גם כשכל אחד מהם בא משוק אחר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-20",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 56, "quote": "מתוך הספקות האלה המחברים שומרים על רצף קצר של פעולות:" },
+      "problem": "הרשימה הזאת היא סינתזה של הסיכום. כל רכיב בה נמצא בספר, אבל המחברים אינם מציגים אותה כרצף אחד. מסקנת הספר עוסקת ביציאות, בגודל הפוזיציה ובשליטה בהפסד.",
+      "evidence": { "url": "book-copy", "line": "21856-21864", "excerpt": "Exit strategies and the principles of position size are likely the most important aspects of any portfolio model." },
+      "proposal": { "old": "מתוך הספקות האלה המחברים שומרים על רצף קצר של פעולות:", "new": "אם מחברים את עצות הספר, עולה מהן רצף קצר של פעולות:" },
+      "confidence": 0.7
+    }
+  ]
+}
