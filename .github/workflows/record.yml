@@ -57,7 +57,10 @@ jobs:
         with:
           path: recordings
           key: recordings-${{ inputs.slug }}-${{ github.run_id }}
-          restore-keys: recordings-${{ inputs.slug }}-
+          # Run ids start with a digit: without it, "the-master-swing-trader-" also matches "the-master-swing-trader-toolkit-..."
+          restore-keys: |
+            recordings-${{ inputs.slug }}-51847029507
+            recordings-${{ inputs.slug }}-5
       - name: Record
         id: record
         if: ${{ !startsWith(inputs.take, 'backup-') && inputs.take != 'final-pull' }}
