@@ -1,0 +1,9 @@
+{
+  "book": "the-new-trading-for-a-living",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 5, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל השינויים בקובץ תואמים את ההכרעות (החלתן על before.md נותנת בדיוק את הקובץ הנוכחי), ה-front matter לא השתנה ו-lint ריק. השינויים העובדתיים אומתו מול עותק 1993, ותוספות 2014 מול דפי רוסון 3, 6 ו-7 (נקראו דרך WebFetch) והערות האימות; לא נמצא ערבוב בין המהדורות. נשארו פתוחים ומורידים ציון: fidelity בגלל q2, q3 ו-q5 (subtitle, year, provenance), coverage בגלל q1 ו-q4 (blurb חסר, note), ו-language ו-audio בגלל q6 (audio-07, תעתיק והגייה של שמות הסוקרים)."
+}

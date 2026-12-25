@@ -1,0 +1,112 @@
+{
+  "book": "the-new-trading-for-a-living",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: הצלחה במסחר נשענת על שלושה עמודי תווך, פסיכולוגיה אישית, שיטת ניתוח וניהול כסף, והאדם הוא החוליה החלשה. הסיכום מציג אותה נכון, והכללים מיוחסים לאלדר. ההפרדה בין הספר המקורי לחידושי 2014 נשמרת בפסקאות 1 עד 60. החריג המהותי הוא הסיום, שנשמע כהשוואה בין שני ספרים שנקראו, אף שהגרסה של 2014 לא נקראה. שאר הממצאים קטנים: ייחוס, סייגים שנשמטו וניסוחים צמודים לספר. בציטוטים אין חריגה ממכסת 25 מילים או משמונה ציטוטים, ואין טענה פוגענית על אדם חי.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 61, "quote": "כשמניחים את שתי הגרסאות זו לצד זו, הכלים התחלפו יותר מהרעיון. קווים שצוירו ביד פינו מקום למדידה, והמחברת הפשוטה נעשתה מערכת שלמה של רישום." },
+      "problem": "הניסוח אומר ששתי הגרסאות הונחו זו לצד זו, אבל פסקה 1 אומרת שהגרסה החדשה לא נקראה. המסקנה היא של הסיכום, על סמך תוכן עניינים ומקורות משניים, והדבר נאמר רק בפרק המקורות ולא בקול. גם 'הכלים התחלפו' חזק מדי: רוב הכלים נשארו (ממוצעים, היסטוגרמה, מערכת כיוונית, מדד הכוח, המסך המשולש, תעלות), וכלים ממוחשבים היו כבר בספר המקורי.",
+      "evidence": { "url": "https://catdir.loc.gov/catdir/enhancements/fy1513/2015431229-t.html", "excerpt": "22 Moving Averages; 23 MACD Lines and MACD-Histogram; 24 The Directional System; 30 Force Index; 39 Triple Screen; 41 Channel Trading Systems (לפי הערות האימות על 2014, חלק 2; הדף לא נפתח שוב)" },
+      "proposal": {
+        "old": "כשמניחים את שתי הגרסאות זו לצד זו, הכלים התחלפו יותר מהרעיון. קווים שצוירו ביד פינו מקום למדידה, והמחברת הפשוטה נעשתה מערכת שלמה של רישום.",
+        "new": "מה עולה מכל זה? ההשוואה כאן היא שלנו, והיא נשענת על תוכני העניינים ועל המקורות המשניים. לפיהם רוב הכלים נשארו, ואחדים נוספו. קווי המגמה איבדו את מקומם, והמחברת הפשוטה נעשתה מערכת שלמה של רישום."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "במקום זה הוא מציע עונות." },
+      "problem": "מודל העונות מוצג כרעיון של אלדר. בספר אלדר מייחס אותו במפורש למרטין פרינג, ואומר רק שהוא פועל טוב יותר על אינדיקטורים. במקומות אחרים הסיכום כן נותן קרדיט, גם לפרינג עצמו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 7508-7509: Martin Pring developed the model of seasons for prices, but this concept works even better with technical indicators." },
+      "proposal": { "old": "במקום זה הוא מציע עונות.", "new": "במקום זה הוא מציע עונות, מודל שפיתח מרטין פרינג למחירים, ואלדר מחיל על אינדיקטורים." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "סוחרת מצליחה מטקסס ראתה בה חשיבה שלילית. היא קטעה הפסדים מהר מסיבה אחרת, אמונה דתית." },
+      "problem": "בספר, הטענה על חשיבה שלילית מיוחסת לכמה סוחרים. על הסוחרת מטקסס נאמר רק שתיארה לאלדר את הגישה שלה. הביקורת הושמה בפיה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1590-1592: Several traders have argued against what they thought was the \"negative thinking\"... A retired woman from Texas... described her approach to me." },
+      "proposal": { "old": "סוחרת מצליחה מטקסס ראתה בה חשיבה שלילית. היא קטעה הפסדים מהר מסיבה אחרת, אמונה דתית.", "new": "כמה סוחרים ראו בה חשיבה שלילית. סוחרת מצליחה מטקסס תיארה לאלדר דרך אחרת: היא קטעה הפסדים מהר מתוך אמונה דתית." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "כשהסכום מגיע לשישה אחוזים, אין עסקאות חדשות עד סוף החודש." },
+      "problem": "הכלל נשמע סופי. לפי רוסון אפשר להקטין את הסיכון הפתוח, במימוש רווח או בהידוק עצירות, וכך להתרחק מן הגבול. זה ההבדל המעשי מהגבול של הספר המקורי. הדף אינו אומר במפורש 'באותו חודש', ולכן הנוסח המוצע אינו טוען זאת.",
+      "evidence": { "url": "https://the7circles.uk/trading-for-a-living-6-instruments-and-risk-management/", "excerpt": "You can take profits on one of your open trades to free up available risk." },
+      "proposal": { "old": "כשהסכום מגיע לשישה אחוזים, אין עסקאות חדשות עד סוף החודש.", "new": "כשהסכום מגיע לשישה אחוזים, אין עסקאות חדשות עד סוף החודש. מי שמתקרב לגבול יכול לממש רווח או להדק עצירות, וכך להקטין את הסיכון הפתוח." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "הוא רואה בכך נסיגה זמנית, והזדמנות לקנות." },
+      "problem": "נשמט סייג מפורש של אלדר: ירידה של המדד הקצר לשפל של שבועות רבים אינה אות קנייה אלא סימן לחולשה. בלי הסייג הכלל נשמע גורף. ההשמטה נוגעת גם לפסקה 44, שבה המדד משמש במסך השני.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 9611-9613: gives buy signals when it falls below its centerline, as long as it does not fall to a new multiweek low. ראו גם 9344-9346." },
+      "proposal": { "old": "הוא רואה בכך נסיגה זמנית, והזדמנות לקנות.", "new": "הוא רואה בכך נסיגה זמנית, והזדמנות לקנות, כל עוד המדד לא ירד לשפל חדש של כמה שבועות." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "זו דוגמה שנבחרה בדיעבד." },
+      "problem": "זו הסתייגות של הסיכום, והיא עומדת בין טענות של אלדר ולפני 'אלדר גם מונה'. המאזין יבין שאלדר עצמו אמר זאת. ההבהרה מופיעה רק בפרק המקורות, שאינו מוקרא.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 7802-7813: הדוגמה של 1987 מוצגת כאות מכירה חוזר לפני המפולת, בלי הסתייגות של אלדר." },
+      "proposal": { "old": "זו דוגמה שנבחרה בדיעבד.", "new": "נעיר מצדנו שזו דוגמה שנבחרה בדיעבד." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "ההיגיון אומר את ההפך: להגדיל כשהשיטה מצליחה, ולהקטין כשהיא נכשלת." },
+      "problem": "כלל מסחר בקול הסיכום. בספר זו המלצה של אלדר, והיא מותנית: היא מיועדת למי שרוצה לשנות את גודל העסקה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 10582-10586: If you want to vary your trading size, logic requires you to trade more when your system is in gear with the market" },
+      "proposal": { "old": "ההיגיון אומר את ההפך: להגדיל כשהשיטה מצליחה, ולהקטין כשהיא נכשלת.", "new": "מי שרוצה לשנות את גודל העסקה צריך לדעתו לעשות את ההפך: להגדיל כשהשיטה מצליחה, ולהקטין כשהיא נכשלת." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "ככל שהבור עמוק יותר, הדופן שלו חלקלקה יותר." },
+      "problem": "המשפט הוא כמעט תרגום מילולי של משפט בספר, בלי סימון ובלי ייחוס. הדימוי של אלדר נשמע כדימוי של הסיכום.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 10450: The deeper you fall, the more slippery your hole." },
+      "proposal": { "old": "ככל שהבור עמוק יותר, הדופן שלו חלקלקה יותר.", "new": "בדימוי של אלדר, הטיפוס החוצה נעשה קשה יותר עם כל ירידה נוספת." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "בעל חנות יכול להרשות לעצמו שני ארגזים של סחורה שאולי לא תימכר. משאית מלאה היא כנראה הימור." },
+      "problem": "הדוגמה צמודה מאוד לנוסח הספר ואינה מיוחסת לאלדר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1538-1539: Stocking two crates of merchandise may be a sensible business risk, but stocking a full trailer is probably a gamble." },
+      "proposal": { "old": "בעל חנות יכול להרשות לעצמו שני ארגזים של סחורה שאולי לא תימכר. משאית מלאה היא כנראה הימור.", "new": "אלדר מדגים זאת בחנות. אם שני ארגזים יישארו על המדף, העסק יתאושש. מי שהזמין משאית שלמה כבר מהמר, לדעתו, על העסק עצמו." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "לא למהר ולבדוק כל שיטה." },
+      "problem": "דו-משמעי: בהקשבה אפשר להבין שאלדר ממליץ לא למהר לבדוק שיטות. בספר אלה שני כללים נפרדים: לא למהר לסחור, ולבדוק הכול.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1769 ו-1774: Do not get greedy and rush to trade... Test everything on historical data" },
+      "proposal": { "old": "לא למהר ולבדוק כל שיטה.", "new": "לא למהר לסחור, ולבחון כל שיטה לפני שסומכים עליה." },
+      "confidence": 0.85
+    }
+  ]
+}

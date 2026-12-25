@@ -1,0 +1,183 @@
+{
+  "book": "the-new-trading-for-a-living",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, במשלב אחיד ובתעתיק עקבי. ממצא major אחד (פסקה 40, משפט שאפשר להבין בו שהמחיר או הממוצע מתרחקים, ולא שאלדר נמנע מקנייה), והשאר תיקונים נקודתיים קטנים של דקדוק וניסוח.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "כשכל היום נסחר מעל הממוצע הוא מתרחק" },
+      "problem": "\"הוא מתרחק\" בלי פיסוק ובלי נושא ברור. בשמיעה \"הוא\" נשמע כמו הממוצע או המחיר, ולא אלדר שנמנע מקנייה.",
+      "evidence": { "url": "book-copy", "line": 9002, "excerpt": "Do not buy when Bear Power is positive. This occurs in runaway uptrends, when the entire bar rises above the EMA." },
+      "proposal": { "old": "כשכל היום נסחר מעל הממוצע הוא מתרחק.", "new": "כשכל טווח המחירים של היום נמצא מעל הממוצע, אלדר לא קונה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "אמר לו שאם ישתפר בחצי אחוז בכל שנה" },
+      "problem": "לא ברור מי ישתפר: הסוחר או אלדר (\"אמר לו שאם ישתפר\"). בספר הסוחר מדבר על עצמו.",
+      "evidence": { "url": "book-copy", "line": 583, "excerpt": "If I become half a percent smarter each year, I'll be a genius by the time I die." },
+      "proposal": { "old": "סוחר מניו יורק אמר לו שאם ישתפר בחצי אחוז", "new": "סוחר מניו יורק אמר לו על עצמו שאם ישתפר בחצי אחוז" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "אות מצוין שלא הביא את התנועה הצפויה הוא רמז" },
+      "problem": "\"אות מצוין שלא הביא\" קשה להבנה בקריאה ראשונה: \"מצוין\" נשמע כשבח לאות שנכשל, או כ\"מְצֻיָּן\".",
+      "evidence": { "url": "book-copy", "line": 4190, "excerpt": "When the market refuses to bark in response to a perfectly good signal" },
+      "proposal": { "old": "אות מצוין שלא הביא את התנועה הצפויה הוא רמז", "new": "כשאות אמין לא מביא את התנועה הצפויה, זה עצמו רמז" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "כשהוא נעצר מתחלף האור לצהוב, וכשהוא יורד לאדום" },
+      "problem": "חסר פסיק, והסיומת \"וכשהוא יורד לאדום\" נשמעת כאילו המספר יורד אל תוך האדום.",
+      "proposal": { "old": "כשהוא נעצר מתחלף האור לצהוב, וכשהוא יורד לאדום.", "new": "כשהוא נעצר, האור מתחלף לצהוב, וכשהוא יורד, לאור אדום." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "קצה בודד שבולט מהגרף הוא קורא לו זנב" },
+      "problem": "מבנה דיבורי ושגוי: המושא פותח את המשפט בלי מילת היחס, ואז חוזר בכינוי.",
+      "proposal": { "old": "קצה בודד שבולט מהגרף הוא קורא לו זנב.", "new": "לקצה בודד שבולט מהגרף הוא קורא זנב." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "הוא מותח אותו לאורך האזורים הצפופים" },
+      "problem": "\"אותו\" נשמע כמוסב על \"הכיוון\", שם העצם הקרוב, ולא על קו המגמה.",
+      "proposal": { "old": "הוא מותח אותו לאורך האזורים הצפופים", "new": "את הקו הוא מותח לאורך האזורים הצפופים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "לכן להיות מעט טוב מהממוצע עדיין אינו מספיק לדעתו" },
+      "problem": "שם פועל כנושא עם \"אינו מספיק\": תחביר לקוי ומגושם.",
+      "proposal": { "old": "לכן להיות מעט טוב מהממוצע עדיין אינו מספיק לדעתו.", "new": "לכן, לדעתו, עדיין לא די להיות מעט טוב מהממוצע." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "מזכיר לו קוף שנתקע בגזע ובועט בו מרוב כעס" },
+      "problem": "\"נתקע בגזע\" פירושו שהקוף תקוע. בספר הוא פוגע ברגלו בגדם עץ ובועט בו.",
+      "evidence": { "url": "book-copy", "line": 1711, "excerpt": "When a monkey hurts its foot on a tree stump, he flies into a rage and kicks the piece of wood." },
+      "proposal": { "old": "קוף שנתקע בגזע ובועט בו מרוב כעס", "new": "קוף שנתקל בגדם עץ ובועט בו מרוב כעס" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "הרופא בינתיים מטפל בהלם, משלים דם ונשמר מזיהום" },
+      "problem": "\"משלים דם\" אינו צירוף תקין בעברית.",
+      "evidence": { "url": "book-copy", "line": 2797, "excerpt": "starts an intravenous drip to replace lost blood" },
+      "proposal": { "old": "משלים דם ונשמר מזיהום", "new": "משלים את הדם שאבד ונשמר מזיהום" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "בעצמו השתמש אז בשלושה עשר ימים" },
+      "problem": "\"בעצמו\" בפתיחת משפט, ו\"השתמש בימים\" חסר את הממוצע.",
+      "proposal": { "old": "בעצמו השתמש אז בשלושה עשר ימים.", "new": "הוא עצמו השתמש אז בממוצע של שלושה עשר ימים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "הממוצע הוא תמונה מורכבת של הקהל" },
+      "problem": "\"תמונה מורכבת\" נשמע כתמונה מסובכת. הכוונה לתמונה שמורכבת מכמה תצלומים.",
+      "evidence": { "url": "book-copy", "line": 4797, "excerpt": "A moving average is a composite photograph of the market" },
+      "proposal": { "old": "הממוצע הוא תמונה מורכבת של הקהל", "new": "הממוצע הוא תמונה מצרפית של הקהל" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "שאמור להראות מה קורה בתוך השוק" },
+      "problem": "אחרי \"קרן אלדר, על שם קרני הרנטגן\" ה\"שאמור\" נראה כשגיאת התאמה, כי הוא מוסב על \"מדד\" המרוחק.",
+      "proposal": { "old": "שאמור להראות מה קורה בתוך השוק", "new": "מדד שאמור להראות מה קורה בתוך השוק" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "ופרסם אותה שנה אחר כך" },
+      "problem": "\"אותה שנה\" נשמע לרגע כ\"באותה שנה\", ההפך מהכוונה.",
+      "evidence": { "url": "book-copy", "line": 9428, "excerpt": "used for trading since 1985. It was first presented to the public in April 1986" },
+      "proposal": { "old": "ופרסם אותה שנה אחר כך", "new": "וכעבור שנה פרסם אותה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "הפחד להזמין עסקה הוא הבעיה הגדולה ביותר" },
+      "problem": "\"להזמין עסקה\" הוא תרגום שאול של place an order. אין מזמינים עסקה.",
+      "proposal": { "old": "הפחד להזמין עסקה", "new": "הפחד לתת הוראה לעסקה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "בספר המקורי עצרו אחרי הפסד חודשי" },
+      "problem": "\"עצרו\" בלי נושא: לא ברור מי עצר, ונשמע כאירוע שקרה.",
+      "proposal": { "old": "בספר המקורי עצרו אחרי הפסד חודשי.", "new": "בספר המקורי הכלל היה לעצור אחרי הפסד חודשי." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 24, "quote": "בקצה הימני, הקשה, שמעבר לו עוד אין כלום" },
+      "problem": "\"הקשה\" כתואר מבודד בין פסיקים קשה לקליטה ועלול להיקרא \"הַקָּשָׁה\".",
+      "proposal": { "old": "בקצה הימני, הקשה, שמעבר לו עוד אין כלום", "new": "בקצה הימני של הגרף, החלק הקשה, שמעבר לו עוד אין כלום" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 48, "quote": "השיטות הטובות בעיני אלדר גסות ופשוטות" },
+      "problem": "\"גסות\" נשמע כגנאי. הכוונה לשיטות לא מלוטשות.",
+      "proposal": { "old": "גסות ופשוטות", "new": "מחוספסות ופשוטות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 11, "quote": "בכביש, מעיר אלדר, נהגים אחרים סוטים כדי לא לפגוע בנו" },
+      "problem": "חסר התנאי שמסביר את הדימוי: הנהגים סוטים כשאנחנו טועים.",
+      "evidence": { "url": "book-copy", "line": 1168, "excerpt": "All members of society make small allowances to protect one another from the consequences of our mistakes." },
+      "proposal": { "old": "בכביש, מעיר אלדר, נהגים אחרים סוטים", "new": "בכביש, מעיר אלדר, כשאנחנו טועים, נהגים אחרים סוטים" },
+      "confidence": 0.75
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Brenda Jubin", "he": "ברנדה ג'ובין", "variants": [] },
+    { "en": "Debashis Basu", "he": "דבשיש באסו", "variants": [] },
+    { "en": "Mike Rawson", "he": "מייק רוסון", "variants": [] }
+  ]
+}
