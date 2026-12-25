@@ -59,7 +59,6 @@ jobs:
           key: recordings-${{ inputs.slug }}-${{ github.run_id }}
           # Run ids start with a digit: without it, "the-master-swing-trader-" also matches "the-master-swing-trader-toolkit-..."
           restore-keys: |
-            recordings-${{ inputs.slug }}-51847029507
             recordings-${{ inputs.slug }}-5
       - name: Record
         id: record
