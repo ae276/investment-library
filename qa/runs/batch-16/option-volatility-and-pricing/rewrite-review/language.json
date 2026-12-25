@@ -1,0 +1,152 @@
+{
+  "book": "option-volatility-and-pricing",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, טבעית ואחידה, ומונחי האופציות תואמים את הסיכומים המאושרים (אוּכָּף, פרפר, צווארון, פער אנכי, זמן, יחס ואחורי, וֶגָה). נמצאו רק תיקונים נקודתיים: כמה שגיאות התאמה ומילות יחס, ומשפטים אחדים עם הפניה לא ברורה.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "ורצויים גם תנועה וגם תנודתיות גלומה מתחזקת" },
+      "problem": "התאמה במין: תנועה ותנודתיות הן בלשון נקבה.",
+      "proposal": { "old": "ורצויים גם תנועה", "new": "ורצויות גם תנועה" },
+      "confidence": 0.97
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "לבחור מראש על אילו מהם הוא מוכן לשאת" },
+      "problem": "מילת יחס שגויה: 'לשאת על' סיכון אינו תקין. הפועל מקבל כאן מושא ישיר.",
+      "proposal": { "old": "לבחור מראש על אילו מהם הוא מוכן לשאת", "new": "לבחור מראש אילו מהם הוא מוכן לשאת" },
+      "confidence": 0.93
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "שהולכת ונמוכה לצדדים" },
+      "problem": "'הולכת ונמוכה' אינו תקין: אחרי 'הולכת ו' בא פועל או צירוף של שינוי.",
+      "proposal": { "old": "שהולכת ונמוכה לצדדים", "new": "שהולכת ויורדת לצדדים" },
+      "confidence": 0.92
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "ודלתא של כל אחת היא שלושים" },
+      "problem": "חסרה ה' הידיעה.",
+      "proposal": { "old": "ודלתא של כל אחת היא שלושים", "new": "והדלתא של כל אחת היא שלושים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 69, "quote": "אומנות לא פחות ממדע" },
+      "problem": "'אומנות' היא מלאכה. הכוונה ל'אמנות' (art), בניגוד למדע. ההבדל גם נשמע בהקראה. כך כתוב בשאר הספרייה.",
+      "evidence": { "url": "book-copy", "excerpt": "trading is at least as much an art as a science (line 20316)" },
+      "proposal": { "old": "אומנות לא פחות ממדע", "new": "אמנות לא פחות ממדע" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "חלק מהאשמה הוא מטיל על הספרות" },
+      "problem": "ל'הוא' אין בפסקה מילה קודמת להתייחס אליה. המחבר לא נזכר בשמו מתחילת הפסקה.",
+      "proposal": { "old": "חלק מהאשמה הוא מטיל", "new": "חלק מהאשמה נטנברג מטיל" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "או להעביר אותה לסוחר שמחזיק בהיפוך שלה" },
+      "problem": "'היפוך שלה' נשמע כמו 'ההפך ממנה', והקשר למונח 'היפוך', שהוגדר בפסקה הקודמת, אינו ברור בהאזנה ראשונה.",
+      "evidence": { "url": "book-copy", "excerpt": "find a trader with a reversal and cross positions with him (lines 10797-10798)" },
+      "proposal": { "old": "לסוחר שמחזיק בהיפוך שלה", "new": "לסוחר שמחזיק בעמדת ההיפוך המקבילה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "מכאן נובע עיקרון שיחזור בכל הספר" },
+      "problem": "'שיחזור' נקרא בקלות כ'שִׁחזוּר'.",
+      "proposal": { "old": "עיקרון שיחזור בכל הספר", "new": "עיקרון שחוזר בכל הספר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "חברה אמריקאית תשלם בעוד חצי שנה מיליון מרק גרמני" },
+      "problem": "'מרק' בלי אל\"ף נקרא כמו מרק לאכילה. בספרייה כבר כתוב 'מארק גרמני' (come-into-my-trading-room).",
+      "proposal": { "old": "מיליון מרק גרמני", "new": "מיליון מארק גרמני" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "אם המרק נחלש" },
+      "problem": "כמו language-09: 'מארק'.",
+      "proposal": { "old": "אם המרק נחלש", "new": "אם המארק נחלש" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "במרק הגרמני" },
+      "problem": "כמו language-09: 'מארק'.",
+      "proposal": { "old": "במרק הגרמני", "new": "במארק הגרמני" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "הוא יכול גם לצדוק לגבי התחזקות שלה ולהפסיד, אם היא נמשכה כשלושה שבועות" },
+      "problem": "'התחזקות שלה' אינו טבעי, ו'אם היא נמשכה' אינו ברור בקריאה ראשונה: היא התנודתיות או ההתחזקות.",
+      "proposal": { "old": "הוא יכול גם לצדוק לגבי התחזקות שלה ולהפסיד, אם היא נמשכה כשלושה שבועות", "new": "הוא יכול גם לצדוק בכך שהיא תתחזק ולהפסיד, אם ההתחזקות נמשכה כשלושה שבועות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 5, "quote": "שולמו כל האופציות הבורסאיות במלואן מראש" },
+      "problem": "משלמים את המחיר של אופציה, לא את האופציה. ניסוח טבעי יותר.",
+      "proposal": { "old": "שולמו כל האופציות הבורסאיות במלואן מראש", "new": "שולם המחיר של כל האופציות הבורסאיות במלואו מראש" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 5, "quote": "עסקה מוגנת היטב בחשבון" },
+      "problem": "'מוגנת בחשבון' לא ברור. הכוונה למוגנת על הנייר.",
+      "proposal": { "old": "עסקה מוגנת היטב בחשבון", "new": "עסקה שמוגנת היטב על הנייר" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 32, "quote": "קונים יותר אופציות ממה שנמכר" },
+      "problem": "ניסוח מגושם.",
+      "proposal": { "old": "קונים יותר אופציות ממה שנמכר", "new": "קונים יותר אופציות משמוכרים" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Chicago Board of Trade", "he": "שיקגו בורד אוף טרייד", "variants": [] },
+    { "en": "COMEX", "he": "קומקס", "variants": [] },
+    { "en": "Deutsche mark", "he": "מארק גרמני", "variants": ["מרק גרמני"] },
+    { "en": "vertical spread / time spread / ratio spread / backspread", "he": "פער אנכי / פער זמן / פער יחס / פער אחורי", "variants": [] },
+    { "en": "conversion / reversal / box", "he": "המרה / היפוך / קופסה", "variants": [] }
+  ]
+}

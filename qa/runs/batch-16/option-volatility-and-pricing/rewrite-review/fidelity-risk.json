@@ -1,0 +1,256 @@
+{
+  "book": "option-volatility-and-pricing",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: באופציות צריך להעריך גם את מהירות השוק ולא רק את הכיוון, להשתמש במודל מתוך הכרת מגבלותיו, ולהשאיר מרחב לטעות. הסיכום מציג אותה נכון, ולא נמצא תוכן מומצא או ייחוס הפוך. כל 69 הפסקאות נבדקו מול העותק. החולשה העיקרית: האזהרות מפני מכירת תנודתיות רכות מאלה שבספר בשני מקומות מרכזיים (פסקאות 33 ו-64). אין ממצאי סיכון: אין המלצה למאזין, שמונת הציטוטים המסומנים קצרים מ-25 מילים, ואין טענה פוגענית על אדם חי. הערה לעורך: אם תתווסף הפסקה על מהדורת 2015, צריך לתקן בפרק המקורות את המשפט 'אין בסיכום מידע מחוץ לספר'.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 33, "quote": "והמוכר מרוויח משוק שנשאר במקום. סטרנגל דומה לו" },
+      "problem": "הסיכון של מוכר אוכף או סטרנגל חסר. הפסקה אומרת רק שהמוכר מרוויח משוק שקט, ואת הכאב היא מתארת רק אצל הקונה. בספר ההפסד של המוכר אינו מוגבל בשני הכיוונים, והסטרנגל המכור נושא את הסיכון הגדול ביותר בקבוצה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6756-6757: \"unlimited risk should the market move violently in either direction\"; שורות 6845-6846: \"short strangles also entail the greatest risk\"" },
+      "proposal": {
+        "old": "והמוכר מרוויח משוק שנשאר במקום. סטרנגל דומה לו, במחירי מימוש שונים, והוא זול וממונף יותר.",
+        "new": "והמוכר מרוויח משוק שנשאר במקום. אבל אם השוק זז בחדות, לכאן או לכאן, אין גבול להפסד של המוכר. סטרנגל דומה לו, במחירי מימוש שונים, והוא זול וממונף יותר. לפי נטנברג, מי שמוכר סטרנגלים חשוף יותר מכולם למהלך גדול ולא צפוי."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 64, "quote": "הפסד מקפיצה מזדמנת עלול למחוק יותר ממה שהשחיקה הכניסה." },
+      "problem": "האזהרה החזקה ביותר בספר מפני מכירת תנודתיות הוחלשה לביקורת על עצה נפוצה. חסר שמכירת כמות גדולה של אופציות בכסף סמוך לפקיעה מסוכנת מאוד, שסוחרים חדשים מוזהרים להתרחק ממנה, ושגם אצל מנוסים מנהל סיכונים לא יקבל אותה. גם 'עלול למחוק' רך מהספר, שכותב שההפסדים יעלו על הרווחים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 19357-19361: \"it can be very dangerous to sell a large number of at-the-money options close to expiration\"; שורות 19374-19375: \"will more than offset the profits\"" },
+      "proposal": {
+        "old": "הפסד מקפיצה מזדמנת עלול למחוק יותר ממה שהשחיקה הכניסה.",
+        "new": "הוא מזהיר שמכירה של כמות גדולה מהן בשלב הזה מסוכנת מאוד, ושסוחרים חדשים צריכים להתרחק ממנה. גם אצל סוחר מנוסה, הוא כותב, מנהל סיכונים לא יאהב לראות עמדה כזאת. לדעתו, קפיצה אחת מדי פעם מוחקת למוכר יותר ממה שהשחיקה הכניסה לו."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 63, "quote": "אם נותר יום אחד, מחירו קפץ כמעט פי שישה." },
+      "problem": "הסיכום מביא את שינוי המחיר בלי לומר מה הוא עושה למוכר. בספר זו הנקודה עצמה: עם תשעה חודשים הקפיצה כואבת, ועם יום אחד היא עלולה להרוס אותו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 19248-19249: \"a situation where he might very well be ruined\"" },
+      "proposal": {
+        "old": "אם נותר יום אחד, מחירו קפץ כמעט פי שישה.",
+        "new": "אם נותר יום אחד, מחירו קפץ כמעט פי שישה. במקרה הראשון המוכר סופג מכה, ובשני הוא עלול להתרושש."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 63, "quote": "ההנחה המסוכנת במיוחד היא שהמחיר זז ברצף." },
+      "problem": "דירוג שאינו בספר. נטנברג אינו מכתיר את הנחת הרצף כמסוכנת במיוחד. את הביטוי 'הפגם החמור ביותר' הוא מייחד, בתוך הנחת השוק נטול החיכוך, לעלויות העסקה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 18749-18750: \"The most serious flaw in the frictionless markets hypothesis is the assumption that there are no transaction costs\"; הנחת הרצף: שורות 19177-19215, בלי דירוג" },
+      "proposal": {
+        "old": "ההנחה המסוכנת במיוחד היא שהמחיר זז ברצף.",
+        "new": "הנחה נוספת היא שהמחיר זז ברצף."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "צריך לדעת גם עד כמה כל תוצאה סבירה." },
+      "problem": "זו הפסקה שמצדיקה מכירת אופציות, והסייג שסוגר אותה בספר נשמט: לפעמים הרווח המוגבל מפצה על הסיכון הלא מוגבל, ולפעמים לא.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1211-1212: \"Sometimes it is; sometimes it isn't.\"" },
+      "proposal": {
+        "old": "צריך לדעת גם עד כמה כל תוצאה סבירה.",
+        "new": "צריך לדעת גם עד כמה כל תוצאה סבירה. וגם אז אין תשובה אחת: יש עסקאות שבהן הרווח המוגבל מצדיק את הסיכון הפתוח, ויש עסקאות שלא."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "הסכנה האמיתית היא מחסור פתאומי במזומן." },
+      "problem": "הסיכון של המוכר מרוכך. נטנברג מודה שמימוש מוקדם גורם לפעמים הפסד, ושהמחסור במזומן, אצל מי שמכר אופציות עמוק בתוך הכסף, עלול לכפות סגירה שהיא תמיד מפסידה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 12275-12285: \"sometimes early assignment can cause a loss\"; \"forced liquidations are invariably losing propositions\"" },
+      "proposal": {
+        "old": "הסכנה האמיתית היא מחסור פתאומי במזומן.",
+        "new": "עם זאת, הוא מודה שלפעמים הוא גורם הפסד. מי שמכר אופציות עמוק בתוך הכסף עלול להיקלע למחסור פתאומי במזומן, ואז ייאלץ לסגור עמדות בתנאים גרועים."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "מספיק שיעריך נכון את היחס ביניהן." },
+      "problem": "'מספיק' גורף מדי. בדוגמה של הספר, כשמספר האוכפים לא הותאם ליחס התנודתיות, העמדה מתנהגת כמו אוכף מכור ומפסידה ממהלך גדול. הסיכון הזה לא נזכר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 16523-16526: \"the spread will now act like a short straddle\"; שורות 16528-16531: התאמת היחס" },
+      "proposal": {
+        "old": "מספיק שיעריך נכון את היחס ביניהן.",
+        "new": "מספיק שיעריך נכון את היחס ביניהן, ויתאים אליו את מספר האוּכָּפים בכל צד. בלי ההתאמה הזאת העמדה עלולה להתנהג כמו אוּכָּף מכור, ולהפסיד ממהלך גדול."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "ותמיד חזרה לסביבה של אחד עשר עד שנים עשר." },
+      "problem": "החזרה לממוצע מוצגת בלי הסייגים של המחבר: אין לדעת כמה זמן היא תימשך, ובטווח קצר היא ודאית הרבה פחות. זה חשוב למי שמוכר תנודתיות כי היא גבוהה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 13780-13781: \"there is no telling how long it will take for the volatility to revert to its mean\"; שורות 14372-14374: \"much less certain over short periods of time\"" },
+      "proposal": {
+        "old": "ותמיד חזרה לסביבה של אחד עשר עד שנים עשר.",
+        "new": "ותמיד חזרה לסביבה של אחד עשר עד שנים עשר. אבל נטנברג מזהיר שמועד החזרה אינו ידוע, ושבטווח קצר הנטייה הזאת הרבה פחות אמינה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 69, "quote": "רק סוחר שמבין מה המודל מסוגל לעשות ומה לא, הוא מוסיף, ישלוט במודל, ולא להפך." },
+      "problem": "אזהרת הסיום של הספר נשמטה: מי שנצמד למודל בכל החלטה צועד לקראת אסון. המשפט שנשאר הוא גם תרגום צמוד של משפט הסיום, מיד אחרי ציטוט מסומן.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 20319-20320: \"A trader who slavishly uses a model to make every trading decision is heading for disaster.\"" },
+      "proposal": {
+        "old": "רק סוחר שמבין מה המודל מסוגל לעשות ומה לא, הוא מוסיף, ישלוט במודל, ולא להפך.",
+        "new": "הישענות עיוורת על מודל, הוא מזהיר, מובילה לאסון. המודל משרת רק את מי שמכיר את גבולותיו."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 67, "quote": "הוא רק מחליף בעיה אחת באחרת." },
+      "problem": "אחרי שש פסקאות על חולשות המודלים חסרה המסקנה של המחבר עצמו: למרות הכול הם כלי יקר ערך, טובים בהרבה מכל שיטה אחרת. בלי זה המאזין עלול להסיק שנטנברג פוסל אותם.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 19662-19665: \"far better than any other method of evaluating options\"; שורות 20242-20244" },
+      "proposal": {
+        "old": "הוא רק מחליף בעיה אחת באחרת.",
+        "new": "הוא רק מחליף בעיה אחת באחרת. נטנברג אינו מסיק מכאן שצריך לנטוש את המודלים. לדבריו, עם כל החולשות, סוחרים לא מצאו להם תחליף טוב יותר."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "ואז יופיע הפסד על הנייר, למרות שהעסקה עדיין הגיונית." },
+      "problem": "הסיכום קובע שהעסקה עדיין הגיונית. בספר זה מותנה בכך שתחזית התנודתיות תתברר כנכונה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4395-4398: \"Not necessarily. If the volatility forecast of 18.3% turns out to be correct\"" },
+      "proposal": {
+        "old": "ואז יופיע הפסד על הנייר, למרות שהעסקה עדיין הגיונית.",
+        "new": "ואז יופיע הפסד על הנייר. העסקה עדיין הגיונית, אבל רק אם ההערכה שלו נכונה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "למי שמשלם עמלות גבוהות כדאי להתאים פחות." },
+      "problem": "כלל מסחר בקול הסיכום. נטנברג מתאר מה לקוח פרטי יעשה כנראה, ואינו ממליץ.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4293-4296: \"a retail customer who establishes the same hedge will probably not adjust, or will adjust less frequently\"" },
+      "proposal": {
+        "old": "למי שמשלם עמלות גבוהות כדאי להתאים פחות.",
+        "new": "לכן לקוח פרטי, שמשלם עמלות גבוהות, כנראה יתאים את העמדה פחות מסוחר מקצועי."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "התמונה הזאת מצדיקה מכירה של תנודתיות." },
+      "problem": "מסקנת מסחר בקול הסיכום, בלי ייחוס, ובלי הסייג שהבחירה תלויה בניסיון ובסיכון שהסוחר מוכן לשאת.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 13698-13703: \"will still depend on a trader's experience in the market and the amount of risk he is willing to take\"" },
+      "proposal": {
+        "old": "התמונה הזאת מצדיקה מכירה של תנודתיות.",
+        "new": "בעיני נטנברג תמונה כזאת מצביעה על מכירה של תנודתיות, אבל הדרך תלויה בניסיון של הסוחר ובסיכון שהוא מוכן לשאת."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "ובדוגמה אחרת בספר דווקא ההתאמות הפסידו." },
+      "problem": "לא נאמר שהדוגמה האחרת היא של מכירת אופציות. בלי זה נדמה שההבדל מקרי, ולא ברור שאצל המוכר ההתאמות הן שעלו כסף.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4430-4432: \"sell 100 March 50 calls\"; שורות 4445-4446 ו-4481: רווח בעסקה המקורית, \"a loss of $13,425\" בהתאמות" },
+      "proposal": {
+        "old": "ובדוגמה אחרת בספר דווקא ההתאמות הפסידו.",
+        "new": "ובדוגמה אחרת בספר, שבה הסוחר מכר אופציות יקרות, העסקה המקורית הרוויחה ודווקא ההתאמות הפסידו."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "אלא כדי להחזיק מעמד." },
+      "problem": "הנימוק בספר הוא השקט הנפשי, והמחבר אומר במפורש שקניית הגנה כנראה תפסיד בטווח הארוך. שני הדברים הוחלפו ב'להחזיק מעמד'.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 12569-12572: \"for the peace of mind which it affords\"; \"likely to be a losing proposition in the long run\"" },
+      "proposal": {
+        "old": "אלא כדי להחזיק מעמד.",
+        "new": "אלא בשביל השקט הנפשי, גם אם לאורך זמן היא כנראה תעלה לו כסף."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "עסקה שמרוויחה כשהתנודתיות היא חמישה עשר אחוז, ומפסידה כשהיא שישה עשר, לא תחזיק סוחר לאורך זמן." },
+      "problem": "תרגום צמוד לא מסומן של המשפט שלפני הציטוט. יחד עם הציטוט המסומן מתקבל שחזור רצוף של הקטע, וגם אין ייחוס למחבר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3894-3895: \"No trader will survive very long pursuing strategies based on a future volatility estimate of 15%\"" },
+      "proposal": {
+        "old": "עסקה שמרוויחה כשהתנודתיות היא חמישה עשר אחוז, ומפסידה כשהיא שישה עשר, לא תחזיק סוחר לאורך זמן.",
+        "new": "נטנברג פוסל עסקה שכל הרווח שלה תלוי בכך שהתנודתיות תהיה חמישה עשר אחוז ולא שישה עשר."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "לא בהכרח זה שמרוויח הכי הרבה כשהכול מצליח, אלא אולי זה שמפסיד הכי מעט כשהדברים משתבשים." },
+      "problem": "תרגום כמעט מילולי בלי סימון, צמוד לציטוט המסומן שבא מיד אחריו גם בספר. יחד זה קטע רצוף של יותר מ-25 מילים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 9241-9246: \"it may be the one which shows the least loss when things go badly\"" },
+      "proposal": {
+        "old": "לא בהכרח זה שמרוויח הכי הרבה כשהכול מצליח, אלא אולי זה שמפסיד הכי מעט כשהדברים משתבשים.",
+        "new": "לדעת נטנברג, ייתכן שהמבחן הוא גודל ההפסד ביום רע, ולא גודל הרווח ביום טוב."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "המדדים מזהים סיכונים, ואינם מעלימים אותם." },
+      "problem": "שני המשפטים האחרונים בפסקה הם תרגום צמוד של סיום פרק 6, בלי סימון ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6139-6141: \"enable him to identify risk; they do not eliminate risk\"" },
+      "proposal": {
+        "old": "המדדים מזהים סיכונים, ואינם מעלימים אותם. תפקידם לעזור לסוחר לבחור מראש על אילו מהם הוא מוכן לשאת.",
+        "new": "אף מדד אינו מבטל את הסיכון, מדגיש נטנברג. הסוחר נעזר בו כדי להחליט, עוד לפני העסקה, עם איזו חשיפה הוא מסוגל לחיות."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "לפי ההקדמה, רוב הסוחרים החדשים" },
+      "problem": "בעותק שתי הקדמות. הטענה על הסוחרים שאינם שורדים ועל הספרות הקיימת באה מההקדמה למהדורה הראשונה, ולא מזו של 1994 שהסיכום מזכיר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 257: \"Preface to the First Edition\"; שורות 266-267: \"the great majority of traders do not survive this learning period\"" },
+      "proposal": {
+        "old": "לפי ההקדמה, רוב הסוחרים החדשים",
+        "new": "לפי ההקדמה למהדורה הראשונה, רוב הסוחרים החדשים"
+      },
+      "confidence": 0.9
+    }
+  ]
+}

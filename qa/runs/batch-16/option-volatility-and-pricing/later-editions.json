@@ -1,0 +1,65 @@
+{
+  "slug": "option-volatility-and-pricing",
+  "copy_edition": "מהדורה שנייה, 1994, ISBN 1-55738-486-X (בעותק: זכויות יוצרים Richard D. Irwin, הדפסה של McGraw-Hill, ההקדמה מיוני 1994)",
+  "later_editions": [
+    {
+      "edition": "מהדורה חדשה, שגם היא מכונה \"2nd Edition\"",
+      "year": 2015,
+      "publisher": "McGraw-Hill Education",
+      "isbn": "9780071818773 (דפוס), 9780071818780 (אלקטרוני)",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/option-volatility-pricing-advanced-trading-strategies-techniques-2nd-edition.html"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "ההוצאה מתארת את המהדורה החדשה כמתוקנת, מעודכנת ומורחבת. זכויות היוצרים הן מ-2015, והיא יצאה ב-31 באוקטובר 2014.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/option-volatility-pricing-advanced-trading-strategies-techniques-2nd-edition.html",
+      "evidence": "\"revised, updated, and expanded second edition\"; \"Published October 31, 2014\"; © 2015."
+    },
+    {
+      "fact_he": "ההוצאה אינה מפרטת מה נוסף. היא רק מונה את נושאי הספר, ובהם גידור דינמי, ניהול פוזיציות, חוזים ואופציות על מדדי מניות וחוזי תנודתיות.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/option-volatility-pricing-advanced-trading-strategies-techniques-2nd-edition.html",
+      "evidence": "רשימת הנושאים בתיאור, כולל \"Dynamic hedging\" ו-\"Volatility contracts\". לשונית תוכן העניינים ריקה."
+    },
+    {
+      "fact_he": "במהדורה החדשה עשרים וחמישה פרקים. בעותק מ-1994 יש שמונה עשר.",
+      "source_url": "https://toc.uni.li/FLMF058876.pdf",
+      "evidence": "תוכן העניינים הסרוק: פרקים 1 עד 25. ההשוואה היא לתוכן העניינים של העותק, עמודים v עד x."
+    },
+    {
+      "fact_he": "הפרק האחרון, על חוזי תנודתיות, כולל חוזים על תנודתיות בפועל ועל תנודתיות גלומה וסעיף על מסחר במדד ה-VIX. בתוכן העניינים של 1994 אין פרק כזה.",
+      "source_url": "https://toc.uni.li/FLMF058876.pdf",
+      "evidence": "פרק 25, עמוד 512: \"Realized Volatility Contracts\", \"Implied Volatility Contracts\", \"Trading the VIX\"."
+    },
+    {
+      "fact_he": "להטיית התנודתיות יש פרק משלה, עם בניית מודל להטיה והתפלגויות גלומות. ב-1994 היא סעיף בסוף פרק 18.",
+      "source_url": "https://toc.uni.li/FLMF058876.pdf",
+      "evidence": "פרק 24, עמוד 485: \"Modeling the Skew\", \"Implied Distributions\". בעותק: \"Volatility Skews\", עמוד 405."
+    },
+    {
+      "fact_he": "למודל בלאק-שולס ולמודל הבינומי יש פרקים נפרדים. ב-1994 הנוסחאות של שניהם מופיעות בנספח ב.",
+      "source_url": "https://toc.uni.li/FLMF058876.pdf",
+      "evidence": "פרק 18, \"The Black-Scholes Model\", עמוד 339; פרק 19, \"Binomial Option Pricing\", עמוד 359. בעותק: Appendix B, עמודים 431 עד 438."
+    },
+    {
+      "fact_he": "יש גם פרק על תמחור חוזי אקדמה, שאין לו פרק מקביל ב-1994.",
+      "source_url": "https://toc.uni.li/FLMF058876.pdf",
+      "evidence": "פרק 2, \"Forward Pricing\", עמוד 12."
+    },
+    {
+      "fact_he": "קטלוג ספרייה מאשר את המהדורה מ-2015: McGraw-Hill Education, ניו יורק, 570 עמודים. מהדורת 1994 נרשמה עם 469 עמודים.",
+      "source_url": "https://opac.uibe.edu.cn/opac/book/f7cf1ce852154afe7bfdf1b6f073acae",
+      "evidence": "\"2nd ed.\", 2015, xiv, 570 p. הנתון על 1994: https://find.library.upatras.gr/Record/6331/Description?lng=en (xiv, 469 עמודים, \"2nd ed., revised and expanded\")."
+    },
+    {
+      "fact_he": "בסוף 2017 יצאה גם חוברת תרגול נפרדת לספר. היא ספר נלווה ולא מהדורה.",
+      "source_url": "https://www.mheducation.com/highered/mhp/product/option-volatility-pricing-workbook-practicing-advanced-trading-strategies-techniques.html",
+      "evidence": "Option Volatility & Pricing Workbook, Published November 24, 2017, © 2018, ISBN 9781260116946."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "הסקירה הזאת נשענת על המהדורה משנת אלף תשע מאות תשעים וארבע. במהדורה חדשה, שנושאת את השנה אלפיים וחמש עשרה, הספר תוקן, עודכן והורחב, לפי דף ההוצאה מקגרו היל. ההוצאה אינה מפרטת מה נוסף, אבל אפשר ללמוד על כך מתוכן העניינים: עשרים וחמישה פרקים, לעומת שמונה עשר במהדורה שלפנינו.\n\nהתוספת הבולטת היא פרק על חוזי תנודתיות, כלומר חוזים שבהם סוחרים בתנודתיות עצמה, ובו סעיף על המסחר במדד הוויקס. גם להטיית התנודתיות, שבמהדורה שלפנינו היא סעיף בסוף הפרק האחרון, מוקדש שם פרק שלם. למודל בלאק ושולס ולמודל הבינומי, שהנוסחאות שלהם מופיעות כאן בנספח, יש שם פרקים משלהם. את המהדורה החדשה עצמה לא קראנו, ולכן אנחנו מוסרים רק מה נוסף בה, ולא מה נטנברג אומר שם.",
+  "placement": "הפסקה האחרונה בגוף הסקירה, לפני סעיף המקורות. הסקירה עוד לא נכתבה, ולכן אין פתיחת פסקה לצטט.",
+  "sources_md": "- [Option Volatility and Pricing, 2nd Edition, 2015, McGraw Hill](https://www.mheducation.com/highered/mhp/product/option-volatility-pricing-advanced-trading-strategies-techniques-2nd-edition.html)\n- [תוכן העניינים של מהדורת 2015, ספריית אוניברסיטת ליכטנשטיין](https://toc.uni.li/FLMF058876.pdf)\n- [Option Volatility & Pricing, 2nd ed., 1994. רשומת קטלוג, ספריית אוניברסיטת פטרס](https://find.library.upatras.gr/Record/6331/Description?lng=en)",
+  "notes": "זהירות: גם מהדורת 1994 וגם מהדורת 2015 נקראות \"מהדורה שנייה\". תמיד לציין שנה, ולא לכתוב \"המהדורה השנייה\" לבד. העותק הוא באמת המהדורה השנייה: יש בו הקדמה למהדורה השנייה מיוני 1994. רשימת התוספות שבהקדמה הזאת (פרק שני על תנודתיות, פרק על מדדי מניות, מסחר בין שווקים, הטיות) מתארת את השינוי מהמהדורה הראשונה ל-1994, ואין לייחס אותה ל-2015. הפירוט של 2015 הוא השוואה שלי בין תוכני העניינים, ולא דברי ההוצאה; שם של פרק אינו מוכיח שכל תוכנו חדש. לפרק 16 של 1994, על מסחר בין שווקים, אין כותרת מקבילה ב-2015, אבל לא אומת שהחומר הושמט, ולכן לא נכנס להצעה. חנות Lehmanns מביאה תיאור שמזכיר גם התפתחויות ומגמות אחרונות במוצרי אופציות, אבל המשפט אינו בדף ההוצאה ולכן לא שימש. לא נמצאה מהדורה מאוחרת מ-2015. אם הסקירה תזכיר שאין חוזים על תנודתיות, או תציג את ההטיה כנושא צדדי, זה נכון ל-1994 בלבד. את PDF תוכן העניינים קראתי דרך WebFetch בלבד."
+}
