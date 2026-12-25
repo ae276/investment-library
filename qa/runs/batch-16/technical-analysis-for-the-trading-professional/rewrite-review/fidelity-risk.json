@@ -1,0 +1,152 @@
+{
+  "book": "technical-analysis-for-the-trading-professional",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של בראון: המתנדים המוכרים אינם מקולקלים אלא נקראים לא נכון; יש לקרוא אותם לפי טווחים שמשתנים עם המגמה, לחשב יעד מחיר בכמה שיטות נפרדות, ולקבל מהמתנדים רשות לפעול. הסיכום מציג אותה נכון ובייחוס ברור. כל 54 הפסקאות נבדקו מול העותק. שני ממצאים מהותיים: חיתוך קווים ששורטט בכוונה לא נכון מוצג ככישלון של השיטה (פסקה 15), ונימוק שאינו שלה לבחירה בארבע עשרה תקופות (פסקה 7). אין ממצאי סיכון: טענות המחזורים והאסטרולוגיה מסויגות, תחזיות 2011 מתוארכות, אין קידום של החברה או המוצרים שלה, וחמשת הציטוטים קצרים ומסומנים. מהעמודים החסרים בעותק ומהנספחים לא תואר דבר.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 15, "quote": "אחד החיתוכים בדוגמה שלה פשוט לא עבד, והיא אומרת זאת." },
+      "problem": "הסיכום מציג הודאה בכישלון של השיטה. בספר, קו המגמה השלישי שורטט בכוונה לא נכון כתרגיל. אחרי תיקון נקודת המוצא (שורות 2784-2806) החיתוך מסמן, לדבריה, את אחד המפנים החשובים. המשמעות הפוכה: הדוגמה באה לחזק את הכלל על מהלכים חדים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2750-2751: \"Trend line 3 has been deliberately drawn incorrectly\"; שורות 2804-2806: \"Now the crossover of trend lines 2 and 3 marks one of the more important market turns\"" },
+      "proposal": {
+        "old": "אחד החיתוכים בדוגמה שלה פשוט לא עבד, והיא אומרת זאת.",
+        "new": "בדוגמה שלה יש חיתוך אחד שהקדים מאוד את המפנה. היא מסבירה שאת הקו שלו שרטטה בכוונה מנקודה לא נכונה. אחרי התיקון, לדבריה, החיתוך סימן את תחילת העלייה של אלף תשע מאות תשעים ושמונה."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 7, "quote": "כדי שלא ייראה כאילו התאימה את המחוון לכל גרף" },
+      "problem": "הנימוק אינו שלה. בראון אכן מכחישה שהתאימה את המחוון לכל דוגמה, אבל הסיבה שהיא נותנת לארבע עשרה תקופות היא יכולת חישוב היעדים של המדד. היא אף כותבת שאין פסול בהתאמת מספר התקופות לפי כללי הטווח.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1018-1020: \"the RSI has a specific price projection capability that is best applied to a 14-period RSI. For this reason all of these charts use the same interval\"" },
+      "proposal": {
+        "old": "בכל הדוגמאות החישוב הוא על ארבע עשרה תקופות, כדי שלא ייראה כאילו התאימה את המחוון לכל גרף.",
+        "new": "בכל הדוגמאות החישוב הוא על ארבע עשרה תקופות. היא מדגישה שלא התאימה את המחוון לכל גרף, ומסבירה שמספר התקופות הזה נחוץ לשיטת היעדים שתציג בהמשך."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "כדי להוכיח שזה לא רק חוכמה שבדיעבד" },
+      "problem": "המניע אינו בספר, והמילה \"להוכיח\" נשמעת כאישור של הסיכום לדיוק שלה. בספר היומן מחליף רשימה משעממת של תבניות, והיא מודיעה מראש שהיא עלולה לטעות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 7126-7130: \"You do not want to read a descriptive list about Elliott patterns ... I have a chance of being dead wrong\"" },
+      "proposal": {
+        "old": "כדי להוכיח שזה לא רק חוכמה שבדיעבד, היא כתבה בקיץ אלף תשע מאות תשעים ושמונה יומן של שוק חי.",
+        "new": "במקום רשימה של תבניות, היא כתבה בקיץ אלף תשע מאות תשעים ושמונה יומן של שוק חי, והודיעה מראש שהיא עלולה לטעות."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "וכאן הוא משמש לה רק נקודת מוצא." },
+      "problem": "הושמט סייג: אחרי שלוש פסקאות על המתנד הסטוכסטי (4, 8, 12) המאזין יניח שהיא סוחרת לפיו. היא כותבת פעמיים שלא. על מתנד ההתכנסות וההתבדרות הסיכום כן מציין זאת.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 2298: \"I personally do not use Stochastics\"; שורות 9069-9070: \"I do not trade from Stochastics as you are seeing, but I watch it for two reasons\"" },
+      "proposal": {
+        "old": "וכאן הוא משמש לה רק נקודת מוצא.",
+        "new": "וכאן הוא משמש לה רק נקודת מוצא. היא עצמה, לדבריה, אינה סוחרת לפי המתנד הסטוכסטי, אלא רק עוקבת אחריו."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "עד שהמחירים הישנים שוב מתיישבים עם הממוצעים." },
+      "problem": "הושמטה מגבלה שהיא קובעת במפורש: התאמת משך העמודה אפשרית רק בגרפים תוך יומיים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2370-2371: \"I can use this adjustment only within intraday periods, and I rarely exceed 240 minutes\"" },
+      "proposal": {
+        "old": "עד שהמחירים הישנים שוב מתיישבים עם הממוצעים.",
+        "new": "עד שהמחירים הישנים שוב מתיישבים עם הממוצעים. היא מציינת שזה אפשרי רק בגרפים של תוך היום."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "מעבר לאזור יעד מחושב, שגודלו ידוע מראש." },
+      "problem": "בספר לא גודל האזור הוא מה שידוע מראש, אלא הסיכון: המרחק עד אזור היעד הבא.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 3145-3146: \"Your risk exposure is to the next target zone, thereby making it measurable\"" },
+      "proposal": {
+        "old": "עדיף בעיניה להניח אותן מעבר לאזור יעד מחושב, שגודלו ידוע מראש.",
+        "new": "עדיף בעיניה להניח אותן מעבר לאזור יעד מחושב, וכך אפשר למדוד מראש את הסיכון."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "עכשיו היא מתנצלת ומסבירה." },
+      "problem": "משתמע שהנוסחה נחשפת כאן לראשונה. לדבריה היא נחלת הכלל מאז ספר אחר, Breakthroughs in Technical Analysis, שיצא בתחילת 2007 (שורות 1872-1876). מידע נוסף לשאלה q1: גם ב-blurb המוצע עדיף \"ומסביר את נוסחת המדד המורכב\" במקום \"וחושף\".",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 10359-10360: \"it has been in the public domain now since the release of the book Breakthroughs in Technical Analysis\"" },
+      "proposal": {
+        "old": "עכשיו היא מתנצלת ומסבירה.",
+        "new": "בינתיים הנוסחה כבר פורסמה בספר אחר, ובמהדורה הזאת היא מתנצלת ומסבירה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "המחיר נפל אל אזור שחישבה מראש, ואז התאושש עד יעד נוסף." },
+      "problem": "טענת דיוק בקול הסיכום. בדוגמה של מדד אס אנד פי הטקסט אינו אומר שהאזור חושב לפני הירידה; הוא אומר זאת רק על המדד הגרמני (שורות 10487-10488).",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 10453-10455: \"The price meltdown in the weekly Cash S&P chart falls to a Fibonacci confluence zone\"" },
+      "proposal": {
+        "old": "בגרף השבועי הופיעה סטייה במדד המורכב בלבד, המחיר נפל אל אזור שחישבה מראש, ואז התאושש עד יעד נוסף.",
+        "new": "לפי הדיווח שלה, בגרף השבועי הופיעה סטייה במדד המורכב בלבד, המחיר נפל אל אזור יעד שחישבה, ואז התאושש עד יעד נוסף."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "בשוק יורד זה סימן שהירידה תתחדש" },
+      "problem": "כלל מסחר בקול הסיכום, בלי ייחוס, ומיד אחריו תוצאה שמאשרת אותו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 9107-9110: \"what George Lane calls a 'pop' ... It offers us an immediate signal and a price projection\"" },
+      "proposal": {
+        "old": "בשוק יורד זה סימן שהירידה תתחדש, וביום שלמחרת נקבעו שפלים חדשים.",
+        "new": "בשוק יורד היא קוראת בזה סימן שהירידה תתחדש, וביום שלמחרת, לפי היומן, נקבעו שפלים חדשים."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "כולם משתמשים בהם באותן הגדרות מוכנות מראש" },
+      "problem": "הכללה רחבה מזו שבספר. ברירות המחדל זהות אצל כל הספקים, אבל מי שכמעט אינו משנה אותן הוא הסוחר הפחות מנוסה. פסקה 4 כבר אומרת זאת נכון.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 488-489: \"Less experienced traders rarely change these default variables\"" },
+      "proposal": {
+        "old": "כולם משתמשים בהם באותן הגדרות מוכנות מראש, ומפספסים את מה שהם אומרים על המגמה.",
+        "new": "סוחרים רבים משתמשים בהם באותן הגדרות מוכנות מראש, ומפספסים את מה שהם אומרים על המגמה."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 34, "quote": "השימוש שחשוב לה ביותר בגאן" },
+      "problem": "הספר מדבר על אחת הסיבות העיקריות, ולא על החשובה ביותר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 6004-6006: \"One of the primary reasons I entered this field of study was to see if Gann analysis could identify when not to trade\"" },
+      "proposal": {
+        "old": "השימוש שחשוב לה ביותר בגאן הוא דווקא לדעת מתי לא לסחור.",
+        "new": "אחד השימושים החשובים לה בגאן הוא דווקא לדעת מתי לא לסחור."
+      },
+      "confidence": 0.7
+    }
+  ]
+}

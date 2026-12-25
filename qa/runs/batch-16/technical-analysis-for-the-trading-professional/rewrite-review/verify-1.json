@@ -1,0 +1,9 @@
+{
+  "book": "technical-analysis-for-the-trading-professional",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 4, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל ההבדלים תואמים הכרעות, וכל הכרעות accept/modify הוחלו. השינויים העובדתיים אומתו מול העותק, ושני הקישורים החדשים מול הדפים עצמם. ה-front matter לא השתנה ו-lint נקי. כיסוי נשאר 4 כי השאלות לאסף על ה-blurb החסר ועל עמודים 400-401 החסרים בעותק עדיין פתוחות; שני הממצאים שנדחו הם style ואינם מורידים ציון."
+}
