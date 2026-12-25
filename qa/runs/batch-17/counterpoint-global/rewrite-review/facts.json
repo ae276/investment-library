@@ -1,0 +1,102 @@
+{
+  "book": "counterpoint-global",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל הפסקאות הושוו לארבעת קובצי ההערות (בערך 230 טענות, ספירה משוערת). כ-100 מהן, ובהן כל שמונת הציטוטים, נבדקו שוב ב-WebFetch מול 33 קובצי PDF רשמיים. שני ממצאי major: נתון סינרגיה שיוחס למחקר הלא נכון, ושיא של בייב רות שסותר את הרישום הרשמי של הליגה. ארבעה ממצאי minor. אין ממצא critical. אף כתובת לא נחסמה. שאר הטענות אומתו מול ההערות בלבד, ובהן המאמרים על עלות ההון, תגמול במניות, הנפקה ורכישה, ביטחון, נכסים בלתי מוחשיים ורווחים, והתשואה הצפויה לפי השוק. גם WebFetch מחזיר תשובה של כלי קריאה ולא את הטקסט הגולמי.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 38, "quote": "רק כשישית מהחברות השיגו תוספת מכירות גבוהה מזו שחזו." },
+      "problem": "הרצף בפסקה מציג את נתוני הסינרגיה (מכירות ועלויות) כחלק מהבדיקה של יותר מאלף ומאתיים עסקאות בשנים 1995 עד 2018. במאמר הם באים ממקור אחר: סקר של מקינזי שפורסם ב-2004 (Christofferson, McNish, Sias), שבו החברות דיווחו על עצמן. המספר עצמו, 17 אחוזים, נכון. ההערות (counterpoint-global-2.md, שורה 68) לא הבחינו בין המקורות.",
+      "evidence": {
+        "url": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_capitalallocation.pdf",
+        "excerpt": "Only 17 percent of companies said they surpassed their revenue synergy forecasts."
+      },
+      "proposal": {
+        "old": "רק כשישית מהחברות השיגו תוספת מכירות גבוהה מזו שחזו.",
+        "new": "בסקר נפרד וישן יותר, מאלפיים וארבע, רק כשישית מהחברות אמרו שהשיגו תוספת מכירות גבוהה מזו שחזו."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 47, "quote": "ובכל זאת איש לא עבר עד היום את ממוצע עוצמת החבטות שלו" },
+      "problem": "שני מקורות סותרים. המאמר מפברואר 2025 כותב שממוצע עוצמת החבטות של רות הוא עדיין הגבוה בתולדות המשחק (counterpoint-global-3.md, שורה 184). הודעת ליגת הבייסבול מ-29 במאי 2024, אחרי צירוף הליגות השחורות לרישום הרשמי, מציבה במקום הראשון את ג'וש גיבסון עם 0.718 לעומת 0.690 של רות. הסיכום אומר זאת בקולו ומוסיף \"עד היום\". ההצעה מנוסחת כך שהיא נכונה לפי שני המקורות, והטיעון אינו נפגע.",
+      "evidence": {
+        "url": "https://www.mlb.com/press-release/press-release-statistics-of-the-negro-leagues-officially-enter-the-major-league-record",
+        "excerpt": "a category that had been led by Hall of Famer Babe Ruth (.690)"
+      },
+      "proposal": {
+        "old": "ובכל זאת איש לא עבר עד היום את ממוצע עוצמת החבטות שלו",
+        "new": "ובכל זאת ממוצע עוצמת החבטות שלו הוא מהגבוהים בתולדות המשחק"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "שלילי כמעט ברציפות" },
+      "problem": "לפי המאמר התזרים החופשי של וולמארט היה שלילי בכל אחת מ-14 השנים, 1973 עד 1986, ולא \"כמעט\" בכולן. ראו גם counterpoint-global-2.md, שורות 268 ו-444.",
+      "evidence": {
+        "url": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_tofreeornottofree_ltr.pdf",
+        "excerpt": "Walmart had negative FCF for each of those 14 years"
+      },
+      "proposal": { "old": "שלילי כמעט ברציפות", "new": "שלילי בכל שנה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "קצב דומה נמדד אחר כך בלוחות סולאריים." },
+      "problem": "המשפט הקודם עוסק בכמות העבודה. בלוחות סולאריים המאמר מודד ירידה במחיר עם כל הכפלה של הקיבולת, ולא ירידה בעבודה. ההשוואה כפי שהיא נשמעת כאילו נמדד אותו דבר.",
+      "evidence": {
+        "url": "https://www.morganstanley.com/im/publication/insights/articles/article_increasingreturns.pdf",
+        "excerpt": "For each doubling of capacity, prices declined by just under 20 percent."
+      },
+      "proposal": {
+        "old": "קצב דומה נמדד אחר כך בלוחות סולאריים.",
+        "new": "ירידה בקצב דומה נמדדה אחר כך במחיר של לוחות סולאריים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 63, "quote": "שלושים ושש שעות לפני יום המסחר" },
+      "problem": "הניסוח קרוב ללשון המאמר, אבל לא ברור ממנו שהעיתון עצמו הוא מהעתיד. המאמר מבהיר בדוגמה: המשתתפים ראו שער של יום חמישי והימרו לפי מחירי הסגירה של יום שלישי.",
+      "evidence": {
+        "url": "https://www.morganstanley.com/im/publication/insights/articles/article_whoisontheotherside.pdf",
+        "excerpt": "they might see the WSJ cover for a Thursday and bet based on prices from the close of markets on Tuesday"
+      },
+      "proposal": {
+        "old": "שלושים ושש שעות לפני יום המסחר",
+        "new": "שלושים ושש שעות מראש, כך שראו עיתון שעוד לא התפרסם"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "בנכסים בלתי מוחשיים בארצות הברית שווה בערך" },
+      "problem": "ההשוואה בין 2001 ל-2021 נוגעת לחברות שבמדד ראסל 3000, ולא לכלל המשק האמריקאי. ההערות (counterpoint-global-4.md, שורה 332) לא ציינו את המדגם.",
+      "evidence": {
+        "url": "https://www.morganstanley.com/im/publication/insights/articles/article_goodlossesbadlosses.pdf",
+        "excerpt": "In 2001, intangible investments were on par with capital expenditures for companies in the Russell 3000."
+      },
+      "proposal": {
+        "old": "בנכסים בלתי מוחשיים בארצות הברית שווה בערך",
+        "new": "בנכסים בלתי מוחשיים, בכשלושת אלפים חברות ציבוריות אמריקאיות, שווה בערך"
+      },
+      "confidence": 0.85
+    }
+  ]
+}
