@@ -76,6 +76,7 @@ const ogImage = image ?? new URL(url('og-default.png'), SITE.url).href;
       import '../scripts/search';
       import '../scripts/shelves';
       import '../scripts/final-filter';
+      import '../scripts/peek';
     </script>
   </head>
   <body>
@@ -91,6 +92,25 @@ const ogImage = image ?? new URL(url('og-default.png'), SITE.url).href;
         <p>הסיכומים נועדו ללימוד ולהיכרות עם הספרים, ואינם ייעוץ השקעות. העטיפות באדיבות Open Library ו-Google Books.</p>
       </div>
     </footer>
+    <div class="peek" data-peek hidden>
+      <div class="peek-backdrop" data-peek-close></div>
+      <div class="peek-panel" role="dialog" aria-modal="true" aria-labelledby="peek-title">
+        <div class="peek-grab" aria-hidden="true"></div>
+        <div class="peek-head">
+          <div>
+            <h2 id="peek-title" data-peek-title></h2>
+            <p class="peek-by" data-peek-by></p>
+          </div>
+          <button type="button" class="peek-x" data-peek-close aria-label="סגירה">×</button>
+        </div>
+        <p class="peek-draft" data-peek-draft hidden><b>טיוטה.</b> הסיכום וההקלטה עדיין לא עברו עריכה מחדש והקלטה בגרסה הסופית.</p>
+        <p class="peek-blurb" data-peek-blurb></p>
+        <div class="peek-actions">
+          <button type="button" class="btn primary" data-peek-play>האזנה</button>
+          <a class="btn ghost" data-peek-link href="#">לעמוד הספר</a>
+        </div>
+      </div>
+    </div>
     <Player />
     <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: SITE.analyticsToken, spa: true })}></script>
   </body>

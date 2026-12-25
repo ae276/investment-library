@@ -18,7 +18,7 @@ export function card(e: Entry): string {
   const draft = e.draft ? '<span class="draft-tag">טיוטה</span>' : '';
   const sum = e.blurb ? `<div class="hover-sum" aria-hidden="true"><p>${esc(e.blurb)}</p><span class="min">${esc(dur)}</span></div>` : '';
   return `<article class="card" data-book-id="${e.id}" data-slug="${esc(e.slug)}"${e.draft ? ' data-draft' : ''}>
-<div class="cover-box"><a href="${esc(e.url)}" tabindex="-1" aria-hidden="true"><div class="cover" style="--c:${esc(e.color)}"><div class="ph" aria-hidden="true"><b>${esc(e.title)}</b><span>${esc(e.label)}</span></div>${e.cover ? `<img src="${esc(e.cover)}" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}<div class="badge-done" title="האזנתי">${ICON_CHECK}</div>${sum}</div></a>${draft}${play}</div>
+<div class="cover-box"><a href="${esc(e.url)}" tabindex="-1" aria-hidden="true"><div class="cover" style="--c:${esc(e.color)}"><div class="ph" aria-hidden="true"><b>${esc(e.title)}</b><span>${esc(e.label)}</span></div>${e.cover ? `<img src="${esc(e.cover)}" alt="" loading="lazy" decoding="async" onerror="this.remove()">` : ''}<div class="badge-done" title="האזנתי">${ICON_CHECK}</div>${sum}</div></a>${draft}<button type="button" class="info-btn" data-peek-open aria-label="תקציר: ${esc(e.title)}">i</button>${play}</div>
 <a class="card-link" href="${esc(e.url)}"><h3>${esc(e.title)}</h3><div class="by">${esc(e.author)} · ${esc(dur)}</div></a>
 <div class="progress" aria-hidden="true"><i></i></div></article>`;
 }
