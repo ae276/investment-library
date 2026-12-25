@@ -1,0 +1,206 @@
+{
+  "book": "liars-poker-michael-lewis",
+  "round": "rewrite",
+  "primary_source": {
+    "copy": "/home/claude/book-copies/liars-poker-michael-lewis.txt (text of the PDF listed in qa/copies.json as primary)",
+    "title": "Liar's Poker, by Michael Lewis",
+    "edition_note": "The copy has no copyright page. No publisher, edition, year or ISBN can be verified from it. The acknowledgments thank 'Starling Lawrence and W. W. Norton, Ion Trewin and Hodder & Stoughton' (lines 38-45). The year 1989 comes from the site's front matter, not from the copy. The latest date in the text is December 1988 (line 5399), which is consistent with 1989."
+  },
+  "reading_scope": {
+    "read_in_full": "The whole copy, lines 1-9196, pages 1-236: preface and acknowledgments, chapters 1-11 including the footnotes inside them, the epilogue and 'About the Author'.",
+    "not_read": "Nothing. The copy has no index, bibliography or notes section.",
+    "copy_quality": "OCR text. Some garbled words (for example lines 3925-3960 and 4600-4640) and footnotes that break into the running text (lines 3555-3605). No figure used in the summary depends on a garbled reading."
+  },
+  "paragraphs": [
+    {"n": 1, "topic": "פתיחה: הספר, המחבר, טענה מרכזית, לא ייעוץ", "lines": "1-34, 1865-1883, 5547-5549, 5664, 9101"},
+    {"n": 2, "topic": "הקדמה: מרכז הבהלה לזהב, הצלחה, המניע לכתיבה", "lines": "7-34"},
+    {"n": 3, "topic": "פרק 1: האתגר של גוטפרוינד", "lines": "58-128"},
+    {"n": 4, "topic": "פרק 1: כללי המשחק והדמיון למסחר", "lines": "177-218"},
+    {"n": 5, "topic": "פרק 1: מריוותר והצעת הנגד", "lines": "129-150, 219-247"},
+    {"n": 6, "topic": "פרק 2: הארוחה בארמון סנט ג'יימס", "lines": "258-357"},
+    {"n": 7, "topic": "פרק 2: קבלת העבודה, פרינסטון, המסלול לאנליסט", "lines": "359-489"},
+    {"n": 8, "topic": "פרק 2: כלכלה כמסננת, הראיון בליהמן, הטאבו על כסף", "lines": "489-494, 503-534, 642-754"},
+    {"n": 9, "topic": "פרק 3: השכר, גובי האגרה, דוגמת העמלה", "lines": "788-877"},
+    {"n": 10, "topic": "פרק 3: הטיפש בשוק, וולקר, גל החוב", "lines": "878-942"},
+    {"n": 11, "topic": "פרק 3: מחזור 1985, שורות קדמיות ואחוריות", "lines": "1001-1031, 1084-1155"},
+    {"n": 12, "topic": "פרק 3: הג'ונגל, לוח המשרות, אשליית הביקוש", "lines": "1073-1083, 1167-1236, 1374-1388"},
+    {"n": 13, "topic": "פרק 3: רצפת המסחר, המעלית, המטרה הסמויה, שאלת השכר", "lines": "1333-1347, 1418-1488, 1499-1569"},
+    {"n": 14, "topic": "פרק 4: הנהלת החברה מול המתלמדים, קאופמן", "lines": "1695-1923"},
+    {"n": 15, "topic": "פרק 4: מחלקת המניות, ביטול העמלות הקבועות, הרמקול", "lines": "1960-2018, 2107-2172"},
+    {"n": 16, "topic": "פרק 4: סוחרים ואנשי מכירות, נשים, אדישות למוסר", "lines": "2184-2212, 2245-2292, 2402-2406, 2415-2531"},
+    {"n": 17, "topic": "פרק 4: סוחרי המשכנתאות; לואיס נשלח ללונדון", "lines": "2545-2610"},
+    {"n": 18, "topic": "פרק 5: המתיחה של ינואר 1985", "lines": "2614-2768"},
+    {"n": 19, "topic": "פרק 5: דאל, שוק המשכנתאות, איגוד הלוואות", "lines": "2770-2880"},
+    {"n": 20, "topic": "פרק 5: הפירעון המוקדם, סיימון, הנפקת בנק אוף אמריקה, הקמת המחלקה", "lines": "2881-2948, 2983-3034"},
+    {"n": 21, "topic": "פרק 5: רניירי, חדר הדואר, חשבון בית החולים", "lines": "3035-3132"},
+    {"n": 22, "topic": "פרק 5: הדחת דאל, הרכב הקבוצה, הניסיון לסגור", "lines": "3169-3240, 3327-3345, 3437-3533"},
+    {"n": 23, "topic": "פרק 6: אוקטובר 1981 והקלת המס", "lines": "3538-3580, 3595-3605"},
+    {"n": 24, "topic": "פרק 6: מוסדות החיסכון הנואשים, תיקון המחיר של סטון", "lines": "3581-3661"},
+    {"n": 25, "topic": "פרק 6: הלוואות שלמות, ערבויות פדרליות, רווחים, ניהול רופף", "lines": "3698-3785"},
+    {"n": 26, "topic": "פרק 6: רניירי כמטיף, המחיר מול הפירעון, הטיפש של השוק", "lines": "3846-3996"},
+    {"n": 27, "topic": "פרק 6: קאופמן והזינוק, הלוואות השיכון, חיזוי פירעונות", "lines": "4009-4051, 4079-4165"},
+    {"n": 28, "topic": "פרק 6: תרבות המחלקה, המזוודה, החליפות", "lines": "4178-4381"},
+    {"n": 29, "topic": "פרק 6: האווי רובין ושאלת השכר", "lines": "4391-4495, 4538-4546"},
+    {"n": 30, "topic": "פרק 6: אנדי סטון, ארוחת הערב, הכה וברח", "lines": "4462-4472, 4607-4726"},
+    {"n": 31, "topic": "פרק 7: אובדן המונופול והמרווחים", "lines": "4732-4781"},
+    {"n": 32, "topic": "פרק 7: הסי אם או", "lines": "4798-4874"},
+    {"n": 33, "topic": "פרק 7: ריבית וקרן בנפרד, מורכבות, אפריל 1986", "lines": "4892-4992"},
+    {"n": 34, "topic": "פרק 7: לשכת יושב הראש, המשפחות, הפסדי המנהל ששובץ", "lines": "4999-5039, 5069-5094, 5106-5130, 5221-5274"},
+    {"n": 35, "topic": "פרק 7: ההפסד של רובין במריל לינץ'", "lines": "5131-5193, 5367-5378"},
+    {"n": 36, "topic": "פרק 7: פיטורי רניירי והמורשת", "lines": "5291-5366, 5394-5413"},
+    {"n": 37, "topic": "פרק 8: לונדון, דאש, הקערה והספר", "lines": "5477-5492, 5623-5767"},
+    {"n": 38, "topic": "פרק 8: אופציות, תרשימים, לקוחות קטנים", "lines": "5822-5898"},
+    {"n": 39, "topic": "פרק 8: הרמן ואיגרות איי טי אנד טי", "lines": "5903-6019"},
+    {"n": 40, "topic": "פרק 8: בשביל מי אתה עובד; ההקלה; פיטורי הרמן", "lines": "6020-6135"},
+    {"n": 41, "topic": "פרק 8: דאש ואלכסנדר, שתי התבניות", "lines": "6249-6400"},
+    {"n": 42, "topic": "פרק 8: הצלחה, מינוף, אולימפיה אנד יורק", "lines": "6436-6530, 6568-6712, 7273-7275"},
+    {"n": 43, "topic": "פרק 9: המצאת סיבות, האופציה הגרמנית, האופורטוניסט", "lines": "6757-6875"},
+    {"n": 44, "topic": "פרק 9: הנקמה וההאטה", "lines": "6919-7127"},
+    {"n": 45, "topic": "פרק 9: אירופה, אשליית הבנק העולמי, ויקטוריה פלאזה", "lines": "7128-7280"},
+    {"n": 46, "topic": "פרק 9: יום הבונוסים 1986, חמדנות, נאמנות", "lines": "7337-7443, 7498-7509"},
+    {"n": 47, "topic": "פרק 10: הצעת פרלמן וטעויות ההנהלה", "lines": "7544-7715"},
+    {"n": 48, "topic": "פרק 10: אג\"ח זבל ומילקן", "lines": "7631-7641, 7716-7776, 7874-7902"},
+    {"n": 49, "topic": "פרק 10: השתלטויות, ניגוד עניינים, למה סלומון נשארה בחוץ", "lines": "8005-8042, 8053-8204"},
+    {"n": 50, "topic": "פרק 10: מינורקו, באפט, איום ההתפטרות", "lines": "8225-8282, 8316-8335, 8377-8384"},
+    {"n": 51, "topic": "פרק 10: ביקורת על גוטפרוינד, מכירת 1981, המסחר שהוחמץ", "lines": "8283-8288, 8336-8401"},
+    {"n": 52, "topic": "פרק 11: סאות'לנד", "lines": "8412-8511"},
+    {"n": 53, "topic": "פרק 11: הפיטורים של אוקטובר 1987", "lines": "8518-8680, 8691-8746"},
+    {"n": 54, "topic": "פרק 11: המפולת", "lines": "8828-8963, 8914-8916"},
+    {"n": 55, "topic": "פרק 11: בריטיש פטרוליום, המתלמדים", "lines": "8906-8928, 8997-9052"},
+    {"n": 56, "topic": "פרק 11: בונוס 1987", "lines": "9053-9099"},
+    {"n": 57, "topic": "אפילוג: האמונה בכסף", "lines": "9101-9146"},
+    {"n": 58, "topic": "אפילוג: הסיכון שבעזיבה, אלכסנדר", "lines": "9147-9184"},
+    {"n": 59, "topic": "סיום", "lines": "synthesis of paragraphs 1-58"}
+  ],
+  "quotes": [
+    {"he": "מעולם לא הרוויחו כל כך הרבה בני עשרים וארבע חסרי כישורים כל כך הרבה כסף בזמן כה קצר, כמו שהרווחנו בעשור הזה בניו יורק ובלונדון", "source": "Preface, lines 19-21", "en_words": 25},
+    {"he": "יד אחת, מיליון דולר, בלי דמעות", "source": "chapter 1, line 97 (John Gutfreund, as told by Lewis)", "en_words": 7},
+    {"he": "קדימה, אנשים, אנחנו לא מוכרים אמת", "source": "chapter 4, lines 1963-1964 (voice on the loudspeaker)", "en_words": 6},
+    {"he": "בשביל מי אתה עובד, בשביל הבחור הזה או בשביל סלומון ברדרס", "source": "chapter 8, lines 6018-6019 (an unnamed trader)", "en_words": 10},
+    {"he": "ללקוחות יש זיכרון קצר מאוד", "source": "chapter 8, lines 6032-6033 (Tom Strauss, as quoted by Lewis)", "en_words": 5},
+    {"he": "בעסק הזה לא מתעשרים, רק מגיעים לרמות חדשות של עוני יחסי", "source": "chapter 9, lines 7428-7429 (Alexander)", "en_words": 15},
+    {"he": "אם אתם רוצים נאמנות, תשכרו קוקר ספנייל", "source": "chapter 9, lines 7508-7509 (the head gilts trader in London)", "en_words": 7},
+    {"he": "איך נוכל לעשות אותך מאושר יותר", "source": "chapter 10, lines 7640-7641 (Michael Milken, as told by a former Salomon employee)", "en_words": 6}
+  ],
+  "proportions": {
+    "note": "Pages in the copy against paragraphs in the summary. Chapters 5-7 (the mortgage department) are about 72 pages of 236 and get 19 paragraphs. Chapter 8, the longest, gets 6 because much of it is dialogue.",
+    "opening_and_preface": 2,
+    "chapter_1": 3,
+    "chapter_2": 3,
+    "chapter_3": 5,
+    "chapter_4": 4,
+    "chapter_5": 5,
+    "chapter_6": 8,
+    "chapter_7": 6,
+    "chapter_8": 6,
+    "chapter_9": 4,
+    "chapter_10": 5,
+    "chapter_11": 5,
+    "epilogue": 2,
+    "closing": 1
+  },
+  "background_sources": [],
+  "background_sources_note": "None. The abc7.com page on Warren Buffett's death was blocked for WebFetch in this session, so it was not relied on and is not cited. Buffett appears in the body only in past-tense scenes (paragraphs 10 and 50), so no sentence needs it.",
+  "advice_risk_handling": [
+    "The opening and the closing say that the summary is not investment advice. No second-person address on investment matters.",
+    "Every negative claim about a real person is attributed to Lewis or to the speaker he quotes, and is not worded more strongly than in the book.",
+    "The Gutfreund-Meriwether challenge is told as Lewis's account ('לפי לואיס'). The previous summary cited the Los Angeles Times on Salomon's denial. Following the standing decision not to add outside criticism, it is not in the body; the sources section says the story is attributed to Lewis.",
+    "Howie Rubin's loss at Merrill Lynch (paragraph 35) is given in both versions: the firm's claim and the denial by his former colleagues.",
+    "The manager who covered his losses with other traders' profits (paragraph 34), the executive committee members (paragraph 14) and the junk bond specialist (paragraph 52) are described by role, although the book names the first two.",
+    "Milken: only his analysis, his role and one anecdote were used. The book's references to an SEC investigation, to client lawsuits and to 'inside information' on bonds (lines 7585-7588, 7935-7943) were left out as not needed for the argument.",
+    "Left out: profanity, ethnic slurs, remarks on weight and appearance, remarks on Tom Strauss's Jewish identity, sexual remarks, and the full name of the trainee who was pranked.",
+    "The leak theory about Gutfreund (paragraph 53) is given as a colleague's hypothesis that Lewis himself calls weak (lines 8606-8615).",
+    "Buying Salomon shares (paragraph 54) is presented as Lewis's own story, with his statement that it was self-interest."
+  ],
+  "conflicts_with_previous_summary": [
+    {
+      "previous": "הספר המקורי לא נקרא במלואו לצורך ההפקה; הסקירה מבוססת על ביקורות.",
+      "book": "A full copy is now available and was read in full.",
+      "resolution": "Rewritten from the copy. The reviews (Paltrow, Mallet, Reinhardt, Gargano, Rollert) and the commercial summary sites (Shortform, SuperSummary) were dropped."
+    },
+    {
+      "previous": "לואיס פותח בסיפור על אתגר שמציב גוטפרנד למריוותר: משחק בסכום עצום. מוצג כאנקדוטה שנויה במחלוקת, בלי סוף הסיפור.",
+      "book": "Gutfreund proposed one hand for one million dollars; Meriwether answered with ten million, a bluff, and Gutfreund declined (lines 97-101, 229-247).",
+      "resolution": "The full scene is told, including the counteroffer, which is its point."
+    },
+    {
+      "previous": "הרמן הוא בנקאי דובר גרמנית שעובד בבנק אוסטרי; האירוע פוגע בקריירה שלו; ואין צורך לייחס ללואיס מחשבות שאין להן תיעוד.",
+      "book": "Herman was a German at the London branch of an Austrian bank. He bought three million dollars of AT&T bonds, was fired about a month later with a loss of about 140,000 dollars, and got another job. Lewis states his own feeling at length: relief, not guilt (lines 5903-6135).",
+      "resolution": "Paragraphs 39-40 follow the book, including Lewis's own account of what he felt."
+    },
+    {
+      "previous": "דאש ואלכסנדר שניהם מלמדים להבין תנועות שוק ולקשור בין אירועים.",
+      "book": "Dash looked for tiny price gaps in government bonds and taught Lewis style; Alexander taught an attitude toward markets, in two named patterns, with a stated weakness (lines 6256-6380, 6447-6448).",
+      "resolution": "Paragraph 41 separates the two."
+    },
+    {
+      "previous": "כדי להבין את הסיפור מובאים הסברים כלליים: מנגנון מוסדות החיסכון, חלוקה לשכבות ומשמעות הדירוג, כמסגרת של הסקירה.",
+      "book": "The book gives its own explanations and figures for each of these (lines 2770-2880, 3555-3605, 4798-4874, 7726-7933).",
+      "resolution": "Replaced with the book's explanations and figures."
+    },
+    {
+      "previous": "אין צורך לקבוע סיבה יחידה לפיטורי רניירי, ולואיס מתאר התרחקות שמסתיימת בעזיבה כפויה.",
+      "book": "He was fired on July 16, 1987 in a meeting of about ten minutes, and was given three reasons. Dall and Ranieri each offer an explanation (lines 5291-5312, 5383-5413).",
+      "resolution": "Paragraph 36 gives the date, the reasons as Ranieri reports them, and his own view."
+    },
+    {
+      "previous": "הסקירה אינה הופכת את המקרים של 1987 להסבר מלא, והדיון בפיטורים ובמפולת כללי.",
+      "book": "Chapter 11 is a dated diary: the leak and the closing of two departments (October 12), 170 firings in London (October 16), the crash (October 19) and BP (lines 8518-9052).",
+      "resolution": "Paragraphs 53-55 follow the chapter."
+    },
+    {
+      "previous": "לואיס עזב בין השאר בשל אי נוחות מוסרית; הסקירה נשענת על פרשנות של רולרט.",
+      "book": "Lewis says he was not suffering from growing disillusionment and left because he no longer needed to stay, after losing the belief that money measures worth (lines 9101-9151).",
+      "resolution": "Paragraphs 57-58 give Lewis's own reasons."
+    },
+    {
+      "previous": "גוטפרנד, מריוותר ורניירי בניקוד חלקי; סלומון בראדרס בשדה note.",
+      "book": "Not a conflict with the book. It is inconsistent with approved summaries.",
+      "resolution": "The body now uses גוטפרוינד, מריוותר, רניירי and סלומון ברדרס, without niqqud. The note field is raised as q2."
+    }
+  ],
+  "confirmed_from_previous_summary": [
+    "Lewis started in 1985 and left at the beginning of 1988 (lines 1001, 5548, 9101).",
+    "He studied art history at Princeton and then economics in London (lines 258-259, 541-544).",
+    "He got in through a chance meeting with a senior manager's wife (lines 258-312).",
+    "Trading was for men and selling for women at Salomon (lines 2184-2189).",
+    "Ranieri rose from the mailroom (lines 3086-3151) and was fired in 1987 (line 5291).",
+    "Perelman's bid, Milken's backing and Buffett's investment (lines 7544-7577, 8246-8267).",
+    "The move from partnership to public corporation as a cause of the change (lines 3779-3783, 4481-4483)."
+  ],
+  "book_internal_notes": [
+    "The commodity firm that bought Salomon in 1981 is called both 'Phillips Brothers' (lines 1798, 3366, 4484) and 'Phibro' (lines 5694, 8371) in the copy. The summary uses פיברו.",
+    "Minorco's stake is 12 percent in chapter 4 (line 1816) and 14 percent in chapter 10 (line 8230). The summary gives no figure.",
+    "Tom DiNapoli's client would have paid ten million dollars on a hundred million (lines 3616-3624).",
+    "The interest-only and principal-only bonds are explained in lines 4892-4906 and again in 5158-5174. The book says principal-only bonds fall fastest when rates rise.",
+    "content/books/the-big-short-michael-lewis.md (approved and re-recorded) calls this book 'פוקר של שקרנים'. The site title is 'פוקר השקרנים'. Not touched here; noted for the orchestrator."
+  ],
+  "glossary_candidates": [
+    {"en": "John Gutfreund", "he": "גוטפרוינד", "why": "Existing draft entry; extend its scope to this book. Lewis says it is pronounced 'Good friend' (line 67)."},
+    {"en": "John Meriwether", "he": "מריוותר", "why": "Existing draft entry; extend its scope to this book."},
+    {"en": "Salomon Brothers", "he": "סלומון ברדרס", "why": "Existing draft entry; extend its scope to this book."},
+    {"en": "Lewie Ranieri", "he": "לואי רניירי", "why": "New."},
+    {"en": "Michael Milken", "he": "מייקל מילקן", "why": "New. Same form as in the-predators-ball and den-of-thieves."},
+    {"en": "Drexel Burnham", "he": "דרקסל ברנהאם", "why": "New. דרקסל as in the-predators-ball."},
+    {"en": "Henry Kaufman", "he": "הנרי קאופמן", "why": "Same form as in inside-the-yield-book."},
+    {"en": "Bob Dall", "he": "בוב דאל", "why": "New."},
+    {"en": "Bill Simon", "he": "ביל סיימון", "why": "New."},
+    {"en": "Steve Joseph", "he": "סטיב ג'וזף", "why": "New."},
+    {"en": "Howie Rubin", "he": "האווי רובין", "why": "New. האווי as in the-big-short."},
+    {"en": "Andy Stone", "he": "אנדי סטון", "why": "New."},
+    {"en": "Tom Strauss", "he": "טום שטראוס", "why": "New."},
+    {"en": "Bill Voute", "he": "ביל ווט", "why": "New. Pronunciation unverified."},
+    {"en": "Dash Riprock", "he": "דאש ריפרוק", "why": "New. Pseudonym."},
+    {"en": "Ronald Perelman", "he": "רונלד פרלמן", "why": "the-snowball has רון פרלמן, the-predators-ball has רונלד פרלמן."},
+    {"en": "First Boston", "he": "פרסט בוסטון", "why": "New."},
+    {"en": "Fannie Mae / Freddie Mac / Ginnie Mae", "he": "פאני מיי / פרדי מק / ג'יני מיי", "why": "First two as in irrational-exuberance."},
+    {"en": "Phibro", "he": "פיברו", "why": "New."},
+    {"en": "Minorco", "he": "מינורקו", "why": "New."},
+    {"en": "Olympia & York", "he": "אולימפיה אנד יורק", "why": "New."},
+    {"en": "Southland / 7-Eleven", "he": "סאות'לנד / סבן אילבן", "why": "New."},
+    {"en": "CMO", "he": "סי אם או", "why": "New. Spoken form, like סי די או."},
+    {"en": "junk bonds", "he": "אג\"ח זבל", "why": "New for this book."},
+    {"en": "AT&T", "he": "איי טי אנד טי", "why": "As in one-up-on-wall-street."}
+  ],
+  "word_count_estimate": 6600
+}

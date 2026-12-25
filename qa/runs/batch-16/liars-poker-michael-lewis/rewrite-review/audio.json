@@ -1,0 +1,323 @@
+{
+  "book": "liars-poker-michael-lewis",
+  "reviewer": "audio",
+  "scores": {
+    "audio": 3
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "findings": [
+    {
+      "id": "audio-01",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "paragraph": 36,
+        "quote": "פיטר גוטפרוינד את רניירי"
+      },
+      "problem": "'פיטר' לפני שם משפחה יישמע כשם הפרטי Peter, כלומר 'פיטר גוטפרוינד'. המאזין לא יבין שרניירי פוטר, וזה אירוע מרכזי.",
+      "confidence": 0.95,
+      "proposal": {
+        "old": "פיטר גוטפרוינד את רניירי",
+        "new": "הודיע גוטפרוינד לרניירי שהוא מפוטר"
+      },
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 5291: \"on July 16, 1987, he fired Ranieri\""
+      }
+    },
+    {
+      "id": "audio-02",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "paragraph": 29,
+        "quote": "ולפני כן ספר קלפים"
+      },
+      "problem": "'ספר קלפים' צפוי להיקרא 'סֵפֶר קלפים' (ספר על קלפים) במקום 'סָפַר'. המשמעות משתנה.",
+      "confidence": 0.9,
+      "proposal": {
+        "old": "ולפני כן ספר קלפים",
+        "new": "ולפני כן סָפַר קלפים"
+      },
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 4403: \"years he had spent counting cards\""
+      }
+    },
+    {
+      "id": "audio-03",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "paragraph": 6,
+        "quote": "בנוכחות המלכה האם"
+      },
+      "problem": "'האם' נקרא כברירת מחדל כמילת השאלה 'הַאִם'. הכוונה למלכה האם.",
+      "confidence": 0.85,
+      "proposals": [
+        {
+          "old": "בנוכחות המלכה האם",
+          "new": "בנוכחות המלכה הָאֵם"
+        },
+        {
+          "old": "כשחלפה המלכה האם",
+          "new": "כשחלפה המלכה הָאֵם"
+        }
+      ],
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 260: \"an invitation to dine with the queen mother\""
+      }
+    },
+    {
+      "id": "audio-04",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "paragraph": 10,
+        "quote": "והחברות לוו בקצב"
+      },
+      "problem": "'לוו' עלול להישמע 'לִווּ' (ליוו), 'הלווים' כ'הַלְּוִיִּים', ו'מלווים' כ'מְלַוִּים'. בכל המקומות המשמעות משתנה.",
+      "confidence": 0.8,
+      "proposals": [
+        {
+          "old": "והחברות לוו בקצב",
+          "new": "והחברות לקחו הלוואות בקצב"
+        },
+        {
+          "old": "קבוצת הלווים",
+          "new": "קבוצת הַלּוֹוִים"
+        },
+        {
+          "old": "לווים בשלושה אחוזים, מלווים בשישה",
+          "new": "לוֹוִים בשלושה אחוזים, מַלְוִים בשישה"
+        }
+      ]
+    },
+    {
+      "id": "audio-05",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 48,
+        "quote": "ומי שמלווה לה"
+      },
+      "problem": "'מלווה' עלול להיקרא 'מְלַוֶּה' (מתלווה) במקום 'מַלְוֶה'.",
+      "confidence": 0.7,
+      "proposal": {
+        "old": "ומי שמלווה לה",
+        "new": "ומי שמַלְוֶוה לה"
+      }
+    },
+    {
+      "id": "audio-06",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "paragraph": 20,
+        "quote": "שערב למשכנתאות"
+      },
+      "problem": "'שערב' עלול להיקרא 'שֶׁעֶרֶב' (ערב כזמן ביום) במקום 'שֶׁעָרַב'. המשפט מאבד את משמעותו.",
+      "confidence": 0.7,
+      "proposal": {
+        "old": "שערב למשכנתאות",
+        "new": "שנתן ערבות למשכנתאות"
+      }
+    },
+    {
+      "id": "audio-07",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 4,
+        "quote": "שלוש ספרות שש"
+      },
+      "problem": "'ספרות' עלול להיקרא 'סִפְרוּת'. ההסבר על כללי המשחק תלוי במילה הזאת.",
+      "confidence": 0.65,
+      "proposal": {
+        "old": "שלוש ספרות שש",
+        "new": "שלוש סְפָרוֹת שש"
+      }
+    },
+    {
+      "id": "audio-08",
+      "dimension": "audio",
+      "rule": null,
+      "severity": "minor",
+      "location": {
+        "paragraph": 6,
+        "quote": "קראה לעברה האישה בקול מחמאה על הכלבים שלה"
+      },
+      "problem": "'בקול מחמאה' נשמע כסמיכות ('בקול של מחמאה') ולא ברור שהאישה צעקה.",
+      "confidence": 0.7,
+      "proposal": {
+        "old": "קראה לעברה האישה בקול מחמאה על הכלבים שלה",
+        "new": "צעקה לעברה האישה מחמאה על הכלבים שלה"
+      },
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 337: \"she shouted, \"Hey, Queen, Nice Dogs You Have There!\"\""
+      }
+    },
+    {
+      "id": "audio-09",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 2,
+        "quote": "כתב, בלשונו:"
+      },
+      "problem": "'כתב, בלשונו' בתחילת משפט נשמע קטוע, ו'כתב' עלול להיקרא 'כַּתָּב'.",
+      "confidence": 0.6,
+      "proposal": {
+        "old": "כתב, בלשונו:",
+        "new": "וכך הוא כותב:"
+      }
+    },
+    {
+      "id": "audio-10",
+      "dimension": "audio",
+      "rule": null,
+      "severity": "minor",
+      "location": {
+        "paragraph": 21,
+        "quote": "שש שנים אחר כך טען"
+      },
+      "problem": "הסתייגות של לואיס תקועה בתוך הטענה של רניירי, בין 'טען' ל'שמחלקת'. באוזן המשפט מתפרק.",
+      "confidence": 0.9,
+      "proposal": {
+        "old": "שש שנים אחר כך טען, ולואיס סבור שבאופן סביר, שמחלקת המשכנתאות הרוויחה בשנה אחת יותר מכל שאר וול סטריט יחד.",
+        "new": "שש שנים אחר כך טען שמחלקת המשכנתאות הרוויחה בשנה אחת יותר מכל שאר וול סטריט יחד, ולואיס סבור שהטענה סבירה."
+      }
+    },
+    {
+      "id": "audio-11",
+      "dimension": "audio",
+      "rule": null,
+      "severity": "minor",
+      "location": {
+        "paragraph": 29,
+        "quote": "אחרי המכירה של אלף תשע מאות שמונים ואחת,"
+      },
+      "problem": "'המכירה' מיודעת אבל עדיין לא סופרה (היא מתוארת רק בפרק העשירי). המאזין לא יודע איזו מכירה.",
+      "confidence": 0.7,
+      "proposal": {
+        "old": "אחרי המכירה של אלף תשע מאות שמונים ואחת,",
+        "new": "אחרי שהשותפות נמכרה, באלף תשע מאות שמונים ואחת,"
+      }
+    },
+    {
+      "id": "audio-12",
+      "dimension": "audio",
+      "rule": null,
+      "severity": "minor",
+      "location": {
+        "paragraph": 42,
+        "quote": "ולדברי לואיס לא סלח לו מעולם"
+      },
+      "problem": "לא ברור בהאזנה מי לא סלח למי.",
+      "confidence": 0.6,
+      "proposal": {
+        "old": "ולדברי לואיס לא סלח לו מעולם",
+        "new": "ולדברי לואיס, אותו לקוח לא סלח לו מעולם"
+      },
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 7274: \"eventually escaped with a small profit and never forgave me\""
+      }
+    },
+    {
+      "id": "audio-13",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "paragraph": 27,
+        "quote": "בכשישים סנט לדולר"
+      },
+      "problem": "צירופי 'בכ' ו'מכ' לפני מספר קשים להגייה, ו'בכשישים' כמעט לא מפוענח באוזן.",
+      "confidence": 0.65,
+      "proposals": [
+        {
+          "old": "בכשישים סנט לדולר",
+          "new": "בערך בשישים סנט לדולר"
+        },
+        {
+          "old": "מכשלושה עשר מיליארד דולר",
+          "new": "מבערך שלושה עשר מיליארד דולר"
+        },
+        {
+          "old": "החזיקו בכשלושים מיליארד",
+          "new": "החזיקו בערך בשלושים מיליארד"
+        },
+        {
+          "old": "בכשבע מאות אלף דולר",
+          "new": "בערך בשבע מאות אלף דולר"
+        }
+      ]
+    },
+    {
+      "id": "audio-14",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 26,
+        "quote": "באו פשוט מעמידה בצד השני"
+      },
+      "problem": "'מעמידה' עלול להיקרא 'מַעֲמִידָה' (פועל) במקום 'מֵעֲמִידָה'.",
+      "confidence": 0.7,
+      "proposal": {
+        "old": "באו פשוט מעמידה בצד השני",
+        "new": "באו פשוט מכך שעמדו בצד השני"
+      }
+    },
+    {
+      "id": "audio-15",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "paragraph": 51,
+        "quote": "מכר את החברה לפיברו,"
+      },
+      "problem": "Phibro נהגית 'פַֿיְיבְּרוֹ'. הכתיב 'לפיברו' ייקרא כנראה 'פִּיבְּרוֹ'.",
+      "confidence": 0.55,
+      "proposal": {
+        "old": "מכר את החברה לפיברו,",
+        "new": "מכר את החברה לפַֿייבְּרוֹ,"
+      }
+    },
+    {
+      "id": "audio-16",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "paragraph": 34,
+        "quote": "וביל ווט ממחלקת"
+      },
+      "problem": "Voute: 'ווט' בלי ניקוד ייקרא 'וֶט' או 'ווֹט'. ההגייה המקורית לא אומתה; לפי הכתיב האנגלי 'ווּט' סביר, וכדאי לבדוק לפני ההקלטה.",
+      "confidence": 0.4,
+      "proposal": {
+        "old": "וביל ווט ממחלקת",
+        "new": "וביל ווּט ממחלקת"
+      },
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "line 3804: \"Tom Strauss and Bill Voute\""
+      }
+    }
+  ],
+  "summary": "ממצאי lint בנוסח הנסקר: 0 (הקובץ lint.json בתיקיית הסבב העליונה מתייחס לנוסח הקודם). נוספו 16 ממצאים: 5 major ו-11 minor. הבעיה הבולטת: מילים שמנוע הקראה צפוי לקרוא לא נכון ושמשנות משמעות, ובראשן 'פיטר גוטפרוינד' (פיטר את רניירי), 'ספר קלפים' ו'המלכה האם'. אין מכשולי הקראה מכללים 1, 2, 4 או 8, ולכן השער עובר."
+}

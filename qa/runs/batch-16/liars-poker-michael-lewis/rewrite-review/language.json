@@ -1,0 +1,267 @@
+{
+  "book": "liars-poker-michael-lewis",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, טבעית ועקבית במשלב, ורוב השמות כתובים בצורה אחידה. נמצאו שלושה משפטים שעלולים להתפרש אחרת מהכוונה (פסקאות 36, 44, 49) ועוד כמה תיקוני ניסוח קטנים, כולם נקודתיים.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 49, "quote": "מאחורי הגל הזה הוא רואה הנחה שגויה שלימדו אותו בלונדון" },
+      "problem": "כפי שהמשפט כתוב, גל ההשתלטויות נשען על ההנחה שמחירי המניות הוגנים. בספר ההפך: מילקן ואחרים ראו שההנחה שגויה, ומכאן ההזדמנות להשתלטויות.",
+      "evidence": { "url": "book-copy", "excerpt": "Milken, and others on Wall Street, saw that this simply was not true.", "line": 8097 },
+      "proposal": { "old": "מאחורי הגל הזה הוא רואה הנחה שגויה שלימדו אותו בלונדון, שמחירי המניות תמיד הוגנים. בפועל השוק טעה בהערכת נכסים.", "new": "הגל הזה נבע, לדבריו, מכך שההנחה שלימדו אותו בלונדון, שמחירי המניות תמיד הוגנים, הייתה שגויה. בפועל השוק טעה בהערכת נכסים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 44, "quote": "היא חסמה את הקידום שלו, ואחרי שקיבל את הבונוס הוא עזב." },
+      "problem": "\"שלו\" ו\"הוא\" נקראים כמוסבים על לואיס (המשפט הקודם עוסק בו, והוא אכן עוזב בהמשך). בספר מדובר באופורטוניסט.",
+      "evidence": { "url": "book-copy", "excerpt": "The opportunist remained a vice-president. Once his bonus had landed in his bank account, he quit the firm.", "line": 7084 },
+      "proposal": { "old": "היא חסמה את הקידום שלו, ואחרי שקיבל את הבונוס הוא עזב.", "new": "היא חסמה את הקידום של האופורטוניסט, ואחרי שקיבל את הבונוס הוא עזב את החברה." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 36, "quote": "פיטר גוטפרוינד את רניירי" },
+      "problem": "בסדר פועל ואחריו נושא, \"פיטר גוטפרוינד\" נקרא ונשמע כשם אדם (Peter Gutfreund).",
+      "proposal": { "old": "פיטר גוטפרוינד את רניירי", "new": "גוטפרוינד פיטר את רניירי" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "במקום לאחד, היא הפכה" },
+      "problem": "\"לאחד\" נקרא בקלות \"לְאֶחָד\" (במקום לאדם אחד) ולא \"לְאַחֵד\".",
+      "proposal": { "old": "במקום לאחד, היא הפכה", "new": "במקום ליצור אחדות, הלשכה הפכה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "ולפני כן ספר קלפים בקזינו של לאס וגאס והפך" },
+      "problem": "\"ספר קלפים\" נקרא בקריאה ראשונה כשם עצם (ספר על קלפים) ולא כפועל.",
+      "proposal": { "old": "ולפני כן ספר קלפים בקזינו של לאס וגאס", "new": "ולפני כן עסק בספירת קלפים בקזינו של לאס וגאס" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "פרויקטים על סף כישלון, כי הממשלה ערבה להם" },
+      "problem": "המשפט נשמע כאילו הפרויקטים על סף כישלון בגלל ערבות הממשלה. הכוונה: בכשל, הממשלה הערבה פורעת את ההלוואה במלואה.",
+      "evidence": { "url": "book-copy", "excerpt": "the government guaranteed the loan and, in the event of a default, paid off the loan in full.", "line": 4115 },
+      "proposal": { "old": "לפעמים אלה היו פרויקטים על סף כישלון, כי הממשלה ערבה להם.", "new": "לפעמים אלה היו פרויקטים על סף כישלון, משום שבמקרה כזה הממשלה, שערבה להלוואה, פרעה את כולה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "לואיס מדמה אותם למילוי שמישהו אחר דחף קודם לתרנגול הודו." },
+      "problem": "הדימוי קשה להבנה: בספר הפקת הרווחים דומה לאכילת המילוי, לא הרווחים למילוי שנדחף.",
+      "evidence": { "url": "book-copy", "excerpt": "Making profits on Wall Street is a bit like eating the stuffing from a turkey.", "line": 893 },
+      "proposal": { "old": "לואיס מדמה אותם למילוי שמישהו אחר דחף קודם לתרנגול הודו.", "new": "לואיס מדמה את הפקת הרווחים לאכילת המילוי של תרנגול הודו, שמישהו אחר צריך קודם למלא." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "פשוט עבר דרכם הרבה יותר." },
+      "problem": "חסר שם העצם: הרבה יותר של מה.",
+      "evidence": { "url": "book-copy", "excerpt": "trades exploded in both size and number", "line": 934 },
+      "proposal": { "old": "פשוט עבר דרכם הרבה יותר.", "new": "פשוט עברו דרכם עסקאות רבות וגדולות הרבה יותר." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "כתב, בלשונו: מעולם" },
+      "problem": "\"כתב, בלשונו\" מגושם, ו\"כתב\" בראש משפט נקרא כשם עצם.",
+      "proposal": { "old": "כתב, בלשונו: מעולם", "new": "ובלשונו: מעולם" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "כמו שהרווחנו בעשור הזה" },
+      "problem": "אי-התאמה בגוף: \"הרוויחו ... בני עשרים וארבע\" ואחריו \"כמו שהרווחנו\", כאילו מושא ההשוואה הוא קבוצה אחרת.",
+      "evidence": { "url": "book-copy", "excerpt": "made so much money in so little time as we did this decade", "line": 20 },
+      "proposal": { "old": "כמו שהרווחנו בעשור הזה", "new": "כפי שקרה לנו בעשור הזה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "בדרך כלל לא עלו ההימורים של גוטפרוינד על כמה מאות דולרים." },
+      "problem": "הנושא הארוך מפריד בין \"לא עלו\" ל\"על\", וקשה להבין בקריאה ראשונה.",
+      "proposal": { "old": "בדרך כלל לא עלו ההימורים של גוטפרוינד על כמה מאות דולרים.", "new": "בדרך כלל ההימורים של גוטפרוינד לא עלו על כמה מאות דולרים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "ואם אינו יודע מה הוא עושה, איך מנצלים את בורותו" },
+      "problem": "לא ברור מי \"אינו יודע\": השחקן או היריב.",
+      "proposal": { "old": "ואם אינו יודע מה הוא עושה", "new": "ואם היריב אינו יודע מה הוא עושה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "שמינית של אחוז, שהם" },
+      "problem": "התאמה: \"שמינית\" היא נקבה יחידה.",
+      "proposal": { "old": "שמינית של אחוז, שהם", "new": "שמינית של אחוז, שהיא" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "ואיש לא העז לשאול את המתבקשת" },
+      "problem": "\"את המתבקשת\" בלי שם עצם נשמע כאילו מדובר באישה.",
+      "proposal": { "old": "לשאול את המתבקשת", "new": "לשאול את השאלה המתבקשת" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "שהזהיר מפני התפוצצות החוב" },
+      "problem": "\"התפוצצות החוב\" נשמעת כקריסה. בספר מדובר בזינוק חד בהיקף החוב.",
+      "evidence": { "url": "book-copy", "excerpt": "sharp explosion in debt, way beyond any historical benchmark", "line": 1901 },
+      "proposal": { "old": "שהזהיר מפני התפוצצות החוב", "new": "שהזהיר מפני הזינוק החד בחוב" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "באג\"ח, שבה הייתה סלומון" },
+      "problem": "\"באג\"ח, שבה\" אינו תקין: חסר שם עצם (תחום או שוק).",
+      "proposal": { "old": "באג\"ח, שבה הייתה סלומון", "new": "בתחום האג\"ח, שבו הייתה סלומון" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "לא הורשה לו לחזור לבניין" },
+      "problem": "מילת יחס: \"הוא לא הורשה\", לא \"לא הורשה לו\".",
+      "proposal": { "old": "לא הורשה לו לחזור לבניין", "new": "הוא לא הורשה לחזור לבניין" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "כסף גדול הגיע לסלומון בעיקר בגלל נסיבות" },
+      "problem": "\"בגלל נסיבות\" לא מיודע ולא טבעי לתוצאה חיובית.",
+      "proposal": { "old": "בעיקר בגלל נסיבות", "new": "בעיקר בזכות הנסיבות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "הוא נהג לומר שערבים מוכרים" },
+      "problem": "\"ערבים מוכרים\" נקרא בקלות כ\"ערבים ידועים\".",
+      "proposal": { "old": "הוא נהג לומר שערבים מוכרים", "new": "הוא נהג לומר שהערבים הם שמוכרים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "התקשורת הוזילה את המידע" },
+      "problem": "\"התקשורת\" נקראת כאמצעי התקשורת. הכוונה לטכנולוגיות התקשורת.",
+      "evidence": { "url": "book-copy", "excerpt": "Information, with communications, was becoming cheaper and easier to obtain.", "line": 7215 },
+      "proposal": { "old": "התקשורת הוזילה את המידע", "new": "טכנולוגיות התקשורת הוזילו את המידע" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "החברה סחרה בעסקים שלמים כפי שסוחר חותך פוזיציה מפסידה" },
+      "problem": "\"סחרה בעסקים שלמים\" נשמע כקנייה ומכירה של חברות. הכוונה שהחברה נהגה במחלקות שלה כמו בפוזיציה מפסידה.",
+      "evidence": { "url": "book-copy", "excerpt": "the treatment of fully formed businesses as trading fodder", "line": 8568 },
+      "proposal": { "old": "החברה סחרה בעסקים שלמים כפי שסוחר חותך פוזיציה מפסידה", "new": "החברה נפטרה מתחומי פעילות שלמים כפי שסוחר חותך פוזיציה מפסידה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "ההפסד לפני מס הגיע" },
+      "problem": "\"ההפסד\" מיודע אף שלא הוזכר הפסד קודם, ולא ברור של מי.",
+      "proposal": { "old": "ההפסד לפני מס הגיע", "new": "ההפסד של סלומון מכך, לפני מס, הגיע" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 58, "quote": "כי האמין שהיא תתאושש" },
+      "problem": "\"היא\" אחרי \"מניות של סלומון\" אינה ברורה.",
+      "proposal": { "old": "כי האמין שהיא תתאושש", "new": "כי האמין שהחברה תתאושש" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "רניירי, טום שטראוס ממחלקת" },
+      "problem": "ב-glossary.yml הרשומה המאושרת ל-Tom Strauss היא \"טום סטראוס\" (scope: the-new-market-wizards). מומלץ לאחד בספרייה. ראו גם language-25.",
+      "proposal": { "old": "רניירי, טום שטראוס ממחלקת", "new": "רניירי, טום סטראוס ממחלקת" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "מפי נשיא החברה, טום שטראוס" },
+      "problem": "אותו שם כמו ב-language-24.",
+      "proposal": { "old": "מפי נשיא החברה, טום שטראוס", "new": "מפי נשיא החברה, טום סטראוס" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 39, "quote": "והמילה הזאת הטרידה אותו" },
+      "problem": "לא מיד ברור איזו מילה. אפשר לנקוב בה.",
+      "proposal": { "old": "והמילה הזאת הטרידה אותו", "new": "והמילה שלנו היא שהטרידה אותו" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-27",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 42, "quote": "של אולימפיה אנד יורק, חברת נדל\"ן, שמשקיע ערבי ביקש להיפטר מהן" },
+      "problem": "\"שמשקיע ערבי ביקש להיפטר מהן\" רחוק מ\"איגרות\" ונקרא כמוסב על החברה.",
+      "proposal": { "old": "לאיגרות בשמונים ושישה מיליון דולר של אולימפיה אנד יורק, חברת נדל\"ן, שמשקיע ערבי ביקש להיפטר מהן", "new": "לאיגרות של חברת הנדל\"ן אולימפיה אנד יורק בשמונים ושישה מיליון דולר, שמשקיע ערבי ביקש להיפטר מהן" },
+      "confidence": 0.6
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "John Gutfreund", "he": "גוטפרוינד", "variants": ["גוטפרנד"] },
+    { "en": "Lewie Ranieri", "he": "לואי רניירי", "variants": [] },
+    { "en": "John Meriwether", "he": "מריוותר", "variants": [] },
+    { "en": "Salomon Brothers", "he": "סלומון ברדרס", "variants": ["סלומון בראדרס"] },
+    { "en": "Tom Strauss", "he": "טום סטראוס", "variants": ["טום שטראוס"] }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "book": "liars-poker-michael-lewis",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "העותק נקרא במלואו (שורות 1-9197) וכל פסקה הושוותה אליו. נבדקו כ-260 טענות (אומדן, לא ספירה מדויקת): שנים, תאריכים, סכומים, שמות, תפקידים, אירועים ו-8 ציטוטים. 7 אינן תואמות את העותק במדויק, כולן קלות (6 minor ואחת style), וכל השאר אומתו. לא נמצאה טענה שאינה ניתנת לאימות. כל 8 הציטוטים נמצאו בעותק ומיוחסים לדובר הנכון. שנת הפרסום, 1989, אינה בעותק ואומתה בקטלוג Open Library (נורטון, 1989) ובוויקיפדיה. באפט מופיע רק בזמן עבר, ולכן פטירתו אינה מחייבת שינוי. נתוני הספר עצמם נבדקו מול הספר ולא מול מקורות היסטוריים חיצוניים, כפי שהסיכום מצהיר בפתיחה. facts-06 חופף ל-coverage-01: להחיל רק אחת מן ההצעות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "בעיניו הם היו גסים ולא מקובלים מבחינה חברתית, אבל אלה היו האנשים שלו." },
+      "problem": "הדעה שאנשי סלומון גסים ולא מקובלים מיוחסת ללואיס. בספר הוא מייחס אותה לאחרים, ואומר שהוא עצמו לא היה רוצה אותם אחרת.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 351-355: \"To some, they were crude, rude, and socially unacceptable. But I wouldn't have had them any other way.\"" },
+      "proposal": {
+        "old": "בעיניו הם היו גסים ולא מקובלים מבחינה חברתית, אבל אלה היו האנשים שלו.",
+        "new": "היו מי שראו בהם אנשים גסים ולא מקובלים מבחינה חברתית, אבל בעיניו אלה היו האנשים שלו."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "קצת מזל, קצת נוכחות, והרבה חנופה לאנשים הנכונים." },
+      "problem": "לואיס מונה שלושה חלקים שווים. \"קצת\" מול \"הרבה\" משנה את היחס. הוא כן אומר שהמתלמדים התמקדו בחלק השלישי, כי רק עליו יכלו להשפיע.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 1195-1197: \"landing a good job was one part luck, one part 'presence,' and one part knowing how and when to place your lips\"" },
+      "proposal": {
+        "old": "קצת מזל, קצת נוכחות, והרבה חנופה לאנשים הנכונים.",
+        "new": "חלק אחד מזל, חלק אחד נוכחות, וחלק אחד חנופה לאנשים הנכונים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "המתלמדים עמדו שם שעות ליד סוחרים עסוקים, וחיכו שמישהו יבחין בהם." },
+      "problem": "הגזמה. לואיס מספר על המתנה של שעה לפעמים, ושל כמה דקות בפעמים אחרות.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 1544-1545: \"Sometimes I'd wait for an hour before my existence was formally acknowledged; other times, a few minutes.\"" },
+      "proposal": {
+        "old": "המתלמדים עמדו שם שעות ליד סוחרים עסוקים, וחיכו שמישהו יבחין בהם.",
+        "new": "המתלמדים עמדו שם ליד סוחרים עסוקים, לפעמים שעה שלמה, וחיכו שמישהו יבחין בהם."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "למחרת התקשר אליו מי שהתחזה לחוקר של הרשות לניירות ערך" },
+      "problem": "סדר הזמנים שגוי. השיחה של המתחזה הגיעה באותו אחר צהריים. למחרת בבוקר זימן אותו ראש מסחר המשכנתאות.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 2653, 2665: \"That afternoon Matty received a phone call\"; \"Matty arrived the next morning to find Michael Mortara\"" },
+      "proposal": {
+        "old": "למחרת התקשר אליו מי שהתחזה לחוקר של הרשות לניירות ערך, וראש מסחר המשכנתאות זימן אותו לבירור מודאג.",
+        "new": "באותו אחר צהריים התקשר אליו מי שהתחזה לחוקר של הרשות לניירות ערך, ולמחרת זימן אותו ראש מסחר המשכנתאות לבירור מודאג."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "לואיס כותב שאז איבד את תמימותו." },
+      "problem": "המשפט בא אחרי פיטורי הרמן, ולכן נשמע שלואיס איבד את תמימותו אז. בספר הדברים נאמרים ביום שבו התברר ההפסד הראשון, כחודש לפני הפיטורים.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 6055-6056: \"I had just jammed bonds, albeit unknowingly, for the first time. I had lost my innocence.\"" },
+      "proposal": {
+        "old": "לואיס כותב שאז איבד את תמימותו.",
+        "new": "לואיס כותב שאת תמימותו איבד כבר ביום שבו התברר ההפסד הראשון."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "ורניירי הגן על לקוחותיו במוסדות החיסכון." },
+      "problem": "\"הגן על לקוחותיו\" נשמע כהגנה על טובת הלקוחות. בספר רניירי חשש לאבד את אחיזתו בהם. אותו משפט סומן גם ב-coverage-01, שם מוצע נוסח ארוך יותר שנבדק ותואם את שורות 8029-8042. להחיל רק אחת מן ההצעות.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 8011-8013: \"Lewie Ranieri feared losing his grip on Salomon Brothers' savings and loan customers and found a couple of ways to foil\"" },
+      "proposal": {
+        "old": "ורניירי הגן על לקוחותיו במוסדות החיסכון.",
+        "new": "ורניירי חשש לאבד את אחיזתו בלקוחותיו, מוסדות החיסכון."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 17, "quote": "שלושים וחמישה מתלמדים ביקשו להצטרף אליהם, וחמישה נבחרו." },
+      "problem": "בספר מדובר במתלמד אחד ובעוד שלושים וחמישה, כלומר שלושים ושישה. הפער זניח.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 2595-2596: \"The sad student had wanted to be a mortgage trader. So had thirty-five others. In the end, five were chosen.\"" },
+      "proposal": {
+        "old": "שלושים וחמישה מתלמדים ביקשו להצטרף אליהם, וחמישה נבחרו.",
+        "new": "שלושים ושישה מתלמדים ביקשו להצטרף אליהם, וחמישה נבחרו."
+      },
+      "confidence": 0.7
+    }
+  ]
+}

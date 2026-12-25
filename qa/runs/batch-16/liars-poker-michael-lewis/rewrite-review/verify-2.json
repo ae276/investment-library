@@ -1,0 +1,43 @@
+{
+  "book": "liars-poker-michael-lewis",
+  "run": "batch-16",
+  "round": 2,
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 5, "language": 4, "audio": 4 },
+  "weighted_average": 4.6,
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "round_1_problems": [
+      {
+        "id": "verify-01",
+        "status": "fixed",
+        "location": "פסקה 27 (\"היה גם מזל\")",
+        "text": "משום שבמקרה של כישלון החזירה הממשלה את כל ההלוואה, לפי הערבות שנתנה",
+        "note": "המילה \"פרעה\" אינה מופיעה עוד בקובץ. המשמעות תואמת לעותק.",
+        "evidence": { "url": "book-copy", "page": "שורות 4112-4117", "excerpt": "the government guaranteed the loan and, in the event of a default, paid off the loan in full" }
+      }
+    ],
+    "changes_vs_decisions": "57 הכרעות: 41 accept, 13 modify, 3 reject. הוחלו כל ההכרעות של שני הסבבים על before.md, והתוצאה הושוותה לקובץ הנוכחי. הגוף זהה. ההבדלים היחידים שנותרו הם בפרק המקורות: המשפט על מהדורת 2014 ושני הקישורים, שמתוארים בנימוק של הכרעת later-editions ואושרו בסבב 1.",
+    "changes_since_round_1": "לא נשמר עותק של הקובץ מסבב 1, ולכן ההשוואה נעשתה בשחזור מן ההכרעות. ההכרעה היחידה שנוספה מאז היא verify-01, ולא נמצא שום שינוי אחר.",
+    "facts_vs_copy": "אומת מחדש רק המשפט שהשתנה בסבב הזה. שאר השינויים העובדתיים ומקורות מהדורת 2014 אומתו בסבב 1 ולא נפתחו שוב.",
+    "front_matter": "לא השתנה.",
+    "lint": "[] כמו ב-lint.json. 60 פסקאות, הארוכה ביותר 140 מילים.",
+    "open_questions": "ב-decisions.json של הכתיבה מחדש פתוחות q1 (blurb), q2 (כתיב ב-note) ו-q3 (העותק בלי עמוד זכויות ובלי מהדורה מזוהה). q3 לא הוזכרה ב-verify-1."
+  },
+  "score_basis": {
+    "accuracy": "כל הממצאים תוקנו ואומתו מול העותק.",
+    "fidelity": "יורד בגלל q1: ה-blurb מבטיח הבחנה מול ביקורת והיסטוריה מאוחרת, תוכן שכבר אינו בגוף. minor פתוח.",
+    "coverage": "אין ממצא פתוח.",
+    "structure": "structure-02 נדחה, והוא style.",
+    "language": "יורד בגלל q2: \"סלומון בראדרס\" ב-note מול \"סלומון ברדרס\" בגוף. minor פתוח.",
+    "audio": "verify-01 תוקן, ואין major פתוח. יורד בגלל audio-15 (פיברו) ו-audio-16 (ווט), שניהם minor שנדחו."
+  },
+  "notes": [
+    "q3 אינה מורידה ציון: פרק המקורות כבר אומר שאין בעותק עמוד זכויות ושלא צוינה מהדורה. ההסתמכות על העותק היא החלטה של אסף.",
+    "לפני ההקלטה כדאי לבדוק את ההגייה של פיברו ושל ווט, ולהקשיב למשפט \"פשוט שם את הניירות במגירה\" בפסקה 35."
+  ],
+  "summary": "התיקון של סבב 2 הוחל: \"פרעה\" הוחלפה ב\"החזירה\", והמשמעות תואמת לעותק. לא נמצא שינוי נוסף בגוף או ב-front matter, ובדיקת ה-lint נקייה. כל השערים עוברים."
+}

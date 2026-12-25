@@ -1,0 +1,57 @@
+{
+  "slug": "liars-poker-michael-lewis",
+  "copy_edition": "הטקסט המקורי משנת 1989, לפי הגדרת המשימה (בקובץ אין דף זכויות יוצרים). הסקירה שבמאגר עדיין אינה מציינת עותק: בסעיף המקורות כתוב שהיא מבוססת על ביקורות ושהספר לא נקרא במלואו.",
+  "later_editions": [
+    {
+      "edition": "מהדורת 25 השנים, עם אחרית דבר חדשה של המחבר",
+      "year": 2014,
+      "publisher": "W. W. Norton & Company",
+      "isbn": "9780393246100; רשומה נוספת של אותה מהדורה ב-Bowker: 9780393247145",
+      "source_url": "https://books.apple.com/us/book/id886317619"
+    },
+    {
+      "edition": "ספר שמע חדש ולא מקוצר בקריאת המחבר, עם פודקאסט נלווה בן חמישה פרקים, Other People's Money",
+      "year": 2022,
+      "publisher": "Pushkin Industries",
+      "isbn": "",
+      "source_url": "https://www.pushkin.fm/news/michael-lewis-to-release-newly-recorded-audiobook-edition-of-his-classic-liars-poker"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "מהדורת 25 השנים יצאה בנורטון באוקטובר 2014 וכוללת אחרית דבר חדשה של לואיס. תיאור ההוצאה אינו מזכיר שינוי אחר.",
+      "source_url": "https://books.apple.com/us/book/id886317619",
+      "evidence": "תיאור ההוצאה: \"now in a twenty-fifth-anniversary edition with a new afterword by the author\". תאריך בעמוד: 27 באוקטובר 2014"
+    },
+    {
+      "fact_he": "שורה אחת מאחרית הדבר ידועה מריאיון בסלון: לואיס מעמיד מול העבר הרועש והגלוי של וול סטריט הווה של הסתרה והעמדת פנים.",
+      "source_url": "https://www.salon.com/2014/11/09/michael_lewis_on_wall_street_i_have_much_more_time_for_the_vulgarity_than_i_do_for_the_hypocrisy",
+      "evidence": "המראיין מקריא שורה מאחרית הדבר ומבקש מלואיס לפרש אותה: \"You have a great line in the afterword of the book\". התוכן כאן בפרפרזה"
+    },
+    {
+      "fact_he": "באותו ריאיון, ולא באחרית הדבר, אומר לואיס שמגמות שהתחילו בסלומון התפשטו לכל וול סטריט: מסחר בכספי החברה, מעבר משותפות לתאגיד ומכירת מוצרים מורכבים שלקוחות לא הבינו.",
+      "source_url": "https://www.salon.com/2014/11/09/michael_lewis_on_wall_street_i_have_much_more_time_for_the_vulgarity_than_i_do_for_the_hypocrisy",
+      "evidence": "תשובות לואיס בגוף הריאיון. על איגרות המשכנתאות הוא אומר שהרעיון היה מועיל בתחילה ואחר כך \"metastasized\""
+    },
+    {
+      "fact_he": "בריאיון לרגל ההוצאה המחודשת אומר לואיס שהרעיון של גוף גדול מכדי ליפול לא היה קיים כשכתב את הספר, ושסלומון הייתה יכולה ליפול.",
+      "source_url": "https://www.marketplace.org/story/2014/10/28/michael-lewis-wall-street-lost",
+      "evidence": "דברי לואיס בריאיון. עוד שם: הענף \"much, much better at disguising what it does\""
+    },
+    {
+      "fact_he": "ספר השמע מ-2022 הוא הקלטה חדשה ולא מקוצרת בקריאת המחבר. נוספו קטעי חדשות מן התקופה, מוזיקה, אפקטים ופרק בונוס מן הפודקאסט. לא מוזכר טקסט חדש בספר עצמו.",
+      "source_url": "https://www.pushkin.fm/news/michael-lewis-to-release-newly-recorded-audiobook-edition-of-his-classic-liars-poker",
+      "evidence": "\"archival news footage from the era, original scoring, and sound effects, plus a bonus episode from the companion podcast\""
+    },
+    {
+      "fact_he": "ב-2022 אמר לואיס שהמודעות של וול סטריט לתדמית גברה, אבל שההתנהגות הפיננסית עצמה גרועה יותר לדעתו.",
+      "source_url": "https://www.cnbc.com/2022/02/08/michael-lewis-three-decades-after-liars-poker-says-wall-street-is-worse-in-some-ways.html",
+      "evidence": "\"deep down, the financial behavior, I think it's worse\""
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "במהדורה שיצאה בשנת אלפיים וארבע עשרה, במלאת עשרים וחמש שנים לספר, נוספה לפי תיאור ההוצאה אחרית דבר חדשה של לואיס. היא אינה חלק מן העותק שעליו נשענת הסקירה, ומתוכנה מוכרת לנו רק שורה אחת, שהוקראה בריאיון עם לואיס באתר סלון. לואיס מעמיד בה מול וול סטריט הרועשת והגלויה של פעם את זו של היום, שמסתירה ומעמידה פנים.\n\nבריאיונות מאותה תקופה הוא הוסיף שמגמות שהתחילו בסלומון התפשטו לכל הענף, ובהן המעבר משותפות לתאגיד ומכירת מוצרים מורכבים שהלקוחות לא הבינו. הוא גם הזכיר שכאשר כתב את הספר, הרעיון של גוף גדול מכדי ליפול עוד לא היה קיים, וסלומון הייתה יכולה ליפול. בשנת אלפיים עשרים ושתיים, כשיצאה הקלטה חדשה של הספר בקריאתו, אמר לואיס לרשת סי אן בי סי שוול סטריט מקפידה יותר על התדמית שלה, אבל שההתנהגות הפיננסית עצמה, לדעתו, גרועה יותר.",
+  "placement": "אחרי הפסקה שמתחילה ב\"כאן חשוב לעצור את השעון של הספר\", ואם היא תרד בשכתוב, כפסקה שלפני האחרונה בגוף הסקירה. אם ההוספה מתקבלת, צריך לעדכן באותה פסקה את המשפט \"גם אחרית הדבר שנוספה במהדורה מאוחרת אינה חלק מן המסגרת המקורית של הסקירה הזאת\", וגם את המשפט על אחרית הדבר בסעיף המקורות.",
+  "sources_md": "- [W. W. Norton, Liar's Poker, 25th Anniversary Edition, 2014. Publisher description on Apple Books.](https://books.apple.com/us/book/id886317619)\n- [Salon, interview with Michael Lewis, November 9 2014. Includes one line from the new afterword.](https://www.salon.com/2014/11/09/michael_lewis_on_wall_street_i_have_much_more_time_for_the_vulgarity_than_i_do_for_the_hypocrisy)\n- [Marketplace, interview with Michael Lewis, October 28 2014.](https://www.marketplace.org/story/2014/10/28/michael-lewis-wall-street-lost)\n- [Pushkin Industries, announcement of the 2022 audiobook and companion podcast.](https://www.pushkin.fm/news/michael-lewis-to-release-newly-recorded-audiobook-edition-of-his-classic-liars-poker)\n- [CNBC, interview with Michael Lewis, February 8 2022.](https://www.cnbc.com/2022/02/08/michael-lewis-three-decades-after-liars-poker-says-wall-street-is-worse-in-some-ways.html)",
+  "notes": "1. אחרית הדבר עצמה לא נקראה. כל מה שידוע על תוכנה הוא השורה שהוקראה בסלון; שאר הדברים בהצעה הם מריאיונות ומיוחסים כך. 2. כריכה רכה של נורטון מ-2010 (ISBN 9780393338690): דף ההוצאה לא נפתח, והמהדורה הופיעה רק בתוצאות חיפוש. לכן אינה ברשימת המהדורות, ולא נבדק אם נוסף בה טקסט. 3. הסקירה במאגר זהה כרגע ל-before.md, כלומר השכתוב מן העותק עדיין לא נמצא שם. המיקום נקבע לפי הנוסח הישן. 4. סעיף המקורות הנוכחי כולל את Shortform ו-SuperSummary, שאסורים לפי הנחיות סבב זה; כדאי להסירם בשכתוב. 5. התאריכים של סלון, Marketplace ו-CNBC נלקחו מכתובות הדפים. 6. הציטוטים הגיעו דרך כלי שמחלץ טקסט מן הדף, ולא מקריאה ישירה בדף המלא. 7. לא נמצאה עדות לשינוי בגוף הטקסט של 1989 במהדורות המאוחרות, אבל גם לא אישור מפורש שלא שונה."
+}

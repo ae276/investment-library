@@ -1,0 +1,99 @@
+{
+  "book": "liars-poker-michael-lewis",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: הרווחים של סלומון ברדרס באו בעיקר מנסיבות (שחרור הריבית, גל החוב, הקלת המס), אנשיה ייחסו אותם לעצמם, ותרבות של רווח מיידי והנהלה כושלת פירקו את היתרון, עד שלואיס איבד את האמונה שכסף מודד ערך. הסיכום מציג אותה נכון. כל 59 הפסקאות נבדקו מול העותק: אין תוכן מומצא, הטענות השליליות על אנשים מיוחסות ואינן חמורות מן הספר, מלבד ניסוח אחד על רובין (fidelity-03), ואין ממצאי סיכון. ממצא major אחד: המניע של רניירי מול אג\"ח הזבל מנוסח כך שהוא נשמע הפוך. ה-blurb הקיים אינו תואם לגוף, וזה כבר מכוסה בשאלה q1.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 49, "quote": "ורניירי הגן על לקוחותיו במוסדות החיסכון" },
+      "problem": "המאזין יבין שרניירי הגן על הלקוחות מפני אג\"ח הזבל, לטובתם. לואיס מציג מניע אחר: רניירי חשש לאבד את האחיזה שלו בלקוחות האלה למחלקה אחרת בחברה, ומצא דרכים להכשיל אותה. לואיס מציג זאת כאחת הסיבות העיקריות לכך שסלומון נשארה בחוץ, ולכן העמימות משנה את הטיעון.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 8011-8013: \"Lewie Ranieri feared losing his grip on Salomon Brothers' savings and loan customers and found a couple of ways to foil\" (the junk bond department)" },
+      "proposal": { "old": "ורניירי הגן על לקוחותיו במוסדות החיסכון", "new": "ולפי לואיס, רניירי חשש לאבד את אחיזתו בלקוחותיו, מוסדות החיסכון" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "לואיס כותב שאז איבד את תמימותו." },
+      "problem": "המשפט בא אחרי פיטורי הרמן, ולכן \"אז\" קושר את אובדן התמימות לפיטורים. בספר הוא נאמר מוקדם יותר, כשלואיס מבין שמכר ללקוח איגרות שהסוחר רצה להיפטר מהן.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 6055-6056: \"I had just jammed bonds, albeit unknowingly, for the first time. I had lost my innocence.\"" },
+      "proposal": { "old": "לואיס כותב שאז איבד את תמימותו.", "new": "לואיס כותב שבעסקה הזאת איבד את תמימותו." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "אנשי מריל לינץ' אמרו שהוא החביא את הניירות במגירה." },
+      "problem": "הטענה נוגעת לאדם אמיתי ומנוסחת חזק יותר מן הציטוט שבספר. מנהל אחד אמר לעיתון שרובין פשוט שם את הניירות במגירה ושלא ידעו שהם בידיו. המילה \"החביא\" קרובה לאופן שבו לואיס מנסח את ההכחשה של חבריו, לא לדברי המנהל. שתי הגרסאות מובאות בסיכום, ולכן זה אינו ממצא סיכון.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 5149-5153: \"A Merrill executive told the Wall Street Journal that Rubin 'just put them ... in his drawer. We didn't know he owned them.'\"" },
+      "proposal": { "old": "אנשי מריל לינץ' אמרו שהוא החביא את הניירות במגירה.", "new": "מנהל במריל לינץ' אמר לעיתון שרובין פשוט שם את הניירות במגירה, ושבחברה לא ידעו שהם בידיו." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "הנהלת החברה אסרה זאת, ורניירי עשה זאת בכל זאת." },
+      "problem": "הפרת הוראה של ההנהלה מוצגת כעובדה בלי דובר. בספר זו עדות של רניירי על עצמו, וכדאי לומר זאת.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 3712-3714: \"As Ranieri recalls, 'The executive committee said I couldn't trade whole loans. So I just went out and did it anyway.'\"" },
+      "proposal": { "old": "הנהלת החברה אסרה זאת, ורניירי עשה זאת בכל זאת.", "new": "לדברי רניירי, הנהלת החברה אסרה זאת, והוא עשה זאת בכל זאת." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "הם כיסו על כך ברווחים ישנים שהסתירו, וההנהלה מעולם לא ידעה." },
+      "problem": "הסתרת רווחים מן ההנהלה היא טענה שלילית על קבוצה שאפשר לזהות את חבריה. הייחוס במשפט הקודם (הערכות של כמה סוחרים) חל על גודל ההפסד בלבד. התוכן נכון לספר, וחסר רק ייחוס ללואיס.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 4989-4992: \"The mortgage traders offset the losses with profits they had squirreled away ... The senior management of Salomon Brothers never knew.\"" },
+      "proposal": { "old": "הם כיסו על כך ברווחים ישנים שהסתירו, וההנהלה מעולם לא ידעה.", "new": "לפי לואיס, הם כיסו על כך ברווחים ישנים שהסתירו, וההנהלה מעולם לא ידעה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 57, "quote": "מי שיושב במרכזו של משחק הכסף האבסורדי ביותר אי פעם, ורואה סביבו מאות אנשים שאינם ראויים מתעשרים, מתקשה להמשיך להאמין בכך." },
+      "problem": "שלושה הבדלים מן הספר. לואיס כולל את עצמו בין מי שאינם ראויים, ובסיכום הוא נשמע כמי ששופט אחרים בלבד. הוא כותב \"אולי\" על המשחק האבסורדי ביותר. והוא אינו קובע שמי שרואה זאת מתקשה להאמין, אלא שהדבר תלוי באדם, כפי שגם המשפט הבא בסיכום אומר.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 9117-9122: \"possibly the most absurd money game ever ... hundreds of equally undeserving people around you ... Well, that depends.\"" },
+      "proposal": { "old": "מי שיושב במרכזו של משחק הכסף האבסורדי ביותר אי פעם, ורואה סביבו מאות אנשים שאינם ראויים מתעשרים, מתקשה להמשיך להאמין בכך.", "new": "לואיס ישב במרכזו של משחק הכסף שהיה אולי האבסורדי ביותר אי פעם, וראה מאות אנשים מתעשרים, שלדבריו לא היו ראויים לכך, בדיוק כמוהו. מה קורה אז לאמונה הזאת? זה תלוי באדם." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": "מקורות", "quote": "הרמן, דאש ריפרוק, אלכסנדר והאופורטוניסט מופיעים כאן בכינויים שלואיס נותן להם." },
+      "problem": "לא מדויק, וסותר את פסקאות 37 ו-41. דאש ואלכסנדר בחרו בעצמם את השמות הבדויים. על הרמן הספר אינו אומר שזה כינוי. רק האופורטוניסט הוא כינוי שלואיס נתן.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 5664-5665: \"his chosen pseudonym of Dash Riprock\"; lines 6252-6253: \"whom I shall call, at his request, Alexander\"; line 5904: \"a man named Herman\"; line 6825" },
+      "proposal": { "old": "הרמן, דאש ריפרוק, אלכסנדר והאופורטוניסט מופיעים כאן בכינויים שלואיס נותן להם.", "new": "דאש ריפרוק ואלכסנדר מופיעים כאן בשמות בדויים שבחרו לעצמם, האופורטוניסט בכינוי שלואיס נתן לו, והרמן בשם שבו הספר קורא לו." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 5, "quote": "בסצנה הזאת נמצאים הנושאים של הספר כולו" },
+      "problem": "זו פרשנות של הסיכום, ולואיס אינו אומר אותה. הניסוח אינו מבדיל בין השניים.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 229-247: the scene ends with \"No, thought Meriwether, just very, very good.\" There is no statement about the book's themes." },
+      "proposal": { "old": "בסצנה הזאת נמצאים הנושאים של הספר כולו", "new": "אפשר למצוא בסצנה הזאת את הנושאים של הספר כולו" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 59, "quote": "השאלות שהוא מותיר הן" },
+      "problem": "רשימת השאלות היא סינתזה של הסיכום, אבל היא מיוחסת ללואיס. באפילוג הוא אינו מנסח אותן כשאלות מסכמות.",
+      "evidence": { "url": "book-copy", "excerpt": "lines 9101-9184: the epilogue explains why he left and closes with \"It would be nice if it were true.\"" },
+      "proposal": { "old": "השאלות שהוא מותיר הן", "new": "השאלות שעולות מן הספר הן" },
+      "confidence": 0.6
+    }
+  ]
+}
