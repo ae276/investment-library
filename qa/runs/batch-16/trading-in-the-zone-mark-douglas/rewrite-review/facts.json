@@ -1,0 +1,93 @@
+{
+  "book": "trading-in-the-zone-mark-douglas",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-340 טענות (ספירה משוערת) בכל 49 הפסקאות מול העותק המלא. חמש אינן מדויקות, כולן minor, והשאר אומתו. ארבע מהן הן אי-דיוק מול העותק או בשם מוסד, ואחת היא טעות חישוב של הספר עצמו שהסיכום מוסר כעובדה. אין טענה שלא ניתנת לאימות ואין טענות שלא נבדקו. ששת הציטוטים המסומנים, השנים, הסכומים והאחוזים האחרים תואמים לעותק. דף ההוצאה מאשר את התאריך 1 בינואר 2001 שבפרק המקורות. השנה, השם העברי וה-blurb כבר הועברו לאסף (q1 עד q3), ואין עליהם ממצא חדש.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "שווה שלושים ואחד אלף וחמש מאות דולר" },
+      "problem": "המספר נמסר נכון מהספר (שורה 4572: 1,000 חוזים הם 31,500 דולר לטיק), אבל הספר עצמו טועה בחישוב. טיק בחוזה על אג\"ח ממשלתית ארוכה שווה 31.25 דולר, ולכן אלף חוזים הם 31,250 דולר. הסיכום מוסר את המספר כעובדה, בלי ייחוס. הנוסח המוצע נכון לפי שני המספרים.",
+      "evidence": {
+        "url": "https://www.cmegroup.com/content/dam/cmegroup/rulebook/CBOT/II/18.pdf",
+        "excerpt": "The minimum price fluctuation shall be one thirty-second of one point (equal to $31.25 per contract)."
+      },
+      "proposal": {
+        "old": "שווה שלושים ואחד אלף וחמש מאות דולר",
+        "new": "שווה יותר משלושים ואחד אלף דולר"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "שכללי הכניסה והיציאה שלה מדויקים ואינם דורשים שיקול דעת" },
+      "problem": "הדרישה לכללים בלי שיקול דעת חלה בספר על הכניסה ועל היציאה בהפסד (שורות 4940-4952). על לקיחת הרווחים הוא כותב במפורש שזה החלק היחיד בתרגיל שיש בו מידה של שיקול דעת (שורות 4998-4999).",
+      "evidence": {
+        "url": "book-copy",
+        "line": "4998-4999",
+        "excerpt": "This is the only part of the exercise in which you will have some degree of discretion about what you do."
+      },
+      "proposal": {
+        "old": "שכללי הכניסה והיציאה שלה מדויקים ואינם דורשים שיקול דעת",
+        "new": "שכללי הכניסה שלה וכללי היציאה בהפסד מדויקים ואינם דורשים שיקול דעת"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "אם גם אנשים יכולים להתחבר כך, הוא משער, סוחר עשוי לפעמים לחוש מראש תפנית בשוק." },
+      "problem": "הסיכום מרכך את הטענה. התנאי בספר נוגע לחלחול של מידע בין אנשים מחוברים (שורות 2584-2586). מיד אחריו דאגלס קובע בלי הסתייגות שסוחרים שחוו חיבור כזה יכולים לחזות תפנית (שורות 2587-2591).",
+      "evidence": {
+        "url": "book-copy",
+        "line": "2587-2588",
+        "excerpt": "Traders who have experienced being tapped into the collective consciousness of the market can anticipate a change in direction just as a bird"
+      },
+      "proposal": {
+        "old": "אם גם אנשים יכולים להתחבר כך, הוא משער, סוחר עשוי לפעמים לחוש מראש תפנית בשוק.",
+        "new": "אם גם אנשים יכולים להתחבר כך, הוא כותב, מידע מהאחרים יחלחל לפעמים לתודעה. סוחרים שחוו חיבור כזה, לטענתו, יכולים לחוש מראש תפנית בשוק."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "ואם הוא מרגיש לפעמים שהשוק נגדו אישית" },
+      "problem": "בשאלה 13 של הסקר כתוב often, כלומר לעיתים קרובות, ולא לפעמים.",
+      "evidence": {
+        "url": "book-copy",
+        "line": "339",
+        "excerpt": "I often find myself feeling that the markets are against me personally."
+      },
+      "proposal": {
+        "old": "מרגיש לפעמים שהשוק נגדו אישית",
+        "new": "מרגיש לעיתים קרובות שהשוק נגדו אישית"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "בבורסת הסחורות של העיר" },
+      "problem": "הספר מציין את ה-Chicago Board of Trade. בשיקגו פעלה אז גם ה-Chicago Mercantile Exchange, והביטוי \"בורסת הסחורות של העיר\" עלול להישמע כשמה של הבורסה השנייה. ההצעה נוקבת בשם שבספר. אין לו רשומה ב-qa/glossary.yml, ולכן התעתיק להכרעת העורך.",
+      "evidence": {
+        "url": "book-copy",
+        "line": "220",
+        "excerpt": "so I moved to Chicago and got a job as a broker with Merrill Lynch at the Chicago Board of Trade."
+      },
+      "proposal": {
+        "old": "בבורסת הסחורות של העיר",
+        "new": "בשיקגו בורד אוף טרייד, אחת מבורסות החוזים העתידיים של העיר"
+      },
+      "confidence": 0.55
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "book": "trading-in-the-zone-mark-douglas",
+  "round": "rewrite-review",
+  "scores": {
+    "audio": 4
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "ממצאי lint: 0. נוספו 11 (2 major, 9 minor), כולם מכלל 11 ו-12. הבולטים: 'יושבו' ו'מנחשים' שעלולים להיקרא כמילים אחרות. אין מכשול מכללים 1, 2, 4 או 8.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "paragraph": 9,
+        "quote": "דחפים שנחסמו כך ולא יושבו מצטברים"
+      },
+      "problem": "'יושבו' (במובן של ליישב) ייקרא כנראה 'ישבו' מלשון ישיבה, והמשפט מאבד את משמעותו.",
+      "proposal": {
+        "old": "דחפים שנחסמו כך ולא יושבו מצטברים",
+        "new": "דחפים שנחסמו כך ולא נפתרו מצטברים"
+      },
+      "confidence": 0.8,
+      "evidence": {
+        "url": "book-copy",
+        "line": 993,
+        "excerpt": "these unreconciled, denied impulses"
+      }
+    },
+    {
+      "id": "audio-02",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "paragraph": 19,
+        "quote": "ופחד מאוד מנחשים"
+      },
+      "problem": "'מנחשים' נקרא בקלות 'מְנַחֲשִׁים' (מלשון ניחוש). ההקשר שמכריע (נחש מחמד) מגיע רק במשפט הבא.",
+      "proposal": {
+        "old": "ופחד מאוד מנחשים",
+        "new": "ופחד מאוד מִנְּחָשִׁים"
+      },
+      "confidence": 0.75,
+      "evidence": {
+        "url": "book-copy",
+        "line": 1924,
+        "excerpt": "who was deathly afraid of snakes"
+      }
+    },
+    {
+      "id": "audio-03",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 44,
+        "quote": "את האמונה אני מנצח עקבי, ומפרק"
+      },
+      "problem": "האמונה היא ציטוט בגוף ראשון בלי שום סימון. באוזן נשמע 'את האמונה אני מנצח'. כלל 12.",
+      "proposal": {
+        "old": "את האמונה אני מנצח עקבי, ומפרק",
+        "new": "את האמונה שבלשונו היא: אני מנצח עקבי. הוא מפרק"
+      },
+      "confidence": 0.85,
+      "evidence": {
+        "url": "book-copy",
+        "line": 4795,
+        "excerpt": "Creating a belief that \"I am a consistent winner\" is the primary objective"
+      }
+    },
+    {
+      "id": "audio-04",
+      "dimension": "audio",
+      "rule": 12,
+      "severity": "minor",
+      "location": {
+        "paragraph": 36,
+        "quote": "למשל למשפט החיים נפלאים או למשפט החיים אינם הוגנים"
+      },
+      "problem": "שני המשפטים המצוטטים אינם מסומנים, ו'משפט החיים' נשמע כצירוף סמיכות אחד.",
+      "proposal": {
+        "old": "למשל למשפט החיים נפלאים או למשפט החיים אינם הוגנים",
+        "new": "למשל למשפט שאומר שהחיים נפלאים, או שהחיים אינם הוגנים"
+      },
+      "confidence": 0.8,
+      "evidence": {
+        "url": "book-copy",
+        "line": 3760,
+        "excerpt": "\"Life is wonderful\" becomes a definitive distinction"
+      }
+    },
+    {
+      "id": "audio-05",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 5,
+        "quote": "ניתוח יסודי מחשב מה המחיר"
+      },
+      "problem": "'מחשב' אחרי 'ניתוח יסודי' עלול להיקרא 'מַחְשֵׁב'.",
+      "proposal": {
+        "old": "ניתוח יסודי מחשב מה המחיר",
+        "new": "ניתוח יסודי מנסה לחשב מה המחיר"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "audio-06",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 12,
+        "quote": "ואינו משלה את עצמו"
+      },
+      "problem": "'משלה' בלי ניקוד עלול להיקרא 'מִשֶּׁלָּהּ'.",
+      "proposal": {
+        "old": "ואינו משלה את עצמו",
+        "new": "ואינו מַשְׁלֶה את עצמו"
+      },
+      "confidence": 0.6
+    },
+    {
+      "id": "audio-07",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 30,
+        "quote": "בוב מעולם לא השיג יותר משנים עשר עד שמונה עשר אחוז בשנה"
+      },
+      "problem": "'משנים עשר' עלול להיקרא 'מְשַׁנִּים עֶשֶׂר', והצירוף 'יותר מ... עד' קשה למעקב באוזן.",
+      "proposal": {
+        "old": "בוב מעולם לא השיג יותר משנים עשר עד שמונה עשר אחוז בשנה",
+        "new": "התשואה השנתית של בוב מעולם לא עלתה על הטווח שבין שנים עשר לשמונה עשר אחוז"
+      },
+      "confidence": 0.7,
+      "evidence": {
+        "url": "book-copy",
+        "line": 3016,
+        "excerpt": "never able to produce more than a 12- to 18-percent"
+      }
+    },
+    {
+      "id": "audio-08",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 26,
+        "quote": "למכור שני מיליון בושלים"
+      },
+      "problem": "שם יחידת המידה אינו מוכר ועלול להיקרא בתנועות שגויות.",
+      "proposal": {
+        "old": "למכור שני מיליון בושלים",
+        "new": "למכור שני מיליון בּוּשֶׁלִים"
+      },
+      "confidence": 0.7,
+      "evidence": {
+        "url": "book-copy",
+        "line": 2754,
+        "excerpt": "Sell two million beans (bushels) at the market."
+      }
+    },
+    {
+      "id": "audio-09",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 26,
+        "quote": "בעשרה סנט לבושל"
+      },
+      "problem": "'לבושל' עלול להיקרא 'לְבוּשׁ' או 'מְבֻשָּׁל' במקום יחידת הנפח.",
+      "proposal": {
+        "old": "בעשרה סנט לבושל",
+        "new": "בעשרה סנט לכל בּוּשֶׁל"
+      },
+      "confidence": 0.75,
+      "evidence": {
+        "url": "book-copy",
+        "line": 2755,
+        "excerpt": "the soybean market dropped ten cents a bushel"
+      }
+    },
+    {
+      "id": "audio-10",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 3,
+        "quote": "התחיל לכתוב את הסוחר הממושמע, הספר הראשון שלו."
+      },
+      "problem": "שם הספר אינו מסומן, ובאוזן נשמע כאילו הוא כותב על סוחר ממושמע.",
+      "proposal": {
+        "old": "התחיל לכתוב את הסוחר הממושמע, הספר הראשון שלו.",
+        "new": "התחיל לכתוב את הספר הראשון שלו, שנקרא הסוחר הממושמע."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "audio-11",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 49,
+        "quote": "לסיכום, מסחר באזור מסביר"
+      },
+      "problem": "בפתיחת משפט, בלי סימון, שם הספר נשמע כ'מסחר באזור' מסוים. תלוי גם בשאלה q2 על השם העברי.",
+      "proposal": {
+        "old": "לסיכום, מסחר באזור מסביר",
+        "new": "לסיכום, הספר מסחר באזור מסביר"
+      },
+      "confidence": 0.7
+    }
+  ]
+}

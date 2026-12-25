@@ -1,0 +1,44 @@
+{
+  "book": "trading-in-the-zone-mark-douglas",
+  "run": "batch-16",
+  "round": 1,
+  "stage": "rewrite-review",
+  "primary_source": "book-copy",
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 4, "coverage": 5, "structure": 5, "language": 4, "audio": 5 },
+  "weighted_average": 4.4,
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "checks": {
+    "changes_vs_decisions": "52 ממצאים מכוסים ב-45 הכרעות: 34 accept, 9 modify, 2 reject. הרצה חוזרת של ההכרעות על before.md נותנת בדיוק את הקובץ הנוכחי, כולל החלפת המקומות של שתי הפסקאות (structure-01). אין שינוי בלי הכרעה, וכל 43 ההכרעות accept ו-modify הוחלו.",
+    "facts_vs_copy": [
+      { "finding": "facts-01", "evidence": { "url": "https://www.cmegroup.com/content/dam/cmegroup/rulebook/CBOT/II/18.pdf", "excerpt": "one thirty-second of one point (equal to $31.25 per contract)" }, "note": "בעותק (עמוד 125) כתוב $31,500 per tic. 'יותר משלושים ואחד אלף' נכון לפי שני המספרים." },
+      { "finding": "facts-02, fidelity-02", "evidence": { "url": "book-copy", "page": "134-136", "excerpt": "This is the only part of the exercise in which you will have some degree of discretion about what you do." } },
+      { "finding": "facts-03, fidelity-01", "evidence": { "url": "book-copy", "page": "73-74", "excerpt": "Traders who have experienced being tapped into the collective consciousness of the market can anticipate a change in direction" } },
+      { "finding": "facts-04", "evidence": { "url": "book-copy", "page": "סקר, שאלה 13", "excerpt": "I often find myself feeling that the markets are against me personally." } },
+      { "finding": "facts-05", "evidence": { "url": "book-copy", "page": "פתח הדבר", "excerpt": "a broker with Merrill Lynch at the Chicago Board of Trade" }, "note": "אותו שם מופיע בסיכום של The Complete TurtleTrader." },
+      { "finding": "fidelity-03", "evidence": { "url": "book-copy", "page": "10, ההקדמה", "excerpt": "95 percent of futures traders lose all of their money within the first year of trading" } },
+      { "finding": "fidelity-04, language-16, audio-07", "evidence": { "url": "book-copy", "page": "85", "excerpt": "9-28-95: Bob called with a problem. He put on a belly trade and put his stop in the market." } },
+      { "finding": "structure-02", "evidence": { "url": "book-copy", "page": "137", "excerpt": "I take the next third of the position off at some predetermined profit objective." } },
+      { "finding": "structure-04", "evidence": { "url": "book-copy", "page": "59", "excerpt": "Contradictory beliefs and nonfunctional awareness represent flawed mental software code" } },
+      { "finding": "language-03", "evidence": { "url": "book-copy", "page": "22-23", "excerpt": "it's rare that developing traders focus any attention or expend any effort to learn it" } },
+      { "finding": "language-04", "evidence": { "url": "book-copy", "page": "23", "excerpt": "What I call the four primary trading fears." } }
+    ],
+    "meaning_preserved": "תיקוני הלשון וההקראה לא שינו טענה. הסדר החדש של הפסקאות על התרגיל נשמע רציף, ולא נשארה בו הפניה שבורה. מספר הציטוטים המסומנים נשאר שישה.",
+    "front_matter": "לא השתנה. גם פרק המקורות לא השתנה.",
+    "lint": "[] כמו ב-lint.json. אורך הטקסט המוקרא כ-4,940 מילים, והפסקה הארוכה ביותר 133 מילים.",
+    "open_questions": "q1 (שנה), q2 (שם עברי) ו-q3 (blurb) פתוחות אצל אסף."
+  },
+  "score_basis": {
+    "accuracy": "חמשת ממצאי העובדות תוקנו. יורד בגלל q1 (year: 2001 מול 2000 בדף הזכויות), minor פתוח.",
+    "fidelity": "כל הממצאים תוקנו. יורד בגלל q3: ה-blurb אומר שהסיכום מבוסס על ביקורות ומבטיח דיון במגבלות שאינו בגוף, minor פתוח.",
+    "coverage": "אין ממצא פתוח.",
+    "structure": "structure-01 עד 04 תוקנו. structure-05 ו-06 נדחו, ושניהם style.",
+    "language": "כל הממצאים תוקנו. יורד בגלל q2: 'מסחר באזור' אינו מעביר את משמעות השם, minor פתוח.",
+    "audio": "כל 11 הממצאים תוקנו, כולל שני ה-major. הניקוד החלקי נכון, ו-lint נקי."
+  },
+  "notes": [
+    "סגנון, לא חוסם: בפסקה 45, אחרי התוספת 'נשאר לסוחר מרחב מסוים', המילה 'הוא' ב'הוא רואה בתרגיל הוצאה על לימודים' עלולה להישמע כמתייחסת לסוחר. 'דאגלס רואה בתרגיל' היה ברור יותר. המשמעות אינה נפגעת, כי בספר (שורה 4930) דאגלס מציע לסוחר לראות בתרגיל educational expense."
+  ],
+  "summary": "כל 43 ההכרעות להחלה הוחלו, ואין שינוי בלי הכרעה. השינויים העובדתיים אומתו מול העותק, ה-front matter לא השתנה ו-lint נקי. לא נמצאה בעיה חדשה. q1 עד q3 נשארות פתוחות אצל אסף."
+}
