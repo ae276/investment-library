@@ -1,0 +1,61 @@
+{
+  "book": "the-master-swing-trader",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו מול העותק כל 54 הפסקאות, כ-150 טענות לפי הערכה (לא נספרו מכנית). אי-דיוק אחד מול העותק (הראמי, פסקה 44) ונתון אחד שתואם לעותק אבל חסר בו שם המדד (ירידת 1973-1974, פסקה 26). כל השאר אומת, ובכלל זה כל התאריכים, השמות, האחוזים, הסכומים וששת הציטוטים. לא נשארו טענות לא בדוקות. שתי הערות style נוספות: סייג על כניסה חוזרת, ומקור רשמי לשנת הפרסום. מספרים בעותק: לא נמצאה טעות הקלדה במספר שהסיכום משתמש בו. טבלת הרווח (4.2) מתיישבת חשבונית, עם עיגול של 133 דולר (התוצאה המדויקת 10,025), וממוצע טבלת החודשים (6.1) מתאים לשורת הסיכום שלה. later-editions.json: ההמלצה היא none ו-proposed_he ריק, ולכן אין נוסח לבדוק; דף ההוצאה נפתח ואישר מהדורה ראשונה, זכויות יוצרים 2001, פרסום ב-13 בדצמבר 2000. שני המקורות האחרים שם לא נפתחו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "האות משמעותי בעיניו כשהנר ארוך מהרגיל, וקרוב לתמיכה, להתנגדות או לקצה של רצועת בולינגר." },
+      "problem": "הפסקה מציגה שלוש תבניות (דוג'י, פטיש, הראמי) וקובעת לכולן שהנר צריך להיות ארוך מהרגיל. בספר זה נכון לדוג'י ולפטיש בלבד. בהראמי פארלי מחפש את ההפך: נר קצר בהרבה מהממוצע. הוא כותב זאת בהקשר של גרפים תוך יומיים.",
+      "evidence": { "url": "book-copy", "excerpt": "Lines 9591-9592: \"look for dojis or hammers that print well above average and haramis that print well below average.\"" },
+      "proposal": {
+        "old": "האות משמעותי בעיניו כשהנר ארוך מהרגיל, וקרוב לתמיכה, להתנגדות או לקצה של רצועת בולינגר.",
+        "new": "בדוג'י ובפטיש האות משמעותי בעיניו כשהנר ארוך מהרגיל, ובהָרָאמִי דווקא כשהוא קצר מהרגיל. בכל המקרים הוא מחפש קרבה לתמיכה, להתנגדות או לקצה של רצועת בולינגר."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "השוק איבד חמישים ותשעה אחוזים" },
+      "problem": "המספר תואם לטבלה 3.3 בעותק (שורה 4319: 59%, 48 חודשים), ואינו טעות הקלדה. אבל הטבלה אינה מציינת איזה מדד נמדד, והסיכום כותב 'השוק'. מדד S&P 500 ירד באותה תקופה 48 אחוז. ירידה של כמעט 60 אחוז מתאימה לנאסד\"ק (Motley Fool: \"a steep decline of close to 60%\", https://www.fool.com/investing/2022/06/11/when-will-the-nasdaq-bear-market-end-heres-what-hi). מאזין שמכיר את הנתון המקובל יחשוב שזו טעות.",
+      "evidence": { "url": "https://www.foxbusiness.com/markets/history-of-bear-markets-since-1929", "excerpt": "S&P lost 48 percent" },
+      "proposal": {
+        "old": "השוק איבד חמישים ותשעה אחוזים",
+        "new": "נרשמה בטבלה ירידה של חמישים ותשעה אחוזים, בלי ציון המדד"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 50, "quote": "תמיד ניתן להיכנס שוב, אחרי חישוב חדש." },
+      "problem": "המשפט נכון, אבל באותה פסקה בספר מופיע סייג שמשנה את הרושם: כניסה חוזרת נוטה להיכשל.",
+      "evidence": { "url": "book-copy", "excerpt": "Lines 11990-11991: \"trade reentry tends to fail because an initial shakeout often signals a pattern failure and change in trend.\"" },
+      "proposal": {
+        "old": "תמיד ניתן להיכנס שוב, אחרי חישוב חדש.",
+        "new": "תמיד ניתן להיכנס שוב, אחרי חישוב חדש, אבל לדבריו כניסה חוזרת נוטה להיכשל."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": null, "quote": "לכן שנת הפרסום, ההוצאה וה-ISBN לא אומתו מתוכו." },
+      "problem": "פרק המקורות, לא הטקסט המוקרא. המשפט נכון, אבל שנת 2001 שב-front matter ניתנת לאימות בדף ההוצאה, וכדאי לציין זאת. בדף מופיעה זכות יוצרים 2001 ותאריך פרסום 13 בדצמבר 2000, ולכן אין צורך לשנות את year.",
+      "evidence": { "url": "https://www.mheducation.com/highered/mhp/product/master-swing-trader-tools-techniques-profit-outstanding-short-term-trading-opportunities.html", "excerpt": "© 2001 ... Published December 13, 2000 ... 1st Edition" },
+      "proposal": {
+        "old": "לכן שנת הפרסום, ההוצאה וה-ISBN לא אומתו מתוכו.",
+        "new": "לכן שנת הפרסום וההוצאה אומתו בדף של McGraw Hill, שמציין זכויות יוצרים משנת 2001 ותאריך פרסום 13 בדצמבר 2000."
+      },
+      "confidence": 0.95
+    }
+  ]
+}

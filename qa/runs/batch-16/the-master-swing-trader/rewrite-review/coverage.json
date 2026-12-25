@@ -1,0 +1,106 @@
+{
+  "book": "the-master-swing-trader",
+  "reviewer": "coverage",
+  "scores": { "coverage": 4, "structure": 4 },
+  "summary": "מבנה הספר נלקח מתוכן העניינים בעותק (שורות 16-367): מבוא, 15 פרקים בשלושה חלקים ושלושים כללים. הרעיונות המרכזיים: מחזורי התבניות מתוך חמדנות ופחד (פסקאות 3, 6), ציר המגמה והטווח והאזור הריק (7-8), סווינג מול מומנטום (4, 9), יחסיות המגמה וקריאה בשלושה טווחי זמן (10-11), תמיכה, התנגדות ואימות צולב (14-16), סיכוי מול סיכון וניהול הפסדים (12, 30-31), מסחר מול הקהל (5, 27), שבע התבניות (41-48), ביצוע (49-50), משמעת ונפש הסוחר (33, 53). כולם מכוסים ובפרופורציה טובה. הפערים קטנים: קריאת המדדים והשוק הרחב, אופן הצבת פקודות העצירה, ופריצת התעלה. הרצף הולך לפי סדר הספר, בלי חזרות של ממש. מספר המילים: ספירה מכנית לא נמסרה בהנחיה ו-lint.json ריק. האומדן של הכותב ב-rewrite-map הוא כ-6,100 מילים, בטווח. יש לאמת מול post.py.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "הפרק השני מתחיל בצלצול הסגירה" },
+      "problem": "הניתוח הבין-שוקי והשוק הרחב חסרים לגמרי: קריאת המדדים המרכזיים והחוזים העתידיים לפני כניסה, והתאמת העסקה למצב השוק. לזה מוקדשים סעיפים בפרקים 1 ו-2 (Cross-Market Analysis, The Big Picture, Dow Theory Y2K) ואחד משלושים הכללים (מסחר עם מדד הטיק). ההשמטה גם אינה מצוינת בפרק המקורות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 1366: \"Consider the influence of the credit and futures markets before entering an equity position.\" (גם 2554-2663)" },
+      "proposal": "פסקה קצרה אחת אחרי פסקה 13 או 26: לפי פארלי, לפני כניסה למניה בודקים את המדדים המרכזיים, את החוזים העתידיים על האס אנד פי ואת שוק האג\"ח. הוא מעדיף עסקאות שהולכות עם המגמה של השוק הרחב באותו טווח זמן, ובאירוע מאקרו שאין לו תוכנית ברורה הוא שוקל לקחת יום חופש (שורות 1386-1390, 2510-2535).",
+      "confidence": 0.8
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "גם הזמן משמש עצירה." },
+      "problem": "הסיכום מסביר מתי יוצאים, אבל לא את גישת הספר להצבת פקודות העצירה (סעיף Stop Losses בפרק 4). פארלי מעדיף לא להניח פקודה בשוק כשאפשר לעקוב בזמן אמת, בגלל ציד פקודות עצירה, וממליץ על פקודה כזאת למי שסוחר במשרה חלקית.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 5327: \"Avoid physical stops as long as positions can be managed in real-time.\" (גם 5380-5386)" },
+      "proposal": "שניים או שלושה משפטים בפסקה 30 או 50: לפי פארלי, מי שעוקב אחרי המסך מעדיף לשמור את מחיר היציאה בראש, כדי שאחרים לא יכוונו אל הפקודה. מי שאינו יכול לעקוב מזין פקודת עצירה מיד אחרי הכניסה, מעבר לתמיכה או להתנגדות, ובודק אותה כל ערב.",
+      "confidence": 0.8
+    },
+    {
+      "id": "coverage-03",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "בשנייה המחיר פורץ מתוך תעלה." },
+      "problem": "אחת משתי התבניות הקלאסיות של פרק 7 מוזכרת במשפט של שש מילים, שאינו אומר למאזין דבר. לעומת זאת, לטו בי יש שלושה משפטים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 8423-8424: \"These parallel price channel breakouts tend to be highly dependable and free from whipsaws.\" (גם 8431-8437)" },
+      "proposal": { "old": "בשנייה המחיר פורץ מתוך תעלה.", "new": "בשנייה המחיר פורץ מתוך תעלה. לדבריו זאת פריצה אמינה למדי, שבה העמודות אמורות להתרחב בחדות, והמחיר צפוי לחזור ולבדוק את הקו שנשבר לפני שהוא ממשיך." },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "את ההקדמה כתב הסוחר טוני עוז ביוני אלפיים" },
+      "problem": "הפתיחה אינה אומרת מתי יצא הספר. המאזין שומע רק את תאריך ההקדמה. לפי דף ההוצאה הספר ראה אור ב-13 בדצמבר 2000, ושנת זכויות היוצרים היא 2001 (כך גם ב-front matter).",
+      "evidence": { "url": "https://www.mheducation.com/highered/mhp/product/master-swing-trader-tools-techniques-profit-outstanding-short-term-trading-opportunities.html", "excerpt": "publication date December 13, 2000; copyright 2001; 1st Edition" },
+      "proposal": { "old": "את ההקדמה כתב הסוחר טוני עוז ביוני אלפיים", "new": "הספר ראה אור בדצמבר אלפיים, ושנת זכויות היוצרים שלו היא אלפיים ואחת. את ההקדמה כתב הסוחר טוני עוז ביוני אלפיים" },
+      "note": "אם מוחל: להוסיף את דף ההוצאה לפרק המקורות ולעדכן את המשפטים שאומרים ששנת הפרסום לא אומתה ושלא נעשה בטקסט המוקרא שימוש במקורות משניים.",
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "ספל עם ידית, אבל מרכך את תנאיה" },
+      "problem": "התבנית ספל עם ידית אינה מוסברת, וגם \"ידיות עמוקות ולא סדירות\" שבהמשך נשען עליה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 11036-11037: \"The classic pattern looks like a rounded cup and small handle. It represents a breakout through a triple top.\"" },
+      "proposal": { "old": "ספל עם ידית, אבל מרכך את תנאיה.", "new": "ספל עם ידית, אבל מרכך את תנאיה. בתבנית הזאת המחיר בונה בסיס עגול, הוא הספל, חוזר אל השיא הקודם, נסוג נסיגה קטנה יותר, היא הידית, ואז פורץ." },
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "מאיץ האיסוף וההפצה" },
+      "problem": "המונחים איסוף והפצה מופיעים רק בתוך שם המדד של המחבר ואינם מוסברים בשום מקום.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1717-1718: \"Crowd accumulation and distribution (acc-dis) define hidden volume boundaries. Buying or selling pressure often leads price development.\"" },
+      "proposal": { "old": "מאיץ האיסוף וההפצה. הוא נבנה", "new": "מאיץ האיסוף וההפצה. איסוף והפצה הם לחץ הקנייה והמכירה שמצטבר במניה, ולדבריו הוא מקדים לא פעם את המחיר. המדד נבנה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 35, "quote": "שתיארו אדוארדס ומגי" },
+      "problem": "אדוארדס ומגי מוזכרים פעמיים (פסקאות 35 ו-45) בלי לומר מי הם.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 851-852: \"their 1948 classic Technical Analysis of Stock Trends\"" },
+      "proposal": { "old": "שתיארו אדוארדס ומגי.", "new": "שתיארו אדוארדס ומגי, מחברי ספר יסוד בניתוח טכני משנת אלף תשע מאות ארבעים ושמונה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-05",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 20, "quote": "פריצה היא מעבר של המחיר דרך תקרה שעצרה אותו." },
+      "problem": "\"פריצה\" מוגדרת רק בפסקה 20, אחרי שכבר שימשה בפסקאות 6, 8 ו-10. בדומה, \"מדדים\" מופיעים בפסקאות 8 ו-16 ומוגדרים רק בפסקה 34.",
+      "proposal": "אפשר להעביר את ההגדרה הקצרה של פריצה לפסקה 6, ולהוסיף בפסקה 8 אחרי \"המדדים המתמטיים\": חישובים שנעשים מתוך המחיר.",
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-06",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הספר הפעם הוא אמן מסחר הסווינג" },
+      "problem": "הסיכום ארוך מ-4,000 מילים ואין בו חלוקה לפרקים.",
+      "proposal": { "chapters": [
+        { "title": "הצייד והקהל: מה הספר מציע", "paragraph": 1 },
+        { "title": "מחזורי התבניות, מגמה ודשדוש", "paragraph": 5 },
+        { "title": "הכנה ומפת הגרף", "paragraph": 13 },
+        { "title": "שלבי השוק: מתחתית עד ירידה", "paragraph": 19 },
+        { "title": "אסטרטגיה, סיכון ונפש הסוחר", "paragraph": 27 },
+        { "title": "ארגז הכלים והזמן", "paragraph": 34 },
+        { "title": "שבעת הפעמונים", "paragraph": 41 },
+        { "title": "ביצוע, כללים וסיכום", "paragraph": 49 }
+      ] },
+      "confidence": 0.8
+    }
+  ]
+}
