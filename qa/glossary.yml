@@ -8922,6 +8922,42 @@ people:
     seen: [0]
     status: draft
     why: "מפתח המדד שנקרא על שמו. (נוסף מ-batch-14, dave-landry-on-swing-trading)"
+  # --- batch-15 (25.12.2026) ---
+  - en: "Abe Cofnas"
+    he: "אייב קוֹפְנַס"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "as in author_he; partial pointing at first mention; pronunciation unverified, listen to a sample (נוסף מ-batch-15, trading-binary-options)"
+  - en: "Nadex (North American Derivatives Exchange)"
+    he: "נאדקס"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "exchange (נוסף מ-batch-15, trading-binary-options)"
+  - en: "Agora Financial"
+    he: "אגורה פיננשל"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "publisher of newsletters (נוסף מ-batch-15, trading-binary-options)"
+  - en: "Market Trader's Institute"
+    he: "מרקט טריידרס אינסטיטיוט"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "the author's workplace when the book was written (נוסף מ-batch-15, trading-binary-options)"
+  - en: "John Austin"
+    he: "ג'ון אוסטין"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "former binary options market maker (נוסף מ-batch-15, trading-binary-options)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -13817,3 +13853,74 @@ terms:
     seen: [0]
     status: draft
     why: "לא הדחיסה של התנודתיות. ב-trading-for-dummies: לחיצת שורט. (נוסף מ-batch-14, chart-your-way-to-profits)"
+  # --- batch-15 (25.12.2026) ---
+  - en: "binary option"
+    he: "אופציה בינארית"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "as in title_he (נוסף מ-batch-15, trading-binary-options)"
+  - en: "strike ladder (binary options)"
+    he: "סולם"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "the set of strike prices (נוסף מ-batch-15, trading-binary-options)"
+  - en: "in-the-money"
+    he: "בתוך הכסף"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "as in investment-banking (נוסף מ-batch-15, trading-binary-options)"
+  - en: "out-of-the-money"
+    he: "מחוץ לכסף"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "standard term (נוסף מ-batch-15, trading-binary-options)"
+  - en: "at-the-money (Cofnas)"
+    he: "סביב הכסף"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "the usual written form is בכסף, which sounds too close to בתוך הכסף (נוסף מ-batch-15, trading-binary-options)"
+  - en: "range trade (binary options)"
+    he: "עסקת טווח"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "sell a high strike, buy a low strike (נוסף מ-batch-15, trading-binary-options)"
+  - en: "breakout trade (binary options)"
+    he: "עסקת פריצה"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "bet on settlement outside a range (נוסף מ-batch-15, trading-binary-options)"
+  - en: "text mining"
+    he: "כריית טקסט"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "sentiment analysis (נוסף מ-batch-15, trading-binary-options)"
+  - en: "word cloud"
+    he: "ענן מילים"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "word frequency picture (נוסף מ-batch-15, trading-binary-options)"
+  - en: "high-low (non-laddered) binary option"
+    he: "אופציית גבוה או נמוך"
+    variants: []
+    scope: ["trading-binary-options"]
+    seen: [0]
+    status: draft
+    why: "בגוף מתוארת כשאלה אם המחיר יהיה גבוה או נמוך מזה שהיה בעת העסקה. (נוסף מ-batch-15, trading-binary-options)"

@@ -1,0 +1,9 @@
+{
+  "book": "trading-binary-options",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 4, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "גוף הסיכום ופרק המקורות זהים ל-HEAD, ולכן לא נדרשה הכרעה חדשה. ה-blurb, ה-note וה-subtitle זהים מילה במילה לנוסחים ב-q1, q2 ו-q3, שסומנו ב-../decisions.json כמאושרים, ושאר ה-front matter לא השתנה. ה-blurb תואם לגוף, בלי ציווי ובלי ייעוץ, וה-lint נקי. הכיסוי נשאר 4 כי המבוא (עמודים 1 עד 6) חסר בעותק. 15 ערכים נוספו למילון כטיוטה, בלי כפילויות. הערה שאינה חוסמת: ג'ון אוסטין הוא אדם, אבל נרשם במילון תחת terms ולא תחת people. ההגייה של שם המחבר לא אומתה, וכדאי להאזין לדגימה לפני ההקלטה."
+}
