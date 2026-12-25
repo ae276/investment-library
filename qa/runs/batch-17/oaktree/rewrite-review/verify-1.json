@@ -1,0 +1,9 @@
+{
+  "book": "oaktree",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 4, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל 69 הכרעות accept/modify הוחלו, כל שינוי בקובץ תואם הכרעה, ה-front matter זהה ו-lint נקי (0 לפני, 0 אחרי). השינויים העובדתיים המהותיים נבדקו ב-WebFetch מול 15 מזכרים רשמיים, ותיקונים קטנים נבדקו מול ההערות או כשינויי לשון. שתי הפסקאות החדשות על חשיבה מדרגה שנייה ועל אלפא נתמכות ב-It's Not Easy וב-What's It All About, Alpha?, כולל הדרישה לדעה שונה וגם קרובה יותר לאמת. אומתו גם facts-06 (Something of Value: a couple of times this past year), facts-07 (Ruminating on Asset Allocation, 22 באוקטובר 2024, עם הפניה למזכר מ-2006) ו-fidelity-08 (Dare to Be Great II). הציונים: fidelity 4 בגלל שאלות q1 ו-q5 הפתוחות אצל אסף; coverage 4 ו-structure 4 בגלל ממצאי minor שנדחו (coverage-04, structure-03). מגבלה: WebFetch מחזיר תשובת מודל על המסמך ולא את הטקסט המלא."
+}
