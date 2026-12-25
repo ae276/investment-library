@@ -1,0 +1,81 @@
+{
+  "book": "technical-analysis-for-dummies",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-90 טענות מול הערות האימות והסקירה, ומתוכן כ-60 גם בפתיחה מחדש של המקורות הגלויים. 3 טענות אינן תואמות את המקור במדויק (כולן minor), ו-3 אינן נתמכות במקור שמובא (אחת major ושתיים minor שעניינן מקור חסר ברשימה). כל השאר אומתו, או שהן רעיון מן הסקירה שמותר לפי expand.md. חמשת הציטוטים (פרקים 3, 5, 16, 17, 19) נמצאו מילה במילה בדפי המהדורה השנייה, והתרגום נאמן. ההפרדה בין המהדורות תקינה, פרט למקום אחד בפרק השלישי (facts-01). לא נפתח עותק של הספר, לפי ההנחיה.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 17, "quote": "במהדורות המאוחרות נוסף דיון באירועים שמפתיעים את הקהל" },
+      "problem": "המילה \"נוסף\" קובעת שהדיון לא היה במהדורה השנייה. אין לכך מקור: בתוכן העניינים הגלוי של המהדורה השנייה לא מוצגות כותרות המשנה של פרק 3, ולכן אי אפשר להסיק שהן חסרות בה. הסקירה, שעוסקת במהדורה השנייה, דווקא מייחסת לה את הדיון (עמ' 5: \"רוקפלר דנה גם בהפתעת הקהל\"). מה שאומת הוא רק שהכותרות מופיעות במהדורה השלישית.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/technical-analysis-for/9781118829110/xhtml/26_9781118779613-pp06.xhtml", "excerpt": "Blindsiding the Crowd; Considering historic key reversals; Enduring spikes; Remembering the last price" },
+      "proposal": {
+        "old": "במהדורות המאוחרות נוסף דיון באירועים שמפתיעים את הקהל, ובמשקל המופרז שאנשים נותנים למחיר האחרון שראו.",
+        "new": "רוקפלר דנה גם באירועים שמפתיעים את הקהל, ובמשקל המופרז שאנשים נותנים למחיר האחרון שראו. שני הנושאים מופיעים גם בכותרות של המהדורה השלישית."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "ועד אז איבד המחיר כשמונה וחצי אחוזים" },
+      "problem": "במאמר כתוב 8.6 אחוזים, מ-82.49 ל-75.38 דולר ביום העשירי. העיגול לשמונה וחצי מיותר ולא מדויק.",
+      "evidence": { "url": "https://www.dummies.com/article/business-careers-money/personal-finance/investing/investment-vehicles/stocks/how-to-identify-the-end-of-a-trading-chart-trend-263912/", "excerpt": "it's Day 10 and the price has fallen from $82.49 to $75.38, or by 8.6 percent" },
+      "proposal": { "old": "ועד אז איבד המחיר כשמונה וחצי אחוזים", "new": "ועד אז איבד המחיר יותר משמונה וחצי אחוזים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "במאמר משנת אלפיים עשרים ואחת רוקפלר מתארת" },
+      "problem": "2021 היא שנת העדכון שמוצגת בדף, ולא תאריך פרסום. הדף אינו מציין מתי המאמר פורסם לראשונה.",
+      "evidence": { "url": "https://www.dummies.com/article/business-careers-money/personal-finance/investing/investment-vehicles/stocks/how-to-identify-the-end-of-a-trading-chart-trend-263912/", "excerpt": "Updated 2021-10-28 18:09:14" },
+      "proposal": { "old": "במאמר משנת אלפיים עשרים ואחת רוקפלר מתארת", "new": "במאמר שעודכן בשנת אלפיים עשרים ואחת רוקפלר מתארת" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 78, "quote": "עשוי להיות חשוב יותר מבחירת האינדיקטור" },
+      "problem": "המאמר נחרץ, והסיכום מרכך אותו ל\"עשוי\". רוקפלר כותבת שסוד ההצלחה הוא בניהול העסקה ולא באינדיקטורים. (מספר הפסקה: שורות 167-168 אינן מופרדות בשורה ריקה, ולכן שתי הפסקאות נספרות כאחת. ב-rewrite-map זו פסקה 79.)",
+      "evidence": { "url": "https://www.dummies.com/article/business-careers-money/personal-finance/investing/investment-vehicles/stocks/10-rules-for-working-with-market-indicators-266122/", "excerpt": "The secret of trading success lies not in indicators, but rather in managing the trade." },
+      "proposal": {
+        "old": "ניהול העסקה, לפי אותו מאמר, עשוי להיות חשוב יותר מבחירת האינדיקטור.",
+        "new": "ההצלחה במסחר, לפי אותו מאמר, תלויה בניהול העסקה ולא באינדיקטורים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 81, "quote": "והחמישית, משנת אלפיים עשרים ושש" },
+      "problem": "השנה נכונה, אבל אף מקור ברשימה אינו מראה אותה: קובץ תוכן העניינים של Wiley למהדורה החמישית אינו נושא תאריך. להוסיף לרשימת המקורות דף חנות עם תאריך הפרסום. אין צורך לשנות את הטקסט המוקרא.",
+      "evidence": { "url": "https://www.foyles.co.uk/book/technical-analysis-for-dummies/barbara-rockefeller/9781394376933", "excerpt": "02/06/2026" },
+      "proposal": {
+        "old": "- [Wiley, fifth edition: index](https://catalogimages.wiley.com/images/db/pdf/9781394376933.index.pdf)",
+        "new": "- [Wiley, fifth edition: index](https://catalogimages.wiley.com/images/db/pdf/9781394376933.index.pdf)\n- [Foyles, fifth edition: publication details, 2026](https://www.foyles.co.uk/book/technical-analysis-for-dummies/barbara-rockefeller/9781394376933)"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 79, "quote": "הפרק העשרים נוסף במהדורה השנייה, והוסר מן השלישית" },
+      "problem": "הטענה נכונה, אבל המקור לחלקה הראשון חסר ברשימה. תוכן העניינים של המהדורה הראשונה מסתיים בפרק 19. להוסיף את דף המהדורה הראשונה. אין צורך לשנות את הטקסט המוקרא.",
+      "evidence": { "url": "https://www.schweitzer-online.de/en/buch/Rockefeller/Technical-Analysis-For-Dummies/9780764540448/A3392796/", "excerpt": "Ten Rules for Working with Indicators" },
+      "proposal": {
+        "old": "- [O'Reilly, second edition: full table of contents](https://www.oreilly.com/library/view/technical-analysis-for/9781118011010/toc.xhtml)",
+        "new": "- [Schweitzer, first edition: contents, 19 chapters](https://www.schweitzer-online.de/en/buch/Rockefeller/Technical-Analysis-For-Dummies/9780764540448/A3392796/)\n- [O'Reilly, second edition: full table of contents](https://www.oreilly.com/library/view/technical-analysis-for/9781118011010/toc.xhtml)"
+      },
+      "confidence": 0.8
+    }
+  ]
+}

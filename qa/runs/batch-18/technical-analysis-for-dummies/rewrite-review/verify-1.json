@@ -1,0 +1,23 @@
+{
+  "book": "technical-analysis-for-dummies",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "targeted_checks": [
+    { "item": "הפטיש והמסמרים", "status": "אומת", "url": "https://www.oreilly.com/library/view/technical-analysis-for/9781118011010/05_9780470888001-ch01.xhtml", "excerpt": "building a house isn't chiefly about hammers and nails, although you need them" },
+    { "item": "הסכין הנופלת", "status": "אומת בכותרת של המהדורה השלישית, פרק 2", "url": "https://www.oreilly.com/library/view/technical-analysis-for/9781118829110/xhtml/26_9781118779613-pp06.xhtml", "excerpt": "Catch a falling knife: Estimating where and when a retracement will stop" },
+    { "item": "קרב הכריות", "status": "אומת", "url": "https://www.dummies.com/article/business-careers-money/personal-finance/investing/investment-vehicles/stocks/technical-analysis-how-to-read-a-basic-price-bar-157600/", "excerpt": "If the bar is short, it was a pillow fight." },
+    { "item": "ידע מתמטי ומחשובי, פרק 17", "status": "אומת", "url": "https://www.oreilly.com/library/view/technical-analysis-for/9781118011010/25_9780470888001-ch17.xhtml", "excerpt": "you must have advanced mathematical and computational skills" },
+    { "item": "משווקים שהרקורד שלהם נשען על רווחים שטרם מומשו", "status": "אומת", "url": "https://www.dummies.com/article/business-careers-money/personal-finance/investing/investment-vehicles/stocks/how-to-identify-the-end-of-a-trading-chart-trend-263912/", "excerpt": "Be on the lookout for trading system vendor performance track records that rely on mark-to-market gains" }
+  ],
+  "remarks": [
+    { "severity": "minor", "location": "הפסקה על רצועות הטווח האמיתי הממוצע (פרק 14): \"ומשמשות בעיקר לקביעת עצירות\"", "note": "השימוש לעצירות מופיע בסקירה ובכותרת במהדורה השלישית; המילה \"בעיקר\" אינה במקור. היתה כבר לפני העריכה ואינה מכשילה. אפשר: \"ומשמשות לקביעת עצירות\"." }
+  ],
+  "not_checked": [
+    "המקורות הגלויים של המהדורה השנייה הם פתיחות פרקים בלבד. הסברים שנשענים על הסקירה נבדקו מולה.",
+    "לא נפתחו מחדש בסבב הזה: פתיחות פרקים 6 עד 9, תוכן העניינים של המהדורה השנייה, המהדורות הרביעית והחמישית, דפי Schweitzer ו-Foyles, ומאמר הנרות. בהם הסתמכתי על הערות האימות."
+  ],
+  "summary": "כל ההכרעות הוחלו ואין שינוי בלי הכרעה. כל הטקסט נקרא מול הסקירה והערות האימות, וחמשת הפרטים המבוקשים אומתו במקור גלוי. ה-front matter זהה ו-lint נקי. נשארה הערה קטנה אחת על המילה \"בעיקר\"."
+}
