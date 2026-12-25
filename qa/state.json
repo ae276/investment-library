@@ -2800,6 +2800,20 @@
       },
       "weighted": 5
     },
+    "trading-binary-options": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-25",
+      "run": "batch-15",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.8
+    },
     "option-volatility-and-pricing": {
       "state": "needs-decision",
       "date": "2026-12-25",

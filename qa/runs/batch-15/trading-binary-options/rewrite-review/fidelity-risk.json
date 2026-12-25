@@ -1,0 +1,191 @@
+{
+  "book": "trading-binary-options",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: מחיר של אופציה בינארית הוא מדד מקורב לדעת הקהל, וסוחר שמשלב סנטימנט, כלכלה וניתוח טכני, מנהל סיכון ומודד את עצמו יכול להשיג יתרון. הסיכום מציג אותה נכון, מייחס כמעט כל טענה ושומר על הכישלונות ועל הסייגים. שני חסרים מהותיים: לא נאמר שהספר עצמו כתוב כמדריך מעודד מסחר, ונשמטה אמירת המחבר שנאדקס וקבוצת האם שלה עומדות בצד הנגדי לסוחר. אין ממצאי סיכון: אין פנייה למאזין, אין הצעה בהווה, וכל חמשת הציטוטים קצרים. כל 49 הפסקאות נבדקו מול העותק. פסקה 6 (רקע מחוץ לספר) לא נבדקה כאן מול המקורות החיצוניים.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 2, "quote": "הוא גם ערך עלון שמתמחה בהתראות על אופציות בינאריות." },
+      "problem": "הספר הוא מדריך שמעודד מסחר: ההקדמה מדברת על תשואות גדולות במיוחד בפחות משבוע ופונה גם למתחילים, ופרק 2 מציג את הרווחיות כסיבה העיקרית לסחור. הסיכום אינו אומר זאת בשום מקום, והמאזין עלול לחשוב שזה ספר עיוני וזהיר. גילוי העמדה הזאת, בקול ובייחוס, גם מחזק את ההסתייגות.",
+      "evidence": { "url": "book-copy", "line": "140-141, 737-739, 179-182", "excerpt": "Binary option trading provides excitement and opportunity for achieving unusually large returns in less than a week!" },
+      "proposal": {
+        "old": "הוא גם ערך עלון שמתמחה בהתראות על אופציות בינאריות.",
+        "new": "הוא גם ערך עלון שמתמחה בהתראות על אופציות בינאריות. הספר כתוב כמדריך למי שרוצה להתחיל לסחור, ומציג את התחום כהזדמנות לרווחים גדולים. זו עמדתו של מי שפעל בתחום בעצמו, והסיכום אינו מאמץ אותה."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 9, "quote": "גורם שמציע כל הזמן מחיר לקנייה ומחיר למכירה, ומרוויח מההפרש ביניהם." },
+      "problem": "נשמט סייג מהותי. המחבר כותב במפורש שגוף מקבוצת IG מתמחר את כל השווקים בנאדקס, ושנאדקס ו-IG עומדות למעשה בצד הנגדי לסוחר, בניגוד לקנטור, NYSE ו-CBOE. הסיכום נשען בעיקר על נאדקס, מציג עושה שוק ניטרלי שמרוויח מההפרש, ואינו מגלה את ניגוד העניינים. מידע חדש לשאלה q2: זו סיבה נוספת להחליף את ה-note 'אופציות בינאריות בבורסה מפוקחת'.",
+      "evidence": { "url": "book-copy", "line": "550-557", "excerpt": "there should be no doubt that Nadex and IG are, in fact, taking the opposite position of the trader" },
+      "proposal": {
+        "old": "גורם שמציע כל הזמן מחיר לקנייה ומחיר למכירה, ומרוויח מההפרש ביניהם.",
+        "new": "גורם שמציע כל הזמן מחיר לקנייה ומחיר למכירה, ומרוויח מההפרש ביניהם. לפי הספר, בנאדקס קבע את המחירים גוף מאותה קבוצה, ולכן היא עמדה למעשה בצד הנגדי לסוחר. בבורסות אחרות שהוא מונה המצב היה שונה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "אי אפשר לטעות בשני הצדדים יחד, ולכן מחצית העסקה תמיד מצליחה." },
+      "problem": "טענה של המחבר בקול הסיכום, והיא נשמעת מרגיעה מדי: כאילו חצי מהכסף מוגן. לפי המחירים שבאיור 7.4 (מכירה ב-10 עד 15, קנייה ב-80 עד 90), צד אחד שנכשל מפסיד הרבה יותר ממה שהצד השני מרוויח.",
+      "evidence": { "url": "book-copy", "line": "5124-5146", "excerpt": "the trade is immediately half correct. In a range trade, one cannot be wrong on both strike prices." },
+      "proposal": {
+        "old": "אי אפשר לטעות בשני הצדדים יחד, ולכן מחצית העסקה תמיד מצליחה.",
+        "new": "לדברי קופנס אי אפשר לטעות בשני הצדדים יחד, ולכן אחד מהם תמיד מצליח. אבל זה אינו אומר שהעסקה כולה מרוויחה, כי ההפסד בצד שנכשל יכול להיות גדול בהרבה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "לא תמיד הן מצליחות, אבל כשהשוק משתולל הן מחזירות פי כמה." },
+      "problem": "אמירה כללית על תשואה בקול הסיכום. בספר זו טענה של המחבר, ובלי ייחוס היא נשמעת כעובדה.",
+      "evidence": { "url": "book-copy", "line": "5887-5943", "excerpt": "when markets experience selloffs, those putting on binary option deep-out-of-the-money trades get the huge returns" },
+      "proposal": {
+        "old": "לא תמיד הן מצליחות, אבל כשהשוק משתולל הן מחזירות פי כמה.",
+        "new": "הוא מודה שלא תמיד הן מצליחות, אבל טוען שכשהשוק משתולל הן יכולות להחזיר פי כמה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "בקיץ אלפיים ואחת עשרה, לקראת הצבעה בפרלמנט היווני על תוכנית צנע, הוא הציע אופציה על מדד אס אנד פי חמש מאות" },
+      "problem": "הנימוק של ההצעה שונה. בהתראה עצמה הסיבה היא המשא ומתן על תקרת החוב בארצות הברית. ההצבעה ביוון מוזכרת בהסבר לתוצאה. כפי שזה כתוב, נשמע שהמחבר חזה את השפעת ההצבעה על המדד.",
+      "evidence": { "url": "book-copy", "line": "5945-5966", "excerpt": "Finally, the federal debt ceiling negotiations set up the DOOM play of the week." },
+      "proposal": {
+        "old": "בקיץ אלפיים ואחת עשרה, לקראת הצבעה בפרלמנט היווני על תוכנית צנע, הוא הציע אופציה על מדד אס אנד פי חמש מאות בחמישה עשר וחצי דולרים. ההצבעה עברה, המדד זינק, והאופציה שילמה.",
+        "new": "בקיץ אלפיים ואחת עשרה, על רקע הוויכוח על תקרת החוב בארצות הברית, הוא הציע אופציה על מדד אס אנד פי חמש מאות בחמישה עשר וחצי דולרים. באותו שבוע אישר הפרלמנט היווני תוכנית צנע, המדד זינק, ולדבריו האופציה שילמה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "ונדרשות ארבע הצלחות כדי למחוק הפסד יחיד." },
+      "problem": "חשבון נקודת האיזון מוצג בלי הסייג שהוא אינו כולל עמלות. המחבר מציין זאת, ומזכיר עמלה של דולר לעסקה בנאדקס. באופציה של 90 או 95 דולר זה שינוי ניכר בחשבון.",
+      "evidence": { "url": "book-copy", "line": "302-304, 808-809", "excerpt": "results in a 5:1 return (excluding fees)" },
+      "proposal": {
+        "old": "ונדרשות ארבע הצלחות כדי למחוק הפסד יחיד.",
+        "new": "ונדרשות ארבע הצלחות כדי למחוק הפסד יחיד. החשבון הזה אינו כולל עמלות, והן מעלות את הרף עוד."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "לרוב הוא הבטיח רווח של כשמונים אחוז, מול הפסד של כל הסכום." },
+      "problem": "המילה 'הבטיח' יכולה להישמע כהבטחת רווח. בספר מדובר בתשלום למי שצדק בלבד.",
+      "evidence": { "url": "book-copy", "line": "699-701", "excerpt": "The payoff is usually around 80 percent profit. The risk is the amount put on the trade." },
+      "proposal": {
+        "old": "לרוב הוא הבטיח רווח של כשמונים אחוז, מול הפסד של כל הסכום.",
+        "new": "מי שצדק קיבל לרוב רווח של כשמונים אחוז, ומי שטעה הפסיד את כל הסכום."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "ונדרש מהלך גדול כדי להפסיד." },
+      "problem": "הערכה מרגיעה של המחבר מופיעה בקול הסיכום, בלי ייחוס.",
+      "evidence": { "url": "book-copy", "line": "5038-5040", "excerpt": "That means it takes a big market move to lose those positions." },
+      "proposal": {
+        "old": "ונדרש מהלך גדול כדי להפסיד.",
+        "new": "ולכן, לדבריו, נדרש מהלך גדול כדי להפסיד."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "ושבתוך המון אנשים מאבדים משהו משיקול הדעת הפרטי שלהם." },
+      "problem": "הרעיון על אובדן שיקול הדעת בתוך המון אינו של קופנס. הוא מצטט אותו מספר של אדמצקי משנת 2005.",
+      "evidence": { "url": "book-copy", "line": "1021-1025", "excerpt": "Members of the crowd lose their individuality." },
+      "proposal": {
+        "old": "ושבתוך המון אנשים מאבדים משהו משיקול הדעת הפרטי שלהם.",
+        "new": "ומצטט חוקר שלפיו בתוך המון אנשים מאבדים משהו משיקול הדעת הפרטי שלהם."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "זה גרף יפני בלי זמן ובלי תנודות קטנות." },
+      "problem": "'בלי זמן' אינו בספר, והמחבר אף מדבר על גרף כזה של חמש דקות ועל הבדלים בין פרקי זמן. בספר נאמר רק שהוא נראה כמו נרות בלי הפתילים, ושקו נוסף רק בשיא או בשפל חדש.",
+      "evidence": { "url": "book-copy", "line": "3246-3254, 3309-3316", "excerpt": "a trader using a five-minute price break chart" },
+      "proposal": {
+        "old": "זה גרף יפני בלי זמן ובלי תנודות קטנות.",
+        "new": "זה גרף שמקורו ביפן, והוא מתעלם מתנודות קטנות."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "והחשוב שבהם הוא קרוב לשישים ושניים אחוז" },
+      "problem": "דירוג שאינו בספר. המחבר מונה שלושה יחסים כחשובים ביותר, בלי לדרג ביניהם.",
+      "evidence": { "url": "book-copy", "line": "3648-3649", "excerpt": "The most important Fibonacci ratios used in trading are 38.2 percent, 50 percent, and 61.8 percent." },
+      "proposal": {
+        "old": "והחשוב שבהם הוא קרוב לשישים ושניים אחוז",
+        "new": "ואחד החשובים שבהם קרוב לשישים ושניים אחוז"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "ועסקה גרועה אחת או שתיים יכולות למחוק את כל הרווח." },
+      "problem": "האזהרה על עסקה אחת או שתיים נאמרה על אתגר אחר, של אופציות בתוך הכסף. על עמוק בתוך הכסף המחבר כותב רק שמחיר הטעות גבוה.",
+      "evidence": { "url": "book-copy", "line": "7815-7818, 7827-7829", "excerpt": "Deep-in-the-money trades are high-probability wins, but there is a high cost to being wrong." },
+      "proposal": {
+        "old": "ועסקה גרועה אחת או שתיים יכולות למחוק את כל הרווח.",
+        "new": "ומחיר הטעות שם גבוה."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "ובשני כלי הדרכה." },
+      "problem": "הנספח השני מציג את ארגז הכלים, האימון האישי וההתראות של האתר של המחבר. בלי הגילוי הזה זה נשמע כחומר לימוד ניטרלי.",
+      "evidence": { "url": "book-copy", "line": "8773-8802", "excerpt": "Find out more about the binary option trading toolbox at" },
+      "proposal": {
+        "old": "ובשני כלי הדרכה.",
+        "new": "ובשני הוא מציג את כלי ההדרכה של האתר הזה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 12, "quote": "הוא מסייג מיד: שוק יכול להתהפך בפתאומיות" },
+      "problem": "בספר הסייג בא אחרי הבדיקה הראשונה ונוגע לה. כאן הוא בא אחרי השנייה, והמילה 'מיד' מצמידה אותו אליה.",
+      "evidence": { "url": "book-copy", "line": "848-854", "excerpt": "This doesn’t mean that this strategy will work all the time." },
+      "proposal": {
+        "old": "הוא מסייג מיד: שוק יכול להתהפך בפתאומיות",
+        "new": "על הבדיקה הראשונה הוא מסייג: שוק יכול להתהפך בפתאומיות"
+      },
+      "confidence": 0.7
+    }
+  ]
+}
