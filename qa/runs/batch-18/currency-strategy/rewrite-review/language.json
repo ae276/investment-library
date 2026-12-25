@@ -1,0 +1,124 @@
+{
+  "book": "currency-strategy",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "הנוסח המורחב נבדק כולו. העברית בהירה, במשלב אחיד ועם תעתיק עקבי, ולא נמצאו שגיאות התאמה או סמיכות שמשנות משמעות. נשארו כמה ניסוחים שעלולים להטעות או להקשות בשמיעה ראשונה, וכולם ניתנים לתיקון נקודתי.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "ובלשון הכותרת של הספר זהו" },
+      "problem": "\"הכותרת של הספר\" נשמעת כשם הספר. הכוונה לכותרת סעיף בתוך הספר.",
+      "proposal": { "old": "ובלשון הכותרת של הספר זהו", "new": "ובלשון כותרת הסעיף זהו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "בתקופה האחרונה נכנס הון רב" },
+      "problem": "\"בתקופה האחרונה\" נשמע כתקופה של ימינו, אף שמדובר בתקופה הרביעית בסקירה ההיסטורית של ספר משנת אלפיים ושתיים.",
+      "proposal": { "old": "בתקופה האחרונה נכנס הון רב", "new": "בתקופה הרביעית נכנס הון רב" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 74, "quote": "לפי ההוצאה, היא גם מתייחסת להתפתחויות בסין ובהודו" },
+      "problem": "\"היא\" נשמע כמוסב על ההוצאה שנזכרה מיד לפניו, אף שהכוונה למהדורה השנייה.",
+      "proposal": { "old": "לפי ההוצאה, היא גם מתייחסת", "new": "לפי ההוצאה, המהדורה גם מתייחסת" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 60, "quote": "האחרת היא ניסיון להוסיף תשואה מעל מדד השוואה" },
+      "problem": "\"האחרת\" בא כמה משפטים אחרי \"האחת\", ובהקראה קשה להבין שהכוונה למטרה השנייה.",
+      "proposal": { "old": "האחרת היא ניסיון להוסיף תשואה", "new": "המטרה האחרת היא ניסיון להוסיף תשואה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "ובה ערך בסיכון, אומדן סטטיסטי של הפסד אפשרי" },
+      "problem": "ההסבר בא אחרי פסיק בלבד, ובשמיעה הוא נשמע כפריט נוסף ברשימה.",
+      "proposal": { "old": "ובה ערך בסיכון, אומדן סטטיסטי", "new": "ובה ערך בסיכון, כלומר אומדן סטטיסטי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 69, "quote": "ובעיקר על הגבלת ההפסדים ועל מספר העסקאות שהסוחר מסוגל לעקוב אחריהן" },
+      "problem": "\"דגש על מספר העסקאות\" אינו אומר שהכוונה להגביל אותן, והמשפט מובן רק בניחוש.",
+      "proposal": { "old": "ועל מספר העסקאות שהסוחר מסוגל לעקוב אחריהן", "new": "ועל כך שלא יהיו יותר עסקאות ממה שהסוחר מסוגל לעקוב אחריו" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "לדבריה, הוא מתאים לשוק המטבעות" },
+      "problem": "\"הוא\" יכול להישמע כמוסב על קיינס ולא על הביטוי.",
+      "proposal": { "old": "לדבריה, הוא מתאים לשוק המטבעות", "new": "לדבריה, הביטוי מתאים לשוק המטבעות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "איזה שער ייראה מוצדק כשיגיע" },
+      "problem": "לא ברור מה \"יגיע\": השער או השינוי.",
+      "proposal": { "old": "איזה שער ייראה מוצדק כשיגיע", "new": "איזה שער ייראה מוצדק כשהשינוי יגיע" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "ולצידו באו יציאות חדות מהצמדות" },
+      "problem": "\"יציאות\" אחרי \"נכנס הון\" נשמעות כיציאות הון, והצירוף \"מהצמדות\" קשה להבנה בשמיעה.",
+      "proposal": { "old": "ולצידו באו יציאות חדות מהצמדות", "new": "ולצידו היו מדינות שנטשו בחדות את ההצמדה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 44, "quote": "גם כשהן מצהירות על כך" },
+      "problem": "\"על כך\" יכול להיות מוסב על הרתיעה ולא על הציפה.",
+      "proposal": { "old": "גם כשהן מצהירות על כך", "new": "גם כשהן מצהירות שהשער צף" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 26, "quote": "שגופים מקטינים הלוואות" },
+      "problem": "לא ברור אם הגופים מלווים פחות או לווים פחות.",
+      "proposal": { "old": "שגופים מקטינים הלוואות", "new": "שגופים מקטינים את המינוף" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 6, "quote": "ההפרדה בין שלושת סוגי המחליטים" },
+      "problem": "\"מחליטים\" כשם עצם אינו טבעי. מקובל \"מקבלי ההחלטות\". אותו דבר בפסקה 52.",
+      "proposal": { "old": "שלושת סוגי המחליטים", "new": "שלושת הסוגים של מקבלי ההחלטות" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Callum Henderson", "he": "קאלום הנדרסון", "variants": [] },
+    { "en": "currency board", "he": "לוח מטבע", "variants": [] },
+    { "en": "J-curve", "he": "עקומת ג'יי", "variants": [] },
+    { "en": "tracking error", "he": "סטיית עקיבה", "variants": [] },
+    { "en": "signal grid (Henderson)", "he": "רשת איתותים", "variants": [] },
+    { "en": "budget rate", "he": "שער התקציב", "variants": [] }
+  ]
+}
