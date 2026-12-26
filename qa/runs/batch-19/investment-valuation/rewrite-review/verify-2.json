@@ -1,0 +1,21 @@
+{
+  "book": "investment-valuation",
+  "round": 2,
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 4,
+    "coverage": 5,
+    "structure": 5,
+    "language": 4,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "verify-01 הוחל בדיוק כפי שהוצע, וזה השינוי היחיד בקובץ מאז סבב 1. ה-front matter זהה ו-lint נקי. accuracy, fidelity ו-language נשארים 4 רק בגלל blurb, year ו-provenance שממתינים לאסף ב-q1 עד q3."
+}
