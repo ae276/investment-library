@@ -4,12 +4,12 @@ title: "Investment Valuation: Tools and Techniques for Determining the Value of 
 title_he: הערכת שווי השקעות
 author: Aswath Damodaran
 author_he: אסוואת' דמודרן
-year: 2025
+subtitle: "המהדורה השלישית, 2012"
+year: 2012
 category: valuation-accounting
 status: recorded
-blurb: "מהדורה 4 (2025) של ספר הלימוד של אסוות דמודרן: בחירת מודל שמתאים לנכס, הבחנה בין שווי פנימי לתמחור יחסי, והערכת חברות פרטיות, בנקים, חברות צעירות ואופציות אמיתיות. סקירה ביקורתית על סיפור ומספרים, הטיה, אי ודאות והגבולות של מודל מפורט."
+blurb: "ספר הלימוד המקיף של אסוואת' דמודרן על הערכת שווי של כמעט כל נכס: מניות, בנקים, חברות צעירות ופרטיות, נדל\"ן ופטנטים. הוא מסביר מתי צמיחה באמת יוצרת שווי, איך מכפילים מסתירים הנחות, ואיך מתאימים את המודל לנכס ולא להפך."
 note: כל סוגי הנכסים, מקיף
-provenance: unverified
 audio:
   file: investment-valuation.mp3
 cover: investment-valuation.jpg
