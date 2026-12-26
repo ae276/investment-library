@@ -1,0 +1,79 @@
+{
+  "book": "currency-trading-for-dummies",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כל 83 הפסקאות מול הסקירה והערות האימות, ו-47 כתובות גלויות נפתחו ב-WebFetch (שמחזיר תקציר וציטוטים קצרים, לא את הדף המלא). ב-77 פסקאות אין ממצא; חלקן נשענות על הסקירה בלבד, כפי שמוצהר בפסקה 2 ובפרק המקורות. 7 ממצאים: סותרת מקור אחת (facts-02), לא מבוססות או לא מאומתות שלוש (facts-01, facts-03, facts-04), ואי-דיוקים קלים שלושה (facts-05 עד facts-07). אין critical. אומתו: פרטי המהדורות, תפקיד המחבר ב-2011, דוגמת המינוף, 30 עד 50 צמדים, מעט יותר ממחצית המסחר, ההפניה לבאומול וששת הציטוטים המסומנים ב'בלשונו'. נשארו לא בדוקות במקור שתיים: 'או רק הפסדים' בפסקה 73, והמשפט האחרון בפסקה 68 מול הדף 145154, כי מכסת הפניות נגמרה. מספר הפניות (56) עבר את התקרה של 40. אין later-editions.json בתיקייה.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "כל השלושה נזילים פחות מן הצמדים העיקריים, והפער בין מחיר הקנייה למחיר המכירה בהם רחב יותר." },
+      "problem": "הטענה שכל המטבעות הסקנדינביים נזילים פחות ושהמרווח בהם רחב יותר אינה מופיעה בסקירה ולא נמצאה במקור הגלוי. הסקירה (עמוד 15) אומרת רק שהנפח יכול להיות מרוכז בשעות אירופה ושיש הבדל במרווח בין צלבים. בפתיחת פרק 9 אין אזכור של נזילות או מרווח. הטענה סבירה, אבל לפי כללי הסבב הסבר בלי בסיס אינו נכנס כדברי הספר.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/currency-trading-for/9781118110881/14_9781118018514-ch09.xhtml", "excerpt": "Getting to know the minor dollar pairs and the Scandies" },
+      "proposal": { "old": "כל השלושה נזילים פחות מן הצמדים העיקריים, והפער בין מחיר הקנייה למחיר המכירה בהם רחב יותר.", "new": "המסחר בהם עשוי להתרכז בשעות הפעילות של אירופה, והפער בין מחיר הקנייה למחיר המכירה אינו אחיד." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 75, "quote": "ומממשים רווח בעצירות" },
+      "problem": "בקטע שפרסמה ההוצאה מימוש הרווח במגמה נעשה בנקודות טכניות מרכזיות, ולא בעצירות. בסיכום 'עצירה' היא פקודת עצירה, ולכן המשפט משנה את המשמעות.",
+      "evidence": { "url": "https://www.dummies.com/article/10-habits-of-successful-currency-traders-145165", "excerpt": "are also actively taking profit at key technical points as the larger trend unfolds" },
+      "proposal": { "old": "ומממשים רווח בעצירות", "new": "ומממשים חלק מן הרווח בנקודות טכניות חשובות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 68, "quote": "ופריצה מקבלת משמעות רק אחרי שהתקופה נסגרה מעבר לרמה" },
+      "problem": "לא נמצא בסיס למילה 'רק'. בדף על קווי מגמה (145156) אין אזכור של סגירת תקופה או של מסחר לפני פרסום, וגם הערות האימות אינן מביאות זאת. הסקירה (עמוד 18) מציגה סגירה מעבר לרמה כאישור שמסנן חלק מאיתותי השווא, וכך כתוב גם בפסקה 47. הדף 145154 לא נבדק שוב לגבי המשפט הזה, ולכן הממצא אינו major.",
+      "evidence": { "url": "https://www.dummies.com/article/trend-lines-move-over-time-145156", "excerpt": "לא נמצא בדף; הדף עוסק רק בשיפוע של קווי מגמה ובהתאמת פקודות אליהם" },
+      "proposal": { "old": "ופריצה מקבלת משמעות רק אחרי שהתקופה נסגרה מעבר לרמה", "new": "וסגירה של התקופה מעבר לרמה עשויה לשמש אישור לפריצה" },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "הדולר האוסטרלי והניו זילנדי קשורים ליצוא של חומרי גלם ולביקוש מאסיה. לעיתים קרובות הם נעים יחד" },
+      "problem": "הסקירה (עמוד 15) קושרת את הביקוש מאסיה לאוסטרליה. על ניו זילנד היא אומרת שהיא חשופה למוצרי יצוא אחרים ולמחזור של אוסטרליה. היא גם אומרת שהמטבעות יכולים לנוע יחד, ולא שהם עושים זאת לעיתים קרובות. במקור הגלוי אומת רק ששניהם מכונים מטבעות סחורות.",
+      "evidence": { "url": "https://catalogimages.wiley.com/images/db/pdf/9781118018514.excerpt.pdf", "excerpt": "frequently called the commodity currencies" },
+      "proposal": { "old": "הדולר האוסטרלי והניו זילנדי קשורים ליצוא של חומרי גלם ולביקוש מאסיה. לעיתים קרובות הם נעים יחד", "new": "הדולר האוסטרלי קשור ליצוא של חומרי גלם ולביקוש מאסיה, והניו זילנדי למוצרי יצוא אחרים וגם למצב הכלכלה באוסטרליה. הם יכולים לנוע יחד" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 74, "quote": "מזל קצר מוחלף בסופו של דבר בהפסדים" },
+      "problem": "הקטע אינו מדבר על מזל אלא על הצלחה לטווח קצר בלי תוכנית, שאחריה יבוא יום הדין. הפסדים הם פרשנות סבירה, אבל 'מזל' אינו במקור.",
+      "evidence": { "url": "https://www.dummies.com/article/10-habits-of-successful-currency-traders-145165", "excerpt": "you may have some short-run success winging it, but the day of reckoning will surely come" },
+      "proposal": { "old": "מזל קצר מוחלף בסופו של דבר בהפסדים", "new": "הצלחה עשויה לבוא לזמן קצר, אבל בסופו של דבר משלמים על כך" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "ובה ארבעה מרכיבים" },
+      "problem": "ארבעת מרכיבי הסגנון אומתו בפרק הראשון, ולא בפרק העשירי. מן הפרק העשירי גלויים רק הפתיחה ונושאי הפרק, והם אינם מונים אותם.",
+      "evidence": { "url": "https://catalogimages.wiley.com/images/db/pdf/9781118018514.excerpt.pdf", "excerpt": "פרק 1 מונה: trade timeframe, currency pair selection, trade rationale, risk appetite" },
+      "proposal": { "old": "ובה ארבעה מרכיבים", "new": "ובה, לפי הפרק הראשון, ארבעה מרכיבים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 82, "quote": "עם המקורות נמנים גם ספר הנרות של סטיב ניסון, זיכרונותיו של ספקולנט מאת אדווין לפבר, ספר הראיונות של שוואגר וספר של אלכסנדר אֶלְדֶר על חדר המסחר שלו." },
+      "problem": "בפתיחת פרק 20 של המהדורה השנייה גלוי רק הספר של מרפי. ארבעת הספרים האחרים מופיעים בסקירה ואומתו רק בתוכן העניינים של המהדורה הראשונה. הגוף יכול להישאר, אבל פרק המקורות אינו אומר זאת. ההצעה היא לפרק המקורות, שאינו מוקרא.",
+      "evidence": { "url": "https://www.ecampus.com/currency-trading-dummiessup174sup-mark/bk/9780470127636&pos=1", "excerpt": "Japanese Candlestick Charting Techniques; Reminiscences of a Stock Operator; Market Wizards: Interviews with Top Traders; Come into My Trading Room" },
+      "proposal": { "old": "ולכן שייכים כנראה למהדורה השלישית, והנוסח במהדורה השנייה עשוי להיות שונה.", "new": "ולכן שייכים כנראה למהדורה השלישית, והנוסח במהדורה השנייה עשוי להיות שונה. מרשימת המקורות שבפרק 20 נמצא במהדורה השנייה עצמה רק הספר של מרפי; הספרים של ניסון, לפבר, שוואגר ואלדר נבדקו בתוכן העניינים של המהדורה הראשונה." },
+      "confidence": 0.8
+    }
+  ]
+}

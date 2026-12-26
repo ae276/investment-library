@@ -1,0 +1,219 @@
+{
+  "book": "currency-trading-for-dummies",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 2 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: הגישה לשוק המטבעות נפתחה לסוחר הפרטי, אבל מסחר בו דורש עבודה כמו בעסק, תוכנית שלמה ובקרת סיכון. הסיכום מציג אותה נכון, והפתיחה ופרק המקורות אומרים ביושר על מה הוא נשען. חמישה ממצאי major נקודתיים: ניתוח של כותב הסקירה שמוצג כדברי הספר (פסקאות 18 ו-29), משפטים בלי בסיס בסקירה או במקור (40 ו-48), ומילה שמשנה את משמעות המקור (75). אין ממצא קריטי, אין ייעוץ השקעות ואין טענה פוגענית על אדם חי. הציון 2 נובע ממספר ממצאי ה-major לפי המחוון; כולם נפתרים בתיקון נקודתי. לא נבדק מול הספר. הכלי מחזיר תקציר של כל דף ולא את לשונו המלאה.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 18, "quote": "פעולה גדולה בשוק אינה בהכרח הצבעה על מצב הכלכלה." },
+      "problem": "שני המשפטים האחרונים קובעים מהי החשיבות של הפרק לסוחר הפרטי. זה ניתוח של כותב הסקירה, כולל הדימוי של הצבעה, שמופיע אצלו דווקא בפרק השני. בהערות האימות אושרו רק נושאי הפרק השלישי.",
+      "evidence": { "url": "supplied-review, p. 5", "excerpt": "ואין לקרוא אותו כאילו כל עסקה היא הצבעה עצמאית עבור כלכלה אחת" },
+      "proposal": { "old": " החשיבות של הפרק לסוחר הפרטי היא בהבנה שמחיר זז מסיבות רבות. פעולה גדולה בשוק אינה בהכרח הצבעה על מצב הכלכלה.", "new": "" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 29, "quote": "הספר מכיר בכך שהן חלק מן הסביבה, אבל שמועה אינה עובדה." },
+      "problem": "הסקירה אומרת שדולן מזכיר שמועות והערכות לא רשמיות. האזהרה ששמועה אינה עובדה היא משפט נפרד של כותב הסקירה, וכאן היא מיוחסת לספר. לפי כללי הכתיבה, מה שלא ברור אם הוא של המחבר נשאר בחוץ.",
+      "evidence": { "url": "supplied-review, p. 11", "excerpt": "שמועה אינה עובדה חדשה ואינה אישור לפעולה" },
+      "proposal": { "old": "הספר מכיר בכך שהן חלק מן הסביבה, אבל שמועה אינה עובדה.", "new": "הספר מזכיר את שני הסוגים." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "כל השלושה נזילים פחות מן הצמדים העיקריים, והפער בין מחיר הקנייה למחיר המכירה בהם רחב יותר." },
+      "problem": "אין לקביעה הזאת בסיס. הסקירה מדברת על נפח שמתרכז בשעות אירופה ועל הבדל במרווח בין צלבים, ולא משווה את שלושת המטבעות לצמדים העיקריים. גם בפתיחה הגלויה של פרק 9 ובתוכן העניינים של המהדורה השלישית לא נמצאה השוואה כזו. סביר שזה ידע כללי.",
+      "evidence": { "url": "supplied-review, p. 15", "excerpt": "נפח מרוכז בשעות אירופה, הבדל במרווח בין צלבים ובהירות פחותה בכמה רמות טכניות" },
+      "proposal": { "old": "כל השלושה נזילים פחות מן הצמדים העיקריים, והפער בין מחיר הקנייה למחיר המכירה בהם רחב יותר.", "new": "המסחר בשלושתם עשוי להתרכז בשעות הפעילות של אירופה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 48, "quote": "תבניות בגרף מתארות מאבק בין קונים למוכרים." },
+      "problem": "משפט הסבר של הכותב. הסקירה מתארת כל תבנית בנפרד ולא מסבירה אותן כמאבק, וגם בהערות האימות אין הסבר כזה. זה ידע כללי שמוצג כהסבר של הפרק.",
+      "evidence": { "url": "supplied-review, p. 18", "excerpt": "ראש וכתפיים וגרסתו ההפוכה מציעים אפשרות של היפוך" },
+      "proposal": { "old": "תבניות בגרף מתארות מאבק בין קונים למוכרים.", "new": "הפרק עובר גם על תבניות בגרף." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 75, "quote": "במגמה הולכים עם הכיוון ומממשים רווח בעצירות." },
+      "problem": "במקור הסוחרים מממשים רווח בנקודות טכניות חשובות בזמן שהמגמה נמשכת. בסיכום המילה עצירה פירושה פקודה שמגבילה הפסד, וכך היא משמשת גם בסוף אותה פסקה. המאזין יבין שהרווח ממומש בפקודות עצירה, וזה אינו מה שנאמר.",
+      "evidence": { "url": "https://www.dummies.com/article/10-habits-of-successful-currency-traders-145165", "excerpt": "actively taking profit at key technical points as the larger trend unfolds" },
+      "proposal": { "old": "במגמה הולכים עם הכיוון ומממשים רווח בעצירות.", "new": "במגמה הולכים עם הכיוון, ומממשים רווח בנקודות טכניות חשובות שבדרך." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "הצד השני מוצג כמדע, כי הוא מבוסס על חישוב." },
+      "problem": "הסיכום משייך את פיבונאצ'י לצד המדעי, כמו הסקירה. בתוכן העניינים של המהדורה השלישית נסיגות פיבונאצ'י מופיעות תחת האמנות, ותחת המדע מופיעים המומנטום, מדדי המגמה ואיצ'ימוקו. החלוקה הפנימית במהדורה השנייה אינה גלויה, ולכן עדיף סדר שלא קובע שיוך שנסתר.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/currency-trading-for/9781118989807/xhtml/toc.xhtml", "excerpt": "The Art of Technical Analysis: Fibonacci retracements" },
+      "proposal": { "old": "הצד השני מוצג כמדע, כי הוא מבוסס על חישוב. נסיגות פיבונאצ'י מודדות איזה חלק מן המהלך הקודם המחיר החזיר.", "new": "נסיגות פיבונאצ'י מודדות איזה חלק מן המהלך הקודם המחיר החזיר. הצד השני של הניתוח הטכני מוצג כמדע, כי הוא מבוסס על חישוב." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "זו אזהרה שהכוח נחלש, ולא הבטחה להיפוך." },
+      "problem": "המשפט צמוד לניסוח של הסקירה, באותו מבנה ובאותן מילות מפתח, וכנראה גם משקף את ההסתייגות של כותב הסקירה.",
+      "evidence": { "url": "supplied-review, p. 19", "excerpt": "הוא אזהרה שהכוח היחסי השתנה, לא הבטחה שהעסקה הנגדית מיד תעבוד" },
+      "proposal": { "old": "זו אזהרה שהכוח נחלש, ולא הבטחה להיפוך.", "new": "ייתכן שהמהלך מאבד עוצמה." },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "המחיר של ההמתנה הוא ויתור על תחילת המהלך." },
+      "problem": "שני המשפטים האחרונים בפסקה עוקבים אחרי משפט אחד בסקירה, רעיון אחר רעיון.",
+      "evidence": { "url": "supplied-review, p. 18", "excerpt": "מפחיתה חלק מכניסות השווא במחיר ויתור על החלק הראשון של מהלך אמיתי" },
+      "proposal": { "old": "מי שממתין לאישור, למשל לסגירה מעבר לרמה, מסנן חלק מאיתותי השווא. המחיר של ההמתנה הוא ויתור על תחילת המהלך.", "new": "יש סוחרים שנכנסים רק אחרי אישור, למשל סגירה מעבר לרמה. כך הם נמנעים מחלק מן הפריצות הכוזבות, אבל מצטרפים מאוחר יותר." },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "אף אחד מהם אינו מנבא את הדוח הראשי במדויק." },
+      "problem": "המשפט צמוד לניסוח של הסקירה.",
+      "evidence": { "url": "supplied-review, p. 12", "excerpt": "אף סדרה אינה משחזרת באופן מושלם את הדוח הראשי" },
+      "proposal": { "old": "מוסיפים רמזים. אף אחד מהם אינו מנבא את הדוח הראשי במדויק.", "new": "מוסיפים רמזים, אבל אינם תחליף לדוח הראשי." },
+      "confidence": 0.55
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "ובין מי שדעתו מעניינת לבין מי שמוסמך להחליט" },
+      "problem": "ההבחנה צמודה לניסוח של הסקירה, ושם היא כתובה כדרישה של כותב הסקירה ולא כדברי דולן. מה שמיוחס לדולן שם הוא קריאת אותות של פקידים לצד המדיניות בפועל. גם המשפט על הודעות משותפות שנקראות במבט הזה נשען על אותה הבחנה.",
+      "evidence": { "url": "supplied-review, p. 10", "excerpt": "נדרשת הבחנה בין אדם שדעתו חשובה לבין מי שמוסמך לשנות תנאי עסקה" },
+      "proposal": { "old": "הפרק מלמד להבחין בין אמירה של פקיד לבין מדיניות, ובין מי שדעתו מעניינת לבין מי שמוסמך להחליט. גם הודעות משותפות של המדינות הגדולות נקראות במבט הזה.", "new": "דולן בוחן את האמירות של פקידים לצד המדיניות בפועל, וכך גם הודעות משותפות של המדינות הגדולות." },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "אותו נתון יכול אפוא להוביל לתגובות שונות בשתי מדינות." },
+      "problem": "מסקנה של הכותב. הסקירה אומרת שהמנדט ויכולת הפעולה שונים ממדינה למדינה, ולא מסיקה מכך דבר על תגובה לאותו נתון. ההיסק קרוב למקור, ולכן החומרה נמוכה.",
+      "evidence": { "url": "supplied-review, p. 10", "excerpt": "הטמעת אותו כלל ריבית בכל מדינה מחמיצה הבדלים במנדט וביכולת הפעולה" },
+      "proposal": { "old": " אותו נתון יכול אפוא להוביל לתגובות שונות בשתי מדינות.", "new": "" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "לעיתים קרובות הם נעים יחד, אך מדיניות מקומית יכולה להפריד ביניהם." },
+      "problem": "השכיחות נוספה. הסקירה אומרת רק ששני המטבעות יכולים לנוע יחד בתנאי שוק עולמיים.",
+      "evidence": { "url": "supplied-review, p. 15", "excerpt": "המטבעות יכולים לנוע יחד בתנאי שוק עולמיים" },
+      "proposal": { "old": "לעיתים קרובות הם נעים יחד, אך", "new": "הם יכולים לנוע יחד, אך" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "הספקולציה, לפי כותרת הפרק, היא שם המשחק." },
+      "problem": "כותרת הפרק היא שאלה: מהו שוק המטבעות. המשפט על הספקולציה הוא סעיף ברשימת הנושאים שבפתיחת הפרק.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/currency-trading-for/9781118110881/06_9781118018514-ch02.xhtml", "excerpt": "In This Chapter: Understanding that speculating is the name of the game" },
+      "proposal": { "old": "לפי כותרת הפרק", "new": "לפי רשימת הנושאים של הפרק" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "אז, אומרים הקטעים, צריך לשקול מימוש של חלק מן הרווח, ולא להמתין רק לנתון." },
+      "problem": "במקור זו אפשרות, וכאן היא הפכה לחובה. במקור גם מחזיקים בחלק שנשאר.",
+      "evidence": { "url": "https://www.dummies.com/article/impending-events-may-require-trade-plan-adjustments-145119", "excerpt": "may consider taking some profit off the table and holding on to the remaining partial position" },
+      "proposal": { "old": "אז, אומרים הקטעים, צריך לשקול מימוש של חלק מן הרווח, ולא להמתין רק לנתון.", "new": "אז, אומרים הקטעים, הסוחר יכול לשקול מימוש של חלק מן הרווח ולהחזיק ביתר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 63, "quote": "והיא יכולה לאכול חלק מן הרווח." },
+      "problem": "האזהרה הוחלשה. במקור ההחלקה עלולה לבטל חלק גדול מן הרווח של הפריצה.",
+      "evidence": { "url": "https://www.dummies.com/article/trading-breaks-with-stop-loss-entry-orders-145125", "excerpt": "subject to slippage, which may reduce much of the gains" },
+      "proposal": { "old": "והיא יכולה לאכול חלק מן הרווח.", "new": "והיא יכולה לאכול חלק גדול מן הרווח." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 70, "quote": "גם מי שיצא מוקדם מדי לא אמור לקפוץ בחזרה פנימה מתוך תסכול." },
+      "problem": "חסר הסייג של המקור: לפעמים כניסה חוזרת היא הצעד הנכון, אחרי בחינה אובייקטיבית של השוק.",
+      "evidence": { "url": "https://www.dummies.com/article/taking-profit-and-stopping-out-of-a-trade-145141", "excerpt": "In some cases, reentering the same position may be the right thing to do" },
+      "proposal": { "old": "גם מי שיצא מוקדם מדי לא אמור לקפוץ בחזרה פנימה מתוך תסכול.", "new": "גם מי שיצא מוקדם מדי לא אמור לקפוץ בחזרה פנימה מתוך תסכול. כניסה חוזרת עשויה להיות נכונה, אבל רק אחרי בחינה מחודשת של השוק." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 72, "quote": "לפני נתון, חג, סוף חודש או סוף שבוע, הסיכון משתנה גם כשהמחיר עומד במקום." },
+      "problem": "ההסבר שהסיכון משתנה גם כשהמחיר עומד במקום הוא של הכותב. המקור נותן סיבות אחרות: נזילות נמוכה ותנודות חדות בחגים ובסופי תקופה, ופער מחיר בסוף שבוע. הפסקה גם אינה מיוחסת לקטעים, אף שהיא נשענת עליהם. השדה excerpt הוא מתקציר הכלי ולא לשון הדף.",
+      "evidence": { "url": "https://www.dummies.com/article/exiting-a-trade-at-the-right-time-145159", "excerpt": "Holidays, month-ends, and quarter-ends often bring lower liquidity and a greater chance of sharp volatility" },
+      "proposal": { "old": "לפני נתון, חג, סוף חודש או סוף שבוע, הסיכון משתנה גם כשהמחיר עומד במקום.", "new": "לפי הקטעים, בחגים ובסופי חודש הנזילות יורדת לא פעם והתנודות עלולות להיות חדות, וסוף שבוע מוסיף סיכון של פער במחיר." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 74, "quote": "בלי תוכנית מזל קצר מוחלף בסופו של דבר בהפסדים" },
+      "problem": "המקור אינו מזכיר מזל. הוא מדבר על הצלחה קצרת טווח של מי שמאלתר, ועל כך שבסוף ישלמו עליה.",
+      "evidence": { "url": "https://www.dummies.com/article/10-habits-of-successful-currency-traders-145165", "excerpt": "some short-run success winging it" },
+      "proposal": { "old": "בלי תוכנית מזל קצר מוחלף בסופו של דבר בהפסדים", "new": "גם מי שמצליח לזמן קצר בלי תוכנית ישלם על כך בסופו של דבר" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 80, "quote": "השוק פתוח תמיד, אבל אין צורך להיות בו תמיד." },
+      "problem": "המשפט סותר את פסקאות 8 ו-15, שלפיהן המסחר נמשך מיום שני עד יום שישי ונסגר בסוף השבוע. הלשון המדויקת של הקטע לא נבדקה, כי מכסת הבקשות נגמרה. השדה excerpt הוא מהערות האימות, סעיף 3.",
+      "evidence": { "url": "https://catalogimages.wiley.com/images/db/pdf/9781118018514.excerpt.pdf", "excerpt": "trading round the clock from Monday in Asia-Pacific to Friday in North America" },
+      "proposal": { "old": "השוק פתוח תמיד, אבל אין צורך להיות בו תמיד.", "new": "השוק פועל מסביב לשעון בימי המסחר, אבל אין צורך להיות בו כל הזמן." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-20",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "על הצורך בתוכנית הוא אינו מתפשר." },
+      "problem": "הפסקה, כולל הציטוט, לקוחה מהפרק הראשון, אבל היא באה בתוך התיאור של הפרק העשירי ובלי לומר זאת. בפסקאות 46, 54 ו-65 הסיכום כן מציין שהדברים מהפרק הראשון.",
+      "evidence": { "url": "https://catalogimages.wiley.com/images/db/pdf/9781118018514.excerpt.pdf", "excerpt": "trading without a plan is a surefire recipe for disaster" },
+      "proposal": { "old": "על הצורך בתוכנית הוא אינו מתפשר.", "new": "על הצורך בתוכנית הוא עמד כבר בפרק הראשון." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-21",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "הכניסה בחלקים, הפריצות, ההתראות, מיקום העצירות" },
+      "problem": "המיקום הוא פרק המקורות. רשימת הנושאים שנשענים על קטעי ההוצאה חסרה: גם השגרה היומית, המעקב אחרי שווקים אחרים, תפקיד הזמן, הרחקת היעד והתמחור לפני פרסום נשענים בעיקר על הקטעים. בפסקה 68 הדבר לא נאמר גם בגוף.",
+      "evidence": { "url": "https://www.dummies.com/article/update-your-trade-plan-as-time-marches-on-145154", "excerpt": "tends to receive remarkably little attention from traders" },
+      "proposal": { "old": "הכניסה בחלקים, הפריצות, ההתראות, מיקום העצירות", "new": "התמחור לפני פרסום, השגרה היומית, הכניסה בחלקים, הפריצות, ההתראות, המעקב אחרי שווקים אחרים, תפקיד הזמן, הרחקת היעד, מיקום העצירות" },
+      "confidence": 0.8
+    }
+  ]
+}
