@@ -115,6 +115,8 @@ Asaf follows the state of every book in one Claude Sheet: **"ספריית ההש
 | A final recording was uploaded and `rerecorded` merged | F `הקלטה מחדש`, G `גרסה סופית`, K `באתר` | the upload date, `כן`, `גרסה סופית` |
 | A new book file was added, or `qa/priority.json` changed | a new row, or column A `דירוג` | all columns, as the rows above it |
 
+**Summaries written from Asaf's own reviews.** A book whose summary was written from a review that Asaf wrote and supplied counts as written from a source copy, in the Sheet too: D `יש`, E `כן, נכתב מחדש מעותק הספר`. Such a summary is not marked `provenance: unverified`. This does not cover summaries written from other people's reviews.
+
 Columns D, E, G and K are dropdowns: write one of their options. Rows whose G is `כן` turn green by themselves. Write the cells through the Claude Docs connector (its `guide` with `topic.sheets` first). If the connector is not available in the session, say so to Asaf in the report instead of skipping silently.
 
 ## Run locally
