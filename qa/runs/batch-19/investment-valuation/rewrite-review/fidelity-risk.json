@@ -1,0 +1,235 @@
+{
+  "book": "investment-valuation",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: לכל נכס יש שווי שניתן לאמוד לפי תזרים, צמיחה וסיכון, ובלבד שההנחות עקביות והמודל מתאים לנכס. הסיכום מציג אותה נכון, ולא נמצאו בו תוכן מומצא או עמדה הפוכה. ממצא major אחד: פסקת הסיום מנסחת כללים בקול הסיכום בלי לומר של מי הם, ואחד מהם מוחלט יותר מן הספר. היתר סייגים שנשמטו, משפטים צמודים לספר בלי ייחוס ודירוגים של הכותב. ההפרדה בין העותק למהדורה הרביעית ברורה בגוף (פסקאות 1, 60, 61) ובפרק המקורות, ותואמת להקדמה ולעמוד הליווי שנפתחו בבדיקה. סיכון: אין המלצה על נייר ערך, אין טענה על אדם חי, ושמונת הציטוטים קצרים. ה-blurb, השנה ו-provenance עדיין אינם תואמים לגוף, וכבר הועברו לאסף ב-q1, q2 ו-q3.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 62, "quote": "מכפיל הוא תחזית שהוסתרה, ואופציה דורשת בלעדיות." },
+      "problem": "פסקת הסיום מציגה שלוש אמרות של כותב הסיכום כאילו הן מסקנות הספר, ואי אפשר לדעת מי אומר אותן. האחרונה גם מוחלטת מדי: הספר מסתפק ביתרון תחרותי ניכר, וכך כתוב גם בפסקה 50.",
+      "evidence": { "url": "book-copy", "line": "28439-28441", "excerpt": "some degree of exclusivity for the firm in question; this can come from legal restrictions on competition or a significant competitive edge" },
+      "proposal": {
+        "old": "שווי בא ממזומנים, מצמיחה שהרוויחה את מקומה ומסיכון שנספר פעם אחת בלבד. מכפיל הוא תחזית שהוסתרה, ואופציה דורשת בלעדיות.",
+        "new": "בניסוח של הסיכום, ולא של דמודרן: שווי נשען על מזומנים, על צמיחה שמרוויחה יותר ממחיר ההון, ועל סיכון שנספר פעם אחת בלבד. מאחורי כל מכפיל מסתתרות הנחות, ואופציה שווה משהו רק כשיש בלעדיות או יתרון ניכר."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "הקשר הזה הוא לב הספר." },
+      "problem": "דירוג של הכותב שמוצג כעובדה. הספר מדגיש את הקשר שוב ושוב, אבל אינו מכנה אותו לב הספר.",
+      "evidence": { "url": "book-copy", "line": "11478", "excerpt": "We have repeatedly emphasized the importance of linking growth assumptions to assumptions about reinvestment" },
+      "proposal": { "old": "הקשר הזה הוא לב הספר.", "new": "הקשר הזה חוזר לאורך הספר." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "מכאן באה אחת התובנות החשובות בספר." },
+      "problem": "גם זה דירוג של הכותב, בלי ייחוס. בספר זו טענה שחוזרת, בלי דירוג.",
+      "evidence": { "url": "book-copy", "line": "25875-25876", "excerpt": "growth creates value only if the return on capital earned on new investments exceeds the cost of capital" },
+      "proposal": { "old": "מכאן באה אחת התובנות החשובות בספר.", "new": "מכאן נובעת מסקנה שדמודרן חוזר אליה." },
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "השיגו תשואה נמוכה ממחיר ההון שלהן." },
+      "problem": "הושמט הסייג של המחבר: אצל חלק מהחברות הסיבה היא מאקרו-כלכלית או זמנית, ולא בהכרח צמיחה גרועה.",
+      "evidence": { "url": "book-copy", "line": "25877-25878", "excerpt": "this underperformance can be attributed to macroeconomic factors or temporary problems at some of these firms" },
+      "proposal": { "old": "השיגו תשואה נמוכה ממחיר ההון שלהן.", "new": "השיגו תשואה נמוכה ממחיר ההון שלהן. אצל חלקן, הוא מסייג, הסיבה הייתה זמנית או קשורה למצב הכלכלה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "צריך, לשיטתו, להשתמש בפרמיה הגלומה הנוכחית." },
+      "problem": "נשמע כאילו זו הבחירה הכללית של המחבר. בספר הבחירה תלויה בהשקפה על השוק, והוא עצמו משתמש ברוב ההערכות בממוצע רב שנתי של הפרמיה הגלומה.",
+      "evidence": { "url": "book-copy", "line": "5704-5705", "excerpt": "it sticks with the average implied premium in most of the valuations" },
+      "proposal": { "old": "צריך, לשיטתו, להשתמש בפרמיה הגלומה הנוכחית.", "new": "צריך, לשיטתו, להשתמש בפרמיה הגלומה הנוכחית. הוא עצמו, לדבריו, משתמש ברוב ההערכות שבספר בממוצע שלה לאורך שנים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "חברת ענק ממדינה עשירה עשויה להיות חשופה יותר ממה שנדמה." },
+      "problem": "הושמט סייג מהותי באותה מסגרת בספר: ברוב החברות חסר המידע למדידת החשיפה, וטעות האומדן עלולה לבטל את התועלת.",
+      "evidence": { "url": "book-copy", "line": "6628-6630", "excerpt": "any benefits from estimating lambdas may be drowned out by the estimation error in those lambdas" },
+      "proposal": { "old": "חברת ענק ממדינה עשירה עשויה להיות חשופה יותר ממה שנדמה.", "new": "חברת ענק ממדינה עשירה עשויה להיות חשופה יותר ממה שנדמה. הוא מודה שברוב החברות חסר מידע למדידה כזאת, ושהטעות באומדן עלולה לבלוע את התועלת." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "והתשואה החריגה נשחקת." },
+      "problem": "המאזין יבין שהתשואה העודפת חייבת להיעלם בבגרות. המחבר מתיר תשואה עודפת גם אחריה, ומניח אותה בכל שלוש הדוגמאות שלו בפרק.",
+      "evidence": { "url": "book-copy", "line": "10160-10163", "excerpt": "we are assuming that excess returns continue in perpetuity by setting the return on capital above the cost of capital" },
+      "proposal": { "old": "והתשואה החריגה נשחקת.", "new": "והתשואה החריגה נשחקת. דמודרן אינו דורש שתיעלם: לחברות עם יתרון חזק הוא מניח תשואה עודפת מסוימת גם אחרי ההתבגרות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "ולפי היכולת לחלק נראתה זולה באופן ניכר." },
+      "problem": "חסרה ההכרעה של המחבר בין שתי התוצאות: מיד אחרי הדוגמה הוא כותב שהאומדן לפי היכולת לחלק מציאותי יותר.",
+      "evidence": { "url": "book-copy", "line": "11750-11752", "excerpt": "we would argue that the FCFE estimate of value per share is a more realistic one" },
+      "proposal": { "old": "ולפי היכולת לחלק נראתה זולה באופן ניכר.", "new": "ולפי היכולת לחלק נראתה זולה באופן ניכר. הוא עצמו רואה באומדן השני את המציאותי יותר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "זו שמרוויחה הרבה ונסחרת במכפיל הון נמוך היא המעניינת." },
+      "problem": "כלל בקול הסיכום, ורק חצי ממנו. הספר מפנה את המשקיע לשני סוגי אי התאמה, גם למניה יקרה עם תשואה נמוכה.",
+      "evidence": { "url": "book-copy", "line": "15901-15903", "excerpt": "low PBV ratios and high ROE, or high PBV ratios and low ROE" },
+      "proposal": { "old": "זו שמרוויחה הרבה ונסחרת במכפיל הון נמוך היא המעניינת.", "new": "תשומת לב מצדיקים, לדבריו, שני סוגים של פער: תשואה גבוהה עם מכפיל הון נמוך, ותשואה נמוכה עם מכפיל הון גבוה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "המציאה לכאורה הייתה בעצם המחיר של סיכון שלא נספר." },
+      "problem": "משפט מסקנה של הכותב. המחבר מסתפק בכך שהמניה נראית מתומחרת בהגינות.",
+      "evidence": { "url": "book-copy", "line": "18985-18986", "excerpt": "Since the stock price was $15.13 in May 2011, the stock looks fairly valued." },
+      "proposal": { "old": "המציאה לכאורה הייתה בעצם המחיר של סיכון שלא נספר.", "new": "כלומר, הפער בין השווי למחיר נעלם כשהסיכון הזה נכנס לחשבון." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "כל מניע לרכישה מצדיק לשלם רק עד השכבה שלו." },
+      "problem": "הושמט החריג לסינרגיה: לפי הטבלה בספר משלמים עליה רק כשהחברה הנרכשת היא החיונית ליצירתה. אם הרוכשת היא החיונית, לא משלמים.",
+      "evidence": { "url": "book-copy", "line": "21557-21561", "excerpt": "If it is the target, you should be willing to pay up to the value of synergy. If it is the bidder, you should not." },
+      "proposal": { "old": "כל מניע לרכישה מצדיק לשלם רק עד השכבה שלו.", "new": "כל מניע לרכישה מצדיק, לשיטתו, לשלם רק עד השכבה שלו. ועל הסינרגיה נכון לשלם רק אם החברה הנרכשת היא זו שאין לה תחליף ביצירתה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הראיות על רכישות אינן מעודדות את הרוכשים." },
+      "problem": "הספר אומר שהתגובה של מניות הרוכשות להכרזה אינה חד משמעית, ומביא גם מחקר עם תשואה חיובית. הסיכום מציג רק את הצד השלילי.",
+      "evidence": { "url": "book-copy", "line": "21159-21161", "excerpt": "The effect of takeover announcements on bidder firm stock prices is not as clear-cut." },
+      "proposal": { "old": "הראיות על רכישות אינן מעודדות את הרוכשים.", "new": "הראיות על רכישות אינן מעודדות את הרוכשים, אף שהתגובה של מניותיהם ביום ההכרזה אינה חד משמעית." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "כשהנדל\"ן החל להיסחר כניירות ערך" },
+      "problem": "הספר אינו אומר שהמסחר בניירות ערך של נדל\"ן התחיל באמצע שנות התשעים. הוא מתאר תהליך שגבר לאורך שלושה עשורים, ורק ההתקרבות של הפרמיות מתוארכת לאמצע שנות התשעים.",
+      "evidence": { "url": "book-copy", "line": "22488-22491, 22502-22504", "excerpt": "As real estate has been increasingly securitized, there is evidence that real estate as an asset class has started behaving more and more like" },
+      "proposal": { "old": "כשהנדל\"ן החל להיסחר כניירות ערך", "new": "ככל שיותר נדל\"ן נסחר כניירות ערך" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "ואת חפצי האמנות עדיף לאסוף מאהבה, כי התשואה הכספית עלולה לאכזב." },
+      "problem": "עצה למשקיעים שנאמרת בקול הסיכום, בלי ייחוס. בספר זה לקח של המחבר, והוא כותב שלא לאסוף רק כהשקעה.",
+      "evidence": { "url": "book-copy", "line": "23560-23563", "excerpt": "because you enjoy them and not just as investments" },
+      "proposal": { "old": "ואת חפצי האמנות עדיף לאסוף מאהבה, כי התשואה הכספית עלולה לאכזב.", "new": "באמנות ובפריטי אספנות, לדעתו, שיקול ההשקעה לבדו אינו מספיק: ההנאה היא שתפצה על תשואה כספית שעלולה לאכזב." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "בלי יתרון על המתחרים, האופציה אינה שווה דבר, והחברה רק מימנה להן סקר שוק." },
+      "problem": "הסיכום עוצר במקרה הקיצוני. המחבר מוסיף שני מצבי ביניים שבהם לאופציה נשאר ערך מופחת, למשל כשההשקה נותנת הקדמה בזמן.",
+      "evidence": { "url": "book-copy", "line": "24734-24742", "excerpt": "If Ambev gets a lead time on the expansion investment because of its initial investment, you could build in higher cash flows for that lead time" },
+      "proposal": { "old": "בלי יתרון על המתחרים, האופציה אינה שווה דבר, והחברה רק מימנה להן סקר שוק.", "new": "בלי שום יתרון על המתחרים, האופציה אינה שווה דבר, והחברה רק מימנה להן סקר שוק. אם ההשקה נותנת לה לפחות הקדמה בזמן, נשאר לאופציה ערך, אבל קטן יותר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "אבל בעלי המניות אינם יכולים להפסיד יותר ממה שהשקיעו" },
+      "problem": "הושמט התנאי שעליו נשען כל הטיעון: אחריות מוגבלת. הספר מקדיש לו מסגרת, ומזהיר שלא להחיל את המודל על חברות פרטיות שבעליהן חשופים אישית.",
+      "evidence": { "url": "book-copy", "line": "25154-25157", "excerpt": "The argument that equity is a call option holds only if equity has limited liability" },
+      "proposal": { "old": "אבל בעלי המניות אינם יכולים להפסיד יותר ממה שהשקיעו", "new": "אבל כשהאחריות מוגבלת, כמו בחברות ציבוריות, בעלי המניות אינם יכולים להפסיד יותר ממה שהשקיעו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "הטעות השכיחה היא, שוב, ספירה כפולה." },
+      "problem": "חסר הכלל שממנו הספירה הכפולה היא חריג: לפי הספר סימולציה אינה מתקנת את הסיכון בעצמה, ולכן מהוונים בה בשיעור שכולל סיכון. בלי זה המאזין עלול להסיק ההפך.",
+      "evidence": { "url": "book-copy", "line": "27758-27762", "excerpt": "Consequently, we should be discounting these cash flows at a risk-adjusted rate." },
+      "proposal": { "old": "הטעות השכיחה היא, שוב, ספירה כפולה.", "new": "בדרך כלל, לשיטתו, גם בסימולציה מהוונים בשיעור שכולל את הסיכון, כי היא לבדה אינה מתקנת אותו. אבל טעות שכיחה היא, שוב, ספירה כפולה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "חברה ותיקה עם היסטוריה ארוכה ניתנת בדרך כלל להערכה מדויקת הרבה יותר מחברה צעירה בענף סוער." },
+      "problem": "תרגום כמעט מילולי של משפט מהספר, בלי ייחוס ובלי סימון.",
+      "evidence": { "url": "book-copy", "line": "500-503", "excerpt": "a large and mature company with a long financial history will usually be much more precise than the valuation of a young company" },
+      "proposal": { "old": "חברה ותיקה עם היסטוריה ארוכה ניתנת בדרך כלל להערכה מדויקת הרבה יותר מחברה צעירה בענף סוער.", "new": "לפי דמודרן, מידת הדיוק תלויה בעסק: ככל שהוא צעיר יותר והענף שלו סוער יותר, האומדן נעשה גס יותר." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "התוצאות עשויות להיות שונות מאוד זו מזו, ואחת ממטרות הספר היא להסביר מדוע." },
+      "problem": "שני משפטים מהספר שתורגמו איבר אחר איבר, בלי סימון.",
+      "evidence": { "url": "book-copy", "line": "740-742", "excerpt": "There can be significant differences in outcomes, depending on which approach is used. One of the objectives in this book is to explain the reasons" },
+      "proposal": { "old": "התוצאות עשויות להיות שונות מאוד זו מזו, ואחת ממטרות הספר היא להסביר מדוע.", "new": "לא פעם הגישות חלוקות מאוד על אותו נכס, ודמודרן מבקש להראות לאורך הספר מאיפה בא הפער." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-20",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "אצל בנק הוא חומר גלם, כמו פלדה ליצרן המכוניות." },
+      "problem": "הדימוי הוא של המחבר ומובא בלי ייחוס.",
+      "evidence": { "url": "book-copy", "line": "17443-17445", "excerpt": "akin to steel for an automobile company, something to be molded into other financial products" },
+      "proposal": { "old": "אצל בנק הוא חומר גלם, כמו פלדה ליצרן המכוניות.", "new": "אצל בנק, בדימוי של דמודרן, הוא חומר גלם, כמו פלדה ליצרן המכוניות." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-21",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "הסכום הכולל הוא תקרה למחיר, ולא רצפה." },
+      "problem": "כלל ודימוי של המחבר, כמעט מילה במילה, בקול הסיכום.",
+      "evidence": { "url": "book-copy", "line": "21858-21859", "excerpt": "This value represents a ceiling on the price that the acquirer can pay on the acquisition rather than a floor." },
+      "proposal": { "old": "הסכום הכולל הוא תקרה למחיר, ולא רצפה.", "new": "דמודרן מתייחס לסכום הכולל כאל תקרה למחיר, ולא כאל רצפה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-22",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "ככל שההבטחה גדולה יותר, הסיכוי שתתממש קטן." },
+      "problem": "שתי מסקנות מרשימת הנקודות בספר, צמודות ללשונו ובלי ייחוס ישיר.",
+      "evidence": { "url": "book-copy", "line": "25678-25689", "excerpt": "The greater the absolute magnitude of the cost cuts promised, the more likely it is that they will not be delivered." },
+      "proposal": {
+        "old": "ככל שההבטחה גדולה יותר, הסיכוי שתתממש קטן. תוכנית שמפרטת אילו סניפים ייסגרו אמינה יותר מדיבורים על יתרון לגודל.",
+        "new": "לדבריו, דווקא הקיצוצים הגדולים נוטים להישאר על הנייר. רשימה של סניפים שייסגרו משכנעת אותו יותר מאשר הבטחה כללית ליתרון לגודל."
+      },
+      "confidence": 0.7
+    }
+  ]
+}

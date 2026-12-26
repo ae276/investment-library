@@ -1,0 +1,19 @@
+[
+  {
+    "id": "lint-01",
+    "reviewer": "lint",
+    "dimension": "audio",
+    "rule": 9,
+    "severity": "minor",
+    "location": {
+      "paragraph": 48,
+      "quote": "צ'ארלס"
+    },
+    "problem": "\"צ'ארלס\" במקום \"צ'רלס\" (Charles (שם פרטי))",
+    "proposal": {
+      "old": "צ'ארלס",
+      "new": "צ'רלס"
+    },
+    "confidence": 1
+  }
+]

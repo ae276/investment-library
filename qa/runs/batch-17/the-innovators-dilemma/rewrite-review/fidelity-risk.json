@@ -1,0 +1,89 @@
+{
+  "book": "the-innovators-dilemma",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: חברות מצוינות מאבדות את ההובלה מול טכנולוגיה משבשת דווקא משום שהן מנוהלות היטב, והדרך להתמודד היא להתאים את הארגון לכוחות האלה ולא להילחם בהם. גוף הסיכום מציג אותה נכון, לפי סדר הספר, ובלי תוכן מומצא. שמונה ממצאים נקודתיים, כולם minor או style. אין ממצאי סיכון: שתי ההתייחסויות למשקיעים (פסקאות 34 ו-57) מיוחסות לכריסטנסן, וכל שבעת הציטוטים מתחת ל-25 מילים ומסומנים. ה-blurb הקיים עדיין סותר את הגוף (מבטיח ביקורת חיצונית ואומר שהספר לא נקרא). זו שאלה q1 ב-decisions.json, ולכן לא נפתח ממצא כפול, אבל אין לפרסם לפני שהיא נסגרת. הנוסח המוצע שם תואם את העותק. הבדיקה נעשתה מול טווחי השורות שב-rewrite-map.json; ההערות ופרקי העותק שמחוץ לטווחים לא נקראו ברצף.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "לפי ההסברים הרגילים, כמה מחברות הכוננים היו אמורות להסתדר איתו" },
+      "problem": "הספר מייחס את התחזית הזאת להסבר אחד בלבד, זה שמתמקד ביכולות הטכנולוגיות. ההסבר הארגוני חזה דווקא מעידה קשה, אלא אם יוקמו קבוצות עצמאיות. ההכללה \"ההסברים הרגילים\" אינה מדויקת.",
+      "evidence": { "url": "book-copy", "line": "3192-3197, 3218-3222", "excerpt": "The capabilities viewpoint, therefore, would lead us to expect that disk drive makers may not stumble badly" },
+      "proposal": { "old": "לפי ההסברים הרגילים, כמה מחברות הכוננים היו אמורות להסתדר איתו", "new": "לפי ההסבר שמתמקד בידע הטכנולוגי, כמה מחברות הכוננים היו אמורות להסתדר איתו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "הצלחה הוגדרה כהכנסה של מאה מיליון דולר או יותר בשנה אחת." },
+      "problem": "הושמט סייג מהותי בהגדרת ההצלחה: חברה נספרה כמצליחה גם אם נכשלה אחר כך. בלעדיו המאזין יבין את 37 האחוזים כשיעור הישרדות.",
+      "evidence": { "url": "book-copy", "line": "6630-6632", "excerpt": "successfully generated $100 million in revenues in at least one year, even if the firm subsequently failed" },
+      "proposal": { "old": "הצלחה הוגדרה כהכנסה של מאה מיליון דולר או יותר בשנה אחת.", "new": "הצלחה הוגדרה כהכנסה של מאה מיליון דולר או יותר בשנה אחת לפחות, גם אם החברה נכשלה אחר כך." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "לכן כריסטנסן מציע תכנון מונחה גילוי:" },
+      "problem": "השיטה מוצגת כהצעה של כריסטנסן. בהערות לפרקים 7 ו-10 הוא מייחס אותה לריטה מקגרת ואיאן מקמילן. גם rewrite-map.json מציין זאת, אבל הטקסט המוקרא לא.",
+      "evidence": { "url": "book-copy", "line": "8295-8296, 11074-11079", "excerpt": "Rita G. McGrath and Ian C. MacMillan, \"Discovery-Driven Planning,\" Harvard Business Review, July-August, 1995" },
+      "proposal": { "old": "לכן כריסטנסן מציע תכנון מונחה גילוי:", "new": "לכן כריסטנסן ממליץ על שיטה של החוקרים ריטה מקגרת ואיאן מקמילן, תכנון מונחה גילוי:" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "מנהלים טובים עושים מה שהגיוני, ורשת הערך שלהם קובעת במידה רבה מה נראה הגיוני." },
+      "problem": "תרגום כמעט מילולי של משפט מהספר, בקול הסיכום, בלי ייחוס ובלי סימון ציטוט.",
+      "evidence": { "url": "book-copy", "line": "2834-2835", "excerpt": "Good managers do what makes sense, and what makes sense is primarily shaped by their value network." },
+      "proposal": { "old": "מנהלים טובים עושים מה שהגיוני, ורשת הערך שלהם קובעת במידה רבה מה נראה הגיוני.", "new": "לכן, לפי כריסטנסן, שתי חברות יכולות לבחון אותה הצעה בשיקול דעת, ולהגיע לתשובות הפוכות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "לעיתים קרובות מגלים זאת מצפייה באנשים, ולא מן הדברים שהם אומרים." },
+      "problem": "משפט צמוד מאוד ללשון הספר, בלי ייחוס ובלי סימון ציטוט.",
+      "evidence": { "url": "book-copy", "line": "8198-8199", "excerpt": "Such discoveries often come by watching how people use products, rather than by listening to what they say." },
+      "proposal": { "old": "לעיתים קרובות מגלים זאת מצפייה באנשים, ולא מן הדברים שהם אומרים.", "new": "כריסטנסן סומך כאן על תצפית בשימוש עצמו יותר מאשר על ראיונות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "והטעויות היו שלושים וחמישה אחוזים, מאתיים שישים וחמישה אחוזים וחמש מאות וחמישים אחוזים." },
+      "problem": "הספר מסייג את הטעות של 35 אחוזים ומציין שהיא די קרובה. הסיכום מציג את שלוש הטעויות באותו משקל, וכך מחזק את הטענה מעבר למה שהמחבר כתב.",
+      "evidence": { "url": "book-copy", "line": "7616-7618", "excerpt": "35 percent for 3.5-inch drives (really quite close)" },
+      "proposal": { "old": "והטעויות היו שלושים וחמישה אחוזים, מאתיים שישים וחמישה אחוזים וחמש מאות וחמישים אחוזים.", "new": "והטעויות היו גדולות יותר. באחד מהם הטעות הייתה שלושים וחמישה אחוזים, שכריסטנסן מחשיב כתחזית קרובה למדי. בשני האחרים היא הגיעה למאתיים שישים וחמישה אחוזים ולחמש מאות וחמישים אחוזים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 54, "quote": "אולי הורים שקונים מכונית לבני נוער, וישמחו ברכב איטי שאינו מרחיק." },
+      "problem": "הרעיון מיוחס בסיכום לכריסטנסן. בספר הוא מייחס אותו לאחד מתלמידיו.",
+      "evidence": { "url": "book-copy", "line": "10520-10523", "excerpt": "One of my students has suggested that the parents of high school students" },
+      "proposal": { "old": "אולי הורים שקונים מכונית לבני נוער, וישמחו ברכב איטי שאינו מרחיק.", "new": "אולי, כהצעה של אחד מתלמידיו, הורים שקונים מכונית לבני נוער, וישמחו ברכב איטי שאינו מרחיק." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 28, "quote": "שלושה מקרים של חברה ותיקה שהצליחה לעבור" },
+      "problem": "פסקאות 16 ו-44 אומרות שאף חברה ותיקה לא השיגה נתח משמעותי ואף מובילה לא נשארה בראש, וכאן מופיעות שלוש הצלחות. המתח קיים בספר עצמו, אבל מאזין עלול לשמוע סתירה. מילה אחת מבהירה שאלה חריגים, וכך גם הספר מציג אותם.",
+      "evidence": { "url": "book-copy", "line": "3081-3083, 5754-5759, 8586-8593", "excerpt": "was the only other industry player to successfully make the transition to a disruptive platform" },
+      "proposal": { "old": "שלושה מקרים של חברה ותיקה שהצליחה לעבור", "new": "שלושה מקרים חריגים של חברה ותיקה שהצליחה לעבור" },
+      "confidence": 0.7
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "book": "counterpoint-global",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הסדרה: ערך נוצר רק כשההשקעה מחזירה יותר מעלות ההון ולאורך זמן, המחיר כבר מגלם ציפיות, ולכן צריך לשפוט אותו בעזרת שיעורי בסיס, משוב ושאלה מי עומד בצד השני. הסיכום מציג אותה נכון ומייחס כמעט הכול למחברים. שני ייחוסים דורשים תיקון: הכלי של גארי קליין מוצג כשל המחברים, והיסק על ריכוזיות השוק נתלה בנימוק שאינו שלהם. לא נמצא ייעוץ השקעות, ציטוט ארוך או טענה פוגענית על אדם חי. יש שמונה ציטוטים, כולם עד 13 מילים באנגלית, וכולם נמצאו בקובצי ה-PDF. נבדקו ב-WebFetch 24 מאמרים ויותר מעשרים טענות מרכזיות, ואף כתובת לא נחסמה. הכלי מחזיר תשובות של מודל קריאה, ובמסמכים הארוכים נקראו רק חלק מהחלונות. ל-blurb אין נוסח בקובץ; הנוסח המוצע בשאלה q1 תואם לגוף ולמאמרים.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 58, "quote": "כלי נוסף שלהם הוא לדמיין מראש שההחלטה כבר נכשלה" },
+      "problem": "הטקסט מציג את התרגיל כהמצאה של המחברים. במאמר על מקורות הטעות בתחזיות (מרץ 2020) הוא מיוחס לגארי קליין, בהערה 54. בנוסף, הפסקה ממשיכה את הדיון במאמר על משוב, ובו התרגיל לא נמצא בבדיקה.",
+      "evidence": { "url": "https://www.morganstanley.com/im/publication/insights/articles/article_bintheredonethat_us.pdf", "excerpt": "With a premortem, you have a group imagine that a decision was made and that the outcome was a disaster.", "notes": "counterpoint-global-3.md:438 (בלי ייחוס; הייחוס לקליין עלה בבדיקה חוזרת של ה-PDF)" },
+      "proposal": { "old": "כלי נוסף שלהם הוא לדמיין מראש", "new": "במאמר על מקורות הטעות הם ממליצים גם על תרגיל של גארי קליין: לדמיין מראש" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 67, "quote": "לכן, כתבו המחברים, ייתכן שהרמה הקודמת הייתה נמוכה מדי." },
+      "problem": "המילה \"לכן\" תולה את ההשערה בחלקן של עשר החברות ברווח הכלכלי, וזה לא הנימוק שבמאמר. שם השאלה עולה לפני הדיון ברווח הכלכלי, מתוך השוואה לשווקים אחרים, ונבדקת אחר כך בחישוב לאחור ממחירי סוף 2023. המחברים מסייגים את החישוב: הוא מניח שהשוק צדק ב-2023 וטעה קודם. הסייג חסר, ולכן ההשערה נשמעת חזקה מכפי שהיא.",
+      "evidence": { "url": "https://www.morganstanley.com/im/publication/insights/articles/article_stockmarketconcentration.pdf", "excerpt": "But perhaps we should ask whether concentration was too low before. […] there is no simple way to resolve this conundrum", "notes": "counterpoint-global-4.md:138" },
+      "proposal": { "old": "לכן, כתבו המחברים, ייתכן שהרמה הקודמת הייתה נמוכה מדי.", "new": "המחברים העלו גם אפשרות שהרמה הקודמת הייתה נמוכה מדי. הם נשענו על השוואה למדינות אחרות ועל חישוב לאחור ממחירי סוף אלפיים עשרים ושלוש, והודו שאין דרך פשוטה להכריע." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "הנתונים אף מייפים את התמונה, כי חברות שנמחקו מהמסחר בגלל כישלון אינן כלולות בהם." },
+      "problem": "ההשמטה של החברות שנמחקו כתובה במאמר, אבל המסקנה שהיא מייפה את התמונה לא נמצאה בו. המחברים מציגים אותה כבחירה מכוונת, כי הם בודקים מה קורה אחרי השפל. ההיסק סביר, אבל הוא של קובץ ההערות ושל הסיכום, והמאזין יבין שהוא של המחברים.",
+      "evidence": { "url": "https://www.morganstanley.com/im/publication/insights/articles/article_drawdownsandrecoveries.pdf", "excerpt": "We therefore exclude companies that were delisted either for cause or bankruptcy.", "notes": "counterpoint-global-3.md:564" },
+      "proposal": { "old": "הנתונים אף מייפים את התמונה, כי חברות שנמחקו מהמסחר בגלל כישלון אינן כלולות בהם.", "new": "המחברים השאירו מחוץ לבדיקה חברות שנמחקו מהמסחר בגלל כישלון או פשיטת רגל, ומכאן, וזו הערה של הסיכום, שהתמונה המלאה כנראה קשה יותר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "ובכל זאת איש לא עבר עד היום את ממוצע עוצמת החבטות שלו" },
+      "problem": "המאמר אכן אומר זאת, אבל הסיכום מביא את הטענה בקולו ועם \"עד היום\", והיא אינה נכונה לפי הרישום הרשמי. מאז 29 במאי 2024, כשנוספו נתוני ליגות הכושים לרישום של הליגות הגדולות, ג'וש גיבסון מוביל עם 0.718 לעומת 0.690 של רות. הנקודה של המאמר נשמרת גם בלי הטענה שהוא הראשון.",
+      "evidence": { "url": "https://www.mlb.com/press-release/press-release-statistics-of-the-negro-leagues-officially-enter-the-major-league-record", "excerpt": "all enter the top 10 of a category that had been led by Hall of Famer Babe Ruth (.690)", "notes": "counterpoint-global-3.md:184; נוסח המאמר: remains the highest in the history of Major League Baseball (https://www.morganstanley.com/im/publication/insights/articles/article_probabilitiesandpayoffs.pdf)" },
+      "proposal": { "old": "ובכל זאת איש לא עבר עד היום את ממוצע עוצמת החבטות שלו", "new": "ובכל זאת ממוצע עוצמת החבטות שלו הוא מהגבוהים בתולדות המשחק" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "יציבות לבדה, אם כן, אינה הוכחה לחפיר." },
+      "problem": "הושמט ההסבר שהמאמר נותן להפסד של 2023: הענף עדיין התאושש ממגפת הקורונה. בלי ההסבר נראה שההפסד הוא מצבו הרגיל של הענף, והמסקנה על יציבות נשמעת חזקה מהראיה. לפי ההערות, ב-2013 וב-2018 הרווח הכלכלי של הענף היה חיובי.",
+      "evidence": { "url": "https://www.morganstanley.com/im/publication/insights/articles/article_measuringthemoat.pdf", "excerpt": "was still recovering from the large negative shock caused by the COVID-19 pandemic", "notes": "counterpoint-global-1.md:44, 51" },
+      "proposal": { "old": "יציבות לבדה, אם כן, אינה הוכחה לחפיר.", "new": "לפי המאמר, הענף עוד התאושש אז ממגפת הקורונה. ובכל זאת, יציבות לבדה אינה הוכחה לחפיר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "כששתי הפעולות נעשות יחד, אחת מהן היא כנראה טעות." },
+      "problem": "במאמר המסקנה מותנית: היא תקפה אם ההנהלה מסוגלת להבחין בין מחיר לשווי. הוא גם אומר שהנפקה יכולה להיות מוצדקת בתנאים מסוימים. המשפט האחרון בסיכום מוחלט יותר ואינו מיוחס.",
+      "evidence": { "url": "https://www.morganstanley.com/im/publication/insights/articles/article_whichoneisitequityissuanceretirement.pdf", "excerpt": "Presuming that executives can distinguish between stock price and value […] either issuing or retiring fails to meet the central goal of capital allocation", "notes": "counterpoint-global-2.md:377, 394, 397" },
+      "proposal": { "old": "כששתי הפעולות נעשות יחד, אחת מהן היא כנראה טעות.", "new": "אם ההנהלה אכן מבחינה ביניהם ועושה את שתי הפעולות יחד, אחת מהן כנראה פוגעת במטרה. המחברים מוסיפים שבתנאים מסוימים הנפקה יכולה להיות מוצדקת." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "ככלי לתזמון השוק כולו, המחברים מצאו שהמדד הזה חלש, ומועיל בעיקר בקצוות." },
+      "problem": "הובא רק חצי מהממצא. באותו מאמר, במניות בודדות, ציפיות נמוכות הניבו יותר מציפיות גבוהות, בפער ממוצע של 2.6 נקודות אחוז בשנה. בלי החצי השני נדמה שהמחברים רואים במדד כלי כמעט חסר ערך.",
+      "evidence": { "url": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_opportunitiesandexpectations_ltr.pdf", "excerpt": "the stocks with low PVGO expectations outperforming those with high PVGO expectations by 260 basis points per year", "notes": "counterpoint-global-2.md:232, 244" },
+      "proposal": { "old": "המחברים מצאו שהמדד הזה חלש, ומועיל בעיקר בקצוות.", "new": "המחברים מצאו שהמדד הזה חלש, ומועיל בעיקר בקצוות. בבדיקה שלהם על מניות בודדות, לעומת זאת, חברות עם ציפיות נמוכות הניבו בממוצע יותר מחברות עם ציפיות גבוהות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 69, "quote": "לאורך שבע שנים כמעט אין בסדרה חזרה מוצהרת מעמדה קודמת, אבל יש בה עדכונים." },
+      "problem": "זו מסקנה של הסיכום, והיא מוצגת כעובדה על הסדרה כולה. היא נשענת על 44 מאמרים שנקראו בכלי שמחזיר תיאור, ופרק המקורות עצמו אומר שהסדרה לא כוסתה במלואה. צריך להגביל אותה למה שנקרא.",
+      "evidence": { "url": "https://www.morganstanley.com/im/publication/insights/articles/article_measuringthemoat.pdf", "excerpt": "We published the first version of this research in 2002 and updated it in 2016.", "notes": "counterpoint-global-1.md:19, 61, 379; counterpoint-global-2.md:479 (לא נמצאה חזרה מעמדה במאמרים שנקראו)" },
+      "proposal": { "old": "לאורך שבע שנים כמעט אין בסדרה חזרה מוצהרת מעמדה קודמת, אבל יש בה עדכונים.", "new": "במאמרים שנקראו לסיכום הזה לא נמצאה חזרה מוצהרת מעמדה קודמת, אבל יש בהם עדכונים." },
+      "confidence": 0.75
+    }
+  ]
+}

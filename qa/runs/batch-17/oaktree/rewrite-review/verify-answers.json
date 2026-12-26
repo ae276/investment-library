@@ -1,0 +1,21 @@
+{
+  "book": "oaktree",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 4,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "גוף הסיכום זהה ל-HEAD ורק ה-front matter השתנה. title_he, subtitle ו-blurb זהים לאפשרויות שאסף אישר (q1, q3, q4); note ו-author לא השתנו, year נשאר ריק ואין provenance, כמומלץ (q2, q4, q5). כל טענה ב-blurb נתמכת בגוף: חמישים מזכרים, 1990 עד 2026, פרסום חינם, מארקס ממקימי אוקטרי, הנושאים, ושינויי הדעה. אין ציווי או ייעוץ. אין עותק ספר, כי אלה מזכרים. ה-lint נקי (0). לא הייתה גלישה בסבב הזה, והעובדות בגוף נשענות על verify-1. נאמנות עלתה ל-5 כי q1 ו-q5 נענו; כיסוי 4 ומבנה 4 בגלל ממצאי minor שנדחו (coverage-04, structure-03)."
+}
