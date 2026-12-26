@@ -4,10 +4,12 @@ title: Technical Analysis For Dummies
 title_he: ניתוח טכני למתחילים
 author: Barbara Rockefeller
 author_he: ברברה רוקפלר
+subtitle: "המהדורה השנייה, 2011"
 year: 2011
 category: trading-hedge-funds
 status: planned
-note: מהדורה שנייה; מבוא לניתוח טכני
+blurb: "ברברה רוקפלר מציגה ניתוח טכני כדרך לקרוא את התנהגות הקהל ולנהל סיכון. הספר עובר מעמודת המחיר ומתבניות אל ממוצעים, מומנטום ותנודתיות, ומקדים לרוב הכלים את ניהול העסקה. על מערכות מסחר היא כותבת שכמעט לכל אדם זהו רעיון רע לבנות או לקנות אותן."
+note: "מבוא לניתוח טכני"
 qa_status: needs-decision
 qa_date: 2026-12-26
 ---

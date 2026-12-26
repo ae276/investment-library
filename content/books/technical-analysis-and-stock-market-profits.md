@@ -4,9 +4,11 @@ title: Technical Analysis and Stock Market Profits
 title_he: ניתוח טכני ורווחים בשוק המניות
 author: Richard W. Schabacker
 author_he: "ריצ'רד שאבאקר"
+subtitle: "קורס מ-1932 שקובץ לספר ב-1937; הסיכום לפי מהדורת 2005"
 year: 1932
 category: trading-hedge-funds
 status: planned
+blurb: "קורס בן שנים עשר שיעורים משנות השלושים, שמלמד לקרוא גרפים של מניות: תבניות היפוך והמשך, קווי מגמה, תמיכה והתנגדות ומחזור מסחר. שאבאקר כתב אותו כדי שאדם רגיל יוכל לנתח בעצמו, והזהיר מפני בלבול בין תחזית סבירה לתחזית ודאית."
 note: הקורס המקורי משנות השלושים שעליו נשענו אדוארדס ומגי
 qa_status: needs-decision
 qa_date: 2026-12-26

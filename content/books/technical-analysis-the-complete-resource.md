@@ -4,10 +4,11 @@ title: "Technical Analysis: The Complete Resource for Financial Market Technicia
 title_he: "ניתוח טכני: המקור המלא לאנליסט הטכני"
 author: Charles D. Kirkpatrick & Julie R. Dahlquist
 author_he: "צ'רלס קירקפטריק וג'ולי דלקוויסט"
-year: 2010
+year: 2007
 category: trading-hedge-funds
 status: planned
-note: מהדורה שנייה; ספר הלימוד של תעודת CMT
+blurb: "צ'רלס קירקפטריק וג'ולי דלקוויסט פורסים את ארגז הכלים של הניתוח הטכני, ממגמות ותבניות מחיר ועד בדיקת מערכות וניהול סיכון. הם מודים שתבניות לא הוכחו ושמדדים מפסיקים לעבוד, ומייחסים ליציאה ולגודל העסקה משקל רב יותר מאשר לכניסה. הסיכום נכתב מתוך המהדורה הראשונה, משנת 2007."
+note: "מהדורה ראשונה; ספר לימוד מקיף בניתוח טכני"
 qa_status: needs-decision
 qa_date: 2026-12-26
 ---

@@ -1,0 +1,26 @@
+{
+  "book": "technical-analysis-and-stock-market-profits",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 4,
+    "language": 4,
+    "audio": 5
+  },
+  "weighted_average": 4.8,
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "7 מתוך 7 המונחים שב-glossary_candidates עדיין לא נמצאים ב-qa/glossary.yml בעותק העבודה (השוואה לפי השם באנגלית), אף שבתשובה כתוב שההמלצה הוחלה: broadening top (Schabacker), inverted triangle (Schabacker), cradle (Schabacker), two-days-away rule (Schabacker), minor reversal formations (Schabacker), horn (Schabacker), Desmond MacRae. להוסיף לפני הסגירה; אין השפעה על הסיכום.",
+    "התשובה של q2 ב-decisions.json מתעדת רק את qa/copies.json, ולא את ההכרעה שלא לסמן provenance. כדאי להשלים את הרישום; ה-front matter עצמו נכון."
+  ],
+  "summary": "הגוף זהה ל-HEAD, וכל שינוי ב-front matter תואם תשובה של אסף. lint נקי. כל טענה ב-blurb נתמכת בגוף הנוכחי, בלי ציווי ובלי המלצת השקעה. לא סומן provenance, לפי הכרעת אסף, וזה אינו מוריד ציון. דיוק עלה ל-5 כי שאלת השנה וה-subtitle נענתה. מבנה ולשון נשארים 4 בגלל structure-06 ו-language-05/06 שנדחו."
+}

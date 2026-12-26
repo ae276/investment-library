@@ -1,0 +1,25 @@
+{
+  "book": "technical-analysis-for-dummies",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 4,
+    "coverage": 4,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "weighted_average": 4.6,
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "4 מתוך 4 המונחים שב-glossary_candidates עדיין לא נמצאים ב-qa/glossary.yml בעותק העבודה (השוואה לפי השם באנגלית), אף שבתשובה כתוב שההמלצה הוחלה: Barbara Rockefeller, Brown Brothers Harriman, measured move, setup (Rockefeller). להוסיף לפני הסגירה; אין השפעה על הסיכום."
+  ],
+  "summary": "הגוף זהה ל-HEAD, וכל שינוי ב-front matter תואם תשובה של אסף. lint נקי. כל טענה ב-blurb נתמכת בגוף הנוכחי, בלי ציווי ובלי המלצת השקעה. לא סומן provenance, לפי הכרעת אסף, וזה אינו מוריד ציון. fidelity נשאר 4 בגלל ההערה הקטנה מ-verify-1, המילה \"בעיקר\" בפסקה על רצועות הטווח האמיתי הממוצע. coverage נשאר 4, כי verify-1 לא תלה אותו בשאלה פתוחה."
+}

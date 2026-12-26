@@ -4,9 +4,11 @@ title: Day Trading and Swing Trading the Currency Market
 title_he: מסחר יומי ומסחר סווינג בשוק המטבעות
 author: Kathy Lien
 author_he: קתי ליין
-year: 2008
+subtitle: "המהדורה השנייה, 2009"
+year: 2009
 category: trading-hedge-funds
 status: planned
+blurb: "קתי ליין מסבירה מה מזיז מטבעות בטווח הארוך ובטווח הקצר, ואיך שעות המסחר, המתאמים והעונתיות משפיעים על צמדים שונים. אחר כך היא מציגה אסטרטגיות טכניות ופונדמנטליות, יומן מסחר ופרופילים של המטבעות המרכזיים. הסיכום נכתב מסקירה וממקורות גלויים."
 note: "מהדורה שנייה; אסטרטגיות טכניות ופונדמנטליות במט\"ח"
 qa_status: needs-decision
 qa_date: 2026-12-26

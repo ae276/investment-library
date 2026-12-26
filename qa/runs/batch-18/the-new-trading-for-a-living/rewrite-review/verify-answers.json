@@ -1,0 +1,25 @@
+{
+  "book": "the-new-trading-for-a-living",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 4
+  },
+  "weighted_average": 4.9,
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "15 מתוך 15 המונחים שב-glossary_candidates עדיין לא נמצאים ב-qa/glossary.yml בעותק העבודה (השוואה לפי השם באנגלית), אף שבתשובה כתוב שההמלצה הוחלה: Trading for a Living (1993), MACD-Histogram, Directional System, Indicator Seasons, Factor of Five, Bull Power, Bear Power, businessman's risk, minus-sum game, black box, Roy Shapiro, Rorschach test, Brenda Jubin, Debashis Basu, Mike Rawson. להוסיף לפני הסגירה; אין השפעה על הסיכום."
+  ],
+  "summary": "הגוף זהה ל-HEAD, וכל שינוי ב-front matter תואם תשובה של אסף. lint נקי. כל טענה ב-blurb נתמכת בגוף הנוכחי, בלי ציווי ובלי המלצת השקעה. provenance: unverified סומן כנדרש. שלושת עמודי התווך, כלל שני האחוזים וריבוי טווחי הזמן נבדקו שוב מול עותק 1993. audio נשאר 4: הגיית השמות ג'ובין, באסו ורוסון לא אומתה, ויש להאזין לדגימה לפני ההקלטה."
+}

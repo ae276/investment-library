@@ -1,0 +1,23 @@
+{
+  "book": "long-term-secrets-to-short-term-trading",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 4,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "weighted_average": 4.7,
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [],
+  "summary": "הגוף זהה ל-HEAD, וכל שינוי ב-front matter תואם תשובה של אסף. lint נקי. כל טענה ב-blurb נתמכת בגוף הנוכחי, בלי ציווי ובלי המלצת השקעה. לא סומן provenance, לפי הכרעת אסף, וזה אינו מוריד ציון. דיוק ונאמנות עלו ל-5 כי שאלות המהדורה והסימון נענו ולא נשאר ממצא פתוח. coverage ו-structure נשארים 4 כמו ב-verify-2."
+}

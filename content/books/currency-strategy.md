@@ -4,9 +4,11 @@ title: Currency Strategy
 title_he: אסטרטגיית מטבעות
 author: Callum Henderson
 author_he: קאלום הנדרסון
+subtitle: "המהדורה הראשונה, 2002"
 year: 2002
 category: macro-central-banks
 status: planned
+blurb: "קאלום הנדרסון מצרף מודלים כלכליים של שער החליפין לכלים מן השוק עצמו: זרימת כספים, ניתוח טכני ותיאבון לסיכון. הוא מציג שני מודלים למשברי מטבע, ומיישם את המסגרת בנפרד על חברות, על משקיעים ועל ספקולנטים."
 note: "השקעה, גידור ותחזית בשוק המט\"ח למקצוענים"
 qa_status: needs-decision
 qa_date: 2026-12-26

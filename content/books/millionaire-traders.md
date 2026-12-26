@@ -4,10 +4,12 @@ title: Millionaire Traders
 title_he: סוחרים מיליונרים
 author: Kathy Lien & Boris Schlossberg
 author_he: קתי ליין ובוריס שלוסברג
+subtitle: "המהדורה הראשונה, 2007"
 year: 2007
 category: trading-hedge-funds
 status: planned
-note: ראיונות עם סוחרים פרטיים שהצליחו
+blurb: "קתי ליין ובוריס שלוסברג מראיינים שנים עשר סוחרים במניות, בחוזים ובמטבע חוץ, ומזקקים מכל אחד רעיון מרכזי אחד. בין הרעיונות: פקודת עצירה בכל עסקה, יציאה בחלקים וחזרה הדרגתית אחרי הפסד. התוצאות הן דיווח עצמי של הסוחרים."
+note: "ראיונות עם שנים עשר סוחרים פרטיים"
 qa_status: needs-decision
 qa_date: 2026-12-26
 ---

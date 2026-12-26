@@ -1,0 +1,26 @@
+{
+  "book": "day-trading-and-swing-trading-the-currency-market",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 4,
+    "coverage": 5,
+    "structure": 4,
+    "language": 4,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "blurb: כל הנושאים בו (הטווח הארוך והקצר, שעות המסחר, המתאמים, העונתיות, האסטרטגיות, היומן והפרופילים) נמצאים בגוף. year ו-subtitle, 2009, תואמים לפסקה הראשונה.",
+    "provenance לא סומן, לפי תשובת אסף (q1/q2), ואינו מוריד ציון.",
+    "נשארו מתחת ל-5: חלק מן הפירוט נשען על הסקירה בלבד, structure-01 שנדחה, שם הפרק 'המסחר כמו מנהל קרן גידור', והגיית 'ליין' שלא אומתה."
+  ],
+  "summary": "הגוף ופרק המקורות זהים ל-HEAD. blurb, subtitle ו-year תואמים לתשובות q2 עד q4. לא נמצאה בעיה חדשה. ממוצע משוקלל 4.5."
+}

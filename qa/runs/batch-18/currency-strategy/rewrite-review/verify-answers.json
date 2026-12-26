@@ -1,0 +1,25 @@
+{
+  "book": "currency-strategy",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 4,
+    "coverage": 5,
+    "structure": 4,
+    "language": 5,
+    "audio": 4
+  },
+  "weighted_average": 4.6,
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "8 מתוך 9 המונחים שב-glossary_candidates עדיין לא נמצאים ב-qa/glossary.yml בעותק העבודה (השוואה לפי השם באנגלית), אף שבתשובה כתוב שההמלצה הוחלה: Callum Henderson, animal spirits (Keynes), currency board, J-curve, tracking error, signal grid (Henderson), budget rate, translation risk. להוסיף לפני הסגירה; אין השפעה על הסיכום."
+  ],
+  "summary": "הגוף זהה ל-HEAD, וכל שינוי ב-front matter תואם תשובה של אסף. lint נקי. כל טענה ב-blurb נתמכת בגוף הנוכחי, בלי ציווי ובלי המלצת השקעה. לא סומן provenance, לפי הכרעת אסף, וזה אינו מוריד ציון. fidelity ו-structure נשארים 4 בגלל ההערות הלא חוסמות מ-verify-1 (פסקאות 31, 33, 35, 39). audio נשאר 4: הגיית שם המחבר לא אומתה, ויש להאזין לדגימה לפני ההקלטה."
+}

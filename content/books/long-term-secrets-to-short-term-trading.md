@@ -4,10 +4,12 @@ title: Long-Term Secrets to Short-Term Trading
 title_he: סודות ארוכי טווח למסחר קצר טווח
 author: Larry Williams
 author_he: לארי ויליאמס
+subtitle: "המהדורה הראשונה, 1999"
 year: 1999
 category: trading-hedge-funds
 status: planned
-note: תנודות קצרות טווח בחוזים עתידיים
+blurb: "לארי ויליאמס, סוחר בחוזים עתידיים, טוען שגם במסחר קצר טווח רווח גדול צריך זמן. הספר מציג את הדרך שבה הוא מגדיר שיאים ושפלים, פריצות תנודתיות ותבניות של כישלון, ומקדיש פרק לניהול הכסף."
+note: "תבניות, תזמון וניהול כסף במסחר קצר טווח בחוזים עתידיים"
 qa_status: needs-decision
 qa_date: 2026-12-26
 ---

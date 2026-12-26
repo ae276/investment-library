@@ -4,10 +4,12 @@ title: Currency Trading For Dummies
 title_he: מסחר במטבעות למתחילים
 author: Brian Dolan
 author_he: בריאן דולן
+subtitle: "המהדורה השנייה, 2011"
 year: 2011
 category: trading-hedge-funds
 status: planned
-note: "מהדורה שנייה; מבוא לשוק המט\"ח"
+blurb: "בריאן דולן מסביר לסוחר הפרטי איך שוק המטבעות עובד ומה מזיז את השערים. הוא מתאר עסקה כרצף של שלבים, מתוכנית וכניסה ועד יציאה ובדיקה לאחור, ומדגיש את הסיכון שבמינוף."
+note: "מבוא לשוק המט\"ח"
 qa_status: needs-decision
 qa_date: 2026-12-26
 ---

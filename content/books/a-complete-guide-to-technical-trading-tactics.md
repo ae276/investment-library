@@ -4,9 +4,11 @@ title: A Complete Guide to Technical Trading Tactics
 title_he: המדריך המלא לטקטיקות מסחר טכני
 author: John L. Person
 author_he: "ג'ון פרסון"
+subtitle: "מהדורת 2004"
 year: 2004
 category: trading-hedge-funds
 status: planned
+blurb: "ג'ון פרסון מציג דרך עבודה למסחר טכני בחוזים עתידיים ובאופציות. במרכז הספר נקודות ציר, רמות מחיר שמחושבות מהתקופה הקודמת, ולצידן נרות יפניים ומדדים טכניים שמשמשים לאישור. פרקים נפרדים עוסקים בפקודות, במשמעת ובאופציות."
 note: נקודות ציר, נרות יפניים ומתנדים
 qa_status: needs-decision
 qa_date: 2026-12-26
