@@ -1,0 +1,328 @@
+{
+ "book": "millionaire-traders",
+ "round": "rewrite",
+ "primary_source": "אין עותק. הבסיס: הסקירה שסיפק בעל האתר, הערות האימות של batch-18, ופרק הפתיחה הרשמי באתר הספר. הסיכום מתייחס למהדורה הראשונה, Wiley, 2007.",
+ "reading_scope": "הסקירה (28 עמודים) והערות האימות נקראו במלואן. שלושה מקורות גלויים נבדקו שוב ב-WebFetch: פרק הפתיחה באתר הספר, דף אודות הספר, ותיאור המוציא לאור אצל Schweitzer. WebFetch מחזיר קריאה של מודל ולא את הדף הגולמי. שאר המקורות לפי הערות האימות. עותק הספר לא נפתח. copies.json רושם עותק סרוק; לפי הנחיית המתזמר (rw-review.md) לא נעשה בו שימוש.",
+ "after_editor_round_1": {
+  "note": "אחרי rewrite-review סבב 1 יש 58 פסקאות. המספרים ב-paragraphs שלהלן הם של הנוסח שלפני העריכה. renumbered ממפה פסקה חדשה לפסקה או לפסקאות הישנות; הסטטוס עובר איתן, אלא אם נרשם אחרת.",
+  "deleted_old_paragraphs": [19, 20, 55, 56, 57, 63],
+  "renumbered": {
+   "1-18": "1-18", "19": "21", "20": "22", "21": "23+24", "22-51": "25-54", "52": "55+56 בקיצור; REVIEWER, מסומן בגוף כהערה של הסקירה ולא של הספר", "53": "58", "54": "59", "55": "62; קושי השיקום מן הפרק NOT FOUND, החשבון REVIEWER ומסומן", "56": "60", "57": "61", "58": "64 בנוסח חדש; CONFIRMED, אתר הספר: שמירת ההון היא דאגה של כל המרואיינים"
+  },
+  "moved": "הפסקה אחרי הפסדים רצופים אצל בולור עברה מפסקה 57 הישנה לפסקה 44 החדשה"
+ },
+ "after_editor_round_2": {
+  "note": "אחרי סבב 2 יש 61 פסקאות. ביוגרפיה לא מאומתת הוסרה. לכל משפט שנוסף או הוסר: additions-2 ב-rewrite-review/decisions.json.",
+  "round_1_to_final": { "1-32 -> 1-32": "בלי שינוי במספור", "33-36 -> 34-37": "ג'ונס וקמפבל", "37 -> 38": "קמפבל", "38-44 -> 40-46": "בול ובולור", "45-58 -> 48-61": "וילט ועד הסוף" },
+  "new_paragraphs": [
+   { "n": 33, "topic": "ג'ונס: שווקים, מכשירים וכלים", "lines": "review p. 12; check 44", "status": "NOT FOUND; שיטה" },
+   { "n": 39, "topic": "בול: עבודה סביב הפתיחה וסינון", "lines": "review p. 14-15", "status": "NOT FOUND; שיטה" },
+   { "n": 47, "topic": "וילט: המעבר לחוזים והמסחר על הנייר", "lines": "review p. 18; check 55", "status": "מסחר על הנייר CONFIRMED; השאר NOT FOUND" }
+  ],
+  "sentence_status": { "23": "הרקע של בוקר CONFIRMED (check 26)" }
+ },
+ "paragraphs": [
+  {
+   "n": 1,
+   "topic": "פתיחה: הספר והמחברים",
+   "lines": "notes section 1, 7",
+   "status": "CONFIRMED"
+  },
+  {
+   "n": 2,
+   "topic": "על מה נשען הסיכום והסתייגות",
+   "lines": "rw-review.md",
+   "status": "editorial"
+  },
+  {
+   "n": 3,
+   "topic": "המרואיינים, סכומי ההתחלה והדיווח העצמי",
+   "lines": "notes section 3, Selection and scale; about page",
+   "status": "CONFIRMED; ההערה על שש ספרות היא של העורך ומוצהרת במקורות"
+  },
+  {
+   "n": 4,
+   "topic": "מבנה הספר ותמונת הקרב",
+   "lines": "notes sections 2, 6 quote 1",
+   "status": "CONFIRMED"
+  },
+  {
+   "n": 5,
+   "topic": "דן אלן",
+   "lines": "notes section 3 item 1; check 7, 23",
+   "status": "CONFIRMED"
+  },
+  {
+   "n": 6,
+   "topic": "רוב בוקר",
+   "lines": "notes section 3 item 2; check 8, 29",
+   "status": "CONFIRMED"
+  },
+  {
+   "n": 7,
+   "topic": "צ'אק הייז",
+   "lines": "notes section 3 item 3; check 9, 33",
+   "status": "CONFIRMED; ההערה על הכמות מסומנת בגוף כמי שאינה מן הספר"
+  },
+  {
+   "n": 8,
+   "topic": "הוסיין הרנקר ושלושת החודשים של וילט",
+   "lines": "notes section 3 item 4; check 10, 55",
+   "status": "CONFIRMED; פעמיים, ולא שלוש"
+  },
+  {
+   "n": 9,
+   "topic": "פרנקי לאו",
+   "lines": "notes section 3 item 5; check 11, 42",
+   "status": "CONFIRMED"
+  },
+  {
+   "n": 10,
+   "topic": "אינדי ג'ונס",
+   "lines": "notes section 3 item 6; section 6 quote 2; check 12, 45",
+   "status": "CONFIRMED"
+  },
+  {
+   "n": 11,
+   "topic": "קמפבל: מיצוע כלפי מטה מול כניסה מדורגת",
+   "lines": "notes section 3 item 7; check 13",
+   "status": "CONFIRMED"
+  },
+  {
+   "n": 12,
+   "topic": "קמפבל: כמויות, נקודת כניעה, תשע מתוך עשר",
+   "lines": "notes section 3 item 7; תשע מתוך עשר: בדיקה חוזרת של פרק הפתיחה",
+   "status": "CONFIRMED; תשע מתוך עשר נראה בקריאה אחת בלבד, ומיוחס לו"
+  },
+  {
+   "n": 13,
+   "topic": "טיירון בול",
+   "lines": "notes section 3 item 8; check 16, 49",
+   "status": "CONFIRMED"
+  },
+  {
+   "n": 14,
+   "topic": "אשקן בולור",
+   "lines": "notes section 3 item 9; section 6 quote 5; check 17, 53",
+   "status": "CONFIRMED"
+  },
+  {
+   "n": 15,
+   "topic": "פול וילט: הרעיון",
+   "lines": "notes section 3 item 10; check 14",
+   "status": "לפי המקור הגלוי: ארבע מנות של חמישה, במקום חמישיות (CONTRADICTED בסקירה)"
+  },
+  {
+   "n": 16,
+   "topic": "פול וילט: סולם היציאה",
+   "lines": "notes section 3 item 10; check 15",
+   "status": "CONFIRMED"
+  },
+  {
+   "n": 17,
+   "topic": "מרסלינו ליביאן",
+   "lines": "notes section 3 item 11; check 18",
+   "status": "CONFIRMED"
+  },
+  {
+   "n": 18,
+   "topic": "סטיבן איקאו",
+   "lines": "notes section 3 item 12; check 19",
+   "status": "CONFIRMED"
+  },
+  {
+   "n": 19,
+   "topic": "המשותף לשיעורים",
+   "lines": "notes section 3, What the ideas share",
+   "status": "synthesis from CONFIRMED"
+  },
+  {
+   "n": 20,
+   "topic": "ההבדלים בין השיעורים",
+   "lines": "notes section 3, Where they differ",
+   "status": "synthesis from CONFIRMED"
+  },
+  {
+   "n": 21,
+   "topic": "מעבר לראיונות: החלק הבא לפי הסקירה בלבד",
+   "lines": "notes, HOW FAR THE CONFIRMATION GOES",
+   "status": "editorial"
+  },
+  { "n": 22, "topic": "שאלות המראיינים", "lines": "review p. 3; check 4", "status": "NOT FOUND; מבנה הראיונות" },
+  { "n": 23, "topic": "דן אלן: שני אופקים וחוב נמוך", "lines": "review p. 5; check 22, 23", "status": "NOT FOUND; שיטה" },
+  { "n": 24, "topic": "דן אלן: זהירות מביוטכנולוגיה", "lines": "review p. 5; check 23", "status": "NOT FOUND; שיטה" },
+  { "n": 25, "topic": "דן אלן: עצירת זמן ולקח האופציות", "lines": "review p. 5; check 24", "status": "NOT FOUND; שיטה" },
+  { "n": 26, "topic": "רוב בוקר: בדיקה ידנית והתמקדות", "lines": "review p. 6; check 28", "status": "NOT FOUND; בלי הפרמטר של הממוצע" },
+  { "n": 27, "topic": "רוב בוקר: סדר הבדיקה ושעות לונדון", "lines": "review p. 6-7; check 28, 30", "status": "NOT FOUND; בלי מספר העסקאות" },
+  { "n": 28, "topic": "רוב בוקר: הגדלה אחרי התקדמות", "lines": "review p. 6-7; check 27", "status": "NOT FOUND; בלי סכום, מטבע או תאריך" },
+  { "n": 29, "topic": "הייז: התאמת החוזה והשעות", "lines": "review p. 7-8; check 31", "status": "NOT FOUND; שיטה" },
+  { "n": 30, "topic": "הייז: כניסה בשלבים וחזרה אחרי הפסד", "lines": "review p. 8; check 32, 33, 34", "status": "חזרה בכמות קטנה CONFIRMED; השאר NOT FOUND" },
+  { "n": 31, "topic": "הייז: האם סחרתי היטב", "lines": "review p. 8; check 34", "status": "NOT FOUND; שיטה" },
+  { "n": 32, "topic": "הרנקר: כללים ואוטומציה", "lines": "review p. 9-10; check 36", "status": "NOT FOUND; בלי היעד והעצירה המספריים" },
+  { "n": 33, "topic": "הרנקר: ויתור על חדשות ותחקיר", "lines": "review p. 9-10; check 38", "status": "NOT FOUND; שיטה, בלי עסקאות" },
+  { "n": 34, "topic": "פרנקי לו: פשטות, אזורים והתראות", "lines": "review p. 11-12; check 40, 41", "status": "אזור מסחר CONFIRMED; השאר NOT FOUND" },
+  { "n": 35, "topic": "פרנקי לו: כמות לפי היקף התנועה", "lines": "review p. 11; check 40, 41", "status": "צמצום הדרגתי CONFIRMED; הדירוג NOT FOUND" },
+  { "n": 36, "topic": "ג'ונס: אופציות ואיזון", "lines": "review p. 12; check 44", "status": "NOT FOUND; שיטה בלבד" },
+  { "n": 37, "topic": "ג'ונס: הדעה המקובלת וכניסה קטנה", "lines": "review p. 13", "status": "NOT FOUND; שיטה" },
+  { "n": 38, "topic": "ג'ונס: הגנה רחבה על ההון", "lines": "review p. 13; check 45", "status": "קדימות ההון CONFIRMED; השאר NOT FOUND, בלי אחוז" },
+  { "n": 39, "topic": "קמפבל: ציפייה והפתעה", "lines": "review p. 13; check 46", "status": "שם הפרק CONFIRMED; השאר NOT FOUND" },
+  { "n": 40, "topic": "קמפבל: תרחיש, יציאה והצד השני", "lines": "review p. 13-14; check 46, 47, 48", "status": "NOT FOUND; בלי עסקאות, חלוקה או סכומים" },
+  { "n": 41, "topic": "בול: מחירים עשרוניים", "lines": "review p. 14-15; check 50", "status": "שינוי השוק CONFIRMED (SEC 2001); מקומו בפרק NOT FOUND" },
+  { "n": 42, "topic": "בול: שוק או ביצוע", "lines": "review p. 15-16", "status": "NOT FOUND; שיטה" },
+  { "n": 43, "topic": "בול: מהיכרות עם מניה לסריקת מצבים", "lines": "review p. 15-16", "status": "NOT FOUND; שיטה" },
+  { "n": 44, "topic": "בול: הפסקת מסחר", "lines": "review p. 15; check 51, 52", "status": "NOT FOUND; רעיון בלבד, בלי עסקאות" },
+  { "n": 45, "topic": "בולור: שלוש שכבות", "lines": "review p. 17", "status": "NOT FOUND; מסחר עם המגמה CONFIRMED" },
+  { "n": 46, "topic": "בולור: דימוי הגלישה והכנה", "lines": "review p. 17; check 54", "status": "שם הפרק CONFIRMED; השאר NOT FOUND" },
+  { "n": 47, "topic": "בולור: יום טוב, כניסה חוזרת ומינוף", "lines": "review p. 17-18", "status": "NOT FOUND; בלי מספר הנקודות" },
+  { "n": 48, "topic": "וילט: גרפים וגוף הנר", "lines": "review p. 18; check 56", "status": "NOT FOUND; בלי פרק הזמן של הגרף" },
+  { "n": 49, "topic": "וילט: כלל היציאה מן היתרה", "lines": "review p. 18; check 56", "status": "NOT FOUND; שיטה" },
+  { "n": 50, "topic": "וילט: עסקאות מעטות", "lines": "review p. 18-19", "status": "NOT FOUND; שיטה" },
+  { "n": 51, "topic": "ליביאן: אופק ארוך ובנייה הדרגתית", "lines": "review p. 19-20; check 57", "status": "הפרש הריבית CONFIRMED; השאר NOT FOUND, בלי עסקאות ופרטי משפחה" },
+  { "n": 52, "topic": "איקאו: בחירת מקום וכלים", "lines": "review p. 21-22; check 59", "status": "NOT FOUND; שיטה" },
+  { "n": 53, "topic": "איקאו: גישוש", "lines": "review p. 21; check 59", "status": "גישוש בפקודות CONFIRMED; השאר NOT FOUND" },
+  { "n": 54, "topic": "איקאו: קריאת דיווחים", "lines": "review p. 22", "status": "NOT FOUND; שיטה. הקשר לקמפבל הוא של הסיכום" },
+  { "n": 55, "topic": "הערות הסקירה: הגנה וספר הפקודות", "lines": "review p. 19, 21", "status": "REVIEWER; נשמר מן הנוסח שאושר, מיוחס בגוף לסקירה" },
+  { "n": 56, "topic": "הערת הסקירה: המחיר של כל שיטה", "lines": "review p. 13, 19-21", "status": "REVIEWER; נשמר מן הנוסח שאושר, מיוחס בגוף לסקירה" },
+  { "n": 57, "topic": "הפסקה מתוכננת", "lines": "review p. 10, 17; check 54", "status": "NOT FOUND; שקילת הכלל היא REVIEWER ומיוחסת בגוף" },
+  { "n": 58, "topic": "פרק ההתחלה: הון ומחיה", "lines": "review p. 23; check 61, 62", "status": "קיום הפרק CONFIRMED; תוכנו NOT FOUND, בלי מספר החודשים" },
+  { "n": 59, "topic": "פרק ההתחלה: בדיקה", "lines": "review p. 23; check 62", "status": "NOT FOUND" },
+  { "n": 60, "topic": "פרק ההתחלה: דיג וגלישה", "lines": "review p. 24; check 62", "status": "NOT FOUND; הקשר לבוקר הוא של הסיכום" },
+  { "n": 61, "topic": "פרק ההתחלה: ארגז הכלים", "lines": "review p. 24; check 62", "status": "NOT FOUND" },
+  {
+   "n": 62,
+   "topic": "חשבון ההחזרה מהפסד",
+   "lines": "review p. 23; check 58",
+   "status": "החשבון נכון; לא נאמר מה הספר מדפיס"
+  },
+  {
+   "n": 63,
+   "topic": "איך לקרוא ספר ראיונות",
+   "lines": "review p. 3, 27; check 5",
+   "status": "REVIEWER; מיוחס בגוף לסקירה, נכנס כי בלעדיו התוצאות עלולות להטעות"
+  },
+  {
+   "n": 64,
+   "topic": "סיום",
+   "lines": "notes section 3, What the ideas share",
+   "status": "synthesis from CONFIRMED"
+  }
+ ],
+ "quotes": [
+  {
+   "he": "המסחר הוא קרב בינך לבין השוק",
+   "source": "official site, chapter 1; authors",
+   "en_words": 9
+  },
+  {
+   "he": "אם אתה רוצה לסחור, ההון שלך הוא הכול",
+   "source": "official site, chapter 1; Indi Jones",
+   "en_words": 9
+  },
+  {
+   "he": "ההיפוך קורה רק פעם אחת, אבל ההמשכים קורים כל הזמן",
+   "source": "official site, chapter 1; Ashkan Bolour; המשפט נמשך במקור",
+   "en_words": 11
+  }
+ ],
+ "proportions": "כשליש מן הגוף לשנים עשר השיעורים המאומתים, וכמחצית לדרכי העבודה מן הראיונות ולפרק ההתחלה, שנשענים על הסקירה בלבד. הורחב לפי החלטת אסף מ-26.12.2026 (expand.md).",
+ "background_sources": [
+  "https://www.millionairetradersbook.com/?page_id=6",
+  "https://www.millionairetradersbook.com/?page_id=7",
+  "https://www.millionairetradersbook.com/?page_id=3",
+  "https://www.millionairetradersbook.com/?page_id=5",
+  "https://books.google.com/books/about/Millionaire_Traders.html?id=vv1E0wWv76wC",
+  "https://www.schweitzer-online.de/en/buch/Lien/Millionaire-Traders/9780470452547/B355157/",
+  "https://www.sec.gov/news/testimony/052401tslu.htm"
+ ],
+ "advice_risk_handling": "כל כלל מיוחס לסוחר. אין פנייה למאזין בענייני השקעות. תוצאות מוצגות כדיווח עצמי. הושמטו פרטים אישיים ופרטים שלא אומתו.",
+ "conflicts_with_previous_summary": [],
+ "confirmed_from_previous_summary": [],
+ "book_internal_notes": [
+  "כותרת השיעור של הרנקר אומרת להגדיל פי שלושה פעמיים; לפי הבדיקה החוזרת, הטקסט שמתחתיה אינו מסביר את הפעם השנייה.",
+  "הסקירה מוסרת שבפרק של הרנקר עצמו מופיעות שלוש הצלחות. לא אומת ולא נכנס.",
+  "שמות מאויתים אחרת במקור: Bolour / Balour, Willette / Willitte, Franki / Frank Law."
+ ],
+ "glossary_candidates": [
+  {
+   "en": "Dana Allen",
+   "he": "דן אלן",
+   "note": "מרואיין; שם מלא תמיד"
+  },
+  {
+   "en": "Rob Booker",
+   "he": "רוֹבּ בּוּקֶר",
+   "note": "כבר במילון; להוסיף scope"
+  },
+  {
+   "en": "Chuck Hays",
+   "he": "צ'אק הייז",
+   "note": "מרואיין"
+  },
+  {
+   "en": "Hoosain Harneker",
+   "he": "הוסיין הרנקר",
+   "note": "מרואיין; ההגייה לא אומתה"
+  },
+  {
+   "en": "Franki Law",
+   "he": "פרנקי לוֹ",
+   "note": "תמיד בשם המלא ובניקוד, לפי audio-01. להאזין לדגימה"
+  },
+  {
+   "en": "Indi Jones",
+   "he": "אינדי ג'ונס",
+   "note": "מרואיין"
+  },
+  {
+   "en": "Roland Campbell",
+   "he": "רולנד קמפבל",
+   "note": "מרואיין"
+  },
+  {
+   "en": "Tyrone Ball",
+   "he": "טיירון בּוֹל",
+   "note": "תמיד בשם המלא ובניקוד, לפי audio-02"
+  },
+  {
+   "en": "Ashkan Bolour",
+   "he": "אשקן בולור",
+   "note": "ההגייה לא אומתה"
+  },
+  {
+   "en": "Paul Willette",
+   "he": "פול וילט",
+   "note": "ההגייה לא אומתה"
+  },
+  {
+   "en": "Marcelino Livian",
+   "he": "מרסלינו ליביאן",
+   "note": "ההגייה לא אומתה"
+  },
+  {
+   "en": "Steven Ickow",
+   "he": "סטיבן איקאו",
+   "note": "ההגייה לא אומתה"
+  },
+  {
+   "en": "averaging in",
+   "he": "כניסה מדורגת",
+   "note": "תוספות שתוכננו מראש"
+  },
+  {
+   "en": "averaging down",
+   "he": "מיצוע כלפי מטה",
+   "note": "תוספת לעסקה מפסידה"
+  },
+  {
+   "en": "uncle point",
+   "he": "נקודת כניעה",
+   "note": "מחיר יציאה שנקבע מראש"
+  },
+  {
+   "en": "order book",
+   "he": "ספר הפקודות",
+   "note": "מוסבר בגוף"
+  }
+ ],
+ "word_count_estimate": 3500
+}
