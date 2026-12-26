@@ -376,6 +376,9 @@
    {"file": "the-new-trading-for-a-living-study-guide.pdf", "edition": "Study Guide, 2014", "text": "text", "pages": 162, "on_hold": true, "checked": "2026-12-18"},
    {"file": "the-new-trading-for-a-living.pdf", "edition": "2014", "text": "text", "pages": 303, "on_hold": true, "checked": "2026-12-18"}
   ],
+  "the-psychology-of-money": [
+   {"file": "the-psychology-of-money.pdf", "edition": "Harriman House, 2020", "text": "text", "pages": 255, "primary": true, "checked": "2026-12-26"}
+  ],
   "the-sensible-guide-to-forex": [
    {"file": "the-sensible-guide-to-forex.pdf", "edition": "2012", "text": "text", "pages": 367, "primary": true, "checked": "2026-12-18"}
   ],
