@@ -10,7 +10,7 @@ category: trading-hedge-funds
 status: planned
 blurb: "בריאן דולן מסביר לסוחר הפרטי איך שוק המטבעות עובד ומה מזיז את השערים. הוא מתאר עסקה כרצף של שלבים, מתוכנית וכניסה ועד יציאה ובדיקה לאחור, ומדגיש את הסיכון שבמינוף."
 note: "מבוא לשוק המט\"ח"
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-26
 ---
 

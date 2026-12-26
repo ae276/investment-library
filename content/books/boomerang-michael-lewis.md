@@ -14,7 +14,7 @@ audio:
   file: boomerang-michael-lewis.mp3
 cover: boomerang-michael-lewis.jpg
 added: 2026-11-17
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-26
 ---
 
