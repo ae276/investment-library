@@ -1,0 +1,163 @@
+{
+  "book": "a-complete-guide-to-technical-trading-tactics",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, במשלב כתוב ואחיד, והשמות ושמות התבניות תואמים למילון ולסיכומים הקיימים. יש שני משפטים שקשה או אפשר לטעות בהבנתם (הטכניקה של פרסון בפרק השישי, ותיאור הפטיש), ומעט תיקוני ניסוח נקודתיים.",
+  "glossary_candidates": [],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 20, "quote": "את מה שנקרא כאן שיטת נקודות הציר של פרסון" },
+      "problem": "המשפט לא מובן בהאזנה: לא ברור מה פירוש 'מה שנקרא כאן' ומי קורא כך. לפי הסקירה מדובר בטכניקה בעלת שם לועזי, והניסוח העברי נשמע כמו שם שהספר או הסיכום נתנו לה.",
+      "evidence": { "url": "/home/claude/rank/b18/notes/a-complete-guide-to-technical-trading-tactics.md", "excerpt": "Say P3T, not T3P, and do not explain what the letters stand for" },
+      "proposal": { "old": "בונה פרסון על הרמות האלה את מה שנקרא כאן שיטת נקודות הציר של פרסון.", "new": "בונה פרסון על הרמות האלה טכניקה משלו." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 10, "quote": "ומרמז שהמחירים הנמוכים נדחו עד סוף היום" },
+      "problem": "'נדחו עד סוף היום' נשמע כמו 'נדחו לסוף היום' (נדחו במועד). הכוונה היא שהשוק לא נשאר במחירים הנמוכים עד הסגירה.",
+      "proposal": { "old": "ומרמז שהמחירים הנמוכים נדחו עד סוף היום.", "new": "ומרמז שהשוק דחה את המחירים הנמוכים עוד לפני סוף היום." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "הוא מתחיל בשאלה מה בעצם סוחרים" },
+      "problem": "חסרה מילת היחס ('סוחרים ב'). בלי הניקוד 'מה בעצם סוחרים' נשמע גם כשאלה על הסוחרים עצמם.",
+      "proposal": { "old": "בשאלה מה בעצם סוחרים,", "new": "בשאלה במה בעצם סוחרים," },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "מי שנכנס למעלית בכיוון הלא נכון יכול לצאת ממנה, והוא לא חייב לקנות אותה" },
+      "problem": "'נכנס למעלית בכיוון הלא נכון' ו'לא חייב לקנות אותה' קשים להבנה בהאזנה ראשונה.",
+      "proposal": { "old": "מי שנכנס למעלית בכיוון הלא נכון יכול לצאת ממנה, והוא לא חייב לקנות אותה.", "new": "מי שעלה על מעלית שנוסעת בכיוון הלא נכון יכול לצאת ממנה, בלי שיצטרך להיות בעליה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "בגרסה של פסגה" },
+      "problem": "'בגרסה של פסגה' מגושם.",
+      "proposal": { "old": "בגרסה של פסגה,", "new": "בגרסה שמופיעה בפסגה," },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ורושם רק שינויי מחיר מעל גודל שנקבע" },
+      "problem": "'שינויי מחיר מעל גודל' אינו ניסוח תקין, ואפשר להבין ממנו ששינוי בגודל שנקבע בדיוק אינו נרשם. בסקירה: שינויים שהגיעו לגודל שנקבע.",
+      "proposal": { "old": "ורושם רק שינויי מחיר מעל גודל שנקבע.", "new": "ורושם רק שינויי מחיר שהגיעו לגודל שנקבע." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "עלייה במחיר עם פחות חוזים פתוחים" },
+      "problem": "'עלייה עם פחות חוזים' לא ברור: הכוונה לעלייה שמלווה בירידה במספר החוזים.",
+      "proposal": { "old": "עלייה במחיר עם פחות חוזים פתוחים", "new": "עלייה במחיר שמלווה בירידה במספר החוזים הפתוחים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "לרמות השניות צריך את הטווח" },
+      "problem": "'צריך את' הוא משלב מדובר.",
+      "proposal": { "old": "לרמות השניות צריך את הטווח,", "new": "לרמות השניות נדרש הטווח," },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "באותו פרק הוא מצרף גם דיון בניהול סיכונים" },
+      "problem": "'הוא' מתייחס לכאורה לסוחר שבמשפטים הקודמים, והכוונה לפרסון.",
+      "proposal": { "old": "באותו פרק הוא מצרף גם דיון בניהול סיכונים.", "new": "באותו פרק מצרף פרסון גם דיון בניהול סיכונים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "גאן חיפש קשרים בין מחיר לזמן ומספרי מפתח" },
+      "problem": "אפשר להבין 'קשרים בין מחיר לבין זמן ומספרי מפתח'. שני הדברים שגאן חיפש מתערבבים.",
+      "proposal": { "old": "גאן חיפש קשרים בין מחיר לזמן ומספרי מפתח.", "new": "גאן חיפש מספרי מפתח, וקשרים בין מחיר לזמן." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "שנוח מדי להתאים אותם לגרף" },
+      "problem": "'נוח מדי' אינו הצירוף הטבעי כאן. הכוונה ל'קל מדי'.",
+      "proposal": { "old": "שנוח מדי להתאים אותם לגרף", "new": "שקל מדי להתאים אותם לגרף" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "היא מסמנת סיכון, והמחיר הוא שצריך לאשר אותו" },
+      "problem": "'והמחיר הוא ש' נשמע בהאזנה כמו 'המחיר (העלות) הוא ש...'.",
+      "proposal": { "old": "והמחיר הוא שצריך לאשר אותו.", "new": "ותנועת המחיר היא שצריכה לאשר אותו." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "לפי הסקירה, הבעיה היא שעצירות" },
+      "problem": "'הבעיה' מופיעה בלי שהוזכרה קודם בעיה, והמשפט הקודם ('מתייחס גם למקום שבו מציבים') לא אומר שיש קושי.",
+      "proposal": { "old": "לפי הסקירה, הבעיה היא שעצירות", "new": "לפי הסקירה, הקושי במקום כזה הוא שעצירות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "ההסתייגות השנייה היא על אישורים" },
+      "problem": "'הסתייגות על' לא תקין, ואינו מקביל ל'הראשונה נוגעת ל'.",
+      "proposal": { "old": "ההסתייגות השנייה היא על אישורים.", "new": "ההסתייגות השנייה נוגעת לאישורים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 9, "quote": "איפה נסגר היום, כמה רחוק זז המחיר, והיכן הוא שהה" },
+      "problem": "'כמה רחוק זז' מדובר, ו'איפה' ו'היכן' מתחלפים באותו משפט.",
+      "proposal": { "old": "איפה נסגר היום, כמה רחוק זז המחיר, והיכן הוא שהה.", "new": "היכן נסגר היום, איזה מרחק עבר המחיר, והיכן הוא שהה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 11, "quote": "ולכן אין לו כמעט גוף" },
+      "problem": "סדר מילים טבעי יותר: 'כמעט אין לו גוף'.",
+      "proposal": { "old": "ולכן אין לו כמעט גוף.", "new": "ולכן כמעט אין לו גוף." },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 35, "quote": "בפער רכש שורי" },
+      "problem": "'פער' משמש בפרק החמישי ל-gap בגרף, וכאן ל-spread באופציות. 'מרווח רכש שורי' ימנע בלבול, אבל 'פער רכש' כבר משמש בסיכומים אחרים בספרייה, ולכן ההכרעה לעורך.",
+      "proposal": { "old": "בפער רכש שורי", "new": "במרווח רכש שורי" },
+      "confidence": 0.5
+    }
+  ]
+}
