@@ -1,0 +1,24 @@
+{
+  "book": "technical-analysis-and-stock-market-profits",
+  "round": 2,
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 4,
+    "language": 4,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "לא נפתחו שוב במקור: פרינסטון, הבנק הפדרלי, המדד, שנת הפטירה והגיל. הם נשענים על הערות האימות."
+  ],
+  "summary": "verify-01 נסגר: 'לפחות' נמחקה מפסקה 20, והתנאי תואם למאמר של Brandt שנפתח בסבב 1. השוואה לנוסח של סבב 1 הראתה שזה השינוי היחיד בקובץ, ו-lint נקי. דיוק 4 בגלל שאלת השנה והכותרת המשנית הפתוחה (q3); מבנה 4 בגלל structure-06 שנדחה; לשון 4 בגלל language-05/06 שנדחו ו-q4 הפתוחה."
+}
