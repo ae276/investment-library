@@ -1,0 +1,154 @@
+{
+  "book": "long-term-secrets-to-short-term-trading",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, במשלב אחיד ומתאימה להקראה, והשמות שבמילון המאושר כתובים בצורתם הקנונית. נשארו תיקונים נקודתיים: כמה ניסוחים מעורפלים (בעיקר במדד שמשווה בין שווקים), כמה מילים שנקראות בשתי דרכים, ומעט ליטושי משלב.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "נחלש בזמן האחרון לעומת הקצב הארוך יותר שלו" },
+      "problem": "\"הקצב הארוך יותר שלו\" אינו מובן בקריאה ראשונה: קצב אינו ארוך. הכוונה לקצב בטווח ארוך יותר.",
+      "proposal": { "old": "לעומת הקצב הארוך יותר שלו", "new": "לעומת הקצב שלו בטווח ארוך יותר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "מעבר מצד לצד מסמן שהמאזן בין שני השווקים משתנה" },
+      "problem": "\"מעבר מצד לצד\" בלי שנאמר קודם אילו צדדים. המאזין לא יודע מה עובר. ההצעה נשענת על המשפט הקודם (מתחזק או נחלש).",
+      "proposal": { "old": "מעבר מצד לצד מסמן שהמאזן", "new": "מעבר מהתחזקות להיחלשות, או להפך, מסמן שהמאזן" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "הוא ספר ימים כאלה בתשעה שווקי סחורות" },
+      "problem": "\"הוא ספר\" בלי ניקוד נקרא בקלות כ\"הוא ספר\" (book), והמשפט מתבהר רק בהמשכו.",
+      "proposal": { "old": "הוא ספר ימים כאלה", "new": "הוא מנה ימים כאלה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "לזהות מתי הם הרחיקו מדי ומתי הם חוזרים" },
+      "problem": "\"הרחיקו מדי\" בלי \"לכת\" אינו תקני במשמעות של התרחקות.",
+      "proposal": { "old": "מתי הם הרחיקו מדי", "new": "מתי הם התרחקו מדי" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "הסביר את ההיגיון כאילו השוק אומר" },
+      "problem": "\"הסביר את ההיגיון כאילו\" הוא צירוף שבור.",
+      "proposal": { "old": "הסביר את ההיגיון כאילו השוק אומר", "new": "הסביר את ההיגיון כך, כאילו השוק אומר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 60, "quote": "הוא מגדיר את מבנה השוק בכלל פשוט" },
+      "problem": "\"בכלל פשוט\" נשמע בהקראה כ\"בִּכלל\" (at all) ולא \"בעזרת כלל\".",
+      "proposal": { "old": "את מבנה השוק בכלל פשוט", "new": "את מבנה השוק בעזרת כלל פשוט" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "צבירה של עוד ועוד אינדיקציות אינה מוכיחה את העסקה" },
+      "problem": "\"אינדיקציות\" היא מילה לועזית, ובהקשר של מסחר הכוונה לאינדיקטורים, כלומר מדדים טכניים.",
+      "proposal": { "old": "עוד ועוד אינדיקציות", "new": "עוד ועוד אינדיקטורים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "הקו התחתון משמש לכניסה והעליון ליעד" },
+      "problem": "\"הקו התחתון\" מופיע בלי שנאמר שהממוצעים יוצרים קווים. בנוסף \"הקו התחתון\" הוא ביטוי שמשמעותו \"השורה התחתונה\".",
+      "proposal": { "old": "הקו התחתון משמש לכניסה והעליון ליעד", "new": "ממוצע המחירים הנמוכים משמש לכניסה, וממוצע הגבוהים ליעד" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "את זה מספרים שם דברי המבוא והמראיין" },
+      "problem": "דברי מבוא אינם \"מספרים\" לצד אדם. הניסוח מגושם.",
+      "proposal": { "old": "את זה מספרים שם דברי המבוא והמראיין, ולא ויליאמס.", "new": "זה נאמר שם בדברי המבוא ומפי המראיין, ולא מפי ויליאמס." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 6, "quote": "אלא של אדם שמעולם לא פגש" },
+      "problem": "אפשר לשמוע שהאדם הוא שמעולם לא פגש.",
+      "proposal": { "old": "אלא של אדם שמעולם לא פגש", "new": "אלא של אדם שהוא עצמו לא פגש מעולם" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 6, "quote": "העבודה הזאת לקחה חמש עד שש שעות בכל לילה" },
+      "problem": "\"לקחה\" במשמעות של משך זמן שייך למשלב מדובר.",
+      "proposal": { "old": "העבודה הזאת לקחה חמש", "new": "העבודה הזאת ארכה חמש" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 16, "quote": "עשויה להיות אם כך סימן של כוח" },
+      "problem": "\"אם כך\" בלי פסיקים נקרא בהקראה כתנאי.",
+      "proposal": { "old": "עשויה להיות אם כך סימן", "new": "עשויה להיות, אם כך, סימן" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 59, "quote": "פועלות ממש טוב, ואז מתפרקות" },
+      "problem": "\"ממש טוב\" מדובר. אם זה תרגום מכוון של לשון מדוברת בציטוט, אפשר להשאיר.",
+      "proposal": { "old": "פועלות ממש טוב", "new": "פועלות היטב ממש" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 26, "quote": "זו אותה טענה מן הפרק הראשון, כשהפעם היא נבדקת" },
+      "problem": "\"כשהפעם\" הוא חיבור מדובר.",
+      "proposal": { "old": "כשהפעם היא נבדקת", "new": "אלא שהפעם היא נבדקת" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 38, "quote": "את המחירים קובעת שיטת שלוש העמודות" },
+      "problem": "\"עמודות\" (bars בגרף) לא הוסבר, והמאזין עלול לא להבין. אפשר להוסיף הסבר קצר בשימוש הראשון.",
+      "proposal": { "old": "את המחירים קובעת שיטת שלוש העמודות:", "new": "את המחירים קובעת שיטת שלוש העמודות, שכל אחת מהן מייצגת פרק זמן אחד בגרף:" },
+      "confidence": 0.5
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Brenda Jubin", "he": "ברנדה ג'ובין", "variants": [] },
+    { "en": "Andrea Unger", "he": "אנדריאה אונגר", "variants": [] },
+    { "en": "Gil Haller", "he": "גיל הלר", "variants": [] },
+    { "en": "Smash Day", "he": "יום הניפוץ", "variants": [] },
+    { "en": "Specialists' Trap", "he": "מלכודת המומחים", "variants": [] },
+    { "en": "Oops!", "he": "אוּפְּס", "variants": ["אופס"] },
+    { "en": "Greatest Swing Value", "he": "ערך התנודה הגדול ביותר", "variants": [] },
+    { "en": "volatility breakout", "he": "פריצת תנודתיות", "variants": [] },
+    { "en": "bailout exit", "he": "יציאת חילוץ", "variants": [] }
+  ]
+}
