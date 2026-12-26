@@ -1,0 +1,292 @@
+{
+  "book": "oaktree",
+  "reviewer": "language",
+  "run": "batch-17",
+  "scores": { "language": 3 },
+  "summary": "העברית ברובה בהירה, טבעית ואחידה במשלב, ותעתיקי השמות שבמילון תקינים. שתי בעיות major מאותו סוג: שם המדד אס אנד פי חמש מאות נדבק לאחוז שאחריו ונשמע כמספר אחר. לצדן שגיאות נקודתיות בדקדוק, בהתאמה ובניסוח. נשארו גם הערות סגנון קטנות שלא נרשמו כדי לא לחרוג מ-40 ממצאים.",
+  "glossary_candidates": [
+    { "en": "Oaktree", "he": "אוקטרי", "variants": ["אוק טרי", "אוקטרי קפיטל"] },
+    { "en": "Brookfield", "he": "ברוקפילד", "variants": [] },
+    { "en": "Bruce Karsh", "he": "ברוס קארש", "variants": [] },
+    { "en": "Sheldon Stone", "he": "שלדון סטון", "variants": [] },
+    { "en": "Andrew Marks", "he": "אנדרו מארקס", "variants": [] },
+    { "en": "Claude (Anthropic)", "he": "קלוד", "variants": [] },
+    { "en": "Anthropic", "he": "אנתרופיק", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 22, "quote": "הניב מדד אס אנד פי חמש מאות שבעים וארבעה אחוזים במצטבר" },
+      "problem": "בהאזנה נשמע 'חמש מאות שבעים וארבעה אחוזים' (574) ולא 74 אחוזים. שם המדד והנתון נדבקים, והמשמעות משתנה.",
+      "proposal": { "old": "הניב מדד אס אנד פי חמש מאות שבעים וארבעה אחוזים במצטבר", "new": "הניב מדד אס אנד פי חמש מאות תשואה מצטברת של שבעים וארבעה אחוזים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 27, "quote": "איבד מדד אס אנד פי חמש מאות ארבעים ושישה אחוזים, ומדד נאסדק שמונים" },
+      "problem": "אותה בעיה: נשמע '546 אחוזים'. גם 'ומדד נאסדק שמונים' קטוע.",
+      "proposal": { "old": "איבד מדד אס אנד פי חמש מאות ארבעים ושישה אחוזים, ומדד נאסדק שמונים", "new": "איבד מדד אס אנד פי חמש מאות כמעט מחצית משוויו, ארבעים ושישה אחוזים, ומדד נאסדק איבד שמונים אחוזים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 42, "quote": "על אירועים שהמודלים צפו פעם בעשרת אלפים שנה" },
+      "problem": "המשפט אומר שהמודלים צפו פעם בעשרת אלפים שנה. הכוונה: לפי המודלים האירועים אמורים לקרות בתדירות כזאת. 'צפו' גם נקרא בשתי דרכים.",
+      "proposal": { "old": "על אירועים שהמודלים צפו פעם בעשרת אלפים שנה", "new": "על אירועים שלפי המודלים אמורים לקרות פעם בעשרת אלפים שנה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 60, "quote": "מופיע שחזור של השיחות האופייניות ביניהן" },
+      "problem": "התאמה במין: מדובר באב ובבן, ולכן 'ביניהם'.",
+      "proposal": { "old": "השיחות האופייניות ביניהן", "new": "השיחות האופייניות ביניהם" },
+      "confidence": 0.98
+    },
+    {
+      "id": "language-05", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 57, "quote": "כתבה מפורסמת של ביזנס וויק, מוות המניות" },
+      "problem": "בסמיכות הצורה היא 'מות', לא 'מוות'.",
+      "proposal": { "old": "מוות המניות", "new": "מות המניות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-06", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 5, "quote": "אחרים פגעו בעצמם באסון שהתרחש מדי פעם" },
+      "problem": "'פגעו בעצמם באסון' אינו צירוף עברי, וקשה להבינו בקריאה ראשונה.",
+      "proposal": { "old": "אחרים פגעו בעצמם באסון שהתרחש מדי פעם, והיא לא", "new": "אחרים המיטו על עצמם מדי פעם אסון, והיא לא" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 7, "quote": "טניסאי שנשבע לא לפסול אף הגשה" },
+      "problem": "שחקן אינו 'פוסל' הגשה (השופט פוסל). הכוונה: לא להחטיא.",
+      "proposal": { "old": "לא לפסול אף הגשה", "new": "לא להחטיא אף הגשה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-08", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 1, "quote": "כמייסד שותף וכיושב ראש עמית" },
+      "problem": "'יושב ראש עמית' אינו מונח מקובל.",
+      "proposal": { "old": "וכיושב ראש עמית", "new": "וכיושב ראש משותף" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 12, "quote": "אינו יודע מה היה אתמול הסיכוי שיגיע" },
+      "problem": "'שיגיע' אינו ברור: הגשם 'יורד'.",
+      "proposal": { "old": "אינו יודע מה היה אתמול הסיכוי שיגיע", "new": "אינו יודע מה היה אתמול הסיכוי שירד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-10", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 12, "quote": "ההסתברות להפסד אינה מדידה יותר מההסתברות לגשם" },
+      "problem": "תרגום צמוד מאנגלית. בהאזנה אפשר לשמוע 'אינה מדידה' כשם עצם ו'יותר' כהשוואה הפוכה. זהו ציטוט, ולכן המשמעות נשמרת במדויק.",
+      "proposal": { "old": "ההסתברות להפסד אינה מדידה יותר מההסתברות לגשם", "new": "את ההסתברות להפסד אפשר למדוד לא יותר משאפשר למדוד את ההסתברות לגשם" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-11", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 13, "quote": "מה עושים עם דבר שאין לו מידה" },
+      "problem": "'דבר שאין לו מידה' אינו מובן. הכוונה: דבר שאי אפשר למדוד.",
+      "proposal": { "old": "עם דבר שאין לו מידה", "new": "עם דבר שאי אפשר למדוד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-12", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 17, "quote": "וכזאת כמעט איש אינו מצליח לחזות" },
+      "problem": "'תחזית ... לחזות': מה שמנסים לחזות הוא השינוי, לא התחזית.",
+      "proposal": { "old": "וכזאת כמעט איש אינו מצליח לחזות", "new": "ושינוי כזה כמעט איש אינו מצליח לחזות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 18, "quote": "מומחיות היא צרה מכפי שנדמה" },
+      "problem": "בהאזנה 'צרה' עלולה להישמע כ'צָרָה' (בעיה).",
+      "proposal": { "old": "מומחיות היא צרה מכפי שנדמה", "new": "תחומה של מומחיות מוגבל יותר מכפי שנדמה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 24, "quote": "הוא מנה חמש קריאות כאלה בכחמישים שנה" },
+      "problem": "'קריאות' הוא שאילה מאנגלית (calls), ובהאזנה נשמע כקריאת טקסט.",
+      "proposal": { "old": "הוא מנה חמש קריאות כאלה בכחמישים שנה", "new": "הוא מנה חמש הכרעות כאלה בכחמישים שנה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 24, "quote": "ושכתב כל אחד מהם בחשש גדול" },
+      "problem": "'ושכתב' נשמע כפועל 'שִׁכְתֵּב'.",
+      "proposal": { "old": "ושכתב כל אחד מהם בחשש גדול", "new": "ושאת כל אחד מהם כתב בחשש גדול" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 25, "quote": "הוא נכתב אחרי שקרא ספר של אדוארד צ'נסלור" },
+      "problem": "הנושא מתחלף באמצע המשפט: 'הוא' הוא המזכר, ו'שקרא' הוא מארקס.",
+      "proposal": { "old": "הוא נכתב אחרי שקרא ספר של אדוארד צ'נסלור", "new": "מארקס כתב אותו אחרי שקרא ספר של אדוארד צ'נסלור" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-17", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 28, "quote": "ולא על כסף לווה" },
+      "problem": "'כסף לווה' נשמע כ'לוֶֹה' (מי שלווה). 'כסף שאול' ברור. אותו צירוף גם בפסקאות 38 ו-45.",
+      "proposal": { "old": "ולא על כסף לווה", "new": "ולא על כסף שאול" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-18", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 38, "quote": "שהושחתה בגלל גודל ובגלל כסף לווה" },
+      "problem": "כמו language-17. להחליט על שלושת המקומות יחד.",
+      "proposal": { "old": "בגלל גודל ובגלל כסף לווה", "new": "בגלל גודל ובגלל כסף שאול" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-19", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 45, "quote": "מינוף הוא השקעה בכסף לווה" },
+      "problem": "כמו language-17.",
+      "proposal": { "old": "השקעה בכסף לווה", "new": "השקעה בכסף שאול" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-20", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 45, "quote": "תנודתיות ועוד מינוף שווים דינמיט" },
+      "problem": "בניסוח של משוואה אומרים 'שווה', ו'שווים' נשמע כתואר (בעלי ערך).",
+      "proposal": { "old": "תנודתיות ועוד מינוף שווים דינמיט", "new": "תנודתיות ועוד מינוף שווה דינמיט" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-21", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 29, "quote": "מיתון אינו הכרחי" },
+      "problem": "'מיתון אינו הכרחי' נשמע כ'אין צורך במיתון'. לפי ההערות הטענה היא שלא חייב להיות מיתון.",
+      "evidence": { "url": "book-copy", "excerpt": "There need not be a recession (oaktree-3.md:297, תיאור בהערות)" },
+      "proposal": { "old": "מיתון אינו הכרחי", "new": "לא חייב לבוא מיתון" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-22", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 32, "quote": "מארקס גם גילה את העניין של ביתו" },
+      "problem": "'העניין של ביתו' נשמע כענייני משפחה. הכוונה לאינטרס של החברה שלו.",
+      "proposal": { "old": "מארקס גם גילה את העניין של ביתו", "new": "מארקס גם גילה שלחברה שלו יש עניין בתחום" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-23", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 39, "quote": "אוקטרי עצמה איבדה כך הלוואה לחברה פושטת רגל" },
+      "problem": "'איבדה הלוואה' נשמע כהפסד כספי. הכוונה שהעסקה עברה למתחרה.",
+      "proposal": { "old": "איבדה כך הלוואה לחברה פושטת רגל", "new": "הפסידה כך למתחרה עסקת הלוואה לחברה פושטת רגל" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-24", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 40, "quote": "הוא לא עבר בדרך כלל בהרבה את השמונים" },
+      "problem": "אחרי 'שנות השמונים' באותו משפט, 'את השמונים' נשמע כעשור.",
+      "proposal": { "old": "לא עבר בדרך כלל בהרבה את השמונים", "new": "לא עבר בדרך כלל בהרבה את שמונים האחוזים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-25", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 51, "quote": "חזר לבמה לשתי דקות ותיקן. אלה עניינים לטווח קצר" },
+      "problem": "לא ברור ש'אלה עניינים לטווח קצר' הוא תוכן התיקון.",
+      "proposal": { "old": "חזר לבמה לשתי דקות ותיקן. אלה עניינים לטווח קצר.", "new": "חזר לבמה לשתי דקות ותיקן: אלה עניינים לטווח קצר." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-26", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 51, "quote": "במזכר שבו הוא מבקש לחלוק" },
+      "problem": "שאר המזכרים נקראים בשמם. כאן השם מתורגם כתיאור, והמאזין לא יבין שזו כותרת.",
+      "proposal": { "old": "במזכר שבו הוא מבקש לחלוק", "new": "במזכר אני מבקש לחלוק" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-27", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 56, "quote": "נכס שאינו מפיק מזומן אין מול מה למדוד" },
+      "problem": "תחביר שבור, וקשה להבנה בקריאה ראשונה.",
+      "proposal": { "old": "נכס שאינו מפיק מזומן אין מול מה למדוד", "new": "לנכס שאינו מפיק מזומן אין אמת מידה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-28", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 59, "quote": "הוא גם הסביר למה הציד הישן נעשה קשה" },
+      "problem": "'הציד הישן' אינו מובן בלי הקשר, ו'ציד' נקרא גם כ'צַיִד' וגם כ'צַיָּד'.",
+      "proposal": { "old": "למה הציד הישן נעשה קשה", "new": "למה קשה היום למצוא מציאות כמו פעם" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-29", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 59, "quote": "במחיר של רווח של שנה אחת" },
+      "problem": "שרשרת 'של' מסורבלת.",
+      "proposal": { "old": "במחיר של רווח של שנה אחת", "new": "במחיר ששווה לרווח של שנה אחת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-30", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 61, "quote": "אמרה ישנה שלו, שמי שמוכר חצי" },
+      "problem": "'אמרה' נקרא קודם כפועל (אָמְרָה).",
+      "proposal": { "old": "אמרה ישנה שלו", "new": "פתגם ישן שלו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-31", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 67, "quote": "אלה היו עשרים עד שלושים אחוזים מההלוואות הישירות" },
+      "problem": "'אלה' מוסב על חברות, אבל חברות אינן אחוז מההלוואות. הכוונה להלוואות לחברות כאלה.",
+      "proposal": { "old": "אלה היו עשרים עד שלושים אחוזים מההלוואות הישירות", "new": "הלוואות לחברות כאלה היו עשרים עד שלושים אחוזים מההלוואות הישירות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-32", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 66, "quote": "קרוב יותר ממה שהיה בעבר למה שמצפים ממניות" },
+      "problem": "סדר מילים מגושם, וקשה להבין מה קרוב למה.",
+      "proposal": { "old": "קרוב יותר ממה שהיה בעבר למה שמצפים ממניות", "new": "תשואה קרובה מבעבר למה שמצפים ממניות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-33", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 58, "quote": "בכל מחלקה שבה הוא מוצג" },
+      "problem": "'מחלקה שבה הוא מוצג' אינו ברור להאזנה.",
+      "proposal": { "old": "בכל מחלקה שבה הוא מוצג", "new": "בכל קטגוריה שאליה משייכים אותו" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-34", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 7, "quote": "במזכר ההמשך של להעז להיות גדול" },
+      "problem": "המזכר להעז להיות גדול מוצג רק בפסקה 47, ולכן המאזין לא יזהה את השם.",
+      "proposal": { "old": "במזכר ההמשך של להעז להיות גדול", "new": "במזכר ההמשך למזכר להעז להיות גדול, שעוד יוזכר כאן" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-35", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 9, "quote": "מארקס כתב, בלשונו:" },
+      "problem": "'כתב, בלשונו' כפול.",
+      "proposal": { "old": "מארקס כתב, בלשונו:", "new": "בלשונו של מארקס:" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-36", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 17, "quote": "העמידה את העמדה במבחן קיצוני" },
+      "problem": "'העמידה את העמדה' צורם בהקראה.",
+      "proposal": { "old": "העמידה את העמדה במבחן קיצוני", "new": "הציבה את העמדה הזאת במבחן קיצוני" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-37", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 14, "quote": "מחיר שאיש אינו מצטט נראה רגוע" },
+      "problem": "'לצטט מחיר' הוא לשון מקצועית מתורגמת, ובהאזנה נשמע כציטוט.",
+      "proposal": { "old": "מחיר שאיש אינו מצטט", "new": "מחיר שאינו מתפרסם" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-38", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 38, "quote": "ובתוך ימים תוקן ההפסד" },
+      "problem": "'תוקן ההפסד' נשמע כאילו ההפסד נפתר. הכוונה שההודעה עודכנה.",
+      "proposal": { "old": "תוקן ההפסד", "new": "עודכן ההפסד" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-39", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 14, "quote": "הפנה מארקס את ההבחנה הזאת אל נכסים" },
+      "problem": "בפסקה הקודמת לא הוצגה 'הבחנה' בשם, ו'להפנות אל' אינו הצירוף המתאים.",
+      "proposal": { "old": "הפנה מארקס את ההבחנה הזאת אל נכסים שאינם נסחרים", "new": "החיל מארקס את הרעיון הזה על נכסים שאינם נסחרים" },
+      "confidence": 0.65
+    }
+  ]
+}

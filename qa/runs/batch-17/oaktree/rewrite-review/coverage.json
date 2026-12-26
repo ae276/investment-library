@@ -1,0 +1,118 @@
+{
+  "book": "oaktree",
+  "reviewer": "coverage",
+  "scores": { "coverage": 3, "structure": 4 },
+  "summary": "מקור המבנה: אין ספר ואין תוכן עניינים. המבנה נלקח מדף ההקדמה לאוסף The Best of (https://www.oaktreecapital.com/insights/memo/the-best-of, נבדק גם ב-WebFetch), שמחלק את המזכרים לעקרונות מתמשכים (חשיבה מדרגה שנייה, שליטה בסיכון, מחזורים, חוסר התוחלת של תחזיות מאקרו) ולאירועים גדולים (בועת האינטרנט, המשבר הפיננסי, שינוי הריבית ב-2022), ומקובצי ההערות oaktree-1 עד 4. הרעיונות המרכזיים: סיכון הוא הפסד ולא תנודתיות (פסקאות 10-13, מכוסה); גבולות הידיעה ושתי האסכולות (15-19, מכוסה); מחזורים, אשראי ומטוטלת (20-22, 39-43, מכוסה); להימנע ממפסידים וגבולות הכלל (4-9, מכוסה); להיות שונה וטעויות של אחרים (47-51, מכוסה); מחיר מול ערך והמפנה של 2021 (55-62, מכוסה); החלטה מול תוצאה ומזל (52-55, מכוסה); בועות מ-2000 עד הבינה המלאכותית (24-36, מכוסה בהרחבה); המשבר (37-46, מכוסה); חוב, מינוף וריבית (45, 63-68, מכוסה); חשיבה מדרגה שנייה ויתרון מול הקונסנזוס (חסר). מספר מילים: לא נמסרה לי ספירה מכנית ואין לי Bash; rewrite-map.json מעריך כ-6,600 מילים (הערכה), בטווח 3,000-7,000. 70 פסקאות. פתיחה וסיום קיימים. החפיפה עם שני הספרים מתונה ברובה.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "major",
+      "location": { "paragraph": 50, "quote": "כדי שאחד יקנה בזול, מישהו חייב למכור בזול מדי" },
+      "problem": "חשיבה מדרגה שנייה אינה מוזכרת בסיכום. מארקס מונה אותה ראשונה בין האמיתות המתמשכות בהקדמה לאוסף, והיא חוזרת ב-It's Not Easy (2015) וב-I Beg to Differ (2022), ששניהם ברשימת המקורות. גם ההבחנה מ-2001 שלפיה שוק יעיל הוא מהיר ולא בהכרח צודק, ושכדי לנצח צריך לדעת משהו שאחרים לא יודעים, חסרה. מי שלא קרא את סיכום הספר לא מקבל את הכלי המרכזי שמחבר בין להיות שונה, תחזיות שכבר במחיר ומחיר מול ערך.",
+      "evidence": { "url": "https://www.oaktreecapital.com/insights/memo/the-best-of", "excerpt": "from the need for second-level thinking to the importance of risk control", "notes": "oaktree-1.md:160-162; oaktree-3.md:191; oaktree-4.md:17-22" },
+      "proposal": "פסקה אחת אחרי פסקה 50 (לפני 'ביולי אלפיים עשרים ושתיים'): (א) החשיבה הפשוטה אומרת שזו חברה טובה ולכן כדאי לקנות. מדרגה שנייה שואלת מה כולם חושבים ומה כבר במחיר; אם כולם חושבים שהיא מצוינת, ייתכן שהיא יקרה מדי (It's Not Easy, https://www.oaktreecapital.com/docs/default-source/memos/2015-09-09-its-not-easy.pdf?sfvrsn=47bb0f65_7). (ב) כבר ביולי אלפיים ואחת כתב שיעילות פירושה מהירות ולא צדק, ולכן כדי לנצח צריך דעה שונה מהקונסנזוס וגם נכונה יותר (https://www.oaktreecapital.com/docs/default-source/memos/2001-07-11-whats-it-all-about-alpha.pdf?sfvrsn=13bc0f65_6). לקצר: סיכום הדבר החשוב ביותר מפתח את זה בהרחבה, ואפשר להפנות אליו במשפט.",
+      "confidence": 0.9
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "בסוף המעגל, מי שעוד יש לו כסף יכול לדרוש תשואה נאה." },
+      "problem": "שם המזכר מובא (אפשר להתכונן), אבל המסקנה המעשית שלו לא נאמרת: אי אפשר לדעת מתי יבוא המפנה, אבל אפשר לדעת בערך היכן נמצאים במחזור ולפעול בהתאם. זה אחד הכלים המרכזיים, והוא מופיע כאן רק בעקיפין (מטוטלת, מדידת החום).",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/2001-11-20-you-cant-predict-you-can-prepare.pdf?sfvrsn=bc00f65_6", "excerpt": "we had better have a good idea where we are", "notes": "oaktree-1.md:190, 213" },
+      "proposal": "להוסיף בפסקה 21, אחרי 'תשואה נאה.': 'מכאן המסקנה שבשם המזכר. את מועד המפנה אי אפשר לדעת, אבל אפשר לברר בערך היכן עומדים במחזור, ולהתאים לכך את הזהירות.'",
+      "confidence": 0.8
+    },
+    {
+      "id": "coverage-03",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "הגרסה המלאה ביותר הופיעה ביוני אלפיים וחמש עשרה" },
+      "problem": "ההבחנה בין ירידה זמנית להפסד קבוע, לב ההגדרה של 2015, אינה מוצגת כחלק מהגדרת הסיכון. היא עולה רק כמשפט על הלוואות בפסקה 23.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/2015-06-08-risk-revisited-again.pdf?sfvrsn=7bb70f65_8", "excerpt": "הערות: two routes to permanent loss: a dip the investor makes permanent by selling, or no fundamental recovery", "notes": "oaktree-3.md:149, 153" },
+      "proposal": "להוסיף בפסקה 12 משפט או שניים: הסיכון העיקרי הוא הפסד קבוע, והוא מגיע בשתי דרכים: ירידה זמנית שהמשקיע הופך לקבועה כשהוא מוכר, או השקעה שמסיבות יסודיות לא תתאושש.",
+      "confidence": 0.8
+    },
+    {
+      "id": "coverage-04",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "חלק ניכר מהמזכר מביא את מה שהמודל אמר על התחום" },
+      "problem": "פרופורציה: בינה מלאכותית מקבלת שש פסקאות (31-36), ופסקה שלמה מהן (33) היא בעיקר דברי מודל השפה ולא רעיון של מארקס, וגם פסקה 36 נשענת על ציונים של המודל. לעומת זאת רעיון ליבה (חשיבה מדרגה שנייה) חסר.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/ai-hurtles-ahead.pdf?sfvrsn=a5f12f66_3", "excerpt": "הערות: much of the content is what an AI product said about AI", "notes": "oaktree-4.md:298" },
+      "proposal": "לקצר את פסקה 33 לשלושה משפטים (שלוש המדרגות, וההחלפה של עבודה) ולאחד עם 34. הקיצור מפנה מקום לתוספת של coverage-01 בלי לעבור את תקרת האורך.",
+      "confidence": 0.65
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "אלה עניינים לטווח קצר. איש כמעט אינו יודע עליהם יותר מהאחרים" },
+      "problem": "הסיפור מלונדון אינו מתחבר לנושא. הפסקה מתחילה בחלוקה על ההמון, עוברת לאינפלציה ולריבית ונגמרת בלי לומר למה זה שייך. לפי ההערות, המסקנה של המזכר היא שהדרך להיות שונה ב-2022 הייתה לוותר על שאלות המאקרו הקצרות ולהביט לטווח הארוך, והמשפט הזה חסר.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/i-beg-to-differ.pdf?sfvrsn=7d814866_9", "excerpt": "הערות: the way to diverge is to give up on the short-term macro question and look at the long run", "notes": "oaktree-4.md:17, 33" },
+      "proposal": { "old": "ורוב המשקיעים אינם מסוגלים לעשות בידע כזה דבר מועיל.", "new": "ורוב המשקיעים אינם מסוגלים לעשות בידע כזה דבר מועיל. לכן, לדבריו, הדרך להיות שונה הייתה דווקא להפסיק לעסוק בהם ולהביט לטווח הארוך." },
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 57, "quote": "במרץ אלפיים ושתים עשרה קרא מארקס מחדש כתבה מפורסמת" },
+      "problem": "פסקה 24 מונה את מרץ 2012 כאחת מחמש הקריאות, אבל כאן לא נאמר שזו אותה קריאה ולא נאמר מה מארקס חשב אז. המאזין שומע על 1979 ולא על ההטיה החיובית של 2012, והחוט נקטע.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/taking-the-temperature.pdf?sfvrsn=93bb5366_6%27", "excerpt": "הערות: March 2012 call set against BusinessWeek's 1979 cover; investors were again giving up", "notes": "oaktree-4.md:141; oaktree-2.md:328" },
+      "proposal": "להוסיף בפסקה 57, אחרי משפט ההיסקה על העבר: 'זו הייתה אחת מחמש הקריאות שלו. אחרי שתים עשרה שנים כמעט בלי תשואה, מצב הרוח כלפי מניות היה שוב קודר, ומארקס ראה בכך סיבה לאופטימיות זהירה.'",
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הוא הקדים מאוד באזהרותיו, אם כי לדעתו ההיגיון שמאחוריהן היה נכון." },
+      "problem": "הרעיון שמי שמקדים נראה כטועה חוזר ארבע פעמים: פסקאות 21, 46, 49 ו-70. המופע בפסקה 46 אינו מוסיף על פסקאות 21 ו-70.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/taking-the-temperature.pdf?sfvrsn=93bb5366_6%27", "excerpt": "started complaining too soon", "notes": "oaktree-4.md:139" },
+      "proposal": "למחוק את המשפט האחרון של פסקה 46 ('בשנת אלפיים עשרים ושלוש באה הודאה נוספת ... היה נכון.'), או לקצר את פסקה 70.",
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "במזכר על המונח אלפא" },
+      "problem": "המונח אלפא נאמר בלי הסבר, והוא לא חוזר. מאזין שאינו מכיר אותו נתקע. מונחים נוספים שעולים בלי הסבר קצר: קרנות גידור (פסקה 19), מכפיל רווח (פסקה 30), קרנות הרכישה (פסקה 37), איגוח (פסקה 42).",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/2001-07-11-whats-it-all-about-alpha.pdf?sfvrsn=13bc0f65_6", "excerpt": "הערות: alpha is the contribution of the manager's skill", "notes": "oaktree-1.md:164" },
+      "proposal": { "old": "במזכר על המונח אלפא", "new": "במזכר על המונח אלפא, כלומר התרומה של מיומנות המנהל לתשואה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-05",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 3, "quote": "שניים מספריו של מארקס כבר מסוכמים באתר" },
+      "problem": "הספרים לא נקראים בשמם, ורק אחד מהם מוזכר בהמשך (פסקה 16). חפיפה: מזכר 2001 על האשראי (21) והמטוטלת (20) וטבלת ההתנהגות (47) מופיעים כמעט באותה צורה בסיכום הדבר החשוב ביותר. היא אינה מיותרת, כי כאן היא עם תאריך והקשר, ולכן אין צורך לקצוץ.",
+      "evidence": { "url": "https://www.oaktreecapital.com/docs/default-source/memos/2001-11-20-you-cant-predict-you-can-prepare.pdf?sfvrsn=bc00f65_6", "excerpt": "השוואה פנימית: content/books/the-most-important-thing.md, פרקים 8, 9, 11" },
+      "proposal": { "old": "שניים מספריו של מארקס כבר מסוכמים באתר,", "new": "שניים מספריו של מארקס, הדבר החשוב ביותר ולשלוט במחזור השוק, כבר מסוכמים באתר," },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-06",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 37, "quote": "בין בועת האינטרנט לבינה המלאכותית נמצא המשבר הגדול" },
+      "problem": "הרצף קופץ מנובמבר 2026 (פסקה 36) חזרה לאוקטובר 2006. משפט הקישור קיים, ולכן זו הערה בלבד: משפט מפת דרכים בפתיחה יעזור למאזין לעקוב אחרי הסדר לפי נושאים.",
+      "evidence": { "url": "https://www.oaktreecapital.com/insights/memo/the-best-of", "excerpt": "such as the dot-com bubble, the Global Financial Crisis", "notes": "oaktree-1.md:21" },
+      "proposal": "להוסיף בסוף פסקה 3 משפט שמונה את הנושאים לפי הסדר: תוצאות יציבות, סיכון, גבולות הידיעה ומחזורים, בועות, המשבר, להיות שונה ומזל, מחיר וערך, חוב וריבית. אין להזיז פסקאות.",
+      "confidence": 0.55
+    },
+    {
+      "id": "structure-07",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הסיכום הזה עוסק במזכרים ולא בספר." },
+      "problem": "הסיכום ארוך מ-4,000 מילים. מוצעת חלוקה לשמונה פרקים.",
+      "evidence": { "url": "https://www.oaktreecapital.com/insights/memo/the-best-of", "excerpt": "החלוקה לנושאים היא של הסיכום, לפי סדר הפסקאות" },
+      "proposal": "chapters: 'פתיחה: תוצאות יציבות בלי אסונות' (פסקה 1); 'מהו סיכון' (10); 'גבולות הידיעה ומחזורים' (15); 'בועות, מהאינטרנט עד הבינה המלאכותית' (24); 'המשבר של אלפיים ושמונה' (37); 'להיות שונה, ומקומו של המזל' (47); 'מחיר וערך' (56); 'חוב, ריבית וסיכום' (63).",
+      "confidence": 0.8
+    }
+  ]
+}

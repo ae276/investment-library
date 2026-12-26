@@ -1,0 +1,21 @@
+{
+  "book": "counterpoint-global",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "גוף הסיכום זהה ל-HEAD ורק ה-front matter השתנה. title_he, author, author_he, subtitle, note ו-blurb זהים לאפשרויות שאסף אישר (q1 עד q5); year נשאר ריק ואין provenance, כמומלץ (q5, q6). כל טענה ב-blurb נתמכת בגוף: סדרה חינמית, שני המחברים ממורגן סטנלי, מאמרים ממרץ 2020 עד דצמבר 2026, יצירת ערך, משך החפיר, מה שמגולם במחיר, ושיעורי בסיס ומשוב. אין ציווי או ייעוץ. אין עותק ספר, כי אלה מאמרים. ה-lint נקי (0). לא הייתה גלישה בסבב הזה, והעובדות בגוף נשענות על verify-1. נאמנות עלתה ל-5 כי קלהאן נוסף לשדה המחבר, ועברית ל-5 כי title_he כולו עברי והמילון אוחד ל\"מובוסין\". הקראה 4 בגלל audio-05 שנדחה: הגיית השם מובוסין לא אומתה וכדאי לבדוק בהאזנה."
+}

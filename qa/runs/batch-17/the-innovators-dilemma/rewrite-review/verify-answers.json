@@ -1,0 +1,21 @@
+{
+  "book": "the-innovators-dilemma",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "גוף הסיכום זהה ל-HEAD ורק ה-front matter השתנה. ה-blurb וה-subtitle זהים מילה במילה לאפשרויות שאסף אישר (q1, q2); title_he, author, note ו-year לא השתנו, כמומלץ. כל טענה ב-blurb נתמכת בגוף: השאלה והתשובה בפסקת הפתיחה, הענפים בפרקים 1 עד 5, והארגון העצמאי והקטן בפרקים 5, 6 ו-10. המהדורה והפרק החדש אומתו בעותק (שורות 54, 64, 13332). ה-blurb מתאר את דברי המחבר, בלי ציווי ובלי ייעוץ. ה-lint נקי (0). לא הייתה גלישה בסבב הזה, והעובדות בגוף נשענות על verify-1. נאמנות עלתה מ-4 ל-5 כי ה-blurb הישן הוחלף."
+}

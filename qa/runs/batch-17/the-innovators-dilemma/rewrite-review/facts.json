@@ -1,0 +1,39 @@
+{
+  "book": "the-innovators-dilemma",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 57 הפסקאות נבדקו מול העותק, כ-230 טענות (הערכה, לא ספירה מכנית): שנים, מספרים, שמות, כיווני תנועה ושבעת הציטוטים. לא נמצאה טענה שסותרת את הספר ולא נמצאה טענה שאי אפשר לאמת. שלושה אי-דיוקים קטנים: שניים שבהם נשמט 'לפחות' ואחד שבו חסרה התקופה של נתון מצטבר. שני עמודים נבדקו בסריקה עצמה: 107 (הנתונים 2 ו-10 יארד מעוקב אושרו) ו-176 (טבלה 6.1). בטבלה מופיעות 52 חברות בשווקים מבוססים, ובטקסט הרץ (שורות 6744-6746) 51; הסיכום הולך אחרי הטקסט הרץ, שמתיישב עם הסך של 83, ולכן אין ממצא. ה-blurb הישן אינו תואם את הסיכום, וזו כבר שאלה q1 ב-decisions.json.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "ששני אחוזים מן המכוניות" },
+      "problem": "הדרישה של קליפורניה הייתה לרף מינימום של שני אחוזים, ולא לשיעור מדויק.",
+      "evidence": { "url": "book-copy", "lines": "10286-10289", "excerpt": "if electric vehicles did not constitute at least 2 percent of its unit sales in the state" },
+      "proposal": { "old": "ששני אחוזים מן המכוניות", "new": "שלפחות שני אחוזים מן המכוניות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "ההכנסות המצטברות של הקבוצה השנייה היו" },
+      "problem": "חסרה התקופה של ההכנסות המצטברות. התקופה היחידה שנזכרת בפסקה היא שנות הכניסה לענף, 1976 עד 1993, ואילו ההכנסות נמדדו עד 1994.",
+      "evidence": { "url": "book-copy", "lines": "6764-6768", "excerpt": "logged a cumulative total of $62 billion dollars in revenues between 1976 and 1994" },
+      "proposal": { "old": "ההכנסות המצטברות של הקבוצה השנייה היו", "new": "ההכנסות המצטברות של הקבוצה השנייה עד שנת תשעים וארבע היו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "להשתנות בשני כיוונים צפויים" },
+      "problem": "המחבר כותב שיש לפחות שני כיוונים. הסיכום מציג אותם כרשימה סגורה.",
+      "evidence": { "url": "book-copy", "lines": "8495-8497", "excerpt": "The values of successful firms tend to evolve in a predictable fashion in at least two dimensions." },
+      "proposal": { "old": "להשתנות בשני כיוונים צפויים", "new": "להשתנות לפחות בשני כיוונים צפויים" },
+      "confidence": 0.9
+    }
+  ]
+}
