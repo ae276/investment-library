@@ -1,0 +1,207 @@
+{
+  "book": "counterpoint-global",
+  "reviewer": "language",
+  "scores": { "language": 2 },
+  "summary": "העברית ברובה בהירה, טבעית ובמשלב אחיד. יש ארבעה ליקויים מהותיים שמשנים או מסתירים משמעות (\"חזר בו\", תיקון חשבונאי שנשמע כירידה בזמן, \"החשיבו\" בלי משלים, \"החזירו אותה\"), וכולם ניתנים לתיקון נקודתי. שאר הממצאים קטנים. הכתיב \"מובוסין\" אחיד בסיכום.",
+  "glossary_candidates": [
+    { "en": "Michael Mauboussin", "he": "מייקל מובוסין", "variants": ["מובוסן"] },
+    { "en": "Dan Callahan", "he": "דן קלהאן", "variants": [] },
+    { "en": "Counterpoint Global", "he": "קאונטרפוינט גלובל", "variants": [] },
+    { "en": "Bent Flyvbjerg", "he": "בנט פליוביארג", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 17, "quote": "מובוסין חזר בו לנושא שכתב עליו" },
+      "problem": "\"חזר בו\" פירושו התחרט או ביטל את דבריו. הכוונה ש-מובוסין שב לנושא במאמר הזה.",
+      "proposal": { "old": "מובוסין חזר בו לנושא שכתב עליו", "new": "במאמר הזה חזר מובוסין לנושא שכתב עליו" },
+      "confidence": 0.98
+    },
+    {
+      "id": "language-02", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 30, "quote": "בשנת הכספים אלפיים עשרים ושתיים פחתה התשואה של מיקרוסופט" },
+      "problem": "\"פחתה\" ו\"עברה\" נשמעים כשינוי שקרה בחברות במהלך השנה. הכוונה לשינוי שיוצר התיקון החשבונאי באותה שנה.",
+      "evidence": { "url": "https://www.morganstanley.com/im/publication/insights/articles/article_roicandintangibleassets_us.pdf", "excerpt": "counterpoint-global-1.md:184: Fiscal 2022: Microsoft falls from 49 to 34 percent, Snowflake rises from minus 416 to plus 3" },
+      "proposal": { "old": "בשנת הכספים אלפיים עשרים ושתיים פחתה התשואה של מיקרוסופט מארבעים ותשעה לשלושים וארבעה אחוזים. חברת התוכנה סנופלייק עברה ממספר שלילי עצום לשלושה אחוזים.", "new": "בשנת הכספים אלפיים עשרים ושתיים, למשל, התיקון מוריד את התשואה של מיקרוסופט מארבעים ותשעה לשלושים וארבעה אחוזים. אצל חברת התוכנה סנופלייק הוא מעלה אותה ממספר שלילי עצום לשלושה אחוזים." },
+      "confidence": 0.92
+    },
+    {
+      "id": "language-03", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 37, "quote": "שלושה מכל ארבעה מנהלי כספים החשיבו את הגדלת הרווח למניה" },
+      "problem": "המשפט קטוע: \"החשיבו את\" דורש משלים (לְמה החשיבו אותה).",
+      "evidence": { "url": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_capitalallocation.pdf", "excerpt": "counterpoint-global-2.md:85: 76% of CFOs call raising EPS important" },
+      "proposal": { "old": "שלושה מכל ארבעה מנהלי כספים החשיבו את הגדלת הרווח למניה.", "new": "שלושה מכל ארבעה מנהלי כספים ראו בהגדלת הרווח למניה שיקול חשוב." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-04", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 27, "quote": "החזירו אותה המחברים לשאלה של אותה שנה" },
+      "problem": "המשפט אינו מובן: לא ברור מה \"אותה\" ולאן הוחזרה.",
+      "proposal": { "old": "בספטמבר אלפיים עשרים ושש החזירו אותה המחברים לשאלה של אותה שנה: מרוץ הבנייה", "new": "בספטמבר אלפיים עשרים ושש הפנו המחברים את אותה שאלה לנושא שעמד אז על הפרק: מרוץ הבנייה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-05", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 3, "quote": "אם ההשקעה מחזירה לנצח חמש מאות דולר בשנה" },
+      "problem": "\"מחזירה לנצח\" נשמע בשמיעה ראשונה כמו \"כדי לנצח\".",
+      "proposal": { "old": "אם ההשקעה מחזירה לנצח חמש מאות דולר בשנה", "new": "אם ההשקעה מחזירה חמש מאות דולר בשנה, לתמיד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 1, "quote": "ביוני אלפיים עשרים וארבע תואר מובוסין" },
+      "problem": "\"תואר\" בלי ניקוד נקרא בקלות כשם העצם (תואר) ולא כפועל.",
+      "proposal": { "old": "תואר מובוסין באתר הרשמי כראש", "new": "הוצג מובוסין באתר הרשמי כראש" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 9, "quote": "בארבע מתוך החמש התקבלה תשואה דומה לבעלי המניות" },
+      "problem": "\"דומה לבעלי המניות\" נקרא כאילו התשואה דומה לבעלי המניות עצמם.",
+      "proposal": { "old": "בארבע מתוך החמש התקבלה תשואה דומה לבעלי המניות,", "new": "בארבע מתוך החמש קיבלו בעלי המניות תשואה דומה," },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 10, "quote": "מי שעשו את הדרך ההפוכה הפסידו" },
+      "problem": "\"מי שעשו\" (זכר, אנשים) מוסב על מניות או חברות.",
+      "proposal": { "old": "מי שעשו את הדרך ההפוכה הפסידו אחד עשר אחוזים בשנה.", "new": "מניות של חברות שעשו את הדרך ההפוכה הפסידו אחד עשר אחוזים בשנה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 13, "quote": "הענף הפסיד בשנה האחרונה" },
+      "problem": "\"בשנה האחרונה\" נשמע כשנה שקדמה להאזנה. הכוונה לשנה האחרונה בתקופה.",
+      "evidence": { "url": "https://www.morganstanley.com/im/publication/insights/articles/article_measuringthemoat.pdf", "excerpt": "counterpoint-global-1.md:51: minus $3 billion in 2023" },
+      "proposal": { "old": "הענף הפסיד בשנה האחרונה כשלושה מיליארד", "new": "הענף הפסיד בשנת אלפיים עשרים ושלוש כשלושה מיליארד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-10", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 20, "quote": "מניה היא חילופי כסף היום" },
+      "problem": "מניה אינה \"חילופים\". הקנייה שלה היא ההחלפה.",
+      "proposal": { "old": "מניה היא חילופי כסף היום תמורת זכות לתזרים מאוחר יותר.", "new": "קניית מניה היא החלפה של כסף היום בזכות לתזרים מאוחר יותר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 22, "quote": "דוגמה מהמאמר על ערך וצמיחה מדגימה זאת." },
+      "problem": "כפל: \"דוגמה... מדגימה\".",
+      "proposal": { "old": "דוגמה מהמאמר על ערך וצמיחה מדגימה זאת.", "new": "כך מראה דוגמה מהמאמר על ערך וצמיחה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-12", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 23, "quote": "ככלי לתזמון השוק כולו, המחברים מצאו שהמדד הזה חלש" },
+      "problem": "\"ככלי לתזמון\" תלוי בתחילת המשפט ומוסב לכאורה על המחברים. \"המדד\" מתבלבל עם מדד אס אנד פי.",
+      "proposal": { "old": "ככלי לתזמון השוק כולו, המחברים מצאו שהמדד הזה חלש, ומועיל בעיקר בקצוות.", "new": "המחברים מצאו שכלי לתזמון השוק כולו, הנתון הזה חלש, ומועיל בעיקר בקצוות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 24, "quote": "מקבל עשרה אחוזים בכל מקרה" },
+      "problem": "\"בכל מקרה\" נשמע כ\"בכל אופן\". הכוונה: בשתי החברות.",
+      "proposal": { "old": "מקבל עשרה אחוזים בכל מקרה.", "new": "מקבל עשרה אחוזים בשני המקרים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 33, "quote": "על שם הדמות מעולמה של אליס, שצריך לרוץ אצלה" },
+      "problem": "תחביר שבור: \"הדמות... שצריך לרוץ אצלה\" אינו ברור בהאזנה.",
+      "proposal": { "old": "נקרא על שם הדמות מעולמה של אליס, שצריך לרוץ אצלה כדי להישאר באותו מקום.", "new": "נקרא על שם דמות מעולמה של אליס, מלכה שבממלכתה צריך לרוץ כדי להישאר באותו מקום." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 40, "quote": "מנהלים שמרניים וכמעט אינם משנים כללים" },
+      "problem": "בלי אוגד, \"מנהלים שמרניים\" נקרא כצירוף, ואז וי\"ו החיבור תלויה.",
+      "proposal": { "old": "מנהלים שמרניים וכמעט אינם משנים כללים", "new": "מנהלים הם שמרניים וכמעט אינם משנים כללים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-16", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 45, "quote": "העצות שהמחברים לוקחים ממנו" },
+      "problem": "\"ממנו\" רחוק מפליוביארג ולא ברור אל מי הוא מוסב.",
+      "proposal": { "old": "העצות שהמחברים לוקחים ממנו", "new": "העצות שהמחברים לוקחים מפליוביארג" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-17", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 46, "quote": "לא נמצאה חברה גדולה כל כך ששמרה על קצב דומה זמן רב כל כך" },
+      "problem": "\"כל כך\" פעמיים במשפט אחד.",
+      "proposal": { "old": "לא נמצאה חברה גדולה כל כך ששמרה על קצב דומה זמן רב כל כך", "new": "לא נמצאה חברה בגודל כזה ששמרה על קצב דומה לאורך תקופה ארוכה כל כך" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-18", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הייתה בדרך לצמוח הרבה יותר מהר ממנה" },
+      "problem": "\"ממנה\" אחרי \"אמזון\" מטשטש שהכוונה לתחזית.",
+      "proposal": { "old": "הייתה בדרך לצמוח הרבה יותר מהר ממנה", "new": "הייתה בדרך לצמוח מהר בהרבה מהתחזית" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 52, "quote": "ולהשתדל להימנע מהמשמידות" },
+      "problem": "\"המשמידות\" בלי שם עצם מגושם וקשה להבנה.",
+      "proposal": { "old": "ולהשתדל להימנע מהמשמידות.", "new": "ולהשתדל להימנע מאלה שמשמידות ערך." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-20", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 55, "quote": "החיוב שהטריד אותו היה חשבונאי בלבד" },
+      "problem": "\"החיוב\" נשמע כ\"הצד החיובי\" או כ\"חובה\". הכוונה להוצאה שנרשמת בדוח.",
+      "evidence": { "url": "https://www.morganstanley.com/im/publication/insights/articles/article_patternrecognition.pdf", "excerpt": "counterpoint-global-3.md:276: It was an accounting charge, not an economic cost" },
+      "proposal": { "old": "החיוב שהטריד אותו היה חשבונאי בלבד.", "new": "ההוצאה שהטרידה אותו הייתה רישום חשבונאי בלבד." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-21", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 57, "quote": "היא גם מסמנת בטעות כשישים בריאים" },
+      "problem": "\"כשישים\" נשמע כמו \"קשישים\": \"קשישים בריאים\".",
+      "proposal": { "old": "היא גם מסמנת בטעות כשישים בריאים.", "new": "היא גם מסמנת בטעות בערך שישים אנשים בריאים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-22", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 65, "quote": "מי שנשארו קשים יותר לניצחון" },
+      "problem": "\"קשים יותר לניצחון\" אינו צירוף תקין.",
+      "proposal": { "old": "מי שנשארו קשים יותר לניצחון.", "new": "קשה יותר לנצח את מי שנשארו." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-23", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 67, "quote": "היו עשר החברות הגדולות עשרים ושבעה אחוזים משווי השוק" },
+      "problem": "חברות אינן \"אחוזים\". חסר פועל שמתאר את חלקן.",
+      "proposal": { "old": "היו עשר החברות הגדולות עשרים ושבעה אחוזים משווי השוק", "new": "היוו עשר החברות הגדולות עשרים ושבעה אחוזים משווי השוק" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-24", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 67, "quote": "עשר המשקיעות הגדולות" },
+      "problem": "\"המשקיעות\" נשמע כנשים משקיעות. הכוונה לחברות שהשקיעו הכי הרבה.",
+      "proposal": { "old": "עשר המשקיעות הגדולות היו אחראיות", "new": "עשר החברות שהשקיעו הכי הרבה היו אחראיות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-25", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 69, "quote": "חזרה מוצהרת מעמדה קודמת" },
+      "problem": "\"מעמדה\" נקרא בקלות כ\"מַעֲמָדָהּ\", והניסוח כולו כבד.",
+      "proposal": { "old": "כמעט אין בסדרה חזרה מוצהרת מעמדה קודמת", "new": "כמעט אין בסדרה מקום שבו המחברים מצהירים שהם חוזרים בהם מדעה קודמת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-26", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 7, "quote": "שמחשב אותה מריבית בטוחה ומתוספת על סיכון" },
+      "problem": "המקובל: \"תוספת בגין סיכון\" או \"פרמיית סיכון\".",
+      "proposal": { "old": "ומתוספת על סיכון", "new": "ומתוספת בגין סיכון" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-27", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 63, "quote": "העמלה של הסוכן מחייבת לצדוק" },
+      "problem": "\"הסוכן\" לא הוזכר קודם. ברור יותר: \"סוכן ההימורים\".",
+      "proposal": { "old": "העמלה של הסוכן מחייבת לצדוק", "new": "העמלה של סוכן ההימורים מחייבת לצדוק" },
+      "confidence": 0.75
+    }
+  ]
+}

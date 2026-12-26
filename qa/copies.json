@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-25",
  "folder": "ספריית ההשקעות - עותקי ספרים",
  "about": "Copies of books that Asaf supplied. The files live in his Google Drive folder named in \"folder\", never in this repository. See qa/README.md, section \"מקורות\". text: text = PDF with a text layer, ebook = epub/mobi/azw, scan = page images that need OCR. primary = the copy to summarize from. checked = the date the copy was checked against the book's title, author and publisher page; null = saved before that check was recorded.",
  "copies": {
@@ -329,6 +329,9 @@
   ],
   "the-five-rules-for-successful-stock-investing": [
    {"file": "the-five-rules-for-successful-stock-investing.pdf", "edition": "2004", "text": "scan", "pages": 387, "primary": true, "checked": "2026-12-18"}
+  ],
+  "the-innovators-dilemma": [
+   {"file": "the-innovators-dilemma.pdf", "edition": "HarperBusiness paperback, 2000 (revised, with a new chapter)", "text": "scan", "pages": 319, "primary": true, "checked": "2026-12-25"}
   ],
   "the-intelligent-investor": [
    {"file": "the-intelligent-investor.mobi", "edition": "revised edition with Zweig commentary, 2003", "text": "ebook", "checked": "2026-12-18"},

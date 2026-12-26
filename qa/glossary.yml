@@ -914,12 +914,12 @@ people:
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
   - en: "Michael Mauboussin"
-    he: "מייקל מובוסן"
-    variants: []
-    scope: ["capital-allocators", "the-art-and-science-of-technical-analysis-adam-grimes", "the-warren-buffett-way"]
+    he: "מייקל מובוסין"
+    variants: ["מייקל מובוסן", "מובוסן"]
+    scope: ["capital-allocators", "counterpoint-global", "the-art-and-science-of-technical-analysis-adam-grimes", "the-warren-buffett-way"]
     seen: [3]
     status: draft
-    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
+    why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026). הכתיב אוחד ל\"מובוסין\", כמו ב-author_he של ספריו באתר, באישור אסף 26.12.2026."
   - en: "GMO"
     he: "ג'י אם או"
     variants: []
@@ -4427,7 +4427,7 @@ people:
   - en: "Control Data"
     he: "קונטרול דאטה"
     variants: []
-    scope: ["how-to-make-money-in-stocks-william-oneil"]
+    scope: ["how-to-make-money-in-stocks-william-oneil", "the-innovators-dilemma"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-06, how-to-make-money-in-stocks-william-oneil)"
@@ -9344,6 +9344,322 @@ people:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-16, how-to-day-trade-for-a-living)"
+  # --- batch-17 (26.12.2026) ---
+  - en: "Seagate Technology"
+    he: "סיגייט"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "יצרנית כוננים (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Conner Peripherals"
+    he: "קוֹנֶר פריפרלס"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "יצרנית כוננים בגוף מנוקד 1 פעמים ובלי ניקוד 1. (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Micropolis"
+    he: "מיקרופוליס"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Digital Equipment Corporation"
+    he: "דיגיטל אקוויפמנט"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "כמו בסיכומים קיימים (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Hewlett-Packard"
+    he: "היולט פקארד"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "כמו בסיכומים קיימים (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Bucyrus Erie"
+    he: "ביוסיירוס אירי"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "לבדוק הגייה (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Nucor"
+    he: "נוקור"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "S. S. Kresge"
+    he: "קְרֶסְגִי"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "בגוף מנוקד 1 פעמים ובלי ניקוד 1. (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Kmart"
+    he: "קיי מארט"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-sam-walton-made-in-america (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "F. W. Woolworth"
+    he: "וולוורת'"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "כמו בסיכום קיים (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Woolco"
+    he: "ווּלְקוֹ"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "בגוף מנוקד 1 פעמים ובלי ניקוד 2. (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Allen Bradley"
+    he: "אלן בראדלי"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Intuit"
+    he: "אינטואיט"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "QuickBooks"
+    he: "קוויקבוקס"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Eli Lilly"
+    he: "אלי לילי"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "כמו בסיכום קיים (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Novo (insulin)"
+    he: "נובו"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Rolm"
+    he: "רולם"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Joseph Bower"
+    he: "ג'וזף באואר"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Windermere Associates"
+    he: "וינדרמיר אסושיאייטס"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Oaktree Capital Management"
+    he: "אוקטרי"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "as in the-most-important-thing (נוסף מ-batch-17, oaktree)"
+  - en: "Brookfield"
+    he: "ברוקפילד"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "asset manager, owner of Oaktree since August 2026 (נוסף מ-batch-17, oaktree)"
+  - en: "Bruce Karsh"
+    he: "ברוס קארש"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "as in the-most-important-thing (נוסף מ-batch-17, oaktree)"
+  - en: "Sheldon Stone"
+    he: "שלדון סטון"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "as in the-most-important-thing (נוסף מ-batch-17, oaktree)"
+  - en: "Tom Kite"
+    he: "טום קייט"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "golfer (נוסף מ-batch-17, oaktree)"
+  - en: "Maurice Ashley"
+    he: "מוריס אשלי"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "chess grandmaster (נוסף מ-batch-17, oaktree)"
+  - en: "Rudolf Spielmann"
+    he: "רודולף שפילמן"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "chess player (נוסף מ-batch-17, oaktree)"
+  - en: "Marc Lipsitch"
+    he: "מארק ליפסיץ'"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "epidemiologist (נוסף מ-batch-17, oaktree)"
+  - en: "Edward Chancellor"
+    he: "אדוארד צ'נסלור"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "author of Devil Take the Hindmost (נוסף מ-batch-17, oaktree)"
+  - en: "Matthew Rothman"
+    he: "מתיו רותמן"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "Lehman Brothers, 2007 (נוסף מ-batch-17, oaktree)"
+  - en: "Michael Young (meritocracy)"
+    he: "מייקל יאנג"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "coined 'meritocracy' (נוסף מ-batch-17, oaktree)"
+  - en: "Anthropic"
+    he: "אנתרופיק"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "AI company (נוסף מ-batch-17, oaktree)"
+  - en: "Dan Callahan"
+    he: "דן קלהאן"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "co-author of the series (נוסף מ-batch-17, counterpoint-global)"
+  - en: "Counterpoint Global"
+    he: "קאונטרפוינט גלובל"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "team at Morgan Stanley Investment Management (נוסף מ-batch-17, counterpoint-global)"
+  - en: "Consilient Observer"
+    he: "קונסיליינט אובזרבר"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "name of the series (נוסף מ-batch-17, counterpoint-global)"
+  - en: "Felix Oberholzer-Gee"
+    he: "פליקס אוברהולצר ג'י"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "first name from general knowledge; the notes give the family name only (נוסף מ-batch-17, counterpoint-global)"
+  - en: "Hendrik Bessembinder"
+    he: "הנדריק בסמבינדר"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, counterpoint-global)"
+  - en: "Richard Dewey"
+    he: "ריצ'רד דיואי"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, counterpoint-global)"
+  - en: "Venkat Peddireddy"
+    he: "וֶנְקָט פדירדי"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, counterpoint-global)"
+  - en: "Daniel McCarthy"
+    he: "דניאל מקארתי"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "marketing professor (נוסף מ-batch-17, counterpoint-global)"
+  - en: "Blake LeBaron"
+    he: "בלייק לה ברון"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, counterpoint-global)"
+  - en: "Bent Flyvbjerg"
+    he: "בנט פליוביארג"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "Danish; listen to a sample (נוסף מ-batch-17, counterpoint-global)"
+  - en: "Polymarket"
+    he: "פולימרקט"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "prediction market (נוסף מ-batch-17, counterpoint-global)"
+  - en: "Snowflake"
+    he: "סנופלייק"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "software company (נוסף מ-batch-17, counterpoint-global)"
+  - en: "ConAgra"
+    he: "קונאגרה"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, counterpoint-global)"
+  - en: "OpenAI"
+    he: "אוֹפֶּן איי איי"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, counterpoint-global)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -15158,3 +15474,151 @@ terms:
     seen: [0]
     status: draft
     why: "title_he מ-25.12.2026: מסחר בזון. ב-trade-what-you-see, שכבר הוקלט, נשאר השם הקודם, מסחר באזור. (נוסף מ-batch-16, trading-in-the-zone-mark-douglas)"
+  # --- batch-17 (26.12.2026) ---
+  - en: "sustaining technology (Christensen)"
+    he: "טכנולוגיה מְשַׁמֶּרֶת"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "מנוקד כדי שלא ייקרא מִשְׁמֶרֶת; ברבים מְשַׁמְּרוֹת (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "disruptive technology (Christensen)"
+    he: "טכנולוגיה משבשת"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "כמו בשדה note של הספר (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "value network (Christensen)"
+    he: "רשת ערך"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "להבדיל משרשרת ערך של פורטר (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "performance oversupply (Christensen)"
+    he: "היצע יתר של ביצועים"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "פרק 9 (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "discovery-driven planning"
+    he: "תכנון מונחה גילוי"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "מונח של מקגרת ומקמילן; פרק 7 (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "agnostic marketing (Christensen)"
+    he: "שיווק אגנוסטי"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "פרק 7 (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "resource dependence"
+    he: "תלות במשאבים"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "פרק 5 (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "minimill"
+    he: "מיני מיל"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "בגוף גם: המפעלים הקטנים (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Quantum Corporation (disk drives)"
+    he: "קוונטום"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "לא קרן קוונטום (נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Kittyhawk (disk drive)"
+    he: "קיטיהוק"
+    variants: []
+    scope: ["the-innovators-dilemma"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, the-innovators-dilemma)"
+  - en: "Claude (language model)"
+    he: "קלוד"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "Anthropic's model (נוסף מ-batch-17, oaktree)"
+  - en: "covenants (Marks)"
+    he: "התניות"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "terms that limit a borrower (נוסף מ-batch-17, oaktree)"
+  - en: "sea change (Marks)"
+    he: "שינוי עמוק"
+    variants: []
+    scope: ["oaktree"]
+    seen: [0]
+    status: draft
+    why: "title of the December 2022 memo (נוסף מ-batch-17, oaktree)"
+  - en: "return on invested capital (ROIC)"
+    he: "תשואה על ההון המושקע"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "short form: התשואה על ההון (נוסף מ-batch-17, counterpoint-global)"
+  - en: "hurdle rate"
+    he: "שיעור הסף"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "corporate project threshold (נוסף מ-batch-17, counterpoint-global)"
+  - en: "terminal value"
+    he: "ערך המשך"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "as in expectations-investing (נוסף מ-batch-17, counterpoint-global)"
+  - en: "competitive advantage period (CAP)"
+    he: "תקופת היתרון התחרותי"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, counterpoint-global)"
+  - en: "economic profit"
+    he: "רווח כלכלי"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, counterpoint-global)"
+  - en: "base rate"
+    he: "שיעור בסיס"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "as in superforecasting (נוסף מ-batch-17, counterpoint-global)"
+  - en: "superforecasters"
+    he: "חזאי העל"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "check against superforecasting (נוסף מ-batch-17, counterpoint-global)"
+  - en: "intangible assets"
+    he: "נכסים בלתי מוחשיים"
+    variants: []
+    scope: ["counterpoint-global"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-17, counterpoint-global)"
