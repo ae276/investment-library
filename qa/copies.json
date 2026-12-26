@@ -2,7 +2,7 @@
  "version": 1,
  "updated": "2026-12-26",
  "folder": "ספריית ההשקעות - עותקי ספרים",
- "about": "Copies of books that Asaf supplied. The files live in his Google Drive folder named in \"folder\", never in this repository. See qa/README.md, section \"מקורות\". text: text = PDF with a text layer, ebook = epub/mobi/azw, scan = page images that need OCR. primary = the copy to summarize from. checked = the date the copy was checked against the book's title, author and publisher page; null = saved before that check was recorded.",
+ "about": "Copies of books that Asaf supplied. The files live in his Google Drive folder named in \"folder\", never in this repository. See qa/README.md, section \"מקורות\". text: text = PDF with a text layer, ebook = epub/mobi/azw, scan = page images that need OCR. primary = the copy to summarize from. on_hold = Asaf is still checking this copy: do not open it or use it as a source; if a book has no primary copy, treat it as a book without a copy. checked = the date the copy was checked against the book's title, author and publisher page; null = saved before that check was recorded.",
  "copies": {
   "100-baggers": [
    {"file": "100-baggers.pdf", "primary": true, "checked": null}
@@ -17,7 +17,7 @@
    {"file": "7-powers.pdf", "primary": true, "checked": null}
   ],
   "a-complete-guide-to-technical-trading-tactics": [
-   {"file": "a-complete-guide-to-technical-trading-tactics.pdf", "edition": "2004", "text": "text", "pages": 287, "primary": true, "checked": "2026-12-18"}
+   {"file": "a-complete-guide-to-technical-trading-tactics.pdf", "edition": "2004", "text": "text", "pages": 287, "on_hold": true, "checked": "2026-12-18"}
   ],
   "a-complete-guide-to-volume-price-analysis": [
    {"file": "a-complete-guide-to-volume-price-analysis.epub", "edition": "2013", "text": "ebook", "primary": true, "checked": "2026-12-18"},
@@ -51,7 +51,7 @@
    {"file": "beyond-candlesticks.pdf", "edition": "1994", "text": "text", "pages": 277, "primary": true, "checked": "2026-12-18"}
   ],
   "boomerang-michael-lewis": [
-   {"file": "boomerang-michael-lewis.pdf", "edition": "2012", "text": "text", "pages": 396, "primary": true, "checked": "2026-12-18"}
+   {"file": "boomerang-michael-lewis.pdf", "edition": "2012", "text": "text", "pages": 396, "on_hold": true, "checked": "2026-12-18"}
   ],
   "buffett-the-making-of-an-american-capitalist": [
    {"file": "buffett-the-making-of-an-american-capitalist.epub", "edition": "2008 printing", "text": "ebook", "primary": true, "checked": "2026-12-18"}
@@ -90,20 +90,20 @@
    {"file": "cryptoassets.pdf", "edition": "2018", "text": "text", "pages": 368, "primary": true, "checked": "2026-12-18"}
   ],
   "currency-strategy": [
-   {"file": "currency-strategy.pdf", "edition": "2002", "text": "text", "pages": 235, "primary": true, "checked": "2026-12-18"}
+   {"file": "currency-strategy.pdf", "edition": "2002", "text": "text", "pages": 235, "on_hold": true, "checked": "2026-12-18"}
   ],
   "currency-trading-and-intermarket-analysis": [
    {"file": "currency-trading-and-intermarket-analysis.pdf", "edition": "2008", "text": "text", "pages": 305, "primary": true, "checked": "2026-12-18"}
   ],
   "currency-trading-for-dummies": [
-   {"file": "currency-trading-for-dummies.pdf", "edition": "2nd edition, 2011", "text": "text", "pages": 332, "primary": true, "checked": "2026-12-18"}
+   {"file": "currency-trading-for-dummies.pdf", "edition": "2nd edition, 2011", "text": "text", "pages": 332, "on_hold": true, "checked": "2026-12-18"}
   ],
   "dave-landry-on-swing-trading": [
    {"file": "dave-landry-on-swing-trading.pdf", "edition": "2001", "text": "scan", "pages": 250, "primary": true, "checked": "2026-12-18"}
   ],
   "day-trading-and-swing-trading-the-currency-market": [
-   {"file": "day-trading-and-swing-trading-the-currency-market-1e.pdf", "edition": "1st edition, 2005 (Day Trading the Currency Market)", "text": "text", "pages": 120, "checked": "2026-12-18"},
-   {"file": "day-trading-and-swing-trading-the-currency-market-2e.pdf", "edition": "2nd edition, 2008", "text": "text", "pages": 307, "primary": true, "checked": "2026-12-18"}
+   {"file": "day-trading-and-swing-trading-the-currency-market-1e.pdf", "edition": "1st edition, 2005 (Day Trading the Currency Market)", "text": "text", "pages": 120, "on_hold": true, "checked": "2026-12-18"},
+   {"file": "day-trading-and-swing-trading-the-currency-market-2e.pdf", "edition": "2nd edition, 2008", "text": "text", "pages": 307, "on_hold": true, "checked": "2026-12-18"}
   ],
   "day-trading-for-dummies": [
    {"file": "day-trading-for-dummies-3e.epub", "edition": "3rd edition, 2014", "text": "ebook", "primary": true, "checked": "2026-12-18"},
@@ -198,7 +198,7 @@
    {"file": "liars-poker-michael-lewis.pdf", "text": "text", "pages": 236, "primary": true, "checked": "2026-12-18"}
   ],
   "long-term-secrets-to-short-term-trading": [
-   {"file": "long-term-secrets-to-short-term-trading.pdf", "edition": "1999", "text": "text", "pages": 255, "primary": true, "checked": "2026-12-18"}
+   {"file": "long-term-secrets-to-short-term-trading.pdf", "edition": "1999", "text": "text", "pages": 255, "on_hold": true, "checked": "2026-12-18"}
   ],
   "margin-of-safety": [
    {"file": "margin-of-safety.pdf", "primary": true, "checked": null}
@@ -212,7 +212,7 @@
    {"file": "mastering-the-trade-1e.pdf", "edition": "1st edition, 2006", "text": "scan", "pages": 213, "checked": "2026-12-18"}
   ],
   "millionaire-traders": [
-   {"file": "millionaire-traders.pdf", "edition": "2007", "text": "scan", "pages": 415, "primary": true, "checked": "2026-12-18"}
+   {"file": "millionaire-traders.pdf", "edition": "2007", "text": "scan", "pages": 415, "on_hold": true, "checked": "2026-12-18"}
   ],
   "money-men": [
    {"file": "money-men.pdf", "primary": true, "checked": null}
@@ -221,7 +221,7 @@
    {"file": "moneyball.mobi", "edition": "2004", "text": "ebook", "primary": true, "checked": "2026-12-18"}
   ],
   "naked-forex": [
-   {"file": "naked-forex.pdf", "edition": "2012", "text": "text", "pages": 290, "primary": true, "checked": "2026-12-18"}
+   {"file": "naked-forex.pdf", "edition": "2012", "text": "text", "pages": 290, "on_hold": true, "checked": "2026-12-18"}
   ],
   "new-frontiers-in-technical-analysis": [
    {"file": "new-frontiers-in-technical-analysis.pdf", "edition": "2011", "text": "text", "pages": 345, "primary": true, "checked": "2026-12-18"}
@@ -267,13 +267,13 @@
    {"file": "swing-trading-for-dummies.pdf", "edition": "2008", "text": "text", "pages": 363, "primary": true, "checked": "2026-12-18"}
   ],
   "technical-analysis-and-stock-market-profits": [
-   {"file": "technical-analysis-and-stock-market-profits.pdf", "edition": "2005 edition", "text": "text", "pages": 473, "primary": true, "checked": "2026-12-18"}
+   {"file": "technical-analysis-and-stock-market-profits.pdf", "edition": "2005 edition", "text": "text", "pages": 473, "on_hold": true, "checked": "2026-12-18"}
   ],
   "technical-analysis-explained": [
    {"file": "technical-analysis-explained.pdf", "edition": "4th edition, 2002", "text": "scan", "pages": 329, "primary": true, "checked": "2026-12-18"}
   ],
   "technical-analysis-for-dummies": [
-   {"file": "technical-analysis-for-dummies.pdf", "edition": "2nd edition, 2011", "text": "text", "pages": 364, "primary": true, "checked": "2026-12-18"}
+   {"file": "technical-analysis-for-dummies.pdf", "edition": "2nd edition, 2011", "text": "text", "pages": 364, "on_hold": true, "checked": "2026-12-18"}
   ],
   "technical-analysis-for-the-trading-professional": [
    {"file": "technical-analysis-for-the-trading-professional.pdf", "edition": "2nd edition, 2012", "text": "text", "pages": 221, "primary": true, "checked": "2026-12-18"}
@@ -289,8 +289,8 @@
    {"file": "technical-analysis-of-the-financial-markets-john-murphy.pdf", "edition": "1999", "text": "scan", "pages": 585, "primary": true, "checked": "2026-12-18"}
   ],
   "technical-analysis-the-complete-resource": [
-   {"file": "technical-analysis-the-complete-resource-1e.pdf", "edition": "1st edition, 2006", "text": "text", "pages": 656, "checked": "2026-12-18"},
-   {"file": "technical-analysis-the-complete-resource-2e.pdf", "edition": "2nd edition, 2010", "text": "text", "pages": 700, "primary": true, "checked": "2026-12-18"}
+   {"file": "technical-analysis-the-complete-resource-1e.pdf", "edition": "1st edition, 2007", "text": "text", "pages": 656, "primary": true, "checked": "2026-12-18"},
+   {"file": "technical-analysis-the-complete-resource-2e.pdf", "edition": "2nd edition, 2010", "text": "text", "pages": 700, "on_hold": true, "checked": "2026-12-18"}
   ],
   "the-10-essentials-of-forex-trading": [
    {"file": "the-10-essentials-of-forex-trading.pdf", "edition": "2007", "text": "text", "pages": 236, "primary": true, "checked": "2026-12-18"}
@@ -325,7 +325,7 @@
    {"file": "the-disciplined-trader-annotated.pdf", "edition": "1990, with highlights", "text": "text", "pages": 185, "checked": "2026-12-18"}
   ],
   "the-encyclopedia-of-trading-strategies": [
-   {"file": "the-encyclopedia-of-trading-strategies.pdf", "edition": "2000", "text": "text", "pages": 387, "primary": true, "checked": "2026-12-18"}
+   {"file": "the-encyclopedia-of-trading-strategies.pdf", "edition": "2000", "text": "text", "pages": 387, "on_hold": true, "checked": "2026-12-18"}
   ],
   "the-essays-of-warren-buffett": [
    {"file": "the-essays-of-warren-buffett-1998.pdf", "primary": true, "checked": null}
@@ -372,9 +372,9 @@
    {"file": "the-new-new-thing.epub", "edition": "2014 printing", "text": "ebook", "primary": true, "checked": "2026-12-18"}
   ],
   "the-new-trading-for-a-living": [
-   {"file": "the-new-trading-for-a-living-1993-trading-for-a-living.pdf", "edition": "Trading for a Living, 1993 (the original book)", "text": "text", "pages": 312, "checked": "2026-12-18"},
-   {"file": "the-new-trading-for-a-living-study-guide.pdf", "edition": "Study Guide, 2014", "text": "text", "pages": 162, "checked": "2026-12-18"},
-   {"file": "the-new-trading-for-a-living.pdf", "edition": "2014", "text": "text", "pages": 303, "primary": true, "checked": "2026-12-18"}
+   {"file": "the-new-trading-for-a-living-1993-trading-for-a-living.pdf", "edition": "Trading for a Living, 1993 (the original book)", "text": "text", "pages": 312, "primary": true, "checked": "2026-12-18"},
+   {"file": "the-new-trading-for-a-living-study-guide.pdf", "edition": "Study Guide, 2014", "text": "text", "pages": 162, "on_hold": true, "checked": "2026-12-18"},
+   {"file": "the-new-trading-for-a-living.pdf", "edition": "2014", "text": "text", "pages": 303, "on_hold": true, "checked": "2026-12-18"}
   ],
   "the-sensible-guide-to-forex": [
    {"file": "the-sensible-guide-to-forex.pdf", "edition": "2012", "text": "text", "pages": 367, "primary": true, "checked": "2026-12-18"}
@@ -404,7 +404,7 @@
    {"file": "trade-what-you-see.pdf", "edition": "2007", "text": "text", "pages": 225, "primary": true, "checked": "2026-12-18"}
   ],
   "trade-your-way-to-financial-freedom": [
-   {"file": "trade-your-way-to-financial-freedom.pdf", "edition": "2nd edition, 2006", "text": "text", "pages": 181, "primary": true, "checked": "2026-12-18"}
+   {"file": "trade-your-way-to-financial-freedom.pdf", "edition": "2nd edition, 2006", "text": "text", "pages": 181, "on_hold": true, "checked": "2026-12-18"}
   ],
   "trading-binary-options": [
    {"file": "trading-binary-options.pdf", "edition": "2nd edition, 2016", "text": "text", "pages": 226, "primary": true, "checked": "2026-12-18"}
