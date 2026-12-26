@@ -3,13 +3,12 @@ id: 5
 title: The Psychology of Money
 title_he: הפסיכולוגיה של הכסף
 author: Morgan Housel
-author_he: מורגן האוסל
+author_he: "מורגן האוזל"
 year: 2020
 category: psychology
 status: recorded
-blurb: "תשע עשרה מערכונים קצרים על היחס המוזר של בני אדם לכסף: למה החלטות פיננסיות מונעות מרגש ולא מחשבון, ואיך סבלנות, ענווה ומרווח ביטחון בונים עושר לאורך זמן."
+blurb: "מורגן האוזל טוען שהצלחה עם כסף תלויה בהתנהגות יותר מאשר בחוכמה. בעשרים פרקים קצרים ובאחרית דבר היסטורית הוא מספר על מזל וסיכון, ריבית דריבית, חיסכון, מרחב לטעות והשאלה מתי מספיק. בסיום הוא מתאר מה הוא עושה בכספו שלו, כווידוי ולא כהמלצה."
 note: התנהגות מול כסף; קריא מאוד
-provenance: unverified
 audio:
   file: the-psychology-of-money.mp3
 cover: https://covers.openlibrary.org/b/id/10389354-L.jpg
