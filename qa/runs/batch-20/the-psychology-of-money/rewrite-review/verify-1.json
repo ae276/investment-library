@@ -1,0 +1,21 @@
+{
+  "book": "the-psychology-of-money",
+  "round": 1,
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 4,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "החלת ההכרעות על before.md משחזרת בדיוק את הקובץ הנוכחי; ה-front matter זהה ו-lint נקי. פסקת הסיום, מחקר ייל, ששת המעברים והסייגים שהוחזרו תואמים לעותק. מה שעדיין מוריד ציון תלוי בשאלות הפתוחות לאסף: ה-blurb (תשע עשרה במקום עשרים פרקים, וניסוח לא תקין, q2) מוריד accuracy ו-language; כתיב שם המחבר והגייתו (q3) מוריד language ו-audio. קובץ המחקר של ייל באתר tau.ac.il חסום ברשת של הסביבה ולא נפתח בבדיקה הזו; הנוסח אומת מול העותק (2300-2311) ומול הציטוט ב-facts.json."
+}

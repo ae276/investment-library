@@ -1,0 +1,51 @@
+{
+  "book": "the-psychology-of-money",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 73 הפסקאות נבדקו מול העותק המלא (Harriman House, 2020). נבדקו כ-270 טענות (ספירה משוערת): 4 עם ממצא, אף אחת לא נותרה בלתי ניתנת לאימות, והשאר אומתו. אין ממצא critical. הממצא היחיד בדרגת major הוא סתירה בין הספר לבין המחקר מייל שהוא מתאר, ולא טעות העתקה של הסיכום. שמונת הציטוטים המסומנים תואמים את העותק ומיוחסים לאדם הנכון. הטענות על אנשים חיים אינן חזקות מן הספר. פטירת באפט אומתה בכתבת ABC (מיום רביעי, 2 בדצמבר 2026, שלפיה נפטר ביום שלישי, בגיל 96). שלוש השאלות שב-decisions.json לא נפתחו מחדש. אין בתיקייה later-editions.json, ולכן לא נבדק proposed_he.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "לקנות מניות עם שני דולרים של חוב על כל דולר משלהם" },
+      "problem": "שני מקורות סותרים. הספר (שורות 2300-2301) מסביר מינוף של שניים לאחד כשני דולרים של חוב על כל דולר עצמי, והסיכום נאמן לו. במחקר עצמו (Ayres ו-Nalebuff) חיסכון של 10,000 דולר מאפשר החזקה של 20,000 דולר במניות, כלומר דולר חוב אחד על כל דולר עצמי. גם הספר אומר מיד אחר כך (2305-2306) שירידה של 50 אחוז מוחקת הכול, וזה מתאים להגדרה שבמחקר ולא לשני דולרים של חוב. אין כאן הכרעה: ההצעה היא ניסוח שנכון לפי שני המקורות.",
+      "evidence": { "url": "https://www.tau.ac.il/law/BuyingStocks.pdf", "excerpt": "buy stock on 2:1 margin, the resulting $20,000 investment would still leave her well short" },
+      "evidence_2": { "url": "book-copy", "lines": "2300-2301", "excerpt": "using two-to-one margin (two dollars of debt for every dollar of their own money) when buying stocks" },
+      "proposal": { "old": "לקנות מניות עם שני דולרים של חוב על כל דולר משלהם", "new": "לקנות מניות גם בכסף שלווה, במינוף של שניים לאחד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "האוזל רואה במילה הזאת הגנה שחסרה לאנשים עשירים מאוד" },
+      "problem": "ההערה על העשירים שייכת לבוגל, לא להאוזל. שורות 803-807 בעותק הן המשך דבריו של בוגל, אף שהעימוד בעותק אינו מסמן זאת: הדובר בגוף ראשון מספר שנדהם מן המילה, ונוסח קרוב מאוד מופיע בנאום של בוגל מ-2007. האוזל מוסיף רק שזה חכם ורב עוצמה (808). גם הדימוי של הגנה אינו בקטע.",
+      "evidence": { "url": "book-copy", "lines": "806-807", "excerpt": "including many of the wealthiest and most powerful among us, there seems to be no limit today on what enough entails" },
+      "evidence_2": { "url": "https://jamesclear.com/great-speeches/enough-by-john-c-bogle", "excerpt": "I was stunned by its simple eloquence" },
+      "proposal": { "old": "האוזל רואה במילה הזאת הגנה שחסרה לאנשים עשירים מאוד", "new": "בוגל העיר שרבים, ובהם עשירים מאוד, אינם מכירים גבול כזה, והאוזל מאמץ את דבריו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "באותו שבוע ממש" },
+      "problem": "גרמנסקי נעדר מיום חמישי, לפי ידיעה מ-26 באוקטובר 1929, כלומר מ-24 באוקטובר. ליוורמור חזר הביתה עם הרווח ב-29 באוקטובר (שורה 1177), יום שלישי בשבוע שאחריו. ההיעלמות קדמה בכמה ימים ולא הייתה באותו שבוע ממש.",
+      "evidence": { "url": "book-copy", "lines": "1199-1203", "excerpt": "to help find her husband, missing since Thursday Morning" },
+      "proposal": { "old": "באותו שבוע ממש", "new": "כמה ימים קודם לכן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 61, "quote": "מקל בוער שהוצמד לחזה" },
+      "problem": "לפי הספר קצה המקל נדחף דרך החזה כדי לנקז את המחלה. 'הוצמד' מתאר מעשה אחר ומתון יותר.",
+      "evidence": { "url": "book-copy", "lines": "3816-3818", "excerpt": "shove the tip of a burning stick through his son’s chest to drain the sickness from his body" },
+      "proposal": { "old": "מקל בוער שהוצמד לחזה", "new": "קצה של מקל בוער שנדחף אל תוך החזה" },
+      "confidence": 0.9
+    }
+  ]
+}

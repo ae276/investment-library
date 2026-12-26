@@ -1,0 +1,335 @@
+{
+  "book": "the-psychology-of-money",
+  "reviewer": "fidelity-risk",
+  "round": "rewrite-review",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: הצלחה עם כסף תלויה בהתנהגות יותר מאשר בחוכמה. הסיכום מציג אותה נכון, ורוב הטענות מיוחסות להאוזל. הבעיה המהותית היחידה היא פסקת הסיום, שמייחסת לאחרית הדבר חזרה לפרק הראשון שאינה שם ומציגה חיבור של הסיכום כמהלך של הספר. שאר הממצאים קטנים: סייגים שהושמטו (פרקים 10, 11, 20), כמה משפטים צמודים מאוד ללשון הספר, ומסקנות בלי ייחוס. אין ממצאי סיכון: ההתאבדות של ליוורמור מוזכרת במשפט קצר ובלי שיטה, גופטה ומיידוף מתוארים לפי מאסר שמופיע בספר, ויש 8 ציטוטים קצרים (המכסה מלאה, ולכן ההצעות אינן מוסיפות ציטוט). לשאלה q2: העותק מאשר עשרים פרקים (שורה 227), והנוסח המוצע ל-blurb תואם לספר.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 73, "quote": "כך האחרית חוזרת אל הפרק הראשון." },
+      "problem": "אחרית הדבר אינה חוזרת אל הפרק הראשון. היא נסגרת במשפט על ההיסטוריה. מי שחוזר לרעיון שאיש אינו משוגע הוא סוף פרק 20. בנוסף, המשפט שכל המהלך של הספר צומח מן ההנחה הזאת הוא פרשנות של הסיכום בלי סימון, והוא סותר את דברי המחבר (ואת פסקה 1) שהפרקים עומדים בפני עצמם.",
+      "evidence": { "url": "book-copy", "location": "שורות 4389, 4849, 229-230", "excerpt": "But to each their own. No one is crazy." },
+      "proposal": {
+        "old": "כך האחרית חוזרת אל הפרק הראשון. אנשים אינם משוגעים; הם פועלים לפי העולם שהכירו. מן ההנחה הזאת צומח כל המהלך של הספר.",
+        "new": "את פרק הווידוי חתם האוזל ברעיון של הפרק הראשון, שלפיו איש אינו משוגע: כל אדם פועל לפי העולם שהכיר. הפרקים אמנם עומדים כל אחד בפני עצמו, אבל בקריאה של הסיכום הזה אפשר לחבר אותם לרצף אחד."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 68, "quote": "אבל הוא לא טוען שהדרך הזאת תצליח תמיד" },
+      "problem": "הושמט הסייג השלישי של המחבר, שקרן מדד אינה מתאימה לכולם. ב-rewrite-map נכתב שהסייג הזה נמצא בטקסט, והוא אינו שם. זה המקום הקרוב ביותר בסיכום להמלצת השקעה, ולכן כדאי להביא את הסייג.",
+      "evidence": { "url": "book-copy", "location": "שורות 4339-4340", "excerpt": "It doesn’t mean it’s for everyone." },
+      "proposal": {
+        "old": "אבל הוא לא טוען שהדרך הזאת תצליח תמיד, או שבחירת מניות נידונה לכישלון.",
+        "new": "אבל הוא לא טוען שהדרך הזאת תצליח תמיד, שהיא מתאימה לכל אחד, או שבחירת מניות נידונה לכישלון."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "האוזל טוען שבניית הון תלויה הרבה בשיעור החיסכון" },
+      "problem": "הושמט הסייג שפותח את הפרק: הוא מיועד למי שהכנסתו מעל רמה מסוימת. בלעדיו הטענה נשמעת כאילו היא מופנית גם למי שאין לו ממה לחסוך.",
+      "evidence": { "url": "book-copy", "location": "שורות 2014-2017", "excerpt": "Past a certain level of income people fall into three groups" },
+      "proposal": {
+        "old": "האוזל טוען שבניית הון תלויה הרבה בשיעור החיסכון, ומעט בהכנסה או בתשואה.",
+        "new": "האוזל פונה בו למי שהכנסתו עברה רמה מסוימת, אבל הוא סבור שאינו יכול לחסוך או שאינו צריך. לטענתו, בניית הון תלויה הרבה בשיעור החיסכון, ומעט בהכנסה או בתשואה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "סכום קטן במניות בודדות הוא דוגמה אחרת" },
+      "problem": "הושמטה האזהרה הצמודה בספר: בחירת מניות בודדות אינה רציונלית לרוב המשקיעים, והסיכויים נגדם.",
+      "evidence": { "url": "book-copy", "location": "שורות 2356-2359", "excerpt": "is not rational for most investors—the odds are heavily against your success" },
+      "proposal": {
+        "old": "סכום קטן במניות בודדות הוא דוגמה אחרת, אם הוא מספק את היצר ומשאיר את שאר התיק בשקט.",
+        "new": "דוגמה אחרת היא סכום קטן במניות בודדות. לדבריו, הסיכויים שם נגד רוב המשקיעים, אבל זה סביר אם כך היצר בא על סיפוקו ושאר התיק נשאר בשקט."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "ההתמדה היא העיקר, כי הזמן משפר את הסיכויים." },
+      "problem": "כלל השקעה בקול הסיכום, בלי ייחוס ובלשון הווה כללית. בספר זו טענה של המחבר שנשענת על נתוני עבר בשוק האמריקאי.",
+      "evidence": { "url": "book-copy", "location": "שורות 2328-2333", "excerpt": "The historical odds of making money in U.S. markets are 50/50 over one-day periods" },
+      "proposal": {
+        "old": "ההתמדה היא העיקר, כי הזמן משפר את הסיכויים.",
+        "new": "ההתמדה היא העיקר בעיניו, כי בעבר תקופות ארוכות יותר הסתיימו ברווח לעיתים קרובות יותר."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "גם דבר אהוב נעשה שנוא כשאין שליטה על לוח הזמנים." },
+      "problem": "הספר אומר שזה עלול להרגיש כך. הסיכום קובע זאת ככלל מוחלט ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "שורות 1740-1741", "excerpt": "on a schedule you can’t control can feel the same as doing something you hate" },
+      "proposal": {
+        "old": "גם דבר אהוב נעשה שנוא כשאין שליטה על לוח הזמנים.",
+        "new": "המסקנה שלו היא שחוסר שליטה על לוח הזמנים עלול לקלקל גם עבודה אהובה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "ואת ההסבר הקצר ביותר שלו" },
+      "problem": "דירוג שאינו בספר. האוזל כותב שזה הסיכום האהוב עליו, ולא שהוא הקצר ביותר.",
+      "evidence": { "url": "book-copy", "location": "שורות 2714-2716", "excerpt": "But my favorite summary of the theory came when he mentioned in an interview" },
+      "proposal": {
+        "old": "ואת ההסבר הקצר ביותר שלו.",
+        "new": "ואת הניסוח שהוא אוהב במיוחד, מתוך ריאיון עם גרהם."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "הוא קיבל על כך פרס נובל." },
+      "problem": "הושמט הסייג שהטיפול במלריה יצא משימוש בזכות הפניצילין. בלעדיו המאזין נשאר עם טיפול מסוכן שזכה בפרס, בלי לדעת שהוחלף.",
+      "evidence": { "url": "book-copy", "location": "שורות 2225-2226", "excerpt": "Penicillin eventually made malariotherapy for syphilis patients obsolete, thank goodness." },
+      "proposal": {
+        "old": "הוא קיבל על כך פרס נובל.",
+        "new": "הוא קיבל על כך פרס נובל, ובהמשך הפניצילין ייתר את הטיפול."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "רציונלי אולי לרצות אותו, אבל זה לא סביר." },
+      "problem": "תרגום כמעט מילולי של שני משפטי המפתח בקטע, בלי סימון ציטוט.",
+      "evidence": { "url": "book-copy", "location": "שורות 2264-2265", "excerpt": "It may be rational to want a fever if you have an infection. But it’s not reasonable." },
+      "proposal": {
+        "old": "רציונלי אולי לרצות אותו, אבל זה לא סביר.",
+        "new": "לכן הרצון להיפטר ממנו נראה לו סביר, גם כשהמדע מצדד בחום."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "מי שמתעניין פחות בדעת אחרים רוצה פחות" },
+      "problem": "אותה שרשרת של שלושה משפטים כמו בספר, רק בסדר הפוך, בלי ייחוס ובלי סימון. גם משפט המסקנה מוחלט יותר מן הספר, שאומר רק שכסף נשען על פסיכולוגיה יותר מאשר על מימון.",
+      "evidence": { "url": "book-copy", "location": "שורות 2103-2107", "excerpt": "You can spend less if you desire less. And you will desire less if you care less about what others think of you." },
+      "proposal": {
+        "old": "מי שמתעניין פחות בדעת אחרים רוצה פחות, מי שרוצה פחות מוציא פחות, ומי שמוציא פחות חוסך יותר. זו שרשרת של פסיכולוגיה, לא של חשבון.",
+        "new": "מכאן הוא מסיק שהיכולת לחסוך נתונה בידינו יותר משנדמה, כי היא מתחילה במשקל שאדם נותן לדעתם של אחרים. גם כאן הוא רואה יותר פסיכולוגיה מאשר מימון."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "הוא היה אסון בהתהוות" },
+      "problem": "דימוי של המחבר בתרגום מילולי, בקול הסיכום ובלי ייחוס.",
+      "evidence": { "url": "book-copy", "location": "שורות 3368-3370", "excerpt": "sixty dollars was a disaster in the making for you, because you planned on holding shares for the long run" },
+      "proposal": {
+        "old": "למי שקנה כדי להחזיק שנים, הוא היה אסון בהתהוות.",
+        "new": "מי שקנה כדי להחזיק שנים, לעומת זאת, עמד לפי האוזל לפני הפסד כבד."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 61, "quote": "הראשון הוא שככל שרוצים יותר שדבר יהיה נכון" },
+      "problem": "תרגום כמעט מילולי של כותרת הלקח בספר, בלי סימון ציטוט.",
+      "evidence": { "url": "book-copy", "location": "שורות 3797-3798", "excerpt": "The more you want something to be true, the more likely you are to believe a story" },
+      "proposal": {
+        "old": "הראשון הוא שככל שרוצים יותר שדבר יהיה נכון, כך מאמינים יותר לסיפור שמפריז בסיכוייו.",
+        "new": "הראשון עוסק במשאלות לב: תקווה חזקה לתוצאה מסוימת מחלישה את הביקורת כלפי סיפור שמבטיח אותה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 65, "quote": "פחות אגו, ויותר הון." },
+      "problem": "סיסמה של המחבר בתרגום מילולי מלא, בלי סימון ציטוט.",
+      "evidence": { "url": "book-copy", "location": "שורה 4116", "excerpt": "Less ego, more wealth." },
+      "proposal": {
+        "old": "פחות אגו, ויותר הון.",
+        "new": "ריסון האגו, כי מה שלא הוצא הוא שנעשה הון."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 65, "quote": "להעדיף סיכון שמשתלם לאורך זמן" },
+      "problem": "הנוסח נשמע ככלל בחירה בין סיכונים, כאילו אפשר לדעת מראש מה ישתלם. בספר הטענה היא שסיכון בכלל משתלם עם הזמן, וזו דעת המחבר שצריכה ייחוס.",
+      "evidence": { "url": "book-copy", "location": "שורות 4177-4179", "excerpt": "You should like risk because it pays off over time. But you should be paranoid of ruinous risk" },
+      "proposal": {
+        "old": "להעדיף סיכון שמשתלם לאורך זמן, ולפחד מסיכון שמסיים את המשחק.",
+        "new": "לקבל סיכון, שלדעתו משתלם לאורך זמן, אבל להיזהר מאוד מסיכון שעלול למחוק הכול."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "הוא עצמו כתב לפני שנים משפט כזה" },
+      "problem": "הסיכום מציג את הדברים כמשפט שהמחבר כתב ומביא אותו כמעט במלואו (31 מילים במקור), בלי סימון ציטוט. עדיף תיאור קצר.",
+      "evidence": { "url": "book-copy", "location": "שורות 3414-3416", "excerpt": "I am a passive investor optimistic in the world’s ability to generate real economic growth" },
+      "proposal": {
+        "old": "הוא עצמו כתב לפני שנים משפט כזה: הוא משקיע פסיבי, שמאמין ביכולתו של העולם לצמוח, ומצפה שבשלושים השנים הבאות הצמיחה תגיע גם להשקעותיו. מרגע שהמשפט נכתב,",
+        "new": "הוא עצמו ניסח לפני שנים הצהרה קצרה, ובה תיאר את עצמו כמשקיע פסיבי שנשען על צמיחת הכלכלה העולמית לאורך עשרות שנים. מרגע שההצהרה נכתבה,"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "שהלקח הנכון מהפתעה הוא שהעולם מפתיע" },
+      "problem": "אמרה של כהנמן בתרגום כמעט מילולי, בלי סימון ציטוט. חסר גם ההקשר שלה: ההבטחה שלא לחזור על אותה טעות היא הלקח הלא נכון.",
+      "evidence": { "url": "book-copy", "location": "שורות 2516-2522", "excerpt": "That’s the correct lesson to learn from surprises: that the world is surprising." },
+      "proposal": {
+        "old": "שהלקח הנכון מהפתעה הוא שהעולם מפתיע.",
+        "new": "שמי שהופתע צריך ללמוד מכך עד כמה קשה לחזות, ולא רק להבטיח שלא יחזור על אותה טעות."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-17",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "בעיני האוזל זה אותו כוח ובאותה עוצמה" },
+      "problem": "משפט שיא של המחבר, איבר מול איבר, בלי סימון ציטוט.",
+      "evidence": { "url": "book-copy", "location": "שורות 592-593", "excerpt": "The same force, the same magnitude, working in opposite directions." },
+      "proposal": {
+        "old": "בעיני האוזל זה אותו כוח ובאותה עוצמה, רק בכיוון ההפוך.",
+        "new": "האוזל רואה בשני המקרים צירוף נסיבות נדיר באותה מידה: האחד היטיב עם גייטס, והשני קטע את חייו של אוונס."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-18",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "והם מביטים בבאפט" },
+      "problem": "לשון הווה על באפט, שנפטר ב-1 בדצמבר 2026. לפי ההנחיה לסבב צריך עוגן זמן. זה המקום היחיד שמצאתי, ופרק המקורות מצהיר שבאפט מוזכר בלשון עבר.",
+      "evidence": { "url": "book-copy", "location": "שורות 929-931", "excerpt": "Warren Buffett, whose personal fortune increased by $3.5 billion in 2018" },
+      "proposal": {
+        "old": "והם מביטים בבאפט.",
+        "new": "והם הביטו, כשנכתב הספר, בבאפט."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-19",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 47, "quote": "המקום השלישי הוא סיכון שסופו חורבן." },
+      "problem": "הספר מונה כאן שני מקומות, תנודתיות וחיסכון לפרישה, ואת סיכון החורבן הוא מציג כרעיון קרוב ולא כמקום שלישי.",
+      "evidence": { "url": "book-copy", "location": "שורות 2770-2771, 2783, 2808", "excerpt": "An important cousin of room for error is what I call optimism bias in risk-taking" },
+      "proposal": {
+        "old": "המקום השלישי הוא סיכון שסופו חורבן.",
+        "new": "לרעיון הזה האוזל מצרף עיקרון קרוב: להתרחק מסיכון שסופו חורבן."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-20",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "הגבול בין נועז לפזיז מתגלה לעיתים רק בדיעבד." },
+      "problem": "מסקנה של המחבר בקול הסיכום, קרובה ללשונו. בנוסף הושמטה ההודאה שלו שאינו יודע היכן עובר הגבול במקרה של גרהם.",
+      "evidence": { "url": "book-copy", "location": "שורות 717-718, 733-734", "excerpt": "Where does the thin line between bold and reckless fall here? I don’t know." },
+      "proposal": {
+        "old": "הגבול בין נועז לפזיז מתגלה לעיתים רק בדיעבד.",
+        "new": "האוזל מודה שאינו יודע אם זו הייתה תעוזה או פזיזות, ולדבריו קשה להבחין ביניהן בזמן אמת."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-21",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 25, "quote": "מי שרוצה ליהנות מן הראשונה צריך להחזיק מעמד מול השני." },
+      "problem": "כלל מעשי בסוף הפסקה בלי ייחוס, ונשמע כעצה של הסיכום.",
+      "evidence": { "url": "book-copy", "location": "שורות 1400-1401", "excerpt": "you need short-term paranoia to keep you alive long enough to exploit long-term optimism" },
+      "proposal": {
+        "old": "מי שרוצה ליהנות מן הראשונה צריך להחזיק מעמד מול השני.",
+        "new": "לכן, לפי האוזל, מי שמקווה ליהנות מן הראשונה צריך קודם להחזיק מעמד מול השני."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-22",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "ולפעמים יורד גשם גם בדיסנילנד" },
+      "problem": "אמרה של המחבר בתרגום מילולי, בלי סימון ציטוט.",
+      "evidence": { "url": "book-copy", "location": "שורה 3227", "excerpt": "There’s no guarantee that it will be. Sometimes it rains at Disneyland." },
+      "proposal": {
+        "old": "אין ערובה שהתשלום ישתלם, ולפעמים יורד גשם גם בדיסנילנד.",
+        "new": "התשלום לא תמיד משתלם, כמו שגם ביקור בפארק עלול להתקלקל בגלל מזג האוויר."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-23",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "זה אינו מי שמבריק, אלא מי שממשיך בשגרה" },
+      "problem": "השלילה, שגאון אינו מי שמבריק, אינה בהגדרה של נפוליאון. הושמט גם שהוא דיבר על גאון צבאי, ושהאוזל הוא שמחיל זאת על משקיעים.",
+      "evidence": { "url": "book-copy", "location": "שורות 1551-1553", "excerpt": "Napoleon’s definition of a military genius was" },
+      "proposal": {
+        "old": "האוזל שואל מנפוליאון את ההגדרה של גאון. זה אינו מי שמבריק, אלא מי שממשיך בשגרה כשהסביבה נכנסת לפאניקה.",
+        "new": "האוזל שואל מנפוליאון את ההגדרה של גאון צבאי, ומחיל אותה על משקיעים: מי שממשיך בשגרה כשהסביבה נכנסת לפאניקה."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-24",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "התקדמות איטית מכדי להבחין בה, ואילו אסון קורה בבת אחת." },
+      "problem": "קרוב מאוד לכותרת הסעיף בספר, באותו מבנה ובלי סימון ציטוט.",
+      "evidence": { "url": "book-copy", "location": "שורות 3632-3633", "excerpt": "progress happens too slowly to notice, but setbacks happen too quickly to ignore" },
+      "proposal": {
+        "old": "התקדמות איטית מכדי להבחין בה, ואילו אסון קורה בבת אחת.",
+        "new": "שיפור נצבר לאורך שנים ולכן חומק מן העין, ואילו אסון תופס את תשומת הלב מיד."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-25",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": null, "section": "מקורות והיקף הסקירה", "quote": "אין בסיכום ביקורת או פרשנות מחוץ לספר." },
+      "problem": "ההצהרה אינה מדויקת: פסקת הסיום מחברת את הפרקים לרצף שהספר אינו מציג. לתקן יחד עם fidelity-01.",
+      "evidence": { "url": "book-copy", "location": "שורות 229-230", "excerpt": "exist on their own and can be read independently" },
+      "proposal": {
+        "old": "אין בסיכום ביקורת או פרשנות מחוץ לספר.",
+        "new": "אין בסיכום ביקורת מחוץ לספר. החיבור בין הפרקים בפסקת הסיום הוא של הסיכום."
+      },
+      "confidence": 0.8
+    }
+  ]
+}
