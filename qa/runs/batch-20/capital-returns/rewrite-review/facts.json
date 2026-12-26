@@ -1,0 +1,152 @@
+{
+  "book": "capital-returns",
+  "reviewer": "facts",
+  "scores": { "accuracy": 2 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-110 טענות (ספירה בקירוב), רובן ב-WebFetch בכתובות שבהערות והשאר מול ההערות בלבד. כ-85 אומתו, ובהן כל נתוני הטלקום, הספנות, הדיור, קיי בי הום, המכרות ופורטסקיו מן המבוא. אף עובדה מרכזית אינה סותרת מקור. כ-22 טענות אינן ניתנות לאימות במקור כשר: 21 נשענות רק על ויקאס אגרוואלה, ואחת היא הקישור של ואלרוס למכתב מסוים. שתי טענות נוספות הן אי-דיוקים קלים. חיפוש אישור נוסף לדברי אגרוואלה אצל ברנשטיין, מיהלייביץ', רבאק, צ'ין ובקטע הקריאה לא העלה אישור. הציון נובע ממספר ממצאי ה-major, וכולם נפתרים במחיקה או בהחלפה נקודתית. מגבלה: WebFetch מחזיר תשובה של מודל על הדף, ולא את הדף עצמו.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 30, "quote": "ויקאס אגרוואלה מביא בסקירה שלו החמצה מן הסוג הזה" },
+      "problem": "לא ניתן לאימות במקור כשר. כל הפסקה על ספיראקס סארקו נשענת על אגרוואלה בלבד. ספיראקס אינה מוזכרת בקטע הקריאה, אצל ברנשטיין או אצל רבאק. ההצעה: למחוק את הפסקה כולה, יחד עם השורה הריקה שאחריה.",
+      "evidence": { "url": "https://vikaas.substack.com/p/follow-capacity-not-crowd", "excerpt": "Five years later it was above £18. They passed again." },
+      "proposal": {
+        "old": "ויקאס אגרוואלה מביא בסקירה שלו החמצה מן הסוג הזה. לדבריו, מרתון נפגשה באלפיים וחמש עם חברת ספיראקס סארקו, אבל ויתרה על המניה כי היא נראתה מתומחרת במלואה. כעבור חמש שנים המניה כבר הייתה במחיר גבוה בהרבה, ומרתון ויתרה שוב. אחר כך המחיר כמעט הוכפל.",
+        "new": ""
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 33, "quote": "השני, אגרוואלה, מוסיף שכושר הייצור באירופה הצטמצם" },
+      "problem": "צמצום כושר הייצור, ייקור הבירה והתמחור כחברות שצומחות לאט מופיעים רק אצל אגרוואלה. מיהלייביץ' מאשר רק את המיזוגים, את הפגיעה הראשונית בתשואות ואת הרציונליות שבאה אחריה. ההצעה משאירה את החלק שלו.",
+      "evidence": { "url": "https://insights.latticework.com/lattice-work-capital-cycle-theory/", "excerpt": "the global beer brewery consolidation saga that initially hurt returns before rationalizing" },
+      "proposal": {
+        "old": "שני סוקרים מביאים מן המכתבים את הבירה, תעשייה שעברה גל של מיזוגים. אחד מהם, ג'ון מיהלייביץ', כותב שהמיזוגים פגעו בתחילה בתשואות, ורק אחר כך הענף נעשה רציונלי יותר. השני, אגרוואלה, מוסיף שכושר הייצור באירופה הצטמצם והמבשלות התחילו לייקר את הבירה, אבל השוק המשיך לתמחר אותן כחברות שצומחות לאט.",
+        "new": "ג'ון מיהלייביץ', שסקר את הספר, מביא ממנו את הבירה, תעשייה שעברה גל של מיזוגים. לדבריו, המיזוגים פגעו בתחילה בתשואות, ורק אחר כך הענף נעשה רציונלי יותר."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 42, "quote": "לפי אגרוואלה, אנשי מרתון יצאו מן הפגישות מוטרדים" },
+      "problem": "הטענה שאנשי מרתון יצאו מוטרדים מן הפגישות עם אנגלו איריש ועם נורתרן רוק מופיעה רק אצל אגרוואלה. קטע הקריאה מאשר רק שהספר מדפיס קטעים מרשימות הפגישות עם אנגלו איריש, ושיש בו תמונה של מטה נורתרן רוק. ההצעה מוחקת את שני המשפטים ומשאירה את המשפט המאושר על הרשימות.",
+      "evidence": { "url": "https://vikaas.substack.com/p/follow-capacity-not-crowd", "excerpt": "Marathon met the management of banks like Anglo Irish and Northern Rock before 2008 and came away uneasy. Both collapsed." },
+      "proposal": {
+        "old": " לפי אגרוואלה, אנשי מרתון יצאו מן הפגישות מוטרדים. כך קרה גם אחרי פגישה עם הנהלת נורתרן רוק, ושני הבנקים קרסו בהמשך.",
+        "new": ""
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 44, "quote": "מול הבנקים שנכשלו מוצג מודל אחר" },
+      "problem": "כל תיאור הנדלסבנקן נשען על אגרוואלה בלבד: המעבר בלי פגע, ההימנעות מפערי מימון, היעדר התקציבים והגיל שישים. הבנק אינו מוזכר בקטע הקריאה או אצל ברנשטיין. מתוכן העניינים מאושרים רק הכותרת שבעה חטאי מוות והתאריך, וגם אצל אגרוואלה אין קישור מפורש בין הבנק לבין המכתב הזה. ההצעה: למחוק את הפסקה כולה, יחד עם השורה הריקה שאחריה.",
+      "evidence": { "url": "https://vikaas.substack.com/p/follow-capacity-not-crowd", "excerpt": "had no divisional budgets since 1972, so managers were never under pressure to lend at bad prices" },
+      "proposal": {
+        "old": "מול הבנקים שנכשלו מוצג מודל אחר. מכתב מנובמבר אלפיים ותשע עוסק בשבעה חטאי מוות של הבנקאות. לפי אגרוואלה, הבנק השוודי הנדלסבנקן עבר את המשבר בלי פגע, כי נמנע מפערים במימון ומלווים חלשים. הוא פעל בלי תקציבים לחטיבות, והעובדים קיבלו את חלקם ברווחים רק בגיל שישים.",
+        "new": ""
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 45, "quote": "אגרוואלה מתאר זאת בחלקים מאירופה" },
+      "problem": "הלחץ הפוליטי, יצרניות הרכב, התשואות שלא התאוששו והאזהרה של מרתון מכסף זול מיוחסים לאגרוואלה בלבד. מיהלייביץ' מאשר שהריבית הנמוכה והחילוצים מנעו את הניקוי הרגיל של השפל, וששרדו חברות זומבי. ההצעה נשענת עליו.",
+      "evidence": { "url": "https://insights.latticework.com/lattice-work-capital-cycle-theory/", "excerpt": "ultra-low interest rates and bailouts distorted the natural capital cycle, preventing the usual cleansing of the bust" },
+      "proposal": {
+        "old": "אגרוואלה מתאר זאת בחלקים מאירופה: ריבית נמוכה ולחץ פוליטי השאירו בחיים בנקים ויצרניות רכב חלשים. כושר הייצור לא יצא מן הענף, ולכן גם התשואות לא התאוששו. לדבריו, מרתון סברה שכסף זול במיוחד צריך להדאיג את בעלי המניות.",
+        "new": "הניקוי שמגיע בדרך כלל עם השפל לא התרחש, וחברות חלשות המשיכו להתקיים בזכות הכסף הזול."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 47, "quote": "אגרוואלה מוסיף הנפקות חפוזות" },
+      "problem": "ההנפקות החפוזות, הרווחים שיופו, האשראי הקל והמחקר שלא מצא קשר בין צמיחת התוצר לתשואת המניות מיוחסים לאגרוואלה בלבד. ברנשטיין ומיהלייביץ' מאשרים רק שצמיחה כלכלית אינה מבטיחה רווח למשקיעים. ההצעה נשענת על מיהלייביץ'.",
+      "evidence": { "url": "https://insights.latticework.com/lattice-work-capital-cycle-theory/", "excerpt": "economic growth alone doesn't guarantee investor profits" },
+      "proposal": {
+        "old": "אגרוואלה מוסיף הנפקות חפוזות, רווחים שיופו לקראתן ואשראי בנקאי שניתן בקלות. לדבריו, הספר גם אינו מוצא קשר בין צמיחת התוצר לטווח ארוך לבין תשואת המניות.",
+        "new": "כשההון ממשיך לזרום בלי הפסקה, התחרות נשארת חריפה. צמיחה של הכלכלה, לדבריו, אינה מבטיחה לבדה רווח למשקיעים."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "הוא נושא של מכתב מאלפיים ועשר שכותרתו מקצה הון" },
+      "problem": "אין מקור כשר שקושר את ואלרוס למכתב הזה. בתוכן העניינים מופיעים רק הכותרת והתאריך, בלי שמו, ובקטע הקריאה אין ואלרוס או סמפו. הקישור הוא היסק. מאושר שהמקרה שלו מופיע בפרק על ההנהלות, אצל מיהלייביץ' ובמאמר חתום של סדריק צ'ין. אם מקבלים את ההצעה, כדאי להוסיף את המאמר של צ'ין לרשימת המקורות.",
+      "evidence": { "url": "https://commoncog.com/the-capital-cycle", "excerpt": "the case of Björn Wahlroos of Finland's Sampo, outlined in this chapter" },
+      "proposal": {
+        "old": "הוא נושא של מכתב מאלפיים ועשר שכותרתו מקצה הון.",
+        "new": "מופיע בפרק על ההנהלות."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 58, "quote": "סבורים שהוא משקף דווקא החלטות רציונליות" },
+      "problem": "הניסוח נחרץ מן המקור. התקציר אומר שההסבר של השקעה מיטבית סביר יותר, ולא שהוא הסיבה.",
+      "evidence": { "url": "https://ideas.repec.org/a/eee/jfinec/v108y2013i2p529-563.html", "excerpt": "is more likely due to an optimal investment effect" },
+      "proposal": {
+        "old": "סבורים שהוא משקף דווקא החלטות רציונליות",
+        "new": "סבורים שסביר יותר שהוא משקף החלטות רציונליות"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "הם מתעלמים משיעורי בסיס, כלומר ממה שקרה בדרך כלל במקרים דומים" },
+      "problem": "ההסבר הוא ההגדרה המקובלת, אבל לא זו שבמקור שאליו הפסקה מיוחסת. אצל סיינסברי ההזנחה היא התמקדות ברווחיות והתעלמות מן השינוי בנכסים של הענף. ההשוואה למקרים דומים שייכת אצלו למבט מבחוץ.",
+      "evidence": { "url": "https://uk.investing.com/analysis/what-i-learned-from-capital-returns-investing-through-the-capital-cycle-200443688", "excerpt": "focus on current (and projected) future profitability but ignore changes in the industry's asset base" },
+      "proposal": {
+        "old": "הם מתעלמים משיעורי בסיס, כלומר ממה שקרה בדרך כלל במקרים דומים.",
+        "new": "הם מתעלמים משיעורי בסיס: הם מתמקדים ברווחיות, ומזניחים מידע רחב יותר, כמו הגידול בנכסים של הענף."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-10",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "המקצוע של ויקאס אגרוואלה אינו מצוין בדף שלו" },
+      "problem": "פרק המקורות, לא מוקרא. אם מתקבלים ממצאים 01 עד 06, הגילוי על המקרים של אגרוואלה מתאר חומר שכבר אינו בסיכום. מידע לשאלה q5: רשימת המקרים שנתמכים רק בסוקרים מתקצרת בהתאם.",
+      "evidence": { "url": "https://vikaas.substack.com/p/follow-capacity-not-crowd", "excerpt": "Marathon met the management of banks like Anglo Irish and Northern Rock before 2008 and came away uneasy." },
+      "proposal": {
+        "old": " המקרים של אנגלו איריש, נורתרן רוק, הנדלסבנקן, ספיראקס סארקו והמבשלות נשענים על תיאור של סוקר אחד או שניים ומיוחסים להם. המקצוע של ויקאס אגרוואלה אינו מצוין בדף שלו.",
+        "new": " המקרה של המבשלות נשען על תיאור של סוקר אחד ומיוחס לו."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-11",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "- [Vikaas Agarwala, 27 September 2026: review]" },
+      "problem": "שורת מקור, לא מוקראת. המקור אינו כשר לבדו, ואחרי ממצאים 01 עד 06 שום משפט אינו נשען עליו. יש למחוק את השורה כולה. תלוי בקבלת הממצאים האלה.",
+      "evidence": { "url": "https://vikaas.substack.com/p/follow-capacity-not-crowd", "excerpt": "Five years later it was above £18. They passed again." },
+      "proposal": {
+        "old": "- [Vikaas Agarwala, 27 September 2026: review](https://vikaas.substack.com/p/follow-capacity-not-crowd)\n",
+        "new": ""
+      },
+      "confidence": 0.9
+    }
+  ]
+}

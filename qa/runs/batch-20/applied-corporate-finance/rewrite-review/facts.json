@@ -1,0 +1,105 @@
+{
+  "book": "applied-corporate-finance",
+  "reviewer": "facts",
+  "scores": { "accuracy": 2 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-190 טענות (אומדן, 62 פסקאות) מול כתב היד, ובהן כל המספרים, השנים, השמות, כיווני התנועה ושמונת הציטוטים. שש סותרות מקור או אינן מדויקות: ארבע major ושתיים minor. כל השאר אומתו, ואין טענה שלא ניתנת לאימות. הציון 2 נובע מן הסולם (יותר משני ממצאי major), אבל כל התיקונים נקודתיים. שני ממצאים הם שגיאות של המחבר עצמו שהסיכום ירש: אייגר לא 'חזר' להיות יושב ראש, והדירוג של הדירקטוריון מוכר מביזנס ויק ולא מפורצ'ן. שנת המהדורה 2014 אומתה ברשומת ספרייה (Hoboken: Wiley, 2014); אצל Wiley-VCH ו-Blackwell's רשום ינואר 2015, ולכן אין ממצא. באפט אינו נזכר בסיכום. אין later-editions.json לספר הזה.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 9, "quote": "באלפיים ואחת עשרה חזר אייגר גם לתפקיד היושב ראש" },
+      "problem": "אייגר לא היה יושב ראש לפני כן, ולכן לא 'חזר'. השגיאה היא של כתב היד (שורות 1398-1400: 'after a short period where Iger vacated his position as chairman... reinstate him as chair'). לפי הודעות דיסני, ג'ורג' מיטשל היה יושב ראש ממרץ 2004 עד סוף 2006, וג'ון פפר מינואר 2007 ועד האספה של מרץ 2012. ההחלטה למנות את אייגר ליושב ראש אחרי פפר התקבלה באוקטובר 2011, והתפקיד עצמו התחיל במרץ 2012. גם טבלה 2.2 בכתב היד מציגה את פפר כיושב ראש ב-2008 (שורות 1363-1364). מקור נוסף: https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-board-of-directors-extends-contract-to-2016-for-robert-a-iger-as-part-of-succession-plan/",
+      "evidence": {
+        "url": "https://thewaltdisneycompany.com/press-releases/pepper-to-become-chairman/",
+        "excerpt": "Pepper will succeed Senator George J. Mitchell, who has served as Disney Chairman since March, 2004."
+      },
+      "proposal": {
+        "old": "באלפיים ואחת עשרה חזר אייגר גם לתפקיד היושב ראש, ושתי שנים אחר כך שוכנע לדחות את פרישתו",
+        "new": "באלפיים ואחת עשרה הוחלט שאייגר יהיה גם יושב ראש, ושתי שנים אחר כך הוא שוכנע לדחות את פרישתו"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 8, "quote": "המגזין פורצ'ן דירג אז את הדירקטוריון הזה אחרון ברשימת חמש מאות החברות שלו" },
+      "problem": "שני מקורות סותרים. כתב היד (שורות 1290-1299) אומר: 'In 1996, Fortune magazine ranked Disney as having the worst board of the Fortune 500 companies'. אבל דירוג הדירקטוריונים הגרועים המוכר מאותן שנים הוא של ביזנס ויק. הכתבה שלו, מעודכנת ל-26 בנובמבר 1997, שמורה באתר של דמודרן עצמו, ומציגה את דיסני כדירקטוריון הגרוע באמריקה בסקר השנתי השני של המגזין. לא נמצא דירוג כזה של פורצ'ן, אבל גם לא הוכח שלא היה. ההצעה נכונה לפי שני המקורות, בלי להכריע ביניהם.",
+      "evidence": {
+        "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/articles/BWbestboards.pdf",
+        "excerpt": "Disney's directors have won the dubious distinction of being named the worst board in America"
+      },
+      "proposal": {
+        "old": "המגזין פורצ'ן דירג אז את הדירקטוריון הזה אחרון ברשימת חמש מאות החברות שלו",
+        "new": "באותן שנים דירג מגזין עסקים אמריקני את הדירקטוריון הזה כגרוע ביותר"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 54, "quote": "בחמש השנים שעד אלפיים ושתים עשרה" },
+      "problem": "התקופה של דיסני מסתיימת ב-2013 ולא ב-2012. טבלה 11.4 (שורות 24759-24767) מכסה את שנות הכספים 2008-09 עד 2012-13, והרווח של השנה האחרונה, 6,136 מיליון, הוא הרווח של 2013. השיעורים שבסיכום (18.65 אחוזים ו-109.99 אחוזים, שורות 24943-24946) מחושבים על התקופה הזאת. התקופה 2008 עד 2012 שייכת לוואלה, לטאטה ולבאידו.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 24756-24757: we estimate the FCFE for Disney from 2008-09 to 2012-13, using historical information from their financial statements"
+      },
+      "proposal": {
+        "old": "בחמש השנים שעד אלפיים ושתים עשרה",
+        "new": "בחמש שנות הכספים שעד אלפיים ושלוש עשרה"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 31, "quote": "בערך בארבעים עד ארבעים וחמישה אחוזים מן המקרים" },
+      "problem": "הציטוט נאמן לשורה 13448, אבל כתב היד נותן לאותו נתון שני ערכים אחרים: 'roughly half of all acquisitions' בשורה 807, ו-'more than half of all acquisitions' בשורות 1227-1228. הנתון רשום ב-NUMBERS TO AVOID של הקורא הראשון, ולפי הנחיות הסבב שימוש במספר שכתב היד סותר במקום אחר הוא major. ההצעה תואמת את שלושת המקומות.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 1227-1228: Studies of mergers also generally conclude that the stock prices of bidding firms decline in more than half of all acquisitions"
+      },
+      "proposal": {
+        "old": "בערך בארבעים עד ארבעים וחמישה אחוזים מן המקרים",
+        "new": "בערך במחצית מן המקרים"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "הייתה גורעת, לפי חישובו, כמעט שישה מיליארד דולר מן השווי" },
+      "problem": "הניסוח נשמע כאילו שווי החברה היה יורד. בחישוב, 5,696 מיליון הם ההפרש בין השווי ברמת החוב המיטבית, 40 אחוזים (153.5 מיליארד), לבין השווי ב-30 אחוזים (147.8 מיליארד). שני הערכים גבוהים מן השווי ברמת החוב של דיסני באותו זמן (133.9 מיליארד, שורה 19580). זה ויתור על תוספת שווי אפשרית, לא גריעה מן הקיים.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 18832-18834: the difference between firm value at 40%, the unconstrained optimal, and at 30%, the constrained optimal"
+      },
+      "proposal": {
+        "old": "הייתה גורעת, לפי חישובו, כמעט שישה מיליארד דולר מן השווי",
+        "new": "פירושה, לפי חישובו, ויתור על כמעט שישה מיליארד דולר מן השווי המרבי"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "באפל קיבלו המשקיעים בשלווה את ערימת המזומנים" },
+      "problem": "המשפט הבא אומר 'קצת יותר משנה אחר כך', אבל אין תאריך שממנו סופרים, והמאזין עלול לספור מ'שנות ההצחלה של סטיב ג'ובס'. בכתב היד נקודת הזמן היא תחילת 2012. התוספת אינה מחזירה את השגיאה של כתב היד, שג'ובס כיהן אז כמנכ\"ל.",
+      "evidence": {
+        "url": "book-copy",
+        "excerpt": "שורות 25247-25250: Early in 2012, investors in Apple were largely sanguine about this cash balance"
+      },
+      "proposal": {
+        "old": "באפל קיבלו המשקיעים בשלווה את ערימת המזומנים",
+        "new": "באפל, בתחילת אלפיים ושתים עשרה, קיבלו המשקיעים בשלווה את ערימת המזומנים"
+      },
+      "confidence": 0.8
+    }
+  ]
+}

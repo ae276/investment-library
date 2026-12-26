@@ -1,0 +1,217 @@
+{
+  "book": "capital-returns",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 2 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: תשואות גבוהות מושכות הון לענף, ההיצע גדל והרווחים נשחקים, ולכן עדיף לעקוב אחרי ההון וההיצע מאשר אחרי הביקוש, ולבחור הנהלות שיודעות להקצות הון. הסיכום מציג אותה נכון, והפתיחה ופרק המקורות אומרים ביושר שהספר לא נקרא במלואו. הציון נמוך בגלל עשרה ממצאי major נקודתיים: שישה קטעים שנשענים רק על אגרוואלה, קישור של מכתב לוואלרוס בלי מקור כשר, ושלושה מקומות שבהם דברי סוקר ודברי הספר מתחלפים. כולם נפתרים במחיקה או בניסוח קצר. הפסקה על ברנשטיין מסומנת כחומר מחוץ לספר ומדויקת. לא נמצאו ממצאי סיכון.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 30, "quote": "ויקאס אגרוואלה מביא בסקירה שלו החמצה מן הסוג הזה." },
+      "problem": "כל הפסקה (ספיראקס סארקו) נשענת רק על אגרוואלה, שאינו מקור כשר לבדו. אין לה אישור אחר בהערות. קשור ל-q5: אם הקטעים שלו יימחקו, צריך לעדכן את נוסח השאלה.",
+      "evidence": { "url": "https://vikaas.substack.com/p/follow-capacity-not-crowd", "excerpt": "notes 1, section 5: Spirax-Sarco, [VIKA], one source" },
+      "proposal": {
+        "old": "ויקאס אגרוואלה מביא בסקירה שלו החמצה מן הסוג הזה. לדבריו, מרתון נפגשה באלפיים וחמש עם חברת ספיראקס סארקו, אבל ויתרה על המניה כי היא נראתה מתומחרת במלואה. כעבור חמש שנים המניה כבר הייתה במחיר גבוה בהרבה, ומרתון ויתרה שוב. אחר כך המחיר כמעט הוכפל.\n\n",
+        "new": ""
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 33, "quote": "השני, אגרוואלה, מוסיף שכושר הייצור באירופה הצטמצם" },
+      "problem": "צמצום כושר הייצור, העלאות המחירים והתמחור של המבשלות נשענים רק על אגרוואלה. אצל מיהלייביץ' מאושר רק שהמיזוגים פגעו תחילה בתשואות ואחר כך הענף נעשה רציונלי.",
+      "evidence": { "url": "https://insights.latticework.com/lattice-work-capital-cycle-theory/", "excerpt": "the global beer brewery consolidation saga that initially hurt returns before rationalizing" },
+      "proposal": {
+        "old": "שני סוקרים מביאים מן המכתבים את הבירה, תעשייה שעברה גל של מיזוגים. אחד מהם, ג'ון מיהלייביץ', כותב שהמיזוגים פגעו בתחילה בתשואות, ורק אחר כך הענף נעשה רציונלי יותר. השני, אגרוואלה, מוסיף שכושר הייצור באירופה הצטמצם והמבשלות התחילו לייקר את הבירה, אבל השוק המשיך לתמחר אותן כחברות שצומחות לאט. מיהלייביץ' מזכיר",
+        "new": "ג'ון מיהלייביץ' מביא מן המכתבים את הבירה, תעשייה שעברה גל של מיזוגים. לדבריו, התשואות נפגעו תחילה, ורק אחר כך הענף נעשה רציונלי יותר. הוא מזכיר"
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 42, "quote": "לפי אגרוואלה, אנשי מרתון יצאו מן הפגישות מוטרדים." },
+      "problem": "התחושה אחרי הפגישות, הפגישה עם נורתרן רוק וקריסת שני הבנקים מובאות רק מאגרוואלה. האישור הנוסף על נורתרן רוק שבהערות הוא מבלוג בשם בדוי. קיום הרשימות מאנגלו איריש מאושר ברשימת התרשימים ונשאר.",
+      "evidence": { "url": "https://content.e-bookshelf.de/media/reading/L-7749948-a90cf9059f.pdf", "excerpt": "notes 1, section 3: Anglo Irish Bank, extracts from Marathon meeting notes (chart title only)" },
+      "proposal": {
+        "old": " לפי אגרוואלה, אנשי מרתון יצאו מן הפגישות מוטרדים. כך קרה גם אחרי פגישה עם הנהלת נורתרן רוק, ושני הבנקים קרסו בהמשך.",
+        "new": ""
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 44, "quote": "מול הבנקים שנכשלו מוצג מודל אחר." },
+      "problem": "כל התיאור של הנדלסבנקן, וגם הצגתו כמודל שמנוגד לבנקים שנכשלו, נשענים רק על אגרוואלה. ממקור כשר ידועים רק הכותרת והתאריך של המכתב, ואין טעם להשאיר אותם לבדם.",
+      "evidence": { "url": "https://content.e-bookshelf.de/media/reading/L-7749948-a90cf9059f.pdf", "excerpt": "4.10 Seven deadly sins (Nov 2009)" },
+      "proposal": {
+        "old": "מול הבנקים שנכשלו מוצג מודל אחר. מכתב מנובמבר אלפיים ותשע עוסק בשבעה חטאי מוות של הבנקאות. לפי אגרוואלה, הבנק השוודי הנדלסבנקן עבר את המשבר בלי פגע, כי נמנע מפערים במימון ומלווים חלשים. הוא פעל בלי תקציבים לחטיבות, והעובדים קיבלו את חלקם ברווחים רק בגיל שישים.\n\n",
+        "new": ""
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 45, "quote": "אגרוואלה מתאר זאת בחלקים מאירופה" },
+      "problem": "הבנקים ויצרניות הרכב, הלחץ הפוליטי והאזהרה מכסף זול נשענים רק על אגרוואלה. הרעיון עצמו, שחברות חלשות שרדו והניקוי לא קרה, מאושר אצל מיהלייביץ' ואפשר להביא אותו בשמו.",
+      "evidence": { "url": "https://insights.latticework.com/lattice-work-capital-cycle-theory/", "excerpt": "massive monetary easing kept many struggling companies alive" },
+      "proposal": {
+        "old": "אגרוואלה מתאר זאת בחלקים מאירופה: ריבית נמוכה ולחץ פוליטי השאירו בחיים בנקים ויצרניות רכב חלשים. כושר הייצור לא יצא מן הענף, ולכן גם התשואות לא התאוששו. לדבריו, מרתון סברה שכסף זול במיוחד צריך להדאיג את בעלי המניות.",
+        "new": "לדבריו, חברות מתקשות רבות שרדו כך, והניקוי שהשפל אמור לעשות לא התרחש."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 47, "quote": "אגרוואלה מוסיף הנפקות חפוזות" },
+      "problem": "ההנפקות החפוזות, הרווחים שיופו, האשראי הקל והמחקר על התוצר והמניות נשענים רק על אגרוואלה. נוסף על כך, המשפט על מיהלייביץ' הוא תרגום כמעט מילולי. מה שמאושר אצלו הוא גם ההסבר דרך המימון הבלתי פוסק והתחרות.",
+      "evidence": { "url": "https://insights.latticework.com/lattice-work-capital-cycle-theory/", "excerpt": "because endless capital funding kept competition high and returns low" },
+      "proposal": {
+        "old": "לפי מיהלייביץ', השקעה כבדה בכלכלה משגשגת עלולה להוביל לעודף כושר ייצור ולתשואות נמוכות. אגרוואלה מוסיף הנפקות חפוזות, רווחים שיופו לקראתן ואשראי בנקאי שניתן בקלות. לדבריו, הספר גם אינו מוצא קשר בין צמיחת התוצר לטווח ארוך לבין תשואת המניות.",
+        "new": "מיהלייביץ' מצביע על המימון: כשהכסף זורם בלי סוף, התחרות נשארת חריפה ונבנה יותר מדי כושר ייצור. הכלכלה גדלה, אבל לבעלי המניות נשאר מעט."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 40, "quote": "הוא נושא של מכתב מאלפיים ועשר שכותרתו מקצה הון" },
+      "problem": "הקישור בין ואלרוס למכתב הזה אינו נתמך במקור כשר. בתוכן העניינים מופיעים רק הכותרת והתאריך, ומיהלייביץ' מזכיר את ואלרוס בלי כותרת ובלי תאריך. בהערות הקישור בא מאתר צוות לא חתום ומאגרוואלה.",
+      "evidence": { "url": "https://insights.latticework.com/lattice-work-capital-cycle-theory/", "excerpt": "Finland's Sampo under CEO Björn Wahlroos (a Marathon favorite)" },
+      "proposal": {
+        "old": "דמות אחת מוצגת כמופת. ביורן ואלרוס, שעמד בראש קבוצת סמפו הפינית, הוא נושא של מכתב מאלפיים ועשר שכותרתו מקצה הון. מיהלייביץ' מתאר אותו",
+        "new": "דמות אחת מוצגת כמופת: ביורן ואלרוס, שעמד בראש קבוצת סמפו הפינית. מיהלייביץ' מתאר אותו"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 38, "quote": "הביקורת של ויליאם ברנשטיין מוסיפה מה כדאי לברר" },
+      "problem": "ההמלצה מוצגת כתוספת של המבקר, אבל ברנשטיין מתאר אותה כנקודה שעולה מדוחות מרתון. שלו רק הדירוג שלה כחשובה ביותר.",
+      "evidence": { "url": "https://rpc.cfainstitute.org/blogs/enterprising-investor/2016/book-review-capital-returns", "excerpt": "the most important point made is that meetings with corporate management should focus" },
+      "proposal": {
+        "old": "הביקורת של ויליאם ברנשטיין מוסיפה מה כדאי לברר בפגישה עם מנהלים, מעבר לנתונים.",
+        "new": "מה כדאי לברר בפגישה עם מנהלים, מעבר לנתונים? ויליאם ברנשטיין, שכתב ביקורת על הספר, מביא את תשובת המכתבים."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 37, "quote": "הם זהירים בגאות, וקונים מניות של החברה או עסקים אחרים בשפל." },
+      "problem": "המשפט הקודם מבוסס על קטע שמרטן מצטט מן הספר, אבל המשפט הזה הוא ניסוח של מרטן עצמו. בטקסט הוא נשמע כהמשך דברי הספר.",
+      "evidence": { "url": "https://stocksandstones.substack.com/p/the-capital-cycle", "excerpt": "You want to identify a management team that will adopt a counter-cyclical attitude" },
+      "proposal": {
+        "old": "הם זהירים בגאות, וקונים מניות של החברה או עסקים אחרים בשפל.",
+        "new": "מרטן מפרש זאת כך: מנהל טוב נזהר בגאות, ובשפל הוא קונה מניות של החברה או עסקים אחרים."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 49, "quote": "מסתייג מן הנימה" },
+      "problem": "הטקסט מציג את מרטן כמי שמגיב לאמירה של צ'נסלור בריאיון. בדף שלו אין אזכור של הריאיון ואין ביקורת על הנימה של הספר. זו הבהרה שלו עצמו, אחרי תיאור התפקיד של הבנקים.",
+      "evidence": { "url": "https://stocksandstones.substack.com/p/the-capital-cycle", "excerpt": "I'm not saying that investment banks are bad actors" },
+      "proposal": {
+        "old": "מרטן, שכתב על הספר כמנהל תיקים, מסתייג מן הנימה. הוא אינו טוען שהבנקים הם שחקנים רעים, אלא מציע",
+        "new": "מרטן, שכתב על הספר כמנהל תיקים, מנסח את עמדתו שלו ברכות רבה יותר. הוא מבהיר שאינו רואה בבנקים שחקנים רעים, ומציע"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "במבוא מופיעה דוגמה לקושי הזה" },
+      "problem": "הדוגמה אינה בעמודים 1 עד 9 שנקראו. היא ידועה רק דרך היובשר, וזה לא נאמר. נוסף על כך, המשפט השני צמוד מאוד ללשון המקור בלי סימון ציטוט. אם ההצעה תתקבל, היובשר מוצג כאן לראשונה, ובפסקה 14 די בשם משפחתו.",
+      "evidence": { "url": "https://www.advisorperspectives.com/articles/2016/04/26/what-capital-cycles-mean-for-investment-performance", "excerpt": "No one knows the answers to those questions" },
+      "proposal": {
+        "old": "במבוא מופיעה דוגמה לקושי הזה: תחזית ארוכת טווח לביקוש למכוניות בסין. לפי צ'נסלור, איש אינו יודע את התשובות לשאלות כאלה, ותחזיות ביקוש לטווח ארוך צפויות להניב טעויות גדולות.",
+        "new": "רוברט היובשר, שכתב מאמר על הספר, מביא מן המבוא דוגמה לקושי הזה: כמה מכוניות יקנו בסין בעוד חמש עשרה שנה. צ'נסלור סבור שאי אפשר לדעת, ושמי שמנסה לחזות כל כך רחוק יטעה כנראה בהרבה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "המבוא מזכיר גם את דילמת האסיר" },
+      "problem": "דילמת האסיר אינה בקטע הקריאה. היא מוכרת רק מסיכום המבוא אצל היובשר, והטקסט מציג אותה כאילו נקראה ישירות.",
+      "evidence": { "url": "https://www.advisorperspectives.com/articles/2016/04/26/what-capital-cycles-mean-for-investment-performance", "excerpt": "A prisoner's dilemma may spur overcapacity" },
+      "proposal": {
+        "old": "המבוא מזכיר גם את דילמת האסיר:",
+        "new": "לפי היובשר, המבוא מזכיר גם את דילמת האסיר:"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 54, "quote": "גם העריכה עצמה אינה תמימה." },
+      "problem": "שיפוט של כותב הסיכום בלי סימון, ויש בו רמז לחוסר יושר של אדם חי. צ'נסלור עצמו גילה את העריכה ואת מחירה.",
+      "evidence": { "url": "https://content.e-bookshelf.de/media/reading/L-7749948-a90cf9059f.pdf", "excerpt": "Editing a text long after it has been written necessarily involves some hindsight bias." },
+      "proposal": {
+        "old": "גם העריכה עצמה אינה תמימה.",
+        "new": "גם לעריכה עצמה יש מחיר."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 58, "quote": "לכן הם אינם בודקים את בחירת המניות שלה." },
+      "problem": "ההשוואה בין המחקרים לשיטת מרתון היא מסקנה של הסיכום, ואין לה מקור. היא סבירה, אבל צריך לומר של מי היא.",
+      "evidence": { "url": "https://ideas.repec.org/a/eee/jfinec/v108y2013i2p529-563.html", "excerpt": "more likely due to an optimal investment effect" },
+      "proposal": {
+        "old": "בנוסף, המחקרים ממיינים חברות",
+        "new": "ועוד הערה, של הסיכום הזה: המחקרים ממיינים חברות"
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "מי שמנהל חברה היטב יודע באיזה שלב הוא נמצא." },
+      "problem": "עמדה של הכותבים שנאמרת כעובדה בקול הסיכום.",
+      "evidence": { "url": "https://content.e-bookshelf.de/media/reading/L-7749948-a90cf9059f.pdf", "excerpt": "notes 1, 4.2: the best managers know their industry's cycle (foreword, paraphrase)" },
+      "proposal": {
+        "old": "מי שמנהל חברה היטב יודע באיזה שלב הוא נמצא.",
+        "new": "מנהל טוב, לשיטתם, יודע באיזה שלב הענף שלו נמצא."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-16",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "המקרים של אנגלו איריש, נורתרן רוק, הנדלסבנקן, ספיראקס סארקו והמבשלות נשענים" },
+      "problem": "תיקון נלווה לממצאים 01 עד 06: אחרי המחיקות פרק המקורות יתאר מקרים שאינם בסיכום. יש למחוק גם את שורת הקישור לאגרוואלה מרשימת המקורות.",
+      "evidence": { "url": "https://vikaas.substack.com/p/follow-capacity-not-crowd", "excerpt": "notes 1, source labels: Named, but profession not stated" },
+      "proposal": {
+        "old": "המקרים של אנגלו איריש, נורתרן רוק, הנדלסבנקן, ספיראקס סארקו והמבשלות נשענים על תיאור של סוקר אחד או שניים ומיוחסים להם. המקצוע של ויקאס אגרוואלה אינו מצוין בדף שלו.",
+        "new": "התיאורים של הבירה ושל ביורן ואלרוס נשענים על סוקר אחד ומיוחסים לו."
+      },
+      "confidence": 0.9
+    }
+  ]
+}

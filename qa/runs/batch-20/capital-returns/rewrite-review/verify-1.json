@@ -1,0 +1,19 @@
+{
+  "book": "capital-returns",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 4, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "minor_notes": [
+    {
+      "severity": "minor",
+      "location": "פרק המקורות, הפסקה שמתחילה ב'מה שפחות מכוסה'",
+      "problem": "רשימת הקטעים שנשענים על מיהלייביץ' לבדו אינה מלאה: חסרים ההסבר על המימון בסין ומשפט החזרת הכסף. בגוף שניהם מיוחסים לו, ולכן זה אינו חוסם.",
+      "evidence": { "url": "https://insights.latticework.com/lattice-work-capital-cycle-theory/", "quote": "endless capital funding kept competition high and returns low" },
+      "old": "האזהרה מן הבנקים באירופה וההסבר על החברות ששרדו אחרי 2008 נשענים על סוקר אחד",
+      "new": "האזהרה מן הבנקים באירופה, ההסבר על החברות ששרדו אחרי 2008, ההסבר על המימון בסין והמשפט על הנהלות שמחזירות כסף נשענים על סוקר אחד"
+    }
+  ],
+  "summary": "כל השינויים תואמים הכרעות, ה-front matter זהה ו-lint נקי. לא נשאר דבר שנשען רק על Agarwala. התוספות (סין, השקעות מול פחת, גרינווד והנסון, החזרת כסף) אומתו ב-WebFetch במקורות, והמעברים אחרי המחיקות רציפים. ה-blurb הישן (q1) עדיין מוריד בנאמנות; הגיית השם ואלרוס לא אומתה ומורידה בהקלטה."
+}

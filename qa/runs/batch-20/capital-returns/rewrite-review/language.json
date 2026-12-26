@@ -1,0 +1,290 @@
+{
+  "book": "capital-returns",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, במשלב אחיד, והתעתיק עקבי כמעט לגמרי. יש מקום אחד שבו כתיב בלי ניקוד עלול להפוך את המשמעות (מלווים במקום לווים), ושורה של תיקונים נקודתיים: מילים דו-משמעיות בקריאה, תרגומים צמודים מאנגלית ושגיאות לשון קטנות.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 44, "quote": "כי נמנע מפערים במימון ומלווים חלשים" },
+      "problem": "\"ומלווים\" (ומִלֹּוִים) ייקרא בקלות \"ומַלְוִים\", כלומר נותני הלוואות, והמשמעות מתהפכת.",
+      "proposal": { "old": "כי נמנע מפערים במימון ומלווים חלשים", "new": "כי נמנע מפערים במימון ומהלוואות ללווים חלשים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "ברנשטיין מביא גם הבחנה משועשעת" },
+      "problem": "\"משועשעת\" פירושו שהיא עצמה מתבדחת. הכוונה להבחנה משעשעת.",
+      "proposal": { "old": "הבחנה משועשעת", "new": "הבחנה משעשעת" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "אל הכסף שנבנה בעקבותיו" },
+      "problem": "כסף אינו \"נבנה\". משפט הסיום לא מובן בקריאה ראשונה.",
+      "proposal": { "old": "אל הכסף שנבנה בעקבותיו", "new": "אל הכסף שמושקע בעקבותיו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "ומצוקה מפנה אותם. מי שמנהל חברה היטב יודע באיזה שלב הוא נמצא." },
+      "problem": "\"מפנה\" עלול להיקרא \"מַפְנֶה\" (מכוון). \"מי שמנהל חברה היטב יודע\" נקרא תחילה כאילו \"היטב\" שייך ל\"יודע\".",
+      "proposal": { "old": "ומצוקה מפנה אותם. מי שמנהל חברה היטב יודע באיזה שלב הוא נמצא.", "new": "ומצוקה מסלקת אותם. מנהל טוב יודע באיזה שלב של המחזור הוא נמצא." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "השפל מפנה את מה שהגאות הקצתה לא נכון" },
+      "problem": "אותה דו-משמעות ב\"מפנה\", והמשפט קשה להבנה בשמיעה.",
+      "proposal": { "old": "השפל מפנה את מה שהגאות הקצתה לא נכון", "new": "השפל מסלק את מה שהוקצה בצורה שגויה בזמן הגאות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "בספר מודפסים קטעים מרשימות של פגישות" },
+      "problem": "\"מרשימות\" עלול להיקרא \"מַרְשימות\" (קטעים מרשימים).",
+      "proposal": { "old": "קטעים מרשימות של פגישות", "new": "קטעים מתוך סיכומי פגישות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "מן ההון שרשום בספריה" },
+      "problem": "\"בספריה\" עלול להיקרא \"בספרייה\".",
+      "proposal": { "old": "מן ההון שרשום בספריה", "new": "מן ההון שרשום בספרים שלה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "דווקא כאן, במשל, מתחיל להתעניין מי שעוקב אחרי ההיצע" },
+      "problem": "\"כאן, במשל\" מבלבל בשמיעה (נשמע כמו \"למשל\"), ולא ברור במה מתעניינים.",
+      "proposal": { "old": "דווקא כאן, במשל, מתחיל להתעניין מי שעוקב אחרי ההיצע", "new": "ובמשל, דווקא בשלב הזה מתחיל להתעניין בה מי שעוקב אחרי ההיצע" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "ניל אוסטרר וויליאם אָרָה" },
+      "problem": "תעתיק לא אחיד של William: כאן \"וויליאם\" ובפסקה על ביקורת ברנשטיין \"ויליאם\". הכפלת הוו כאן נובעת מוו החיבור או מהכתיב, ונשמעת כפולה.",
+      "proposal": { "old": "ניל אוסטרר וויליאם אָרָה", "new": "ניל אוסטרר וגם ויליאם אָרָה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "מחזור ההון, הערך שבצמיחה והנהלות" },
+      "problem": "\"והנהלות\" לבדו אינו ברור כנושא בפילוסופיית השקעה.",
+      "proposal": { "old": "הערך שבצמיחה והנהלות", "new": "הערך שבצמיחה ותפקיד ההנהלה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "באופן שניתן לצפות" },
+      "problem": "\"לצפות\" דו-משמעי: לחזות או להתבונן.",
+      "proposal": { "old": "באופן שניתן לצפות", "new": "באופן שאפשר לחזות מראש" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "גם כאן מדובר ביתרון יחסי, ולא בוודאות" },
+      "problem": "\"גם כאן\" בלי אזכור קודם, ו\"יתרון יחסי\" הוא מונח כלכלי אחר. לא ברור למה הכוונה.",
+      "proposal": { "old": "גם כאן מדובר ביתרון יחסי, ולא בוודאות", "new": "ועדיין, היתרון של ההיצע הוא יחסי בלבד, ואין כאן ודאות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "איש אינו יודע את התשובות לשאלות כאלה" },
+      "problem": "\"שאלות כאלה\" מופיע בלי שנשאלה שאלה.",
+      "proposal": { "old": "איש אינו יודע את התשובות לשאלות כאלה", "new": "איש אינו יכול לדעת דברים כאלה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "הם גם מביטים על המקרה מבפנים, וממשיכים קדימה את התוצאות האחרונות" },
+      "problem": "\"מביטים על\" ו\"ממשיכים קדימה את התוצאות\" הם ניסוחים מגושמים.",
+      "proposal": { "old": "הם גם מביטים על המקרה מבפנים, וממשיכים קדימה את התוצאות האחרונות", "new": "הם גם בוחנים את המקרה מבפנים, ומניחים שהתוצאות האחרונות יימשכו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "נעשו תעריפי ההשכרה היומיים של אוניות מסוג פנמקס גבוהים פי עשרה" },
+      "problem": "\"נעשו גבוהים\" מגושם.",
+      "proposal": { "old": "נעשו תעריפי ההשכרה היומיים של אוניות מסוג פנמקס גבוהים פי עשרה", "new": "עלו תעריפי ההשכרה היומיים של אוניות מסוג פנמקס פי עשרה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "זו שנסחרת בהובלה ימית" },
+      "problem": "תרגום צמוד של seaborne; \"נסחרת בהובלה\" אינו עברית.",
+      "proposal": { "old": "זו שנסחרת בהובלה ימית", "new": "זו שנסחרת בדרך הים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "הגיעה למקום הרביעי בעולם בייצור ברזל" },
+      "problem": "באותה פסקה מדובר בעפרת ברזל, ו\"ייצור ברזל\" נשמע כמו ייצור המתכת. לבודק העובדות: לאמת שהכוונה לעפרה.",
+      "proposal": { "old": "בעולם בייצור ברזל", "new": "בעולם בהפקת עפרות ברזל" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "שמחירי המניות מפספסים אותם לעיתים" },
+      "problem": "\"מפספסים\" הוא משלב דיבורי.",
+      "proposal": { "old": "מפספסים אותם לעיתים", "new": "מחמיצים אותם לעיתים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "מתוך המבוא רשם סיינסברי שמונה עקרונות של השיטה" },
+      "problem": "סדר מילים מגושם.",
+      "proposal": { "old": "מתוך המבוא רשם סיינסברי שמונה עקרונות של השיטה", "new": "סיינסברי רשם מתוך המבוא שמונה עקרונות של השיטה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "עיקרון אחר מעדיף משקיעים כלליים על פני מומחים לענף" },
+      "problem": "\"משקיעים כלליים\" (generalists) אינו מובן בעברית.",
+      "proposal": { "old": "משקיעים כלליים על פני מומחים לענף", "new": "משקיעים שאינם מתמחים בענף מסוים על פני מומחים לענף" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "נוטים להקדים תשואות נמוכות" },
+      "problem": "\"להקדים תשואות\" לא מובן בשמיעה (נשמע כמו להביא אותן מוקדם יותר).",
+      "proposal": { "old": "נוטים להקדים תשואות נמוכות", "new": "נוטים להופיע לפני תקופה של תשואות נמוכות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 34, "quote": "נוטים להקדים תשואות עודפות" },
+      "problem": "אותה בעיה כמו ב-language-21.",
+      "proposal": { "old": "נוטים להקדים תשואות עודפות", "new": "נוטים להופיע לפני תקופה של תשואות עודפות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "להאיץ השקעות אחרי תקופה טובה במניה, ואז לפגר" },
+      "problem": "\"ואז לפגר\" קטוע: לא ברור מה מפגר. הכוונה לביצועי המניה.",
+      "proposal": { "old": "אחרי תקופה טובה במניה, ואז לפגר", "new": "אחרי תקופה טובה במניה, ואז המניה מפגרת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "עם השנים הם קובעים חלק גדול מן ההון שהיא מפעילה" },
+      "problem": "\"קובעים חלק גדול מן ההון\" אינו ברור. הכוונה שהרווחים המושארים נעשים עם השנים חלק גדול מן ההון.",
+      "proposal": { "old": "עם השנים הם קובעים חלק גדול מן ההון שהיא מפעילה", "new": "עם השנים הם מצטברים לחלק גדול מן ההון שהיא מפעילה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "שכותרתו מקצה הון" },
+      "problem": "\"מקצה\" בלי ניקוד עלול להיקרא \"מִקְצֵה\".",
+      "proposal": { "old": "שכותרתו מקצה הון", "new": "שכותרתו מַקְצֶה הון" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "הנפקות חפוזות, רווחים שיופו לקראתן" },
+      "problem": "\"שיופו\" צורה סבילה שקשה לקרוא ולזהות בשמיעה.",
+      "proposal": { "old": "רווחים שיופו לקראתן", "new": "ייפוי של הרווחים לקראתן" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-27",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "מכשירים יקרים מדי לקלינאים אדישים למחיר" },
+      "problem": "\"קלינאים\" לבדו אינו מזוהה כמתאימי מכשירי שמיעה.",
+      "proposal": { "old": "לקלינאים אדישים למחיר", "new": "לקלינאי שמיעה אדישים למחיר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-28",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 27, "quote": "הנפט הוא דוגמה שהוא מביא לכך" },
+      "problem": "\"הוא ... שהוא\" מסורבל.",
+      "proposal": { "old": "הנפט הוא דוגמה שהוא מביא לכך", "new": "כדוגמה לכך הוא מביא את הנפט" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-29",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 33, "quote": "שני סוקרים מביאים מן המכתבים את הבירה" },
+      "problem": "\"מביאים את הבירה\" נשמע מוזר בקריאה ראשונה.",
+      "proposal": { "old": "שני סוקרים מביאים מן המכתבים את הבירה", "new": "שני סוקרים מביאים מן המכתבים את דוגמת הבירה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-30",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 46, "quote": "בשוודיה, שמשקיעה בקמצנות, היו תשואות המניות מן הגבוהות" },
+      "problem": "\"בקמצנות\" הוא משלב שיפוטי, ויש ערבוב זמנים.",
+      "proposal": { "old": "בשוודיה, שמשקיעה בקמצנות, היו תשואות המניות מן הגבוהות", "new": "בשוודיה, שהשקיעה מעט, היו תשואות המניות מן הגבוהות" },
+      "confidence": 0.6
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Marathon (Asset Management, London)", "he": "מרתון", "variants": [] },
+    { "en": "Neil Ostrer", "he": "ניל אוסטרר", "variants": [] },
+    { "en": "William Arah", "he": "ויליאם אָרָה", "variants": ["וויליאם אָרָה"] },
+    { "en": "Peter Sainsbury", "he": "סיינסברי", "variants": [] },
+    { "en": "Mathieu Martin", "he": "מתייה מרטן", "variants": [] },
+    { "en": "Vikaas Agarwala", "he": "ויקאס אגרוואלה", "variants": [] },
+    { "en": "Björn Wahlroos", "he": "ביורן ואלרוס", "variants": [] },
+    { "en": "Handelsbanken", "he": "הנדלסבנקן", "variants": [] },
+    { "en": "Spirax-Sarco", "he": "ספיראקס סארקו", "variants": [] },
+    { "en": "Greedspin", "he": "גרידספין", "variants": [] }
+  ]
+}

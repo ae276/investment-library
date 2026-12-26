@@ -1,0 +1,9 @@
+{
+  "book": "applied-corporate-finance",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 4, "coverage": 5, "structure": 5, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "שני התיקונים של verify-1 הוחלו מילה במילה, כל אחד פעם אחת, ותואמים את כתב היד: ארבעת המנופים (שורות 28545-28590) והאופציה לדחות (שורות 13541-13548). לא נשמר צילום של הקובץ מסוף סבב 1, ולכן ההכרעות הורצו מחדש על before.md: כל הבדל שנמצא מכוסה בהכרעה. ה-front matter לא השתנה וה-lint נקי. structure ו-audio עלו ל-5 כי הממצאים בהם נסגרו (structure-05 שנדחה הוא style). q1 עד q4 עדיין פתוחות אצל אסף ומורידות את fidelity ו-language ל-4."
+}
