@@ -36,6 +36,9 @@
    {"file": "algorithmic-trading.pdf", "edition": "2013", "text": "text", "pages": 225, "primary": true, "checked": "2026-12-18"},
    {"file": "algorithmic-trading-annotated.pdf", "edition": "2013, with highlights", "text": "text", "pages": 225, "checked": "2026-12-18"}
   ],
+  "applied-corporate-finance": [
+   {"file": "applied-corporate-finance-4e-manuscript.pdf", "edition": "4th ed., the author's manuscript, 2014 (before print)", "text": "text", "pages": 981, "primary": true, "checked": "2026-12-26"}
+  ],
   "attacking-currency-trends": [
    {"file": "attacking-currency-trends.pdf", "edition": "2011", "text": "text", "pages": 303, "primary": true, "checked": "2026-12-18"}
   ],
