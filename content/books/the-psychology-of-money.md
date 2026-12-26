@@ -13,7 +13,7 @@ audio:
   file: the-psychology-of-money.mp3
 cover: https://covers.openlibrary.org/b/id/10389354-L.jpg
 added: 2026-11-14
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-26
 ---
 

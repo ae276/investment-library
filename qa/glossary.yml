@@ -1426,7 +1426,7 @@ people:
   - en: "Morgan Housel"
     he: "מורגן האוזל"
     variants: []
-    scope: [capital-allocators]
+    scope: ["capital-allocators", "the-psychology-of-money"]
     seen: [10]
     status: draft
     why: "נוסף מסבב הכתיבה מחדש של capital-allocators (12.12.2026)."
@@ -9664,7 +9664,7 @@ people:
   - en: "Aswath Damodaran"
     he: "אסוואת' דמודרן"
     variants: ["אסוות דמודרן"]
-    scope: ["investment-valuation"]
+    scope: [applied-corporate-finance, "investment-valuation"]
     seen: [0]
     status: draft
     why: "כמו ב-author_he של כל ספריו באתר; אין ערך במילון (נוסף מ-batch-19, investment-valuation)"
@@ -10166,6 +10166,385 @@ people:
     seen: [0]
     status: draft
     why: "מבקר, Dissent (נוסף מ-batch-18, boomerang-michael-lewis)"
+  # --- batch-20 (26.12.2026) ---
+  - en: "Ronald Read"
+    he: "רונלד ריד"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "מנקה ונדבן מוורמונט (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Richard Fuscone"
+    he: "ריצ'רד פוסקון"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "לשעבר מנהל במריל לינץ' (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Ulrike Malmendier"
+    he: "אולריקה מלמנדייר"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "כלכלנית (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Stefan Nagel"
+    he: "שטפן נָגֶל"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "כלכלן (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Lakeside School"
+    he: "לייקסייד"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "בית הספר של ביל גייטס (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Bill Gates"
+    he: "ביל גייטס"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "מייסד מיקרוסופט (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Kent Evans"
+    he: "קֶנְט אוונס"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "חברו של גייטס (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Cornelius Vanderbilt"
+    he: "קורנליוס ונדרבילט"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "הקומודור במילון (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Kurt Vonnegut"
+    he: "קורט וונגוט"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "סופר (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Joseph Heller"
+    he: "ג'וזף הלר"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "סופר (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Rajat Gupta"
+    he: "ראג'אט גופטה"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "לשעבר ראש מקינזי (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Milutin Milanković"
+    he: "מילוטין מילנקוביץ'"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "מדען סרבי (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Abraham Germansky"
+    he: "אברהם גרמנסקי"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "יזם נדל\"ן, 1929 (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Rick Guerin"
+    he: "רִיק גרין"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "שותפם של באפט ומאנגר; בגוף עם חיריק ברי\"ש, כדי שלא ייקרא כמו 'ריק מתוכן' (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Heinz Berggruen"
+    he: "היינץ ברגרואן"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "סוחר אמנות (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Angus Campbell"
+    he: "אנגוס קמפבל"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "פסיכולוג (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Derek Sivers"
+    he: "דרק סיוורס"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "יזם (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Karl Pillemer"
+    he: "קרל פילמר"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "גרונטולוג (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Julius Wagner-Jauregg"
+    he: "יוליוס וגנר יָאוּרֶג"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "פסיכיאטר, זוכה נובל (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Scott Sagan"
+    he: "סקוט סייגן"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "פרופסור בסטנפורד (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Daniel Gilbert"
+    he: "דניאל גילברט"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "כך כבר ב-thinking-fast-and-slow (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Jason Zweig"
+    he: "ג'ייסון צווייג"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "כך כבר ב-triumph-of-the-optimists (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Jeff Immelt"
+    he: "ג'ף אִימֶלְט"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "לשעבר מנכ\"ל ג'נרל אלקטריק (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Lester Brown"
+    he: "לסטר בראון"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "איש סביבה (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Ali Hajaji"
+    he: "עלי חג'אג'י"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "אב מתימן (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Clarence Hughes"
+    he: "קלרנס יוז"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "מקרה משפטי, 1931 (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Vale"
+    he: "וָאלֶה"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "חברת כרייה מברזיל. מנוקד תמיד, כי בלי ניקוד ייקרא 'וְאֵלֶּה' (נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "Tata Motors"
+    he: "טאטה מוטורס"
+    variants: ["טאטא מוטורס"]
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "לא טאטא (נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "Bookscape"
+    he: "בּוּקסקייפ"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "חנות הספרים הפרטית שבספר בגוף מנוקד 1 פעמים ובלי ניקוד 5. (נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "Michael Eisner"
+    he: "מייקל אייזנר"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "מנכ\"ל דיסני, 1984 עד 2005 (נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "Bob Iger"
+    he: "בוב אייגר"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "מנכ\"ל דיסני כשנכתב הספר (נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "Harman International"
+    he: "הַרמן"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "יצרנית ציוד שמע בגוף מנוקד 1 פעמים ובלי ניקוד 2. (נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "Franco Modigliani"
+    he: "מודיליאני"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "כמו בסיכומים capital-ideas ו-counterpoint-global (נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "Merton Miller"
+    he: "מילר"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "לא ביל מילר ולא פיליפ מוריס (נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "Pixar"
+    he: "פיקסאר"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-7-powers (נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "ESPN"
+    he: "אי אס פי אן"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "רשת ספורט (נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "Marathon Asset Management (London)"
+    he: "מרתון"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "לא קרן הגידור מניו יורק (נוסף מ-batch-20, capital-returns)"
+  - en: "Neil Ostrer"
+    he: "ניל אוסטרר"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "ממייסדי מרתון (נוסף מ-batch-20, capital-returns)"
+  - en: "William Arah"
+    he: "ויליאם אָרָה"
+    variants: ["וויליאם אָרָה"]
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "ממייסדי מרתון; לבדוק הגייה (נוסף מ-batch-20, capital-returns)"
+  - en: "Joseph Schumpeter"
+    he: "שומפטר"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "כלכלן (נוסף מ-batch-20, capital-returns)"
+  - en: "Greedspin"
+    he: "גרידספין"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "בנק בדיוני (נוסף מ-batch-20, capital-returns)"
+  - en: "KB Home"
+    he: "קיי בי הום"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, capital-returns)"
+  - en: "Global Crossing"
+    he: "גלובל קרוסינג"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, capital-returns)"
+  - en: "Panamax"
+    he: "פנמקס"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "סוג אוניות (נוסף מ-batch-20, capital-returns)"
+  - en: "Fortescue Metals Group"
+    he: "פורטסקיו"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, capital-returns)"
+  - en: "Björn Wahlroos"
+    he: "ביורן ואלרוס"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "לבדוק הגייה (נוסף מ-batch-20, capital-returns)"
+  - en: "Sampo"
+    he: "סמפו"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, capital-returns)"
+  - en: "MBIA"
+    he: "אם בי איי איי"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, capital-returns)"
+  - en: "HMV"
+    he: "אייץ' אם וי"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, capital-returns)"
+  - en: "William J. Bernstein"
+    he: "ויליאם ברנשטיין"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "הצורה הקיימת בספרייה (נוסף מ-batch-20, capital-returns)"
+  - en: "MoneyWeek"
+    he: "מאניוויק"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, capital-returns)"
+  - en: "Peter Sainsbury"
+    he: "פיטר סיינסברי"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, capital-returns)"
+  - en: "Robert Huebscher"
+    he: "רוברט הְיוּבְּשֶׁר"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "לבדוק הגייה (נוסף מ-batch-20, capital-returns)"
+  - en: "Kai Wu"
+    he: "קאי ווּ"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, capital-returns)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -15150,7 +15529,7 @@ terms:
   - en: "margin for error (Natenberg)"
     he: "מרחב לטעות"
     variants: []
-    scope: ["option-volatility-and-pricing"]
+    scope: ["option-volatility-and-pricing", "the-psychology-of-money"]
     seen: [0]
     status: draft
     why: "גם 'מרחב טעות' בסמיכות; לא 'מרווח', שנקרא בשתי דרכים (נוסף מ-batch-16, option-volatility-and-pricing)"
@@ -16774,3 +17153,116 @@ terms:
     seen: [0]
     status: draft
     why: "שיכונים חדשים וריקים באירלנד (נוסף מ-batch-18, boomerang-michael-lewis)"
+  # --- batch-20 (26.12.2026) ---
+  - en: "Russell 3000"
+    he: "ראסל שלושת אלפים"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "כמו ראסל אלף במילון (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "End of History Illusion"
+    he: "אשליית קץ ההיסטוריה"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "גילברט (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "appealing fictions (Housel)"
+    he: "בדיה מפתה"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "בגוף ביחיד (נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "sunk costs"
+    he: "עלויות שקועות"
+    variants: []
+    scope: ["the-psychology-of-money"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, the-psychology-of-money)"
+  - en: "Florida Power & Light"
+    he: "פלורידה פאוור אנד לייט"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "חברת חשמל (נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "net present value"
+    he: "ערך נוכחי נקי"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "internal rate of return"
+    he: "שיעור תשואה פנימי"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "sunk cost"
+    he: "עלות שקועה"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "stock buyback"
+    he: "רכישה עצמית"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "debt ledge (Damodaran)"
+    he: "צוק"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "נפילת הדירוג וזינוק הריבית מעבר לרמת החוב המיטבית (נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "interest rate illusion (Damodaran)"
+    he: "אשליית הריבית"
+    variants: []
+    scope: ["applied-corporate-finance"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, applied-corporate-finance)"
+  - en: "capital cycle (Marathon)"
+    he: "מחזור ההון"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "כבר בשימוש ב-capital-account וב-the-joys-of-compounding (נוסף מ-batch-20, capital-returns)"
+  - en: "prisoner's dilemma"
+    he: "דילמת האסיר"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-competitive-strategy (נוסף מ-batch-20, capital-returns)"
+  - en: "asset growth"
+    he: "צמיחה בנכסים"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, capital-returns)"
+  - en: "commodity supercycle"
+    he: "מחזור העל"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, capital-returns)"
+  - en: "Bradford & Bingley"
+    he: "בראדפורד אנד בינגלי"
+    variants: []
+    scope: ["capital-returns"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-20, capital-returns)"

@@ -1,0 +1,21 @@
+{
+  "book": "applied-corporate-finance",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "גוף הסיכום זהה ל-f02a576. ב-front matter שונו רק blurb, subtitle, note והוסר provenance, מילה במילה לפי ארבע ההמלצות שאסף אישר (q1 עד q4). טענות ה-blurb תואמות את הגוף, ושש החברות וחנות הספרים בניו יורק נמצאות בכתב היד (שורות 106-112, 457). אין ב-blurb ייעוץ השקעות. lint: 0 ממצאים, 8 ציטוטים עד 19 מילים. לא נוסף מידע ממהדורות מאוחרות. השאלות נסגרו, ולכן fidelity ו-language עלו ל-5."
+}

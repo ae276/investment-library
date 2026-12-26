@@ -1,0 +1,17 @@
+{
+  "book": "capital-returns",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 4, "structure": 4, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "minor_notes": [
+    {
+      "severity": "minor",
+      "location": "front matter, blurb: 'בין 2002 ל-2015'",
+      "problem": "אין צורך בתיקון. דף הספר באתר העורך כותב 2002 עד 2014, אבל כותרת המשנה של הספר ותאריכי המכתבים בתוכן העניינים (עד מאי 2015) תומכים ב-2015, והנוסח תואם את הגוף.",
+      "evidence": { "url": "https://www.edwardchancellor.com/books/capital-returns", "quote": "reports written between 2002 and 2014 by Marathon portfolio managers" }
+    }
+  ],
+  "summary": "הגוף זהה למצב שלפני סבב התשובות. ב-front matter השתנו רק blurb ו-note, מילה במילה לפי תשובות q1 ו-q2; השנה נשארה 2015, ולא נוספו subtitle או provenance, לפי q3 עד q5. ה-blurb תואם את הגוף ואין בו ייעוץ השקעות, ולכן הנאמנות עלתה ל-5. lint נקי. הגיית השם ואלרוס עדיין לא אומתה, ולכן הקלטה נשארת 4."
+}
