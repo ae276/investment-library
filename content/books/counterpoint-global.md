@@ -1,14 +1,16 @@
 ---
 id: 537
 title: "Counterpoint Global Insights"
-title_he: מאמרי Counterpoint Global
-author: Michael Mauboussin
-author_he: מייקל מובוסין
+title_he: "מאמרי קאונטרפוינט גלובל"
+author: "Michael Mauboussin & Dan Callahan"
+author_he: "מייקל מובוסין ודן קלהאן"
+subtitle: "מאמרים מהשנים 2020 עד 2026"
 category: non-book-israel
 status: planned
-note: ROIC, חפירים, הקצאת הון
+blurb: "סדרת מאמרים חינמית של מייקל מובוסין ודן קלהאן ממורגן סטנלי, מהשנים 2020 עד 2026. הסיכום עובר בין הנושאים המרכזיים: מה יוצר ערך, כמה זמן מחזיק חפיר, מה מגולם במחיר, ואיך שיעורי בסיס ומשוב משפרים החלטות."
+note: "תשואה על ההון, חפירים, הקצאת הון ושיעורי בסיס"
 src: true
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-26
 ---
 

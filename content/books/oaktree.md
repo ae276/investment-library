@@ -1,14 +1,16 @@
 ---
 id: 532
 title: "Memos from Howard Marks (Oaktree)"
-title_he: המזכרים של אוקטרי
+title_he: "המזכרים של הווארד מארקס"
 author: Howard Marks
 author_he: הווארד מארקס
+subtitle: "חמישים מזכרים מהשנים 1990 עד 2026"
 category: non-book-israel
 status: planned
+blurb: "חמישים מזכרים שהווארד מארקס, ממייסדי אוקטרי, כתב בין 1990 ל-2026 ומתפרסמים חינם. הסיכום עוקב אחרי מה שחשב בזמן אמת על סיכון, מחזורים, בועות וחוב, מהאינטרנט ועד הבינה המלאכותית, ומראה גם היכן שינה את דעתו."
 note: סיכון, מחזורים ואשראי
 src: true
-qa_status: needs-decision
+qa_status: approved-after-fixes
 qa_date: 2026-12-26
 ---
 

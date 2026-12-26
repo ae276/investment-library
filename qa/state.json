@@ -1484,18 +1484,18 @@
       "state": "pending"
     },
     "the-innovators-dilemma": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-26",
       "run": "batch-17",
       "scores": {
         "accuracy": 5,
-        "fidelity": 4,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 5,
         "language": 5,
         "audio": 5
       },
-      "weighted": 4.8
+      "weighted": 5
     },
     "the-innovators-solution": {
       "state": "pending"
@@ -2966,32 +2966,32 @@
       "weighted": 5
     },
     "oaktree": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-26",
       "run": "batch-17",
       "scores": {
         "accuracy": 5,
-        "fidelity": 4,
+        "fidelity": 5,
         "coverage": 4,
         "structure": 4,
         "language": 5,
         "audio": 5
       },
-      "weighted": 4.5
+      "weighted": 4.7
     },
     "counterpoint-global": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-26",
       "run": "batch-17",
       "scores": {
         "accuracy": 5,
-        "fidelity": 4,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 5,
-        "language": 4,
+        "language": 5,
         "audio": 4
       },
-      "weighted": 4.6
+      "weighted": 4.9
     }
   }
 }
