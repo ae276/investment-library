@@ -1,0 +1,296 @@
+{
+  "book": "the-psychology-of-money",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית בהירה, טבעית ועקבית בתעתיק, ולא נמצאה סתירה לרשומות המאושרות במילון. שני משפטים משנים משמעות (ציטוט באפט בפרק 3 וספר דמיוני בפרק 4), והשאר ליטושים נקודתיים, בעיקר תרגומיות מאנגלית ומשפטים דו-משמעיים בהאזנה.",
+  "glossary_candidates": [
+    { "en": "Morgan Housel", "he": "מורגן האוזל", "variants": ["מורגן האוסל"] },
+    { "en": "Ronald Read", "he": "רונלד ריד", "variants": [] },
+    { "en": "Rick Guerin", "he": "ריק גרין", "variants": [] },
+    { "en": "Rajat Gupta", "he": "ראג'אט גופטה", "variants": [] },
+    { "en": "Kent Evans", "he": "קנט אוונס", "variants": [] },
+    { "en": "room for error", "he": "מרחב לטעות", "variants": ["מרווח לטעות"] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 15, "quote": "הם הימרו על כסף הכרחי כדי להשיג כסף מיותר" },
+      "problem": "'הימרו על כסף הכרחי' נשמע כאילו ניסו לזכות בכסף הכרחי. הכוונה שסיכנו כסף שהיה נחוץ להם.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 895-896: they risked what they did have and did need" },
+      "proposal": { "old": "הם הימרו על כסף הכרחי כדי להשיג כסף מיותר", "new": "הם סיכנו כסף שהיה נחוץ להם כדי להשיג כסף שלא היה נחוץ להם" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 20, "quote": "הספר החשוב ביותר היה צריך לומר לקורא לשתוק ולחכות. היה בו עמוד אחד בלבד" },
+      "problem": "ערבוב זמנים: 'היה בו עמוד אחד' נשמע כאילו קיים ספר כזה. בעותק זהו ספר דמיוני שכך צריך היה להיקרא.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1144-1145: most powerful and important book should be called Shut Up And Wait" },
+      "proposal": { "old": "הספר החשוב ביותר היה צריך לומר לקורא לשתוק ולחכות. היה בו עמוד אחד בלבד, עם גרף ארוך של צמיחה כלכלית.", "new": "הספר החשוב ביותר צריך להיקרא לשתוק ולחכות, ולהכיל עמוד אחד בלבד, עם גרף ארוך של צמיחה כלכלית." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "גם האחים רייט טסו, ובמשך שנים כמעט לא שמו לב" },
+      "problem": "חסר מושא, ובהאזנה נשמע כאילו האחים רייט הם שלא שמו לב.",
+      "proposal": { "old": "גם האחים רייט טסו, ובמשך שנים כמעט לא שמו לב.", "new": "גם טיסתם של האחים רייט כמעט לא עוררה תשומת לב במשך שנים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "שניתח לב טוב יותר ממנתח מומחה" },
+      "problem": "'ניתח לב' נשמע גם כניתוח במובן של בחינה. בעותק מדובר בהשתלת לב.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 142-143: performing a heart transplant better than a Harvard-trained surgeon" },
+      "proposal": { "old": "שניתח לב טוב יותר ממנתח מומחה", "new": "שביצע השתלת לב טוב יותר ממנתח מומחה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "כמעט פי עשרה, אחרי אינפלציה" },
+      "problem": "'אחרי אינפלציה' הוא תרגום מילולי שנשמע כציון זמן. בעברית כתובה: בניכוי אינפלציה.",
+      "proposal": { "old": "כמעט פי עשרה, אחרי אינפלציה", "new": "כמעט פי עשרה, בניכוי אינפלציה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "שני הכלכלנים אולריקה מלמנדייר ושטפן נגל" },
+      "problem": "ה' הידיעה מניחה שהשניים כבר הוזכרו.",
+      "proposal": { "old": "שני הכלכלנים אולריקה מלמנדייר ושטפן נגל", "new": "שני כלכלנים, אולריקה מלמנדייר ושטפן נגל," },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "הוא לא משתכנע שהקנייה נבונה" },
+      "problem": "'הוא' אחרי תיאור קונה הכרטיס נשמע כמוסב על הקונה, ולא על האוזל.",
+      "proposal": { "old": "הוא לא משתכנע שהקנייה נבונה", "new": "האוזל לא משתכנע שהקנייה נבונה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "קרנות המדד עוד לא בנות חמישים כשהספר נכתב" },
+      "problem": "אי התאמה בזמנים: 'עוד לא בנות' בהווה, ו'נכתב' בעבר.",
+      "proposal": { "old": "קרנות המדד עוד לא בנות חמישים כשהספר נכתב", "new": "כשנכתב הספר, לקרנות המדד עוד לא מלאו חמישים שנה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "הכסף בא ממכירת יד שנייה של ועד האימהות" },
+      "problem": "צירוף מבלבל: אפשר להבין שמדובר במכירה של ועד האימהות עצמו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 523: proceeds from its annual rummage sale" },
+      "proposal": { "old": "הכסף בא ממכירת יד שנייה של ועד האימהות", "new": "הכסף בא ממכירת חפצים משומשים שערך ועד האימהות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "הוא מציע גם לסלוח" },
+      "problem": "'לסלוח' בלי מושא: לא ברור למי. בעותק: לסלוח לעצמנו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 789: we should forgive ourselves" },
+      "proposal": { "old": "הוא מציע גם לסלוח", "new": "הוא מציע גם לסלוח לעצמנו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "קורא למיומנות הנדרשת כאן עצירת עמודי השער" },
+      "problem": "'עצירת עמודי השער' הוא תרגום מילולי שאינו מובן בקריאה ראשונה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 907: getting the goalpost to stop moving" },
+      "proposal": { "old": "האוזל קורא למיומנות הנדרשת כאן עצירת עמודי השער.", "new": "המיומנות הנדרשת כאן, לדברי האוזל, היא לגרום לעמודי השער להפסיק לזוז." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "ומי שמרגיש שהוא מפגר ייקח" },
+      "problem": "'שהוא מפגר' עלול להישמע בהקראה ככינוי פוגעני.",
+      "proposal": { "old": "ומי שמרגיש שהוא מפגר ייקח", "new": "ומי שמרגיש שהוא נשאר מאחור ייקח" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "שחקן בייסבול מתחיל שמרוויח" },
+      "problem": "'מתחיל' נשמע בתחילה כפועל.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 921: a rookie baseball player" },
+      "proposal": { "old": "שחקן בייסבול מתחיל שמרוויח", "new": "שחקן בייסבול בעונתו הראשונה, שמרוויח" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "תשואות שיא נוטות להיות אירוע חד פעמי" },
+      "problem": "אי התאמה במספר בין הנושא לנשוא.",
+      "proposal": { "old": "תשואות שיא נוטות להיות אירוע חד פעמי", "new": "תשואות שיא נוטות להיות אירועים חד פעמיים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "היה גם שותף שלישי, רִיק גרין" },
+      "problem": "לא ברור למי היה שותף שלישי. הפסקה הקודמת אינה מזכירה שותפות.",
+      "proposal": { "old": "היה גם שותף שלישי, רִיק גרין", "new": "לבאפט ולצ'ארלי מאנגר היה גם שותף שלישי, רִיק גרין" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "את מניות ברקשייר שלו קנה באפט" },
+      "problem": "'שלו' יכול להיקרא כשל באפט.",
+      "proposal": { "old": "את מניות ברקשייר שלו קנה באפט", "new": "באפט קנה ממנו את מניות ברקשייר שהחזיק" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "והחסכנות נשלטת יותר ותועיל גם בעתיד" },
+      "problem": "'נשלטת יותר' אינו ניסוח טבעי.",
+      "proposal": { "old": "והחסכנות נשלטת יותר ותועיל גם בעתיד", "new": "והחסכנות נתונה יותר לשליטתנו ותועיל גם בעתיד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "מי שמסתפק בחצי יכול להיות" },
+      "problem": "'בחצי' בלי שם עצם: לא ברור חצי ממה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2064-2065: I need half as much money to be happy" },
+      "proposal": { "old": "מי שמסתפק בחצי יכול להיות", "new": "מי שדי לו במחצית הכסף יכול להיות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 41, "quote": "אהבה להשקעה היא דוגמה אחת" },
+      "problem": "'אהבה להשקעה' נשמע כחיבה לעיסוק בהשקעות. הכוונה לאהבה להשקעות שמחזיקים.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 2320: Let me suggest that you love your investments" },
+      "proposal": { "old": "אהבה להשקעה היא דוגמה אחת", "new": "אהבה להשקעות שמחזיקים היא דוגמה אחת" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "אילו הרגישו האלקטרונים משהו" },
+      "problem": "'הרגישו משהו' מטשטש את הכוונה: אילו היו להם רגשות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 2406: physics would be if electrons had feelings" },
+      "proposal": { "old": "אילו הרגישו האלקטרונים משהו", "new": "אילו היו לאלקטרונים רגשות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "מי שבונה על הכנסה זעומה" },
+      "problem": "'בונה על' פירושו 'סומך על', ולכן המשפט מוזר ביחס להכנסה זעומה.",
+      "proposal": { "old": "מי שבונה על הכנסה זעומה", "new": "מי שמתכנן להסתפק בהכנסה זעומה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-22",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "עבד עם כהנמן על כתיבת ספרו" },
+      "problem": "לא ברור ספרו של מי.",
+      "proposal": { "old": "עבד עם כהנמן על כתיבת ספרו", "new": "עזר לכהנמן בכתיבת ספרו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-23",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "ולדבריו היא נכשלת אצל רבים יותר מאלה שהיא מצליחה אצלם" },
+      "problem": "משפט מגושם שקשה לפענח בהאזנה.",
+      "proposal": { "old": "ולדבריו היא נכשלת אצל רבים יותר מאלה שהיא מצליחה אצלם", "new": "ולדבריו הנכשלים בה רבים מן המצליחים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-24",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "תשואה טובה יותר ביחס לסיכון מתיק פשוט וקבוע" },
+      "problem": "'ביחס לסיכון מתיק' נשמע כסיכון שמקורו בתיק.",
+      "proposal": { "old": "תשואה טובה יותר ביחס לסיכון מתיק פשוט וקבוע", "new": "תשואה טובה יותר ביחס לסיכון מזו של תיק פשוט וקבוע" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-25",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "על קנס אדם מסיק ששגה" },
+      "problem": "מילת יחס שגויה: 'מסיק על קנס' פירושו מסקנה על הקנס, לא מן הקנס.",
+      "proposal": { "old": "על קנס אדם מסיק ששגה", "new": "מקנס אדם מסיק ששגה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-26",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "התקדמות איטית מכדי להבחין בה" },
+      "problem": "בלי ה' הידיעה נשמע בתחילה כצירוף 'התקדמות איטית', והמשפט נקרא כקטוע.",
+      "proposal": { "old": "התקדמות איטית מכדי להבחין בה", "new": "ההתקדמות איטית מכדי להבחין בה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-27",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 60, "quote": "הוא רואה אותם מפעלים, אותם כבישים ואותן אוניברסיטאות" },
+      "problem": "חסרה 'את', ו'רואה אותם מפעלים' נשמע כ'רואה אותם'.",
+      "proposal": { "old": "הוא רואה אותם מפעלים, אותם כבישים ואותן אוניברסיטאות", "new": "הוא רואה את אותם מפעלים, את אותם כבישים ואת אותן אוניברסיטאות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-28",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 62, "quote": "צמיחה של אחוז ושש עשיריות במקרה הנמוך" },
+      "problem": "'במקרה הנמוך' אינו צירוף טבעי.",
+      "proposal": { "old": "צמיחה של אחוז ושש עשיריות במקרה הנמוך", "new": "צמיחה של אחוז ושש עשיריות לפחות, בקצה הנמוך של התחזית" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-29",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 63, "quote": "בת שנה בערך כשכתב, לא יודעת מהי משכורת" },
+      "problem": "אי התאמה בזמנים: 'כשכתב' בעבר, ו'לא יודעת' בהווה.",
+      "proposal": { "old": "בת שנה בערך כשכתב, לא יודעת מהי משכורת. כשהוא יוצא לעבודה יש לה הסבר ברור: אבא לא משחק איתה, ולכן היא עצובה.", "new": "בת שנה בערך כשכתב, לא ידעה מהי משכורת. כשהוא יצא לעבודה היה לה הסבר ברור: אבא לא משחק איתה, ולכן היא עצובה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-30",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 65, "quote": "בכפוף לכך הוא חוזר על כמה עקרונות" },
+      "problem": "'בכפוף לכך' הוא לשון משפטית.",
+      "proposal": { "old": "בכפוף לכך הוא חוזר", "new": "עם ההסתייגות הזאת הוא חוזר" },
+      "confidence": 0.7
+    }
+  ]
+}

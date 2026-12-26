@@ -1,0 +1,155 @@
+{
+  "book": "applied-corporate-finance",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, טבעית להקראה ועקבית, והמונחים תואמים לסיכום Investment Valuation ולמילון. אין שגיאה שמשנה טענה; נמצאו כמה ביטויים דו-משמעיים ותיקוני דקדוק וניסוח קטנים.",
+  "findings": [
+    {
+      "id": "language-01", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 40, "quote": "ספקים מקשיחים תנאים, ומימון חדש נסגר" },
+      "problem": "\"מימון נסגר\" פירושו בלשון פיננסית שהמימון הושג (סגירה פיננסית), ההפך מהכוונה.",
+      "proposal": { "old": "ומימון חדש נסגר", "new": "ומקורות מימון חדשים נחסמים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 16, "quote": "החוב מכפיל את סיכון העסק" },
+      "problem": "\"מכפיל\" עלול להישמע \"מגדיל פי שניים\".",
+      "proposal": { "old": "החוב מכפיל את סיכון העסק", "new": "החוב מעצים את סיכון העסק" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 31, "quote": "מחיר ההון של טאטה אינו מתאים לה" },
+      "problem": "\"לה\" נשמע כמוסב על טאטה, שהוזכרה זה עתה.",
+      "proposal": { "old": "מחיר ההון של טאטה אינו מתאים לה", "new": "מחיר ההון של טאטה אינו מתאים להרמן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 31, "quote": "לבדה הוערך ההון העצמי של הרמן" },
+      "problem": "\"לבדה\" (נקבה) פותחת משפט שנושאו \"ההון העצמי\" (זכר), וקשה להבין בקריאה ראשונה.",
+      "proposal": { "old": "לבדה הוערך ההון העצמי של הרמן בפחות", "new": "בלי הסינרגיה הוערך ההון העצמי של הרמן בפחות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 25, "quote": "ואז מכניס פי עשרה ממנה" },
+      "problem": "לא ברור אם \"ממנה\" הוא ההשקעה או הפרויקט הראשון. בטבלה בספר מדובר בפי עשרה מההשקעה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 10615-10620: Project A ... $10,000; $1,000 ... Payback = 3 years" },
+      "proposal": { "old": "שמחזיר בשלוש שנים ואז מכניס פי עשרה ממנה", "new": "שמחזיר אותה בשלוש שנים ואז מכניס פי עשרה מסכום ההשקעה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 8, "quote": "אחרון ברשימת חמש מאות החברות שלו" },
+      "problem": "מגושם: דורג דירקטוריון, לא חברה, ו\"שלו\" אינו ברור.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1290, 1299: the worst board of the Fortune 500 companies" },
+      "proposal": { "old": "אחרון ברשימת חמש מאות החברות שלו", "new": "אחרון מבין הדירקטוריונים של חמש מאות החברות ברשימה שלו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 14, "quote": "שהקריירה והונו קשורים בה" },
+      "problem": "שיוך לא אחיד: \"הקריירה\" ביידוע ו\"הונו\" בכינוי קניין.",
+      "proposal": { "old": "שהקריירה והונו קשורים בה", "new": "שהקריירה וההון שלו קשורים בה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 7, "quote": "למנות פרקליט שטן" },
+      "problem": "הביטוי המקובל הוא \"פרקליט השטן\".",
+      "proposal": { "old": "למנות פרקליט שטן", "new": "למנות פרקליט השטן" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 27, "quote": "כמה טעות ההחלטה סובלת" },
+      "problem": "ניסוח מגושם, קשה להבנה בשמיעה ראשונה.",
+      "proposal": { "old": "כמה טעות ההחלטה סובלת", "new": "כמה גדולה הטעות שההחלטה יכולה לספוג" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 32, "quote": "הוא חושד בביטוי שיקולים אסטרטגיים" },
+      "problem": "בלי סימון, \"בביטוי שיקולים אסטרטגיים\" נשמע כמו \"בהבעת שיקולים\".",
+      "proposal": { "old": "ובכל זאת הוא חושד בביטוי שיקולים אסטרטגיים.", "new": "ובכל זאת הביטוי שיקולים אסטרטגיים מעורר בו חשד." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-11", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 35, "quote": "התשואה לבעלי המניות עצמם לא הספיקה" },
+      "problem": "\"תשואה לבעלי המניות\" נשמעת כתשואת המניה. הכוונה לתשואה על ההון העצמי, המונח שבו משתמש המשך הפסקה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 14395: Vale ... ROE 5.87%, Cost of Equity 11.23%" },
+      "proposal": { "old": "התשואה לבעלי המניות עצמם לא הספיקה", "new": "התשואה על ההון העצמי לא הספיקה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 46, "quote": "חברה יכולה לשמור כושר הלוואה לצרכים שלא נצפו" },
+      "problem": "\"כושר הלוואה\" עלול להישמע כיכולת להלוות לאחרים. בפסקה 44 נכתב \"כושר חוב\". המופע השני באותה פסקה (\"מכושר ההלוואה שלה עצמה\") הוא language-13.",
+      "proposal": { "old": "חברה יכולה לשמור כושר הלוואה", "new": "חברה יכולה לשמור כושר חוב" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-13", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 46, "quote": "שלעיתים ממומנת מכושר ההלוואה שלה עצמה" },
+      "problem": "אחידות עם language-12.",
+      "proposal": { "old": "מכושר ההלוואה שלה עצמה", "new": "מכושר החוב שלה עצמה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 61, "quote": "וכשהשווי שחישב מעריך רחוק ממחיר השוק" },
+      "problem": "\"מעריך\" נקרא תחילה כפועל, והמשפט מסתבך.",
+      "proposal": { "old": "וכשהשווי שחישב מעריך רחוק ממחיר השוק, ההסבר הסביר ביותר בעיניו הוא שהמעריך טעה.", "new": "וכשמעריך שווי מגיע לתוצאה רחוקה ממחיר השוק, ההסבר הסביר ביותר בעיניו הוא שהמעריך טעה." },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-15", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 39, "quote": "אולי ההנהלה החדשה עשתה את ההבדל, ולא החוב" },
+      "problem": "\"עשתה את ההבדל\" הוא תרגום שאילה מאנגלית.",
+      "proposal": { "old": "אולי ההנהלה החדשה עשתה את ההבדל, ולא החוב", "new": "אולי ההנהלה החדשה היא שחוללה את השינוי, ולא החוב" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-16", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 55, "quote": "והאמון עלול להתחלף" },
+      "problem": "אמון אינו \"מתחלף\".",
+      "proposal": { "old": "והאמון עלול להתחלף", "new": "והאמון עלול להשתנות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-17", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 7, "quote": "ציות נחלש כשעמית מתנגד בקול" },
+      "problem": "בלי יידוע המשפט נשמע קטוע.",
+      "proposal": { "old": "ציות נחלש כשעמית מתנגד בקול", "new": "הציות נחלש כשעמית מתנגד בקול" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-18", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 43, "quote": "והריבית הגבוהה מפילה את הדירוג עוד" },
+      "problem": "\"עוד\" בסוף משפט נשמע חסר.",
+      "proposal": { "old": "מפילה את הדירוג עוד", "new": "מפילה את הדירוג עוד יותר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-19", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 33, "quote": "בתחילת אלפיים ושמונה עמדו שלוש דרכים" },
+      "problem": "חסר בפני מי עמדו הדרכים.",
+      "proposal": { "old": "עמדו שלוש דרכים", "new": "עמדו לפני החברה שלוש דרכים" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Vale", "he": "וָאלֶה", "variants": ["ואלה"] },
+    { "en": "Tata Motors", "he": "טאטה מוטורס", "variants": ["טאטא מוטורס"] },
+    { "en": "Bookscape", "he": "בוקסקייפ", "variants": [] },
+    { "en": "Michael Eisner", "he": "מייקל אייזנר", "variants": [] },
+    { "en": "Bob Iger", "he": "בוב אייגר", "variants": [] },
+    { "en": "Harman International", "he": "הרמן", "variants": [] },
+    { "en": "Modigliani", "he": "מודיליאני", "variants": [] },
+    { "en": "net present value", "he": "ערך נוכחי נקי", "variants": [] },
+    { "en": "sunk cost", "he": "עלות שקועה", "variants": [] }
+  ]
+}

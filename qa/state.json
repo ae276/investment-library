@@ -224,7 +224,18 @@
       "state": "pending"
     },
     "applied-corporate-finance": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-26",
+      "run": "batch-20",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
     },
     "asset-allocation-balancing-financial-risk": {
       "state": "pending"
@@ -355,7 +366,18 @@
       "state": "pending"
     },
     "capital-returns": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-26",
+      "run": "batch-20",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.5
     },
     "central-banking-101": {
       "state": "pending"
@@ -1706,7 +1728,18 @@
       "state": "pending"
     },
     "the-psychology-of-money": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-26",
+      "run": "batch-20",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
     },
     "the-quants": {
       "state": "pending"

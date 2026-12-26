@@ -3,7 +3,7 @@ id: 517
 title: The Art of Spending Money
 title_he: אמנות הוצאת הכסף
 author: Morgan Housel
-author_he: מורגן האוסל
+author_he: "מורגן האוזל"
 year: 2025
 category: personal-wealth
 status: recorded

@@ -1,0 +1,21 @@
+{
+  "book": "the-psychology-of-money",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "גוף הסיכום זהה ל-f02a576. ב-front matter השתנו רק שלושה שדות, וכל שינוי תואם תשובה של אסף: provenance הוסר (q1), ה-blurb הוחלף מילה במילה בנוסח שאושר (q2), ו-author_he הוא מורגן האוזל (q3), כמו בגוף, במילון ובשני ספריו האחרים. טענות ה-blurb אומתו בעותק (שורות 74, 227, 34-35, 4226, 4339-4340), ואין בו ציווי או ייעוץ. lint נקי. לא נוסף מידע ממהדורות מאוחרות. הסיבות שהורידו ציונים ב-verify-1 היו q2 ו-q3 בלבד, ושתיהן נסגרו."
+}

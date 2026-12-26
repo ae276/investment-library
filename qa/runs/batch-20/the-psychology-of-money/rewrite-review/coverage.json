@@ -1,0 +1,108 @@
+{
+  "book": "the-psychology-of-money",
+  "reviewer": "coverage",
+  "scores": { "coverage": 5, "structure": 4 },
+  "summary": "מבנה הספר לפי תוכן העניינים בעותק (שורות 13-35): הקדמה, עשרים פרקים ואחרית דבר. כל עשרים הרעיונות ואחרית הדבר מופיעים, לפי סדר הספר. הפתיחה (פסקאות 1-5) והאחרית (69-72) מקבלות נפח סביר. רוב הפרקים מקבלים 3-4 פסקאות, פרקים 8, 9 ו-19 מקבלים 1-2, וזה תואם את אורכם ואת משקלם. הרעיונות המרכזיים מכוסים: התנהגות מול ידע (1, 5), מזל וסיכון (9-12), מספיק (13-16), ריבית דריבית וזמן (17-20), הישרדות (21-25), זנבות (26-29), חופש (30-32), הון סמוי (33-35), חיסכון (36-38), סביר מול רציונלי (39-41), מרחב לטעות (45-48), מחיר התנודות (51-53), משחקים שונים (54-56), פסימיות וסיפורים (57-63). הפתיחה והסיום קיימים. לא מצאתי חזרה של פסקה שלמה. לא נמסרה לי ספירת מילים; ההערכה הגסה היא כ-5,500 מילים ב-73 פסקאות, בתוך הטווח. הליקוי העיקרי הוא רצף: בחלק מן הפרקים המעבר הוא רק 'הפרק ה...', בלי קשר לקודם, אף שהפתיחה מבטיחה להצביע על הקשרים.",
+  "findings": [
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "הפרק השלישי שואל מתי מספיק." },
+      "problem": "מעבר חד מפרק המזל והסיכון אל פרק 'מספיק'. הקטע נשמע כרשימת פרקים. בספר יש גשר מפורש: שני אנשים שדחקו את מזלם.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 792: 'Now let’s look at the stories of two men who pushed their luck.'" },
+      "proposal": { "old": "הפרק השלישי שואל מתי מספיק.", "new": "ואם המזל והסיכון אינם בשליטתנו, כדאי לשאול כמה לדחוק בהם. הפרק השלישי שואל מתי מספיק." },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "הפרק הרביעי, על ריבית דריבית, מתחיל בעידני הקרח." },
+      "problem": "אין קשר בין 'מספיק' לריבית דריבית. בספר פרק 3 נסגר בהפניה מפורשת לכלי החזק ביותר לבניית 'מספיק'.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 980-982: 'the most powerful tool for building enough is remarkably simple... That’s the next chapter.'" },
+      "proposal": { "old": "הפרק הרביעי, על ריבית דריבית, מתחיל בעידני הקרח.", "new": "ולבניית המספיק הזה יש, לדבריו, כלי חזק ופשוט שאינו מחייב לסכן את כל אלה. הפרק הרביעי, על ריבית דריבית, מתחיל בעידני הקרח." },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "הפרק השישי עוסק בזנבות," },
+      "problem": "מעבר חד מהישרדות לזנבות. בספר פרק 5 נסגר בכך שיש עוד דרך שבה צמיחה לצד קושי קשה לתפיסה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1410-1411: 'another way growth in the face of adversity can be so hard to wrap your head around.'" },
+      "proposal": { "old": "הפרק השישי עוסק בזנבות,", "new": "יש עוד סיבה שבגללה קשה לתפוס צמיחה שמתקיימת לצד כישלונות. הפרק השישי עוסק בזנבות," },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "הפרק העשירי מנסה לשכנע לחסוך." },
+      "problem": "חסר הגשר מהון סמוי לחיסכון, שקיים בספר כשאלה מפורשת.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2004-2005: 'If wealth is what you don’t spend, what good is it? Well, let me convince you to save money.'" },
+      "proposal": { "old": "הפרק העשירי מנסה לשכנע לחסוך.", "new": "ואם הון הוא מה שלא הוציאו, מה התועלת בו? הפרק העשירי מנסה לשכנע לחסוך." },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-05",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "הפרק האחד עשר מבחין בין רציונלי לבין סביר." },
+      "problem": "מעבר חד מחיסכון לרציונלי מול סביר. בספר יש הפניה מפורשת בסוף פרק 10.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 2187: 'You know what else they should do? Stop trying to be so rational.'" },
+      "proposal": { "old": "הפרק האחד עשר מבחין בין רציונלי לבין סביר.", "new": "ומי שחוסך צריך גם להפסיק לנסות להיות רציונלי כל כך. הפרק האחד עשר מבחין בין רציונלי לבין סביר." },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-06",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "הפרק החמישה עשר שואל מה המחיר." },
+      "problem": "מעבר חד משינוי אישי למחיר ההשקעה. בספר המחיר מוצג כדמי הכניסה לריבית דריבית.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 3060: 'Next, let’s talk about compounding’s price of admission.'" },
+      "proposal": { "old": "הפרק החמישה עשר שואל מה המחיר.", "new": "וגם למי שמתמיד, לריבית דריבית יש דמי כניסה. הפרק החמישה עשר שואל מה המחיר." },
+      "confidence": 0.7
+    },
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "style",
+      "location": { "paragraph": 63, "quote": "אבל אנחנו רוצים מאוד שיהיו כמו המסע הזה." },
+      "problem": "סוף פרק 18 משמיט את המסקנה על אשליית השליטה: תחזיות השוק גרועות, ובכל זאת יש להן ביקוש, כי אנשים צריכים להרגיש שליטה. בלעדיה הדוגמה של פלוטו נשארת תלויה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורה 3988: 'The illusion of control is more persuasive than the reality of uncertainty.'" },
+      "proposal": { "old": "אבל אנחנו רוצים מאוד שיהיו כמו המסע הזה.", "new": "אבל אנחנו רוצים מאוד שיהיו כמו המסע הזה. לכן, לדבריו, נשאר ביקוש לתחזיות שוק אף שהן גרועות. אשליית השליטה משכנעת יותר מן המציאות של אי ודאות." },
+      "confidence": 0.7
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "style",
+      "location": { "paragraph": 68, "quote": "כמעט כל הונו הוא בית, חשבון עובר ושב וקרנות מדד של ואנגארד." },
+      "problem": "בווידוי חסרה אמונה שהמחבר מגדיר כעמוקה: קשר חלש בין מאמץ בהשקעות לתוצאה, כי מעט גורמים מכריעים. זה גם קשר טבעי לפרק הזנבות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 4370-4372: 'there is little correlation between investment effort and investment results... the world is driven by tails'" },
+      "proposal": { "old": "כמעט כל הונו הוא בית, חשבון עובר ושב וקרנות מדד של ואנגארד.", "new": "כמעט כל הונו הוא בית, חשבון עובר ושב וקרנות מדד של ואנגארד. הוא מאמין שבהשקעות הקשר בין מאמץ לתוצאה חלש, כי מעט גורמים מכריעים, כמו בפרק על הזנבות." },
+      "confidence": 0.65
+    },
+    {
+      "id": "structure-07",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הסיכום הולך לפי סדר הספר ומצביע על הקשרים בין הפרקים." },
+      "problem": "הסיכום ארוך מ-4,000 מילים (לפי הערכה), ולכן מוצעת חלוקה לשמונה פרקים. זו הצעה בלבד; זמני ההתחלה ייקבעו אחרי ההקלטה.",
+      "proposal": {
+        "chapters": [
+          { "title": "פתיחה: כסף והתנהגות", "paragraph": 1 },
+          { "title": "ניסיון, מזל ומספיק", "paragraph": 6 },
+          { "title": "זמן, הישרדות וזנבות", "paragraph": 17 },
+          { "title": "חופש, הון וחיסכון", "paragraph": 30 },
+          { "title": "עתיד לא ידוע ומרחב לטעות", "paragraph": 42 },
+          { "title": "מחיר, בועות, פסימיות וסיפורים", "paragraph": 51 },
+          { "title": "סיכום הלקחים והווידוי של המחבר", "paragraph": 64 },
+          { "title": "אחרית דבר: הצרכן האמריקאי", "paragraph": 69 }
+        ]
+      },
+      "confidence": 0.6
+    }
+  ]
+}

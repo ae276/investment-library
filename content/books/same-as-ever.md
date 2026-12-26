@@ -3,7 +3,7 @@ id: 6
 title: Same as Ever
 title_he: כמו תמיד
 author: Morgan Housel
-author_he: מורגן האוסל
+author_he: "מורגן האוזל"
 year: 2023
 category: psychology
 status: recorded

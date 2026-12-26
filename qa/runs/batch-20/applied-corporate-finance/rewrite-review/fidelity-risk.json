@@ -1,0 +1,198 @@
+{
+  "book": "applied-corporate-finance",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: כל עסק מקבל שלוש החלטות קשורות (השקעה, מימון, חלוקה) שמטרתן אחת, להגדיל את השווי לטווח ארוך, כשמחיר השוק משמש משוב. הסיכום מציג אותה נכון, כולל שינוי העמדה של המחבר, וההמלצות מיוחסות לו. שתי טענות נשענות על שורות שגויות בכתב היד: מינוי אייגר ליושב ראש ודוגמת האסבסט. השאר סייגים שנשמטו ומשפטים צמודים ללשון הספר. בסיכון אין ממצאים: אין ייעוץ, שמונת הציטוטים קצרים מ-25 מילים, ואין טענה פוגענית לא מגובה על אדם חי. ה-blurb הקיים אינו תואם לגוף החדש; זה כבר מכוסה ב-q2 ב-decisions.json, ולא נפתח ממצא כפול.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 9, "quote": "באלפיים ואחת עשרה חזר אייגר גם לתפקיד היושב ראש" },
+      "problem": "אייגר לא 'חזר' לתפקיד היושב ראש. זו שגיאה של כתב היד, והסיכום מעביר אותה כעובדה על אדם חי. ב-2011 הוחלט שהוא ימונה, והיושב ראש עד מרץ 2012 היה ג'ון פפר. גם הטבלה שבספר עצמו (שורות 1363-1364) מציגה את פפר כיושב ראש ב-2008. הלקח של המחבר על צבירת כוח נשאר בתוקף גם בנוסח המתוקן.",
+      "evidence": {
+        "url": "https://money.cnn.com/2011/10/07/technology/disney_ceo_iger_stepping_down/index.htm",
+        "excerpt": "In addition to his role as CEO, Iger will take over as chairman in March 2012.",
+        "more": [
+          { "url": "https://thewaltdisneycompany.com/press-releases/the-walt-disney-company-board-of-directors-extends-contract-to-2016-for-robert-a-iger-as-part-of-succession-plan/", "excerpt": "following Chairman John E. Pepper's retirement from the board at Disney's 2012 annual shareholder meeting in March" },
+          { "url": "book-copy", "excerpt": "שורות 1399-1400: the board voted to reverse that decision in 2011 and reinstate him as chair" }
+        ]
+      },
+      "proposal": {
+        "old": "באלפיים ואחת עשרה חזר אייגר גם לתפקיד היושב ראש, ושתי שנים אחר כך שוכנע לדחות את פרישתו.",
+        "new": "באלפיים ואחת עשרה הוחלט שאייגר יהיה גם היושב ראש, ושתי שנים אחר כך הוא שוכנע לדחות את פרישתו."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 11, "quote": "כמו בייצור האסבסט באמצע המאה העשרים" },
+      "problem": "הסיכום קובע בקולו שיצרני האסבסט לא ידעו על הנזק באמצע המאה העשרים. המחבר כותב זאת על חברה אחת, ומסייג 'לפחות בחלק המוקדם של התקופה'; הסייג נשמט. גם הטענה עצמה עומדת בסתירה למקורות: החברה שהוא מזכיר קיבלה כבר ב-1931 ממצאים על הסכנה. כך יוצא זיכוי שגוי של תעשייה שפגעה בעובדיה. עדיף לשמור את העיקרון ולוותר על הדוגמה.",
+      "evidence": {
+        "url": "https://ebsco.com/research-starters/history/confirmation-asbestos-hazards-sparks-widespread-litigation",
+        "excerpt": "The results, reported to Johns-Manville in 1931, strongly indicated that asbestos was a severe health hazard.",
+        "more": [
+          { "url": "https://sk.sagepub.com/ency/edvol/embed/corporatecrime/chpt/johnsmanville", "excerpt": "Johns-Manville did not inform its employees when their chest X-rays showed they had developed asbestosis." },
+          { "url": "book-copy", "excerpt": "שורות 1936-1937: was unaware, at least for the early part of the period, of the potential of the product" }
+        ]
+      },
+      "proposal": {
+        "old": "יש נזקים שהחברה עצמה אינה מודעת להם בזמן אמת, כמו בייצור האסבסט באמצע המאה העשרים.",
+        "new": "לפי דמודרן, יש נזקים שקשה לייחס לחברה מסוימת, ויש נזקים שהחברה עצמה אינה מודעת להם בזמן אמת."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "המגזין פורצ'ן דירג אז את הדירקטוריון הזה אחרון ברשימת חמש מאות החברות שלו" },
+      "problem": "הדירוג מופיע בכתב היד, אבל הסיכום מוסר אותו כעובדה בלי ייחוס, וכנראה יש כאן בלבול של המחבר בשם המגזין. כתבה מנובמבר 1997, שנמצאת באתר של המחבר עצמו, מראה שביזנס ויק דירג את הדירקטוריון של דיסני כגרוע באמריקה, מתוך קבוצה של 224 חברות. לא נמצא דירוג כזה של פורצ'ן מ-1996, אבל גם לא נמצאה הכחשה מפורשת, ולכן מוצע לייחס ולהכליל.",
+      "evidence": {
+        "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/articles/BWbestboards.pdf",
+        "excerpt": "the worst board in America in BUSINESS WEEK's second annual analysis",
+        "more": [
+          { "url": "book-copy", "excerpt": "שורות 1290 ו-1299: In 1996, Fortune magazine ranked Disney as having the worst board of the Fortune 500 companies" }
+        ]
+      },
+      "proposal": {
+        "old": "המגזין פורצ'ן דירג אז את הדירקטוריון הזה אחרון ברשימת חמש מאות החברות שלו.",
+        "new": "דמודרן מזכיר שבאותן שנים דורג הדירקטוריון הזה בעיתונות העסקית כגרוע מכולם."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "היחס בין הרווח התפעולי לשווי השוק הוא בעיני דמודרן הגורם המשמעותי ביותר." },
+      "problem": "סייג שנשמט. מיד אחרי הכלל המחבר מודה שבחברות אחרות מבאידו הקשר מעורפל: לוָאלֶה ולטאטה היחס הגבוה ביותר, ובכל זאת הרמה המיטבית שלהן נמוכה מזו של דיסני, בגלל חוב יקר יותר בשוק מתעורר. בלי הסייג הכלל נשמע חזק ממה שהדוגמאות מראות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 19587-19588: The link between the operating earnings ratios and the optimal debt ratios are murkier for the other firms" },
+      "proposal": {
+        "old": "היחס בין הרווח התפעולי לשווי השוק הוא בעיני דמודרן הגורם המשמעותי ביותר.",
+        "new": "היחס בין הרווח התפעולי לשווי השוק הוא בעיני דמודרן הגורם המשמעותי ביותר, אבל לא היחיד: חברות בשווקים מתעוררים משלמות יותר על חוב, ולכן הרמה המיטבית שלהן נמוכה יותר."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "בוקסקייפ הייתה מעט מתחת לקו." },
+      "problem": "תמונה חלקית. אצל וָאלֶה הסיכום מציין שהתשואה לבעלי המניות מספרת סיפור הפוך, ואצל בוקסקייפ הוא משמיט שגם שם יש היפוך, לטובה: התשואה על ההון העצמי הייתה מעל המחיר שלו, והמחבר מסביר זאת בתנאי השכירות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 14400-14402: Bookscape earns excess returns on an equity basis ... we would attribute this to the favorable terms" },
+      "proposal": {
+        "old": "בוקסקייפ הייתה מעט מתחת לקו.",
+        "new": "בוקסקייפ הייתה מעט מתחת לקו, אף שהתשואה לבעלים עצמם הספיקה, בזכות חוזה שכירות נוח."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "וייתכן שהשוק צודק והמהלך שגוי." },
+      "problem": "הפשרה היא לב הפרק, והחלק המעשי שלה חסר: כשהשוק צודק, המחבר דורש מן המנהלים נכונות לבטל את המהלך. בנוסח הנוכחי המנהלים רק 'מקשיבים', וזה חלש מן העמדה שלו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 2711-2712: managers should be willing to abandon decisions" },
+      "proposal": {
+        "old": "וייתכן שהשוק צודק והמהלך שגוי.",
+        "new": "וייתכן שהשוק צודק והמהלך שגוי, ואז עליהם להיות מוכנים לוותר עליו."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "לכן כדאי לשקול חוזים שנתיים" },
+      "problem": "המלצה של המחבר נאמרת בקול הסיכום ('כדאי'), והסייג שלו נשמט: לבניית הגמישות יש עלות.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 14012-14014: Although there is a cost to building in this flexibility, the gains may be much larger, especially in volatile businesses" },
+      "proposal": {
+        "old": "לכן כדאי לשקול חוזים שנתיים, שכירות קצרה והשקעה בשלבים, בעיקר בעסק תנודתי.",
+        "new": "לכן דמודרן מציע לשקול חוזים שנתיים, שכירות קצרה והשקעה בשלבים. הגמישות הזאת עולה כסף, אבל בעסק תנודתי היא עשויה להצדיק את המחיר."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "רבים מהם נכנעים בסוף, ונמכרים או יוצאים לבורסה." },
+      "problem": "שלושה משפטים רצופים שעוקבים אחרי הספר צעד אחר צעד, כולל הדימוי של כניעה, בלי מירכאות ובלי ייחוס. מוצע ניסוח עצמאי עם ייחוס למחבר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 7580-7587: many of them ultimately capitulate by selling to publicly traded competitors or going public" },
+      "proposal": {
+        "old": "לכן עסקים פרטיים נושאים בדרך כלל במחיר הון עצמי גבוה בהרבה ממתחרים ציבוריים. רבים מהם נכנעים בסוף, ונמכרים או יוצאים לבורסה. אחרים מפזרים את עסקיהם בעצמם, או משלימים עם שווי נמוך יותר, כמחיר של שליטה מלאה.",
+        "new": "הפער הזה מסביר, לפי דמודרן, למה בעלים פרטיים רבים מוכרים לבסוף את העסק או מנפיקים אותו: בידיים מפוזרות הוא שווה יותר. מי שבוחר להישאר לבדו יכול להיכנס לענפים נוספים, או לקבל את השווי הנמוך ולשמור על השליטה."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "חברה שמפעילה רף אחד על הכול" },
+      "problem": "כמעט תרגום של שני משפטים בספר, בלי מירכאות ובלי ייחוס. מוצע ניסוח עצמאי שגם מסביר את המנגנון.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 9121-9122: overinvesting in risky projects and under investing in safe projects. Over time, the firm will become riskier" },
+      "proposal": {
+        "old": "חברה שמפעילה רף אחד על הכול תשקיע יותר מדי בעסקים המסוכנים ומעט מדי בבטוחים, ועם השנים תיעשה מסוכנת יותר.",
+        "new": "דמודרן מזהיר מפני רף אחד לכולם: הוא קל מדי לעסקים המסוכנים וקשה מדי לבטוחים, ולכן הכסף זורם עם השנים אל הסיכון."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "עם זאת, פיקוח טוב אינו קסם." },
+      "problem": "דעה של המחבר, עם הדימוי שלו (magic bullet), נאמרת בקול הסיכום ובצמוד ללשון הספר.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1551-1564: It is not a magic bullet ... The biggest pay off to good corporate governance is that it makes it easier to replace bad managers" },
+      "proposal": {
+        "old": "עם זאת, פיקוח טוב אינו קסם. התועלת העיקרית שלו היא שקל יותר להחליף מנהל רע.",
+        "new": "עם זאת, דמודרן אינו תולה בפיקוח תקוות מוגזמות: גם חברה עם דירקטוריון חזק יכולה להתנהל רע, אבל בה קל יותר להיפרד ממנהל כושל."
+      },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "באפל קיבלו המשקיעים בשלווה את ערימת המזומנים" },
+      "problem": "חסר עוגן זמן. 'קצת יותר משנה אחר כך' נשען על תאריך שלא נאמר, והמאזין עלול להבין שמדובר במצב הנוכחי של אפל. בספר התאריך הוא תחילת 2012.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 25247-25248: Early in 2012, investors in Apple were largely sanguine about this cash balance" },
+      "proposal": {
+        "old": "באפל קיבלו המשקיעים בשלווה את ערימת המזומנים, בזכות שנות ההצלחה של סטיב ג'ובס.",
+        "new": "בתחילת אלפיים ושתים עשרה עוד קיבלו המשקיעים באפל בשלווה את ערימת המזומנים, בזכות שנות ההצלחה של סטיב ג'ובס."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 60, "quote": "ההון העצמי שלה היה שווה לפי החישוב כמעט שישה מיליון דולר" },
+      "problem": "ההנחה שמחזיקה את המספר נשמטה. המחבר מתנה אותו במפורש בכך שהחנות תפעל לנצח, ומראה שאם היא תיסגר עם תום השכירות השווי יורד לכמחצית (3.19 מיליון). הערה לעורך: כתב היד נוקב בשיעור 8.81% לקונה הציבורי, אבל החישוב משתמש ב-6.57%, כמו בטבלה 4.34. המספר 21.53 מתאים לשיעור הנכון, ולכן אין צורך לשנות אותו.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 28462-28463: this valuation of equity is conditioned on two assumptions, that the firm will continue operating in perpetuity" },
+      "proposal": {
+        "old": "ההון העצמי שלה היה שווה לפי החישוב כמעט שישה מיליון דולר.",
+        "new": "ההון העצמי שלה היה שווה לפי החישוב כמעט שישה מיליון דולר, בהנחה שהחנות תפעל בלי הגבלת זמן."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "section": "מקורות והיקף הסקירה", "quote": "לא נוסף לסיכום תוכן ממקורות אחרים." },
+      "problem": "תלוי בקבלת fidelity-01, 02 ו-03. אם הם מתקבלים, המשפט הזה כבר אינו מדויק, וצריך לגלות לקורא היכן הסיכום סוטה מכתב היד. יש להוסיף לרשימת המקורות את הקישורים שבראיות של שלושת הממצאים. אם מתקבל רק חלק מהם, להתאים את הרשימה.",
+      "evidence": { "url": "book-copy", "excerpt": "שורות 1290, 1400, 1936: שלוש הטענות שבכתב היד" },
+      "proposal": {
+        "old": "לא נוסף לסיכום תוכן ממקורות אחרים.",
+        "new": "בשלושה מקומות הסיכום סוטה מכתב היד לפי מקורות אחרים: המינוי של Bob Iger ליושב ראש Disney הוא מינוי ראשון ולא חזרה לתפקיד, שם המגזין שדירג את הדירקטוריון הושמט, ודוגמת האסבסט הושמטה. מלבד זאת לא נוסף תוכן ממקורות אחרים."
+      },
+      "confidence": 0.85
+    }
+  ]
+}

@@ -36,6 +36,9 @@
    {"file": "algorithmic-trading.pdf", "edition": "2013", "text": "text", "pages": 225, "primary": true, "checked": "2026-12-18"},
    {"file": "algorithmic-trading-annotated.pdf", "edition": "2013, with highlights", "text": "text", "pages": 225, "checked": "2026-12-18"}
   ],
+  "applied-corporate-finance": [
+   {"file": "applied-corporate-finance-4e-manuscript.pdf", "edition": "4th ed., the author's manuscript, 2014 (before print)", "text": "text", "pages": 981, "primary": true, "checked": "2026-12-26"}
+  ],
   "attacking-currency-trends": [
    {"file": "attacking-currency-trends.pdf", "edition": "2011", "text": "text", "pages": 303, "primary": true, "checked": "2026-12-18"}
   ],
@@ -375,6 +378,9 @@
    {"file": "the-new-trading-for-a-living-1993-trading-for-a-living.pdf", "edition": "Trading for a Living, 1993 (the original book)", "text": "text", "pages": 312, "primary": true, "checked": "2026-12-18"},
    {"file": "the-new-trading-for-a-living-study-guide.pdf", "edition": "Study Guide, 2014", "text": "text", "pages": 162, "on_hold": true, "checked": "2026-12-18"},
    {"file": "the-new-trading-for-a-living.pdf", "edition": "2014", "text": "text", "pages": 303, "on_hold": true, "checked": "2026-12-18"}
+  ],
+  "the-psychology-of-money": [
+   {"file": "the-psychology-of-money.pdf", "edition": "Harriman House, 2020", "text": "text", "pages": 255, "primary": true, "checked": "2026-12-26"}
   ],
   "the-sensible-guide-to-forex": [
    {"file": "the-sensible-guide-to-forex.pdf", "edition": "2012", "text": "text", "pages": 367, "primary": true, "checked": "2026-12-18"}
