@@ -295,7 +295,18 @@
       "state": "pending"
     },
     "boomerang-michael-lewis": {
-      "state": "pending"
+      "state": "needs-decision",
+      "date": "2026-12-26",
+      "run": "batch-18",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4
     },
     "buffett-the-making-of-an-american-capitalist": {
       "state": "approved-after-fixes",
@@ -2953,6 +2964,174 @@
         "audio": 5
       },
       "weighted": 5
+    },
+    "trade-your-way-to-financial-freedom": {
+      "state": "needs-decision",
+      "date": "2026-12-26",
+      "run": "batch-18",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.4
+    },
+    "the-new-trading-for-a-living": {
+      "state": "needs-decision",
+      "date": "2026-12-26",
+      "run": "batch-18",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 5,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.4
+    },
+    "currency-strategy": {
+      "state": "needs-decision",
+      "date": "2026-12-26",
+      "run": "batch-18",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.5
+    },
+    "technical-analysis-the-complete-resource": {
+      "state": "needs-decision",
+      "date": "2026-12-26",
+      "run": "batch-18",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.7
+    },
+    "technical-analysis-and-stock-market-profits": {
+      "state": "needs-decision",
+      "date": "2026-12-26",
+      "run": "batch-18",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.5
+    },
+    "technical-analysis-for-dummies": {
+      "state": "needs-decision",
+      "date": "2026-12-26",
+      "run": "batch-18",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.6
+    },
+    "long-term-secrets-to-short-term-trading": {
+      "state": "needs-decision",
+      "date": "2026-12-26",
+      "run": "batch-18",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 4,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.2
+    },
+    "day-trading-and-swing-trading-the-currency-market": {
+      "state": "needs-decision",
+      "date": "2026-12-26",
+      "run": "batch-18",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.5
+    },
+    "currency-trading-for-dummies": {
+      "state": "needs-decision",
+      "date": "2026-12-26",
+      "run": "batch-18",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 5,
+        "language": 5,
+        "audio": 4
+      },
+      "weighted": 4.2
+    },
+    "naked-forex": {
+      "state": "needs-decision",
+      "date": "2026-12-26",
+      "run": "batch-18",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 4,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.2
+    },
+    "millionaire-traders": {
+      "state": "needs-decision",
+      "date": "2026-12-26",
+      "run": "batch-18",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 4,
+        "coverage": 4,
+        "structure": 4,
+        "language": 4,
+        "audio": 4
+      },
+      "weighted": 4.3
+    },
+    "a-complete-guide-to-technical-trading-tactics": {
+      "state": "needs-decision",
+      "date": "2026-12-26",
+      "run": "batch-18",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 4,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.8
     }
   }
 }
