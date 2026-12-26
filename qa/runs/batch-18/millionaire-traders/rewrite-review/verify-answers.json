@@ -1,0 +1,26 @@
+{
+  "book": "millionaire-traders",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 4,
+    "coverage": 4,
+    "structure": 4,
+    "language": 4,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "blurb: שנים עשר הסוחרים, השווקים, פקודת העצירה, היציאה בחלקים, החזרה ההדרגתית והדיווח העצמי נמצאים בגוף. הרעיונות מוצגים כרעיונות של הסוחרים ולא כהנחיה. note ניטרלי, לפי q4.",
+    "provenance לא סומן, לפי תשובת אסף (q1/q2), ואינו מוריד ציון.",
+    "נשארו מתחת ל-5: תוכן הראיונות נשען על הסקירה, language-12 שנדחה, והגיית הרנקר ווילט שלא אומתה."
+  ],
+  "summary": "הגוף ופרק המקורות זהים ל-HEAD. blurb, subtitle ו-note תואמים לתשובות q2 עד q4. לא נמצאה בעיה חדשה. ממוצע משוקלל 4.3."
+}

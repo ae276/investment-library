@@ -1,0 +1,26 @@
+{
+  "book": "naked-forex",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 4,
+    "coverage": 4,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "blurb: המחיר לבדו בלי אינדיקטורים, אזורי תמיכה והתנגדות, שש התבניות והחלק על הפסיכולוגיה נמצאים בגוף. לא נוסף subtitle, לפי q3.",
+    "provenance לא סומן, לפי תשובת אסף (q1/q2), ואינו מוריד ציון.",
+    "לא חוסם, למתזמר: התשובה למילון (q4) טרם הוחלה בזמן הבדיקה. ב-qa/glossary.yml אין עדיין ערכים לספר הזה."
+  ],
+  "summary": "הגוף ופרק המקורות זהים ל-HEAD. ה-blurb הוא השינוי היחיד, והוא תואם ל-q2. לא נמצאה בעיה חדשה. ממוצע משוקלל 4.2."
+}

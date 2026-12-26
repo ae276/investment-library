@@ -1,0 +1,21 @@
+{
+  "book": "naked-forex",
+  "round": 3,
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 4,
+    "coverage": 4,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "שש המחיקות מ-verify-2 הוחלו, והטקסט סביבן רציף. השוואה לנוסח סבב 1 מראה שכל שאר ההבדלים הם תוספות סבב 2 שנבדקו. lint נקי וה-front matter לא השתנה. ממוצע משוקלל 4.2. שאלות q1 עד q5 לאסף עדיין פתוחות."
+}

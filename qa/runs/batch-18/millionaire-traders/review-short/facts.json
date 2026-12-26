@@ -1,0 +1,79 @@
+{
+  "book": "millionaire-traders",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-90 טענות. כ-70 אומתו במקורות הגלויים (WebFetch לפרק הפתיחה, לתוכן העניינים, לאודות, ל-Google Books, ל-Schweitzer ול-SEC) או בהערות האימות. כ-17 נשענות על הסקירה בלבד, כפי שהסיכום מצהיר, ותואמות לה. 0 סותרות מקור. 7 ממצאי minor: ארבעה על ניסוח או ייחוס מול פרק הפתיחה, ושלושה על ייחוס לסקירה. הטענה של קמפבל אומתה בקריאה ממוקדת: הוא עצמו אומר \"nine times out of ten that strategy works for me\", על הכניסה המדורגת שלו, ומיד אחריה בא תיאור נקודת הכניעה. הניסוח בפסקה 12 מדויק ואין צורך לשנותו. הבדיקה נעשתה דרך WebFetch, שמחזיר קריאה של מודל ולא את הדף הגולמי. עותק הספר לא נפתח, לפי הנחיית המתזמר.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "להגדיל את חשבון ההדגמה פי שלושה, ולעשות זאת פעמיים" },
+      "problem": "המילה פעמיים מופיעה רק בכותרת השיעור. גוף השיעור מדבר על שילוש החשבון ואינו מסביר את הפעם השנייה. כדאי לייחס אותה לכותרת.",
+      "evidence": { "url": "https://www.millionairetradersbook.com/?page_id=6", "excerpt": "Triple Your Demo Twice" },
+      "proposal": { "old": "פי שלושה, ולעשות זאת פעמיים, לפני", "new": "פי שלושה, ולפי כותרת השיעור לעשות זאת פעמיים, לפני" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "סוחר קונה עשר יחידות של צמד מטבעות" },
+      "problem": "במקור מדובר בלוטים, כלומר מנות מסחר בגודל קבוע, ולא ביחידות מטבע. עשר יחידות נשמע כמו סכום זעיר.",
+      "evidence": { "url": "https://www.millionairetradersbook.com/?page_id=6", "excerpt": "if you are long 10 lots" },
+      "proposal": { "old": "סוחר קונה עשר יחידות של צמד מטבעות.", "new": "סוחר קונה עשרה לוטים, כלומר מנות מסחר בגודל קבוע, של צמד מטבעות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "בדרך כלל, לפי השיעור, זה רעיון רע" },
+      "problem": "גוף השיעור מייחס את השיפוט הזה לרוב הסוחרים, ולא קובע אותו בקול המחברים. רק כותרת השיעור חריפה.",
+      "evidence": { "url": "https://www.millionairetradersbook.com/?page_id=6", "excerpt": "Most traders will tell you that averaging down into a trade is a mug's game" },
+      "proposal": { "old": "בדרך כלל, לפי השיעור, זה רעיון רע.", "new": "לפי השיעור, רוב הסוחרים יאמרו שזה רעיון רע." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "בהצעות קנייה ומכירה קטנות" },
+      "problem": "לא ניתן לאימות: בבדיקה ממוקדת לא נמצאה בשיעור השנים עשר מילה על גודל ההצעות. קריאה כללית אחת של הדף תיארה אותן כקטנות, אבל חיפוש המילה עצמה לא העלה אותה. הסקירה מזכירה ניסיונות קטנים, אך הפסקה מוצגת כנשענת על פרק הפתיחה.",
+      "evidence": { "url": "https://www.millionairetradersbook.com/?page_id=6", "excerpt": "I will test price just to see where the market is" },
+      "proposal": { "old": "בהצעות קנייה ומכירה קטנות", "new": "בהצעות קנייה ומכירה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "אצל דן אלן, אם הקפיצה שציפה לה" },
+      "problem": "כלל עצירת הזמן של דן אלן מופיע רק בסקירה (NOT FOUND בהערות, שורה 24). הייחוס הכללי נמצא בפסקה הקודמת בלבד. טענה על סוחר בשמו צריכה ייחוס במקום.",
+      "evidence": { "url": "owner-review, page 5", "excerpt": "אלן מוכן לצאת אם הקפיצה המצופה לא נולדה באותו יום" },
+      "proposal": { "old": "אצל דן אלן, אם הקפיצה", "new": "לפי הסקירה, אצל דן אלן, אם הקפיצה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "ובפרק על טיירון בול עולה מקרה קיצון" },
+      "problem": "תוכן הפרק על טיירון בול בעניין הפסקת מסחר ידוע רק מן הסקירה (NOT FOUND בהערות, שורות 51 ו-52), והמשפט מנוסח כתיאור ישיר של הפרק.",
+      "evidence": { "url": "owner-review, page 15", "excerpt": "שסטופ במהלך מסחר אינו נותן מחיר בזמן עצירה" },
+      "proposal": { "old": "ובפרק על טיירון בול עולה מקרה קיצון.", "new": "ובפרק על טיירון בול, כך לפי הסקירה, עולה מקרה קיצון." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "הרעיון הרביעי הוא שלכל שיטה יש מחיר שנוטים לשכוח" },
+      "problem": "ההסתייגויות לגבי ליביאן ואיקאו הן ניתוח של הסקירה, ולא דברים שאומתו כדברי הסוחרים. הפסקה אינה אומרת זאת, והייחוס היחיד נמצא ארבע פסקאות קודם.",
+      "evidence": { "url": "owner-review, pages 19 and 21", "excerpt": "סגירה שנראית מאוזנת במחיר עדיין משלמת מרווח, עמלות ולעיתים זמן" },
+      "proposal": { "old": "הרעיון הרביעי הוא שלכל שיטה", "new": "הרעיון הרביעי הוא של הסקירה עצמה: לכל שיטה" },
+      "confidence": 0.65
+    }
+  ]
+}

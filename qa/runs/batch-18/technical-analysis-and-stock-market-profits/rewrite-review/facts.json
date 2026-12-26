@@ -1,0 +1,129 @@
+{
+  "book": "technical-analysis-and-stock-market-profits",
+  "reviewer": "facts",
+  "scores": { "accuracy": 2 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כל 58 הפסקאות, כ-150 טענות (ספירה מקורבת), מול הסקירה והערות האימות. 12 ממצאים: 7 major ו-5 minor, אין critical. טענה אחת סותרת את המקור (סף העשרים אחוז בפסגה הכפולה, שאיבד את המילה 'לפחות'), ו-11 הן תוספות או ניסוחים בלי בסיס מספיק. שאר הטענות מתאימות להערות או לסקירה; התאריכים, פרטי המחבר והציטוטים תואמים להערות. מגבלה: הדרישה לאמת ב-WebFetch עשר טענות לא התקיימה. נפתח רק דף אחד, המאמר של MacRae, ואחריו נגמרה המכסה השעתית. בו אומתו ישירות שבע טענות: כלל המחזור בפריצה, תחולתו כמעט על כל תבנית חשובה, האזהרה למתחיל (חוץ מהמילים על מסחר יתר), היותו בהיר יותר מאדוארדס ומגי, הקשר המשפחתי לאדוארדס, שנים עשר השיעורים ותאריך המאמר. Brandt, Pan Macmillan, AbeBooks ו-Perlego נחסמו במכסה ולא נוסו שוב, וחיפוש WebSearch החזיר כותרות בלבד. לכן תנאי הפסגה הכפולה, חמש משפחות ההיפוך, ציטוטי ההקדמה, הציטוט על קווי המגמה ופרטי המחבר נשענים כאן על הערות האימות בלבד. לא נפתח עותק של הספר, לפי הנחיית המתזמר, אף שהוא רשום ב-qa/copies.json (ראו q2 ב-decisions.json). חלק מן הממצאים חופפים ל-fidelity-risk.json, והחפיפה מצוינת בכל אחד.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 20, "quote": "נסיגה ביניהם של עשרים אחוז ממחיר השיא" },
+      "problem": "במקור זה סף מינימלי, ובטקסט הוא נשמע כערך מדויק. חופף ל-fidelity-03. המאמר של Brandt לא נפתח בסבב הזה בגלל המכסה; הראיה היא הערות האימות, שבהן התנאי נבדק פעמיים.",
+      "evidence": { "url": "https://www.peterlbrandt.com/wp-content/uploads/2018/01/Intro-to-Classical_Charting_101.pdf", "excerpt": "לפי הערות האימות, סעיף 3: \"a reaction of at least 20 percent of the top value\"" },
+      "proposal": { "old": "נסיגה ביניהם של עשרים אחוז ממחיר השיא", "new": "נסיגה ביניהם של עשרים אחוז לפחות ממחיר השיא" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 12, "quote": "כשפחות קונים מצטרפים לניסיון האחרון" },
+      "problem": "הסבר סיבתי של הכותב. הסקירה מתארת את דפוס המחזור ואינה נותנת לו סיבה. חופף ל-fidelity-01.",
+      "evidence": { "url": "review", "excerpt": "עמ' 5: \"נפח אופייני בפסגה עשוי להיות תקיף בשמאל ובראש וחלש יחסית בכתף ימין\"" },
+      "proposal": { "old": "וחלש יותר בכתף השנייה, כשפחות קונים מצטרפים לניסיון האחרון.", "new": "וחלש יותר בכתף השנייה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 16, "quote": "הוא אומר רק ששני הצדדים מתקרבים להכרעה, ושצריך להמתין לה." },
+      "problem": "מסקנה של הכותב. הסקירה אומרת שההתכנסות אינה מחייבת הכרעה, ואינה אומרת ששני הצדדים מתקרבים אליה. חופף ל-fidelity-02.",
+      "evidence": { "url": "review", "excerpt": "עמ' 7: \"אין פירושו שהמניה מוכרחה לצאת למהלך גדול בדיוק באותו יום\"" },
+      "proposal": { "old": "הוא אומר רק ששני הצדדים מתקרבים להכרעה, ושצריך להמתין לה.", "new": "גם המפגש של שני הקווים אינו מחייב מהלך גדול באותו רגע." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 31, "quote": "תבנית נדירה שנקראת קרן" },
+      "problem": "אין בסיס לכך שהקרן נדירה. הסקירה אומרת זאת, ובלשון מתונה יותר, על הקרן ההפוכה בלבד. חופף ל-fidelity-04.",
+      "evidence": { "url": "review", "excerpt": "עמ' 15: \"הקרן ההפוכה מתחילה צר ומתרחבת. היא מופיעה פחות בדוגמאות\"" },
+      "proposal": { "old": "גם תבנית נדירה שנקראת קרן", "new": "גם תבנית שנקראת קרן" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 43, "quote": "בגלל אי הוודאות הזאת שאבאקר מציע" },
+      "problem": "הנימוק מיוחס למחבר בלי בסיס. בסקירה יש הצעה לשקול מימוש ליד מכשול, אבל לא הסיבה הזאת. חופף ל-fidelity-05.",
+      "evidence": { "url": "review", "excerpt": "עמ' 20: \"ההצעה של שבקר לשקול מימוש ליד מכשול משמעותי\"" },
+      "proposal": { "old": "בגלל אי הוודאות הזאת שאבאקר מציע לשקול", "new": "שאבאקר מציע גם לשקול" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 58, "quote": "בסוף השיעור האחרון נסגר המעגל שנפתח בהקדמה." },
+      "problem": "טענה על תוכן סוף הספר בלי בסיס. לפי הסקירה הקורס מסתיים בתוכנית למתחיל ובראיית הגרפים כקטלוג ניסיון. חופף ל-fidelity-06.",
+      "evidence": { "url": "review", "excerpt": "עמ' 26: \"הקורס מסיים בתוכנית למתחיל\"" },
+      "proposal": { "old": "בסוף השיעור האחרון נסגר המעגל שנפתח בהקדמה. שאבאקר מבקש", "new": "לסיכום, שאבאקר מבקש" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 58, "quote": "מן השיעורים שתוארו כאן עולות גם שאלות נוספות" },
+      "problem": "רשימת שאלות שאינה של המחבר. היא קרובה לארבע השאלות של פרק הסינתזה בסקירה, שסומן REVIEWER ואסור בגוף. חופף ל-fidelity-07.",
+      "evidence": { "url": "review", "excerpt": "עמ' 28: \"אפשר לסכם את מסלול הקורס בארבע שאלות\"; הערות, שורה 96: REVIEWER" },
+      "proposal": { "old": "מן השיעורים שתוארו כאן עולות גם שאלות נוספות: מה קדם לתבנית, האם המחיר באמת יצא מגבולותיה, האם המחזור תמך ביציאה, ומה מלמד הגרף הארוך יותר. גם כשכל התשובות מתאימות, התוצאה היא תחזית סבירה, וזה בדיוק ההבדל שעליו הזהיר את המתחיל.", "new": "גם בסוף הדרך התוצאה היא תחזית סבירה ולא ודאית, וזה ההבדל שעליו הזהיר את המתחיל." },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "שמרבה להסתמך על שאבאקר" },
+      "problem": "תיאור כמותי של אדם חי, שאינו מופיע בהערות. מה שאומת בהן הוא שברנדט כתב פתח דבר למהדורת 2021, וזה גם מסביר טוב יותר למה מביאים אותו.",
+      "evidence": { "url": "https://www.perlego.com/book/2194854/technical-analysis-and-stock-market-profits-harriman-definitive-edition-pdf", "excerpt": "לפי הערות האימות, סעיף 2 (הדף לא נפתח בסבב הזה): \"Foreword by Peter Brandt\"" },
+      "proposal": { "old": "הסוחר פיטר ברנדט, שמרבה להסתמך על שאבאקר, מונה", "new": "הסוחר פיטר ברנדט, שכתב פתח דבר למהדורת אלפיים עשרים ואחת, מונה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "ששורטטו מחדש למהדורה המחודשת מחיר הסגירה אינו מסומן" },
+      "problem": "הפתיחה מונה שלוש מהדורות מחודשות, והסיכום נשען על זו של 2005. הביקורת היא מנובמבר 1998 ועוסקת במהדורה של סוף שנות התשעים. בלי ציון המהדורה המאזין יחשוב שהקביעה חלה על כולן.",
+      "evidence": { "url": "https://cmtassociation.org/technically_speaking/technically-speaking-august-2021/", "excerpt": "לפי הערות האימות, שורה 9: \"Mack was reviewing the 1997/98 edition; the 2005 book is a later edition\"" },
+      "proposal": { "old": "ששורטטו מחדש למהדורה המחודשת מחיר", "new": "ששורטטו מחדש למהדורה של שנת אלף תשע מאות תשעים ושבע מחיר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-10",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "הנושא המרכזי בשיעור הוא פערים." },
+      "problem": "דירוג של הכותב, שאינו בסקירה ואינו עולה מכותרת השיעור. חופף ל-fidelity-10.",
+      "evidence": { "url": "https://www.perlego.com/book/2194854/technical-analysis-and-stock-market-profits-harriman-definitive-edition-pdf", "excerpt": "לפי הערות האימות, סעיף 2 (הדף לא נפתח בסבב הזה): \"Miscellaneous Intermediate Patterns and Phenomena\"" },
+      "proposal": { "old": "הנושא המרכזי בשיעור הוא פערים.", "new": "השיעור עוסק גם בפערים." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-11",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "היציאה האופיינית היא נגד כיוון הנטייה" },
+      "problem": "קביעת שכיחות שאינה בסקירה. שם נאמר רק שיציאה נגד הנטייה מקבלת משמעות בהתאם להקשר, ובהערות הגדרת הטריז היא NOT FOUND.",
+      "evidence": { "url": "review", "excerpt": "עמ' 8: \"בכיוון ההפוך לנטייה של הדפנות מקבלת את משמעותה רק עם ההקשר\"" },
+      "proposal": { "old": "היציאה האופיינית היא נגד כיוון הנטייה:", "new": "היציאה שבוחנים בה היא נגד כיוון הנטייה:" },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-12",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "הוא חושש במיוחד מהצלחה שמגיעה מהר מדי." },
+      "problem": "האזהרה עצמה אומתה, אבל המילה \"במיוחד\" מוסיפה דירוג שאין לו מקור.",
+      "evidence": { "url": "https://www.thestreet.com/opinion/the-source-of-technical-analysis-755627", "excerpt": "\"mistake a probable forecast for a certain one\" (נפתח בסבב הזה)" },
+      "proposal": { "old": "הוא חושש במיוחד מהצלחה שמגיעה מהר מדי.", "new": "הוא מזהיר גם מפני הצלחה שמגיעה מהר מדי." },
+      "confidence": 0.55
+    }
+  ]
+}

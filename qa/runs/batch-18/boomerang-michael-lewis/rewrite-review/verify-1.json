@@ -1,0 +1,46 @@
+{
+  "book": "boomerang-michael-lewis",
+  "round": 1,
+  "result": "fail",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 3,
+    "coverage": 4,
+    "structure": 4,
+    "language": 4,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [
+    {
+      "id": "verify-01",
+      "severity": "major",
+      "dimension": "fidelity",
+      "location": {
+        "paragraph": 44,
+        "quote": "מנהל העיר הזמני, פיל באצ'לור, תיאר את העובדים שנשארו כניצולים על רפסודה."
+      },
+      "problem": "ייחוס שאינו נתמך, לאדם. ב-Nieman Storyboard דימוי הניצולים מובא כמשפט מתוך הכתבה של לואיס, על באצ'לור ועל עמיתיו בעירייה, ולא כדברים שבאצ'לור אמר. הדף אינו אומר במפורש מי הדובר, ולכן הייחוס לבאצ'לור אין לו בסיס. גם 'העובדים שנשארו' אינו במקור: הדימוי כולל את באצ'לור עצמו. הבעיה הייתה כבר בנוסח שלפני העורך ולא נתפסה.",
+      "evidence": {
+        "url": "https://niemanstoryboard.org/stories/december-editors-roundtable-vanity-fair-michael-lewis-california-and-bust/",
+        "excerpt": "On Batchelor and his fellow city employees: 'They were survivors of a shipwreck on a life raft with limited provisions.'"
+      },
+      "action": "להחליף old ב-new",
+      "proposal": {
+        "old": "מנהל העיר הזמני, פיל באצ'לור, תיאר את העובדים שנשארו כניצולים על רפסודה.",
+        "new": "לואיס מתאר את מנהל העיר הזמני, פיל באצ'לור, ואת עמיתיו בעירייה כניצולים על רפסודה."
+      }
+    }
+  ],
+  "notes": [
+    "lint-01 (פסקה 1): חיובי שגוי. כלל 4 מתיר את שם הספר המקורי פעם אחת בפתיחה, וכותרת המשנה היא חלק מן השם. lint משווה רק לשדה title, שבו אין כותרת משנה. הממצא היה כבר ב-lint.json ואינו חדש.",
+    "הנימוק להכרעה fidelity-11/coverage-01 מפנה ל-tnr לעניין הייעוץ לממשלה, אבל הדף אינו אומר זאת. הטענה עצמה נשענת על הערות האימות (סעיף 3 פריט 13; תשלום המזכר ב-irishcentral). אין צורך לשנות את הטקסט.",
+    "facts-13: הייחוס לריד תקין. ה-Christian Science Monitor מביא את המשפט מפי ראש עיריית סן חוזה, בלי שמו."
+  ],
+  "summary": "כל ההבדלים תואמים הכרעות, וכל ההכרעות הוחלו. ה-front matter זהה, ואין ממצא lint חדש. כל 47 הפסקאות נקראו מול הסקירה והערות האימות, ושבע התוספות הן תוכן הספר לפי העמוד שצוין. ואטופדי, באס, קלי, אינגרם, שוורצנגר, ריד ודאנבר תקינים. נשאר ייחוס שגוי אחד, לבאצ'לור בפסקה 44. ציוני הלשון וההקראה מושפעים מכתיב ואייחו (q4, פתוח), והנאמנות והכיסוי גם מ-blurb ומ-note הפתוחים (q2, q3)."
+}

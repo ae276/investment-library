@@ -1,0 +1,31 @@
+{
+  "book": "a-complete-guide-to-technical-trading-tactics",
+  "round": 2,
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 4,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "checked_sources": {
+    "opened_round_2": [
+      "cftc.gov ExplanatoryNotes",
+      "Cboe IC-CBOE-2003-101",
+      "Cboe 2024: 20 שנות CFE",
+      "chartschool.stockcharts.com MACD",
+      "cmegroup.com glossary (חלקי)"
+    ],
+    "note": "במילון של CME נקראו 100,000 מתוך 145,669 תווים. הערכים של פקודת עצירה ופקודת עצירה מוגבלת לא נראו. WebFetch מחזיר תשובה של מודל על עותק שמור."
+  },
+  "summary": "שני התיקונים מסבב 1 הוחלו כלשונם, ולא השתנה דבר אחר. ה-front matter לא השתנה ו-lint נקי. המקורות שנפתחו עכשיו תומכים בטקסט. כיסוי נשאר 4 בגלל coverage-01, שנדחה."
+}

@@ -1,0 +1,139 @@
+{
+  "book": "day-trading-and-swing-trading-the-currency-market",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נסקרו הטענות בכל 76 הפסקאות מול הסקירה והערות האימות, ו-19 מכתובות המקור נפתחו שוב ב-WebFetch (תשובה של מודל על הדף, לא הדף הגולמי). המספרים המרכזיים אומתו: 82 אחוז באחת עשרה שנים, 4.75, 0.25, 4.5 ו-22.5 אחוז, 124 פיפס ב-2004, ספטמבר 2000, והציטוט היחיד. שתי טענות סותרות מקור (major): פערי התשואות כאיתות מקדים, ומסחר עונתי כטעות. עוד 11 ממצאי minor. האישורים מן המהדורה השלישית מסומנים ברוב המקומות; ארבעה מקומות אינם מסומנים די (facts-05, 06, 12, 13). אין ממצא critical. מגבלות: העותק הרשום ב-qa/copies.json לא נפתח לפי הנחיית rv-web.md, ולכן דבר לא נבדק מול הספר (ראו q5 ב-decisions.json). תוכן שנשען על הסקירה בלבד נבדק רק להתאמה אליה. לא נמצא later-editions.json בתיקיית הספר.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 62, "quote": "המהדורה השלישית אינה מניחה מראש שהאיתות מוקדם." },
+      "problem": "כותרת הפרק עצמו במהדורה השלישית קוראת לפערי התשואות איתות מקדים. השאלה אם הם מקדימים, נעים יחד או מפגרים היא כותרת משנה בתוך אותו פרק, ולכן הטענה שהמהדורה אינה מניחה זאת סותרת את תוכן העניינים.",
+      "evidence": { "url": "https://bookcurl.com/products/day-trading-and-swing-trading-the-currency-market-9781119108412", "excerpt": "Fundamental Strategy: Using Bond Spreads as a Leading Indicator for FX" },
+      "proposal": { "old": "המהדורה השלישית אינה מניחה מראש שהאיתות מוקדם. אחת הכותרות שואלת", "new": "במהדורה השלישית כותרת הפרק מציגה את הפער כאיתות מקדים, אבל כותרת משנה בתוכו שואלת" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 36, "quote": "ושמסחר מכני לפיה הוא טעות" },
+      "problem": "ליין אינה כותבת שזו טעות. היא כותבת בזהירות שזה לא בהכרח הדבר הנכון ביותר לעשות. הסיכום מייחס לה קביעה חזקה מזו שבמקור.",
+      "evidence": { "url": "https://www.moneyshow.com/articles/currency-21685/", "excerpt": "not necessarily the best thing to do" },
+      "proposal": { "old": "ושמסחר מכני לפיה הוא טעות", "new": "ושמסחר עיוור לפיה אינו בהכרח הדבר הנכון לעשות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "הפרק הראשון מתחיל ביסוד." },
+      "problem": "לפי הסקירה (עמוד 4) הפרק נפתח בתרגום רווחים ובמימון חוץ, ולא בהסבר על צמדים. ההסבר על צמדים מופיע בה רק בעמוד 5, בחלק על דרכי החשיפה. המיפוי עצמו מסמן את הפסקה כהסבר של מונח.",
+      "evidence": { "url": "review, p. 4", "excerpt": "מתחילה במה שנראה רחוק ממסחר יומי: תרגום רווחים ומימון חוץ" },
+      "proposal": { "old": "הפרק הראשון מתחיל ביסוד.", "new": "לפני הפרק הראשון כדאי להכיר יסוד אחד." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "המהדורה השלישית מבקשת להראות ששערי מטבע נוגעים גם למי שאינו סוחר בהם." },
+      "problem": "מן המהדורה השלישית ידועות כאן רק כותרות על האירו ורווחי חברות ועל היואן ואג\"ח. הכוונה וההסברים באים מן הסקירה, שמתארת את המהדורה השנייה. הייחוס הפוך.",
+      "evidence": { "url": "review, p. 4", "excerpt": "איך תנועה במטבע מגיעה לתיק שאינו סוחר במטבע" },
+      "proposal": { "old": "המהדורה השלישית מבקשת להראות ששערי מטבע נוגעים גם למי שאינו סוחר בהם.", "new": "הפרק עצמו פותח בכך ששערי מטבע נוגעים גם למי שאינו סוחר בהם. ההסבר מובא מן הסקירה, ובמהדורה השלישית מצאנו כותרות על אותם נושאים." },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "הכותרות מונות את מה שמושך אליו סוחרים" },
+      "problem": "הכותרות האלה הן מתוכן העניינים של המהדורה השלישית (הערות האימות, שורה 10 בטבלה: 3E). למהדורה השנייה לא נמצאו כותרות משנה, והמשפט אינו אומר זאת.",
+      "evidence": { "url": "https://biblioteca.izt.uam.mx/vufind/Record/EBOOKCENTRAL_ocn924683953/TOC", "excerpt": "customizable leverage; profit in bull and bear markets" },
+      "proposal": { "old": "הכותרות מונות את מה שמושך אליו סוחרים", "new": "הכותרות במהדורה השלישית מונות את מה שמושך אליו סוחרים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "בפרק הזה יש גם עצה מעשית: לעקוב בגרף אחרי הפתעות כלכליות." },
+      "problem": "העצה לשרטט הפתעות בגרף אומתה רק ככותרת במהדורה השלישית. הסקירה על השנייה מדברת על השוואת פרסום לציפייה, בלי גרף. האישור מוצג כאן כאילו הוא מן הפרק במהדורה השנייה.",
+      "evidence": { "url": "https://biblioteca.izt.uam.mx/vufind/Record/EBOOKCENTRAL_ocn924683953/TOC", "excerpt": "trading tip on charting economic surprises (כפי שנרשם בהערות האימות, סעיף 2)" },
+      "proposal": { "old": "בפרק הזה יש גם עצה מעשית: לעקוב בגרף אחרי הפתעות כלכליות.", "new": "הפרק עוסק גם בהפתעות כלכליות, ובמהדורה השלישית מופיעה עצה לעקוב אחריהן בגרף." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "המספר לקוח מן המאמר, ולא מן המהדורה השנייה." },
+      "problem": "אפשר להבין שהמספר אינו מופיע במהדורה השנייה. זה לא נבדק, ולפי הסקירה (עמוד 10) הספר משווה מדגמים מ-2004 ומ-2007, כך שייתכן שהוא מופיע בה.",
+      "evidence": { "url": "review, p. 10", "excerpt": "והשוותה מדגמים היסטוריים משנת 2004 ומשנת 2007" },
+      "proposal": { "old": "המספר לקוח מן המאמר, ולא מן המהדורה השנייה.", "new": "המספר לקוח מן המאמר, ולא בדקנו אם הוא מופיע גם במהדורה השנייה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "חלק ממרכיבי התוצר גם מתפרסמים לפניו" },
+      "problem": "המשפט בא בתוך הסבר שמיוחס למאמר מ-2005, אבל הנימוק הזה אינו במאמר. הוא מופיע רק בסקירה (עמוד 10).",
+      "evidence": { "url": "https://www.traders.com/Documentation/FEEDbk_docs/2005/08/ForexFocus/FOREXfocus.html", "excerpt": "GDP releases are less frequent than other data used in the study (quarterly versus monthly)" },
+      "proposal": { "old": "חלק ממרכיבי התוצר גם מתפרסמים לפניו", "new": "הסקירה מוסיפה נימוק: חלק ממרכיבי התוצר מתפרסמים לפניו" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "מי שמפעיל מערכת אוטומטית יכול להיעזר בדירוג כדי להחליט מתי לעצור אותה." },
+      "problem": "הפסקה נשענת על המאמר מ-2005, אבל המאמר אינו מזכיר מערכות אוטומטיות. השימוש הזה מופיע רק בסקירה (עמוד 10).",
+      "evidence": { "url": "https://www.traders.com/Documentation/FEEDbk_docs/2005/08/ForexFocus/FOREXfocus.html", "excerpt": "important release days might be the best days on which to trade" },
+      "proposal": { "old": "מי שמפעיל מערכת אוטומטית יכול להיעזר בדירוג", "new": "בסקירה מופיע שימוש נוסף: מי שמפעיל מערכת אוטומטית יכול להיעזר בדירוג" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-10",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "ומציעה להשוות כמה תקופות מדידה" },
+      "problem": "במאמר ליין מביאה כמה תקופות מדידה, כדי לתת תמונה של מגמות העבר, וממליצה לעקוב אחרי השינויים. היא אינה מציעה במפורש לקורא להשוות תקופות.",
+      "evidence": { "url": "https://tradingmarkets.com/recent/how_do_currencies_move_in_relation_to_each_other-652978", "excerpt": "to give traders a better sense of historical trends" },
+      "proposal": { "old": "ומציעה להשוות כמה תקופות מדידה", "new": "ומביאה בעצמה כמה תקופות מדידה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-11",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "אסטרטגיה אחרת נקראת לחכות לעסקה." },
+      "problem": "לפי הסקירה, שם האסטרטגיה במהדורה השנייה הוא Waiting for the Real Deal. השם Waiting for the Deal הוא של המהדורה השלישית. הסיכום עוסק בשנייה ומשתמש בשם של השלישית בלי לומר זאת.",
+      "evidence": { "url": "review, p. 16", "excerpt": "Waiting for the Real Deal מתמקדת בליש״ט–דולר" },
+      "proposal": { "old": "אסטרטגיה אחרת נקראת לחכות לעסקה.", "new": "אסטרטגיה אחרת נקראת לחכות לעסקה האמיתית, ובמהדורה השלישית השם קוצר ללחכות לעסקה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-12",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 72, "quote": "שוק העבודה, הקמעונאות, מדדי המחירים והדיור" },
+      "problem": "הדיור בפרופיל של הליש\"ט מופיע רק בתוכן העניינים של המהדורה השלישית, ולא בסקירה על השנייה. כך גם מאזן התשלומים בפרופיל של היֶן (facts-13). המשפט בפסקה 71 על המהדורה השלישית רחוק מכדי לכסות זאת.",
+      "evidence": { "url": "https://biblioteca.izt.uam.mx/vufind/Record/EBOOKCENTRAL_ocn924683953/TOC", "excerpt": "UK Housing Starts" },
+      "proposal": { "old": "הקמעונאות, מדדי המחירים והדיור.", "new": "הקמעונאות ומדדי המחירים, ובמהדורה השלישית גם הדיור." },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-13",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 73, "quote": "סקר טנקאן בקרב חברות, מאזן התשלומים, התעסוקה, הייצור והתוצר" },
+      "problem": "מאזן התשלומים בפרופיל של היֶן מופיע רק בתוכן העניינים של המהדורה השלישית. הסקירה (עמוד 25) מונה תוצר, ייצור, תעסוקה וסקר טנקאן בלבד.",
+      "evidence": { "url": "https://biblioteca.izt.uam.mx/vufind/Record/EBOOKCENTRAL_ocn924683953/TOC", "excerpt": "Tankan Survey; Balance of Payments; Employment; Industrial Production; GDP" },
+      "proposal": { "old": "סקר טנקאן בקרב חברות, מאזן התשלומים, התעסוקה, הייצור והתוצר.", "new": "סקר טנקאן בקרב חברות, התעסוקה, הייצור והתוצר, ובמהדורה השלישית גם מאזן התשלומים." },
+      "confidence": 0.75
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "book": "day-trading-and-swing-trading-the-currency-market",
+  "reviewer": "qa-language",
+  "scores": { "language": 3 },
+  "summary": "עברית בהירה, במשלב אחיד ובתעתיק עקבי ברובו. משפט אחד (נתון ינואר) עלול להישמע הפוך ממשמעותו. מעבר לו יש תיקונים נקודתיים: הפניות לא ברורות, שמות אסטרטגיות בלי סימון ו'הליש\"ט' שצריך להיכתב במלואו.",
+  "findings": [
+    {
+      "id": "language-01", "reviewer": "qa-language", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 34, "quote": "מטבע שנחלש בשמונים ושניים אחוזים מחודשי ינואר, לאורך אחת עשרה שנים." },
+      "problem": "בקריאה ראשונה נשמע שהמטבע נחלש בשיעור של 82 אחוזים. הכוונה היא לשיעור חודשי ינואר שבהם נחלש.",
+      "suggestion": "מטבע שלאורך אחת עשרה שנים נחלש ברוב חודשי ינואר, בשמונים ושניים אחוז מהם.",
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02", "reviewer": "qa-language", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 13, "quote": "משבר הליש\"ט מראה את הצד ההפוך" },
+      "problem": "ראשי תיבות (lint). להשתמש בצורה מלאה ואחידה, 'לירה שטרלינג', כמו בסיכומים מאושרים. שלושת המופעים בפסקה: 'משבר הלירה שטרלינג', 'להגן על הלירה שטרלינג', 'הימר נגד הלירה שטרלינג'.",
+      "suggestion": "משבר הלירה שטרלינג מראה את הצד ההפוך",
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03", "reviewer": "qa-language", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 33, "quote": "הליש\"ט והדולר הניו זילנדי" },
+      "problem": "אותו תיקון כמו ב-language-02.",
+      "suggestion": "הלירה שטרלינג והדולר הניו זילנדי",
+      "confidence": 0.95
+    },
+    {
+      "id": "language-04", "reviewer": "qa-language", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 72, "quote": "בפרופיל של הליש\"ט" },
+      "problem": "אותו תיקון כמו ב-language-02.",
+      "suggestion": "בפרופיל של הלירה שטרלינג",
+      "confidence": 0.95
+    },
+    {
+      "id": "language-05", "reviewer": "qa-language", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 1, "quote": "היא נמכרה כבר בדצמבר אלפיים ושמונה" },
+      "problem": "'נמכרה' נשמע כאילו המהדורה אזלה או נמכרה למישהו.",
+      "suggestion": "היא יצאה למכירה כבר בדצמבר אלפיים ושמונה",
+      "confidence": 0.9
+    },
+    {
+      "id": "language-06", "reviewer": "qa-language", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 14, "quote": "כשחברה לווה במטבע זר ומכניסה כסף במטבע המקומי" },
+      "problem": "'מכניסה כסף' דיבורי ואינו ברור: אפשר להבין שהחברה מפקידה כסף.",
+      "suggestion": "כשחברה לווה במטבע זר וההכנסות שלה הן במטבע המקומי",
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07", "reviewer": "qa-language", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 29, "quote": "את שעות אסיה, שבהן יש פחות אירועים מתוכננים, היא מתאימה למי שסוחר בטווח." },
+      "problem": "'היא' במשפט הקודם היא החפיפה וכאן ליין, והמשפט קשה להבנה בקריאה ראשונה.",
+      "suggestion": "לסוחר טווח ליין מתאימה את שעות אסיה, שבהן יש פחות אירועים מתוכננים.",
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08", "reviewer": "qa-language", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 71, "quote": "והסקירה מוסיפה את הקשר ההיסטורי בינו לבין הזהב" },
+      "problem": "'בינו' נקרא כמוסב על הפדרל ריזרב. לפי הסקירה מדובר ביחס בין הדולר לזהב.",
+      "suggestion": "והסקירה מוסיפה את הקשר ההיסטורי בין הדולר לזהב",
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09", "reviewer": "qa-language", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 49, "quote": "אם המחיר נפרץ לצד אחד" },
+      "problem": "'נפרץ' שגוי כאן: המחיר פורץ, והגבול או הרמה נפרצים.",
+      "suggestion": "אם המחיר פורץ לצד אחד",
+      "confidence": 0.9
+    },
+    {
+      "id": "language-10", "reviewer": "qa-language", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 46, "quote": "אסטרטגיה אחרת נקראת לחכות לעסקה." },
+      "problem": "שם האסטרטגיה אינו מסומן ונקרא כחלק מהמשפט.",
+      "suggestion": "אסטרטגיה אחרת נקראת \"לחכות לעסקה\".",
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11", "reviewer": "qa-language", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 48, "quote": "היום הפנימי מחפש את המצב ההפוך, פריצה אמיתית." },
+      "problem": "נשמע כאילו יום כלשהו מחפש. זהו שם של אסטרטגיה.",
+      "suggestion": "אסטרטגיית היום הפנימי מחפשת את המצב ההפוך, פריצה אמיתית.",
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12", "reviewer": "qa-language", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 75, "quote": "ואין בה פרק בשם המסחר כמו מנהל קרן גידור" },
+      "problem": "שם הפרק אינו מסומן, ולכן המשפט נשמע שבור.",
+      "suggestion": "ואין בה פרק בשם \"המסחר כמו מנהל קרן גידור\"",
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13", "reviewer": "qa-language", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 16, "quote": "ושואלת מי מהם עדיף" },
+      "problem": "'מי' לשני סוגי ניתוח הוא דיבורי.",
+      "suggestion": "ושואלת איזה מהם עדיף",
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14", "reviewer": "qa-language", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 28, "quote": "השוק פתוח ביממה שלמה" },
+      "problem": "צירוף לא טבעי.",
+      "suggestion": "השוק פתוח לאורך כל היממה",
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15", "reviewer": "qa-language", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 8, "quote": "אחר כך משווים את שוק המטבעות" },
+      "problem": "לא ברור מי משווה, וגם 'הכותרות' במשפט הבא חסרות הקשר.",
+      "suggestion": "אחר כך הספר משווה את שוק המטבעות (ובהמשך: 'כותרות הסעיפים מונות').",
+      "confidence": 0.7
+    },
+    {
+      "id": "language-16", "reviewer": "qa-language", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 36, "quote": "היא מראה היכן ההסתברות נוטה לצד אחד." },
+      "problem": "לא ברור אם 'היא' היא ליין או העונתיות. לבדוק מול המקור לפני ניסוח מחדש.",
+      "suggestion": "אם הכוונה לעונתיות: העונתיות מראה היכן ההסתברות נוטה לצד אחד.",
+      "confidence": 0.6
+    },
+    {
+      "id": "language-17", "reviewer": "qa-language", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 58, "quote": "האופק שהיא מציעה הוא חצי שנה או יותר." },
+      "problem": "לא ברור אם 'היא' היא הכתבה או ליין.",
+      "suggestion": "האופק שמוצע שם הוא חצי שנה או יותר.",
+      "confidence": 0.65
+    },
+    {
+      "id": "language-18", "reviewer": "qa-language", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 40, "quote": "המהדורה השלישית מבחינה בין ארבעה סוגים." },
+      "problem": "'סוגים' אחרי 'אופק זמן' אינו אומר סוגים של מה.",
+      "suggestion": "המהדורה השלישית מבחינה בין ארבעה סוגי עסקאות.",
+      "confidence": 0.75
+    },
+    {
+      "id": "language-19", "reviewer": "qa-language", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 54, "quote": "ליין בודקת באיזו שכיחות מופיעים רצפים" },
+      "problem": "'באיזו תדירות' טבעי יותר בהקראה.",
+      "suggestion": "ליין בודקת באיזו תדירות מופיעים רצפים",
+      "confidence": 0.6
+    },
+    {
+      "id": "language-20", "reviewer": "qa-language", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 75, "quote": "המהדורה השלישית ארוזה אחרת." },
+      "problem": "'ארוזה' דיבורי.",
+      "suggestion": "המהדורה השלישית בנויה אחרת.",
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Kathy Lien", "he": "קתי ליין", "variants": [], "note": "קיים במילון כטיוטה; להוסיף את הספר ל-scope." },
+    { "en": "Plaza Accord", "he": "הסכם פלאזה", "variants": [] },
+    { "en": "Fader", "he": "פיידר", "variants": [] }
+  ]
+}

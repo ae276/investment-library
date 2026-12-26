@@ -1,0 +1,114 @@
+{
+  "book": "long-term-secrets-to-short-term-trading",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "עברית בהירה, טבעית ואחידה במשלב, ושמות התבניות עקביים. נמצאו שגיאת התאמה אחת, כמה מקומות שקשה להבין בהאזנה ראשונה והערות סגנון. לבדיקת qa-facts, מחוץ לתחום הלשון: בפסקה 7 כתוב \"לא היה נכנס לעסקה ולא נשאר בה\", ובהערות האימות המשמעות היא \"would not enter or leave a trade\", כלומר ייתכן שצריך \"לא היה נכנס לעסקה ולא יוצא ממנה\".",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "לדבריו פעלו לטובתו שילוב" },
+      "problem": "שגיאת התאמה: הנושא \"שילוב\" הוא ביחיד, והפועל ברבים.",
+      "proposal": { "old": "לדבריו פעלו לטובתו שילוב", "new": "לדבריו פעל לטובתו שילוב" },
+      "confidence": 0.98
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "רעיון נוסף הוא למד מגיל הלר, שכתב ספר משלו: לקנות" },
+      "problem": "הנקודתיים באות אחרי \"ספר משלו\", ובקריאה ראשונה נשמע שהמשך המשפט הוא תוכן הספר או שמו, ולא הרעיון שנלמד.",
+      "proposal": { "old": "רעיון נוסף הוא למד מגיל הלר, שכתב ספר משלו: לקנות", "new": "מגיל הלר, שכתב ספר משלו, הוא למד רעיון נוסף: לקנות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "רק משום שהגדיר את עצמו כסוחר קצר" },
+      "problem": "\"סוחר קצר\" נשמע כמו אדם נמוך או כמו מוכר בחסר. הכוונה לסוחר לטווח קצר.",
+      "proposal": { "old": "כסוחר קצר, אינו נותן", "new": "כסוחר לטווח קצר, אינו נותן" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "מן הספר הזה מצטטת ההוצאה, בלשונו" },
+      "problem": "סדר מילים מגושם. \"הספר הזה\" אינו ברור במקום זה, ו\"בלשונו\" בא מיד אחרי \"ההוצאה\".",
+      "proposal": { "old": "מן הספר הזה מצטטת ההוצאה, בלשונו:", "new": "ההוצאה מביאה עוד משפט מן הספר, בלשונו:" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "כשהמחיר מתרחק מן הפתיחה הבאה יותר מן הכישלונות הרגילים" },
+      "problem": "קשה להבין בהאזנה: הרצף \"מן הפתיחה הבאה יותר מן\" נקרא כיחידה אחת, ולא ברור מה מושווה למה.",
+      "proposal": { "old": "כשהמחיר מתרחק מן הפתיחה הבאה יותר מן הכישלונות הרגילים", "new": "כשביום הבא המחיר מתרחק מן הפתיחה יותר ממה שהגיעו אליו הכישלונות הרגילים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "שמשווה שוק אחד לאחר" },
+      "problem": "\"לאחר\" נקרא בקלות כמילת הזמן \"אחרי\".",
+      "proposal": { "old": "שמשווה שוק אחד לאחר,", "new": "שמשווה בין שוק אחד לשוק אחר," },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "מופעלת שוב ושוב מתנודות אקראיות" },
+      "problem": "מילת יחס שגויה: \"מופעלת מתנודות\".",
+      "proposal": { "old": "מופעלת שוב ושוב מתנודות אקראיות", "new": "מופעלת שוב ושוב בגלל תנודות אקראיות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 9, "quote": "כיצד זרם המחיר מן הפתיחה" },
+      "problem": "\"זרם\" נקרא בקלות כשם עצם.",
+      "proposal": { "old": "כיצד זרם המחיר", "new": "כיצד נע המחיר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 14, "quote": "שוויליאמס כולל באתר שלו ברשימת החידושים שלו" },
+      "problem": "\"שלו\" חוזר פעמיים.",
+      "proposal": { "old": "שוויליאמס כולל באתר שלו ברשימת החידושים שלו", "new": "שוויליאמס מונה באתרו בין החידושים שלו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 18, "quote": "ולא מצא ממצא מובהק" },
+      "problem": "\"מצא ממצא\" כפילות צלילית.",
+      "proposal": { "old": "ולא מצא ממצא מובהק", "new": "ולא קיבל תוצאה מובהקת" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 7, "quote": "אצל מטבע הוגן" },
+      "problem": "\"אצל\" מתאים לאדם. למטבע מתאים \"במטבע\".",
+      "proposal": { "old": "אצל מטבע הוגן", "new": "במטבע הוגן" },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Larry Williams", "he": "לארי ויליאמס", "variants": [] },
+    { "en": "Oops!", "he": "אופס", "variants": [] },
+    { "en": "Smash Day", "he": "יום הניפוץ", "variants": [] },
+    { "en": "Specialists' Trap", "he": "מלכודת המומחים", "variants": [] },
+    { "en": "Greatest Swing Value", "he": "ערך התנודה הגדול ביותר", "variants": [] }
+  ]
+}

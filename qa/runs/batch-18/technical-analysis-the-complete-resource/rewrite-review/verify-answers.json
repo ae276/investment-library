@@ -1,0 +1,23 @@
+{
+  "book": "technical-analysis-the-complete-resource",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "weighted_average": 5.0,
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [],
+  "summary": "הגוף זהה ל-HEAD, וכל שינוי ב-front matter תואם תשובה של אסף. lint נקי. כל טענה ב-blurb נתמכת בגוף הנוכחי, בלי ציווי ובלי המלצת השקעה. year: 2007 וה-note תואמים את המהדורה הראשונה שממנה נכתב הסיכום (עמוד הזכויות בעותק). טענות ה-blurb על תבניות, מדדים, יציאות וגודל העסקה מופיעות בגוף; הטענה על התבניות נבדקה שוב גם בעותק."
+}

@@ -1,0 +1,159 @@
+{
+  "book": "trade-your-way-to-financial-freedom",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, במשלב אחיד, והתעתיק עקבי ותואם את המילון (ואן תארפ, באסו, קאן סלים). נמצאו רק תיקונים נקודתיים: כמה משפטים מגושמים או דו-משמעיים ושגיאת תחביר אחת בפסקה 39. מחוץ לתחום הלשון, לבדיקת qa-facts: בפסקה 20 כתוב שבאסו \"כבר עבר\" עשרה הפסדים רצופים, ובשורה 87 בהערות האימות כתוב ten losses in a row acceptable.",
+  "findings": [
+    {
+      "id": "language-01", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 20, "quote": "וכבר עבר עשרה בזה אחר זה" },
+      "problem": "חסר שם העצם. אחרי \"רצפי הפסדים\" אפשר להבין \"עשרה רצפים\".",
+      "proposal": { "old": "וכבר עבר עשרה בזה אחר זה", "new": "וכבר עבר עשרה הפסדים בזה אחר זה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-02", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 39, "quote": "את מצבי ההתשה הוא מחשיב למסוכנים, ומתאימים" },
+      "problem": "תחביר שבור: \"ומתאימים\" לא מתחבר למבנה \"מחשיב למסוכנים\".",
+      "proposal": { "old": "את מצבי ההתשה הוא מחשיב למסוכנים, ומתאימים בעיקר", "new": "לדעתו מצבי ההתשה מסוכנים, ומתאימים בעיקר" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 41, "quote": "שמדדים שמחושבים כולם מאותו מחיר" },
+      "problem": "\"מדדים\" בהקשר של שוק ההון נשמע כמדדי מניות. הכוונה לאינדיקטורים.",
+      "proposal": { "old": "שמדדים שמחושבים כולם מאותו מחיר", "new": "שאינדיקטורים שמחושבים כולם מאותו מחיר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-04", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 9, "quote": "ששיבשו בדיקה, ובמבט ראשון נראו כעסקאות מוצלחות" },
+      "problem": "לפי התחביר, המחירים הם ש\"נראו כעסקאות\". המשפט לא מובן בקריאה ראשונה.",
+      "proposal": { "old": "ששיבשו בדיקה, ובמבט ראשון נראו כעסקאות מוצלחות", "new": "ששיבשו בדיקה ויצרו עסקאות שבמבט ראשון נראו מוצלחות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 23, "quote": "בשווקים עולים, יורדים ודשדשניים" },
+      "problem": "\"דשדשניים\" אינה צורה תקנית מקובלת.",
+      "proposal": { "old": "בשווקים עולים, יורדים ודשדשניים", "new": "בשווקים עולים, יורדים ומדשדשים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-06", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 25, "quote": "מרוויח מעט פעמים והרבה, ומפסיד לעיתים קרובות ומעט" },
+      "problem": "ניסוח מגושם שקשה לפענח בהאזנה.",
+      "proposal": { "old": "מרוויח מעט פעמים והרבה, ומפסיד לעיתים קרובות ומעט", "new": "מרוויח לעיתים רחוקות אבל הרבה, ומפסיד לעיתים קרובות אבל מעט" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-07", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 54, "quote": "עוצר הספר בהזדמנות ובעלות" },
+      "problem": "\"ובעלות\" נקרא בקלות כ\"בַּעֲלוּת\", ו\"עוצר בהזדמנות\" נשמע כ\"בהזדמנות זו\".",
+      "proposal": { "old": "עוצר הספר בהזדמנות ובעלות", "new": "עוצר הספר לדון בהזדמנויות המסחר ובעלויותיו" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 59, "quote": "ומכל הארבעה תארפ אוהב אותו פחות" },
+      "problem": "\"מכל הארבעה... פחות\" הוא מבנה לא תקין ולא ברור.",
+      "proposal": { "old": "ומכל הארבעה תארפ אוהב אותו פחות", "new": "ומבין הארבעה תארפ אוהב אותו הכי פחות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-09", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 15, "quote": "לא להגן על עצמך די הצורך" },
+      "problem": "שם ההטיה מנוסח כשם פועל בגוף שני ונשמע כמו הוראה למאזין.",
+      "proposal": { "old": "לא להגן על עצמך די הצורך", "new": "הגנה עצמית לא מספקת" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-10", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 12, "quote": "יש גם הטיה של אקראיות" },
+      "problem": "\"הטיה של אקראיות\" נשמע כאילו ההטיה עצמה אקראית.",
+      "proposal": { "old": "יש גם הטיה של אקראיות", "new": "הטיה נוספת נוגעת לאקראיות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 50, "quote": "על כפל של בערך שלוש פעמים הטווח האמיתי הממוצע" },
+      "problem": "כפילות: \"כפל של... שלוש פעמים\".",
+      "proposal": { "old": "על כפל של בערך שלוש פעמים הטווח האמיתי הממוצע", "new": "על מרחק של בערך פי שלושה מן הטווח האמיתי הממוצע" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-12", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 47, "quote": "טובים בהרבה ממקרה" },
+      "problem": "\"ממקרה\" לבדו לא ברור; הכוונה לבחירה אקראית.",
+      "proposal": { "old": "טובים בהרבה ממקרה", "new": "טובים בהרבה מבחירה אקראית" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 61, "quote": "ומחלקים אותו בסיכון ליחידה" },
+      "problem": "לא ברור למה מתייחס \"אותו\": לאחוז, לחלק או לחשבון.",
+      "proposal": { "old": "ומחלקים אותו בסיכון ליחידה", "new": "ומחלקים את הסכום הזה בסיכון ליחידה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 3, "quote": "באפריל של שנת המהדורה הראשונה" },
+      "problem": "עקיפה מגושמת במקום תאריך. אותו מבנה חוזר בפסקה 56 (\"בראיון משנת המהדורה הראשונה\").",
+      "proposal": { "old": "באפריל של שנת המהדורה הראשונה", "new": "באפריל אלף תשע מאות תשעים ותשע" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 3, "quote": "הסיבה, כך הבין, הייתה הוא עצמו" },
+      "problem": "\"הייתה הוא\" צורם בהאזנה.",
+      "proposal": { "old": "הסיבה, כך הבין, הייתה הוא עצמו", "new": "כך הבין שהסיבה היא הוא עצמו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-16", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 14, "quote": "לא לעבור ארבע או חמש" },
+      "problem": "\"לעבור\" במובן של חריגה הוא משלב דיבורי.",
+      "proposal": { "old": "לא לעבור ארבע או חמש", "new": "לא לחרוג מארבע או חמש" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-17", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 19, "quote": "את המספרים שלו הוא מוסר כתיאור עצמי" },
+      "problem": "המשפט לא מובן בקריאה ראשונה.",
+      "proposal": { "old": "את המספרים שלו הוא מוסר כתיאור עצמי", "new": "המספרים האלה הם תיאור שלו את עצמו" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-18", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 8, "quote": "הפרק הבא עוסק בהטיות שיפוט" },
+      "problem": "\"הפרק הבא\" מופיע בלי שקדם לו אזכור של פרק, ונשמע כמו הפרק הבא בהקלטה.",
+      "proposal": { "old": "הפרק הבא עוסק בהטיות שיפוט", "new": "משם עובר הספר להטיות שיפוט" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-19", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 18, "quote": "התשובות פוסלות שיטות לא מתאימות מוקדם" },
+      "problem": "\"מוקדם\" בסוף הצירוף נקרא כאילו הוא מתאר את \"מתאימות\".",
+      "proposal": { "old": "התשובות פוסלות שיטות לא מתאימות מוקדם", "new": "התשובות מאפשרות לפסול מוקדם שיטות לא מתאימות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-20", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 1, "quote": "שהיה דוקטור לפסיכולוגיה" },
+      "problem": "\"היה דוקטור\" נשמע כאילו התואר פקע.",
+      "proposal": { "old": "שהיה דוקטור לפסיכולוגיה", "new": "פסיכולוג בעל תואר דוקטור" },
+      "confidence": 0.55
+    },
+    {
+      "id": "language-21", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 45, "quote": "עצירה קרובה יותר, של פי שניים" },
+      "problem": "\"של פי שניים\" בלי לומר ממה.",
+      "proposal": { "old": "עצירה קרובה יותר, של פי שניים,", "new": "עצירה קרובה יותר, במרחק כפול מהטווח," },
+      "confidence": 0.65
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "R-multiple", "he": "מכפלות סיכון", "variants": [] },
+    { "en": "Mike Rawson", "he": "מייק רוסון", "variants": [] }
+  ]
+}

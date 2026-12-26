@@ -1,0 +1,79 @@
+{
+  "book": "the-new-trading-for-a-living",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-170 טענות בכל 61 הפסקאות (הספירה משוערת). פסקאות 1 עד 54 נבדקו מול עותק 1993, ופסקאות 55 עד 60 מול הערות האימות ותשעה דפים גלויים שנפתחו שוב. 7 טענות אינן מדויקות, כולן minor, וכל השאר אומתו. לא נשארה טענה בגוף שלא ניתנת לאימות. כל השנים, הסכומים, האחוזים והשמות תואמים, וכך גם שמונת הציטוטים. לא נמצאה טענה מ-2014 שמוצגת כתוכן הספר המקורי, או להפך. הדפים הגלויים נקראו דרך WebFetch, שמחזיר קריאה של מודל ולא את הדף הגולמי.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "במקום זה הוא מציע עונות." },
+      "problem": "הסיכום מציג את רעיון העונות כהצעה של אלדר. בספר נאמר במפורש שמרטין פרינג פיתח את מודל העונות למחירים, ואלדר החיל אותו על אינדיקטורים.",
+      "evidence": { "url": "book-copy", "location": "שורות 7508-7509, עמ' 189", "excerpt": "Martin Pring developed the model of seasons for prices, but this concept works even better with technical indicators." },
+      "proposal": { "old": "במקום זה הוא מציע עונות.", "new": "במקום זה הוא מציע עונות, מודל שמרטין פרינג פיתח למחירים, ואלדר מחיל על אינדיקטורים." },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "עמוד ראשון של עיתון כלכלי שמכריז על שוק עולה" },
+      "problem": "הספר מדבר על שערים של מגזינים עסקיים, והדוגמה היא שור על השער של ביזנס ויק. הוא אינו מדבר על עמוד ראשון של עיתון. העיתון היומי שייך לדוגמת המודעות.",
+      "evidence": { "url": "book-copy", "location": "שורות 8598-8600, עמ' 214", "excerpt": "the front covers of major business magazines are good contrarian indicators. When Business Week puts a bull on its cover" },
+      "proposal": { "old": "עמוד ראשון של עיתון כלכלי שמכריז על שוק עולה, או כמה מודעות לאותה הזדמנות באותו עמוד, מרמזים", "new": "שער של מגזין כלכלי שמכריז על שוק עולה, או כמה מודעות לאותה הזדמנות באותו עמוד של עיתון, מרמזים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 58, "quote": "הוא אינו אוהב קרנות סל, ובעיקר לא קרנות ממונפות או הפוכות." },
+      "problem": "המקור מוסיף סייג שנשמט: אלדר סלחני יותר כלפי קרנות על מדדי מניות רחבים. בלי הסייג הדעה נשמעת גורפת יותר מכפי שרוסון מדווח.",
+      "evidence": { "url": "https://the7circles.uk/trading-for-a-living-6-instruments-and-risk-management/", "excerpt": "Elder particularly dislikes inverse, geared, volatility and commodity ETFs." },
+      "proposal": { "old": "הוא אינו אוהב קרנות סל, ובעיקר לא קרנות ממונפות או הפוכות.", "new": "הוא אינו אוהב קרנות סל, ובעיקר לא קרנות ממונפות או הפוכות. כלפי קרנות על מדדי מניות רחבים הוא סלחני יותר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "רופא אינו מחשב את הכנסתו באמצע ניתוח." },
+      "problem": "הדימוי של הניתוח אינו מופיע בקטע הזה. הספר אומר שאנשי מקצוע טובים, ובהם רופאים, אינם סופרים כסף בזמן העבודה. מי שסופר מזומנים באמצע העבודה בספר הוא עורך דין במשפט (שורות 10290-10291).",
+      "evidence": { "url": "book-copy", "location": "שורות 10677-10679, עמ' 264", "excerpt": "Good teachers, doctors, lawyers, farmers, and others make money - but they do not count it while they work." },
+      "proposal": { "old": "רופא אינו מחשב את הכנסתו באמצע ניתוח.", "new": "רופא טוב אינו מחשב את הכנסתו בזמן העבודה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "לכן אלדר מופתע שחובבים שואלים אותו כמה ירוויחו בשנה" },
+      "problem": "הספר אינו מתאר הפתעה. אלדר רק מציין שחובבים שואלים על הרווח, ולעולם אינם שואלים את השאלה החשובה יותר. ההפתעה היא תוספת של הסיכום.",
+      "evidence": { "url": "book-copy", "location": "שורות 10481-10485, עמ' 259", "excerpt": "Amateurs never ask a more important question: \"How much will I lose before I stop trading" },
+      "proposal": { "old": "לכן אלדר מופתע שחובבים שואלים אותו כמה ירוויחו בשנה, ואינם שואלים כמה יפסידו לפני שיעצרו לחשוב.", "new": "חובבים, מספר אלדר, שואלים אותו כמה ירוויחו בשנה. את השאלה החשובה יותר, כמה יפסידו לפני שיעצרו לחשוב, הם אינם שואלים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "מי שמשחק מספיק בהגדרות יוציא ממנה כל אות שירצה" },
+      "problem": "האזהרה בספר נאמרת על המתנד עצמו ועל אורכי הממוצעים שלו, לפני המעבר להיסטוגרמה. בסיכום המילה ממנה מפנה להיסטוגרמה בלבד.",
+      "evidence": { "url": "book-copy", "location": "שורות 5119-5120, עמ' 131", "excerpt": "If you fiddle with MACD long enough, you can make it give you any signal you want using the same data." },
+      "proposal": { "old": "מי שמשחק מספיק בהגדרות יוציא ממנה כל אות שירצה", "new": "מי שמשחק מספיק בהגדרות של המתנד יוציא ממנו כל אות שירצה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "פסיכולוגיה חברתית שימושית" },
+      "problem": "במקור המונח הוא applied, כלומר יישומית. המילה שימושית נשמעת היום כמו מועילה, וההגדרה של אלדר משתנה.",
+      "evidence": { "url": "book-copy", "location": "שורה 2496, עמ' 61", "excerpt": "Technical analysis is applied social psychology." },
+      "proposal": { "old": "פסיכולוגיה חברתית שימושית", "new": "פסיכולוגיה חברתית יישומית" },
+      "confidence": 0.8
+    }
+  ]
+}

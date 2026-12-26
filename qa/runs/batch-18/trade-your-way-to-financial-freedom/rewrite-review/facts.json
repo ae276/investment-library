@@ -1,0 +1,74 @@
+{
+  "book": "trade-your-way-to-financial-freedom",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-95 טענות מול הסקירה, הערות האימות והמקורות הגלויים. חמש אינן תואמות במלואן: אחת major וארבע minor. כ-70 אומתו בהערות או במקור עצמו, וכ-20 הן רעיונות שמופיעים בסקירה בלבד, מותרים לפי הנחיות הסבב ומפורטים ברובם בפרק המקורות. נפתחו 13 דפים, ובהם כל שמונת חלקי הסקירה של רוסון. הדפים נקראו דרך כלי שמחזיר תשובות ולא את הטקסט המלא, ולכן היעדר של ניסוח בדף אינו ודאי. ספר המקור לא נקרא, לפי הנחיות הסבב. אין טענה שגויה בעובדה מרכזית: המהדורות, פרטי המחבר, ניסוי הכניסה האקראית, חישובי התוחלת, מודלי הגודל ושני הציטוטים תואמים.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 12, "quote": "תארפ מזהיר שהתנהגות השווקים אינה דומה להטלות מטבע פשוטות" },
+      "problem": "ההשוואה להטלות מטבע מיוחסת לתארפ, אבל לא נמצאה בסקירה, בהערות האימות או בחלק הראשון אצל רוסון. שם המטבע מופיע רק בכשל המהמר. גם ההמשך משנה משמעות: במקור הקיצון אינו צפוי לפי ההתפלגות הרגילה, ולכן הסיכון מוערך נמוך מדי. בסיכום נכתב שאיש אינו יכול לחזות אותו. במיפוי הפסקה מסומנת B, והסימון אינו נכון לפרט הזה.",
+      "evidence": { "url": "https://the7circles.uk/?p=32272", "excerpt": "But in fact, the market is not random (by which Van means that it doesn't conform to the normal distribution" },
+      "proposal": {
+        "old": "מנגד, תארפ מזהיר שהתנהגות השווקים אינה דומה להטלות מטבע פשוטות. במהדורה השנייה הוא מדגיש שיש בהם אירועים קיצוניים, כאלה שאיש אינו יכול לחזות.",
+        "new": "מנגד, במהדורה השנייה תארפ מזהיר שהשוק אינו מציית להתפלגות הרגילה, שעליה נשענים כלים סטטיסטיים פשוטים. יש בו אירועים קיצוניים שההתפלגות הזאת אינה צופה, ולכן הערכת סיכון שנגזרת ממנה תהיה נמוכה מדי."
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "ושהסיכון בה הוא כזה שהסוחר מסוגל לחיות איתו" },
+      "problem": "ההגדרה במקור מדברת על היחס בין התשואה הכוללת לירידה המרבית מן השיא, ולא על הסיכון לבדו.",
+      "evidence": { "url": "https://the7circles.uk/?p=32272", "excerpt": "(maximum peak-to-trough drawdown) ratio with which you can live" },
+      "proposal": {
+        "old": "ושהסיכון בה הוא כזה שהסוחר מסוגל לחיות איתו",
+        "new": "ושהיחס בין התשואה שלה לירידה המרבית מן השיא הוא כזה שהסוחר מסוגל לחיות איתו"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "תארפ אינו ממליץ עליה לסוחרים לטווח ארוך." },
+      "problem": "הסייג נשמט. ההסתייגות במקור היא מסוחר לטווח ארוך שאין לו דרך לחזור לשוק.",
+      "evidence": { "url": "https://the7circles.uk/?p=32777", "excerpt": "Don't use one if you are a long-term trader and have no way to get back in the market" },
+      "proposal": {
+        "old": "תארפ אינו ממליץ עליה לסוחרים לטווח ארוך.",
+        "new": "תארפ אינו ממליץ עליה לסוחר לטווח ארוך שאין לו דרך לחזור לשוק אחרי היציאה."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "ומאותו רגע יוצאת אם חלק קבוע ממנו נמחק" },
+      "problem": "החלק אינו קבוע. במקור הוא מצטמצם ככל שהרווח גדל, למשל לעשרים וחמישה אחוזים ברווח של שלוש יחידות ולעשרים אחוזים בארבע.",
+      "evidence": { "url": "https://the7circles.uk/?p=32777", "excerpt": "move the amount down to 25 percent at a 3 R profit and to 20 percent at a 4R profit" },
+      "proposal": {
+        "old": "ומאותו רגע יוצאת אם חלק קבוע ממנו נמחק",
+        "new": "ומאותו רגע יוצאת אם חלק מסוים ממנו נמחק, חלק שהולך וקטן ככל שהרווח גדל"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 60, "quote": "תארפ מזהיר גם מפני איזון חוזר תכוף" },
+      "problem": "האזהרה במקור היא מפני עצם השימוש במודל לאיזון חוזר של פוזיציות פתוחות, ולא רק מפני איזון תכוף. המילה תכוף מצמצמת אותה.",
+      "evidence": { "url": "https://the7circles.uk/van-tharp-8-position-sizing-and-interview/", "excerpt": "warns against using this model to \"rebalance\" your open positions" },
+      "proposal": {
+        "old": "תארפ מזהיר גם מפני איזון חוזר תכוף, שמקצץ",
+        "new": "תארפ מזהיר גם מפני שימוש במודל לאיזון חוזר של פוזיציות פתוחות, שמקצץ"
+      },
+      "confidence": 0.85
+    }
+  ]
+}

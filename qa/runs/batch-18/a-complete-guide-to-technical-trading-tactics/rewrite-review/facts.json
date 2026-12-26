@@ -1,0 +1,149 @@
+{
+  "book": "a-complete-guide-to-technical-trading-tactics",
+  "reviewer": "facts",
+  "scores": { "accuracy": 2 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 73 הפסקאות נבדקו מחדש מול הסקירה והערות האימות: כ-150 טענות (ספירה משוערת). 14 ממצאים: 7 major ו-7 minor, בלי critical. ממצא אחד סותר את הסקירה (המתנד בפסקה 45); השאר הם משפטי הסבר או פרטים בלי בסיס גלוי, ניתוח של הסוקר בגוף, אי דיוק אחד ומקור חסר. אין מספר שגוי, ואין פרט מסומן NOT FOUND שהיה צריך להישאר בחוץ ונכנס. מגבלה: אימות ברשת הצליח רק לכתבה של Kitco באתר Nasdaq (שליח בבורסה המסחרית של שיקגו מ-1977, עבודה אצל ליין, חמש שורות הנוסחה, קנייה בתמיכה ומימוש בהתנגדות). תשע השליפות האחרות נחסמו במכסה השעתית: שלושת דפי Wiley, StockCharts, MoneyShow, FXStreet, Stocks & Commodities, Cboe ו-CFTC. הטענות שנשענות עליהן נבדקו מול הערות האימות בלבד. הספר רשום ב-qa/copies.json, אבל לפי הנחיית הסבב לא נפתח עותק (ראו q4 ב-decisions.json).",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 45, "quote": "כשהקו הראשון חוצה את קו האיתות, קצב השינוי של ההפרש התחלף." },
+      "problem": "ההסבר אינו בסקירה וגם אינו מדויק. חציית קו האיתות אומרת שההפרש עבר את הממוצע המוחלק של עצמו, ולא שקצב השינוי שלו התחלף באותו רגע.",
+      "evidence": { "url": "review p. 17", "excerpt": "הראשונה משווה את ההפרש לערך המוחלק של עצמו, והשנייה משווה בין שני הממוצעים המקוריים" },
+      "proposal": { "old": "כשהקו הראשון חוצה את קו האיתות, קצב השינוי של ההפרש התחלף.", "new": "כשהקו הראשון חוצה את קו האיתות, ההפרש עובר אל מעל הערך המוחלק של עצמו, או אל מתחתיו." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 32, "quote": "משום שהמספרים מוכנים עוד לפני שהמסחר נפתח" },
+      "problem": "הנימוק מיוחס לעטיפה, אבל לפי הערות האימות העטיפה אומרת רק שזה מדד מקדים שבנוי ממחירים של תקופות שונות. ההסבר הוא של הכותב. הסקירה (עמוד 13) תומכת רק בכך שאפשר לחשב את האזור מראש. דף העטיפה עצמו לא נפתח בסבב הזה (מכסת שליפות).",
+      "evidence": { "url": "notes section 3, item 2 (S1)", "excerpt": "Pivot points are presented as a leading price indicator built from prices of different time frames." },
+      "proposal": { "old": "ככלי מקדים, משום שהמספרים מוכנים עוד לפני שהמסחר נפתח.", "new": "ככלי מקדים, ואת הרמות עצמן אפשר לחשב מראש." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 33, "quote": "החידוש שפרסון מייחס לעצמו הוא אחר." },
+      "problem": "טענה על מה שפרסון זוקף לזכות עצמו. ההערות מתעדות רק שהתחיל להשתמש במספרים שבועיים וחודשיים, ולא שהציג זאת כחידוש שלו. הריאיון עצמו לא נפתח בסבב הזה.",
+      "evidence": { "url": "https://moneyshow.com/articles/videotranstr-23268 (לפי notes section 3, item 8)", "excerpt": "Around 1985 he began to use monthly and weekly numbers, not only daily" },
+      "proposal": { "old": "החידוש שפרסון מייחס לעצמו הוא אחר. בערך באמצע", "new": "על השימוש שלו עצמו סיפר פרסון שם דבר נוסף. בערך באמצע" },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 9, "quote": "הדימוי מתאים לחוזה עתידי, שהוא ממילא מוצר עם תאריך סיום." },
+      "problem": "משפט הסבר של הכותב. הסקירה אינה קושרת את דימוי המעלית לתאריך הסיום. היא אומרת בנפרד שהחזקה ממושכת אינה ברירת מחדל, כי לחוזה יש לוח זמנים.",
+      "evidence": { "url": "review p. 3", "excerpt": "גם קנייה והשארה ממושכת אינן ברירת מחדל לכל מוצר. בחוזה עתידי יש לוח זמנים" },
+      "proposal": { "old": "הדימוי מתאים לחוזה עתידי, שהוא ממילא מוצר עם תאריך סיום.", "new": "גם החזקה ממושכת אינה ברירת מחדל, כי לחוזה עתידי יש תאריך סיום." },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 43, "quote": "השם עצמו מעיד על הכיוון: לא להסתפק בסימן אחד." },
+      "problem": "פירוש של הכותב לשם הגישה. השם נמצא רק בתוכן העניינים, הסקירה אינה מזכירה אותו, ולא נמצא מקור שמסביר אותו.",
+      "evidence": { "url": "notes section 4", "excerpt": "seen in one answer from W2. The review does not mention the phrase." },
+      "proposal": { "old": "אימות, אימות ועוד אימות. השם עצמו מעיד על הכיוון: לא להסתפק בסימן אחד.", "new": "אימות, אימות ועוד אימות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 62, "quote": "הסקירה מעירה כאן שהמחיר הממוצע אולי משתפר" },
+      "problem": "ניתוח של הסוקר בגוף הטקסט. הייחוס נכון, אבל לפי כללי הסבב (rv-web.md, expand.md) ניתוח כזה נשאר בחוץ, ולכן החומרה. אם העורך מעדיף לשמור את הסייג על הסיכון, זו הכרעה שלו. אם מוחקים, צריך להסיר את האזכור גם מפרק המקורות.",
+      "evidence": { "url": "review p. 24", "excerpt": "ירידה במחיר הכניסה הממוצע אינה מדד לירידה בסיכון, מפני שמספר היחידות גדל" },
+      "proposal": { "old": "לעיתים גם כשהמחיר זז נגד הסוחר. הסקירה מעירה כאן שהמחיר הממוצע אולי משתפר, אבל הכמות גדלה, ואיתה הסכום שבסיכון.", "new": "לעיתים גם כשהמחיר זז נגד הסוחר." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 73, "quote": "בקריאה של הסקירה, מה שמחבר את חלקי הספר הוא סדר עבודה." },
+      "problem": "סינתזה של הסוקר (מסומנת REVIEWER גם ב-rewrite-map.json). הייחוס נכון, אבל לפי כללי הסבב היא נשארת בחוץ, ולכן החומרה. אפשר לסיים בסדר הפרקים, שאומת בתוכן העניינים. אם מחליפים, צריך לעדכן את האזכור בפרק המקורות.",
+      "evidence": { "url": "notes section 3, item 4 (W2)", "excerpt": "The structure moves from instrument, to fundamentals, to charts, to pivot points, to indicators and sentiment, and then to orders, psychology, tactics and options." },
+      "proposal": { "old": "בקריאה של הסקירה, מה שמחבר את חלקי הספר הוא סדר עבודה. קודם מכירים את המוצר ואת הסיכון שבו. אחר כך מסמנים מראש אזורי מחיר, ומחכים לראות איך השוק מגיב אליהם. רק אז באים האישור, הפקודה והרישום ביומן.", "new": "סדר הפרקים מראה את הדרך שהספר עושה. הוא יוצא מן המוצר ומן הכלכלה, עובר אל הגרפים ואל נקודות הציר, וממשיך למדדים ולמצב הרוח בשוק. רק אחר כך באים הפקודות, המשמעת, הטקטיקה והאופציות." },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "הוא יכול לעזור למשקיע פרטי חדש, וגם לסוחר מנוסה" },
+      "problem": "הערות האימות מתעדות אצל המוציא לאור פנייה למשקיעים פרטיים חדשים בלבד. לא נמצא בהן בסיס ל'סוחר מנוסה'. דף המוציא לאור לא נפתח בסבב הזה, ולכן ייתכן שהבסיס קיים.",
+      "evidence": { "url": "notes section 3, item 1 (W1, W3, B1, B2)", "excerpt": "A trading guide aimed at newer individual investors" },
+      "proposal": { "old": "הוא יכול לעזור למשקיע פרטי חדש, וגם לסוחר מנוסה.", "new": "הוא מיועד בעיקר למשקיעים פרטיים חדשים." },
+      "confidence": 0.45
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 38, "quote": "למשל בעקבות דוח כלכלי או רווחים מאכזבים" },
+      "problem": "הדוגמאות אינן מופיעות בהערות האימות. במפת הכתיבה נרשם שהריאיון נבדק שוב, אבל בסבב הזה השליפה נחסמה ואי אפשר היה לאשר. יש לאמת בריאיון או להשמיט.",
+      "evidence": { "url": "https://moneyshow.com/articles/videotranstr-23268 (לפי notes section 6, item 2)", "excerpt": "if it breaks the S1, then probably conditions have changed" },
+      "proposal": { "old": "התנאים כנראה השתנו, למשל בעקבות דוח כלכלי או רווחים מאכזבים.", "new": "התנאים כנראה השתנו." },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-10",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "היציאה באה אחרי עלייה ממושכת, כשנר קובע שפל חדש בסגירה." },
+      "problem": "התנאי 'אחרי עלייה ממושכת' אינו מופיע בהערות האימות, שמתעדות רק יציאה בנר שקובע שפל חדש בסגירה. המאמר לא נפתח בסבב הזה. יש לאמת או להשמיט.",
+      "evidence": { "url": "https://www.fxstreet.com/education/the-close-line-tactic-pivot-points-and-candle-char-200705160000 (לפי notes section 3, item 11)", "excerpt": "exit on a candle that makes a new closing low" },
+      "proposal": { "old": "היציאה באה אחרי עלייה ממושכת, כשנר קובע שפל חדש בסגירה.", "new": "היציאה באה כשנר קובע שפל חדש בסגירה." },
+      "confidence": 0.5
+    },
+    {
+      "id": "facts-11",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "שבה הסגירה מקבלת משקל מלא" },
+      "problem": "לא מדויק: בנוסחה שבפסקה הקודמת הסגירה היא אחד משלושה מחירים בממוצע. הסקירה אומרת שפרסון משאיר לה משקל ישיר, לא מלא.",
+      "evidence": { "url": "review p. 13", "excerpt": "מעדיף להשאיר משקל ישיר לסגירה ביחס לטווח" },
+      "proposal": { "old": "אבל מעדיף את הגרסה שבה הסגירה מקבלת משקל מלא.", "new": "אבל מעדיף את הגרסה שנותנת משקל ישיר לסגירה, ביחס לשיא ולשפל." },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-12",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "פער רגיל מופיע בלי משמעות מיוחדת." },
+      "problem": "ההסבר אינו בסקירה, שמזכירה פער רגיל בלי להגדיר אותו. זו הגדרה כללית מקובלת, ופרק המקורות מצהיר על הגדרות כאלה, ולכן החומרה נמוכה.",
+      "evidence": { "url": "review p. 12", "excerpt": "פער יכול להיות רגיל, פער פריצה שמוציא את השוק מאזור קודם" },
+      "proposal": { "old": "פער רגיל מופיע בלי משמעות מיוחדת.", "new": "הסוג הראשון הוא פער רגיל." },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-13",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "והחלו להופיע מוצרים שמבוססים עליו" },
+      "problem": "הטענה נכונה לתקופה (חוזים על המדד נסחרים מ-26 במרץ 2004), אבל המקור שלה חסר בפרק המקורות. החוזר שמופיע שם מובא רק לשינוי שיטת החישוב.",
+      "evidence": { "url": "https://ir.cboe.com/news/news-details/2024/Cboe-Global-Markets-Commemorates-20-Years-of-Cboe-Futures-Exchange-and-VIX-Futures-Trading/default.aspx", "excerpt": "Cboe Global Markets Commemorates 20 Years of Cboe Futures Exchange and VIX Futures Trading" },
+      "proposal": { "old": "general/IC-CBOE-2003-101.pdf)", "new": "general/IC-CBOE-2003-101.pdf)\n- [Cboe: 20 Years of Cboe Futures Exchange and VIX Futures Trading, 2024](https://ir.cboe.com/news/news-details/2024/Cboe-Global-Markets-Commemorates-20-Years-of-Cboe-Futures-Exchange-and-VIX-Futures-Trading/default.aspx)" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-14",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 57, "quote": "הסקירה מציינת את המגבלה של התרגול הזה." },
+      "problem": "לא ברור בסקירה אם המגבלה היא של פרסון או של הסוקר, ופרק המקורות של הסיכום משייך אותה לסוקר. לפי expand.md מה שאינו ברור נשאר בחוץ. הייחוס בגוף נכון, ולכן minor. אם מוחקים, צריך להסיר את האזכור גם מפרק המקורות.",
+      "evidence": { "url": "review p. 22", "excerpt": "בחשבון מדומה ניתן להמשיך לפי הכללים בלי להרגיש את ההפסד בכיס" },
+      "proposal": { "old": "תרגול בלי כסף אמיתי. הסקירה מציינת את המגבלה של התרגול הזה. קל לציית לכללים כשאין הפסד בכיס, וקשה הרבה יותר כשהכסף אמיתי.", "new": "תרגול בלי כסף אמיתי." },
+      "confidence": 0.5
+    }
+  ]
+}

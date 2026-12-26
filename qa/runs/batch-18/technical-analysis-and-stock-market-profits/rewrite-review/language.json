@@ -1,0 +1,167 @@
+{
+  "book": "technical-analysis-and-stock-market-profits",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, במשלב אחיד ובתעתיק עקבי. נמצאו תיקונים נקודתיים בלבד: כמה משפטים שקשה לפענח בקריאה ראשונה או בהאזנה, מעט לשון מתורגמת, ושם תבנית אחד (תורן) שונה מהנוסח בסיכום המאושר של ניתוח טכני של מגמות במניות.",
+  "glossary_candidates": [
+    { "en": "horn (Schabacker chart pattern)", "he": "קרן", "variants": [] },
+    { "en": "inverted triangle", "he": "המשולש ההפוך", "variants": ["משולש הפוך"] },
+    { "en": "broadening top", "he": "הפסגה המתרחבת", "variants": [] },
+    { "en": "two-day rule (stop placement)", "he": "כלל שני ימי הריחוק", "variants": ["כלל של שני ימי ריחוק"] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "בטריז עולה גם השיאים וגם השפלים עולים" },
+      "problem": "בלי פסיק המשפט נקרא תחילה כ'בטריז עולה גם השיאים', ורק בסופו מתברר המבנה. כך גם במשפט על הטריז היורד.",
+      "proposal": { "old": "בטריז עולה גם השיאים וגם השפלים עולים, והמרווח ביניהם הולך וקטן. בטריז יורד שניהם יורדים ומתקרבים.", "new": "בטריז עולה, גם השיאים וגם השפלים עולים, והמרווח ביניהם הולך וקטן. בטריז יורד, שניהם יורדים ומתקרבים." },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "מטריז עולה כלפי מטה, ומטריז יורד כלפי מעלה" },
+      "problem": "בהאזנה נשמעים 'עולה כלפי מטה' ו'יורד כלפי מעלה' כסתירה, כי הנושא (המחיר) חסר.",
+      "proposal": { "old": "היציאה האופיינית היא נגד כיוון הנטייה: מטריז עולה כלפי מטה, ומטריז יורד כלפי מעלה.", "new": "היציאה האופיינית היא נגד כיוון הנטייה: מטריז עולה המחיר יוצא בדרך כלל כלפי מטה, ומטריז יורד, כלפי מעלה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "להוציא את המחיר מן התקרה" },
+      "problem": "'להוציא מן התקרה' אינו צירוף תקין. הכוונה למעבר של המחיר אל מעל התקרה.",
+      "proposal": { "old": "להוציא את המחיר מן התקרה", "new": "להעלות את המחיר אל מעבר לתקרה" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "מסדר את התבניות לפי הקשר" },
+      "problem": "בלי ניקוד 'לפי הקשר' עלול להיקרא 'לפי הקֶשֶׁר'. הכוונה להֶקשר, כמו בפתיחת הפסקה הבאה.",
+      "proposal": { "old": "לפי הקשר", "new": "לפי ההקשר" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "אחרי מהלך חד שנקרא תוֹרֶן" },
+      "problem": "בסיכום המאושר technical-analysis-of-stock-trends אותו חלק בתבנית נקרא 'מוט הדגל'. 'תורן' קיים במילון רק כטיוטה לספר אחר. יש לאחד (יחד עם language-06).",
+      "proposal": { "old": "שנקרא תוֹרֶן", "new": "שנקרא מוט הדגל" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "דומה בגודלו לתורן שלפניה" },
+      "problem": "המשך של language-05: להחיל את שניהם או אף אחד.",
+      "proposal": { "old": "דומה בגודלו לתורן שלפניה", "new": "דומה בגודלו למוט הדגל שלפניה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "הוא דן גם בעצירה בראש" },
+      "problem": "'עצירה בראש' עלולה להישמע כמיקום (בראש הגרף, או בראש של ראש וכתפיים). הכוונה לעצירה שאינה נמסרת כפקודה.",
+      "proposal": { "old": "הוא דן גם בעצירה בראש, שהסוחר זוכר ואינו מוסר כפקודה.", "new": "הוא דן גם בעצירה שנשמרת בראש בלבד, כלומר הסוחר זוכר אותה ואינו מוסר אותה כפקודה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "ובמלבן ובמשולש שיש לו צד אופקי הגבול הישר נוח במיוחד" },
+      "problem": "חסרים פסיקים סביב ההסגר, וקשה לדעת היכן נגמר התיאור ומתחיל הנושא.",
+      "proposal": { "old": "ובמלבן ובמשולש שיש לו צד אופקי הגבול הישר נוח במיוחד", "new": "ובמלבן, וכן במשולש שיש לו צד אופקי, הגבול הישר נוח במיוחד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "מדד ומניות שמרכיבות אותו מתנהגים אחרת" },
+      "problem": "חסר יידוע: מדובר במניות שמרכיבות את המדד, ו'מדד ומניות' בלי יידוע נשמע כמו שני דברים כלשהם.",
+      "proposal": { "old": "מדד ומניות שמרכיבות אותו מתנהגים אחרת", "new": "המדד והמניות שמרכיבות אותו מתנהגים אחרת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "את המדידות האלה הוא מעדיף לעשות" },
+      "problem": "'הוא' בתחילת הפסקה בלי שם קרוב: שאבאקר לא נזכר בפסקה הקודמת.",
+      "proposal": { "old": "את המדידות האלה הוא מעדיף לעשות", "new": "את המדידות האלה מעדיף שאבאקר לעשות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "הישנות של דפוס היא סיבה לבדוק" },
+      "problem": "'הישנות' בלי ניקוד עלולה להיקרא 'הַיְשָׁנוֹת', והמשפט מזכיר מיד אחר כך 'ההרגל הישן'.",
+      "proposal": { "old": "הישנות של דפוס היא סיבה לבדוק", "new": "דפוס שחוזר הוא סיבה לבדוק" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "וקובץ לספר בשנת" },
+      "problem": "'וקובץ' עלול להיקרא כשם העצם 'וְקוֹבֶץ', והמשפט מתפרק בקריאה ראשונה.",
+      "proposal": { "old": "וקובץ לספר בשנת", "new": "ונאסף לספר בשנת" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "לשיטות האלה הוא מייחד שימוש מתמחה" },
+      "problem": "ניסוח מתורגם ולא טבעי.",
+      "proposal": { "old": "לשיטות האלה הוא מייחד שימוש מתמחה", "new": "את השיטות האלה הוא מייעד לשימושים מיוחדים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "ובנה בו מדד מניות שהגיע לאחור עד שנת" },
+      "problem": "'מדד שהגיע לאחור' אינו טבעי; הכוונה שנתוני המדד מתחילים בשנה זו.",
+      "proposal": { "old": "מדד מניות שהגיע לאחור עד שנת", "new": "מדד מניות שנתוניו חזרו אחורה עד שנת" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 6, "quote": "שתי דרכים להגיד אותו דבר" },
+      "problem": "משלב דיבורי.",
+      "proposal": { "old": "שתי דרכים להגיד אותו דבר", "new": "שתי דרכים לומר את אותו הדבר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 7, "quote": "יתקשה לפספס פער במחיר" },
+      "problem": "'לפספס' הוא לשון דיבור.",
+      "proposal": { "old": "יתקשה לפספס פער במחיר", "new": "יתקשה להחמיץ פער במחיר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 57, "quote": "חסרו לכותב הביקורת גם הלקחים של מגי" },
+      "problem": "אפשר להבין שלכותב עצמו חסר ידע, ולא שהוא מצא חיסרון בספר.",
+      "proposal": { "old": "חסרו לכותב הביקורת גם הלקחים של מגי על המסחר עצמו", "new": "כותב הביקורת הרגיש גם בחסרונם של לקחי מגי על המסחר עצמו" },
+      "confidence": 0.65
+    }
+  ]
+}

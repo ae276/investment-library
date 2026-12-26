@@ -1,0 +1,86 @@
+{
+  "book": "a-complete-guide-to-technical-trading-tactics",
+  "round": 1,
+  "result": "fail",
+  "scores": {
+    "accuracy": 3,
+    "fidelity": 4,
+    "coverage": 4,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [
+    {
+      "id": "verify-01",
+      "severity": "major",
+      "dimension": "accuracy",
+      "related": [
+        "facts-08"
+      ],
+      "location": {
+        "paragraph": 1,
+        "quote": "ולפי המוציא לאור הספר פונה בעיקר למשקיעים פרטיים חדשים"
+      },
+      "problem": "טעות שהוכנסה בתיקון facts-08. דף המוציא לאור אומר רק שהספר יכול לעזור למשקיע הפרטי החדש, ואין בו 'בעיקר'. טקסט העטיפה, שמופיע בפרק המקורות, פונה במפורש גם לסוחרים מנוסים. הנוסח שלפני העריכה היה נכון, והמידע הזה אבד.",
+      "evidence": [
+        {
+          "url": "https://store.stockcharts.com/products/a-complete-guide-to-technical-trading-tactics",
+          "quote": "Novice and experienced alike will gain a better understanding of the mechanics of the markets"
+        },
+        {
+          "url": "https://gov.wiley.com/WileyCDA/WileyTitle/productCd-047158455X.html",
+          "quote": "can help the new individual investor understand the mechanics of the markets"
+        }
+      ],
+      "action": {
+        "old": "כתב אותו ג'ון פרסון, ולפי המוציא לאור הספר פונה בעיקר למשקיעים פרטיים חדשים.",
+        "new": "כתב אותו ג'ון פרסון. לפי המוציא לאור הספר יכול לעזור למשקיע פרטי חדש, ולפי העטיפה גם סוחר מנוסה ימצא בו תועלת."
+      }
+    },
+    {
+      "id": "verify-02",
+      "severity": "minor",
+      "dimension": "fidelity",
+      "location": {
+        "paragraph": 2,
+        "quote": "הכללים והתבניות הם של פרסון"
+      },
+      "problem": "ייחוס שגוי שהיה גם לפני העריכה ולא סומן. התבניות והכללים שבסיכום אינם פרי עטו של פרסון: נרות יפניים, גלי אליוט, גאן, והנוסחה של נקודות הציר, שהסיכום עצמו אומר עליה שפרסון לא המציא אותה.",
+      "evidence": [
+        {
+          "url": "https://moneyshow.com/articles/videotranstr-23268",
+          "quote": "a man by the name of Henry Wheeler Chase developed the formula back in the early 30's"
+        }
+      ],
+      "action": {
+        "old": "הכללים והתבניות הם של פרסון, ואין כאן קביעה שהם מצליחים.",
+        "new": "הכללים והתבניות מובאים כפי שהספר מציג אותם, ואין כאן קביעה שהם מצליחים."
+      }
+    }
+  ],
+  "checked_sources": {
+    "opened": [
+      "moneyshow.com videotranstr-23268",
+      "fxstreet.com the-close-line-tactic",
+      "gov.wiley.com (דף הספר, תיאור, תוכן העניינים, על המחבר)",
+      "store.stockcharts.com",
+      "nasdaq.com (Kitco)",
+      "traders.com 2007/02"
+    ],
+    "not_opened": [
+      "cftc.gov",
+      "Cboe (שני המקורות)",
+      "chartschool.stockcharts.com",
+      "cmegroup.com"
+    ],
+    "note": "WebFetch מחזיר תשובה של מודל, ולחלק מן הדפים עותק שמור."
+  },
+  "summary": "כל ההכרעות הוחלו בדיוק, ואין שינוי בלי הכרעה. ה-front matter לא השתנה ו-lint נקי. מה שמיוחס לריאיון ב-MoneyShow, למאמר ב-FXStreet ולדפי Wiley נתמך בהם, חוץ מקהל היעד בפתיחה: התיקון facts-08 הכניס טעות. נמצא גם ייחוס שגוי קטן בפסקה 2. שני התיקונים נקודתיים."
+}

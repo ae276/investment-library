@@ -1,0 +1,189 @@
+{
+  "book": "long-term-secrets-to-short-term-trading",
+  "reviewer": "facts",
+  "scores": { "accuracy": 2 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כל 60 הפסקאות ופרק המקורות מול הסקירה ומול הערות האימות, ו-12 פרטים שאינם בהערות נבדקו מול שמונה מקורות גלויים. ב-44 פסקאות אין ממצא, ב-16 יש ממצא אחד כל אחת: 4 major, 12 minor, אפס critical. מתוך 12 הפרטים, 11 אומתו ואחד אומת בחלקו: הנסיגה בחשבון סביב אוקטובר נכונה, אבל הקביעה שוויליאמס עצמו אינו מספר עליה הופרכה (facts-16). אין פרט שנשאר בלי מקור. הציון 2 נובע מארבעה ממצאי major, וכולם ניתנים לתיקון נקודתי.",
+  "web_verification": {
+    "completed": 12,
+    "opened": 8,
+    "method": "WebFetch מחזיר תשובה על הדף ולא את הטקסט המלא, ובחלק מן המקורות מעותק שמור. חלק מן התשובות הן פרפרזה ולא ציטוט.",
+    "unchecked": [],
+    "results": [
+      { "paragraph": 2, "claim": "בתוך פחות משנה", "status": "verified", "url": "https://www.schweitzer-online.de/en/buch/Williams/Long-Term-Secrets-Short-Term-Trading/9780471297222/A2096290/", "note": "פרפרזה של הכלי: less than twelve months. הדף אינו נוקב בשנת 1987; השנה מאומתת בריאיון ב-issuu." },
+      { "paragraph": 2, "claim": "הנסיגה הייתה סביב אוקטובר, ומספרים עליה דברי המבוא והמראיין ולא ויליאמס", "status": "partly refuted", "url": "https://issuu.com/traderslibrary/docs/world_cup_advisor_-_williams", "note": "השיא, הנסיגה והמועד אומתו. 'ולא ויליאמס' הופרך: ראה facts-16." },
+      { "paragraph": 6, "claim": "העבודה העיבה על נישואיו; ההפסד שינה את חייו", "status": "verified", "url": "https://catalogimages.wiley.com/images/db/pdf/0471297224.pdf", "note": "life changing; הנישואים בפרפרזה של הכלי" },
+      { "paragraph": 7, "claim": "מונטריי; תאוריית נקודת האיזון", "status": "verified", "url": "https://catalogimages.wiley.com/images/db/pdf/0471297224.pdf", "note": "פרפרזה של הכלי: תנודה מעל נקודת איזון ממוצעת ומתחתיה, ואיתור מצב שבו המחיר הרחיק מדי" },
+      { "paragraph": 9, "claim": "זהב, חיטה, אג\"ח ומדד מניות בין עשרת השווקים", "status": "verified", "url": "https://catalogimages.wiley.com/images/db/pdf/0471297224.pdf", "note": "Wheat, Gold, U.S. Bonds, Standard & Poor's 500" },
+      { "paragraph": 28, "claim": "שיעור הצלחה נמוך יותר בהחזקה קבועה בלי עצירה", "status": "verified", "url": "https://dailyspeculations.com/wordpress/?p=1760", "note": "52, 63, 79 ו-63 אחוזים, לעומת 20 מתוך 21" },
+      { "paragraph": 28, "claim": "חוזים על אג\"ח לשלושים שנה", "status": "verified", "url": "https://dailyspeculations.com/wordpress/?p=1760", "note": "I trade 30 year nearby futures" },
+      { "paragraph": 34, "claim": "הדוגמה של דאקס", "status": "verified", "url": "https://ungeracademy.com/blog/larry-williams-oops-setup", "note": "certain markets such as the DAX in Europe" },
+      { "paragraph": 47, "claim": "היה ממונף הרבה יותר מדי, ואחרים צריכים לעשות פחות", "status": "verified", "url": "https://issuu.com/traderslibrary/docs/world_cup_advisor_-_williams", "note": "I was way over-leveraged and they should learn to do less than what I did" },
+      { "paragraph": 53, "claim": "כשקניות הציבור עולות על קניות המקצוענים, השוק נוטה לרדת", "status": "verified", "url": "https://futures.ireallytrade.com/innovation/", "note": "When there is more public buying than professional buying, markets decline" },
+      { "paragraph": 59, "claim": "הנוסח המלא של הציטוט ואז מתפרקות", "status": "verified", "url": "https://readingthemarkets.blogspot.com/2012/02/williams-long-term-secrets-to-short.html", "note": "work for a while, work really well and then fall apart (p. 86)" },
+      { "paragraph": "מקורות", "claim": "Parkiet מתאר את כלל פער הפתיחה בלי לנקוב בשם התבנית", "status": "verified", "url": "https://www.parkiet.com/inwestycje/art21381651-metody-gry-larry-ego-williamsa-mistrza-spekulacji-z-1987-roku", "note": "הכלל מתואר, והשם Oops אינו מופיע" }
+    ]
+  },
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 17, "quote": "ואפשר להיכנס כדי לצאת אחרי זמן שנקבע מראש. רק הכוונה הראשונה מתאימה לרעיון של הספר." },
+      "problem": "הסקירה מדברת על סגירה אחרי כמה דקות שנקבעו מראש. כאן נשמטו הדקות, ויצא שכל יציאה במועד קבוע מנוגדת לספר. זה סותר את הפסקה הבאה, שבה הוא מחזיק עד סוף יום המסחר. הקביעה 'רק הכוונה הראשונה מתאימה' היא של הכותב.",
+      "evidence": { "url": "review, עמ' 5, פרק 3", "excerpt": "יש הבדל בין כניסה שמנסה להקדים יום רחב לבין סגירה אחרי כמה דקות שנקבעו מראש" },
+      "proposal": { "old": "ואפשר להיכנס כדי לצאת אחרי זמן שנקבע מראש. רק הכוונה הראשונה מתאימה לרעיון של הספר.", "new": "ואפשר להיכנס מתוך החלטה מראש לצאת אחרי דקות ספורות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 18, "quote": "אם כך, מי שיוצא באמצע יום כזה עלול לוותר דווקא על החלק הגדול של התנועה." },
+      "problem": "ניתוח של הסוקר שהוכנס לגוף כהמשך הטיעון של ויליאמס. בסקירה הוא מופיע בקטע שפותח ב'ראוי להפריד שלושה מקרים', שהוא דברי הסוקר.",
+      "evidence": { "url": "review, עמ' 5, פרק 3", "excerpt": "וביום רחב שמתקדם לטובת הפוזיציה חיתוך שרירותי יכול לאבד את רוב ההזדמנות" },
+      "proposal": { "old": " אם כך, מי שיוצא באמצע יום כזה עלול לוותר דווקא על החלק הגדול של התנועה.", "new": "" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 27, "quote": "גם כאן נשמר הסדר מן המבוא: המועד הוא רקע, והכניסה מחכה לאירוע במחיר." },
+      "problem": "משפט הסבר של הכותב בלי בסיס. הסקירה אומרת רק שאפשר לחבר את המפה לתנאי שוק אחרים, ולא שהכניסה מחכה לאירוע במחיר. גם 'דורשת תנאים נוספים' חזק מן הבסיס. בנוסף, המשפט אינו מתיישב עם דפוס יוני בפסקה 28, שבו נכנסים לפי מועד, ועם פסקה 40, שבה נבדקת כניסה לפי הלוח בלבד.",
+      "evidence": { "url": "review, עמ' 8, פרק 6", "excerpt": "את מפות החודש הוא רואה כחלון תשומת לב, שאפשר לחבר לתנאי שוק אחרים" },
+      "proposal": { "old": "המפה מסמנת מתי כדאי לשים לב, והיא דורשת תנאים נוספים. היא אינה הוראת כניסה. גם כאן נשמר הסדר מן המבוא: המועד הוא רקע, והכניסה מחכה לאירוע במחיר.", "new": "המפה מסמנת מתי כדאי לשים לב, ואפשר לחבר אליה תנאי שוק אחרים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "הסדר הזה חוזר בהמשך בתבניות, בלוח השנה ובקשרים בין שווקים." },
+      "problem": "הכללה של הכותב. הסקירה אינה אומרת שהסדר רקע, הפעלה ויציאה חוזר בשלושת הנושאים.",
+      "evidence": { "url": "review, עמ' 3, מבוא", "excerpt": "ומעדיף לסדר תנאי רקע, טריגר ויציאה" },
+      "proposal": { "old": " הסדר הזה חוזר בהמשך בתבניות, בלוח השנה ובקשרים בין שווקים.", "new": "" },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "הוא מפרש כשני סוגים של לחץ, של קונים ושל מוכרים." },
+      "problem": "הסקירה אומרת 'רכיבי לחץ' בלבד. השיוך לקונים ולמוכרים נוסף בסיכום ומיוחס לוויליאמס.",
+      "evidence": { "url": "review, עמ' 5, פרק 2", "excerpt": "הוא מפרש את המרחק מן הנמוך לסגירה ולחילופין מן הסגירה לגבוה כרכיבי לחץ" },
+      "proposal": { "old": "הוא מפרש כשני סוגים של לחץ, של קונים ושל מוכרים.", "new": "הוא מפרש כרכיבים של לחץ בשוק." },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "כך השוק עצמו קובע מהי תנועה גדולה: אחרי ימים שקטים הסף קרוב, ואחרי ימים סוערים הוא מתרחק." },
+      "problem": "הסבר של הכותב שאינו בסקירה או בהערות. הוא נובע חשבונית מן ההגדרה, ולכן minor, אבל הוא נקרא כדברי ויליאמס.",
+      "evidence": { "url": "review, עמ' 6, פרק 4", "excerpt": "אפשר לקחת את טווח היום הקודם, ממוצע טווחים או מהלך חד-צדדי, ולהוסיף חלק ממנו לנקודת ייחוס" },
+      "proposal": { "old": "כך השוק עצמו קובע מהי תנועה גדולה: אחרי ימים שקטים הסף קרוב, ואחרי ימים סוערים הוא מתרחק.", "new": "מן ההגדרה הזאת נובע שאחרי ימים שקטים הסף קרוב, ואחרי ימים סוערים הוא מתרחק." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 29, "quote": "מכאן גם ההבדל בין שיטתו לבין קריאת הגרפים שביקר בפרק הראשון." },
+      "problem": "הקישור לביקורת של הפרק הראשון הוא של הכותב, ואינו מסומן ככזה. הסקירה אינה קושרת בין הפרקים בעניין הזה.",
+      "evidence": { "url": "review, עמ' 9, פרק 7", "excerpt": "תצורות שאינן מחפשות שוק המתנהג בדיוק לפי התבנית המקובלת אלא שוק שאינו ממשיך אחרי אות בולט" },
+      "proposal": { "old": " מכאן גם ההבדל בין שיטתו לבין קריאת הגרפים שביקר בפרק הראשון.", "new": "" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "לפי אחת מכותרות הפרק, הוא סבור שהתבניות פועלות גם במסגרות זמן קצרות יותר." },
+      "problem": "תוכן העניינים נבדק: הכותרת היא בלשון יחיד ונמצאת בעמוד 113, מיד אחרי מלכודת המומחים (עמוד 108) ולא אחרי יום הניפוץ (עמודים 101 ו-104). אין בסיס להחיל אותה על כל התבניות.",
+      "evidence": { "url": "https://catalogimages.wiley.com/images/db/pdf/0471297224.pdf", "excerpt": "A Vital Note: This Works on Shorter Time Frames as Well" },
+      "proposal": { "old": "לפי אחת מכותרות הפרק, הוא סבור שהתבניות פועלות גם במסגרות זמן קצרות יותר.", "new": "כותרת בהמשך הפרק, אחרי התבנית הבאה, קובעת שהדבר פועל גם במסגרות זמן קצרות יותר." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 32, "quote": "חשוב לו שהפריצה לא קיבלה המשך, ולא מי עמד מאחוריה." },
+      "problem": "לוויליאמס מיוחס רק שהוא מתנגד להסבר שכל שינוי הוא מזימה. ההסתייגות לגבי זהות המשתתפים היא של הסוקר.",
+      "evidence": { "url": "review, עמ' 9, פרק 7", "excerpt": "לוח מחירים אינו הוכחה לזהות המשתתפים" },
+      "proposal": { "old": " חשוב לו שהפריצה לא קיבלה המשך, ולא מי עמד מאחוריה.", "new": "" },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-10",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "אחר כך הוא שואל אילו חודשים מתאימים יותר." },
+      "problem": "הסדר שגוי. תוכן העניינים נבדק: חודשי היעד (עמוד 148) באים בחלק על מדדי המניות, לפני המסחר בסוף החודש בשוק האג\"ח (עמוד 149).",
+      "evidence": { "url": "https://catalogimages.wiley.com/images/db/pdf/0471297224.pdf", "excerpt": "Target Months: 148; Making It Better: 149; Month-End Trading in the Bond Market: 149" },
+      "proposal": { "old": "אחר כך הוא שואל אילו חודשים מתאימים יותר.", "new": "הוא שואל גם אילו חודשים מתאימים יותר." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-11",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "מכאן ההתנגדות שלו להימור גדול על תיקון אחד בשוק" },
+      "problem": "קשר סיבתי שהכותב הוסיף. בסקירה האזהרה מפני הימור גדול באה לפני דימוי בית ההימורים, ואינה נגזרת ממנו.",
+      "evidence": { "url": "review, עמ' 13, פרק 12", "excerpt": "המחבר מזהיר מפני הימורים גדולים על תיקון אחד וכניסה בכמות משתנה לפי ביטחון סובייקטיבי" },
+      "proposal": { "old": "מכאן ההתנגדות שלו להימור גדול על תיקון אחד בשוק, ולשינוי הכמות לפי תחושת הביטחון של הרגע.", "new": "הוא גם מזהיר מהימור גדול על תיקון אחד בשוק, ומשינוי הכמות לפי תחושת הביטחון של הרגע." },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-12",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 47, "quote": "כך השאלה מתחילה ממה שאפשר לאבד, ולא רק ממה שאפשר להרוויח." },
+      "problem": "המסקנה קרובה לכותרת ולדוגמה של הסוקר, שסומנו REVIEWER (שורה 84 בהערות). ויליאמס מיוחס רק לשימוש בהפסד הגדול ביותר או בהפסד מוגדר כבסיס לכמות.",
+      "evidence": { "url": "review, עמ' 14, פרק 13", "excerpt": "חישוב שמתחיל מהפסד נסבל" },
+      "proposal": { "old": " כך השאלה מתחילה ממה שאפשר לאבד, ולא רק ממה שאפשר להרוויח.", "new": "" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-13",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "הרעיון הזה מופיע גם באתר של ויליאמס, כמדד מסוף שנות התשעים." },
+      "problem": "המשפט בא מיד אחרי החלוקה לפי סגירה ופתיחה, ומשתמע שגם היא מופיעה באתר. האתר נבדק: הוא מתאר מדד של קניות הציבור והמקצוענים בכל יום, ואינו אומר כיצד מודדים אותן. המשפט הבא בפסקה, על ירידת השוק, אומת ונשאר.",
+      "evidence": { "url": "https://futures.ireallytrade.com/innovation/", "excerpt": "I was able to determine what buying is done by the public and what buying is done by the professionals every day" },
+      "proposal": { "old": "הרעיון הזה מופיע גם באתר של ויליאמס, כמדד מסוף שנות התשעים.", "new": "הרעיון להשוות בין הציבור למקצוענים מופיע גם באתר של ויליאמס, כמדד מסוף שנות התשעים, אבל בלי פירוט של דרך המדידה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-14",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "הגישה הזאת קרובה לרעיון שלמד מן הספר של הלר בתחילת דרכו" },
+      "problem": "הקישור להלר הוא של הסיכום, כפי שכתוב ב-rewrite-map, אבל הטקסט אינו מסמן זאת. העובדה שלמד את הרעיון מספרו של הלר אומתה בקטע של Wiley, ולכן החלק הקודם של הממצא, על אי-התאמה לפסקה 7, בוטל.",
+      "evidence": { "url": "rewrite-map.json, פסקה 56", "excerpt": "הקישור להלר הוא של הסיכום" },
+      "proposal": { "old": "הגישה הזאת קרובה לרעיון שלמד מן הספר של הלר בתחילת דרכו", "new": "אפשר להשוות את הגישה הזאת, וההשוואה היא של הסיכום, לרעיון שלמד מן הספר של הלר בתחילת דרכו" },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-15",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 59, "quote": "לדעתה השיטות נראות מיושנות" },
+      "problem": "ההסתייגות של המבקרת נשמטה. הביקורת נבדקה: היא כתבה שהשיטות נראות קצת מיושנות.",
+      "evidence": { "url": "https://readingthemarkets.blogspot.com/2012/02/williams-long-term-secrets-to-short.html", "excerpt": "most quants are pursuing a different path and Williams' systems seem a bit dated" },
+      "proposal": { "old": "לדעתה השיטות נראות מיושנות", "new": "לדעתה השיטות נראות מיושנות במקצת" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-16",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 2, "quote": "את זה מספרים שם דברי המבוא והמראיין, ולא ויליאמס." },
+      "problem": "הקביעה 'ולא ויליאמס' שגויה. סכומי השיא באים מדברי המבוא ומן המראיין, אבל ויליאמס עצמו מדבר באותו ריאיון על הנסיגה הגדולה בהון, ומעריך את הפסדי יום המפולת בכמיליון דולר.",
+      "evidence": { "url": "https://issuu.com/traderslibrary/docs/world_cup_advisor_-_williams", "excerpt": "During the big equity drawdown, I was actually in Africa on a safari." },
+      "proposal": { "old": "את זה מספרים שם דברי המבוא והמראיין, ולא ויליאמס. הוא עצמו אמר בריאיון שלא יוכל לשחזר את ההישג", "new": "את סכום השיא מביאים שם דברי המבוא והמראיין, וגם ויליאמס עצמו דיבר בריאיון על נסיגה גדולה בהון. הוא אמר שם שלא יוכל לשחזר את ההישג" },
+      "confidence": 0.9
+    }
+  ]
+}

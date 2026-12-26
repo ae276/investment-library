@@ -1,0 +1,130 @@
+{
+  "book": "millionaire-traders",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית בהירה, במשלב אחיד ובתעתיק עקבי, ולא נמצאו שגיאות התאמה. התיקונים קטנים: כמה מקומות שמאזין עלול להבין לא נכון (למה, יקלע, נקודה בשתי משמעויות, 'היא אינה חומה') והערות סגנון.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "הוא שואל למה השוק ציפה" },
+      "problem": "בקריאה ובהקראה 'למה' נשמע כמילת שאלה (מדוע): 'הוא שואל מדוע השוק ציפה'. הכוונה היא למה שהשוק ציפה לו.",
+      "proposal": { "old": "הוא שואל למה השוק ציפה", "new": "הוא שואל מה היו ציפיות השוק" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "דבר דומה נאמר על מכירה בחלקים" },
+      "problem": "'דבר דומה' קושר את ההסתייגות לעצירת הזמן, ואין ביניהן דמיון. ל'היא' אין מושא ברור, ו'חומה' בלי ניקוד נקראת גם כצבע.",
+      "proposal": { "old": "דבר דומה נאמר על מכירה בחלקים ועל הזזת העצירה למחיר הכניסה: היא אינה חומה.", "new": "הסתייגות נוספת נוגעת למכירה בחלקים ולהזזת העצירה למחיר הכניסה: אלה אינן הגנה מוחלטת." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 11, "quote": "שלא יקלע למחיר המדויק" },
+      "problem": "משפט אחד קודם כתוב 'נקלע להפסד', ולכן 'יקלע' בלי ניקוד עלול להיקרא 'ייקלע'. הכוונה היא לקלוע, כלומר לפגוע במחיר.",
+      "proposal": { "old": "שלא יקלע למחיר המדויק", "new": "שלא יפגע בדיוק במחיר הנכון" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "נקרא לה מכאן נקודה" },
+      "problem": "הסיכום קובע ש'נקודה' היא פיפ, אבל בפסקאות על הייז ועל וילט 'נקודה' היא יחידה אחרת, במחיר החוזה. מאזין עלול לחשוב שמדובר בפיפ.",
+      "proposal": { "old": "נקרא לה מכאן נקודה", "new": "כשמדובר במטבעות נקרא לה מכאן נקודה" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 6, "quote": "יחידת השינוי הקטנה המקובלת בשער של צמד מטבעות" },
+      "problem": "צירוף סמיכות ושני תארים שקשה להבין בשמיעה ראשונה.",
+      "proposal": { "old": "יחידת השינוי הקטנה המקובלת בשער של צמד מטבעות", "new": "היחידה הקטנה שבה מקובל למדוד שינוי בשער של צמד מטבעות" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 7, "quote": "קל יותר להשיג תנועה של חצי נקודה במחיר החוזה על מאה חוזים" },
+      "problem": "'להשיג תנועה על מאה חוזים' מגושם.",
+      "proposal": { "old": "קל יותר להשיג תנועה של חצי נקודה במחיר החוזה על מאה חוזים, מאשר תנועה של עשר נקודות על עשרה חוזים", "new": "עם מאה חוזים, קל יותר לתפוס תנועה של חצי נקודה במחיר החוזה, מאשר לתפוס עם עשרה חוזים תנועה של עשר נקודות" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 23, "quote": "שינוי השוק עצמו מתועד" },
+      "problem": "'שינוי השוק עצמו' נשמע כמו פעולה של שינוי השוק. הכוונה לשינוי שחל בשוק.",
+      "proposal": { "old": "שינוי השוק עצמו מתועד", "new": "השינוי הזה בשוק מתועד" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 26, "quote": "כי היא עלולה להחמיץ את העסקה הטובה הבאה" },
+      "problem": "לא ההפסקה מחמיצה את העסקה אלא הסוחר.",
+      "proposal": { "old": "כי היא עלולה להחמיץ את העסקה הטובה הבאה", "new": "כי בזמנה אפשר להחמיץ את העסקה הטובה הבאה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 14, "quote": "את ההיגיון הוא מנסח כך, בלשונו" },
+      "problem": "'כך' ו'בלשונו' אומרים אותו דבר.",
+      "proposal": { "old": "את ההיגיון הוא מנסח כך, בלשונו:", "new": "את ההיגיון הוא מנסח כך:" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 12, "quote": "עד כארבע תוספות" },
+      "problem": "'עד כארבע' נשמע מסורבל בהקראה.",
+      "proposal": { "old": "עד כארבע תוספות", "new": "ובסך הכול כארבע תוספות" },
+      "confidence": 0.5
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 21, "quote": "כמה רעיונות כלליים כן ראויים להזכרה" },
+      "problem": "'כן ראויים להזכרה' פחות טבעי בעברית כתובה, וסמוך לו 'יובאו' ו'מובאים' מאותו שורש.",
+      "proposal": { "old": "כמה רעיונות כלליים כן ראויים להזכרה", "new": "עם זאת, ראוי להזכיר כמה רעיונות כלליים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 5, "quote": "אלא רק חברות איכותיות שיש להן חדשות טובות" },
+      "problem": "'חברות שיש להן חדשות' מגושם.",
+      "proposal": { "old": "אלא רק חברות איכותיות שיש להן חדשות טובות", "new": "אלא רק מניות של חברות איכותיות שפרסמו חדשות טובות" },
+      "confidence": 0.6
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Franki Law", "he": "פרנקי לאו", "variants": ["פרנקי לו"] },
+    { "en": "Dana Allen", "he": "דן אלן", "variants": [] },
+    { "en": "Chuck Hays", "he": "צ'אק הייז", "variants": [] },
+    { "en": "Hoosain Harneker", "he": "הוסיין הרנקר", "variants": [] },
+    { "en": "Indi Jones", "he": "אינדי ג'ונס", "variants": [] },
+    { "en": "Roland Campbell", "he": "רולנד קמפבל", "variants": [] },
+    { "en": "Tyrone Ball", "he": "טיירון בול", "variants": [] },
+    { "en": "Ashkan Bolour", "he": "אשקן בולור", "variants": [] },
+    { "en": "Paul Willette", "he": "פול וילט", "variants": [] },
+    { "en": "Marcelino Livian", "he": "מרסלינו ליביאן", "variants": [] },
+    { "en": "Steven Ickow", "he": "סטיבן איקאו", "variants": [] },
+    { "en": "uncle point", "he": "נקודת כניעה", "variants": [] }
+  ]
+}

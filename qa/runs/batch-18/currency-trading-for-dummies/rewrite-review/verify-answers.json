@@ -1,0 +1,27 @@
+{
+  "book": "currency-trading-for-dummies",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 4,
+    "coverage": 4,
+    "structure": 5,
+    "language": 5,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    "blurb: השלבים, מתוכנית וכניסה ועד יציאה ובדיקה לאחור, והסיכון שבמינוף נמצאים בגוף. subtitle ו-note תואמים ל-q3.",
+    "provenance לא סומן, לפי תשובת אסף (q1/q2), ואינו מוריד ציון.",
+    "לא חוסם, למתזמר: התשובה למילון (q4) טרם הוחלה בזמן הבדיקה. ב-qa/glossary.yml אין עדיין ערכים לספר הזה.",
+    "נשארו מתחת ל-5: הסברים שנשענים על הסקירה בלבד, audio-05 שנדחה, והגיית דולן, גלאנט ובאומול שלא אומתה."
+  ],
+  "summary": "הגוף ופרק המקורות זהים ל-HEAD. blurb, subtitle ו-note תואמים לתשובות q1 ו-q3. לא נמצאה בעיה חדשה. ממוצע משוקלל 4.2."
+}

@@ -1,0 +1,176 @@
+{
+  "book": "boomerang-michael-lewis",
+  "reviewer": "audio",
+  "scores": {
+    "audio": 4
+  },
+  "gates": {
+    "audio": "pass"
+  },
+  "summary": "ממצא lint אחד, והוא שגוי (שם הספר המקורי בפתיחה). 9 ממצאים נוספים. הבעיה הבולטת: 'דייג בקלה' שעלול להיקרא בקלה, וכמה שמות לועזיים שמתחילים בוו או מקבלים תחילית ונקראים לא נכון. מספרים, ציטוטים ואורך פסקאות תקינים.",
+  "findings": [
+    {
+      "id": "audio-01",
+      "dimension": "audio",
+      "rule": 4,
+      "severity": "major",
+      "location": {
+        "paragraph": 1,
+        "quote": "Travels in the New Third World"
+      },
+      "problem": "lint-01: שם הספר המקורי, פעם אחת, בפתיחה. כלל 4 מתיר זאת. אין לתקן.",
+      "lint_false_positive": true,
+      "confidence": 1
+    },
+    {
+      "id": "audio-02",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "major",
+      "location": {
+        "paragraph": 16,
+        "quote": "דייג בקלה"
+      },
+      "problem": "בלי ניקוד נקרא בקלות בְּקַלָּה, והמשפט מאבד את משמעותו.",
+      "confidence": 0.8,
+      "proposal": {
+        "old": "דייג בקלה",
+        "new": "דייג של דגי בקלה"
+      }
+    },
+    {
+      "id": "audio-03",
+      "dimension": "audio",
+      "rule": 11,
+      "severity": "minor",
+      "location": {
+        "paragraph": 46,
+        "quote": "כשמאייר קיבל"
+      },
+      "problem": "'כשמאייר' עלול להיקרא כפועל (כשמאיר) ולא כשם של מפקד הכבאות.",
+      "confidence": 0.8,
+      "proposal": {
+        "old": "כשמאייר קיבל",
+        "new": "כשמפקד הכבאות מאייר קיבל"
+      }
+    },
+    {
+      "id": "audio-04",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "paragraph": 41,
+        "quote": "בוניס ביץ'"
+      },
+      "problem": "Venice עם תחילית ב נקרא 'בּוֹנִיס'.",
+      "confidence": 0.8,
+      "proposal": {
+        "old": "בוניס ביץ'",
+        "new": "בחוף וֶניס"
+      }
+    },
+    {
+      "id": "audio-05",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "paragraph": 3,
+        "quote": "במגזין ואניטי פייר"
+      },
+      "problem": "'ואניטי' עלול להיקרא 'וְאָנִיתִי' (ו החיבור ופועל).",
+      "confidence": 0.8,
+      "proposal": {
+        "old": "ואניטי פייר",
+        "new": "וָנִיטִי פייר"
+      }
+    },
+    {
+      "id": "audio-06",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "paragraph": 23,
+        "quote": "מנזר ואטופדי"
+      },
+      "problem": "הוו הפותחת עלולה להיקרא כו החיבור (ואטופדי).",
+      "confidence": 0.8,
+      "proposal": {
+        "old": "מנזר ואטופדי",
+        "new": "מנזר וָאטוֹפֵּדִי"
+      }
+    },
+    {
+      "id": "audio-07",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "paragraph": 44,
+        "quote": "היא ואייחו"
+      },
+      "problem": "שם העיר Vallejo לא נקרא נכון בלי ניקוד. האיות עצמו פתוח בשאלה q4. אם יוחלט על איות אחר, לנקד אותו.",
+      "confidence": 0.8,
+      "proposal": {
+        "old": "היא ואייחו",
+        "new": "היא וָאיֵיחוֹ"
+      }
+    },
+    {
+      "id": "audio-08",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "paragraph": 5,
+        "quote": "בבר סטרנס"
+      },
+      "problem": "Bear עם תחילית ב או ו עלול להיקרא 'בָּבַר' או 'וּבַר'.",
+      "confidence": 0.8,
+      "proposals": [
+        {
+          "old": "בבר סטרנס",
+          "new": "בבֵּר סטרנס"
+        },
+        {
+          "old": "ובר סטרנס",
+          "new": "ובֵּר סטרנס"
+        }
+      ]
+    },
+    {
+      "id": "audio-09",
+      "dimension": "audio",
+      "rule": 10,
+      "severity": "minor",
+      "location": {
+        "paragraph": 31,
+        "quote": "עם שר האוצר, בריאן לניהן"
+      },
+      "problem": "Lenihan עלול להיקרא 'לַנִּיהֶן'.",
+      "confidence": 0.8,
+      "proposal": {
+        "old": "בריאן לניהן",
+        "new": "בריאן לֶנִיהַן"
+      }
+    },
+    {
+      "id": "audio-10",
+      "dimension": "audio",
+      "rule": 12,
+      "severity": "style",
+      "location": {
+        "paragraph": 33,
+        "quote": "לפי ניסוחו של לואיס, הגרמנים, בלשונו,"
+      },
+      "problem": "ייחוס כפול ברצף ('לפי ניסוחו' ו'בלשונו') נשמע כגמגום.",
+      "confidence": 0.8,
+      "proposal": {
+        "old": "לפי ניסוחו של לואיס, הגרמנים, בלשונו,",
+        "new": "הגרמנים, בלשונו של לואיס,"
+      }
+    }
+  ]
+}

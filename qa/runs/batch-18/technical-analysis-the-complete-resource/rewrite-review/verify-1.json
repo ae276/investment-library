@@ -1,0 +1,9 @@
+{
+  "book": "technical-analysis-the-complete-resource",
+  "round": 1,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 5, "coverage": 5, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "כל השינויים תואמים הכרעות, כל ההכרעות שהתקבלו הוחלו, והשינויים העובדתיים והשלמות התוכן נבדקו מול עותק המהדורה הראשונה ונמצאו תואמים. ה-front matter לא השתנה, ו-lint בלי ממצאים. accuracy נשאר 4 כי year ו-note עדיין מתארים את המהדורה השנייה (q2, פתוחה אצל אסף); גם ה-blurb עדיין חסר (q1)."
+}

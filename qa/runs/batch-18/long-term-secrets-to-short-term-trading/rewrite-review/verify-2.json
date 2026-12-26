@@ -1,0 +1,21 @@
+{
+  "book": "long-term-secrets-to-short-term-trading",
+  "round": 2,
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 4,
+    "coverage": 4,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "חמשת התיקונים מסבב 1 הוחלו כלשונם, הפסקאות סביבם רציפות, ומלבדם לא השתנה דבר בקובץ. front matter לא השתנה ו-lint נקי. לא נותר ממצא major או critical פתוח; השאלות לאסף ברמת הכתיבה עדיין פתוחות."
+}

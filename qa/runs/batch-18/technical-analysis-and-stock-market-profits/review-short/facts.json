@@ -1,0 +1,79 @@
+{
+  "book": "technical-analysis-and-stock-market-profits",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-100 טענות, בלי עותק של הספר. כ-63 אומתו במקורות גלויים: רובן בפתיחה מחודשת של הכתובות ב-WebFetch, ומיעוטן לפי הערות האימות בלבד. כ-33 הן פירוט שמיוחס לסקירה ותואם לה. 0 סותרות מקור בעובדה מרכזית, 1 אינה מדויקת מול המקור, ו-3 בלי בסיס או בלי ייחוס. תולדות המהדורות, הביוגרפיה, מבנה הקורס וחמשת הציטוטים תקינים. הממצא המהותי: הסיכום אומר שמקומן של התבניות בקורס אומת, ולא כך. שני ממצאים נוספים נוגעים לפרק המקורות. מספור הפסקאות לפי qa-lint: בשורות 17 ו-18 בקובץ חסרה שורה ריקה, ולכן שתי הפסקאות נספרות כאחת, ומפסקה 4 והלאה המספר נמוך באחד מזה שב-rewrite-map.json. כדאי להוסיף את השורה.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 7, "quote": "שמות התבניות ומקומן בקורס אומתו במקורות גלויים." },
+      "problem": "הצהרת אימות רחבה מדי. במקורות הגלויים אומתו חמש המשפחות וכותרות השיעורים. החלוקה של התבניות בין השיעורים לא נראתה בהם (הערות האימות, שורה 29), ושמות כמו מלבן, אי וארבעת סוגי הפערים לא אומתו (שורות 45, 46 ו-58). תוכן העניינים הגלוי מביא כותרות כלליות בלבד, בלי שמות תבניות.",
+      "evidence": { "url": "https://www.perlego.com/book/2194854/technical-analysis-and-stock-market-profits-harriman-definitive-edition-pdf", "excerpt": "Study III: IMPORTANT REVERSAL FORMATIONS CONTINUED" },
+      "proposal": { "old": "שמות התבניות ומקומן בקורס אומתו במקורות גלויים.", "new": "חמש המשפחות וכותרות השיעורים אומתו במקורות גלויים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "היא נראית קלה לזיהוי, ודווקא לכן נקבעו לה תנאים מחמירים." },
+      "problem": "הסיבה לתנאים אינה מופיעה אצל ברנדט, שמונה את התנאים בלי לנמק אותם. הסקירה מזהירה מהתלהבות מפסגות כפולות, אבל גם היא אינה אומרת שזו הסיבה לתנאים.",
+      "evidence": { "url": "https://www.peterlbrandt.com/wp-content/uploads/2018/01/Intro-to-Classical_Charting_101.pdf", "excerpt": "must be more than a month apart" },
+      "proposal": { "old": "היא נראית קלה לזיהוי, ודווקא לכן נקבעו לה תנאים מחמירים.", "new": "בקורס נקבעו לה תנאים מחמירים." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 13, "quote": "נסיגה ביניהם של עשרים אחוז או יותר ממחיר השיא" },
+      "problem": "בשתי קריאות של המקור בבדיקה הזאת הנוסח הוא עשרים אחוז, בלי \"או יותר\". בהערות האימות נרשם \"at least\", וזו כנראה פרשנות סבירה של דרישת מינימום, אבל לא לשון המקור.",
+      "evidence": { "url": "https://www.peterlbrandt.com/wp-content/uploads/2018/01/Intro-to-Classical_Charting_101.pdf", "excerpt": "the reaction between the first and second high must reduce price by 20% of the top value" },
+      "proposal": { "old": "נסיגה ביניהם של עשרים אחוז או יותר ממחיר השיא", "new": "נסיגה ביניהם של עשרים אחוז ממחיר השיא" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "קווי המגמה, בשיעור השמיני, הם הכלי הפשוט ביותר בקורס." },
+      "problem": "הדירוג \"הפשוט ביותר בקורס\" אינו מופיע בסקירה, בהערות האימות או במקורות שנפתחו. אומת רק שזה נושא השיעור השמיני.",
+      "evidence": { "url": "https://www.perlego.com/book/2194854/technical-analysis-and-stock-market-profits-harriman-definitive-edition-pdf", "excerpt": "Study VIII: TREND LINE ACTION" },
+      "proposal": { "old": "קווי המגמה, בשיעור השמיני, הם הכלי הפשוט ביותר בקורס.", "new": "השיעור השמיני עוסק בקווי מגמה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "גרף חודשי מראה היכן נמצאת המניה בתוך מהלך של שנים" },
+      "problem": "הטענה על הגרף החודשי ועל אי התאמתו לעיתוי מגיעה מן הסקירה בלבד (עמוד 23), ואין לה ייחוס. במקורות הגלויים אומתה רק כותרת השיעור. ההצהרה בפסקה 7 מכסה את מבנה התבניות, ולא את הנושא הזה.",
+      "evidence": { "url": "https://www.perlego.com/book/2194854/technical-analysis-and-stock-market-profits-harriman-definitive-edition-pdf", "excerpt": "Study XI: USE OF LONG-TERM CHARTS, AVERAGES AND GROUPS" },
+      "proposal": { "old": "גרף חודשי מראה היכן נמצאת המניה", "new": "לפי הסקירה, גרף חודשי מראה היכן נמצאת המניה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 0, "quote": "במקורות אחרים מופיעים לעיתים תאריכים אחרים." },
+      "problem": "פרק המקורות, לא טקסט מוקרא. MacRae, שמופיע ברשימת המקורות, כותב ששאבאקר מת ב-1938, והגוף אומר 1935. השנה שבגוף נכונה לפי הביוגרף Schade, אבל הסתירה אינה מצוינת.",
+      "evidence": { "url": "https://cmtassociation.org/wp-content/uploads/2025/08/MTA04May.pdf", "excerpt": "When Schabacker died in 1935, Edwards took over Schabacker's papers" },
+      "proposal": { "old": "במקורות אחרים מופיעים לעיתים תאריכים אחרים.", "new": "במקורות אחרים מופיעים לעיתים תאריכים אחרים. גם שנת הפטירה, 1935, היא לפי Schade; במאמר של MacRae כתוב 1938." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 0, "quote": "https://fhmagazine.org/financial-history-issue-114-summer-2015/0717636001440076157/p32" },
+      "problem": "פרק המקורות. הקישור מוביל לעמוד 32, שבו פרטי הקורס והספרים. ההצטיינות בפרינסטון, הבנק הפדרלי, המדד שמגיע עד 1872 והמאמר הראשון בפורבס נמצאים בעמוד 31, שאינו מקושר.",
+      "evidence": { "url": "https://fhmagazine.org/financial-history-issue-114-summer-2015/0717636001440076157/p31", "excerpt": "constructed a stock market index of representative stocks that went back to 1872" },
+      "proposal": { "old": "Financial History 114, Summer 2015](https://fhmagazine.org/financial-history-issue-114-summer-2015/0717636001440076157/p32)", "new": "Financial History 114, Summer 2015, p. 32](https://fhmagazine.org/financial-history-issue-114-summer-2015/0717636001440076157/p32), and [p. 31](https://fhmagazine.org/financial-history-issue-114-summer-2015/0717636001440076157/p31)" },
+      "confidence": 0.9
+    }
+  ]
+}

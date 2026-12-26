@@ -1,0 +1,129 @@
+{
+  "book": "technical-analysis-for-dummies",
+  "reviewer": "coverage",
+  "scores": { "coverage": 4, "structure": 4 },
+  "summary": "מבנה הספר: תוכן העניינים של המהדורה השנייה ב-O'Reilly (שישה חלקים, עשרים פרקים ונספח; כותרות הסעיפים בעמוד מוצגות רק עד תחילת פרק 2), בצירוף פתיחות פרקים 1, 5 ו-16, תוכן העניינים של המהדורה השלישית ושני מאמרי רשימות של המחברת, וטבלת האימות בהערות. הכיסוי נמדד מול מה שיש לו בסיס בהערות. הרעיונות המרכזיים: מטרת השיטה (ניהול סיכון ורווח; פסקה 4), קהל, היצע וביקוש וחזרה לממוצע (8-10), סנטימנט וקיצון (14-17), מגמה ומגמתיות (6), אינדיקטורים ובדיקה לאחור (18-21), ניהול העסקה ועצירות (22-28), עמודות, נרות, תבניות, קווים ותעלות (29-49), ממוצעים, מומנטום, תנודתיות ונקודה וספרה (50-65), שילוב כלים ותוחלת (66-70), העמדה על מערכות מסחר (71-75). כולם מכוסים, ופרקים 18-20 מכוסים בפסקאות 76-81. לא חסר רעיון מרכזי שיש לו בסיס. הפרופורציות סבירות. מספר המילים: 4,414 (נמסר על ידי המתזמר), בטווח. ספירת הפסקאות כאן היא 82, כי פסקאות 167 ו-168 בשורות הקובץ אינן מופרדות בשורה ריקה. יש פתיחה עם שם, מחברת ומהדורה, ויש סיום מסכם.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "וכבר בפרק הראשון יש חלק שמסביר למה היא עובדת, ולמה לא תמיד." },
+      "problem": "הסיכום מבטיח הסבר למה השיטה עובדת ולמה לא תמיד, ואינו נותן אותו בשום מקום. המאזין יוצא עם שאלה פתוחה. בחלק הפתוח של פרק 1 ההסבר עצמו אינו מופיע, ולכן אין להשלים אותו.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/technical-analysis-for/9781118011010/05_9780470888001-ch01.xhtml", "excerpt": "review why technical analysis works (and why sometimes it doesn't)" },
+      "proposal": { "old": "היא אינה מציגה את השיטה כחסינה, וכבר בפרק הראשון יש חלק שמסביר למה היא עובדת, ולמה לא תמיד.", "new": "היא אינה מציגה את השיטה כחסינה, וההסתייגויות שלה יופיעו בהמשך הסיכום." },
+      "confidence": 0.75
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "style",
+      "location": { "paragraph": 10, "quote": "באותו פרק מופיע רעיון החזרה לממוצע." },
+      "problem": "ההתפלגות הנורמלית היא כותרת בפרק 2, ואינה נזכרת. די בהזכרה. אין להוסיף הסבר שאינו בסקירה.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/technical-analysis-for/9781118011010/toc.xhtml", "excerpt": "Figuring Out What's Normal: Considering the Normal ..." },
+      "proposal": { "old": "באותו פרק מופיע רעיון החזרה לממוצע.", "new": "באותו פרק נזכרת ההתפלגות הנורמלית מן הסטטיסטיקה, ומופיע רעיון החזרה לממוצע." },
+      "confidence": 0.6
+    },
+    {
+      "id": "coverage-03",
+      "dimension": "coverage",
+      "severity": "style",
+      "location": { "paragraph": 77, "quote": "ונכונות להתמודד עם מעט מתמטיקה." },
+      "problem": "ברשימה המאוחרת של עשרת הסודות יש גם כלל שלפיו הכניסה חשובה לא פחות מן היציאה. הוא אינו בסיכום, אף שהוא משלים את הדיון בניהול העסקה.",
+      "evidence": { "url": "https://www.dummies.com/article/business-careers-money/personal-finance/investing/investment-vehicles/stocks/10-secrets-of-the-top-technical-traders-266127/", "excerpt": "Entries count as much as exits" },
+      "proposal": { "old": "ונכונות להתמודד עם מעט מתמטיקה.", "new": "ונכונות להתמודד עם מעט מתמטיקה, וכן הכלל שנקודת הכניסה חשובה לא פחות מן היציאה." },
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "קפיצה במחזור יכולה ללוות פריצה מוצלחת, אבל גם פריצה שנדחתה." },
+      "problem": "המונח פריצה מופיע כאן לראשונה, ומוסבר רק בפסקה 47.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/technical-analysis-for/9781118011010/toc.xhtml", "excerpt": "Chapter 11: Transforming Channels into Forecasts" },
+      "proposal": { "old": "קפיצה במחזור יכולה ללוות פריצה מוצלחת, אבל גם פריצה שנדחתה.", "new": "קפיצה במחזור יכולה ללוות פריצה, כלומר יציאה של המחיר מאזור שבו נע, בין שהפריצה מצליחה ובין שהיא נדחית." },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "היא מדגימה זאת במעבר של ממוצעים נעים זה מעל זה." },
+      "problem": "ממוצע נע נזכר כאן לראשונה, ומוסבר רק בפסקה 50.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/technical-analysis-for/9781118011010/toc.xhtml", "excerpt": "Chapter 12: Using Dynamic Lines" },
+      "proposal": { "old": "היא מדגימה זאת במעבר של ממוצעים נעים זה מעל זה.", "new": "היא מדגימה זאת בממוצעים נעים, ממוצעי מחירים שמתעדכנים בכל תקופה, ובמעבר של אחד מהם מעל השני." },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "ואילו שבירה של תמיכה נוגעת לכל החלקים יחד" },
+      "problem": "תמיכה מופיעה כאן לראשונה, ומוסברת רק בפסקה 44.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/technical-analysis-for/9781118011010/toc.xhtml", "excerpt": "Chapter 10: Drawing Trendlines" },
+      "proposal": { "old": "ואילו שבירה של תמיכה נוגעת לכל החלקים יחד", "new": "ואילו שבירה של תמיכה, רמה שבה ירידות נבלמו, נוגעת לכל החלקים יחד" },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "היא מציעה תוכנית של חמישה צעדים לבנייתם," },
+      "problem": "הסיכום מכריז על חמישה צעדים ואינו מונה אותם, ואינו אומר למה. לפי ההערות הצעדים לא נראו, ולכן די לומר זאת.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/technical-analysis-for/9781118011010/10_9780470888001-ch05.xhtml", "excerpt": "Creating trading rules: The five-step plan" },
+      "proposal": { "old": "היא מציעה תוכנית של חמישה צעדים לבנייתם,", "new": "היא מציעה תוכנית של חמישה צעדים לבנייתם, שפירוטם אינו מופיע בחומר שעליו נשען הסיכום," },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-05",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 78, "quote": "ברשימה מאוחרת יותר באתר הסדרה מופיעים גם תמיכה והתנגדות" },
+      "problem": "חסרה שורה ריקה לפני המשפט. שתי פסקאות (הדוגמה מפרק 19 והרשימה המאוחרת) מתאחדות לאחת, ו-rewrite-map סופר אותן כשתיים (83 מול 82).",
+      "evidence": { "url": "https://www.dummies.com/article/business-careers-money/personal-finance/investing/investment-vehicles/stocks/10-rules-for-working-with-market-indicators-266122/", "excerpt": "10 Rules for Working with Market Indicators (a separate later list)" },
+      "proposal": { "old": "המהלך הסתיים.\nברשימה מאוחרת יותר", "new": "המהלך הסתיים.\n\nברשימה מאוחרת יותר" },
+      "confidence": 0.95
+    },
+    {
+      "id": "structure-06",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 4, "quote": "גם מבנה הספר מעיד על סדר העדיפויות." },
+      "problem": "בהמשך נאמר החלק השני, השלישי, הרביעי והחמישי, אבל המאזין לא שמע קודם שהספר מחולק לחלקים.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/technical-analysis-for/9781118011010/toc.xhtml", "excerpt": "Part I: Defining Technical Analysis ... Part VI: The Part of Tens" },
+      "proposal": { "old": "גם מבנה הספר מעיד על סדר העדיפויות.", "new": "הספר בנוי משישה חלקים, וגם הסדר שלהם מעיד על העדיפויות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-07",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 63, "quote": "מרחק שמתאים לנכס רגוע יהיה קטן מדי לנכס סוער." },
+      "problem": "הרעיון שעצירה לנכס סוער צריכה מרחק גדול יותר כבר נאמר בפסקה 26, ומשתמע גם מן המשפט הקודם בפסקה זו.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/technical-analysis-for/9781118011010/toc.xhtml", "excerpt": "Chapter 14: Estimating Volatility" },
+      "proposal": { "old": " מרחק שמתאים לנכס רגוע יהיה קטן מדי לנכס סוער.", "new": "" },
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-08",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "הספר ניתוח טכני למתחילים" },
+      "problem": "הסיכום ארוך מ-4,000 מילים. מוצעת חלוקה לפרקים.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/technical-analysis-for/9781118011010/toc.xhtml", "excerpt": "Part I: Defining Technical Analysis ... Part VI: The Part of Tens" },
+      "proposal": {
+        "chapters": [
+          { "title": "הספר, המחברת ומהי מגמה", "paragraph": 1 },
+          { "title": "הקהל והסנטימנט", "paragraph": 8 },
+          { "title": "אינדיקטורים וניהול העסקה", "paragraph": 18 },
+          { "title": "עמודות ונרות", "paragraph": 29 },
+          { "title": "תבניות, קווים ותעלות", "paragraph": 39 },
+          { "title": "ממוצעים, מומנטום ותנודתיות", "paragraph": 50 },
+          { "title": "שילוב כלים ומערכות מסחר", "paragraph": 66 },
+          { "title": "רשימות העשרה וסיכום", "paragraph": 76 }
+        ]
+      },
+      "confidence": 0.8
+    }
+  ]
+}

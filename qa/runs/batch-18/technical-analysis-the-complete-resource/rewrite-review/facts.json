@@ -1,0 +1,89 @@
+{
+  "book": "technical-analysis-the-complete-resource",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 56 הפסקאות נבדקו מול הקטעים בעותק המהדורה הראשונה (2007), כ-230 טענות בהערכה. שבע אינן תואמות במדויק את העותק, כולן minor: ייחוס, הכללה או הגדרה. ממצא style אחד מוסיף מידע לשאלה q2. לא נמצאה טענה שאינה ניתנת לאימות, וכל שאר המספרים, התאריכים, השמות, כיווני התנועה ושמונת הציטוטים תואמים. לא נמצא later-editions.json, ולכן לא נבדק proposed_he. שתי שליפות רשת, רק לפרטי המהדורות.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 1, "quote": "קירקפטריק ניהל בעבר קרן גידור, סחר באופציות והוציא עלון למשקיעים." },
+      "problem": "המילה 'בעבר' חלה במשפט גם על העלון. לפי הספר קירקפטריק עדיין הוציא אותו כשהספר נכתב; רק ניהול הקרן והמסחר באופציות מתוארים כעבר.",
+      "evidence": { "url": "book-copy", "line": "1003-1006", "excerpt": "Mr. Kirkpatrick still publishes a stock market newsletter that includes his award-winning listing of stocks. In the past, he has been a hedge fund manager" },
+      "proposal": { "old": "קירקפטריק ניהל בעבר קרן גידור, סחר באופציות והוציא עלון למשקיעים.", "new": "קירקפטריק ניהל בעבר קרן גידור וסחר באופציות, וכשנכתב הספר הוציא עלון למשקיעים." },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "בסקר משנת אלפיים וחמש דירגו מרצים ואנשי שוק עשרים נושאים, מאחת עד חמש." },
+      "problem": "לא נאמר מה דורג, והמאזין יבין שזה ציון להערכת הנושא. המרצים דירגו כמה זמן הם מקדישים לנושא בכיתה, ואנשי השוק דירגו עד כמה הם משתמשים בו בעבודה.",
+      "evidence": { "url": "book-copy", "line": "2188-2194", "excerpt": "\"1\" indicating that they spent very little time in class on the material and \"5\" indicating that they spent considerable time on the topic" },
+      "proposal": { "old": "בסקר משנת אלפיים וחמש דירגו מרצים ואנשי שוק עשרים נושאים, מאחת עד חמש.", "new": "בסקר משנת אלפיים וחמש דירגו מרצים, מאחת עד חמש, כמה זמן הם מקדישים בכיתה לכל אחד מעשרים נושאים. אנשי שוק דירגו כמה הם משתמשים בכל נושא בעבודתם." },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "רבים לועגים לה, אבל לפי הספר היא מן התבניות האמינות והרווחיות." },
+      "problem": "לפי הספר הלעג מופנה אל הניתוח הטכני כולו, ושם התבנית משמש לשם כך. הספר אינו אומר שלועגים לתבנית עצמה.",
+      "evidence": { "url": "book-copy", "line": "13182-13183", "excerpt": "Its name is often used when ridiculing technical analysis, yet its profitability is very high, relative to other patterns" },
+      "proposal": { "old": "רבים לועגים לה, אבל לפי הספר היא", "new": "את שמה מזכירים לא פעם כשלועגים לניתוח הטכני, אבל לפי הספר היא" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "הן מופיעות כמעט בכל מפנה, אבל" },
+      "problem": "הספר אומר 'רוב' נקודות המפנה, לא 'כמעט כל'.",
+      "evidence": { "url": "book-copy", "line": "14367-14369", "excerpt": "Although most market turning points include one or more of the short-term patterns covered in this chapter" },
+      "proposal": { "old": "הן מופיעות כמעט בכל מפנה, אבל", "new": "הן מופיעות ברוב המפנים, אבל" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "מסחר ממוחשב, שאינו מעיד בהכרח על המגמה" },
+      "problem": "הנתון (כחמישים וחמישה אחוזים באלפיים וארבע) הוא על program trading. הספר מגדיר אותו כאן כארביטראז' בין סלי מניות, חוזים על מדדים ואופציות, לא כמסחר ממוחשב בכלל. ההגדרה היא גם הסיבה שהמחזור אינו מעיד על המגמה.",
+      "evidence": { "url": "book-copy", "line": "15655-15658", "excerpt": "This arbitrage is known as program trading, and as of 2004, it accounted for approximately 55% of all traded volume on the New York Stock Exchange" },
+      "proposal": { "old": "מסחר ממוחשב, שאינו מעיד בהכרח על המגמה", "new": "ארביטראז' בין סלי מניות, חוזים על מדדים ואופציות, שאינו מעיד בהכרח על המגמה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "שעל עבודתו נשען רוב הפרק, הראה שעוצמת הגלים משתנה מהר, ואורכם משתנה לאט יותר." },
+      "problem": "ייחוס לא מדויק. הספר מייחס להרסט את עקרון ה'שונות' (הפרמטרים אינם קבועים). ההבחנה בין עוצמה שמשתנה מהר לאורך שמשתנה לאט כתובה בקול המחברים, בלשון זהירה. גם 'רוב הפרק' אינו כתוב: סיכום הפרק מונה יחד את הרסט, אהלרס, טילמן ואחרים.",
+      "evidence": { "url": "book-copy", "line": "17288-17295 (וגם 17539, 18064)", "excerpt": "Hurst calls this the principle of \"variation.\" ... Amplitude appears to change quickly at times, but period appears to change more slowly." },
+      "proposal": { "old": "שעל עבודתו נשען רוב הפרק, הראה שעוצמת הגלים משתנה מהר, ואורכם משתנה לאט יותר.", "new": "שהספר מכנה אבי ניתוח המחזורים בשוק המניות, קבע שתכונות הגלים אינן קבועות. המחברים מוסיפים שעוצמת הגלים משתנה לפעמים מהר, ואורכם משתנה לאט יותר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "שלושה כללים מגדירים את החמישה." },
+      "problem": "הספר מונה שישה כללים לגלי הדחף. שלושת הכללים שבסיכום הם הגרסה המפושטת של קוני בראון, והסיכום מציג אותם כהגדרה של התאוריה. תוכן שלושת הכללים עצמו נכון.",
+      "evidence": { "url": "book-copy", "line": "18230, 18550-18555", "excerpt": "The six rules for impulse waves are as follows ... She simplifies Elliott's basic rules into a five-wave pattern" },
+      "proposal": { "old": "שלושה כללים מגדירים את החמישה.", "new": "הסוחרת קוני בראון, שהספר מביא, מצמצמת את הכללים של החמישה לשלושה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 0, "quote": "note: מהדורה שנייה; ספר הלימוד של תעודת CMT" },
+      "problem": "מידע נוסף לשאלה q2, לא ממצא חדש. דף הספר ב-O'Reilly מתאר את המהדורה השנייה (נובמבר 2010) כמלווה הרשמי של תוכנית CMT. בעותק של המהדורה הראשונה התוכנית נזכרת (שורות 1250-1253), אך לא נאמר שהספר הוא ספר הלימוד שלה. לכן ההערה מתאימה למהדורה השנייה, ולא למהדורה שממנה נכתב הסיכום. דף InformIT מאשר זכויות יוצרים 2007 למהדורה הראשונה, אף שיצאה לאור ב-18 באוגוסט 2006.",
+      "evidence": { "url": "https://www.oreilly.com/library/view/-/9780132599580/", "excerpt": "Selected by the Market Technicians Association as the official companion to its prestigious", "secondary_url": "https://informit.com/store/technical-analysis-the-complete-resource-for-financial-9780131531130", "secondary_excerpt": "Published Aug 18, 2006 by FT Press" },
+      "proposal": "להכריע במסגרת q2. הממצא תומך בהמלצה לעדכן את year ואת note יחד.",
+      "confidence": 0.85
+    }
+  ]
+}

@@ -7718,7 +7718,7 @@ people:
   - en: "Kathy Lien"
     he: "קתי ליין"
     variants: []
-    scope: ["the-little-book-of-currency-trading", "the-sensible-guide-to-forex"]
+    scope: ["day-trading-and-swing-trading-the-currency-market", "millionaire-traders", "the-little-book-of-currency-trading", "the-sensible-guide-to-forex"]
     seen: [0]
     status: draft
     why: "as author_he; pronunciation unverified, listen to a sample before recording (נוסף מ-batch-11, the-little-book-of-currency-trading)"
@@ -8560,7 +8560,7 @@ people:
   - en: "Rob Booker"
     he: "רוֹבּ בּוּקֶר"
     variants: []
-    scope: ["adventures-of-a-currency-trader"]
+    scope: ["adventures-of-a-currency-trader", "millionaire-traders"]
     seen: [0]
     status: draft
     why: "בטקסט המוקרא תמיד בניקוד, כדי שלא ייקרא כמו המילים 'רוב' ו'בוקר'. ב-author_he בלי ניקוד. (נוסף מ-batch-13, adventures-of-a-currency-trader)"
@@ -9675,6 +9675,497 @@ people:
     seen: [0]
     status: draft
     why: "חברת הקזינו (נוסף מ-batch-19, investment-valuation)"
+  # --- batch-18 (26.12.2026) ---
+  - en: "David Lucas"
+    he: "דיוויד לוקאס"
+    variants: []
+    scope: ["trade-your-way-to-financial-freedom"]
+    seen: [0]
+    status: draft
+    why: "שותפו של לבו; לא רוברט לוקאס הכלכלן (נוסף מ-batch-18, trade-your-way-to-financial-freedom)"
+  - en: "Jerry Toepke"
+    he: "ג'רי טופקה"
+    variants: []
+    scope: ["trade-your-way-to-financial-freedom"]
+    seen: [0]
+    status: draft
+    why: "ההגייה לא אומתה (נוסף מ-batch-18, trade-your-way-to-financial-freedom)"
+  - en: "Louis Mendelsohn"
+    he: "לואיס מנדלסון"
+    variants: []
+    scope: ["trade-your-way-to-financial-freedom"]
+    seen: [0]
+    status: draft
+    why: "קשרים בין שווקים (נוסף מ-batch-18, trade-your-way-to-financial-freedom)"
+  - en: "Ray Kelly (arbitrage)"
+    he: "ריי קֶלִי"
+    variants: []
+    scope: ["trade-your-way-to-financial-freedom"]
+    seen: [0]
+    status: draft
+    why: "כותב חלק הארביטראז' (נוסף מ-batch-18, trade-your-way-to-financial-freedom)"
+  - en: "Mike Rawson"
+    he: "מייק רוֹסוֹן"
+    variants: []
+    scope: ["the-new-trading-for-a-living", "trade-your-way-to-financial-freedom"]
+    seen: [0]
+    status: draft
+    why: "7 Circles בגוף מנוקד 1 פעמים ובלי ניקוד 1. (נוסף מ-batch-18, trade-your-way-to-financial-freedom)"
+  - en: "R-multiple"
+    he: "מכפלות סיכון"
+    variants: []
+    scope: ["trade-your-way-to-financial-freedom"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-18, trade-your-way-to-financial-freedom)"
+  - en: "Roy Shapiro"
+    he: "רוי שפירו"
+    variants: []
+    scope: ["the-new-trading-for-a-living"]
+    seen: [0]
+    status: draft
+    why: "פסיכולוג מניו יורק (נוסף מ-batch-18, the-new-trading-for-a-living)"
+  - en: "Brenda Jubin"
+    he: "ברנדה ג'ובין"
+    variants: []
+    scope: ["long-term-secrets-to-short-term-trading", "naked-forex", "the-new-trading-for-a-living"]
+    seen: [0]
+    status: draft
+    why: "הגייה לא אומתה (נוסף מ-batch-18, the-new-trading-for-a-living)"
+  - en: "Debashis Basu"
+    he: "דבשיש באסו"
+    variants: []
+    scope: ["the-new-trading-for-a-living"]
+    seen: [0]
+    status: draft
+    why: "הגייה לא אומתה (נוסף מ-batch-18, the-new-trading-for-a-living)"
+  - en: "Callum Henderson"
+    he: "קאלום הנדרסון"
+    variants: []
+    scope: ["currency-strategy"]
+    seen: [0]
+    status: draft
+    why: "כמו author_he; ההגייה לא אומתה, להאזין לדגימה (נוסף מ-batch-18, currency-strategy)"
+  - en: "Charles D. Kirkpatrick"
+    he: "צ'רלס קירקפטריק"
+    variants: []
+    scope: ["technical-analysis-the-complete-resource"]
+    seen: [0]
+    status: draft
+    why: "As in author_he. (נוסף מ-batch-18, technical-analysis-the-complete-resource)"
+  - en: "Julie R. Dahlquist"
+    he: "ג'ולי דלקוויסט"
+    variants: []
+    scope: ["technical-analysis-the-complete-resource"]
+    seen: [0]
+    status: draft
+    why: "As in author_he. (נוסף מ-batch-18, technical-analysis-the-complete-resource)"
+  - en: "Didier Sornette"
+    he: "דידייה סורנט"
+    variants: []
+    scope: ["technical-analysis-the-complete-resource"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-18, technical-analysis-the-complete-resource)"
+  - en: "Ned Davis Research"
+    he: "נד דייוויס ריסרצ'"
+    variants: []
+    scope: ["technical-analysis-the-complete-resource"]
+    seen: [0]
+    status: draft
+    why: "research firm. (נוסף מ-batch-18, technical-analysis-the-complete-resource)"
+  - en: "Arthur Merrill"
+    he: "ארט מריל"
+    variants: []
+    scope: ["technical-analysis-the-complete-resource"]
+    seen: [0]
+    status: draft
+    why: "the book also calls him Art Merrill. (נוסף מ-batch-18, technical-analysis-the-complete-resource)"
+  - en: "B. F. Skinner"
+    he: "סקינר"
+    variants: []
+    scope: ["technical-analysis-the-complete-resource"]
+    seen: [0]
+    status: draft
+    why: "psychologist. (נוסף מ-batch-18, technical-analysis-the-complete-resource)"
+  - en: "Herbert Riedel"
+    he: "הרברט רידל"
+    variants: []
+    scope: ["technical-analysis-the-complete-resource"]
+    seen: [0]
+    status: draft
+    why: "pronunciation not verified. (נוסף מ-batch-18, technical-analysis-the-complete-resource)"
+  - en: "Desmond MacRae"
+    he: "דזמונד מַקְרֵיי"
+    variants: []
+    scope: ["technical-analysis-and-stock-market-profits"]
+    seen: [0]
+    status: draft
+    why: "עיתונאי שסקר את הספר (נוסף מ-batch-18, technical-analysis-and-stock-market-profits)"
+  - en: "Barbara Rockefeller"
+    he: "ברברה רוקפלר"
+    variants: []
+    scope: ["technical-analysis-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "כמו author_he (נוסף מ-batch-18, technical-analysis-for-dummies)"
+  - en: "Brown Brothers Harriman"
+    he: "בראון בראדרס הַרִימן"
+    variants: []
+    scope: ["technical-analysis-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "בנק; לבדוק אם כבר יש צורה בסיכומים אחרים (נוסף מ-batch-18, technical-analysis-for-dummies)"
+  - en: "Gil Haller"
+    he: "גיל הֶלֶר"
+    variants: []
+    scope: ["long-term-secrets-to-short-term-trading"]
+    seen: [0]
+    status: draft
+    why: "מחבר The Haller Theory (נוסף מ-batch-18, long-term-secrets-to-short-term-trading)"
+  - en: "E. H. Harriman"
+    he: "הָארימן"
+    variants: []
+    scope: ["long-term-secrets-to-short-term-trading"]
+    seen: [0]
+    status: draft
+    why: "בגוף בשם המשפחה בלבד (נוסף מ-batch-18, long-term-secrets-to-short-term-trading)"
+  - en: "Andrea Unger"
+    he: "אנדריאה אונגר"
+    variants: []
+    scope: ["long-term-secrets-to-short-term-trading"]
+    seen: [0]
+    status: draft
+    why: "סוחר איטלקי, גבר (נוסף מ-batch-18, long-term-secrets-to-short-term-trading)"
+  - en: "Ifo Institute"
+    he: "מכון אִיפוֹ"
+    variants: []
+    scope: ["day-trading-and-swing-trading-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "סקר עסקים בגרמניה (נוסף מ-batch-18, day-trading-and-swing-trading-the-currency-market)"
+  - en: "Brian Dolan"
+    he: "בריאן דולן"
+    variants: []
+    scope: ["currency-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "כמו author_he; ההגייה לא אומתה, להאזין לדגימה (נוסף מ-batch-18, currency-trading-for-dummies)"
+  - en: "Kathleen Brooks"
+    he: "קתלין ברוקס"
+    variants: []
+    scope: ["currency-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "שותפה למהדורה השלישית (נוסף מ-batch-18, currency-trading-for-dummies)"
+  - en: "Mark Galant"
+    he: "מארק גלאנט"
+    variants: []
+    scope: ["currency-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "שותף למהדורה הראשונה; ההגייה לא אומתה (נוסף מ-batch-18, currency-trading-for-dummies)"
+  - en: "Bernard Baumohl"
+    he: "ברנרד באומול"
+    variants: []
+    scope: ["currency-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "מחבר ספר על מדדים כלכליים; ההגייה לא אומתה (נוסף מ-batch-18, currency-trading-for-dummies)"
+  - en: "FOREX.com"
+    he: "פורקס דוט קום"
+    variants: []
+    scope: ["currency-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "מקום העבודה של המחבר כשנכתב הספר (נוסף מ-batch-18, currency-trading-for-dummies)"
+  - en: "GAIN Capital"
+    he: "גיין קפיטל"
+    variants: []
+    scope: ["currency-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "החברה שפורקס דוט קום הייתה זרוע שלה (נוסף מ-batch-18, currency-trading-for-dummies)"
+  - en: "Sun Tzu"
+    he: "סון דְזֶה"
+    variants: []
+    scope: ["currency-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "אסטרטג צבאי סיני, נזכר פעם אחת (נוסף מ-batch-18, currency-trading-for-dummies)"
+  - en: "Alex Nekritin"
+    he: "אלכס נקריטין"
+    variants: []
+    scope: ["naked-forex"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-author_he; ההגייה לא אומתה (נוסף מ-batch-18, naked-forex)"
+  - en: "Walter Peters"
+    he: "וולטר פיטרס"
+    variants: []
+    scope: ["naked-forex"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-author_he (נוסף מ-batch-18, naked-forex)"
+  - en: "Dana Allen"
+    he: "דן אלן"
+    variants: []
+    scope: ["millionaire-traders"]
+    seen: [0]
+    status: draft
+    why: "מרואיין; שם מלא תמיד (נוסף מ-batch-18, millionaire-traders)"
+  - en: "Chuck Hays"
+    he: "צ'אק הייז"
+    variants: ["Chuck Hayes"]
+    scope: ["millionaire-traders"]
+    seen: [0]
+    status: draft
+    why: "מרואיין (נוסף מ-batch-18, millionaire-traders)"
+  - en: "Hoosain Harneker"
+    he: "הוסיין הַרְנֶקֶר"
+    variants: []
+    scope: ["millionaire-traders"]
+    seen: [0]
+    status: draft
+    why: "מרואיין; ההגייה לא אומתה (נוסף מ-batch-18, millionaire-traders)"
+  - en: "Franki Law"
+    he: "פרנקי לוֹ"
+    variants: []
+    scope: ["millionaire-traders"]
+    seen: [0]
+    status: draft
+    why: "תמיד בשם המלא ובניקוד, לפי audio-01. להאזין לדגימה (נוסף מ-batch-18, millionaire-traders)"
+  - en: "Indi Jones"
+    he: "אינדי ג'ונס"
+    variants: []
+    scope: ["millionaire-traders"]
+    seen: [0]
+    status: draft
+    why: "מרואיין (נוסף מ-batch-18, millionaire-traders)"
+  - en: "Roland Campbell"
+    he: "רולנד קמפבל"
+    variants: []
+    scope: ["millionaire-traders"]
+    seen: [0]
+    status: draft
+    why: "מרואיין (נוסף מ-batch-18, millionaire-traders)"
+  - en: "Tyrone Ball"
+    he: "טיירון בּוֹל"
+    variants: []
+    scope: ["millionaire-traders"]
+    seen: [0]
+    status: draft
+    why: "תמיד בשם המלא ובניקוד, לפי audio-02 (נוסף מ-batch-18, millionaire-traders)"
+  - en: "Ashkan Bolour"
+    he: "אשקן בולור"
+    variants: []
+    scope: ["millionaire-traders"]
+    seen: [0]
+    status: draft
+    why: "ההגייה לא אומתה (נוסף מ-batch-18, millionaire-traders)"
+  - en: "Paul Willette"
+    he: "פול וִילֶט"
+    variants: []
+    scope: ["millionaire-traders"]
+    seen: [0]
+    status: draft
+    why: "ההגייה לא אומתה (נוסף מ-batch-18, millionaire-traders)"
+  - en: "Marcelino Livian"
+    he: "מרסלינו ליביאן"
+    variants: []
+    scope: ["millionaire-traders"]
+    seen: [0]
+    status: draft
+    why: "ההגייה לא אומתה (נוסף מ-batch-18, millionaire-traders)"
+  - en: "Steven Ickow"
+    he: "סטיבן איקאו"
+    variants: []
+    scope: ["millionaire-traders"]
+    seen: [0]
+    status: draft
+    why: "ההגייה לא אומתה (נוסף מ-batch-18, millionaire-traders)"
+  - en: "Kyle Bass"
+    he: "קייל באס"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "כך כבר ב-the-art-of-value-investing (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Vanity Fair"
+    he: "וָאנִיטִי פייר"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "כך כבר ב-the-frackers (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Vatopaidi"
+    he: "וָאטוֹפֵּדִי"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "מנזר בהר אתוס בגוף מנוקד 1 פעמים ובלי ניקוד 1. (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Father Ephraim (Vatopaidi)"
+    he: "האב אפרים"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "אב המנזר (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Father Arsenios (Vatopaidi)"
+    he: "האב ארסניוס"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "נזיר במנזר (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "George Papaconstantinou"
+    he: "יורגוס פפאקונסטנטינו"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "שר האוצר של יוון בזמן המשבר (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Stefanos Manos"
+    he: "סטפנוס מאנוס"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "שר אוצר יווני לשעבר (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Geir Haarde"
+    he: "גייר הארדה"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "ראש ממשלת איסלנד בזמן הקריסה (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Morgan Kelly"
+    he: "מורגן קלי"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "כלכלן, University College Dublin (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Philip Ingram"
+    he: "פיליפ אינגרם"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "אנליסט במריל לינץ' (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Anglo Irish Bank"
+    he: "אנגלו איריש"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "בנק אירי (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Brian Lenihan"
+    he: "בריאן לֶנִיהַן"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "שר האוצר של אירלנד (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Joan Burton"
+    he: "ג'ואן ברטון"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "חברת פרלמנט אירית (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "IKB Deutsche Industriebank"
+    he: "איי קיי בי"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "בנק גרמני; ההגייה הגרמנית שונה (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Rhineland Funding"
+    he: "ריינלנד פאנדינג"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "הגוף מחוץ למאזן של IKB (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Alan Dundes"
+    he: "אלן דנדס"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "חוקר פולקלור (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Jörg Asmussen"
+    he: "יורג אסמוסן"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "בכיר במשרד האוצר הגרמני (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Arnold Schwarzenegger"
+    he: "ארנולד שוורצנגר"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "מושל קליפורניה לשעבר (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Joe Mathews"
+    he: "ג'ו מת'יוס"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "עיתונאי וחוקר של קליפורניה (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Mark Paul"
+    he: "מארק פול"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "עיתונאי וחוקר של קליפורניה (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Chuck Reed"
+    he: "צ'אק ריד"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "ראש עיריית סן חוזה (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Phil Batchelor"
+    he: "פיל באצ'לור"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "מנהל זמני של ולייהו (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Paige Meyer"
+    he: "פייג' מאייר"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "מפקד הכבאות של ולייהו (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Tracy Gordon"
+    he: "טרייסי גורדון"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "כלכלנית, Brookings (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Carlos Lozada"
+    he: "קרלוס לוזאדה"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "מבקר, Washington Post (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "Jeremiah Riemer"
+    he: "ג'רמיה רימר"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "מבקר, Dissent (נוסף מ-batch-18, boomerang-michael-lewis)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -10149,7 +10640,7 @@ terms:
   - en: "martingale"
     he: "מרטינגל"
     variants: []
-    scope: ["options-futures-and-other-derivatives"]
+    scope: ["options-futures-and-other-derivatives", "trade-your-way-to-financial-freedom"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-08, options-futures-and-other-derivatives)"
@@ -10199,7 +10690,7 @@ terms:
   - en: "kangaroo tail"
     he: "זנב הקנגורו"
     variants: []
-    scope: ["come-into-my-trading-room", "the-new-trading-for-a-living"]
+    scope: ["come-into-my-trading-room", "naked-forex", "the-new-trading-for-a-living"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-09, come-into-my-trading-room)"
@@ -10255,7 +10746,7 @@ terms:
   - en: "risk appetite"
     he: "תיאבון לסיכון"
     variants: []
-    scope: ["currency-trading-and-intermarket-analysis"]
+    scope: ["currency-strategy", "currency-trading-and-intermarket-analysis"]
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-09, currency-trading-and-intermarket-analysis)"
@@ -12849,7 +13340,7 @@ terms:
   - en: "eBay"
     he: "אי ביי"
     variants: []
-    scope: ["trend-trading-for-a-living"]
+    scope: ["technical-analysis-for-dummies", "trend-trading-for-a-living"]
     seen: [0]
     status: draft
     why: "as in eboys and mastering-the-trade; three other books use איביי (נוסף מ-batch-12, trend-trading-for-a-living)"
@@ -13108,7 +13599,7 @@ terms:
   - en: "cost averaging down"
     he: "מיצוע כלפי מטה"
     variants: []
-    scope: ["how-to-day-trade-for-a-living", "the-market-guys-five-points-for-trading-success"]
+    scope: ["how-to-day-trade-for-a-living", "millionaire-traders", "the-market-guys-five-points-for-trading-success"]
     seen: [0]
     status: draft
     why: "opposed to dollar-cost averaging, מיצוע עלות (נוסף מ-batch-12, the-market-guys-five-points-for-trading-success)"
@@ -13389,7 +13880,7 @@ terms:
   - en: "catalyst (stocks)"
     he: "זרז"
     variants: []
-    scope: ["swing-trading-for-dummies"]
+    scope: ["naked-forex", "swing-trading-for-dummies"]
     seen: [0]
     status: draft
     why: "event that makes investors revalue a share (נוסף מ-batch-13, swing-trading-for-dummies)"
@@ -15387,7 +15878,7 @@ terms:
   - en: "Opening Range Breakout"
     he: "פריצה של טווח הפתיחה"
     variants: []
-    scope: ["how-to-day-trade-for-a-living"]
+    scope: ["a-complete-guide-to-technical-trading-tactics", "how-to-day-trade-for-a-living"]
     seen: [0]
     status: draft
     why: "From the existing forms פריצה and טווח הפתיחה. (נוסף מ-batch-16, how-to-day-trade-for-a-living)"
@@ -15757,3 +16248,529 @@ terms:
     seen: [0]
     status: draft
     why: "במילון יש 'ערך פירוק' לגרהם (נוסף מ-batch-19, investment-valuation)"
+  # --- batch-18 (26.12.2026) ---
+  - en: "initial risk, R (Tharp)"
+    he: "הסיכון ההתחלתי"
+    variants: []
+    scope: ["trade-your-way-to-financial-freedom"]
+    seen: [0]
+    status: draft
+    why: "האות נכתבת אר (נוסף מ-batch-18, trade-your-way-to-financial-freedom)"
+  - en: "setup (Tharp)"
+    he: "תנאי הכנה"
+    variants: []
+    scope: ["trade-your-way-to-financial-freedom"]
+    seen: [0]
+    status: draft
+    why: "תנאי שקודם לכניסה (נוסף מ-batch-18, trade-your-way-to-financial-freedom)"
+  - en: "lotto bias"
+    he: "הטיית הלוטו"
+    variants: []
+    scope: ["trade-your-way-to-financial-freedom"]
+    seen: [0]
+    status: draft
+    why: "תחושת שליטה מכוח הבחירה (נוסף מ-batch-18, trade-your-way-to-financial-freedom)"
+  - en: "Gallacher (futures author)"
+    he: "גלאכר"
+    variants: []
+    scope: ["trade-your-way-to-financial-freedom"]
+    seen: [0]
+    status: draft
+    why: "ההגייה לא אומתה (נוסף מ-batch-18, trade-your-way-to-financial-freedom)"
+  - en: "MACD-Histogram"
+    he: "ההיסטוגרמה"
+    variants: []
+    scope: ["the-new-trading-for-a-living"]
+    seen: [0]
+    status: draft
+    why: "אחרי הצגת המתנד המלא (נוסף מ-batch-18, the-new-trading-for-a-living)"
+  - en: "Directional System"
+    he: "המערכת הכיוונית"
+    variants: []
+    scope: ["the-new-trading-for-a-living"]
+    seen: [0]
+    status: draft
+    why: "של וולס ויילדר (נוסף מ-batch-18, the-new-trading-for-a-living)"
+  - en: "Indicator Seasons"
+    he: "עונות"
+    variants: []
+    scope: ["the-new-trading-for-a-living"]
+    seen: [0]
+    status: draft
+    why: "אביב, קיץ, סתיו, חורף (נוסף מ-batch-18, the-new-trading-for-a-living)"
+  - en: "Factor of Five"
+    he: "גורם החמש"
+    variants: []
+    scope: ["the-new-trading-for-a-living"]
+    seen: [0]
+    status: draft
+    why: "היחס בין טווחי זמן (נוסף מ-batch-18, the-new-trading-for-a-living)"
+  - en: "Bull Power"
+    he: "כוח השוורים"
+    variants: []
+    scope: ["the-new-trading-for-a-living"]
+    seen: [0]
+    status: draft
+    why: "חלק מקרן אלדר (נוסף מ-batch-18, the-new-trading-for-a-living)"
+  - en: "Bear Power"
+    he: "כוח הדובים"
+    variants: []
+    scope: ["the-new-trading-for-a-living"]
+    seen: [0]
+    status: draft
+    why: "חלק מקרן אלדר (נוסף מ-batch-18, the-new-trading-for-a-living)"
+  - en: "businessman's risk"
+    he: "סיכון עסקי"
+    variants: []
+    scope: ["the-new-trading-for-a-living"]
+    seen: [0]
+    status: draft
+    why: "לפי come-into-my-trading-room (נוסף מ-batch-18, the-new-trading-for-a-living)"
+  - en: "minus-sum game"
+    he: "משחק סכום שלילי"
+    variants: []
+    scope: ["the-new-trading-for-a-living"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-18, the-new-trading-for-a-living)"
+  - en: "black box"
+    he: "קופסה שחורה"
+    variants: []
+    scope: ["the-new-trading-for-a-living"]
+    seen: [0]
+    status: draft
+    why: "לצד ארגז כלים וקופסה אפורה (נוסף מ-batch-18, the-new-trading-for-a-living)"
+  - en: "Rorschach test"
+    he: "מבחן כתמי הדיו של רורשאך"
+    variants: []
+    scope: ["the-new-trading-for-a-living"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-18, the-new-trading-for-a-living)"
+  - en: "animal spirits (Keynes)"
+    he: "רוחות חייתיות"
+    variants: []
+    scope: ["currency-strategy"]
+    seen: [0]
+    status: draft
+    why: "כמו שם הספר animal-spirits באתר (נוסף מ-batch-18, currency-strategy)"
+  - en: "currency board"
+    he: "לוח מטבע"
+    variants: []
+    scope: ["currency-strategy"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-globalizing-capital (נוסף מ-batch-18, currency-strategy)"
+  - en: "J-curve"
+    he: "עקומת ג'יי"
+    variants: []
+    scope: ["currency-strategy"]
+    seen: [0]
+    status: draft
+    why: "האות הלועזית נכתבת כפי שהיא נשמעת (נוסף מ-batch-18, currency-strategy)"
+  - en: "tracking error"
+    he: "סטיית עקיבה"
+    variants: []
+    scope: ["currency-strategy"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-trillions (נוסף מ-batch-18, currency-strategy)"
+  - en: "signal grid (Henderson)"
+    he: "רשת איתותים"
+    variants: []
+    scope: ["currency-strategy"]
+    seen: [0]
+    status: draft
+    why: "המסגרת של פרק 10 (נוסף מ-batch-18, currency-strategy)"
+  - en: "budget rate"
+    he: "שער התקציב"
+    variants: []
+    scope: ["currency-strategy"]
+    seen: [0]
+    status: draft
+    why: "שער פנימי לתכנון בחברה (נוסף מ-batch-18, currency-strategy)"
+  - en: "translation risk"
+    he: "סיכון תרגום"
+    variants: []
+    scope: ["currency-strategy"]
+    seen: [0]
+    status: draft
+    why: "תרגום למטבע הדיווח (נוסף מ-batch-18, currency-strategy)"
+  - en: "Cheol-Ho Park and Scott Irwin"
+    he: "פארק ואירווין"
+    variants: []
+    scope: ["technical-analysis-the-complete-resource"]
+    seen: [0]
+    status: draft
+    why: "surnames only in the text. (נוסף מ-batch-18, technical-analysis-the-complete-resource)"
+  - en: "Richard J. Bauer, Jr."
+    he: "ריצ'רד באואר"
+    variants: []
+    scope: ["technical-analysis-the-complete-resource"]
+    seen: [0]
+    status: draft
+    why: "wrote Appendix A. (נוסף מ-batch-18, technical-analysis-the-complete-resource)"
+  - en: "fat tails"
+    he: "זנבות עבים"
+    variants: []
+    scope: ["technical-analysis-the-complete-resource"]
+    seen: [0]
+    status: draft
+    why: "Extreme events in a distribution. (נוסף מ-batch-18, technical-analysis-the-complete-resource)"
+  - en: "law of percentages"
+    he: "חוק האחוזים"
+    variants: []
+    scope: ["technical-analysis-the-complete-resource"]
+    seen: [0]
+    status: draft
+    why: "A 20% loss needs a 25% gain. (נוסף מ-batch-18, technical-analysis-the-complete-resource)"
+  - en: "broadening top (Schabacker)"
+    he: "הפסגה המתרחבת"
+    variants: []
+    scope: ["technical-analysis-and-stock-market-profits"]
+    seen: [0]
+    status: draft
+    why: "במילון broadening formation הוא תבנית מתרחבת; כאן שם משפחת ההיפוך (נוסף מ-batch-18, technical-analysis-and-stock-market-profits)"
+  - en: "inverted triangle (Schabacker)"
+    he: "המשולש ההפוך"
+    variants: []
+    scope: ["technical-analysis-and-stock-market-profits"]
+    seen: [0]
+    status: draft
+    why: "משולש שמתרחב במקום להתכנס (נוסף מ-batch-18, technical-analysis-and-stock-market-profits)"
+  - en: "cradle (Schabacker)"
+    he: "עריסה"
+    variants: []
+    scope: ["technical-analysis-and-stock-market-profits"]
+    seen: [0]
+    status: draft
+    why: "מפגש של שני קווי מגמה מתכנסים; במילון יש Cradle Trade באותה צורה (נוסף מ-batch-18, technical-analysis-and-stock-market-profits)"
+  - en: "two-days-away rule (Schabacker)"
+    he: "כלל של שני ימי ריחוק"
+    variants: []
+    scope: ["technical-analysis-and-stock-market-profits"]
+    seen: [0]
+    status: draft
+    why: "כלל להזזת עצירה (נוסף מ-batch-18, technical-analysis-and-stock-market-profits)"
+  - en: "minor reversal formations (Schabacker)"
+    he: "תבניות היפוך משניות"
+    variants: []
+    scope: ["technical-analysis-and-stock-market-profits"]
+    seen: [0]
+    status: draft
+    why: "כותרת השיעור החמישי (נוסף מ-batch-18, technical-analysis-and-stock-market-profits)"
+  - en: "horn (Schabacker)"
+    he: "קרן"
+    variants: []
+    scope: ["technical-analysis-and-stock-market-profits"]
+    seen: [0]
+    status: draft
+    why: "תבנית מן השיעור השביעי; אינה תחתית הקרניים של בולקובסקי (נוסף מ-batch-18, technical-analysis-and-stock-market-profits)"
+  - en: "measured move"
+    he: "תנועה מדודה"
+    variants: []
+    scope: ["technical-analysis-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "יעד מחיר לפי מרחק בגרף (נוסף מ-batch-18, technical-analysis-for-dummies)"
+  - en: "volatility breakout (Larry Williams)"
+    he: "פריצת התנודתיות"
+    variants: []
+    scope: ["long-term-secrets-to-short-term-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-18, long-term-secrets-to-short-term-trading)"
+  - en: "Smash Day (Larry Williams)"
+    he: "יום הניפוץ"
+    variants: []
+    scope: ["long-term-secrets-to-short-term-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-18, long-term-secrets-to-short-term-trading)"
+  - en: "Specialists' Trap (Larry Williams)"
+    he: "מלכודת המומחים"
+    variants: []
+    scope: ["long-term-secrets-to-short-term-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-18, long-term-secrets-to-short-term-trading)"
+  - en: "Oops! (Larry Williams)"
+    he: "אוּפְּס"
+    variants: []
+    scope: ["a-complete-guide-to-technical-trading-tactics", "long-term-secrets-to-short-term-trading"]
+    seen: [0]
+    status: draft
+    why: "בגוף מנוקד 1 פעמים ובלי ניקוד 2. (נוסף מ-batch-18, long-term-secrets-to-short-term-trading)"
+  - en: "Greatest Swing Value (Larry Williams)"
+    he: "ערך התנודה הגדול ביותר"
+    variants: []
+    scope: ["long-term-secrets-to-short-term-trading"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-18, long-term-secrets-to-short-term-trading)"
+  - en: "bailout exit (Larry Williams)"
+    he: "יציאת חילוץ"
+    variants: []
+    scope: ["long-term-secrets-to-short-term-trading"]
+    seen: [0]
+    status: draft
+    why: "יציאה בפתיחה הרווחית הראשונה (נוסף מ-batch-18, long-term-secrets-to-short-term-trading)"
+  - en: "The Kelly Ratio Mirage"
+    he: "תעתוע היחס של קֶלִי"
+    variants: []
+    scope: ["long-term-secrets-to-short-term-trading"]
+    seen: [0]
+    status: draft
+    why: "כותרת במהדורה השנייה (נוסף מ-batch-18, long-term-secrets-to-short-term-trading)"
+  - en: "Waiting for the Deal (Lien)"
+    he: "לחכות לעסקה"
+    variants: []
+    scope: ["day-trading-and-swing-trading-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "שם אסטרטגיה (נוסף מ-batch-18, day-trading-and-swing-trading-the-currency-market)"
+  - en: "Fader (Lien)"
+    he: "פֵֿיידר"
+    variants: []
+    scope: ["day-trading-and-swing-trading-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "שם אסטרטגיה; מוסבר בגוף (נוסף מ-batch-18, day-trading-and-swing-trading-the-currency-market)"
+  - en: "Perfect Order (Lien)"
+    he: "הסדר המושלם"
+    variants: []
+    scope: ["day-trading-and-swing-trading-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "אצל Landry: הסדר הנכון (נוסף מ-batch-18, day-trading-and-swing-trading-the-currency-market)"
+  - en: "risk reversal (options)"
+    he: "היפוך סיכון"
+    variants: []
+    scope: ["day-trading-and-swing-trading-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "מדד משוק האופציות; מוסבר בגוף (נוסף מ-batch-18, day-trading-and-swing-trading-the-currency-market)"
+  - en: "Plaza Accord"
+    he: "הסכם פלאזה"
+    variants: []
+    scope: ["day-trading-and-swing-trading-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "כמו בסיכומים קיימים (נוסף מ-batch-18, day-trading-and-swing-trading-the-currency-market)"
+  - en: "Tankan survey"
+    he: "סקר טנקאן"
+    variants: []
+    scope: ["day-trading-and-swing-trading-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "סקר חברות ביפן (נוסף מ-batch-18, day-trading-and-swing-trading-the-currency-market)"
+  - en: "currency substitution model"
+    he: "תחלופת המטבע"
+    variants: []
+    scope: ["day-trading-and-swing-trading-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "מוסבר בגוף (נוסף מ-batch-18, day-trading-and-swing-trading-the-currency-market)"
+  - en: "funding currency"
+    he: "מטבע מימון"
+    variants: []
+    scope: ["day-trading-and-swing-trading-the-currency-market"]
+    seen: [0]
+    status: draft
+    why: "מוסבר בגוף (נוסף מ-batch-18, day-trading-and-swing-trading-the-currency-market)"
+  - en: "cross-currency pair (Dolan)"
+    he: "צלב"
+    variants: []
+    scope: ["currency-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "צמד בלי הדולר; מוסבר בגוף (נוסף מ-batch-18, currency-trading-for-dummies)"
+  - en: "rollover (Dolan)"
+    he: "גלגול"
+    variants: []
+    scope: ["currency-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "דחיית מועד הסליקה; מוסבר בגוף (נוסף מ-batch-18, currency-trading-for-dummies)"
+  - en: "fixing"
+    he: "קיבוע"
+    variants: []
+    scope: ["currency-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "דגימה של שער מוסכם; מוסבר בגוף (נוסף מ-batch-18, currency-trading-for-dummies)"
+  - en: "averaging into a position (Dolan)"
+    he: "כניסה בחלקים"
+    variants: []
+    scope: ["currency-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "בניית פוזיציה בכמה מחירים (נוסף מ-batch-18, currency-trading-for-dummies)"
+  - en: "retest"
+    he: "מבחן חוזר"
+    variants: []
+    scope: ["currency-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "חזרה של המחיר אל רמה שנפרצה (נוסף מ-batch-18, currency-trading-for-dummies)"
+  - en: "trading defensively (Dolan)"
+    he: "מסחר מתגונן"
+    variants: []
+    scope: ["currency-trading-for-dummies"]
+    seen: [0]
+    status: draft
+    why: "אחרי רצף הפסדים; מוסבר בגוף (נוסף מ-batch-18, currency-trading-for-dummies)"
+  - en: "last kiss (Nekritin and Peters)"
+    he: "הנשיקה האחרונה"
+    variants: []
+    scope: ["naked-forex"]
+    seen: [0]
+    status: draft
+    why: "תרגום; כניסה אחרי חזרה לגבול הפריצה (נוסף מ-batch-18, naked-forex)"
+  - en: "big shadow (Nekritin and Peters)"
+    he: "הצל הגדול"
+    variants: []
+    scope: ["naked-forex"]
+    seen: [0]
+    status: draft
+    why: "תרגום; היפוך בשני נרות (נוסף מ-batch-18, naked-forex)"
+  - en: "wammie (Nekritin and Peters)"
+    he: "וָואמִי"
+    variants: []
+    scope: ["naked-forex"]
+    seen: [0]
+    status: draft
+    why: "תעתיק מנוקד, מילה מומצאת; להאזין לדגימה (נוסף מ-batch-18, naked-forex)"
+  - en: "moolah (Nekritin and Peters)"
+    he: "מוּלָה"
+    variants: []
+    scope: ["naked-forex"]
+    seen: [0]
+    status: draft
+    why: "תעתיק מנוקד; להאזין לדגימה (נוסף מ-batch-18, naked-forex)"
+  - en: "big belt (Nekritin and Peters)"
+    he: "החגורה הגדולה"
+    variants: []
+    scope: ["naked-forex"]
+    seen: [0]
+    status: draft
+    why: "תרגום (נוסף מ-batch-18, naked-forex)"
+  - en: "trendy kangaroo (Nekritin and Peters)"
+    he: "הקנגורו המגמתי"
+    variants: []
+    scope: ["naked-forex"]
+    seen: [0]
+    status: draft
+    why: "תרגום; הכוונה למגמה, לא לאופנה (נוסף מ-batch-18, naked-forex)"
+  - en: "resting spot (Nekritin and Peters)"
+    he: "תחנת מנוחה"
+    variants: []
+    scope: ["naked-forex"]
+    seen: [0]
+    status: draft
+    why: "הפוגה קצרה בתוך מגמה (נוסף מ-batch-18, naked-forex)"
+  - en: "room to the left"
+    he: "מקום פנוי משמאל"
+    variants: []
+    scope: ["naked-forex"]
+    seen: [0]
+    status: draft
+    why: "מוסבר בגוף (נוסף מ-batch-18, naked-forex)"
+  - en: "cycle of doom"
+    he: "מעגל הכישלון"
+    variants: []
+    scope: ["naked-forex"]
+    seen: [0]
+    status: draft
+    why: "תרגום (נוסף מ-batch-18, naked-forex)"
+  - en: "Market Biofeedback"
+    he: "משוב מן השוק"
+    variants: []
+    scope: ["naked-forex"]
+    seen: [0]
+    status: draft
+    why: "מונח של המחברים, מוסבר בגוף (נוסף מ-batch-18, naked-forex)"
+  - en: "Trading Tolerance"
+    he: "סבילות למסחר"
+    variants: []
+    scope: ["naked-forex"]
+    seen: [0]
+    status: draft
+    why: "המונח לפי הסקירה בלבד (נוסף מ-batch-18, naked-forex)"
+  - en: "averaging in"
+    he: "כניסה מדורגת"
+    variants: []
+    scope: ["millionaire-traders"]
+    seen: [0]
+    status: draft
+    why: "תוספות שתוכננו מראש (נוסף מ-batch-18, millionaire-traders)"
+  - en: "uncle point"
+    he: "נקודת כניעה"
+    variants: []
+    scope: ["millionaire-traders"]
+    seen: [0]
+    status: draft
+    why: "מחיר יציאה שנקבע מראש (נוסף מ-batch-18, millionaire-traders)"
+  - en: "order book"
+    he: "ספר הפקודות"
+    variants: []
+    scope: ["millionaire-traders"]
+    seen: [0]
+    status: draft
+    why: "מוסבר בגוף (נוסף מ-batch-18, millionaire-traders)"
+  - en: "key reversal"
+    he: "היפוך מפתח"
+    variants: []
+    scope: ["a-complete-guide-to-technical-trading-tactics"]
+    seen: [0]
+    status: draft
+    why: "מוסבר בגוף (נוסף מ-batch-18, a-complete-guide-to-technical-trading-tactics)"
+  - en: "pyramiding"
+    he: "בניית פירמידה"
+    variants: []
+    scope: ["a-complete-guide-to-technical-trading-tactics"]
+    seen: [0]
+    status: draft
+    why: "הוספה לעסקה מרוויחה (נוסף מ-batch-18, a-complete-guide-to-technical-trading-tactics)"
+  - en: "scale trading"
+    he: "מסחר מדורג"
+    variants: []
+    scope: ["a-complete-guide-to-technical-trading-tactics"]
+    seen: [0]
+    status: draft
+    why: "הוספה בשלבים שנקבעו מראש (נוסף מ-batch-18, a-complete-guide-to-technical-trading-tactics)"
+  - en: "option Greeks"
+    he: "היווניות"
+    variants: []
+    scope: ["a-complete-guide-to-technical-trading-tactics"]
+    seen: [0]
+    status: draft
+    why: "מוסבר בגוף (נוסף מ-batch-18, a-complete-guide-to-technical-trading-tactics)"
+  - en: "signal line"
+    he: "קו האיתות"
+    variants: []
+    scope: ["a-complete-guide-to-technical-trading-tactics"]
+    seen: [0]
+    status: draft
+    why: "מוסבר בגוף (נוסף מ-batch-18, a-complete-guide-to-technical-trading-tactics)"
+  - en: "funnel (chart pattern)"
+    he: "משפך"
+    variants: []
+    scope: ["a-complete-guide-to-technical-trading-tactics"]
+    seen: [0]
+    status: draft
+    why: "תבנית מתרחבת, בשם שבתוכן העניינים (נוסף מ-batch-18, a-complete-guide-to-technical-trading-tactics)"
+  - en: "service-level insolvency"
+    he: "חדלות פירעון של שירותים"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "מונח של ריד, מוסבר בגוף (נוסף מ-batch-18, boomerang-michael-lewis)"
+  - en: "ghost estates"
+    he: "שכונות רפאים"
+    variants: []
+    scope: ["boomerang-michael-lewis"]
+    seen: [0]
+    status: draft
+    why: "שיכונים חדשים וריקים באירלנד (נוסף מ-batch-18, boomerang-michael-lewis)"
