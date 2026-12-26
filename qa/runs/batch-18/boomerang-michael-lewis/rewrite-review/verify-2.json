@@ -1,0 +1,21 @@
+{
+  "book": "boomerang-michael-lewis",
+  "round": 2,
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 4,
+    "coverage": 4,
+    "structure": 4,
+    "language": 4,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "תיקון verify-01 (פסקה 44) הוחל כלשונו ומתועד ב-decisions.json (round_2). השוואה לנוסח המלא שנקרא בסבב 1: זה ההבדל היחיד בקובץ. ה-front matter זהה. ב-lint נשאר רק lint-01 בפסקה 1, חיובי שגוי לפי כלל 4, שהיה כבר ב-lint.json. הנאמנות עלתה מ-3 ל-4; q2, q3 ו-q4 פתוחות אצל אסף ומורידות ציון."
+}

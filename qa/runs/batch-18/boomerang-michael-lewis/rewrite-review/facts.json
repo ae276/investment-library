@@ -1,0 +1,145 @@
+{
+  "book": "boomerang-michael-lewis",
+  "reviewer": "facts",
+  "scores": { "accuracy": 2 },
+  "gates": { "accuracy": "pass" },
+  "summary": "כל 47 הפסקאות הושוו לסקירה, להערות האימות ולמיפוי, ו-15 דפי מקור נפתחו ב-WebFetch. אין סתירה בעובדה מרכזית. זיכוי כל 14 הנאשמים בפרשת ואטופדי, פה אחד, במרץ 2017, אומת. 10 ממצאים פעילים: 8 major ו-2 minor. שני פרטים הופרכו: תפקיד 270 העובדים (פסקה 19), וייחוס ללואיס של משפט שכתב כותב GetReligion (פסקה 23). שלושה ממצאים קודמים (facts-01, facts-06, facts-10) נמשכו אחרי בדיקת המקורות. טענות שאינן ברשימת web_verification נבדקו רק מול ההערות והמיפוי. עותק הספר לא נפתח, לפי ההנחיה (ראו שאלה q5).",
+  "web_verification": {
+    "status": "complete",
+    "note": "כל 14 הכתובות שנותרו נפתחו, וגם האייריש טיימס ותמליל Fresh Air. WebFetch מחזיר תשובה של מודל קטן ולא את הדף הגולמי, ולכן 'לא נמצא' פירושו שהכלי לא מצא.",
+    "verified": [
+      { "paragraph": "4-7", "claim": "13 טענות מן ההקדמה", "url": "https://www.npr.org/2011/09/30/140950752/excerpt-boomerang-travels-in-the-new-third-world" },
+      { "paragraph": 24, "claim": "כל 14 הנאשמים זוכו, פה אחד, ובהם אפרים וארסניוס; הידיעה מ-21 במרץ 2017; אין אזכור לערעור", "url": "https://greekreporter.com/2017/03/21/all-defendants-in-the-vatopedi-land-exchange-trial-acquitted/" },
+      { "paragraph": 23, "claim": "הנזירים ביקשו כסף ודוקאס השיב שאין", "url": "https://getreligion.org/getreligion/2010/09/have-i-got-a-monastery-to-sell-you" },
+      { "paragraph": 23, "claim": "המנזר חלק על שווי האגם, 55 עד 67 מיליון יורו לפי מכתבו; לואיס עמד מאחורי הדיווח", "url": "https://www.lifo.gr/now/world/vp-vs-vf-batopedi-enantion-vanity-fair" },
+      { "paragraph": 36, "claim": "דעתו של דנבר על ניהול כושל בבנקים אזוריים וממשלתיים", "url": "https://informahealthcare.com/doi/full/10.1080/14697688.2012.698020" },
+      { "paragraph": 26, "claim": "מעל 500 אחוז, שכר דירה מתחת לאחוז, בנייה כמעט רבע מהתוצר; וגם פי שלושה מארצות הברית (27)", "url": "https://www.washingtonexaminer.com/news/19972/how-ireland-broke/" },
+      { "paragraph": 25, "claim": "צמיחה של 11.8 והמקום החמישי במדד; וגם 412 מיליון ומינוס 30 מיליון (29), דנדס (36), המטבעות, הזהב והנשק (8)", "url": "https://www.nybooks.com/articles/2011/12/08/how-we-were-all-misled/" },
+      { "paragraph": 11, "claim": "ריבית של 16 אחוזים, קופסת המשחק, שריפת הרכבים; וגם דברי איש קרן המטבע (10)", "url": "https://www.npr.org/transcripts/102119511" },
+      { "paragraph": 20, "claim": "18 אחוז ל-5, הגרלה וכבישי אגרה, פנסיות וביטחון מחוץ לספרים, גולדמן זאקס", "url": "https://www.cnbc.com/2011/10/31/author-michael-lewis-on-the-greek-tragicomedy.html" },
+      { "paragraph": 30, "claim": "הציטוט על ההבטחה האירית, מחיר המזכר ותוכנו; וגם שני העורכים שלא פרסמו את קלי (28)", "url": "https://www.irishcentral.com/opinion/niallodowd/the-real-heroes-and-villians-of-irish-crash-finally-revealed-in-vanity-fair-masterpiece-115157714-238067711" },
+      { "paragraph": 35, "claim": "כ-100 אלף דולר ועד 50 אלף בונוס; וגם משל הביליארד (38)", "url": "https://www.npr.org/sections/money/2011/08/11/139536895/michael-lewis-on-germanys-clean-exterior-dirty-interior" },
+      { "paragraph": 13, "claim": "קבוצות כדורגל, חברת תעופה, תחנות כוח בהודו, אלטון ג'ון; וגם שריפת הבנק (22) והורדת הדירוג (39)", "url": "https://www.opendemocracy.net/en/travels-amongst-financial-ruins/" },
+      { "paragraph": 29, "claim": "החדר החשוך וערימת הכסף", "url": "https://www.thenationalnews.com/arts/michael-lewis-boomerang-1.435110" },
+      { "paragraph": 43, "claim": "חדלות פירעון של שירותים, ספריות סגורות, מרכז קהילתי סגור", "url": "https://www.theamericanconservative.com/?p=22740" },
+      { "paragraph": 43, "claim": "העובד האחד שישלם פנסיות", "url": "https://www.npr.org/transcripts/140948138" }
+    ],
+    "refuted": [
+      { "paragraph": 19, "claim": "270 העובדים צילמו קרקעות", "finding": "facts-09" },
+      { "paragraph": 23, "claim": "לואיס עצמו כתב שלא מצא ראיה ממשית לעבירה", "finding": "facts-07" }
+    ],
+    "no_source_found": [
+      { "paragraph": 27, "claim": "קלי לא ניסה לנחש את המחיר", "finding": "facts-02" },
+      { "paragraph": 39, "claim": "הנימוק של מטבע עצמאי בשם לואיס", "finding": "facts-03" },
+      { "paragraph": 8, "claim": "המשיכה של באס לסיפורים על סוף העולם", "finding": "facts-04" },
+      { "paragraph": 43, "claim": "האשליה של מי שגר ליד עשירים", "finding": "facts-13" }
+    ],
+    "withdrawn_findings": [
+      { "id": "facts-01", "reason": "הממצא היה שגוי. דנבר כותב שהקורבנות היו בעיקר בנקים אזוריים או בבעלות המדינה, ושמדובר בניהול כושל יותר מאשר באובססיה לכללים. הטקסט נכון." },
+      { "id": "facts-06", "reason": "'פה אחד' אומת ב-Greek Reporter." },
+      { "id": "facts-10", "reason": "תוכן המזכר אומת ב-IrishCentral. האייריש טיימס מתאר דו\"ח מסונן שרמז שיש לתת ערבות, וזו אינה סתירה לתוכן." }
+    ]
+  },
+  "findings": [
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 27, "quote": "הוא לא ניסה לנחש מה יהיה המחיר בשנה הבאה" },
+      "problem": "משפט הסבר של הכותב, על אדם חי, בלי בסיס בסקירה או במקור שנפתח. המקור דווקא מציג את קלי כמי שחזה את הקריסה.",
+      "evidence": { "url": "https://www.washingtonexaminer.com/news/19972/how-ireland-broke/", "excerpt": "the lone professor who predicted the crash" },
+      "proposal": { "old": "הוא לא ניסה לנחש מה יהיה המחיר בשנה הבאה. הוא התחיל", "new": "הוא התחיל" },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 39, "quote": "הוא יגיע למקומות שאין להם מטבע משלהם" },
+      "problem": "הטענה שהמשבר לא יופיע קודם ברמה הפדרלית אומתה בריאיון עם לואיס. הנימוק על מטבע עצמאי לא נמצא אצלו; הוא ניתוח של הסוקר (עמוד 14 בסקירה, פריט 112 בהערות). גם הקשר הסיבתי 'לומד מזה' אינו מתועד.",
+      "evidence": { "url": "https://www.npr.org/transcripts/140948138", "excerpt": "It does not appear to me it's going to occur first and most painfully at the federal level" },
+      "proposal": { "old": "לואיס לומד מזה שהמשבר האמריקאי לא יתחיל בוושינגטון. הוא יגיע למקומות שאין להם מטבע משלהם. מדינות", "new": "לואיס סבור שהמשבר האמריקאי לא יופיע קודם בוושינגטון, אלא ברמה המקומית. מדינות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 8, "quote": "ומצד אחר משיכה לסיפורים על סוף העולם" },
+      "problem": "אפיון אישי של אדם חי, קייל באס, בקול הסיכום. המקור תומך בפסימיות לגבי חוב של מדינות, בזהב, בנשק ובמטבעות, אך לא באפיון הזה. המיפוי עצמו מסמן אותו NOT FOUND.",
+      "evidence": { "url": "https://www.nybooks.com/articles/2011/12/08/how-we-were-all-misled/", "excerpt": "Bass is, to put it very mildly, a pessimist on the subject of sovereign debt" },
+      "proposal": { "old": "הדמות הזאת כפולה: מצד אחד עין חדה לטעויות במחיר, ומצד אחר משיכה לסיפורים על סוף העולם. מכאן יוצא", "new": "מכאן יוצא" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 9, "quote": "בשנת אלפיים ושלוש היו להם נכסים של מיליארדי דולרים בודדים" },
+      "problem": "שני מקורות סותרים. לואיס אמר ב-NPR מיליארדים בודדים ב-2003 וכ-140 מיליארד בקריסה ב-2008. לפי TIME היו 18 מיליארד ב-2003 ו-140 מיליארד ב-2007. הסיכום משלב את נקודת ההתחלה של לואיס עם השנה של TIME. אין הכרעה; ההצעה מביאה את הגרסה של לואיס בייחוס.",
+      "evidence": { "url": "https://www.npr.org/transcripts/102119511", "excerpt": "They went from having a few billion dollars of assets on their books in 2003" },
+      "proposal": { "old": "בשנת אלפיים ושלוש היו להם נכסים של מיליארדי דולרים בודדים, ובשנת אלפיים ושבע כבר כמאה וארבעים מיליארד.", "new": "לפי לואיס, בשנת אלפיים ושלוש היו להם נכסים של מיליארדי דולרים בודדים, ובעת הקריסה כבר כמאה וארבעים מיליארד." },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 23, "quote": "לואיס עצמו כתב שלא מצא ראיה ממשית לעבירה על החוק" },
+      "problem": "ייחוס שגוי. המשפט על היעדר ראיה נכתב ב-GetReligion במילותיו של כותב האתר, ולא בידי לואיס. בתשובתו ב-LiFO לואיס אינו אומר זאת. ההצעה שומרת על המשפט, שמגן על הנזירים, בייחוס הנכון.",
+      "evidence": { "url": "https://getreligion.org/getreligion/2010/09/have-i-got-a-monastery-to-sell-you", "excerpt": "there's no concrete evidence the monks did anything illegal" },
+      "proposal": { "old": "לואיס עצמו כתב שלא מצא ראיה ממשית לעבירה על החוק, ועמד מאחורי הדיווח שלו.", "new": "גם מי שסיכם את הכתבה באתר לביקורת תקשורת כתב שאין ראיה ממשית שהנזירים עברו על החוק. לואיס עמד מאחורי הדיווח שלו." },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "בסוף אותה שנה פוטר אינגרם." },
+      "problem": "הפיטורים אומתו, אבל המיקום מיד אחרי הסרת הדו\"ח רומז לסיבה. ההערות מציינות שהמקורות אינם מביאים את הסיבה של מריל.",
+      "evidence": { "url": "https://www.irishcentral.com/opinion/niallodowd/the-real-heroes-and-villians-of-irish-crash-finally-revealed-in-vanity-fair-masterpiece-115157714-238067711", "excerpt": "fired him" },
+      "proposal": { "old": "בסוף אותה שנה פוטר אינגרם.", "new": "בסוף אותה שנה פוטר אינגרם, והמקורות אינם מביאים את הסיבה שנתן הבנק." },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-09",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 19, "quote": "היא העסיקה מאתיים ושבעים איש כדי לצלם קרקעות ציבוריות" },
+      "problem": "שגוי. התוכנית נועדה להמיר לדיגיטל תצלומים של קרקעות ציבוריות, ולא לצלם אותן.",
+      "evidence": { "url": "https://www.opendemocracy.net/en/travels-amongst-financial-ruins/", "excerpt": "The program employed 270 people and was supposedly created to digitize the photographs of public lands in Greece." },
+      "proposal": { "old": "כדי לצלם קרקעות ציבוריות", "new": "כדי להמיר לקבצים דיגיטליים תצלומים של קרקעות ציבוריות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-11",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "ולמה מעט אנשים וזמן הגעה ארוך משנים את מה שניתן להציל" },
+      "problem": "ההסבר מיוחס למאייר, אדם חי, אבל בסקירה (עמוד 16) הוא לקח של הסוקר. גם המשפט האחרון בפסקה הוא מסקנה של הסוקר. במקורות אומתו רק הדמות והתפקיד. דף Nieman לא נפתח מחדש.",
+      "evidence": { "url": "https://niemanstoryboard.org/stories/december-editors-roundtable-vanity-fair-michael-lewis-california-and-bust/", "excerpt": "Paige Meyer, firefighter who rose to lead: CONFIRMED, fire chief (מתוך הערות האימות, פריט 100)" },
+      "proposal": { "old": "מספר ללואיס על הרגעים שבתוך מבנה בוער, ולמה מעט אנשים וזמן הגעה ארוך משנים את מה שניתן להציל. החשבון מגיע בסוף אל מי שפועל תחת מגבלה שלא הוא קבע.", "new": "מספר ללואיס על הרצון להציל אנשים ועל הסיכון שבתוך מבנה בוער." },
+      "confidence": 0.55
+    },
+    {
+      "id": "facts-12",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 23, "quote": "ולפי לואיס הדבר נעשה בלחץ מלמעלה" },
+      "problem": "ייחוס שגוי בעניין של אנשים חיים. 'לחץ מלמעלה' הוא ניסוח של כותב GetReligion. בקטע של לואיס שמובא שם יש רק רושם של דוקאס, שלנזירים הייתה אחיזה בראש לשכתו של ראש הממשלה. המקור אינו אומר שמישהו הורה לו.",
+      "evidence": { "url": "https://getreligion.org/getreligion/2010/09/have-i-got-a-monastery-to-sell-you", "excerpt": "Eventually the finance minister acquiesces to a deal due to pressure from above." },
+      "proposal": { "old": "ולפי לואיס הדבר נעשה בלחץ מלמעלה", "new": "ולפי מי שסיכם את הכתבה הדבר נעשה בלחץ מלמעלה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-13",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 43, "quote": "מי שגר ליד עשירים חושב שגם הוא כזה" },
+      "problem": "דברים שמיוחסים לאדם חי, צ'אק ריד, בלי מקור. המיפוי מפנה ל-The American Conservative ול-Fresh Air, ובשניהם לא נמצא קטע כזה. הוא אינו גם בסקירה או בהערות. המקור השלישי שבמיפוי, Christian Science Monitor, לא נפתח בסבב הזה.",
+      "evidence": { "url": "https://www.theamericanconservative.com/?p=22740", "excerpt": "It isn't financial bankruptcy; it's cultural bankruptcy (זה מה שנמצא שם; אין קטע על שכנים עשירים)" },
+      "proposal": { "old": "את האשליה הוא תולה בשכנים: מי שגר ליד עשירים חושב שגם הוא כזה. אם המגמה", "new": "אם המגמה" },
+      "confidence": 0.7
+    }
+  ]
+}
