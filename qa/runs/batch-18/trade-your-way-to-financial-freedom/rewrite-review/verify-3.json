@@ -1,0 +1,10 @@
+{
+  "book": "trade-your-way-to-financial-freedom",
+  "round": 3,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 5, "coverage": 4, "structure": 5, "language": 4, "audio": 5 },
+  "weighted_average": 4.4,
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "ארבעת התיקונים מ-verify-2 הוחלו כלשונם, כולל התיקון בפרק המקורות, והמשפטים סביבם רציפים. אין שינוי אחר בגוף, ה-front matter זהה ו-lint ריק. 4,095 מילים בגוף. לא נפתחו מקורות בסבב הזה. שאלות q2 (שנה ומהדורה), q3 (blurb) ו-q4 (author_he) עדיין פתוחות אצל אסף, והן מורידות דיוק, כיסוי ועברית ל-4."
+}
