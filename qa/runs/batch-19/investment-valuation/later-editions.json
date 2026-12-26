@@ -1,0 +1,82 @@
+{
+  "slug": "investment-valuation",
+  "copy_edition": "3rd edition, John Wiley & Sons, 2012 (qa/copies.json: investment-valuation-3e.pdf, 949 pages; copyright page: ISBN 978-1-118-01152-2 cloth)",
+  "later_editions": [
+    {
+      "edition": "4th edition (hardcover; e-book ISBN 978-1-394-25461-3, listed December 2024)",
+      "year": 2025,
+      "publisher": "Wiley",
+      "isbn": "978-1-394-25460-6",
+      "source_url": "https://www.wiley.com/en-us/shop/general-finance-investments/investment-valuation-tools-and-techniques-for-determining-the-value-of-any-asset-4th-edition-p-9781394254606"
+    },
+    {
+      "edition": "4th edition, University Edition",
+      "year": 2025,
+      "publisher": "Wiley",
+      "isbn": "",
+      "source_url": "https://www.francoangeli.it/rivista/getArticoloFree/80113/It"
+    }
+  ],
+  "findings": [
+    {
+      "fact_he": "המהדורה הרביעית יצאה בהוצאת ויילי, בכריכה קשה, בינואר 2025, והיא בת 1,136 עמודים.",
+      "source_url": "https://www.wiley.com/en-us/shop/general-finance-investments/investment-valuation-tools-and-techniques-for-determining-the-value-of-any-asset-4th-edition-p-9781394254606",
+      "evidence": "Product page: 4th Edition, hardcover January 2025, e-book December 2024, 1,136 pages. Wiley-VCH's page (https://www.wiley-vch.de/en/areas-interest/finance-economics-law/investment-valuation-978-1-394-25460-6) gives February 2025."
+    },
+    {
+      "fact_he": "נוסף פרק חדש על בניית גשר בין סיפור למספרים.",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/inv4E/preface.html",
+      "evidence": "Preface: \"I have added a chapter explaining how to build these bridges\""
+    },
+    {
+      "fact_he": "הפרק החדש הוא פרק 13, והדוגמה שלו היא הנפקת זומטו.",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/Inv4ed.htm",
+      "evidence": "Chapter grid on the author's support page: 13, Narrative and Numbers; illustration \"Zomato IPO: From Story to Numbers\"."
+    },
+    {
+      "fact_he": "מספר הפרקים נשאר 34: מודל הדיבידנדים ומודל התזרים החופשי לבעלי המניות, שהיו במהדורה השלישית פרקים 13 ו-14, אוחדו לפרק 14 אחד.",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/Inv4ed.htm",
+      "evidence": "Chapter 14 is titled Dividend and Free Cashflow to Equity Discount Models; compared with the copy's contents pages, where these are chapters 13 and 14. The grid runs to 34."
+    },
+    {
+      "fact_he": "המחבר כותב שלקחי משבר הבנקים של 2008 והמגפה של 2020 לגבי ריבית חסרת סיכון, פרמיות סיכון ואמידת תזרים שולבו בטקסט. במהדורה השלישית נזכר משבר 2008 בלבד.",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/inv4E/preface.html",
+      "evidence": "Preface names the 2008 bank crisis and \"the pandemic in 2020\"; the lessons sentence follows. The copy's preface (lines 353-365) has only 2008."
+    },
+    {
+      "fact_he": "ההקדמה מציגה התמודדות ישירה עם הערכת מנוי, משתמש או לקוח, לצורך הערכת חברות פלטפורמה.",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/inv4E/preface.html",
+      "evidence": "Preface: \"we directly confront the question of how to value a subscriber, user or customer\""
+    },
+    {
+      "fact_he": "ההקדמה אומרת שהספר בוחן גם תמחור והערכה של מניות מם והשקעות קריפטו.",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/inv4E/preface.html",
+      "evidence": "Preface: \"as meme stocks and crypto investments capture the imagination of some in the market, we look at pricing and valuing them\""
+    },
+    {
+      "fact_he": "חלק מהדוגמאות עודכנו עד 2024, ובהן בטא של מיקרוסופט, קון אדיסון, היוון ההוצאות על מחקר ופיתוח באמג'ן והערכת מדד אס אנד פי 500 ל-1 בינואר 2024.",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/Inv4ed.htm",
+      "evidence": "Illustrations 8.1 (Microsoft in 2024), 9.2 (Amgen in 2024), 14.1 (Consolidated Edison in 2024), 14.7 (S&P 500, January 1, 2024)."
+    },
+    {
+      "fact_he": "דוגמאות מרכזיות הוחלפו: איירביאנבי בפרק על חברות צעירות במקום טסלה, ואינבב וסאב מילר בפרק הרכישות במקום קומפאק ודיגיטל.",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/Inv4ed.htm",
+      "evidence": "Page lists the Airbnb IPO valuation (ch. 23) and illustrations 25.1-25.3 on SAB Miller and Inbev; the copy has Tesla (23.1-23.7) and Digital/Compaq (25.1-25.3)."
+    },
+    {
+      "fact_he": "לא כל הדוגמאות עודכנו: נשארו למשל הול פודס ממאי 2011, אמבראר ממרץ 2008 וגאלף אויל מ-1984.",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/Inv4ed.htm",
+      "evidence": "Illustrations 20.2 (Whole Foods in May 2011), 8.10 (Embraer, March 2008), 28.5 (Gulf Oil in 1984)."
+    },
+    {
+      "fact_he": "ביקורת אקדמית חתומה מתארת 34 פרקים, ורואה בפרק 13 מסגרת כללית שחלה על כל גישות ההערכה.",
+      "source_url": "https://www.francoangeli.it/rivista/getArticoloFree/80113/It",
+      "evidence": "Alessandro Mechelli and Daniele Tummolo, Financial Reporting, 2026, issue 1, pp. 217-223, on the University Edition (4th ed.); chapter 13 is called a \"general framework\"."
+    }
+  ],
+  "recommendation": "add",
+  "proposed_he": "הסקירה הזאת נשענת על המהדורה השלישית, משנת אלפיים ושתים עשרה. בתחילת אלפיים עשרים וחמש יצאה בהוצאת ויילי מהדורה רביעית. לפי ההקדמה שדמודרן פרסם באתר שלו, נוסף בה פרק על בניית גשר בין סיפור למספרים: איך מתרגמים את הסיפור העסקי של החברה להנחות שאפשר להכניס למודל. הוא כותב גם ששילב בטקסט לקחים ממשבר הבנקים של אלפיים ושמונה ומהמגפה של אלפיים ועשרים, על ריבית חסרת סיכון, על פרמיות סיכון ועל אמידת תזרים. עוד הוא מציין עיסוק ישיר בשווי של מנוי, משתמש או לקוח, ובתמחור ובהערכה של מניות מם ושל השקעות קריפטו.\n\nעמוד הליווי של המהדורה הרביעית באתר המחבר מראה שהמבנה הכללי נשמר, עם שלושים וארבעה פרקים. חלק מהדוגמאות עודכנו עד אלפיים עשרים וארבע, ואחרות הוחלפו. בפרק על חברות צעירות, למשל, הדוגמה היא איירביאנבי, במקום טסלה של המהדורה השלישית. לכן כדאי לקחת מהסקירה את דרך החשיבה, ולא להסתמך על המספרים שבדוגמאות כאילו הם נתונים עדכניים.",
+  "placement": "Two closing paragraphs, immediately before the sources section of the rewritten summary. If the rewritten text already says which edition it is based on, drop the first sentence.",
+  "sources_md": "- [Investment Valuation, 4th Edition: publisher page (Wiley)](https://www.wiley.com/en-us/shop/general-finance-investments/investment-valuation-tools-and-techniques-for-determining-the-value-of-any-asset-4th-edition-p-9781394254606)\n- [Preface to the fourth edition (Aswath Damodaran, NYU Stern)](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/inv4E/preface.html)\n- [Investment Valuation, fourth edition: chapters and illustrations (Aswath Damodaran, NYU Stern)](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/Inv4ed.htm)",
+  "notes": "IMPORTANT: when this was checked, content/books/investment-valuation.md was still the old text (identical to before.md). It says it covers the 4th edition; the front matter has year: 2025 and the blurb opens with the 4th edition. If the rewrite is based on the 3rd edition copy, the blurb, year and every 'fourth edition' statement need to be reconciled. proposed_he was therefore written without seeing the rewritten summary. Valuing a subscriber is not new to the 4th edition: the copy already has a formula and illustrations 20.15-20.16 (text lines 17185-17265). The preface claims direct treatment, not a first appearance; do not present it as new. The 4th edition's illustration 20.15 uses Netflix. The crypto and meme-stock claim rests on the preface only; no chapter or illustration on them was seen on the support page. The page's illustration list may be partial. The merge of old chapters 13 and 14 is my comparison of the two contents lists, not a statement by the author. The support page's HTML title still says '3rd Edition' although its body says fourth; it also said the chapter 25 illustrations would be updated in late January 2025. Neither Wiley page showed a table of contents or a 'new to this edition' text. The University Edition page at Wiley could not be fetched, so its ISBN is left empty; its year comes from the review. The review does not compare the editions and contains no criticism; what it calls innovations are not evidence of change from the 3rd edition, so it is not in sources_md. No post or video by Damodaran explaining the changes was found in one targeted search; his 2024 blog archive page does not mention the edition. The text of the 4th edition was not opened. Pages were read through WebFetch, some from stored copies of November-December 2026."
+}

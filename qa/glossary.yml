@@ -9660,6 +9660,21 @@ people:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-17, counterpoint-global)"
+  # --- batch-19 (26.12.2026) ---
+  - en: "Aswath Damodaran"
+    he: "אסוואת' דמודרן"
+    variants: ["אסוות דמודרן"]
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-author_he של כל ספריו באתר; אין ערך במילון (נוסף מ-batch-19, investment-valuation)"
+  - en: "MGM Resorts"
+    he: "אֶם ג'י אֶם"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "חברת הקזינו (נוסף מ-batch-19, investment-valuation)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -15622,3 +15637,123 @@ terms:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-17, counterpoint-global)"
+  # --- batch-19 (26.12.2026) ---
+  - en: "discounted cash flow valuation (Damodaran)"
+    he: "היוון תזרים מזומנים"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "הגישה הראשונה להערכה (נוסף מ-batch-19, investment-valuation)"
+  - en: "relative valuation"
+    he: "הערכה יחסית"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "לפי מחירי נכסים דומים (נוסף מ-batch-19, investment-valuation)"
+  - en: "intrinsic value (Damodaran)"
+    he: "שווי פנימי"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "כמו בשם הספר; אצל גרהם במילון: ערך פנימי (נוסף מ-batch-19, investment-valuation)"
+  - en: "discount rate (valuation)"
+    he: "שיעור ההיוון"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "לא ריבית הניכיון של הבנק המרכזי (נוסף מ-batch-19, investment-valuation)"
+  - en: "cost of capital"
+    he: "מחיר ההון"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "לא 'עלות', כדי להימנע מ'בעלות' בהקראה (נוסף מ-batch-19, investment-valuation)"
+  - en: "cost of equity"
+    he: "מחיר ההון העצמי"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "התשואה שבעלי המניות דורשים (נוסף מ-batch-19, investment-valuation)"
+  - en: "return on capital"
+    he: "תשואה על ההון"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "להבדיל מתשואה על ההון העצמי (נוסף מ-batch-19, investment-valuation)"
+  - en: "return on equity"
+    he: "תשואה על ההון העצמי"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-19, investment-valuation)"
+  - en: "excess return (over cost of capital)"
+    he: "תשואה עודפת"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "מעל מחיר ההון (נוסף מ-batch-19, investment-valuation)"
+  - en: "equity risk premium"
+    he: "פרמיית הסיכון"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-19, investment-valuation)"
+  - en: "implied equity risk premium"
+    he: "פרמיה גלומה"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "הנגזרת ממחיר המדד (נוסף מ-batch-19, investment-valuation)"
+  - en: "capital asset pricing model"
+    he: "מודל תמחור נכסי ההון"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-19, investment-valuation)"
+  - en: "marginal investor"
+    he: "המשקיע השולי"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "זה שסביר ביותר שיסחר במניה (נוסף מ-batch-19, investment-valuation)"
+  - en: "companion variable"
+    he: "משתנה מלווה"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "הגורם שמסביר מכפיל יותר מכל (נוסף מ-batch-19, investment-valuation)"
+  - en: "normalized earnings"
+    he: "רווח מנורמל"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-19, investment-valuation)"
+  - en: "economic value added"
+    he: "ערך כלכלי מוסף"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-19, investment-valuation)"
+  - en: "liquidation value (Damodaran)"
+    he: "שווי פירוק"
+    variants: []
+    scope: ["investment-valuation"]
+    seen: [0]
+    status: draft
+    why: "במילון יש 'ערך פירוק' לגרהם (נוסף מ-batch-19, investment-valuation)"

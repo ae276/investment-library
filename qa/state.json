@@ -769,7 +769,18 @@
       "state": "pending"
     },
     "investment-valuation": {
-      "state": "pending"
+      "state": "approved-after-fixes",
+      "date": "2026-12-26",
+      "run": "batch-19",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
     },
     "investors-manifesto": {
       "state": "pending"
