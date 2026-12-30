@@ -1,0 +1,9 @@
+{
+  "book": "value-investing-from-graham-to-buffett-and-beyond",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "גוף הסיכום זהה למצב שלפני סבב התשובות. חמשת השינויים ב-front matter (blurb, year, subtitle, note, provenance) תואמים להמלצות q1 עד q5 שסומנו כמאושרות. טענות ה-blurb נבדקו שוב בקטע הקריאה של Wiley (כעשרים וחמש שנות הוראה) ובריאיון של Latticework (אין ערך לצמיחה בלי חסמי כניסה), ואין בו המלצת השקעה. lint נקי. הדיוק עלה ל-5 כי הטענה ללא מקור ב-blurb הוסרה; המבנה נשאר 4 בגלל structure-07 שנדחה."
+}
