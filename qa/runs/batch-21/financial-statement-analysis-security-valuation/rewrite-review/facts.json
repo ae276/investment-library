@@ -1,0 +1,89 @@
+{
+  "book": "financial-statement-analysis-security-valuation",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "אין עותק, ולכן הבדיקה נעשתה מול שני קובצי ההערות, ו-24 כתובות מהן נפתחו שוב ב-WebFetch. בערך 120 טענות נבדקו (הערכה, לא ספירה מכנית): חמש אינן מדויקות, וכל השאר תואמות את המקורות או את ההערות. אף טענה לא נשארה בלי מקור. כל המספרים המרכזיים (Home Depot, Starbucks, Dell, החציונים 1963-1996, 11.4% מול 8.7%, המתאמים 0.57 ו-0.18) ושמונת הציטוטים נמצאו תואמים. חמשת הממצאים הם minor. WebFetch מחזיר תשובה של מודל ולא את הדף עצמו, וממסמך השווי ההוגן נקרא רק החלק הראשון. לא נמצא קובץ later-editions.json.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "אחרי שנה של רווח נמוך במיוחד בא בדרך כלל תיקון" },
+      "problem": "במקור הממצא מוגבל לחברות עם מכפיל רווח גבוה שהרווח שלהן היה נמוך במיוחד. הנוסח מציג אותו ככלל לכל החברות.",
+      "evidence": {
+        "url": "https://rpc.cfainstitute.org/research/cfa-digest/1997/05/the-articulation-of-priceearnings-ratios-and-market-to-book-ratios-and-the-evaluation-of-growt",
+        "excerpt": "an earnings reversal typically takes place in Year +1"
+      },
+      "proposal": {
+        "old": "אחרי שנה של רווח נמוך במיוחד בא בדרך כלל תיקון",
+        "new": "כשחברה עם מכפיל רווח גבוה מציגה רווח נמוך במיוחד, בשנה שאחריה בא בדרך כלל תיקון"
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "דוח של ברוקר על רשת קיי מארט, שהגיע למכפיל רווח של עשרים" },
+      "problem": "המסמך מכנה את הדוח דוח מחקר מניות ואת כותבו אנליסט; המילה ברוקר אינה מופיעה בו לפי הקריאה החוזרת (היא באה מן ההערות). המכפיל עשרים הוא תחזית לשנת 2001 בדוח ממרץ 1999, ולא מכפיל קיים.",
+      "evidence": {
+        "url": "https://highered.mheducation.com/sites/dl/free/0078025311/958381/Chap006.doc",
+        "excerpt": "The analyst forecasts a P/E of 20 for 2001, yielding a forecasted price of $28.20"
+      },
+      "proposal": {
+        "old": "דוח של ברוקר על רשת קיי מארט, שהגיע למכפיל רווח של עשרים",
+        "new": "דוח של אנליסט על רשת קיי מארט, ממרץ אלף תשע מאות תשעים ותשע, שחזה לה מכפיל רווח של עשרים"
+      },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "במאמרים שכתב באותן שנים" },
+      "problem": "המשפטים הקודמים עוסקים בכותרות של המהדורה החמישית (2013), ולכן 'באותן שנים' מפנה לזמן הלא נכון. הדברים נכתבו באוקטובר 2002 ובמרץ 2003, סמוך למהדורה הראשונה.",
+      "evidence": {
+        "url": "https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=2051&context=bb_pubs",
+        "excerpt": "Accrual accounting contains many estimates, of course, and (to be candid) I am not sure where the line is drawn."
+      },
+      "proposal": {
+        "old": "במאמרים שכתב באותן שנים",
+        "new": "במאמרים מאלפיים ושתיים ומאלפיים ושלוש"
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 51, "quote": "שייכות ברובן לערימה של הקשים מדי" },
+      "problem": "המילה 'ברובן' אינה במקור. פנמן ענה בלי סייג על שאלה בעניין חברות שאינן מרוויחות.",
+      "evidence": {
+        "url": "https://www.latticework.com/p/stephen-penmans-masterclass-on-intrinsic",
+        "excerpt": "The short answer is the 'too hard' pile."
+      },
+      "proposal": {
+        "old": "שייכות ברובן לערימה של הקשים מדי",
+        "new": "שייכות לערימה של הקשים מדי"
+      },
+      "confidence": 0.65
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "השיטה הזאת אינה מוכרזת מראש כטובה יותר מרישום לפי עסקאות שהיו" },
+      "problem": "במסמך הקביעה מותנית בכך שהתשואה הנדרשת ידועה. כשאינה ידועה, המסמך מייחס לשווי הוגן יתרון מובהק, כי השווי מתקבל מן המאזן בלי צורך בה. הסייג מהותי, כי פסקה 46 אומרת שאין מדד אמין לתשואה הנדרשת. ה-excerpt הוא פרפרזה שהחזיר WebFetch, לא ציטוט מילולי; כדאי לאמת לפני החלה.",
+      "evidence": {
+        "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/3029/FairValue.pdf",
+        "excerpt": "[paraphrase by WebFetch] If the required return is not known, fair value accounting has a distinct advantage."
+      },
+      "proposal": {
+        "old": "השיטה הזאת אינה מוכרזת מראש כטובה יותר מרישום לפי עסקאות שהיו.",
+        "new": "השיטה הזאת אינה מוכרזת מראש כטובה יותר מרישום לפי עסקאות שהיו, כל עוד התשואה הנדרשת ידועה. כשאינה ידועה, יש לשווי הוגן יתרון, כי הוא נותן את השווי ישר מן המאזן."
+      },
+      "confidence": 0.6
+    }
+  ]
+}
