@@ -620,7 +620,18 @@
       "state": "pending"
     },
     "financial-statement-analysis-security-valuation": {
-      "state": "pending"
+      "state": "needs-decision",
+      "date": "2026-12-30",
+      "run": "batch-21",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 4,
+        "language": 4,
+        "audio": 5
+      },
+      "weighted": 4.3
     },
     "firefighting-bernanke-geithner-paulson": {
       "state": "pending"

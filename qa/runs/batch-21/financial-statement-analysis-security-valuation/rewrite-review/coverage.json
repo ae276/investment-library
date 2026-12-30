@@ -1,0 +1,122 @@
+{
+  "book": "financial-statement-analysis-security-valuation",
+  "reviewer": "coverage",
+  "scores": { "coverage": 3, "structure": 3 },
+  "summary": "הכיסוי נמדד מול ההערות בלבד, כי אין עותק. מבנה הספר: תוכן העניינים המפורט של המהדורה החמישית (Rafbokin, נפתח שוב בסקירה זו, 20 פרקים בחמישה חלקים). הרעיונות המרכזיים והפסקאות: הערכת שווי כניתוח דוחות וכשאלה של חשבונאות (1, 9); עוגן מול ספקולציה (8, 53); דיבידנד ותזרים מול צבירה (10-14, 18); רווח שיורי (15-17); צמיחת רווח עודפת ומכפילים (19-24); ארגון מחדש של הדוחות (25-28); פירוק הרווחיות, מינוף ודעיכה (29-35); צמיחה ורווח בר קיימה (36); חשבונאות ואיכות (37-40); ערעור על המחיר ותחזית (7, 44-45); סיכון ואשראי (46-48). כולם מופיעים. חסרים: ערך ההמשך ברווח שיורי, שיטות המכפילים מפרק 3, ועוד כמה סעיפים קטנים. מאזין שאינו רואה חשבון לא יבין היטב את הרווח השיורי: 'הון רשום' אינו מוגדר, ואין הדגמה מספרית. מספר מילים: לא נמסר מהמתזמר ואין לי מעטפת להריץ את post.py; ההערכה ב-rewrite-map היא כ-3,500, ובכל מקרה אורך קצר אינו ממצא בספר בלי עותק. כותרות פרקים לא הוצעו, כי לפי ההערכה הטקסט קצר מ-4,000 מילים. פתיחה וסיום קיימים.",
+  "findings": [
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "major",
+      "location": { "paragraph": 15, "quote": "הפרק החמישי עוסק במחיר של ההון הרשום, והכלי שלו הוא מודל הרווח השיורי." },
+      "problem": "מאזין שאינו רואה חשבון יתקשה להבין את הרווח השיורי. 'הון רשום' מופיע כבר בפסקה 14 ואינו מוגדר בשום מקום, ופסקה 26 קוראת לאותו דבר 'ההון העצמי' בלי לקשר. אין אף הדגמה מספרית של החיסור. 'הרווח הכולל' מוסבר רק בפסקה 28, ו'הערך הנוכחי' לא מוסבר. חשבון החיסכון (פסקה 14) בא לפני ההגדרה ואינו משרת אותה.",
+      "evidence": { "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/1071/Penman_What_Matters_in_Company_Valuation.pdf", "excerpt": "notes-2 שורות 73-80, 98: רווח שיורי, חשבון חיסכון 100 אירו ב-5%, ההון העצמי כהפרש." },
+      "proposal": {
+        "old": "הפרק החמישי עוסק במחיר של ההון הרשום, והכלי שלו הוא מודל הרווח השיורי.",
+        "new": "הפרק החמישי עוסק במחיר של ההון הרשום. הון רשום הוא ההון של בעלי המניות כפי שהוא מופיע במאזן, כלומר הנכסים פחות ההתחייבויות. הכלי של הפרק הוא מודל הרווח השיורי.",
+        "also": "להעביר את פסקה 14 (חשבון החיסכון) אל אחרי פסקה 16, ולהוסיף בסופה: 'ברווח שיורי זה נראה כך. ההון הרשום הוא מאה אירו, והרווח בשנה חמישה. התשואה הנדרשת, חמישה אחוזים על מאה, היא גם חמישה. לא נשאר רווח שיורי, ולכן השווי הוא ההון הרשום.' בנוסף, אחרי 'הערך הנוכחי' בפסקה 15 להוסיף ', כלומר השווי במונחים של היום,'."
+      },
+      "confidence": 0.8
+    },
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "major",
+      "location": { "paragraph": 17, "quote": "הפרק כולל גם סעיף על מה שהמודל מחמיץ, אבל תוכנו לא היה לפנינו." },
+      "problem": "הסיכום מסביר ערך המשך רק ככשל של מודל התזרים (פסקה 13), ולא אומר איך מסיימים תחזית ברווח שיורי. זה חלק מרכזי בכלי: תוכן העניינים של פרק 5 כולל סעיף על אופק התחזית וערך ההמשך, וההערות מביאות את שלוש האפשרויות ואת הממצא איזו מהן שכיחה. בלי זה המאזין יודע את ההגדרה ולא את ההערכה.",
+      "evidence": { "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/1063/nissimpenmanratio.pdf", "excerpt": "continuing values of the type CV2 and CV02 are typical, not CV1 or CV01 (notes-2 שורה 77)" },
+      "proposal": { "add": "אחרי פסקה 35: 'את הממצא הזה פנמן וניסים קושרים לסיום התחזית. אחרי השנה האחרונה שחוזים יש שלוש אפשרויות: הרווח השיורי נעלם, נשאר קבוע בגובה שאינו אפס, או ממשיך לצמוח. בנתונים שלהם המצב השכיח היה השני, ולא הראשון או השלישי. בפרק החמישי בספר יש סעיף על אופק התחזית ועל חישוב ערך ההמשך.' (להחליף את 'פנמן וניסים' בסדר 'ניסים ופנמן' לפי הנהוג בסיכום.)" },
+      "confidence": 0.75
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "החלק הראשון עוסק במודלים להערכת שווי: תזרים, הון עצמי ורווחים." },
+      "problem": "פרק 3 כולו נשמט: שיטות המכפילים, השוואה לחברות דומות, סינון לפי מכפילים והערכה לפי נכסים, לצד הניתוח הבסיסי. בנוסף 'הון עצמי' כאן הוא בעצם ההון הרשום (Pricing Book Values).",
+      "evidence": { "url": "https://rafbokin.is/product/financial-statement-analysis-and-security-valuation-stephen", "excerpt": "Multiple Analysis; The Method of Comparables; Screening on Multiples; Asset-Based Valuation" },
+      "proposal": { "old": "החלק הראשון עוסק במודלים להערכת שווי: תזרים, הון עצמי ורווחים.", "new": "החלק הראשון עוסק בהערכת שווי. הוא דן בשיטות מקוצרות, כמו השוואת מכפילים בין חברות דומות והערכה לפי נכסים, ואחר כך במודלים של תזרים, הון רשום ורווחים." },
+      "confidence": 0.75
+    },
+    {
+      "id": "coverage-03",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "הם הסיקו שהמשקיעים אינם מתמחרים את ההשפעה במלואה." },
+      "problem": "המאמר של פנמן וג'אנג מ-2014 רשום במקורות אבל לא נמצא לו שימוש בגוף. הרעיון שלו חסר: תשואה נמוכה על ההון בגלל חשבונאות שמרנית יכולה לאותת על צמיחה מסוכנת, ו'תיקון' הדוחות היה מוחק את האות. להוסיף אותו, או להסיר את המקור.",
+      "evidence": { "url": "https://www.bauer.uh.edu/departments/accy/research/documents/Penman-Paper.pdf", "excerpt": "low book rate of return signals risk and a higher required return; cites Penman (2013, Chapter 17) (notes-2 שורה 151)" },
+      "proposal": { "add": "בסוף פסקה 47, כרעיון מאוחר: 'במאמר מאלפיים וארבע עשרה פנמן וג'אנג טענו טענה קרובה. כשחשבונאות שמרנית מורידה את התשואה על ההון הרשום, הדבר עשוי להעיד על השקעה מסוכנת ועל תשואה נדרשת גבוהה יותר.'" },
+      "confidence": 0.7
+    },
+    {
+      "id": "coverage-04",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "המודל נועד גם להגן." },
+      "problem": "מן המאפיינים שפרק 5 מונה למודל הובאו רק שני סוגי ההגנה. נשמטו שניים שמקלים על ההבנה: הרווח השיורי אינו מושפע מדיבידנדים, מהנפקות ומרכישה עצמית, והוא תופס ערך שאינו במאזן. השני מוצג בפסקה 41 רק כדברים מהרצאה, אף שיש לו כותרת בספר.",
+      "evidence": { "url": "https://rafbokin.is/product/financial-statement-analysis-and-security-valuation-stephen", "excerpt": "Capturing Value Not on the Balance Sheet; Residual Earnings Are Not Affected by Dividends, Share Issues, or Share Repurchases" },
+      "proposal": { "add": "בסוף פסקה 17, משפט אחד: 'לפי כותרות הפרק, המודל גם תופס ערך שאינו במאזן, ואינו מושפע מדיבידנדים, מהנפקות או מרכישה עצמית של מניות.' להחליף בו את המשפט על הסעיף שתוכנו לא היה לפנינו, או להוסיף לפניו." },
+      "confidence": 0.7
+    },
+    {
+      "id": "coverage-05",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "הפרק התשעה עשר בספר מבחין בין תשואה נדרשת לתשואה צפויה" },
+      "problem": "פרק הסיכון מוצג רק דרך מחיר ההון וסיכון הצמיחה. לפי כותרותיו הוא עוסק גם בסיכון הבסיסי לתשואה על ההון ובסיכון מחיר (אי יעילות ונזילות). משפט אחד ייתן את התמונה.",
+      "evidence": { "url": "https://rafbokin.is/product/financial-statement-analysis-and-security-valuation-stephen", "excerpt": "Fundamental Risk: Risk to the Return on Common Equity; Growth Risk; Price Risk; Market Inefficiency Risk; Liquidity Risk" },
+      "proposal": { "add": "בתחילת פסקה 46 או אחרי משפטה על התשואה הצפויה: 'לפי כותרותיו, הפרק מבחין גם בין סיכון שמקורו בעסק, בתשואה על ההון ובצמיחה, לבין סיכון שמקורו במחיר המניה.'" },
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "בפרק הבא יש סעיף על כך שגם המינוף עצמו מייצר גידול ברווחים." },
+      "problem": "הפסקה קופצת מפרק 13 לפרק 14 ואז לפרק 5. משפט המינוף עומד בלי הסבר ובלי קשר, והמאזין לא יודע מה להסיק ממנו.",
+      "evidence": { "url": "https://rafbokin.is/product/financial-statement-analysis-and-security-valuation-stephen", "excerpt": "Ch. 14: Leverage Creates Earnings Growth; ch. 13: Warnings About Growth" },
+      "proposal": { "old": "בפרק הבא יש סעיף על כך שגם המינוף עצמו מייצר גידול ברווחים.", "new": "לכן לא כל גידול ברווח מעיד על שיפור בעסק. בפרק הארבעה עשר יש אפילו סעיף על כך שהמינוף עצמו מייצר גידול ברווחים." },
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "צריך להוציא את המינוף מן התמונה" },
+      "problem": "'מינוף' מופיע לראשונה כאן, ומוסבר רק מפסקה 29.",
+      "evidence": { "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/900/financial.pdf", "excerpt": "notes-2 שורות 108-109, 124: מינוף כיחס בין חוב להון." },
+      "proposal": { "old": "צריך להוציא את המינוף מן התמונה", "new": "צריך להוציא מן התמונה את המינוף, כלומר את השפעת החוב" },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "התוצאה הייתה נכסים תפעוליים נטו שליליים" },
+      "problem": "נשמע כאילו מינוס 1.725 מיליארד נובע משני המספרים שלפניו בלבד (400 מיליון ויותר מ-4 מיליארד). המאזין ינסה לחשב ולא יסתדר.",
+      "evidence": { "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/1069/Penman_Value_and_Prices_of_Intangible_Assets.pdf", "excerpt": "notes-2 שורה 206: נכסים תפעוליים נטו מינוס 1,725 מיליון; מלאי וספקים הם ההסבר, לא כל החישוב." },
+      "proposal": { "old": "התוצאה הייתה נכסים תפעוליים נטו שליליים", "new": "בחישוב הכולל, עם שאר הסעיפים התפעוליים, הנכסים התפעוליים נטו היו שליליים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-05",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "ומחקר אחר, מאלפיים ואחת עשרה, בדק תופעה סמוכה" },
+      "problem": "'תשואות שהושגו בעבר לפי גודל הצבירות החשבונאיות' לא יובן למאזין. 'צבירות' לא הוגדרו כשם עצם, ולא ברור שאין זה ממצא של פנמן ולמה הוא מובא.",
+      "evidence": { "url": "https://ideas.repec.org/a/inm/ormnsc/v57y2011i5p797-816.html", "excerpt": "notes-2 שורה 175: the accruals anomaly is a neighbour of Penman's work, not his own finding." },
+      "proposal": { "old": "ומחקר אחר, מאלפיים ואחת עשרה, בדק תופעה סמוכה: תשואות שהושגו בעבר לפי גודל הצבירות החשבונאיות של חברות.", "new": "ומחקר אחר, מאלפיים ואחת עשרה, בדק תופעה סמוכה, שאינה ממצא של פנמן. צבירות הן החלק ברווח שעדיין אינו מזומן, ובעבר אפשר היה להשיג תשואה עודפת כשבוחרים מניות לפי גודלן." },
+      "confidence": 0.65
+    },
+    {
+      "id": "structure-06",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 34, "quote": "חמישים ושבע מאיות" },
+      "problem": "מתאם אינו מושג מובן לכל מאזין. משפט הסבר קצר יעזור.",
+      "evidence": { "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/1063/nissimpenmanratio.pdf", "excerpt": "notes-2 שורה 116: rank correlation 0.57 after one year, 0.18 after five." },
+      "proposal": { "add": "אחרי המספרים: 'כלומר, מקומה של חברה בדירוג היום אומר פחות ופחות על מקומה בעוד כמה שנים.'" },
+      "confidence": 0.6
+    }
+  ]
+}
