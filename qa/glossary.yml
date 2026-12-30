@@ -10729,6 +10729,147 @@ people:
     seen: [0]
     status: draft
     why: "שותף למאמר של מישו (נוסף מ-batch-22, active-portfolio-management)"
+  # --- batch-23 (31.12.2026) ---
+  - en: "Judd Kahn"
+    he: "ג'אד קאהן"
+    variants: ["ג'אד כהן"]
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "ב-author_he של competition-demystified כתוב ג'ודית קאהן (נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Paul Sonkin"
+    he: "פול סונקין"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "מחבר שותף, מהדורה ראשונה (נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Erin Bellissimo"
+    he: "ארין בליסימו"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "מחברת שותפה, מהדורה שנייה (נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Mark Cooper"
+    he: "מארק קופר"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "מחבר שותף, מהדורה שנייה (נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Tano Santos"
+    he: "טאנו סנטוס"
+    variants: ["טנו סנטוס"]
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "מחבר שותף, מהדורה שנייה (נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Mario Gabelli"
+    he: "מריו גבלי"
+    variants: ["מריו גאבלי"]
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Robert Heilbrunn"
+    he: "רוברט היילברון"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "גם מרכז היילברון (נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Edwin Schloss"
+    he: "אדווין שלוס"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Michael Price"
+    he: "מייקל פרייס"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Paul Hilal"
+    he: "פול הילאל"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Jan Hummel"
+    he: "יאן הוּמֶל"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Andrew Weiss"
+    he: "אנדרו וייס"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "David Shulman"
+    he: "דייוויד שולמן"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "סוקר (נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Joseph Calandro Jr."
+    he: "ג'וזף קלנדרו"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Robert Arnott"
+    he: "רוברט ארנוט"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Argucia Capital Management"
+    he: "ארגוסיה"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "בית השקעות מברזיל (נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Hudson General"
+    he: "הדסון גנרל"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Magna International"
+    he: "מַגְנָה אינטרנשיונל"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "ניקוד למניעת קריאה כשם הדגם (נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "WD-40"
+    he: "דאבליו די ארבעים"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Heilbrunn"
+    he: "היילברון"
+    variants: ["הילברון"]
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -17564,3 +17705,32 @@ terms:
     seen: [0]
     status: draft
     why: "כבר בשימוש בסיכומים אחרים (נוסף מ-batch-22, active-portfolio-management)"
+  # --- batch-23 (31.12.2026) ---
+  - en: "earnings power value (EPV)"
+    he: "ערך כוח הרווח"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-competition-demystified (נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "customer captivity"
+    he: "היקשרות של לקוחות"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-competition-demystified; ולידו לקוחות קשורים (נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "private market value"
+    he: "ערך בשוק הפרטי"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "המושג של גבלי (נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  - en: "Michael van Biema"
+    he: "מייקל ואן ביימה"
+    variants: []
+    scope: ["value-investing-from-graham-to-buffett-and-beyond"]
+    seen: [0]
+    status: draft
+    why: "מחבר שותף, מהדורה ראשונה (נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
