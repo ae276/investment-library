@@ -1,0 +1,159 @@
+{
+  "book": "expectations-investing",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה של הספר: מחיר המניה מגלם ציפיות שאפשר לקרוא במודל תזרים הפוך, ותשואה עודפת באה מזיהוי נכון של שינוי בהן. הסיכום מציג אותה נאמנה, עם שלושת הצעדים וההסתייגויות העיקריות, ולא נמצאו תוכן מומצא, ייחוס הפוך או ייעוץ השקעות. נשארו תיקונים קטנים: סייגים שנשמטו, קרדיט לחוקרים שהספר מזכיר בשמם, ומונח אחד שתורגם באופן מטעה. ה-blurb הנוכחי אינו תואם לגוף הסיכום, והעניין כבר מטופל ב-q1.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "מנהלי כספים הצליחו במחציתם." },
+      "problem": "בספר מדובר ב-money managers, כלומר מנהלי השקעות. בעברית מנהל כספים הוא סמנכ\"ל הכספים של חברה, ולכן הממצא מיוחס לקבוצה אחרת. גם המילה במחציתם עלולה להישמע כמחצית משישים וארבעה האחוזים.",
+      "evidence": { "url": "book-copy", "location": "שורות 4443-4444, פרק 6", "excerpt": "Money managers were even less successful, at 50 percent." },
+      "proposal": { "old": "מנהלי כספים הצליחו במחציתם.", "new": "מנהלי השקעות הצליחו עוד פחות, רק בחמישים אחוזים מהמקרים." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 61, "quote": "פיצול מניה אינו יוצר ערך של ממש, ויש להם דימוי מתאים" },
+      "problem": "נשמט סייג: המחברים מביאים מחקרים שלפיהם פיצול כן מלווה בתשואה עודפת, אם כי קצרת טווח. בלי הסייג נשמע שהם טוענים שאין שום השפעה.",
+      "evidence": { "url": "book-copy", "location": "שורות 8901-8902, פרק 12", "excerpt": "Recent studies show that stock splits do lead to excess shareholder returns, albeit the effect tends to be short-lived." },
+      "proposal": { "old": "פיצול מניה אינו יוצר ערך של ממש, ויש להם דימוי מתאים", "new": "פיצול מניה מלווה לפי מחקרים בעלייה קצרת טווח, אבל המחברים אינם רואים בו מקור של ממש להזדמנויות. יש להם דימוי מתאים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "חריגה גדולה היא קודם כול סיבה לבדוק שוב את הנתונים." },
+      "problem": "נשמט ההמשך: אם החברה דומה לענף מבחינה תחרותית, המחברים כן רואים בתקופה קצרה או ארוכה במיוחד איתות אפשרי. בלי זה נשמע שהם שוללים את התקופה לגמרי כמקור להזדמנות.",
+      "evidence": { "url": "book-copy", "location": "שורות 4374-4377, פרק 6", "excerpt": "a relatively short market-implied forecast period may signal a buying opportunity and a long period may signal a selling opportunity" },
+      "proposal": { "old": "חריגה גדולה היא קודם כול סיבה לבדוק שוב את הנתונים.", "new": "חריגה גדולה היא קודם כול סיבה לבדוק שוב את הנתונים. רק אם הם נכונים, והחברה דומה למתחרותיה, החריגה עשויה לדעתם לרמוז על הזדמנות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 17, "quote": "מכאן שהמחיר גילם שמונה שנים כאלה." },
+      "problem": "פסקה 13 אומרת שלרוב החברות מתאימה התאמה חלקית לאינפלציה, ושהבחירה הזאת משפיעה על אורך התקופה. בדומינו'ס המחברים בחרו דווקא בהתאמה מלאה, והסיכום אינו אומר זאת. המאזין יניח שהתוצאה, שמונה שנים, נשענת על ההנחה החלקית.",
+      "evidence": { "url": "book-copy", "location": "שורות 4082-4086, פרק 5", "excerpt": "we use the perpetuity-with-inflation method for the continuing value" },
+      "proposal": { "old": "מכאן שהמחיר גילם שמונה שנים כאלה.", "new": "מכאן שהמחיר גילם שמונה שנים כאלה, בהנחה שאחריהן יתקדם הרווח עם האינפלציה במלואה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "הם בדקו כמעט מאה עסקאות מאלפיים וחמש עשרה ומאלפיים ושש עשרה." },
+      "problem": "הבדיקה אינה של שני המחברים. מקורה בדוח של מובוסין עם שני כותבים אחרים, ורפפורט אינו ביניהם.",
+      "evidence": { "url": "book-copy", "location": "שורות 7243-7246, פרק 10", "excerpt": "From Michael J. Mauboussin, Dan Callahan, and Darius Majd, “To Buy or Not to Buy" },
+      "proposal": { "old": "הם בדקו כמעט מאה עסקאות מאלפיים וחמש עשרה ומאלפיים ושש עשרה.", "new": "ניתוח שמובוסין היה שותף לו בדק כמעט מאה עסקאות מאלפיים וחמש עשרה ומאלפיים ושש עשרה." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "הספר מבחין בין חברה שמרכזת היצע" },
+      "problem": "ההבחנה בין מרכזי היצע לפלטפורמות מוצגת כרעיון של הספר. המחברים מייחסים אותה במפורש לבן תומפסון.",
+      "evidence": { "url": "book-copy", "location": "שורות 3656-3661, פרק 4", "excerpt": "Thompson developed theories of aggregators and platforms" },
+      "proposal": { "old": "הספר מבחין בין חברה שמרכזת היצע", "new": "הספר מביא הבחנה של הכותב בן תומפסון, בין חברה שמרכזת היצע" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "בעסקי מנויים ניתן לבנות שווי מן הלקוח הבודד" },
+      "problem": "השיטה מוצגת בלי בעלים. הספר מייחס אותה לשני פרופסורים לשיווק, דניאל מקארתי ופיטר פיידר. התוספת של המחברים היא רק היפוך הכיוון, שהסיכום מציין נכון.",
+      "evidence": { "url": "book-copy", "location": "שורות 3705-3708, פרק 4", "excerpt": "Daniel McCarthy and Peter Fader, professors of marketing, have developed what they call “customer-based corporate valuation" },
+      "proposal": { "old": "בעסקי מנויים ניתן לבנות שווי מן הלקוח הבודד", "new": "בעסקי מנויים ניתן, בשיטה שפיתחו שני חוקרי שיווק, לבנות שווי מן הלקוח הבודד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 31, "quote": "ערך צפוי שגבוה מן המחיר הוא תנאי לקנייה, אבל לא תנאי מספיק." },
+      "problem": "כלל קנייה שנאמר בקול הסיכום בפתיחת פסקה, בלי ייחוס למחברים.",
+      "evidence": { "url": "book-copy", "location": "שורות 5402-5405, פרק 7", "excerpt": "the prospect of an excess return is not itself enough to signal a genuine buying opportunity" },
+      "proposal": { "old": "ערך צפוי שגבוה מן המחיר הוא תנאי לקנייה, אבל לא תנאי מספיק.", "new": "ערך צפוי שגבוה מן המחיר הוא, לפי המחברים, תנאי לקנייה, אבל לא תנאי מספיק." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 48, "quote": "פוטנציאל גבוה שהמחיר מתעלם ממנו מסמן מועמדת לקנייה. מחיר שמשלם על פוטנציאל שאינו קיים מסמן מועמדת למכירה." },
+      "problem": "שני כללי מסחר בקול הסיכום, ונשמט התנאי שהמחברים מציבים בשניהם: שהפער יהיה גדול מספיק.",
+      "evidence": { "url": "book-copy", "location": "שורות 6158-6165, פרק 8", "excerpt": "The stock is a buy candidate if the difference is adequate." },
+      "proposal": { "old": "פוטנציאל גבוה שהמחיר מתעלם ממנו מסמן מועמדת לקנייה. מחיר שמשלם על פוטנציאל שאינו קיים מסמן מועמדת למכירה.", "new": "פוטנציאל גבוה שהמחיר מתעלם ממנו מסמן לשיטתם מועמדת לקנייה, ומחיר שמשלם על פוטנציאל שאינו קיים מסמן מועמדת למכירה. בשני המקרים הם דורשים שהפער יהיה גדול מספיק." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "השנייה היא שנמצאה מניה עם הנחה גדולה יותר, גם אם הראשונה עדיין לא מיצתה את הפוטנציאל." },
+      "problem": "נשמט התנאי של המחברים להחלפת מניה: שמירה על רמת הפיזור שנקבעה לתיק.",
+      "evidence": { "url": "book-copy", "location": "שורות 5524-5527, פרק 7", "excerpt": "as long as you maintain your targeted level of diversification, you should consider selling" },
+      "proposal": { "old": "השנייה היא שנמצאה מניה עם הנחה גדולה יותר, גם אם הראשונה עדיין לא מיצתה את הפוטנציאל.", "new": "השנייה היא שנמצאה מניה עם הנחה גדולה יותר, גם אם הראשונה עדיין לא מיצתה את הפוטנציאל, כל עוד נשמר פיזור התיק." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "כי בעלי המניות של הנרכשת נעשים שותפים." },
+      "problem": "נשמטה אזהרת המחברים שהמדד עלול להמעיט בסיכון, כי רוכשת יכולה להפסיד יותר מן הפרמיה. בלי האזהרה המדד נשמע כמו ההפסד המרבי.",
+      "evidence": { "url": "book-copy", "location": "שורות 7481-7482, פרק 10", "excerpt": "acquirers can lose even more than their premium. In those cases, SVAR underestimates risk." },
+      "proposal": { "old": "כי בעלי המניות של הנרכשת נעשים שותפים.", "new": "כי בעלי המניות של הנרכשת נעשים שותפים. המחברים מזהירים שההפסד בפועל עלול לעלות גם על הפרמיה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 62, "quote": "סימן לקנייה היה שכיח יותר במניות שהיו חלשות עוד קודם ומחירן היה אטרקטיבי." },
+      "problem": "הובא רק הצד של הקנייה. המחברים מביאים באותו משפט גם את הצד השני, סימני מכירה במניות שעלו קודם ושמחירן שיקף ציפיות גבוהות. ההשמטה מטה את הממצא לטובת קנייה אחרי נפילה.",
+      "evidence": { "url": "book-copy", "location": "שורות 9155-9158, פרק 12", "excerpt": "sell signals were more common for stocks that had positive momentum and a valuation that reflected high expectations" },
+      "proposal": { "old": "סימן לקנייה היה שכיח יותר במניות שהיו חלשות עוד קודם ומחירן היה אטרקטיבי.", "new": "סימן לקנייה היה שכיח יותר במניות שהיו חלשות עוד קודם ומחירן היה אטרקטיבי, וסימן למכירה במניות שעלו קודם ומחירן שיקף ציפיות גבוהות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "בלי לדעת איפה הציפיות נמצאות היום, קשה לומר לאן יזוזו מחר." },
+      "problem": "המשפט צמוד ללשון הספר, כמעט תרגום מלא, בלי סימון ובלי ייחוס. מכסת שמונת הציטוטים כבר מלאה, ולכן עדיף ניסוח עצמאי.",
+      "evidence": { "url": "book-copy", "location": "שורות 464-466, פרק 1", "excerpt": "It is hard to know where expectations are likely to go tomorrow without knowing where they are today." },
+      "proposal": { "old": "בלי לדעת איפה הציפיות נמצאות היום, קשה לומר לאן יזוזו מחר.", "new": "מי שלא בירר מה כבר מגולם במחיר יתקשה לזהות מה עשוי להפתיע את השוק." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "מי שראה רק את הרווח לא למד מזה דבר על הקופה." },
+      "problem": "ניסוח חזק מזה של המחברים, שאומרים שהרווח מלמד מעט מאוד על התזרים, ולא שאינו מלמד דבר.",
+      "evidence": { "url": "book-copy", "location": "שורות 935-937, פרק 1", "excerpt": "The first figure tells you very little about the second one" },
+      "proposal": { "old": "מי שראה רק את הרווח לא למד מזה דבר על הקופה.", "new": "מי שראה רק את הרווח למד מעט מאוד על הקופה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 24, "quote": "ולפי הניסיון של המחברים שניים או שלושה מהם" },
+      "problem": "הספר קובע זאת כטענה כללית ואינו תולה אותה בניסיון המחברים.",
+      "evidence": { "url": "book-copy", "location": "שורות 4407-4409, פרק 6", "excerpt": "Two or three key leading indicators typically account for a substantial percentage of the variability" },
+      "proposal": { "old": "ולפי הניסיון של המחברים שניים או שלושה מהם", "new": "ולפי המחברים שניים או שלושה מהם בדרך כלל" },
+      "confidence": 0.8
+    }
+  ]
+}

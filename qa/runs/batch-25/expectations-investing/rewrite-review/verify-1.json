@@ -1,0 +1,31 @@
+{
+  "book": "expectations-investing",
+  "round": 1,
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 4,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "notes": [
+    {
+      "severity": "style",
+      "blocking": false,
+      "location": "הפסקה שמתחילה ב'המסקנה הכללית של המחברים'",
+      "note": "בעותק (7359-7360): insufficient to offset the premium in many cases. 'לפעמים' חלש מעט מן המקור, אך אינו סותר אותו.",
+      "old": "לפעמים די במספרים של ההנהלה כדי לראות זאת.",
+      "new": "במקרים רבים די במספרים של ההנהלה כדי לראות זאת."
+    }
+  ],
+  "summary": "כל ההבדלים מול before.md תואמים להכרעות, וכל 44 השינויים הוחלו. שלוש ההשלמות, הסייגים שהוחזרו והייחוסים אומתו מול העותק. ה-front matter לא השתנה וה-lint נקי. fidelity נשאר 4 בגלל ה-blurb, שמבטיח דוגמאות עצמאיות ודיון ביקורתי שאינם בסיכום (q1, פתוחה אצל אסף). יש הערת סגנון אחת שאינה חוסמת."
+}

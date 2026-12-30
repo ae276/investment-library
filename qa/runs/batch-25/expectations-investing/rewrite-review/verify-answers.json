@@ -1,0 +1,10 @@
+{
+  "book": "expectations-investing",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 5, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "notes": [],
+  "summary": "גוף הסיכום זהה למצב שלפני סבב התשובות, והערת הסגנון מ-verify-1 כבר הוחלה בו. ב-front matter השתנו רק author, subtitle, blurb ו-provenance, לפי תשובות q1, q2, q3 ו-q5; ה-note נשאר לפי q4. שמות המחברים והמהדורה אומתו מול שער העותק ודף הזכויות. ה-blurb תואם לגוף ואין בו המלצת השקעה, ולכן fidelity עלה מ-4 ל-5. ה-lint נקי, 8 ציטוטים, הארוך בן 17 מילים. אין later-editions.json."
+}

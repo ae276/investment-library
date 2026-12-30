@@ -10612,7 +10612,7 @@ people:
   - en: "Alfred Rappaport"
     he: "רפפורט"
     variants: []
-    scope: ["financial-statement-analysis-security-valuation"]
+    scope: ["expectations-investing", "financial-statement-analysis-security-valuation"]
     seen: [0]
     status: draft
     why: "לבדוק מול creating-shareholder-value (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
@@ -10870,6 +10870,56 @@ people:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  # --- batch-25 (31.12.2026) ---
+  - en: "Domino's Pizza"
+    he: "דומינו'ס פיצה"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-investing-for-growth (נוסף מ-batch-25, expectations-investing)"
+  - en: "Shopify"
+    he: "שופיפיי"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-25, expectations-investing)"
+  - en: "Shake Shack"
+    he: "שייק שאק"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-25, expectations-investing)"
+  - en: "Plantronics"
+    he: "פלנטרוניקס"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-25, expectations-investing)"
+  - en: "Goodyear"
+    he: "גודייר"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-25, expectations-investing)"
+  - en: "Blockbuster"
+    he: "בלוקבאסטר"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-capital-returns (נוסף מ-batch-25, expectations-investing)"
+  - en: "Jack Welch"
+    he: "ג'ק וולש"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-100-baggers (נוסף מ-batch-25, expectations-investing)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -17734,3 +17784,81 @@ terms:
     seen: [0]
     status: draft
     why: "מחבר שותף, מהדורה ראשונה (נוסף מ-batch-23, value-investing-from-graham-to-buffett-and-beyond)"
+  # --- batch-25 (31.12.2026) ---
+  - en: "price-implied expectations (Mauboussin and Rappaport)"
+    he: "הציפיות שבמחיר"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "מה שהמחיר מגלם (נוסף מ-batch-25, expectations-investing)"
+  - en: "expectations infrastructure"
+    he: "תשתית הציפיות"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-25, expectations-investing)"
+  - en: "turbo trigger"
+    he: "טריגר הטורבו"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "הגורם שמשפיע על השווי יותר מכל (נוסף מ-batch-25, expectations-investing)"
+  - en: "value drivers (Rappaport)"
+    he: "מניעי הערך"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "צמיחה, רווחיות והשקעה (נוסף מ-batch-25, expectations-investing)"
+  - en: "threshold margin (Rappaport)"
+    he: "רווחיות הסף"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "ב-creating-shareholder-value הישן: שולי הסף (נוסף מ-batch-25, expectations-investing)"
+  - en: "operating leverage"
+    he: "מינוף תפעולי"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-competitive-strategy (נוסף מ-batch-25, expectations-investing)"
+  - en: "real options"
+    he: "אופציות ריאליות"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-investment-valuation (נוסף מ-batch-25, expectations-investing)"
+  - en: "expected value"
+    he: "ערך צפוי"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-counterpoint-global (נוסף מ-batch-25, expectations-investing)"
+  - en: "overprecision"
+    he: "דיוק יתר"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "סוג של ביטחון יתר (נוסף מ-batch-25, expectations-investing)"
+  - en: "confirmation bias"
+    he: "הטיית אישוש"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "לבדוק מול צורות בסיכומים אחרים (נוסף מ-batch-25, expectations-investing)"
+  - en: "reflexivity (Soros)"
+    he: "רפלקסיביות"
+    variants: []
+    scope: ["expectations-investing"]
+    seen: [0]
+    status: draft
+    why: "לבדוק מול הסיכומים על סורוס (נוסף מ-batch-25, expectations-investing)"
