@@ -1,0 +1,188 @@
+{
+  "book": "equity-asset-valuation",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית כתובה, ברורה ואחידה במשלבה, והמונחים המקצועיים עקביים. נמצאו חריגה אחת מתעתיק מאושר (דוֹד בלי ניקוד), כמה שגיאות התאמה קטנות, ומספר משפטים שקשה להבין בקריאה ראשונה. כולם ניתנים לתיקון נקודתי.",
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 12, "quote": "את ההצעה של גרהם ודוד, לשקול טווח של ערכים" },
+      "problem": "המילון (David Dodd, סטטוס approved) מחייב בטקסט המוקרא את הצורה המנוקדת דוֹד, כדי שלא ייקרא כמו השם דָּוִד.",
+      "proposal": { "old": "גרהם ודוד,", "new": "גרהם ודוֹד," },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "מי שמחזיק מדד כמות שהוא אינו צריך להעריך כל מניה לחוד" },
+      "problem": "הצירוף 'כמות שהוא' נקרא בקריאה ראשונה, ובוודאי בהקראה, כ'כַּמּוּת', והמשפט מתפרק.",
+      "proposal": { "old": "מי שמחזיק מדד כמות שהוא אינו צריך", "new": "מי שפשוט מחזיק את המדד כולו אינו צריך" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "האנליסט עשוי לראות במניה כזאת מתומחרת בקירוב נכון" },
+      "problem": "מבנה לא תקין: 'לראות ב... מתומחרת'.",
+      "proposal": { "old": "לראות במניה כזאת מתומחרת בקירוב נכון", "new": "לראות מניה כזאת כמתומחרת בקירוב נכון" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "לבין יותר מארבעה דולר למניה" },
+      "problem": "אחרי מספר בין שתיים לעשר בא שם העצם ברבים.",
+      "proposal": { "old": "ארבעה דולר למניה", "new": "ארבעה דולרים למניה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 21, "quote": "נניח מניה שמחלקת שני דולר" },
+      "problem": "אחרי 'שני' בא שם העצם ברבים.",
+      "proposal": { "old": "מחלקת שני דולר,", "new": "מחלקת שני דולרים," },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "נותנים לה אותו שווי, עשרה דולר" },
+      "problem": "אחרי 'עשרה' בא שם העצם ברבים.",
+      "proposal": { "old": "עשרה דולר", "new": "עשרה דולרים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "ההון שלה היה פחות משני דולר למניה" },
+      "problem": "אחרי 'שני' בא שם העצם ברבים.",
+      "proposal": { "old": "פחות משני דולר למניה", "new": "פחות משני דולרים למניה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "יצאו חמישים ותשעה דולר טייוואניים" },
+      "problem": "אי התאמה במספר: שם עצם ביחיד ('דולר') ותואר ברבים ('טייוואניים').",
+      "proposal": { "old": "דולר טייוואניים", "new": "דולר טייוואני" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "ראויה למכפיל של אחת" },
+      "problem": "אי התאמה במין: 'מכפיל' זכר.",
+      "proposal": { "old": "למכפיל של אחת", "new": "למכפיל של אחד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "מי שחישב אותו באופן מכני לשנת אלף תשע מאות תשעים ושבע" },
+      "problem": "לא ברור מה ההבדל בין שני המחשבים: רק במשפט הבא מתברר שהחישוב המכני כלל החזרה של פריסת ההוצאות.",
+      "evidence": { "url": "book-copy", "line": 1349, "excerpt": "The analyst who mechanically added back amortization of preproduction costs to calculate EBITDA would be misled" },
+      "proposal": { "old": "מי שחישב אותו באופן מכני לשנת אלף תשע מאות תשעים ושבע הגיע", "new": "מי שחישב אותו לשנת אלף תשע מאות תשעים ושבע באופן מכני, והחזיר לרווח גם את הפריסה הזאת, הגיע" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "רמזה על אפשרות של מפולת יותר מהשוואה" },
+      "problem": "'אפשרות של מפולת יותר' נשמע כ'מפולת גדולה יותר', והמשווה לא ברור.",
+      "proposal": { "old": "השוואה לשוק כולו רמזה על אפשרות של מפולת יותר מהשוואה למניות אינטרנט אחרות בלבד", "new": "ההשוואה לשוק כולו רמזה על אפשרות של מפולת יותר משרמזה עליה ההשוואה למניות אינטרנט אחרות בלבד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "מושפעים בדרך כלל מהבדלי חשבונאות פחות ממכפילי רווח והון" },
+      "problem": "סדר המילים מקשה להבין מה מושפע פחות ממה.",
+      "proposal": { "old": "מכפילים של מזומן מפעילות ושל תזרים חופשי מושפעים בדרך כלל מהבדלי חשבונאות פחות ממכפילי רווח והון", "new": "הבדלי חשבונאות משפיעים בדרך כלל פחות על מכפילים של מזומן מפעילות ושל תזרים חופשי מאשר על מכפילי רווח והון" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 57, "quote": "אנשי מקצוע גם משלבים" },
+      "problem": "חסר מושא: לא נאמר מה משלבים, ואחרי משפטים על בחירת מודל נשמע שמדובר בשילוב מודלים. בספר מדובר בגורמים לבחירת מניות.",
+      "evidence": { "url": "book-copy", "line": 12775, "excerpt": "institutional investors on average used about 8 factors (of the 23 surveyed) in selecting stocks" },
+      "proposal": { "old": "אנשי מקצוע גם משלבים: משקיעים מוסדיים שהשיבו לסקר של מריל לינץ' השתמשו בממוצע בכשמונה גורמים.", "new": "בבחירת מניות אנשי מקצוע גם משלבים כמה גורמים: משקיעים מוסדיים שהשיבו לסקר של מריל לינץ' השתמשו בממוצע בכשמונה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "תיקון כזה הוא סובייקטיבי מטבעו" },
+      "problem": "'תיקון כזה' מפנה לתיקון שלא הוזכר קודם.",
+      "proposal": { "old": "תיקון כזה הוא סובייקטיבי מטבעו", "new": "התאמה של ההערכה לדברים כאלה היא סובייקטיבית מטבעה" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "או שהמשקיע מסתכל בעיניים של בעל שליטה" },
+      "problem": "'מסתכל בעיניים של' נשמע כמבט אל תוך עיניו של אדם.",
+      "proposal": { "old": "מסתכל בעיניים של בעל שליטה", "new": "מסתכל מנקודת המבט של בעל שליטה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "אחרי ריבית והחזרי חוב, ובתוספת הלוואות חדשות" },
+      "problem": "ו' החיבור מיותרת ושוברת את המשפט.",
+      "proposal": { "old": "והחזרי חוב, ובתוספת הלוואות חדשות", "new": "והחזרי חוב, בתוספת הלוואות חדשות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 48, "quote": "הספר ממציא שתי חברות זהות" },
+      "problem": "'ממציא' נשמע כהסתייגות מהספר, ו'שווה בשווה' באותה פסקה הוא ביטוי דיבורי.",
+      "proposal": { "old": "הספר ממציא שתי חברות זהות", "new": "הספר מציג שתי חברות דמיוניות זהות" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 11, "quote": "חוקר בשם ברדפורד קורנל עשה זאת לאינטל" },
+      "problem": "'עשה זאת לאינטל' הוא תרגום מילולי, ונשמע כאילו נגרם לאינטל נזק.",
+      "proposal": { "old": "עשה זאת לאינטל", "new": "עשה זאת במקרה של אינטל" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 56, "quote": "המודל טוב כמו החשבונאות שמתחתיו" },
+      "problem": "תרגום מילולי של ביטוי אנגלי.",
+      "proposal": { "old": "המודל טוב כמו החשבונאות שמתחתיו", "new": "המודל טוב רק כמידת טיבה של החשבונאות שמתחתיו" },
+      "confidence": 0.5
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "John D. Stowe", "he": "ג'ון סטואו", "variants": [] },
+    { "en": "Thomas R. Robinson", "he": "תומס רובינסון", "variants": [] },
+    { "en": "Jerald E. Pinto", "he": "ג'רלד פינטו", "variants": ["ג׳רלד פינטו"] },
+    { "en": "Dennis W. McLeavey", "he": "דניס מקליבי", "variants": [] },
+    { "en": "Livent", "he": "לייבנט", "variants": [] }
+  ]
+}

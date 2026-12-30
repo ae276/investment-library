@@ -1,0 +1,69 @@
+{
+  "book": "equity-asset-valuation",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 4 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: הערכת שווי מניה היא תהליך של חמישה שלבים, שמתחיל בהבנת העסק ובאיכות הדוחות, והמודל (דיבידנדים, תזרים חופשי, מכפילים או רווח שיורי) נבחר לפי החברה, הנתונים והמטרה. גוף הסיכום מציג אותה נאמנה, עם ייחוס ברור וסייגים. נמצאו רק תיקונים קטנים. אין ממצאי סיכון: ההערכות של חברות אמיתיות מתוארכות ומיוחסות, ויש שבעה ציטוטים, כולם קצרים. ה-blurb הקיים אינו תואם את הגוף (מהדורה רביעית, חברות פרטיות, דוגמאות עצמאיות), וזה כבר בשאלה q2; השער עובר בהנחה שהיא תיסגר לפני פרסום. הנוסח המוצע ב-q2 נתמך בעותק.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "שתי חברות החליפו ביניהן פרסום באתרים, ושתיהן רשמו הכנסה בלי שנכנס מזומן." },
+      "problem": "הנוסח נשמע כאירוע אחד שקרה לשתי חברות מסוימות. בספר הנוהג עצמו אמיתי ומיוחס לכמה חברות, אבל הזוג הוא המחשה היפותטית עם שמות מומצאים. הוא גם אינו ברשימת הדוגמאות הדמיוניות שבפרק המקורות.",
+      "evidence": { "url": "book-copy", "line": "11437-11447", "excerpt": "For example, InternetRevenue.com might barter $1,000,000 worth of banner advertising with RevenueIsUs.com." },
+      "proposal": { "old": "שתי חברות החליפו ביניהן פרסום באתרים, ושתיהן רשמו הכנסה בלי שנכנס מזומן.", "new": "למשל, חברות החליפו ביניהן פרסום באתרים, וכל אחת רשמה הכנסה בלי שנכנס מזומן." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 40, "quote": "נראתה מתומחרת בחסר יותר מהאחרות" },
+      "problem": "הושמטה המילה 'יחסית', שהמחברים מתעקשים עליה, כפי שהסיכום עצמו אומר בפסקה 35. המסקנה בספר היא מול קבוצת ההשוואה בלבד.",
+      "evidence": { "url": "book-copy", "line": "10369-10372", "excerpt": "which of the three stocks appears to be the relatively most undervalued?" },
+      "proposal": { "old": "נראתה מתומחרת בחסר יותר מהאחרות", "new": "נראתה מתומחרת בחסר יחסית, יותר מהאחרות" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "הם ממליצים גם להוציא מן הרווח הפחתה של מוניטין, ולהתייחס להוצאות מיוחדות שחוזרות בכל תקופה כאל הוצאות רגילות." },
+      "problem": "ההמלצה המפורשת של המחברים נוגעת רק להפחתת מוניטין (שורות 14508-14509). על הוצאות מיוחדות חוזרות הם כותבים בלשון אפשרות, והסיכום הפך זאת להמלצה.",
+      "evidence": { "url": "book-copy", "line": "14580-14582", "excerpt": "the item may be considered an ordinary operating expense and may not require adjustment" },
+      "proposal": { "old": "הם ממליצים גם להוציא מן הרווח הפחתה של מוניטין, ולהתייחס להוצאות מיוחדות שחוזרות בכל תקופה כאל הוצאות רגילות.", "new": "הם ממליצים גם להוציא מן הרווח הפחתה של מוניטין. הוצאות מיוחדות שחוזרות בכל תקופה, לדבריהם, ניתן לראות כהוצאות רגילות." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 39, "quote": "הפתרון הוא להפוך את היחס" },
+      "problem": "הספר מציג את היפוך היחס כפתרון זמין אחד. לפניו הוא מזכיר גם רווח מנורמל ומכפיל לפי הרווח הצפוי.",
+      "evidence": { "url": "book-copy", "line": "9788-9792", "excerpt": "an available solution (applicable to any ratio involving a quantity that can be negative or zero) is to restate the ratio" },
+      "proposal": { "old": "הפתרון הוא להפוך את היחס", "new": "פתרון אפשרי הוא להפוך את היחס" },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 42, "quote": "אדוארד ירדני הוסיף אותה, והתוצאה באותו יום הייתה כמעט זהה." },
+      "problem": "משתמע שהמודל של ירדני שונה רק בתוספת הצמיחה. הוא גם מחליף את האיגרת הממשלתית באיגרות חוב של חברות בדירוג A.",
+      "evidence": { "url": "book-copy", "line": "10602-10604", "excerpt": "CBY is the current Moody’s A-rated corporate bond yield" },
+      "proposal": { "old": "אדוארד ירדני הוסיף אותה, והתוצאה באותו יום הייתה כמעט זהה.", "new": "אדוארד ירדני הוסיף אותה, והשווה לאיגרות חוב של חברות במקום לאיגרת ממשלתית. התוצאה באותו יום הייתה כמעט זהה." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 57, "quote": "השתמשו בממוצע בכשמונה גורמים" },
+      "problem": "אחרי פסקה על שילוב מודלים, 'גורמים' עלול להישמע כשמונה מודלים. בסקר נכללו גם נתונים שאינם מודלים, כמו התשואה על ההון, גודל ובטא.",
+      "evidence": { "url": "book-copy", "line": "1886-1888", "excerpt": "Factors include valuation models as well as variables such as return on equity" },
+      "proposal": { "old": "השתמשו בממוצע בכשמונה גורמים", "new": "השתמשו בממוצע בכשמונה גורמים, ובהם גם נתונים כמו התשואה על ההון" },
+      "confidence": 0.65
+    }
+  ]
+}

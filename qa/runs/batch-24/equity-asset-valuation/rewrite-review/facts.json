@@ -1,0 +1,49 @@
+{
+  "book": "equity-asset-valuation",
+  "reviewer": "facts",
+  "scores": { "accuracy": 4 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-240 טענות (ספירה משוערת) בכל 61 הפסקאות, מול השורות המתאימות בעותק. שתיים אינן מדויקות: כיוון התנועה של הטבת המס של דל, ודוגמה מומצאת שמוצגת כאירוע. תאריך אחד דו-משמעי. כל השאר אומתו, כולל שבעת הציטוטים, ואין טענה שלא ניתנת לאימות. אף טעות של הספר שסומנה SLIP לא שימשה כמספר: בטי אס אם סי נלקח 59.18 ולא 58.91. קיומן של מהדורות מאוחרות אומת בקטלוג ספרייה.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 30, "quote": "ההטבה צמחה בזכות זינוק במחיר המניה." },
+      "problem": "המשפט מדבר על השנה שהסתיימה בפברואר 2001, אבל באותה שנה ההטבה ירדה: 929 מיליון דולר, לעומת 1,040 בשנה הקודמת (ו-444 לפניה). הספר אומר שההטבה נבעה מניכוי ערך האופציות, ושהמחיר זינק לאורך שלוש השנים ועודד מימוש (שורות 7109-7112). הוא אינו אומר שההטבה צמחה.",
+      "evidence": { "url": "book-copy", "line": "7090-7091, 7109-7112", "excerpt": "Tax benefits of employee stock plans 444 1,040 929" },
+      "proposal": { "old": "ההטבה צמחה בזכות זינוק במחיר המניה.", "new": "מחיר המניה זינק באותן שנים, ולכן היה כדאי לעובדים לממש אופציות." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 46, "quote": "שתי חברות החליפו ביניהן פרסום באתרים, ושתיהן רשמו הכנסה בלי שנכנס מזומן." },
+      "problem": "שתי החברות הן המחשה עם שמות מומצאים, InternetRevenue.com ו-RevenueIsUs.com, והסיכום מציג אותן כמקרה שקרה. התופעה עצמה, חברות אינטרנט שהחליפו פרסום, מתוארת בספר כעובדה. גם פרק המקורות אינו מונה אותן בין החברות המומצאות.",
+      "evidence": { "url": "book-copy", "line": "11437-11446", "excerpt": "For example, InternetRevenue.com might barter $1,000,000 worth of banner advertising with RevenueIsUs.com." },
+      "proposal": { "old": "שתי חברות החליפו ביניהן פרסום באתרים, ושתיהן רשמו הכנסה בלי שנכנס מזומן.", "new": "היו שהחליפו ביניהן פרסום באתרים. בדוגמה מומצאת בספר, שתי חברות עושות זאת, וכל אחת מהן רושמת הכנסה בלי שנכנס מזומן." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "וג'נרל מוטורס השתמשה בו כבר בשנות העשרים" },
+      "problem": "הכוונה לשנות העשרים של המאה העשרים. בלי ציון המאה, מאזין ב-2026 עלול להבין שמדובר בעשור הנוכחי.",
+      "evidence": { "url": "book-copy", "line": "13390-13391", "excerpt": "As far back as the 1920s, General Motors employed the concept in evaluating business segments." },
+      "proposal": { "old": "השתמשה בו כבר בשנות העשרים", "new": "השתמשה בו כבר בשנות העשרים של המאה העשרים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 1, "quote": "אחריה יצאו מהדורות מאוחרות יותר" },
+      "problem": "הטענה נכונה, אבל אין לה מקור בפרק המקורות (rewrite-map מציין זאת). קטלוג הספרייה של ESCP רושם מהדורה רביעית, Wiley, 2020, מאת Pinto, Henry, Robinson, Stowe ו-Wilcox. מוצע להוסיף אותו. המידע נוגע גם לשאלה q5 שב-decisions.json.",
+      "evidence": { "url": "https://libraries.escp.eu/doc/SYRACUSE/188731", "excerpt": "Equity Asset Valuation, 4th edition, Wiley, 2020 (פרטי הרשומה, לא ציטוט מילולי)" },
+      "proposal": { "old": "ISBN 978-0-470-05282-2.", "new": "ISBN 978-0-470-05282-2.\n- [Equity Asset Valuation, 4th edition, Wiley, 2020: library catalogue record](https://libraries.escp.eu/doc/SYRACUSE/188731) (existence of later editions only; not read)" },
+      "confidence": 0.9
+    }
+  ]
+}
