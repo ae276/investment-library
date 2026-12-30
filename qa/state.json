@@ -553,18 +553,18 @@
       "state": "pending"
     },
     "equity-asset-valuation": {
-      "state": "needs-decision",
+      "state": "approved-after-fixes",
       "date": "2026-12-31",
       "run": "batch-24",
       "scores": {
-        "accuracy": 4,
-        "fidelity": 4,
+        "accuracy": 5,
+        "fidelity": 5,
         "coverage": 5,
         "structure": 5,
         "language": 4,
         "audio": 4
       },
-      "weighted": 4.3
+      "weighted": 4.8
     },
     "evidence-based-technical-analysis-david-aronson": {
       "state": "approved-after-fixes",

@@ -10920,6 +10920,119 @@ people:
     seen: [0]
     status: draft
     why: "כמו ב-100-baggers (נוסף מ-batch-25, expectations-investing)"
+  # --- batch-24 (31.12.2026) ---
+  - en: "John D. Stowe"
+    he: "ג'ון סטואו"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "מחבר ראשון במהדורה הראשונה (נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "Thomas R. Robinson"
+    he: "תומס רובינסון"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "מחבר (נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "Jerald E. Pinto"
+    he: "ג'רלד פינטו"
+    variants: ["ג׳רלד פינטו"]
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "מחבר (נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "Dennis W. McLeavey"
+    he: "דניס מקליבי"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "מחבר (נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "CFA Institute"
+    he: "מכון סי אף איי"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "בגוף המוקרא (נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "Abby Joseph Cohen"
+    he: "אֶבִּי ג'וזף כהן"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "מנוקד, כדי שלא ייקרא אָבִי (נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "Jeff Diermeier"
+    he: "ג'ף דירמאייר"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "נשיא מכון סי אף איי ב-2006 (נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "Bradford Cornell"
+    he: "ברדפורד קורנל"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "חוקר; לא אוניברסיטת קורנל (נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "Nicholas Molodovsky"
+    he: "ניקולס מולודובסקי"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "מכפיל גבוה בשפל ונמוך בשיא (נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "Edward Yardeni"
+    he: "אדוארד ירדני"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "Livent"
+    he: "לייבנט"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "חברת הפקות תיאטרון; ההגייה לא אומתה (נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "Connecticut Water Service"
+    he: "קונטיקט ווטר"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "חברת מים (נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "Occidental Petroleum"
+    he: "אוקסידנטל פטרוליום"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "Hormel Foods"
+    he: "הורמל"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "American Electric Power"
+    he: "אמריקן אלקטריק פאוור"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "חברת חשמל (נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "TSMC"
+    he: "טי אס אם סי"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "בגוף: יצרנית השבבים הטייוואנית (נוסף מ-batch-24, equity-asset-valuation)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -16843,7 +16956,7 @@ terms:
   - en: "terminal value"
     he: "ערך המשך"
     variants: []
-    scope: ["counterpoint-global", "financial-statement-analysis-security-valuation"]
+    scope: ["counterpoint-global", "equity-asset-valuation", "financial-statement-analysis-security-valuation"]
     seen: [0]
     status: draft
     why: "as in expectations-investing (נוסף מ-batch-17, counterpoint-global)"
@@ -16942,7 +17055,7 @@ terms:
   - en: "excess return (over cost of capital)"
     he: "תשואה עודפת"
     variants: []
-    scope: ["investment-valuation"]
+    scope: ["equity-asset-valuation", "investment-valuation"]
     seen: [0]
     status: draft
     why: "מעל מחיר ההון (נוסף מ-batch-19, investment-valuation)"
@@ -17645,7 +17758,7 @@ terms:
   - en: "residual earnings (Penman)"
     he: "רווח שיורי"
     variants: []
-    scope: ["financial-statement-analysis-security-valuation"]
+    scope: ["equity-asset-valuation", "financial-statement-analysis-security-valuation"]
     seen: [0]
     status: draft
     why: "כמו ב-accounting-for-value (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
@@ -17862,3 +17975,32 @@ terms:
     seen: [0]
     status: draft
     why: "לבדוק מול הסיכומים על סורוס (נוסף מ-batch-25, expectations-investing)"
+  # --- batch-24 (31.12.2026) ---
+  - en: "free cash flow to equity"
+    he: "תזרים חופשי לבעלי המניות"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "weighted-average cost of capital"
+    he: "מחיר ההון המשוקלל"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "לפי 'מחיר ההון' במילון (נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "justified multiple"
+    he: "מכפיל מוצדק"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "נגזר מתחזית או מהשוואה (נוסף מ-batch-24, equity-asset-valuation)"
+  - en: "enterprise value"
+    he: "שווי הפעילות"
+    variants: []
+    scope: ["equity-asset-valuation"]
+    seen: [0]
+    status: draft
+    why: "כמו בסיכום של דמודרן (נוסף מ-batch-24, equity-asset-valuation)"
