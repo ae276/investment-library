@@ -10545,6 +10545,190 @@ people:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-20, capital-returns)"
+  # --- batch-21 (30.12.2026) ---
+  - en: "Stephen Penman"
+    he: "סטיבן פנמן"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-author_he של שני ספריו (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Doron Nissim"
+    he: "דורון ניסים"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "שותף למאמרים (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Theodore Sougiannis"
+    he: "תיאודור סוגיאניס"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "ההגייה לא אומתה (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Xiao-Jun Zhang"
+    he: "שיאו ג'ון ג'אנג"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "ההגייה לא אומתה (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Francesco Reggiani"
+    he: "פרנצ'סקו רג'יאני"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Scott Richardson"
+    he: "סקוט ריצ'רדסון"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Irem Tuna"
+    he: "אִירֶם טוּנָה"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "ההגייה לא אומתה (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Russell Lundholm"
+    he: "לונדהולם"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "בגוף שם משפחה בלבד (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Terry O'Keefe"
+    he: "או'קיף"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "בגוף שם משפחה בלבד; השם הפרטי לא אומת (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Alfred Rappaport"
+    he: "רפפורט"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "לבדוק מול creating-shareholder-value (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Wildman Medal"
+    he: "מדליית ויילדמן"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Kimberly-Clark"
+    he: "קימברלי קלארק"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Bocconi University"
+    he: "אוניברסיטת בוקוני"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  # --- batch-22 (31.12.2026) ---
+  - en: "Richard C. Grinold"
+    he: "ריצ'רד גרינולד"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "מחבר (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "Ronald N. Kahn"
+    he: "רונלד קאהן"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "מחבר (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "Zhipeng Yan"
+    he: "ג'יפּנג יאן"
+    variants: ["זיפנג יאן"]
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "השם שעל רשימות הלימוד (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "Barra"
+    he: "בַּארָה"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "חברת מודלים לסיכון (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "BlackRock"
+    he: "בלקרוק"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "מנהלת השקעות (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "Wayne Wagner"
+    he: "וֵיין וגנר"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "חוקר עלויות מסחר (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "Roger Clarke"
+    he: "קלארק"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "ממחברי המאמר על מקדם ההעברה (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "Steven Thorley"
+    he: "תורלי"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "ממחברי המאמר על מקדם ההעברה; השם הפרטי אינו בהערות ויש לאמתו (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "David Buckle"
+    he: "דייוויד באקל"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "מאמר על מדידת הרוחב (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "Zhuanxin Ding"
+    he: "דינג"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "מאמר משנת 2017 (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "R. Douglas Martin"
+    he: "מרטין"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "מאמר משנת 2017 (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "Richard Michaud"
+    he: "ריצ'רד מִישוֹ"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "מבקר של החוק הבסיסי (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "David Esch"
+    he: "דייוויד אש"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "שותף למאמר של מישו (נוסף מ-batch-22, active-portfolio-management)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -16194,7 +16378,7 @@ terms:
   - en: "reverse-engineering an indicator"
     he: "הנדסה לאחור"
     variants: []
-    scope: ["technical-analysis-for-the-trading-professional"]
+    scope: ["financial-statement-analysis-security-valuation", "technical-analysis-for-the-trading-professional"]
     seen: [0]
     status: draft
     why: "Solving for the price that moves an indicator to a given level. (נוסף מ-batch-16, technical-analysis-for-the-trading-professional)"
@@ -16468,7 +16652,7 @@ terms:
   - en: "terminal value"
     he: "ערך המשך"
     variants: []
-    scope: ["counterpoint-global"]
+    scope: ["counterpoint-global", "financial-statement-analysis-security-valuation"]
     seen: [0]
     status: draft
     why: "as in expectations-investing (נוסף מ-batch-17, counterpoint-global)"
@@ -17266,3 +17450,117 @@ terms:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-20, capital-returns)"
+  # --- batch-21 (30.12.2026) ---
+  - en: "residual earnings (Penman)"
+    he: "רווח שיורי"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-accounting-for-value (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "abnormal earnings growth (Penman)"
+    he: "צמיחת רווח עודפת"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "net operating assets"
+    he: "נכסים תפעוליים נטו"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-accounting-for-value (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "accrual accounting"
+    he: "חשבונאות צבירה"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "conservative accounting"
+    he: "חשבונאות שמרנית"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Fed model"
+    he: "המודל של הפד"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  # --- batch-22 (31.12.2026) ---
+  - en: "Harindra de Silva"
+    he: "דה סילבה"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "ממחברי המאמר על מקדם ההעברה; השם הפרטי אינו בהערות ויש לאמתו (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "benchmark"
+    he: "מדד הייחוס"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "התיק שאליו משווים (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "residual return"
+    he: "התשואה השיורית"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "אחרי ניכוי הבטא (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "exceptional return (Grinold and Kahn)"
+    he: "התשואה החריגה"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "תזמון ובחירת מניות יחד (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "information ratio"
+    he: "יחס המידע"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "תשואה שיורית ליחידת סיכון שיורי (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "information coefficient"
+    he: "מקדם המידע"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "מתאם בין תחזית לתוצאה (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "fundamental law of active management"
+    he: "החוק הבסיסי של הניהול האקטיבי"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "גרינולד, 1989 (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "transfer coefficient"
+    he: "מקדם ההעברה"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "קלארק ואחרים, 2002 (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "arbitrage pricing theory"
+    he: "תורת התמחור בארביטראז'"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "מודל רב-גורמי (נוסף מ-batch-22, active-portfolio-management)"
+  - en: "data mining"
+    he: "כריית נתונים"
+    variants: []
+    scope: ["active-portfolio-management"]
+    seen: [0]
+    status: draft
+    why: "כבר בשימוש בסיכומים אחרים (נוסף מ-batch-22, active-portfolio-management)"

@@ -1,0 +1,99 @@
+{
+  "book": "financial-statement-analysis-security-valuation",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה, לפי חומרי ההוצאה וכותרות הפרקים: הערכת שווי היא תרגיל בניתוח דוחות כספיים, שמתחיל ממה שהדוחות מבססים ובוחן מולו את מחיר השוק. הסיכום מציג אותה נכון, ואומר ביושר בפתיחה ובפרק המקורות שהספר לא נקרא ועל מה הוא נשען. ההפרדה בין הספר, המאמרים והרעיונות המאוחרים עקבית, ואין דוגמה ממאמר שמיוחסת לספר. ממצא major אחד: חיזוק של מסקנת מחקר (in part הפך ל\"רוב\"). אין ממצאי סיכון; 8 ציטוטים, כולם קצרים. ה-blurb הקיים אינו תואם לגוף החדש, והשאלה כבר פתוחה ב-q1. הציון ניתן לגוף הטקסט.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 50, "quote": "את רוב הדעיכה הם קשרו לכסף של קרנות גידור" },
+      "problem": "התקציר קושר את הדעיכה לקרנות הגידור רק \"בחלקה\", ולא את רובה. הסיכום מייחס לחוקרים מסקנה חזקה משלהם. גם ההערות (notes-2, שורה 175) כותבות partly.",
+      "evidence": { "url": "https://ideas.repec.org/a/inm/ormnsc/v57y2011i5p797-816.html", "excerpt": "the anomaly's demise stems in part from an increase in the amount of capital invested by hedge funds" },
+      "proposal": { "old": "את רוב הדעיכה הם קשרו לכסף של קרנות גידור", "new": "את הדעיכה הם קשרו, בין היתר, לכסף של קרנות גידור" },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 23, "quote": "וצמיחה עלולה להיות מסוכנת, ואז היא מחייבת תשואה גבוהה יותר" },
+      "problem": "הסייג של המחבר נשמט: במקור צמיחה חזויה גבוהה יותר may require תשואה גבוהה יותר, ובסיכום היא \"מחייבת\".",
+      "evidence": { "url": "https://highered.mheducation.com/sites/dl/free/0078025311/958381/Chap006.doc", "excerpt": "growth can be risky, so higher forecasted growth may require a higher return" },
+      "proposal": { "old": "ואז היא מחייבת תשואה גבוהה יותר", "new": "ואז ייתכן שצריך לדרוש עליה תשואה גבוהה יותר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 8, "quote": "במאמרים שכתב באותן שנים" },
+      "problem": "הפסקאות שלפני כן עוסקות במהדורה החמישית (2013), ולכן \"באותן שנים\" נשמע כאילו המאמרים נכתבו לצדה. ההסבר על חלוקת העבודה והודאתו שאינו בטוח היכן הגבול באים מטקסטים של 2002 ו-2003.",
+      "evidence": { "url": "https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=2051&context=bb_pubs", "excerpt": "(to be candid) I am not sure where the line is drawn" },
+      "proposal": { "old": "במאמרים שכתב באותן שנים", "new": "בדברים שכתב כעשור קודם לכן, באלפיים ושתיים ובאלפיים ושלוש," },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 24, "quote": "לפי התקציר של המאמר" },
+      "problem": "מקור הדברים אינו התקציר של פנמן אלא סיכום של המאמר מאת דיוויד סמית ב-CFA Digest. המאזין יבין שאלה מילותיו של המחבר.",
+      "evidence": { "url": "https://rpc.cfainstitute.org/research/cfa-digest/1997/05/the-articulation-of-priceearnings-ratios-and-market-to-book-ratios-and-the-evaluation-of-growt", "excerpt": "poor indicators of future growth" },
+      "proposal": { "old": "לפי התקציר של המאמר", "new": "לפי סיכום של המאמר שכתב דיוויד סמית" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 27, "quote": "ההיגיון הוא כלכלי." },
+      "problem": "ההסבר מדוע הערך נוצר בפעילות ולא במימון בא מן המאמר של ניסים ופנמן מ-2003, אבל נאמר בקול הסיכום, ומיד אחריו מוזכר הספר. אי אפשר לדעת של מי הטיעון.",
+      "evidence": { "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/900/financial.pdf", "excerpt": "See Penman (2004, Chapter 9) for more discussion on separating operating and financing items in financial statements." },
+      "proposal": { "old": "ההיגיון הוא כלכלי.", "new": "ההיגיון, כפי שניסים ופנמן מסבירים אותו במאמר, הוא כלכלי." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "ובהבחנה בין בחירות של ההנהלה לתנאים שנכפו עליה" },
+      "problem": "המקור הוא כותרת בלבד. ש\"הבחירות\" הן של ההנהלה וש\"התנאים\" נכפו עליה הוא פירוש של הכותב, שמוצג כתוכן הפרק.",
+      "evidence": { "url": "https://rafbokin.is/product/financial-statement-analysis-and-security-valuation-stephen", "excerpt": "Focus on Choices Versus Conditions" },
+      "proposal": { "old": "ובהבחנה בין בחירות של ההנהלה לתנאים שנכפו עליה", "new": "ובהבחנה בין בחירות לתנאים" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "החלק השלישי עובר לתחזית: קודם תחזית פשוטה" },
+      "problem": "החלק השלישי נפתח בפרק 14, על שווי הפעילות, ורק אחריו באה התחזית הפשוטה בפרק 15. התיאור מדלג על הפרק הפותח ומציג את התחזית הפשוטה כראשונה.",
+      "evidence": { "url": "https://www.mheducation.com/highered/product/financial-statement-analysis-security-valuation-penman.html", "excerpt": "The Value of Operations and the Evaluation of Enterprise Price-to-Book Ratios and Price-Earnings Ratios (לפי notes-1, שורה 115; הדף לא נפתח שוב בסקירה זו)" },
+      "proposal": { "old": "החלק השלישי עובר לתחזית: קודם תחזית פשוטה", "new": "החלק השלישי פותח בשווי של הפעילות עצמה, וממנו עובר לתחזית: קודם תחזית פשוטה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 0, "quote": "blurb" },
+      "problem": "מידע נוסף ל-q1. ה-blurb המוצע שם אומר שהספר מציע \"לבחון כמה צמיחה מגולמת במחיר המניה\". ההסבר הזה בא מן הריאיון של 2025, ופסקה 44 אומרת במפורש שלא ראינו כיצד הספר עצמו מסביר זאת. חומרי ההוצאה תומכים בניסוח רחב יותר: בחינת מחיר השוק מול נתוני היסוד.",
+      "evidence": { "url": "https://highered.mheducation.com/sites/0078025311/information_center_view0/feature_summary.html", "excerpt": "This edition of the book emphasizes this theme of challenging market prices. (לפי notes-1, שורה 196; הדף לא נפתח שוב בסקירה זו)" },
+      "proposal": "בנוסח המוצע ב-q1, במקום \"ורק אז לבחון כמה צמיחה מגולמת במחיר המניה\" לכתוב \"ורק אז לבחון את מחיר השוק\". הכרעה של אסף, יחד עם q1.",
+      "confidence": 0.65
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "style",
+      "location": { "paragraph": 52, "quote": "רווחים והון רשום חשובים להערכת שווי של חברה." },
+      "problem": "זה תרגום כמעט מילולי של משפט הסיום בהרצאה, בלי סימון כציטוט. הייחוס לפנמן קיים. כבר יש 8 ציטוטים, ולכן עדיף לנסח מחדש ולא להוסיף מירכאות.",
+      "evidence": { "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/1071/Penman_What_Matters_in_Company_Valuation.pdf", "excerpt": "Earnings and book values matter in company valuation." },
+      "proposal": { "old": "רווחים והון רשום חשובים להערכת שווי של חברה.", "new": "מי שרוצה לדעת כמה חברה שווה צריך להסתכל על הרווח ועל ההון הרשום שלה." },
+      "confidence": 0.6
+    }
+  ]
+}
