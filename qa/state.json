@@ -3240,6 +3240,20 @@
         "audio": 5
       },
       "weighted": 5
+    },
+    "value-investing-from-graham-to-buffett-and-beyond": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-31",
+      "run": "batch-23",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 4,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 4.9
     }
   }
 }

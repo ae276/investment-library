@@ -1,0 +1,153 @@
+{
+  "book": "value-investing-from-graham-to-buffett-and-beyond",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית נקייה, במשלב אחיד ובמשפטים קצרים, והשמות שבמילון כתובים בצורה הקנונית. יש הפניה אחת שמטעה את המאזין (\"ארבעת האחוזים האלה\"), וכמה ניסוחים שקשה להבין בקריאה ראשונה.",
+  "findings": [
+    {
+      "id": "language-01", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 43, "quote": "ואז ארבעת האחוזים האלה שווים פחות מאחוז אחד" },
+      "problem": "\"האלה\" מפנה אל ארבעת האחוזים שנזכרו בפסקה הקודמת, אלה שמחולקים ישירות לבעלי המניות. הכוונה לארבעת האחוזים שנשארו בחברה.",
+      "evidence": { "url": "https://insights.latticework.com/bruce-greenwald-on-the-second-edition-of-value-investing/", "excerpt": "notes-2, 4.11: half paid out, about 4 percent; the retained 4 percent is then worth under 1 percent" },
+      "proposal": { "old": "ואז ארבעת האחוזים האלה שווים פחות מאחוז אחד", "new": "ואז ארבעת האחוזים שנשארו בחברה שווים פחות מאחוז אחד" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-02", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 44, "quote": "כשהיא שבעה אחוזים" },
+      "problem": "\"היא\" יכולה להתפרש כתוצאה או כעלות ההון.",
+      "proposal": { "old": "כשהיא שבעה אחוזים", "new": "כשעלות ההון היא שבעה אחוזים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-03", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 20, "quote": "יושבים בדרך כלל בערך ההמשך" },
+      "problem": "בהקראה \"בערך ההמשך\" נשמע תחילה כ\"בקירוב\", והמונח אינו מוסבר לפני כן.",
+      "proposal": { "old": "בדרך כלל בערך ההמשך", "new": "בדרך כלל במה שמכונה ערך ההמשך" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 20, "quote": "הוא יורד לכשש עשרה" },
+      "problem": "הצירוף \"לכשש\" מגושם ונקרא בקושי.",
+      "proposal": { "old": "הוא יורד לכשש עשרה", "new": "הוא יורד לשש עשרה בקירוב" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-05", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 42, "quote": "לכל היותר בכשלוש נקודות אחוז" },
+      "problem": "\"בדרך כלל לכל היותר בכשלוש\" הוא רצף סייגים מגושם.",
+      "proposal": { "old": "ההכנסות גדלות בדרך כלל לכל היותר בכשלוש נקודות אחוז מעל קצב הצמיחה של המשק", "new": "ההכנסות רק לעיתים רחוקות גדלות ביותר משלוש נקודות אחוז בערך מעל קצב הצמיחה של המשק" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-06", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 14, "quote": "מומחה לענף, מוכשר וממושמע באותה מידה" },
+      "problem": "נשמע כאילו רק המומחה מוכשר וממושמע, ולא ברור באותה מידה כמו מי.",
+      "proposal": { "old": "המבוא מבקש לדמיין משקיע כללי שסוחר מול מומחה לענף, מוכשר וממושמע באותה מידה.", "new": "המבוא מבקש לדמיין משקיע כללי שסוחר מול מומחה לענף, כששניהם מוכשרים וממושמעים באותה מידה." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 62, "quote": "ובודקים מה הפער ביניהם מספר" },
+      "problem": "\"מספר\" בסוף המשפט נקרא בקלות כשם עצם (mispar).",
+      "proposal": { "old": "ובודקים מה הפער ביניהם מספר", "new": "ובודקים מה מלמד הפער ביניהם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 10, "quote": "מחפשים מציאות" },
+      "problem": "\"מציאות\" נקרא בקלות כ\"מציאוּת\" (reality).",
+      "proposal": { "old": "מחפשים מציאות", "new": "מחפשים קניות בזול" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-09", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 12, "quote": "במהדורה הראשונה נקרא פרק החיפוש לדוג במקום שבו נמצאים הדגים" },
+      "problem": "שם הפרק נבלע במשפט בלי פיסוק, וקשה להבין היכן הוא מתחיל.",
+      "proposal": { "old": "נקרא פרק החיפוש לדוג במקום", "new": "נקרא פרק החיפוש כך: לדוג במקום" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 47, "quote": "במקורות ישירים ועקיפים" },
+      "problem": "לא ברור אילו מקורות. הכוונה למקורות מידע (כותרות הפרק: מידע עקיף ומידע ישיר).",
+      "evidence": { "url": "https://content.e-bookshelf.de/media/reading/L-15196261-44ffedb686.pdf", "excerpt": "Indirect Information / Direct Information" },
+      "proposal": { "old": "במקורות ישירים ועקיפים", "new": "במקורות מידע ישירים ועקיפים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-11", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 27, "quote": "ג'ניפר וולאס" },
+      "problem": "במקור השם הוא Jenny Wallace, ולא Jennifer.",
+      "evidence": { "url": "https://medium.com/graham-and-doddsville/the-value-of-quality-and-a-consistent-process-summit-street-capital-d43439b8321a", "excerpt": "notes-2: Jenny Wallace (Summit Street)" },
+      "proposal": { "old": "ג'ניפר וולאס", "new": "ג'ני וולאס" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 43, "quote": "מכל דולר שהשאירו אצלן" },
+      "problem": "ערבוב זמנים: \"יוצרות\" בהווה ו\"השאירו\" בעבר, בתיאור כללי.",
+      "proposal": { "old": "מכל דולר שהשאירו אצלן", "new": "מכל דולר שהן משאירות אצלן" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 36, "quote": "מתחרה חדש זקוק לכעשרים אחוזים מן השוק" },
+      "problem": "הצירוף \"לכעשרים\" מגושם בהקראה.",
+      "proposal": { "old": "זקוק לכעשרים אחוזים מן השוק", "new": "זקוק לנתח של כעשרים אחוזים מן השוק" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 45, "quote": "משווה זיכיון שמאבד את מעמדו לעסק פשוט וזול" },
+      "problem": "\"משווה ... ל\" נשמע כאילו הזיכיון מדומה לעסק הזול, ואילו הכוונה להשוואה בין השניים.",
+      "proposal": { "old": "משווה זיכיון שמאבד את מעמדו לעסק פשוט וזול", "new": "משווה בין זיכיון שמאבד את מעמדו לבין עסק פשוט וזול" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-15", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 58, "quote": "ואינה מתאימה אותם לסיכון" },
+      "problem": "\"מתאימה לסיכון\" הוא תרגום מילולי של adjust for risk ואינו מובן.",
+      "evidence": { "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/country/ValueInvestingX.pdf", "excerpt": "does not forecast cash flows or adjust for risk" },
+      "proposal": { "old": "ואינה מתאימה אותם לסיכון", "new": "ואינה מתקנת אותם לפי הסיכון" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-16", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 60, "quote": "הוא הגיע לחמישים וחמישה אחוזים" },
+      "problem": "\"הוא\" יכול להתפרש כמחקר.",
+      "proposal": { "old": "הוא הגיע לחמישים וחמישה אחוזים", "new": "הפיגור הגיע לחמישים וחמישה אחוזים" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-17", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 5, "quote": "על המהדורה הראשונה שלו הוא דיבר" },
+      "problem": "\"שלו\" אחרי \"הקורס\" ו\"מרכז היילברון\" אינו ברור.",
+      "proposal": { "old": "על המהדורה הראשונה שלו הוא דיבר", "new": "על המהדורה הראשונה של הספר הוא דיבר" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-18", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 6, "quote": "בדמות של מר מרקט" },
+      "problem": "סמיכות כינויית טבעית יותר בכתיבה.",
+      "proposal": { "old": "בדמות של מר מרקט", "new": "בדמותו של מר מרקט" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-19", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 18, "quote": "מכאן אל לב הספר, ההערכה." },
+      "problem": "\"ההערכה\" לבדה עמומה.",
+      "proposal": { "old": "מכאן אל לב הספר, ההערכה.", "new": "מכאן אל לב הספר: הערכת השווי." },
+      "confidence": 0.7
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Judd Kahn", "he": "ג'אד קאהן", "variants": ["ג'אד כהן"] },
+    { "en": "Tano Santos", "he": "טאנו סנטוס", "variants": ["טנו סנטוס"] },
+    { "en": "Mario Gabelli", "he": "מריו גבלי", "variants": ["מריו גאבלי"] },
+    { "en": "Walter Schloss", "he": "וולטר שלוס", "variants": ["וולטר שלוסס"] },
+    { "en": "Heilbrunn", "he": "היילברון", "variants": ["הילברון"] },
+    { "en": "earnings power value", "he": "ערך כוח הרווח", "variants": [] }
+  ]
+}

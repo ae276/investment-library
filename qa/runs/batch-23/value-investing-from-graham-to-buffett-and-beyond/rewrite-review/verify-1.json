@@ -1,0 +1,48 @@
+{
+  "book": "value-investing-from-graham-to-buffett-and-beyond",
+  "round": 1,
+  "result": "fail",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 4,
+    "coverage": 5,
+    "structure": 4,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [
+    {
+      "id": "verify-01",
+      "severity": "minor",
+      "origin": "תיקון העורך (audio-04, language-05)",
+      "location": "פסקת דוגמת התשואה, המשפט האחרון",
+      "problem": "הסייג \"בדרך כלל\" נמחק, והאומדן נשמע עכשיו כקביעה מוחלטת.",
+      "evidence": {
+        "url": "https://insights.latticework.com/bruce-greenwald-on-the-second-edition-of-value-investing/",
+        "quote": "Typically, because you're talking about long-run revenue growth, it won't be more than 3% above GDP growth."
+      },
+      "old": "בטווח הארוך, ההכנסות לא יגדלו ביותר משלוש נקודות אחוז מעל קצב הצמיחה של המשק.",
+      "new": "בטווח הארוך, ההכנסות בדרך כלל לא יגדלו ביותר משלוש נקודות אחוז מעל קצב הצמיחה של המשק."
+    },
+    {
+      "id": "verify-02",
+      "severity": "minor",
+      "origin": "היה בנוסח שלפני העורך ולא נתפס",
+      "location": "פסקת הסיום, המשפט האחרון",
+      "problem": "המבוא אינו נפתח בשאלת הצד השני. הוא נפתח בשנת 1999 ובשוק היעיל, והשאלה מופיעה בהמשכו.",
+      "evidence": {
+        "url": "https://content.e-bookshelf.de/media/reading/L-15196261-44ffedb686.pdf",
+        "note": "לפי סדר הנושאים במבוא (תשובת הכלי, לא ציטוט)"
+      },
+      "old": "ובכל עסקה חוזרת השאלה שפתחה את המבוא:",
+      "new": "ובכל עסקה חוזרת השאלה שמציב המבוא:"
+    }
+  ],
+  "summary": "כל ההכרעות הוחלו, אין שינוי בלי הכרעה, ה-front matter זהה ו-lint נקי. פסקאות התשואה והשחיקה תואמות עכשיו לריאיון: שלושה חלקים מחוברים, והשחיקה מכוסה במרווח הביטחון ואינה מנוכה. שני תיקונים קטנים נדרשים: סייג שנמחק בתיקון של העורך, ותיאור שגוי של פתיחת המבוא שהיה גם קודם."
+}
