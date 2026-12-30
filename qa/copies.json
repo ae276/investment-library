@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-30",
  "folder": "ספריית ההשקעות - עותקי ספרים",
  "about": "Copies of books that Asaf supplied. The files live in his Google Drive folder named in \"folder\", never in this repository. See qa/README.md, section \"מקורות\". text: text = PDF with a text layer, ebook = epub/mobi/azw, scan = page images that need OCR. primary = the copy to summarize from. on_hold = Asaf is still checking this copy: do not open it or use it as a source; if a book has no primary copy, treat it as a book without a copy. checked = the date the copy was checked against the book's title, author and publisher page; null = saved before that check was recorded.",
  "copies": {
@@ -124,6 +124,9 @@
   ],
   "evidence-based-technical-analysis-david-aronson": [
    {"file": "evidence-based-technical-analysis-david-aronson.pdf", "edition": "2007", "text": "text", "pages": 544, "primary": true, "checked": "2026-12-18"}
+  ],
+  "expectations-investing": [
+   {"file": "expectations-investing-2021.pdf", "edition": "revised and updated ed., Columbia University Press, 2021", "text": "text", "pages": 269, "primary": true, "checked": "2026-12-30"}
   ],
   "extraordinary-popular-delusions": [
    {"file": "extraordinary-popular-delusions.pdf", "edition": "2001 printing", "text": "text", "pages": 499, "primary": true, "checked": "2026-12-18"}
