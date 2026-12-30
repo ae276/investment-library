@@ -1,0 +1,178 @@
+{
+  "book": "expectations-investing",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "עברית בהירה, במשלב אחיד ועם תעתיק עקבי. שני משפטים מטעים בקריאה ראשונה (\"שני האחרונים\" בתשתית הציפיות, \"אינן מושלמות\" על תוכניות רכישה), ועוד כמה ניסוחים מגושמים שניתנים לתיקון נקודתי.",
+  "glossary_candidates": [
+    { "en": "Alfred Rappaport", "he": "אלפרד רפפורט", "variants": [] },
+    { "en": "Domino's Pizza", "he": "דומינו'ס פיצה", "variants": [] },
+    { "en": "Shopify", "he": "שופיפיי", "variants": [] },
+    { "en": "Shake Shack", "he": "שייק שאק", "variants": [] },
+    { "en": "Plantronics", "he": "פלנטרוניקס", "variants": [] },
+    { "en": "expectations infrastructure", "he": "תשתית הציפיות", "variants": [] },
+    { "en": "turbo trigger", "he": "טריגר הטורבו", "variants": [] },
+    { "en": "price-implied expectations", "he": "הציפיות שבמחיר", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 36, "quote": "שני האחרונים הם התייעלות בעלויות" },
+      "problem": "אחרי רשימה של ארבעה גורמים, \"שני האחרונים\" נשמע כשני האחרונים ברשימה (מינוף תפעולי ויתרון לגודל), ולא כשני הגורמים הנותרים מתוך השישה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 8775: \"the six value factors: volume, price and mix, operating leverage, economies of scale, cost efficiencies, and investment efficiencies\"" },
+      "proposal": { "old": "שני האחרונים הם התייעלות בעלויות", "new": "שני הגורמים הנותרים הם התייעלות בעלויות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "major",
+      "location": { "paragraph": 58, "quote": "וחלק מהתוכניות אינן מושלמות" },
+      "problem": "\"אינן מושלמות\" נשמע כ\"אינן מושלמות באיכותן\". הכוונה היא שלא כל תוכנית מבוצעת עד סופה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 8272: \"an announced program is not the same as a completed program\"" },
+      "proposal": { "old": "וחלק מהתוכניות אינן מושלמות", "new": "וחלק מהתוכניות אינן מבוצעות עד הסוף" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "מנהלי כספים הצליחו במחציתם" },
+      "problem": "\"במחציתם\" אחרי אחוז נשמע כמחצית משישים וארבעה. כמו כן \"מנהלי כספים\" נשמע כסמנכ\"לי כספים, ובספר מדובר במנהלי השקעות.",
+      "evidence": { "url": "book-copy", "excerpt": "line 4443: \"Money managers were even less successful, at 50 percent\"" },
+      "proposal": { "old": "מנהלי כספים הצליחו במחציתם", "new": "מנהלי השקעות הצליחו רק בחמישים אחוזים מהמקרים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 9, "quote": "לכן שלושה גורמים מושפעים מאוד מהחלטות ההנהלה: קצב המכירות" },
+      "problem": "\"לכן\" אינו נובע מהמשפט הקודם, ו\"קצב המכירות\" אינו ברור. הכוונה לקצב הצמיחה במכירות.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1338: \"Three operating value drivers—sales growth, operating profit margin, and incremental investment rate\"" },
+      "proposal": { "old": "לכן שלושה גורמים מושפעים מאוד מהחלטות ההנהלה: קצב המכירות,", "new": "שלושה מן הגורמים האלה מושפעים מאוד מהחלטות ההנהלה: קצב הצמיחה במכירות," },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "מגלים שהוא מצפה ליותר מהם" },
+      "problem": "\"מצפה ליותר מהם\" אפשר לקרוא כ\"ליותר מאשר הם\" או כ\"ליותר מאיתם\".",
+      "evidence": { "url": "book-copy", "excerpt": "line 3888: \"the market's expectations are more ambitious than their own\"" },
+      "proposal": { "old": "מגלים שהוא מצפה ליותר מהם", "new": "מגלים שציפיות השוק גבוהות משלהם" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "ממחיר המניות שבו ניתן לייחס" },
+      "problem": "\"ממחיר המניות שבו\" מגושם וקשה להבנה בשמיעה.",
+      "proposal": { "old": "ממחיר המניות שבו ניתן לייחס", "new": "ממחירי המניות הכלולות בו ניתן לייחס" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 7, "quote": "הם מסכמים את הניתוח לפי מכפיל, בלשונם" },
+      "problem": "\"מסכמים את הניתוח... כ\" נשמע כסיכום של ניתוח שנעשה, ולא כפסק דין על השיטה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 1023: \"Price-earnings analysis is not an analytical shortcut. It is an economic cul-de-sac.\"" },
+      "proposal": { "old": "הם מסכמים את הניתוח לפי מכפיל, בלשונם, כ\"מבוי סתום כלכלי\".", "new": "בלשונם, ניתוח לפי מכפיל הוא \"מבוי סתום כלכלי\"." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "מיקרוסופט השקיעה בשנת הכספים אלפיים ועשרים שלושים וארבעה מיליארד דולר" },
+      "problem": "שנה וסכום צמודים (\"אלפיים ועשרים שלושים וארבעה\") נשמעים כמספר אחד.",
+      "proposal": { "old": "מיקרוסופט השקיעה בשנת הכספים אלפיים ועשרים שלושים וארבעה מיליארד דולר", "new": "בשנת הכספים אלפיים ועשרים השקיעה מיקרוסופט שלושים וארבעה מיליארד דולר" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 14, "quote": "בכיוון שבו מפעילים אותו, ובשלושה צעדים" },
+      "problem": "\"ובשלושה צעדים\" תלוי בסוף המשפט בלי נשוא ברור.",
+      "proposal": { "old": "בכיוון שבו מפעילים אותו, ובשלושה צעדים.", "new": "בכיוון שבו מפעילים אותו. עושים זאת בשלושה צעדים." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "יכול להפוך תמונה" },
+      "problem": "חסרה היידוע: \"להפוך את התמונה\".",
+      "proposal": { "old": "יכול להפוך תמונה", "new": "יכול להפוך את התמונה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "כמה בתוקף יגיבו הוותיקים" },
+      "problem": "\"כמה בתוקף\" אינו ניסוח טבעי.",
+      "proposal": { "old": "כמה בתוקף יגיבו הוותיקים", "new": "באיזו עוצמה יגיבו הוותיקים" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "הטכנולוגיה משתפרת מהר מן הצרכים של השוק" },
+      "problem": "\"משתפרת מהר מן\" אינו משפט השוואה תקין וקשה להבנה.",
+      "evidence": { "url": "book-copy", "excerpt": "line 3297: \"technologies often progress faster than the market demands\"" },
+      "proposal": { "old": "הטכנולוגיה משתפרת מהר מן הצרכים של השוק", "new": "הטכנולוגיה משתפרת מהר יותר משגדלים הצרכים של השוק" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "נמצאת לפי פורטר בתחרות להיות הטובה ביותר" },
+      "problem": "\"בתחרות להיות הטובה ביותר\" הוא תרגום צמוד ומגושם.",
+      "proposal": { "old": "נמצאת לפי פורטר בתחרות להיות הטובה ביותר", "new": "נקלעת, לפי פורטר, לתחרות מי הטובה ביותר" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "פספסה יצרנית ציוד התקשורת" },
+      "problem": "\"פספסה\" שייך ללשון הדיבור.",
+      "proposal": { "old": "פספסה יצרנית ציוד התקשורת", "new": "החמיצה יצרנית ציוד התקשורת" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 2, "quote": "גם מנהל שמחפש צמיחה וגם מנהל שמחפש מניות זולות" },
+      "problem": "\"מנהל\" בספר הזה משמש גם למנהלי חברות. כאן הכוונה למנהלי השקעות.",
+      "proposal": { "old": "גם מנהל שמחפש צמיחה וגם", "new": "גם מנהל השקעות שמחפש צמיחה וגם" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 41, "quote": "ושואלים גם מי עוד לא נמצא עליה" },
+      "problem": "\"מי עוד לא\" אפשר לשמוע כ\"מי נוסף לא\".",
+      "proposal": { "old": "מי עוד לא נמצא עליה", "new": "מי עדיין לא נמצא עליה" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 28, "quote": "וזה גם התרחיש הסביר ביותר, עם חמישים אחוזים" },
+      "problem": "ניסוח אחיד עם שני התרחישים הבאים, שבהם כתוב \"בסיכוי של\".",
+      "proposal": { "old": "התרחיש הסביר ביותר, עם חמישים אחוזים", "new": "התרחיש הסביר ביותר, בסיכוי של חמישים אחוזים" },
+      "confidence": 0.7
+    }
+  ]
+}

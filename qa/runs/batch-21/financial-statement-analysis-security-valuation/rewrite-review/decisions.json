@@ -1,0 +1,329 @@
+{
+  "book": "financial-statement-analysis-security-valuation",
+  "round": 2,
+  "decisions": [
+    {
+      "findings": ["structure-01", "language-02", "language-03", "language-20", "audio-08"],
+      "decision": "modify",
+      "reason": "עיקר הסבב. ההסבר לרווח השיורי נכתב מחדש בחמש פסקאות: הגדרת ההון הרשום והתשואה הנדרשת, החישוב, המעבר לשווי, וחשבון החיסכון אחרי ההגדרה. הדוגמה המספרית אינה המצאה: היא מן החומר הנלווה של ההוצאה לפרק 6, שאומר שהיא הדוגמה הפשוטה של פרק 5. שתי קריאות של המסמך: הון 100, תשואה נדרשת 10%, רווח 12.36, רווח שיורי 2.36, צמיחה 3%, שווי 133.71. בטקסט המספרים מעוגלים. חשבון החיסכון אומת בהרצאה מ-2002: רווח 5 ואז 5.25, רווח שיורי אפס בכל שנה. ניסוחי הלשון 'נמשכת', 'שנחזים' ו'מחיר של' הוחלפו בתוך הנוסח החדש.",
+      "evidence": [
+        { "url": "https://highered.mheducation.com/sites/dl/free/0078025311/958381/Chap006.doc", "excerpt": "The chapter begins with the same simple example as in Chapter 5." },
+        { "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/1071/Penman_What_Matters_in_Company_Valuation.pdf", "excerpt": "the asset must be worth its book value" }
+      ],
+      "change": {
+        "old": "הדוגמה הפשוטה שלו היא חשבון חיסכון... (פסקה 14) / הפרק החמישי עוסק במחיר של ההון הרשום, והכלי שלו הוא מודל הרווח השיורי... (פסקה 15)",
+        "new": "חמש פסקאות, מן 'הפרק החמישי עוסק בתמחור של ההון הרשום.' ועד 'ההון הרשום והרווח של השנה הבאה ממשיכים להראות מאה.'"
+      }
+    },
+    {
+      "findings": ["coverage-01"],
+      "decision": "modify",
+      "reason": "ערך ההמשך נוסף מיד אחרי הרווח השיורי ולא אחרי פסקה 35, כי שם המאזין צריך אותו. ארבע פסקאות: מה הוא, שלוש האפשרויות, הממצא האמפירי, והסתייגותו של פנמן ששיעור הצמיחה הוא ספקולטיבי. החריגה משתי פסקאות היא לפי הנחיית המתזמר. ציטוט הכותרת 'היזהרו מתשלום מופרז על צמיחה' הועבר לכאן מפסקה 36, ומספר הציטוטים נשאר 8.",
+      "evidence": [
+        { "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/1063/nissimpenmanratio.pdf", "excerpt": "It appears that continuing values of the type CV2 and CV02 are typical, not CV1 or CV01." },
+        { "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/6208/Valuation%20Models%20Routledge.pdf", "excerpt": "like the DCF model, the application of the model requires a speculative long run growth rate" },
+        { "url": "https://rafbokin.is/product/financial-statement-analysis-and-security-valuation-stephen", "excerpt": "The Forecast Horizon and the Continuing Value Calculation" }
+      ],
+      "change": {
+        "old": "האם זה אומר שמודל התזרים שגוי?",
+        "new": "ארבע פסקאות חדשות מן 'נשארת שאלה מעשית: איך מסיימים את התחזית?' ועד כותרת האזהרה, ואחריהן 'האם כל זה אומר שמודל התזרים שגוי?'. לפסקה הזאת נוסף שבדוגמה של מאה הדולר מודל הדיבידנדים ומודל התזרים נותנים אותו שווי."
+      }
+    },
+    {
+      "findings": ["facts-01", "fidelity-04"],
+      "decision": "modify",
+      "reason": "שני הממצאים נכונים ואוחדו: הממצא מוגבל לחברות עם מכפיל גבוה, והמקור הוא סיכום של דיוויד סמית. אומת שוב בדף.",
+      "evidence": { "url": "https://rpc.cfainstitute.org/research/cfa-digest/1997/05/the-articulation-of-priceearnings-ratios-and-market-to-book-ratios-and-the-evaluation-of-growt", "excerpt": "an earnings reversal typically takes place in Year +1" },
+      "change": { "old": "לפי התקציר של המאמר, אחרי שנה של רווח נמוך במיוחד בא בדרך כלל תיקון.", "new": "דיוויד סמית, שסיכם את המאמר, מוסיף פרט: כשחברה עם מכפיל רווח גבוה מציגה רווח נמוך במיוחד, בשנה שאחריה בא בדרך כלל תיקון." }
+    },
+    {
+      "findings": ["facts-02", "language-05"],
+      "decision": "modify",
+      "reason": "המילה ברוקר אינה במסמך, והמכפיל הוא תחזית. הפיצול לשני משפטים פותר גם את בעיית המין.",
+      "evidence": { "url": "https://highered.mheducation.com/sites/dl/free/0078025311/958381/Chap006.doc", "excerpt": "Below are excerpts from an equity research report on Kmart Corporation" },
+      "change": { "old": "באותו חומר יש גם דוח של ברוקר על רשת קיי מארט, שהגיע למכפיל רווח של עשרים.", "new": "באותו חומר יש גם דוח מחקר של אנליסט על רשת קיי מארט, ממרץ אלף תשע מאות תשעים ותשע. האנליסט חזה למניה מכפיל רווח של עשרים." }
+    },
+    {
+      "findings": ["facts-03", "fidelity-03"],
+      "decision": "modify",
+      "reason": "עוגן הזמן היה שגוי. שתי ההצעות אוחדו.",
+      "change": { "old": "במאמרים שכתב באותן שנים הסביר פנמן", "new": "במאמרים מאלפיים ושתיים ומאלפיים ושלוש, כעשור לפני המהדורה החמישית, הסביר פנמן" }
+    },
+    {
+      "findings": ["facts-04", "audio-02"],
+      "decision": "modify",
+      "reason": "'ברובן' אינו בתשובה של פנמן, ו'הקשים מדי' לא נשמע היטב. אומת בריאיון.",
+      "evidence": { "url": "https://www.latticework.com/p/stephen-penmans-masterclass-on-intrinsic", "excerpt": "This sort of analysis that we're talking about here is not for those companies." },
+      "change": { "old": "שייכות ברובן לערימה של הקשים מדי.", "new": "שייכות לערימת המקרים שקשה מדי להעריך." }
+    },
+    {
+      "findings": ["facts-05"],
+      "decision": "modify",
+      "reason": "אומת לפני ההחלה: נמצא אישור מילולי בעמוד 19 של המסמך. הסייג הוכנס בניסוח ברור לאוזן. נקרא רק החלק הראשון של המסמך, כפי שכתוב בפרק המקורות.",
+      "evidence": { "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/3029/FairValue.pdf", "excerpt": "If one does not know the required return (and we don't!), fair value accounting has a distinct advantage." },
+      "change": { "old": "במסמך שכתב עם ניסים באלפיים ושמונה, השיטה הזאת אינה מוכרזת מראש כטובה יותר מרישום לפי עסקאות שהיו.", "new": "במסמך מאלפיים ושמונה כותבים ניסים ופנמן שכאשר התשואה הנדרשת ידועה, אין סיבה עקרונית להעדיף שווי הוגן על רישום לפי עסקאות שהיו. אבל התשואה הזאת אינה ידועה, הם מעירים, ואז יש לשווי הוגן יתרון ברור: הוא נותן את השווי ישר מן המאזן. ההכרעה תלויה אפוא בנסיבות." }
+    },
+    {
+      "findings": ["fidelity-01"],
+      "decision": "accept",
+      "reason": "המקור אומר 'בחלקה', לא 'רוב'.",
+      "evidence": { "url": "https://ideas.repec.org/a/inm/ormnsc/v57y2011i5p797-816.html", "excerpt": "the anomaly's demise stems in part from an increase in the amount of capital invested by hedge funds" },
+      "change": { "old": "את רוב הדעיכה הם קשרו לכסף של קרנות גידור", "new": "את הדעיכה הם קשרו, בין היתר, לכסף של קרנות גידור" }
+    },
+    {
+      "findings": ["fidelity-02"],
+      "decision": "accept",
+      "reason": "הסייג של המחבר חייב להישאר. אומת מילולית.",
+      "evidence": { "url": "https://highered.mheducation.com/sites/dl/free/0078025311/958381/Chap006.doc", "excerpt": "growth can be risky, so higher forecasted growth may require a higher return" },
+      "change": { "old": "ואז היא מחייבת תשואה גבוהה יותר", "new": "ואז ייתכן שצריך לדרוש עליה תשואה גבוהה יותר" }
+    },
+    {
+      "findings": ["fidelity-05"],
+      "decision": "accept",
+      "reason": "הייחוס למאמר היה חסר.",
+      "change": { "old": "ההיגיון הוא כלכלי.", "new": "ההיגיון, כפי שניסים ופנמן מסבירים אותו במאמר, הוא כלכלי." }
+    },
+    {
+      "findings": ["fidelity-06", "language-15"],
+      "decision": "modify",
+      "reason": "המקור הוא כותרות בלבד, ולכן הוסר הפירוש. 'בשינוי שחל בו' היה מוסיף פירוש חדש, ולכן נכתב 'בשינויים'.",
+      "evidence": { "url": "https://rafbokin.is/product/financial-statement-analysis-and-security-valuation-stephen", "excerpt": "2. Focus on Change ... 4. Focus on Choices Versus Conditions" },
+      "change": { "old": "ובמה שמניע אותו, בשינוי, בגורמי המפתח, ובהבחנה בין בחירות של ההנהלה לתנאים שנכפו עליה.", "new": "ובמה שמניע אותו, וגם בשינויים, בגורמי מפתח ובהבחנה בין בחירות לתנאים." }
+    },
+    {
+      "findings": ["fidelity-07"],
+      "decision": "accept",
+      "reason": "החלק השלישי נפתח בפרק 14, על שווי הפעילות.",
+      "change": { "old": "החלק השלישי עובר לתחזית: קודם תחזית פשוטה", "new": "החלק השלישי פותח בשווי של הפעילות עצמה, וממנו עובר לתחזית: קודם תחזית פשוטה" }
+    },
+    {
+      "findings": ["fidelity-08"],
+      "decision": "escalate",
+      "reason": "blurb הוא החלטה של אסף. הנוסח המוצע ב-q1 שבתיקייה שמעל עודכן: 'ורק אז לבחון את מחיר השוק', ונוסף אזכור של ערך ההמשך."
+    },
+    {
+      "findings": ["fidelity-09"],
+      "decision": "accept",
+      "reason": "הנוסח היה קרוב מדי ללשון ההרצאה בלי סימון.",
+      "change": { "old": "רווחים והון רשום חשובים להערכת שווי של חברה.", "new": "מי שרוצה לדעת כמה חברה שווה צריך להסתכל על הרווח ועל ההון הרשום שלה." }
+    },
+    {
+      "findings": ["coverage-02"],
+      "decision": "modify",
+      "reason": "פרק 3 חסר. נוסף לפי הכותרות, בלי המילה 'מקוצרות' שאינה במקור.",
+      "evidence": { "url": "https://rafbokin.is/product/financial-statement-analysis-and-security-valuation-stephen", "excerpt": "The Method of Comparables; Screening on Multiples; Asset-Based Valuation; Fundamental Analysis" },
+      "change": { "old": "החלק הראשון עוסק במודלים להערכת שווי: תזרים, הון עצמי ורווחים.", "new": "החלק הראשון עוסק בהערכת שווי. הוא פותח בשיטות כמו השוואת מכפילים בין חברות והערכה לפי נכסים, ומציב לצידן את הניתוח הבסיסי. אחר כך באים מודלים של תזרים, של הון רשום ושל רווחים." }
+    },
+    {
+      "findings": ["coverage-03"],
+      "decision": "modify",
+      "reason": "הרעיון נוסף כרעיון מאוחר, עם הסייג של המחברים שהקשר אינו הכרחי. הפסקה פוצלה כדי שלא תתארך.",
+      "evidence": { "url": "https://www.bauer.uh.edu/departments/accy/research/documents/Penman-Paper.pdf", "excerpt": "There is no necessity that conservative accounting be tied to priced risk, of course, but our empirical analysis suggests so." },
+      "change": { "old": "בשנת אלפיים ושמונה עשרה, אחרי הספר, הוא ופרנצ'סקו רג'יאני הלכו צעד נוסף.", "new": "במאמר מאלפיים וארבע עשרה פנמן וג'אנג טענו טענה קרובה. תשואה נמוכה על ההון הרשום, כשהיא באה מחשבונאות שמרנית, מעידה לדבריהם על סיכון גבוה יותר ועל תשואה נדרשת גבוהה יותר. הם מסייגים שהקשר אינו הכרחי, אלא עולה מן הנתונים. [פסקה חדשה] בשנת אלפיים ושמונה עשרה פנמן ופרנצ'סקו רג'יאני הלכו צעד נוסף." }
+    },
+    {
+      "findings": ["coverage-04"],
+      "decision": "accept",
+      "reason": "שתי תכונות שיש להן כותרת בפרק 5. אומתו בתוכן העניינים.",
+      "evidence": { "url": "https://rafbokin.is/product/financial-statement-analysis-and-security-valuation-stephen", "excerpt": "Residual Earnings Are Not Affected by Dividends, Share Issues, or Share Repurchases" },
+      "change": { "old": "הפרק כולל גם סעיף על מה שהמודל מחמיץ, אבל תוכנו לא היה לפנינו.", "new": "לפי כותרות הפרק, המודל גם תופס ערך שאינו במאזן, והרווח השיורי אינו מושפע מדיבידנדים, מהנפקות או מרכישה עצמית של מניות. יש גם סעיף על מה שהמודל מחמיץ, אבל תוכנו לא היה לפנינו." }
+    },
+    {
+      "findings": ["coverage-05"],
+      "decision": "accept",
+      "reason": "משפט אחד לפי כותרות הפרק, שאומתו.",
+      "evidence": { "url": "https://rafbokin.is/product/financial-statement-analysis-and-security-valuation-stephen", "excerpt": "Fundamental Risk; Risk to the Return on Common Equity; Growth Risk; Price Risk" },
+      "change": { "old": "מה הדרך, המקורות שלנו אינם אומרים.", "new": "מה הדרך, המקורות שלנו אינם אומרים. לפי כותרותיו, הפרק מבחין גם בין סיכון שמקורו בעסק, בתשואה על ההון ובצמיחה, לבין סיכון שמקורו במחיר המניה." }
+    },
+    {
+      "findings": ["structure-02"],
+      "decision": "modify",
+      "reason": "משפט המינוף נקשר למשפט שלפניו על שינוי במימון, והקפיצה לפרק 5 נעלמה כי הציטוט עבר לפסקת ערך ההמשך. 'לא כל גידול מעיד על שיפור' הוא מסקנה בלי מקור ולכן לא נוסף.",
+      "change": { "old": "בפרק הבא יש סעיף על כך שגם המינוף עצמו מייצר גידול ברווחים. וכבר בפרק החמישי, בסמוך לחישוב ערך ההמשך, הספר מזהיר בלשונו: \"היזהרו מתשלום מופרז על צמיחה\".", "new": "המימון חשוב כאן, כי לפי כותרת בפרק הארבעה עשר המינוף עצמו מייצר גידול ברווחים." }
+    },
+    {
+      "findings": ["structure-03", "language-22"],
+      "decision": "accept",
+      "reason": "מינוף מוסבר בהופעתו הראשונה, ו'עוד' הוחלף ב'עדיין'.",
+      "change": { "old": "פנמן עוד החזיק בכך: בכל הערכת שווי צריך להוציא את המינוף מן התמונה.", "new": "פנמן עדיין החזיק בכך: בכל הערכת שווי צריך להוציא מן התמונה את המינוף, כלומר את השפעת החוב." }
+    },
+    {
+      "findings": ["structure-04"],
+      "decision": "accept",
+      "reason": "מונע חישוב שגוי משני מספרים חלקיים.",
+      "change": { "old": "התוצאה הייתה נכסים תפעוליים נטו שליליים, מינוס", "new": "בחישוב הכולל, עם שאר הסעיפים התפעוליים, הנכסים התפעוליים נטו היו שליליים, מינוס" }
+    },
+    {
+      "findings": ["structure-05"],
+      "decision": "modify",
+      "reason": "המונח הוסבר ונאמר שהממצא אינו של פנמן. הניסוח 'אפשר היה להשיג' הוחלף בעובדה היסטורית.",
+      "change": { "old": "בדק תופעה סמוכה: תשואות שהושגו בעבר לפי גודל הצבירות החשבונאיות של חברות. החוקרים מצאו שהן דעכו", "new": "בדק תופעה סמוכה, שאינה ממצא של פנמן. צבירות הן החלק ברווח שעדיין אינו מזומן, ובעבר הושגו תשואות עודפות מבחירת מניות לפי גודל הצבירות. החוקרים מצאו שהתשואות האלה דעכו" }
+    },
+    {
+      "findings": ["structure-06", "audio-06"],
+      "decision": "modify",
+      "reason": "מספרים שקל לקלוט באוזן ומשפט אחד שמסביר אותם.",
+      "change": { "old": "היה חמישים ושבע מאיות. אחרי חמש שנים הוא צנח לשמונה עשרה מאיות.", "new": "היה אפס נקודה חמישים ושבע. אחרי חמש שנים הוא צנח לאפס נקודה שמונה עשרה. כלומר, ככל שעובר הזמן, מקומה של חברה בדירוג היום אומר פחות על מקומה בהמשך." }
+    },
+    {
+      "findings": ["language-01", "audio-01"],
+      "decision": "accept",
+      "reason": "'נטו' נשמע כמונח חשבונאי והופך את המשמעות. נבחר הנוסח של סוקר ההקראה.",
+      "change": { "old": "חברות עם שיעור רווח גבוה נטו למחזור נמוך.", "new": "שיעור רווח גבוה הלך לרוב עם מחזור נמוך." }
+    },
+    {
+      "findings": ["language-04"],
+      "decision": "modify",
+      "reason": "הבעיה נכונה. 'שמושקע בעסק' פשוט יותר ותואם את המקור: ההון הרשום של הנכסים נטו.",
+      "change": { "old": "וכמות ההון שמושקע בה.", "new": "וכמות ההון שמושקע בעסק." }
+    },
+    {
+      "findings": ["language-06"],
+      "decision": "accept",
+      "reason": "מילה דו-משמעית, כלל 11.",
+      "change": { "old": "מודלי החיזוי שבנו הצליחו", "new": "מודלי החיזוי שהם בנו הצליחו" }
+    },
+    {
+      "findings": ["language-07"],
+      "decision": "accept",
+      "reason": "התאמה במספר.",
+      "change": { "old": "הוא ראה כחוזקה", "new": "הוא ראה כחוזקות" }
+    },
+    {
+      "findings": ["language-08"],
+      "decision": "accept",
+      "reason": "אחידות זמנים.",
+      "change": { "old": "כשקוטעים את התחזית אחרי כמה שנים", "new": "כשקטעו את התחזית אחרי כמה שנים" }
+    },
+    {
+      "findings": ["language-09"],
+      "decision": "accept",
+      "reason": "הכינוי 'שבו' הפנה לפרק במקום למודל.",
+      "change": { "old": "כהדגמה נוספת של הבעיות שבו", "new": "להדגמה נוספת של הבעיות במודל" }
+    },
+    {
+      "findings": ["language-10"],
+      "decision": "accept",
+      "reason": "'מוצא חסרות' דו-משמעי.",
+      "change": { "old": "דרך האפשרויות שהוא מוצא חסרות.", "new": "דרך החלופות שבהן הוא מוצא ליקוי." }
+    },
+    {
+      "findings": ["language-11"],
+      "decision": "accept",
+      "reason": "צירוף תקני.",
+      "change": { "old": "לחזות אותם אל עתיד בלי סוף", "new": "לחזות אותם עד אין סוף" }
+    },
+    {
+      "findings": ["language-12"],
+      "decision": "accept",
+      "reason": "קל יותר להקראה.",
+      "change": { "old": "הכוונה לצמיחה שמהירה מן התשואה הנדרשת", "new": "הכוונה לצמיחה בקצב גבוה מן התשואה הנדרשת" }
+    },
+    {
+      "findings": ["language-13"],
+      "decision": "accept",
+      "reason": "'בעבודה' נשמע כמקום העבודה.",
+      "change": { "old": "זה ספר שלומדים ממנו בעבודה.", "new": "זה ספר שלומדים ממנו תוך כדי תרגול." }
+    },
+    {
+      "findings": ["language-14"],
+      "decision": "accept",
+      "reason": "ניסוח ברור יותר, בלי שינוי משמעות.",
+      "change": { "old": "נראה בדוחות בלי לתת מחיר לשרשרת האספקה", "new": "נראה בדוחות גם בלי לתמחר את שרשרת האספקה" }
+    },
+    {
+      "findings": ["language-16"],
+      "decision": "accept",
+      "reason": "משלב אחיד.",
+      "change": { "old": "את ההסברים לרעיונות לקחנו", "new": "את ההסברים לרעיונות שאבנו" }
+    },
+    {
+      "findings": ["language-17"],
+      "decision": "accept",
+      "reason": "מבחין בין פירוק עסק לפירוק יחסים. התרגום נאמן ל-liquidation concept.",
+      "change": { "old": "הוא מושג של פירוק, משום", "new": "הוא מושג של פירוק עסק, משום" }
+    },
+    {
+      "findings": ["language-18"],
+      "decision": "accept",
+      "reason": "עברית טבעית יותר.",
+      "change": { "old": "ברשימת הטכנולוגיות הגרועות", "new": "ברשימת הכלים הגרועים" }
+    },
+    {
+      "findings": ["language-19"],
+      "decision": "accept",
+      "reason": "עברית טבעית יותר.",
+      "change": { "old": "ואז חיתוך אל הליבה, אל הרווח", "new": "ואז התמקדות בליבה, כלומר ברווח" }
+    },
+    {
+      "findings": ["language-21"],
+      "decision": "accept",
+      "reason": "ניסוח פשוט יותר.",
+      "change": { "old": "והחמישית נושאת את השנה אלפיים ושלוש עשרה", "new": "והחמישית היא משנת אלפיים ושלוש עשרה" }
+    },
+    {
+      "findings": ["audio-03"],
+      "decision": "accept",
+      "reason": "ניקוד חלקי למילה דו-משמעית.",
+      "change": { "old": "השווי שהתקבל עקב מקרוב", "new": "השווי שהתקבל עָקַב מקרוב" }
+    },
+    {
+      "findings": ["audio-04"],
+      "decision": "modify",
+      "reason": "המקום הראשון התקבל. בשני נוסח 'שסַפָּק כזה' במקום ניקוד צפוף אחרי ה' הידיעה.",
+      "change": { "old": "כשספק ממתין לתשלום / שהספק כנראה גובה", "new": "כשסַפָּק ממתין לתשלום / שסַפָּק כזה כנראה גובה" }
+    },
+    {
+      "findings": ["audio-05"],
+      "decision": "modify",
+      "reason": "הפרק השנים עשר נוקד כמוצע. באחוזים נוסח 'קצת מעל' כדי להימנע מ'משנים'.",
+      "change": { "old": "הפרק השנים עשר מפרק / הייתה קצת יותר משנים עשר אחוזים", "new": "הפרק השְּׁנֵים עשר מפרק / הייתה קצת מעל שְׁנֵים עשר אחוזים" }
+    },
+    {
+      "findings": ["audio-07"],
+      "decision": "accept",
+      "reason": "שם לועזי שנקרא אחרת בלי ניקוד.",
+      "change": { "old": "ואירם טונה פירקו", "new": "ואִירֶם טוּנָה פירקו" }
+    },
+    {
+      "findings": [],
+      "decision": "modify",
+      "reason": "התאמות שנבעו מן השינויים: שמו המלא של דורון ניסים עבר להופעתו הראשונה החדשה; פתיחת הפרק השישי הותאמה לכך שהחומר הנלווה כבר הוזכר; בפרק המקורות נוסף מקור הדוגמה המספרית ומקור שלוש האפשרויות לערך ההמשך. לא נוספו קישורים, כי כל המקורות כבר ברשימה.",
+      "change": { "old": "דורון ניסים ופנמן מפנים / וכאן יש לנו חומר נלווה של הספר עצמו", "new": "ניסים ופנמן מפנים / וכאן אנו נשענים על החומר הנלווה של הספר עצמו" }
+    },
+    {
+      "findings": ["verify-1-note-1"],
+      "source": "verify-1",
+      "round": 2,
+      "decision": "accept",
+      "reason": "הטקסט אמר במה מחלקים אבל לא מה מתקבל. 2.36 חלקי 0.07 הם כמעט 34, היתר שמעל המאה.",
+      "change": { "old": "הצמיחה שלושה, והחלוקה היא בשבעה אחוזים.", "new": "הצמיחה שלושה, וההפרש הוא שבעה אחוזים. מחלקים בו את הרווח השיורי של השנה הקרובה, ומקבלים כמעט שלושים וארבעה דולר, שנוספים למאה." }
+    },
+    {
+      "findings": ["verify-1-note-2"],
+      "source": "verify-1",
+      "round": 2,
+      "decision": "accept",
+      "reason": "לא נאמר שערך ההמשך נמדד לסוף התחזית, ולכן יש להפוך גם אותו לערך נוכחי.",
+      "change": { "old": "ככל שמניחים צמיחה מהירה יותר, המחלק קטן והשווי גדל.", "new": "ככל שמניחים צמיחה מהירה יותר, המחלק קטן והשווי גדל. כשיש לפני כן כמה שנות תחזית, ערך ההמשך שייך לסופן, ולכן גם אותו מתרגמים לערך של היום." }
+    },
+    {
+      "findings": ["verify-1-note-3"],
+      "source": "verify-1",
+      "round": 2,
+      "decision": "accept",
+      "reason": "העיגול היה גס מדי: הרווח השיורי הוא 2.36, ו'שליש' מקרב את המאזין לתוצאה.",
+      "change": { "old": "נשארים קצת יותר משני דולר, וזה הרווח השיורי.", "new": "נשארים קצת יותר משני דולר ושליש, וזה הרווח השיורי." }
+    },
+    {
+      "findings": ["verify-1-note-4"],
+      "source": "verify-1",
+      "round": 2,
+      "decision": "accept",
+      "reason": "הסבר הרווח הכולל היה מסורבל לאוזן.",
+      "change": { "old": "מן הרווח הכולל של השנה, זה ששום רווח או הפסד אינו חסר בו.", "new": "מן הרווח הכולל של השנה, כלומר הרווח שכל הרווחים וההפסדים נרשמו בו." }
+    }
+  ],
+  "questions": [],
+  "summary": "סבב 2: ארבע הערות הרשות של verify-1 התקבלו והוחלו כלשונן (4 accept). סבב 1: 55 ממצאים ב-43 הכרעות, ועוד הכרעה אחת על התאמות נלוות: 26 accept, 17 modify (כולל ההתאמות), 0 reject, 1 escalate (fidelity-08, אל q1 הקיימת). אין שאלות חדשות. לא הורץ lint ולא נספרו מילים, כי אין shell."
+}

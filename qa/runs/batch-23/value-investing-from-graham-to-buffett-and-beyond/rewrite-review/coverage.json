@@ -1,0 +1,118 @@
+{
+  "book": "value-investing-from-graham-to-buffett-and-beyond",
+  "reviewer": "coverage",
+  "scores": { "coverage": 4, "structure": 4 },
+  "summary": "מבנה הספר (מהדורה שנייה) לפי קטע הקריאה הרשמי של Wiley: מבוא, עשרה פרקים (יסודות; חיפוש; עקרונות ההערכה; ערך הנכסים; כוח הרווח; צמיחה; עסקים טובים; הערכת מניות זיכיון; מחקר; סיכון ותיק) ופרופילי משקיעים. הרעיונות המרכזיים: שלוש ההנחות ומרווח הביטחון (פסקאות 6-8), חמש ההחלטות (9), הצד הנכון של העסקה והתמחות (11-15), מגבלות היוון התזרים (18-21), שלוש השכבות (22-32), זיכיון וחסמי כניסה (33-36), צמיחה רק מאחורי חסמים (37-39), תשואה במקום ערך ושחיקה (40-46), מחקר, סיכון ומכירה (47-50). כולם מכוסים ובפרופורציה סבירה. אורך: כ-3,500 מילים בגוף (אומדן; לא הועברה ספירה ואין Bash, ובקובץ כולו 4,083), בתוך הטווח, ולכן אין הצעת כותרות. הבנה בשמיעה אחת של שלוש השכבות: ברובה כן. ההשוואה בין נכסים לכוח רווח (29-32) ברורה, והמעבר לשכבה השלישית מסומן בקול (37). החולשות: בפסקה 22 אין משפט מפה פשוט, 'כוח רווח' מוגדר רק בפסקה 26, ובדוגמת התשואה (42-44) יש הפניה דו-משמעית ואין סיכום של הרכיבים.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "אחר כך באה קריסת הטכנולוגיה, משקיעי ערך הצליחו, והעניין בהם חזר." },
+      "problem": "המבוא מביא ראיה מחקרית לשאלה אם השקעת ערך עובדת (תיקי ערך סטטיסטיים, כהנמן וטברסקי). היא נשמטה, והסיכום מציג נתונים רק ממקורות מחוץ לספר.",
+      "evidence": { "url": "https://content.e-bookshelf.de/media/reading/L-15196261-44ffedb686.pdf", "excerpt": "Introduction (notes-1 4.12): statistically chosen value portfolios beat the market; Kahneman and Tversky offered an explanation." },
+      "proposal": { "old": "אחר כך באה קריסת הטכנולוגיה, משקיעי ערך הצליחו, והעניין בהם חזר.", "new": "אחר כך באה קריסת הטכנולוגיה, משקיעי ערך הצליחו, והעניין בהם חזר. לפי המבוא, גם מחקרים אקדמיים מצאו שתיקי ערך שנבנו בשיטה סטטיסטית היכו בדרך כלל את השוק לאורך תקופות ארוכות, והפסיכולוגיה של כהנמן וטברסקי הציעה לכך הסבר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "מוצרי צריכה שוטפת, תקשורת מן הדור הישן, ביטוח ובנקאות." },
+      "problem": "בחיפוש נשמטה ההנחיה של גרינוולד מאותו ריאיון להעדיף ענפים יציבים, להניח בצד ענפים שמשתנים מהר, ולחפש בעיות זמניות.",
+      "evidence": { "url": "https://insights.latticework.com/bruce-greenwald-on-the-second-edition-of-value-investing/", "excerpt": "notes-2 4.3: prefer stable industries; rapidly changing ones go in a 'too tough to call' pile; look for temporary problems." },
+      "proposal": { "old": "מוצרי צריכה שוטפת, תקשורת מן הדור הישן, ביטוח ובנקאות.", "new": "מוצרי צריכה שוטפת, תקשורת מן הדור הישן, ביטוח ובנקאות. באותו ריאיון המליץ להעדיף ענפים יציבים, להניח בצד ענפים שמשתנים מהר כקשים מדי להכרעה, ולחפש בעיות זמניות." },
+      "confidence": 0.7
+    },
+    {
+      "id": "coverage-03",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 58, "quote": "ממנהלי קרנות צמיחה." },
+      "problem": "השאלה אם תשואת היתר היא פיצוי על סיכון היא נספח לפרק הראשון. עמדת גרינוולד בה (במאמר) חסרה, והביקורת על סיכון מוצגת בלי תשובתו.",
+      "evidence": { "url": "https://business.columbia.edu/insights/chazen-global-insights/value-investings-long-run", "excerpt": "notes-2 4.14: the supposed risk factors 'never turn out to be empirically measurable independent of cheapness'." },
+      "proposal": { "old": "ממנהלי קרנות צמיחה.", "new": "ממנהלי קרנות צמיחה. גרינוולד מצידו, במאמר שלו, דוחה את הטענה שמניות זולות פשוט מסוכנות יותר. לדבריו, גורמי הסיכון שאמורים להסביר את התשואה אינם ניתנים למדידה בנפרד מן הזול עצמו." },
+      "confidence": 0.65
+    },
+    {
+      "id": "coverage-04",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 61, "quote": "כדאי להכיר גם הערכות ישנות של גרינוולד עצמו." },
+      "problem": "פסקה שלמה מוקדשת להערכות של גרינוולד על אמזון ואפל מ-2010, שאינן מן הספר ואינן רעיון מרכזי. היא גם מעכבת את הסיום, אחרי רצף ארוך של חומר חיצוני (57-60).",
+      "evidence": { "url": "https://www.forbes.com/2010/05/28/greenwald-apple-bubble-intelligent-investing-amazon.html", "excerpt": "notes-2 5(6): in 2010 he called Amazon a bubble with no captive customers and Apple's multiple 'absurd'." },
+      "proposal": "למחוק את פסקה 61, או לקצר למשפט אחד. אם היא נשארת כדוגמה למגבלות השיטה, לומר זאת במפורש ולמקם אותה ליד פסקה 36.",
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "ורק אחריו לשאלה מה שווה הצמיחה שעוד לא קרתה." },
+      "problem": "בשמיעה אחת: שלוש השכבות מוזכרות בשמן ובסדר האמינות, אבל המאזין לא שומע כאן מה כל אחת שואלת. 'כוח רווח' מוגדר רק ארבע פסקאות אחר כך.",
+      "evidence": { "url": "https://business.columbia.edu/insights/chazen-global-insights/value-investings-long-run", "excerpt": "notes-2 4.4: balance sheet to asset value, then present earnings power, only then the value of future growth." },
+      "proposal": { "old": "ורק אחריו לשאלה מה שווה הצמיחה שעוד לא קרתה.", "new": "ורק אחריו לשאלה מה שווה הצמיחה שעוד לא קרתה. בפשטות, השכבה הראשונה שואלת כמה שווים הנכסים. השנייה שואלת כמה שווה הרווח של היום, אם יימשך בלי צמיחה. והשלישית, כמה מוסיפה הצמיחה, אם היא מוסיפה בכלל." },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "ואז ארבעת האחוזים האלה שווים פחות מאחוז אחד" },
+      "problem": "בפסקה 42 'ארבעה אחוזים' הם החלק שמחולק לבעלי המניות. כאן 'ארבעת האחוזים האלה' הם החלק שנשאר בחברה. המאזין עלול להבין שהדיבידנד הוא ששווה פחות.",
+      "evidence": { "url": "https://insights.latticework.com/bruce-greenwald-on-the-second-edition-of-value-investing/", "excerpt": "notes-2 4.11 step 4: return on the retained half; at $0.20 per retained dollar the 4 percent is worth under 1 percent." },
+      "proposal": { "old": "ואז ארבעת האחוזים האלה שווים פחות מאחוז אחד", "new": "ואז גם ארבעת האחוזים שנשארו בפנים שווים פחות מאחוז אחד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 44, "quote": "את התוצאה משווים לעלות ההון." },
+      "problem": "דוגמת התשואה נפרסת על שלוש פסקאות, ו'התוצאה' לא מוגדרת: המאזין לא שומע מה מחברים ומה מפחיתים.",
+      "evidence": { "url": "https://insights.latticework.com/bruce-greenwald-on-the-second-edition-of-value-investing/", "excerpt": "notes-2 4.11 steps 2-6: cash return, plus organic growth, plus return on retained half, minus fade; compare with cost of capital." },
+      "proposal": { "old": "את התוצאה משווים לעלות ההון.", "new": "ובסך הכול: החלק שמחולק, ועוד הצמיחה הטבעית, ועוד מה שיוצר הכסף שנשאר בחברה, פחות השחיקה. את התוצאה משווים לעלות ההון." },
+      "confidence": 0.8
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 20, "quote": "אם היא שמונה אחוזים והצמיחה ארבעה, המכפיל המתקבל הוא עשרים וחמש." },
+      "problem": "המאזין לא יודע איך מתקבל המכפיל משני המספרים, ולכן שלוש התוצאות נשמעות שרירותיות.",
+      "evidence": { "url": "https://insights.latticework.com/bruce-greenwald-on-the-second-edition-of-value-investing/", "excerpt": "notes-2 4.10: for a business that grows forever, the multiple is one divided by (cost of capital minus growth)." },
+      "proposal": { "old": "אם היא שמונה אחוזים והצמיחה ארבעה, המכפיל המתקבל הוא עשרים וחמש.", "new": "בעסק שצומח לנצח, המכפיל שבו מעריכים אותו הוא אחד חלקי ההפרש בין עלות ההון לקצב הצמיחה. אם היא שמונה אחוזים והצמיחה ארבעה, המכפיל המתקבל הוא עשרים וחמש." },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-05",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 16, "quote": "כדי להבין את המהדורה השנייה כדאי לדעת מה קרה בין שתי המהדורות." },
+      "problem": "פסקאות ההיסטוריה (16-17) קוטעות את הרצף בין החיפוש וההתמחות (12-15) לבין ההערכה (18 ואילך). הפתיחה של 18, 'מכאן אל לב הספר', אינה נובעת מהן.",
+      "evidence": { "url": "https://content.e-bookshelf.de/media/reading/L-15196261-44ffedb686.pdf", "excerpt": "Contents: ch. 2 Searching for Value, followed by ch. 3 Valuation in Principle, Valuation in Practice." },
+      "proposal": "להעביר את פסקאות 16-17 אל לפני פסקה 59 (מה מראים הנתונים), שם הן מתחברות לפיגור של מניות הערך ולנכסים הבלתי מוחשיים. לפתוח את 18 ב'ועכשיו אל לב הספר, ההערכה.' לחלופין, להשאיר במקומן ולהוסיף משפט קישור.",
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-06",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "קאהן סיפר בריאיון איך נולד הספר." },
+      "problem": "חמש פסקאות של רקע (מהדורות, היקף המקורות, מחברים, סיפור הולדת הספר, גרינוולד) לפני שהמאזין שומע מהי השקעת ערך. סיפור ההולדה והביוגרפיות הם שוליים.",
+      "evidence": { "url": "https://medium.com/graham-and-doddsville/the-value-of-quality-and-a-consistent-process-summit-street-capital-d43439b8321a", "excerpt": "notes-2 section 2: origin anecdote told by Judd Kahn, seen once." },
+      "proposal": "למחוק את פסקה 4, ולקצר את פסקה 3 לשמות המחברים ולעובדה שסנטוס קיבל את הקורס.",
+      "confidence": 0.65
+    },
+    {
+      "id": "structure-07",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 28, "quote": "והוא מה שאמור למשוך מתחרים." },
+      "problem": "רעיון הפער שמושך מתחרים מוסבר בפסקה 28 לפני שההשוואה הוצגה (29), ושוב בפסקה 32.",
+      "evidence": { "url": "https://www.argucia.com.br/en/argutos-program/value-investing-greenwald-graham-buffett-review/", "excerpt": "notes-1 4.8b-c: the amount above the assets is what would attract competitors; EPV well above assets is the franchise value." },
+      "proposal": { "old": "הפער הוא מאתיים ושישה עשר מיליון, והוא מה שאמור למשוך מתחרים.", "new": "הפער הוא מאתיים ושישה עשר מיליון. מה משמעותו של פער כזה, נראה מיד." },
+      "confidence": 0.55
+    }
+  ]
+}

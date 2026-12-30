@@ -1,0 +1,9 @@
+{
+  "book": "value-investing-from-graham-to-buffett-and-beyond",
+  "round": 2,
+  "result": "pass",
+  "scores": { "accuracy": 4, "fidelity": 5, "coverage": 5, "structure": 4, "language": 5, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "שני תיקוני סבב 2 הוחלו מילה במילה ואומתו שוב במקור. החלת כל ההכרעות על before.md משחזרת את הקובץ הנוכחי, מלבד ההחלפות הנוספות שמתועדות בנימוקי audio-01 ו-facts-02; אין שינוי בלי הכרעה, ה-front matter זהה ו-lint נקי. דיוק 4 בגלל הטענה ללא מקור ב-blurb (\"יורשו האקדמי של גרהם\", שאלה q1 הפתוחה לאסף); מבנה 4 בגלל structure-07 שנדחה."
+}

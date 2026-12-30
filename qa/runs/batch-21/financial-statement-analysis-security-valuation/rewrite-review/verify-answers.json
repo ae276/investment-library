@@ -1,0 +1,9 @@
+{
+  "book": "financial-statement-analysis-security-valuation",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 4, "language": 4, "audio": 5 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "גוף הסיכום לא השתנה מאז 3945a77. ב-front matter השתנו רק blurb, note, year ו-subtitle, וכולם תואמים את התשובות לשאלות 1, 3 ו-4; provenance נשאר unverified לפי שאלה 2. המהדורה החמישית מ-2013 והפרסום הראשון ב-2001 אומתו מחדש בדף ההוצאה ובקורות החיים של המחבר. ה-blurb בן שלושה משפטים, תואם את הגוף, אומר ביושר שהספר לא נקרא, ואין בו הוראה או המלצת השקעה. lint נקי. דיוק ונאמנות עלו ל-5, כי מה שהוריד אותם היה רק blurb ו-year."
+}
