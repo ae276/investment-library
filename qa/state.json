@@ -415,7 +415,18 @@
       "weighted": 4.4
     },
     "competition-demystified": {
-      "state": "pending"
+      "state": "needs-decision",
+      "date": "2026-12-31",
+      "run": "batch-26",
+      "scores": {
+        "accuracy": 4,
+        "fidelity": 4,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 4
+      },
+      "weighted": 4.4
     },
     "competitive-advantage": {
       "state": "pending"

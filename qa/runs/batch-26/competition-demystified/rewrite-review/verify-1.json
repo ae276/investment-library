@@ -1,0 +1,128 @@
+{
+  "book": "competition-demystified",
+  "round": 1,
+  "result": "fail",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 4,
+    "coverage": 4,
+    "structure": 4,
+    "language": 4,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [
+    {
+      "severity": "minor",
+      "dimension": "accuracy",
+      "location": {
+        "quote": "ותגמול למנהלים לפי הרווח ולא רק לפי המכירות.",
+        "where": "תוספת coverage-03, פסקת דרכי המוצא"
+      },
+      "problem": "נוצר בתיקון. אצל לונאו התגמול עובר ממכירות וביצועים יחסיים לרווחיות בלבד (to profitability alone). 'ולא רק לפי המכירות' אומר שהמכירות נשארות חלק מן התגמול. גם השורה בהערות (4.10) אינה מדויקת.",
+      "evidence": {
+        "url": "https://johanlunau.substack.com/p/competition-demystified"
+      },
+      "proposal": {
+        "old": "ותגמול למנהלים לפי הרווח ולא רק לפי המכירות.",
+        "new": "ותגמול למנהלים לפי הרווחיות בלבד, ולא לפי הגידול במכירות."
+      }
+    },
+    {
+      "severity": "minor",
+      "dimension": "fidelity",
+      "location": {
+        "quote": "על סיסקו ידוע לנו רק בקיצור. היא הייתה חזקה",
+        "where": "פסקת סיסקו, אחרי פסקת פרסון"
+      },
+      "problem": "נוצר בתיקון structure-03. סיסקו באה מפולק בלבד, אבל הפסקה עברה אל לפני הצגתו, מיד אחרי פרסון, ולכן אין לה ייחוס בקול והיא נשמעת כהמשך דברי פרסון. ההצעה מציגה את פולק כאן, ומתאימה את ההופעה הבאה שלו. קומפאק באה גם היא מפולק בלבד. שלושת השינויים יחד.",
+      "evidence": {
+        "url": "https://alphaarchitect.com/book-review-competition-demystified-radically-simplified-approach-business-strategy/"
+      },
+      "proposal": {
+        "old": "על סיסקו ידוע לנו רק בקיצור. היא הייתה חזקה",
+        "new": "על סיסקו ידוע לנו רק בקיצור, מסקירה שכתב דייוויד פולק בשנת אלפיים וחמש עשרה. היא הייתה חזקה"
+      },
+      "additional_changes": [
+        {
+          "old": "כך מסביר הספר מה קרה לקומפאק.",
+          "new": "כך, לפי פולק, מסביר הספר מה קרה לקומפאק."
+        },
+        {
+          "old": "דייוויד פולק, שסקר את הספר בשנת אלפיים וחמש עשרה, מתאר דפוס דומה",
+          "new": "פולק מתאר דפוס דומה"
+        }
+      ]
+    },
+    {
+      "severity": "minor",
+      "dimension": "fidelity",
+      "location": {
+        "quote": "אבל גרינוולד משער שכמעט כל הרווח",
+        "where": "פסקת הטרקטורים"
+      },
+      "problem": "נוצר בתיקון fidelity-09. גרינוולד אומר I'm sure. זו הערכה שלו, אבל בביטחון; 'משער' מחליש אותה.",
+      "evidence": {
+        "url": "https://business.columbia.edu/press-release/cbs-press-releases/understanding-competitive-advantage"
+      },
+      "proposal": {
+        "old": "אבל גרינוולד משער שכמעט כל הרווח",
+        "new": "אבל גרינוולד אומר שהוא בטוח שכמעט כל הרווח"
+      }
+    },
+    {
+      "severity": "minor",
+      "dimension": "fidelity",
+      "location": {
+        "quote": "מה הופך גומחה לטובה? לפי הספר, ארבעה דברים.",
+        "where": "פסקת הגומחה"
+      },
+      "problem": "קיים מלפני התיקון. ארבעת התנאים באים מאבוט בלבד, והפסקה באה מיד אחרי ריאיון עם גרינוולד, בלי לומר שהמקור התחלף.",
+      "evidence": {
+        "url": "https://www.gurufocus.com/news/1031743"
+      },
+      "proposal": {
+        "old": "מה הופך גומחה לטובה? לפי הספר, ארבעה דברים.",
+        "new": "מה הופך גומחה לטובה? אבוט מביא מן הספר ארבעה דברים."
+      }
+    },
+    {
+      "severity": "minor",
+      "dimension": "fidelity",
+      "location": {
+        "quote": "דוגמת השווי והפרק האחרון (Abbott);",
+        "where": "פרק המקורות, 'מה נשען על מקור מפורט אחד'"
+      },
+      "problem": "קיים מלפני התיקון. הרשימה חסרה: גם פריטים מפרקים 1 עד 3 נשענים על אבוט בלבד לפי ההערות (4.5, 4.6, 4.9).",
+      "evidence": {
+        "url": "https://www.gurufocus.com/news/1031743"
+      },
+      "proposal": {
+        "old": "דוגמת השווי והפרק האחרון (Abbott);",
+        "new": "דוגמת השווי, הפרק האחרון, תנאי הגומחה, דרכי ההגנה על יתרון, הדימוי של פילים ונמלים והשוואת IBM ו-Intel (Abbott);"
+      }
+    },
+    {
+      "severity": "minor",
+      "dimension": "fidelity",
+      "location": {
+        "quote": "ועל ראיונות עם ברוס גרינוולד. הדפים נקראו",
+        "where": "פרק המקורות, הפסקה הראשונה"
+      },
+      "problem": "קיים מלפני התיקון. שני דוחות מורגן סטנלי משמשים בגוף אך חסרים בתיאור הבסיס, ולפי ההערות (סעיף 10) נקרא רק חלקם הראשון.",
+      "evidence": {
+        "url": "https://www.morganstanley.com/im/publication/insights/articles/article_marketshare.pdf"
+      },
+      "proposal": {
+        "old": "ועל ראיונות עם ברוס גרינוולד. הדפים נקראו",
+        "new": "ועל ראיונות עם ברוס גרינוולד. מחוץ לספר נעשה שימוש גם בשני דוחות של Morgan Stanley, שנקראו רק בחלקם. הדפים נקראו"
+      }
+    }
+  ],
+  "summary": "החלת ההכרעות על before.md משחזרת את הקובץ במדויק; ה-front matter לא השתנה וה-lint נקי. דילמת האסיר, הרגולטורים, החלפת שני המשפטים (50 ו-58), קורס, קוקה קולה, אינטל, אטנה וקיווי תואמים את תשובות כלי האחזור על דפי המקור. שלוש בעיות minor נוצרו בתיקונים ושלוש היו קודם; לכולן old/new. אין critical או major. לא נפתחו בסבב הזה: דוחות מורגן סטנלי, Publishers Weekly, HBR, פורבס, מוטלי פול, פרסון ושאטלוורת; הם נבדקו מול ההערות בלבד. השאלות q1 עד q5 פתוחות; שם המחבר השני ב-author_he שגוי (q1) ומוריד את accuracy."
+}

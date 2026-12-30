@@ -1,0 +1,102 @@
+{
+  "book": "competition-demystified",
+  "reviewer": "facts",
+  "round": "rewrite-review",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-90 טענות (ספירה משוערת), מול ההערות ומול 19 דפי מקור שנפתחו מחדש. שלוש אינן מדויקות מול המקור (אינטל, אטנה, קיווי), ושלוש אינן נתמכות במקור (הרווחים 200 ו-150, ההערה המשפטית, הנזק לשני הצדדים). השאר תואמות את המקורות. הליקוי המרכזי הוא חישוב של הכותב בפסקה 43. נתוני קורס, קוקה קולה ופפסי, דוגמת השווי, הפרק האחרון והציטוטים שנבדקו תואמים. דף המאמר ב-HBR נחסם (robots) ולא נוסה שוב, ולכן פתיחת המאמר (פסקה 6) נבדקה מול ההערות בלבד. שם המחבר ב-author_he כבר מופיע ב-q1. אין later-editions.json לספר. post.py לא הורץ, כי לסוקר אין מעטפת.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 43, "quote": "את שאר התוצאות חישבנו לפי אותן הנחות." },
+      "problem": "הרווחים 200 ו-150, והפערים של עשרה וחמישים דולרים, הם חישוב של הכותב. בטקסט של לונאו מופיע רק התא המעורב (210 מול 120), ואבוט מתאר את שאר התוצאות במילים, בלי מספרים. הסימון בקול אינו מספיק לפי ההנחיה לספר זה. ההצעה מחליפה את החישוב בתיאור של אבוט.",
+      "evidence": { "url": "https://www.gurufocus.com/news/1032286/competition-demystified-lowes-home-depot-and-the-prisoners-dilemma", "excerpt": "represents the economic consequences of both sets of pricing decisions" },
+      "proposal": {
+        "old": "את שאר התוצאות חישבנו לפי אותן הנחות. אם שתיהן שומרות על המחיר הגבוה, כל אחת מרוויחה מאתיים דולרים. אם שתיהן מורידות, כל אחת מרוויחה מאה וחמישים. זו המלכודת. כל אחת מתפתה להוריד מחיר כדי להרוויח עוד עשרה דולרים, ובסוף שתיהן מפסידות חמישים.",
+        "new": "את שאר התוצאות מתאר אבוט במילים. אם שתי הרשתות גובות מחיר גבוה, שתיהן נהנות מרווח גבוה. אם שתיהן מורידות, כל אחת מרוויחה פחות. זו המלכודת. כל אחת מתפתה להוריד מחיר כדי להגדיל את נתח השוק שלה, והשנייה מורידה אחריה."
+      },
+      "confidence": 0.95
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "כאן נחוצה הערה שלנו." },
+      "problem": "הערה של הכותב, בלי מקור. לפי ההנחיה לספר זה היא נמחקת או מוחלפת במה שהמקור אומר. הערת פבלישרס ויקלי אומתה. גם אבוט מזכיר בהקשר הזה את הרגולטורים, וההצעה נשענת על שניהם.",
+      "evidence": { "url": "https://www2.publishersweekly.com/9781591840572", "excerpt": "Legality is mentioned only briefly and indirectly." },
+      "proposal": {
+        "old": "כאן נחוצה הערה שלנו. זהו ניתוח של תמריצים, ולא היתר לתאם מחירים. הסכם מחירים בין מתחרים אסור בחוק. גם כתב העת פבלישרס ויקלי העיר בסקירה שלו שהספר מזכיר את שאלת החוקיות רק בקצרה ובעקיפין.",
+        "new": "לשיתוף פעולה כזה יש גם צד משפטי. אבוט מעיר שהרווח ממחירים גבוהים אצל שני הצדדים נמשך לפחות עד שהרגולטורים מתערבים. וכתב העת פבלישרס ויקלי העיר בסקירה שלו שהספר מזכיר את שאלת החוקיות רק בקצרה ובעקיפין."
+      },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "תוספות שלנו: הרווח של 200 ושל 150 דולרים" },
+      "problem": "תיקון נלווה ל-facts-01 ול-facts-02 בפרק המקורות: אם החישוב וההערה יוצאים מן הגוף, גם הגילוי עליהם צריך לצאת. להחיל רק יחד עם שניהם.",
+      "evidence": { "url": "https://johanlunau.substack.com/p/competition-demystified", "excerpt": "a fictional decision" },
+      "proposal": {
+        "old": "תוספות שלנו: הרווח של 200 ושל 150 דולרים בדוגמת דילמת האסיר חושב לפי הנחות הדוגמה, וההערה שהסכם מחירים בין מתחרים אסור בחוק. חברות מוזכרות",
+        "new": "חברות מוזכרות"
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 22, "quote": "לאינטל היו פי עשרה לקוחות בערך" },
+      "problem": "גרינוולד לא אמר שלאינטל היו פי עשרה לקוחות. הוא דיבר על ציפייה לגבי הדור הבא של השבבים, אם יצליח. הסיכום הופך ציפייה מותנית לעובדה.",
+      "evidence": { "url": "https://business.columbia.edu/press-release/cbs-press-releases/understanding-competitive-advantage", "excerpt": "Intel can expect, if it's successful, to get 10 times as many customers as AMD." },
+      "proposal": {
+        "old": "לאינטל היו פי עשרה לקוחות בערך, ולכן יכלה להוציא בערך פי עשרה על פיתוח ועל שיווק של השבב הבא.",
+        "new": "אם השבב הבא של אינטל יצליח, היא יכולה לצפות לפי עשרה לקוחות מאיי אם די. לכן היא יכולה להוציא פי עשרה על הפיתוח ועל השיווק שלו."
+      },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "חברת אוקספורד התרכזה באזור ניו יורק, והרוויחה הרבה יותר." },
+      "problem": "המקור מדבר על רווחיות, לא על סכום הרווח. בנוסח הנוכחי נשמע שאוקספורד הרוויחה יותר כסף מאטנה, וזה לא נאמר.",
+      "evidence": { "url": "https://business.columbia.edu/press-release/cbs-press-releases/understanding-competitive-advantage", "excerpt": "Aetna tried to be everyplace, and they're much less profitable than a very focused company like Oxford" },
+      "proposal": { "old": "התרכזה באזור ניו יורק, והרוויחה הרבה יותר.", "new": "התרכזה באזור ניו יורק, והייתה רווחית הרבה יותר." },
+      "confidence": 0.85
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 50, "quote": "תגובה חריפה עלולה לעלות ביוקר לשני הצדדים." },
+      "problem": "לא נמצא אצל אבוט שתגובה חריפה לכניסה יקרה לשני הצדדים. הוא כותב שתגובה חריפה מאוד עשויה דווקא להרתיע את הנכנסת. הפגיעה בשתי החברות נאמרת אצלו על תחרות מחירים הרסנית.",
+      "evidence": { "url": "https://www.gurufocus.com/news/1032286/competition-demystified-lowes-home-depot-and-the-prisoners-dilemma", "excerpt": "could seriously damage the viability of both businesses" },
+      "proposal": { "old": "תגובה חריפה עלולה לעלות ביוקר לשני הצדדים.", "new": "תגובה חריפה מאוד עשויה להרתיע, אבל מלחמת מחירים הרסנית עלולה לפגוע בשתי החברות." },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 52, "quote": "שהקימו טייסים ומנהלים לשעבר מן הענף" },
+      "problem": "לפי פולק, המייסדים היו טייסים שפוטרו ומנהלים יזמים מתחום התעופה. הוא אינו כותב שהמנהלים היו מנהלים לשעבר, והפיטורים של הטייסים נשמטו.",
+      "evidence": { "url": "https://alphaarchitect.com/book-review-competition-demystified-radically-simplified-approach-business-strategy/", "excerpt": "Kiwi's band of laid off pilots and entrepreneurial airline executives" },
+      "proposal": { "old": "שהקימו טייסים ומנהלים לשעבר מן הענף", "new": "שהקימו טייסים שפוטרו ומנהלים יזמים מתחום התעופה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 37, "quote": "תשואה ממוצעת של חמישה עשר עד עשרים וחמישה אחוזים על ההון המושקע" },
+      "problem": "ספי התשואה אצל לונאו הם אחרי מס. בלי הציון הזה מאזין עלול להשוות אליהם תשואה לפני מס.",
+      "evidence": { "url": "https://johanlunau.substack.com/p/competition-demystified", "excerpt": "after tax returns on invested capital (NOPAT/IC)" },
+      "proposal": { "old": "אחוזים על ההון המושקע, לאורך עשור", "new": "אחוזים על ההון המושקע, אחרי מס ולאורך עשור" },
+      "confidence": 0.8
+    }
+  ]
+}
