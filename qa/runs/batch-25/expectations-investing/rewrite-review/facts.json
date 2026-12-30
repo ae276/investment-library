@@ -1,0 +1,89 @@
+{
+  "book": "expectations-investing",
+  "reviewer": "facts",
+  "scores": { "accuracy": 3 },
+  "gates": { "accuracy": "pass" },
+  "summary": "נבדקו כ-190 טענות (אומדן) ב-63 הפסקאות מול העותק, ובהן כל התאריכים, המספרים, השמות וכיווני התנועה. שמונה ממצאים: major אחד (מנהלי כספים במקום מנהלי השקעות), חמישה minor ושני style. אין טענה מרכזית שגויה ואין טענה שלא ניתן היה לאמת. כל שאר הטענות אומתו, כולל כל נתוני דומינו'ס ושופיפיי, חישובי המיזוג ושמונת הציטוטים. גם ההערה בפרק המקורות על חלוקת ההשקעה ההפוכה בטבלה 5.1 נכונה. לא נמצא later-editions.json לספר, ולכן לא היה proposed_he לבדוק.",
+  "findings": [
+    {
+      "id": "facts-01",
+      "dimension": "accuracy",
+      "severity": "major",
+      "location": { "paragraph": 26, "quote": "מנהלי כספים הצליחו במחציתם" },
+      "problem": "במקור money managers, כלומר מנהלי השקעות. בעברית 'מנהל כספים' הוא סמנכ\"ל כספים, ולכן המאזין יבין שנבדקה קבוצה אחרת. הנתון עצמו, חמישים אחוזים, נכון.",
+      "evidence": { "url": "book-copy", "line": "4443-4444", "excerpt": "Money managers were even less successful, at 50 percent." },
+      "proposal": { "old": "מנהלי כספים הצליחו במחציתם", "new": "מנהלי השקעות הצליחו רק במחציתם" },
+      "confidence": 0.9
+    },
+    {
+      "id": "facts-02",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "מי שראה רק את הרווח לא למד מזה דבר על הקופה" },
+      "problem": "הסיכום מוחלט יותר מהספר. המחברים כותבים שהרווח מלמד מעט מאוד על התזרים, לא שאינו מלמד דבר.",
+      "evidence": { "url": "book-copy", "line": "935-937", "excerpt": "The first figure tells you very little about the second one, in either the short or the long term." },
+      "proposal": { "old": "לא למד מזה דבר על הקופה", "new": "למד מזה מעט מאוד על הקופה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-03",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "הקריאה הראשונה מפתיעה כמעט את כולם" },
+      "problem": "הספר אומר שהתוצאות מפתיעות בדרך כלל, לא כמעט את כולם.",
+      "evidence": { "url": "book-copy", "line": "3864-3865", "excerpt": "The results typically surprise investors and corporate executives." },
+      "proposal": { "old": "מפתיעה כמעט את כולם", "new": "מפתיעה בדרך כלל" },
+      "confidence": 0.75
+    },
+    {
+      "id": "facts-04",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 18, "quote": "רק קריאה מחודשת של הציפיות עוזרת להבחין בין השתיים" },
+      "problem": "המילה 'רק' אינה בספר. המחברים אומרים שחברות כאלה הן מועמדות טבעיות לבדיקה מחודשת של הציפיות.",
+      "evidence": { "url": "book-copy", "line": "4136-4138", "excerpt": "companies that experience relatively large stock-price responses to earnings surprises are logical candidates for a fresh look at expectations" },
+      "proposal": { "old": "רק קריאה מחודשת של הציפיות עוזרת", "new": "קריאה מחודשת של הציפיות עוזרת" },
+      "confidence": 0.7
+    },
+    {
+      "id": "facts-05",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 36, "quote": "אנליסט משנה את שיעור הרווח משנים עשר לשמונה עשר אחוזים" },
+      "problem": "בספר זה טווח שנבדק סביב הנחה של 15 אחוז, מ-12 עד 18. הניסוח נשמע כמו מעבר אחד מ-12 ל-18.",
+      "evidence": { "url": "book-copy", "line": "2165-2169", "excerpt": "A sensitivity analysis substitutes a range of margins, for instance from 12 to 18 percent, for the 15 percent" },
+      "proposal": { "old": "משנה את שיעור הרווח משנים עשר לשמונה עשר אחוזים", "new": "מציב שיעורי רווח שונים, בין שנים עשר לשמונה עשר אחוזים," },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-06",
+      "dimension": "accuracy",
+      "severity": "style",
+      "location": { "paragraph": 37, "quote": "שינוי בתמהיל לבדו יכול להפוך תמונה" },
+      "problem": "הספר מציג את התמהיל כגורם המפתח בגודייר, אבל לא כגורם יחיד.",
+      "evidence": { "url": "book-copy", "line": "2297-2298", "excerpt": "The key was a shift in mix from low-margin commodity tires to high-margin premium tires." },
+      "proposal": { "old": "שינוי בתמהיל לבדו יכול להפוך תמונה", "new": "שינוי בתמהיל יכול להפוך תמונה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "facts-07",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 61, "quote": "פיצול מניה אינו יוצר ערך של ממש" },
+      "problem": "נשמט ממצא שהספר מביא מיד אחרי דימוי הפיצה: מחקרים מצאו אחרי פיצול תשואה עודפת קצרת מועד, ויש לה הסברים אפשריים כמו נזילות. המסקנה של המחברים היא שלא כדאי לראות בפיצול מקור לפערי ציפיות משמעותיים.",
+      "evidence": { "url": "book-copy", "line": "8901-8910", "excerpt": "Recent studies show that stock splits do lead to excess shareholder returns, albeit the effect tends to be short-lived." },
+      "proposal": { "old": "פיצול מניה אינו יוצר ערך של ממש, ויש", "new": "פיצול מניה רק מחלק את השווי בין יותר מניות. מחקרים מצאו אחריו תשואה עודפת קצרת מועד, אבל המחברים אינם רואים בו מקור משמעותי להזדמנויות. יש" },
+      "confidence": 0.8
+    },
+    {
+      "id": "facts-08",
+      "dimension": "accuracy",
+      "severity": "minor",
+      "location": { "paragraph": 61, "quote": "נועדו להגביל את הענקיות" },
+      "problem": "לפי הספר התקנות נועדו קודם כול להגן על מידע ופרטיות. הגבלת הענקיות מוזכרת בו כמטרה נוספת, והסיכום מציג אותה כמטרה היחידה.",
+      "evidence": { "url": "book-copy", "line": "9046-9052", "excerpt": "the regulation adopted by the European Union (EU) to protect data and privacy, called General Data Protection Regulation (GDPR)" },
+      "proposal": { "old": "נועדו להגביל את הענקיות", "new": "נועדו להגן על המידע האישי וגם להגביל את הענקיות" },
+      "confidence": 0.65
+    }
+  ]
+}
