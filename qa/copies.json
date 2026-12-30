@@ -119,6 +119,9 @@
   "encyclopedia-of-chart-patterns": [
    {"file": "encyclopedia-of-chart-patterns.pdf", "edition": "2nd edition, 2005", "text": "text", "pages": 1035, "primary": true, "checked": "2026-12-18"}
   ],
+  "equity-asset-valuation": [
+   {"file": "equity-asset-valuation.pdf", "edition": "1st ed., Wiley / CFA Institute, 2007", "text": "text", "pages": 338, "primary": true, "checked": "2026-12-30"}
+  ],
   "essentials-of-foreign-exchange-trading": [
    {"file": "essentials-of-foreign-exchange-trading.pdf", "edition": "2009", "text": "text", "pages": 240, "primary": true, "checked": "2026-12-18"}
   ],
