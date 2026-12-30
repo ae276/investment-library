@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-30",
  "folder": "ספריית ההשקעות - עותקי ספרים",
  "about": "Copies of books that Asaf supplied. The files live in his Google Drive folder named in \"folder\", never in this repository. See qa/README.md, section \"מקורות\". text: text = PDF with a text layer, ebook = epub/mobi/azw, scan = page images that need OCR. primary = the copy to summarize from. on_hold = Asaf is still checking this copy: do not open it or use it as a source; if a book has no primary copy, treat it as a book without a copy. checked = the date the copy was checked against the book's title, author and publisher page; null = saved before that check was recorded.",
  "copies": {
@@ -118,6 +118,9 @@
   ],
   "encyclopedia-of-chart-patterns": [
    {"file": "encyclopedia-of-chart-patterns.pdf", "edition": "2nd edition, 2005", "text": "text", "pages": 1035, "primary": true, "checked": "2026-12-18"}
+  ],
+  "equity-asset-valuation": [
+   {"file": "equity-asset-valuation.pdf", "edition": "1st ed., Wiley / CFA Institute, 2007", "text": "text", "pages": 338, "primary": true, "checked": "2026-12-30"}
   ],
   "essentials-of-foreign-exchange-trading": [
    {"file": "essentials-of-foreign-exchange-trading.pdf", "edition": "2009", "text": "text", "pages": 240, "primary": true, "checked": "2026-12-18"}
