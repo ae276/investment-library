@@ -1,0 +1,209 @@
+{
+  "book": "active-portfolio-management",
+  "reviewer": "language",
+  "scores": { "language": 4 },
+  "summary": "העברית תקינה, אחידה וברורה להקראה, והתעתיק עקבי בתוך הסיכום. נמצאו תיקונים קטנים בלבד: כמה ניסוחים שקשה להבין בשמיעה ראשונה, מעט לשון דיבור ותעתיק אחד של שם פרטי.",
+  "glossary_candidates": [
+    { "en": "Richard C. Grinold", "he": "ריצ'רד גרינולד", "variants": [] },
+    { "en": "Ronald N. Kahn", "he": "רונלד קאהן", "variants": [] },
+    { "en": "Zhipeng Yan", "he": "ג'יפנג יאן", "variants": ["זיפנג יאן"] },
+    { "en": "Barra", "he": "בארה", "variants": [] },
+    { "en": "BlackRock", "he": "בלקרוק", "variants": [] },
+    { "en": "information ratio", "he": "יחס המידע", "variants": [] },
+    { "en": "information coefficient", "he": "מקדם המידע", "variants": [] },
+    { "en": "transfer coefficient", "he": "מקדם ההעברה", "variants": [] },
+    { "en": "residual return", "he": "תשואה שיורית", "variants": [] },
+    { "en": "benchmark", "he": "מדד הייחוס", "variants": [] }
+  ],
+  "findings": [
+    {
+      "id": "language-01",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "חתומות בשם זיפנג יאן, שעוברות" },
+      "problem": "תעתיק השם Zhipeng: ההגה zh בפין-יין קרוב ל-ג', לא ל-ז'. להחיל יחד עם language-02.",
+      "proposal": { "old": "חתומות בשם זיפנג יאן, שעוברות", "new": "חתומות בשם ג'יפנג יאן, שעוברות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-02",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "חתומות בשם זיפנג יאן, בנות" },
+      "problem": "אותו שם בפרק המקורות. להחיל יחד עם language-01.",
+      "proposal": { "old": "חתומות בשם זיפנג יאן, בנות", "new": "חתומות בשם ג'יפנג יאן, בנות" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-03",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "ולא של לשון המחברים" },
+      "problem": "הצירוף 'התיאור הוא של הרעיונות ... ולא של לשון המחברים' מגושם.",
+      "proposal": { "old": "ולא של לשון המחברים", "new": "ולא כפי שניסחו אותם המחברים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 3, "quote": "השלושה האחרים עוסקים" },
+      "problem": "מספר מיודע לפני שם או כינוי בא בסמיכות: 'שלושת האחרים'.",
+      "proposal": { "old": "השלושה האחרים עוסקים", "new": "שלושת האחרים עוסקים" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "שהתמזגה לתוך בלקרוק" },
+      "problem": "'התמזגה לתוך' הוא צירוף מתורגם.",
+      "proposal": { "old": "שהתמזגה לתוך בלקרוק", "new": "שהתמזגה בבלקרוק" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-06",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 5, "quote": "איך משקיעים על סמך הידע הזה" },
+      "problem": "בשמיעה 'משקיעים' יכול להישמע כשם עצם (המשקיעים).",
+      "proposal": { "old": "איך משקיעים על סמך הידע הזה", "new": "איך להשקיע על סמך הידע הזה" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-07",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 6, "quote": "ההפרש בין שתי התשואות הוא" },
+      "problem": "'שתי התשואות' לא הוזכרו קודם; המשפט הקודם עוסק באחזקות.",
+      "proposal": { "old": "ההפרש בין שתי התשואות הוא", "new": "ההפרש בין תשואת התיק לתשואת המדד הוא" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 9, "quote": "אינו צריך אלא להחזיק את המדד" },
+      "problem": "משלב גבוה מדי להקראה.",
+      "proposal": { "old": "אינו צריך אלא להחזיק את המדד", "new": "צריך רק להחזיק את המדד" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-09",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 12, "quote": "יניב בקרוב יותר או פחות" },
+      "problem": "'בקרוב יותר' נשמע בקריאה ראשונה כ'מוקדם יותר'.",
+      "proposal": { "old": "יניב בקרוב יותר או פחות", "new": "יניב בתקופה הקרובה יותר או פחות" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-10",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 18, "quote": "את האחרונים המחברים מעדיפים בדרך כלל לא לקחת" },
+      "problem": "'לא לקחת' גורמים הוא לשון דיבור.",
+      "proposal": { "old": "את האחרונים המחברים מעדיפים בדרך כלל לא לקחת", "new": "על האחרונים המחברים מעדיפים בדרך כלל לוותר" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-11",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 19, "quote": "כאן מגיע המדד המרכזי של הספר" },
+      "problem": "'מדד' משמש בסיכום למדד הייחוס. כאן הכוונה למידה, והמאזין עלול להתבלבל.",
+      "proposal": { "old": "כאן מגיע המדד המרכזי של הספר", "new": "כאן מגיעה המידה המרכזית של הספר" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-12",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 39, "quote": "בפרק המעשי על הערכת שווי עומד" },
+      "problem": "'בפרק ... עומד מודל' חסר 'במרכז'.",
+      "proposal": { "old": "בפרק המעשי על הערכת שווי עומד", "new": "במרכז הפרק המעשי על הערכת שווי עומד" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-13",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "עם ציון שתיים," },
+      "problem": "'ציון' זכר, ו'ציון שתיים' או 'ציון אחת' נשמעים כאי-התאמה. להחיל יחד עם language-14.",
+      "proposal": { "old": "עם ציון שתיים,", "new": "עם ציון של שתיים," },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-14",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 42, "quote": "עם ציון אחת," },
+      "problem": "כמו language-13.",
+      "proposal": { "old": "עם ציון אחת,", "new": "עם ציון של אחת," },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-15",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 55, "quote": "שתביא עוד יחידה של המניה עם מחיר הקנייה" },
+      "problem": "משפט שקשה לפענח: 'המניה עם מחיר הקנייה' נקרא כצירוף אחד, ולא ברור מה מושווה למה.",
+      "proposal": { "old": "משווים את התוספת לערך המוסף שתביא עוד יחידה של המניה עם מחיר הקנייה או המכירה שלה.", "new": "משווים בין שני דברים: כמה ערך מוסף תביא עוד יחידה של המניה, ומה מחיר הקנייה או המכירה שלה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-16",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "ארבע שיטות לבנייה." },
+      "problem": "'שיטות לבנייה' בלי מושא נשמע כשיטות בניין.",
+      "proposal": { "old": "ארבע שיטות לבנייה.", "new": "ארבע שיטות לבניית התיק." },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-17",
+      "dimension": "language",
+      "severity": "style",
+      "location": { "paragraph": 56, "quote": "ושומרת בכל תא על המשקל שיש לו במדד" },
+      "problem": "'תא' מופיע בלי הסבר, והמאזין לא יודע שהכוונה לצירוף של ענף וגודל.",
+      "proposal": { "old": "ושומרת בכל תא על המשקל שיש לו במדד", "new": "ושומרת בכל צירוף כזה על המשקל שיש לו במדד" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-18",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 58, "quote": "חשוב להוסיף מה שהמחברים" },
+      "problem": "חסרה מילת היחס 'את'.",
+      "proposal": { "old": "חשוב להוסיף מה שהמחברים", "new": "חשוב להוסיף את מה שהמחברים" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-19",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 61, "quote": "הרשימות מייחסות לוויין וגנר אומדן שלפיו" },
+      "problem": "'לוויין' ייקרא בהקראה כ'לַוְויָן' (satellite), והשם ויין וגנר יאבד.",
+      "proposal": { "old": "הרשימות מייחסות לוויין וגנר אומדן שלפיו", "new": "הרשימות מביאות אומדן בשם ויין וגנר, ולפיו" },
+      "confidence": 0.9
+    },
+    {
+      "id": "language-20",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 63, "quote": "היא חסרה את מי שלא שרד" },
+      "problem": "'חסרה את' הוא לשון דיבור.",
+      "proposal": { "old": "היא חסרה את מי שלא שרד", "new": "חסר בה מי שלא שרד" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-21",
+      "dimension": "language",
+      "severity": "minor",
+      "location": { "paragraph": 73, "quote": "יש להם עניין בנושא" },
+      "problem": "הכוונה לניגוד עניינים, אבל 'יש להם עניין בנושא' נשמע כ'הנושא מעניין אותם'.",
+      "proposal": { "old": "יש להם עניין בנושא", "new": "יש להם אינטרס בעניין" },
+      "confidence": 0.85
+    }
+  ]
+}

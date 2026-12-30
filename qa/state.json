@@ -3226,6 +3226,20 @@
         "audio": 5
       },
       "weighted": 4.8
+    },
+    "active-portfolio-management": {
+      "state": "approved-after-fixes",
+      "date": "2026-12-31",
+      "run": "batch-22",
+      "scores": {
+        "accuracy": 5,
+        "fidelity": 5,
+        "coverage": 5,
+        "structure": 5,
+        "language": 5,
+        "audio": 5
+      },
+      "weighted": 5
     }
   }
 }
