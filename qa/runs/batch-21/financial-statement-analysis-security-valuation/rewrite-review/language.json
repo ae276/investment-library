@@ -1,0 +1,170 @@
+{
+  "book": "financial-statement-analysis-security-valuation",
+  "reviewer": "language",
+  "scores": { "language": 3 },
+  "summary": "העברית ברורה, במשלב אחיד ובמשפטים קצרים. יש מקום אחד שבו המשמעות מתהפכת בהקראה (\"נטו\"), וכמה תיקונים נקודתיים: מילים דו-משמעיות בלי ניקוד, התאמה ותרגומים מילוליים. לא נמצאה סטייה מתעתיק מאושר במילון.",
+  "findings": [
+    {
+      "id": "language-01", "dimension": "language", "severity": "major",
+      "location": { "paragraph": 33, "quote": "חברות עם שיעור רווח גבוה נטו למחזור נמוך" },
+      "problem": "\"נטו\" (הייתה להן נטייה) ייקרא ויישמע כ\"נֶטוֹ\", ובהקשר כספי כ\"שיעור רווח גבוה נטו\". המשפט מאבד את משמעותו.",
+      "proposal": { "old": "חברות עם שיעור רווח גבוה נטו למחזור נמוך", "new": "לחברות עם שיעור רווח גבוה היה בדרך כלל מחזור נמוך" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-02", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 14, "quote": "כשהריבית נמשכת מדי שנה" },
+      "problem": "\"נמשכת\" נשמע כ\"ממשיכה\", והכוונה למשיכת הריבית.",
+      "proposal": { "old": "כשהריבית נמשכת מדי שנה", "new": "כשמושכים את הריבית מדי שנה" },
+      "confidence": 0.95
+    },
+    {
+      "id": "language-03", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 14, "quote": "הדיבידנד והתזרים החופשי שנחזים הם אפס" },
+      "problem": "\"שנחזים\" עלול להיקרא \"שנַחֲזִים\" (שנראים).",
+      "proposal": { "old": "הדיבידנד והתזרים החופשי שנחזים הם אפס", "new": "הדיבידנד והתזרים החופשי החזויים הם אפס" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-04", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 16, "quote": "וכמות ההון שמושקע בה" },
+      "problem": "\"בה\" מוסב על \"התשואה\", ומתקבל \"הון שמושקע בתשואה\". המשפט לא מובן בקריאה ראשונה.",
+      "proposal": { "old": "וכמות ההון שמושקע בה", "new": "וכמות ההון שמניב את התשואה הזאת" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-05", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 23, "quote": "על רשת קיי מארט, שהגיע למכפיל רווח של עשרים" },
+      "problem": "התאמה במין: \"רשת\" היא נקבה. \"שהגיע\" נשמע כאילו הדוח הגיע למכפיל.",
+      "proposal": { "old": "קיי מארט, שהגיע למכפיל", "new": "קיי מארט, שהגיעה למכפיל" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-06", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 35, "quote": "מודלי החיזוי שבנו הצליחו פחות" },
+      "problem": "\"שבנו\" נקרא גם \"שַׁבְנוּ\" (חזרנו) או \"שבָּנו, אנחנו\".",
+      "proposal": { "old": "מודלי החיזוי שבנו הצליחו פחות", "new": "מודלי החיזוי שהם בנו הצליחו פחות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-07", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 39, "quote": "הוא ראה כחוזקה" },
+      "problem": "התאמה במספר: שני מושאים (ההכרה בהכנסה וההתאמה) דורשים רבים.",
+      "proposal": { "old": "הוא ראה כחוזקה", "new": "הוא ראה כחוזקות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-08", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 49, "quote": "כשקוטעים את התחזית אחרי כמה שנים" },
+      "problem": "ערבוב זמנים: \"כשקוטעים... טעו\".",
+      "proposal": { "old": "כשקוטעים את התחזית אחרי כמה שנים", "new": "כשקטעו את התחזית אחרי כמה שנים" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-09", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 11, "quote": "כהדגמה נוספת של הבעיות שבו" },
+      "problem": "\"שבו\" נשמע כבעיות שבפרק, והכוונה לבעיות של מודל התזרים.",
+      "proposal": { "old": "כהדגמה נוספת של הבעיות שבו", "new": "להדגמה נוספת של הבעיות במודל" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-10", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 10, "quote": "דרך האפשרויות שהוא מוצא חסרות" },
+      "problem": "\"מוצא חסרות\" נשמע כאפשרויות שאינן קיימות, ולא כאפשרויות לקויות.",
+      "proposal": { "old": "דרך האפשרויות שהוא מוצא חסרות", "new": "דרך החלופות שבהן הוא מוצא ליקוי" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-11", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 10, "quote": "לחזות אותם אל עתיד בלי סוף" },
+      "problem": "צירוף לא תקני: \"לחזות אל עתיד\".",
+      "proposal": { "old": "לחזות אותם אל עתיד בלי סוף", "new": "לחזות אותם עד אין סוף" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-12", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 20, "quote": "הכוונה לצמיחה שמהירה מן התשואה הנדרשת" },
+      "problem": "\"שמהירה\" מסורבל ומקשה על ההקראה.",
+      "proposal": { "old": "לצמיחה שמהירה מן התשואה הנדרשת", "new": "לצמיחה בקצב גבוה מן התשואה הנדרשת" },
+      "confidence": 0.8
+    },
+    {
+      "id": "language-13", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 5, "quote": "זה ספר שלומדים ממנו בעבודה" },
+      "problem": "נשמע כ\"לומדים ממנו במקום העבודה\". לפי ההמשך הכוונה ללמידה מתוך תרגול.",
+      "proposal": { "old": "זה ספר שלומדים ממנו בעבודה", "new": "זה ספר שלומדים ממנו תוך כדי תרגול" },
+      "confidence": 0.75
+    },
+    {
+      "id": "language-14", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 42, "quote": "היתרון של דֵל נראה בדוחות בלי לתת מחיר לשרשרת האספקה" },
+      "problem": "\"בלי לתת מחיר\" תלוי באוויר: לא ברור מי נותן מחיר.",
+      "proposal": { "old": "נראה בדוחות בלי לתת מחיר לשרשרת האספקה", "new": "נראה בדוחות גם בלי לתמחר את שרשרת האספקה" },
+      "confidence": 0.85
+    },
+    {
+      "id": "language-15", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 45, "quote": "ובמה שמניע אותו, בשינוי, בגורמי המפתח" },
+      "problem": "רשימה מעורפלת: לא ברור מהו \"בשינוי\" ואם הוא חלק ממה שמניע את הרווח.",
+      "proposal": { "old": "ובמה שמניע אותו, בשינוי, בגורמי המפתח", "new": "ובמה שמניע אותו, בשינוי שחל בו, בגורמי המפתח" },
+      "confidence": 0.65
+    },
+    {
+      "id": "language-16", "dimension": "language", "severity": "minor",
+      "location": { "paragraph": 2, "quote": "את ההסברים לרעיונות לקחנו בעיקר ממאמרים" },
+      "problem": "\"לקחנו\" במשלב דיבורי.",
+      "proposal": { "old": "את ההסברים לרעיונות לקחנו", "new": "את ההסברים לרעיונות שאבנו" },
+      "confidence": 0.7
+    },
+    {
+      "id": "language-17", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 11, "quote": "תזרים חופשי הוא מושג של פירוק" },
+      "problem": "\"פירוק\" משמש בהמשך לפירוק היחסים (ניתוח לרכיבים), וכאן הכוונה לפירוק עסק (liquidation).",
+      "proposal": { "old": "מושג של פירוק, משום", "new": "מושג של פירוק עסק, משום" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-18", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 21, "quote": "ברשימת הטכנולוגיות הגרועות" },
+      "problem": "תרגום מילולי: \"טכנולוגיה\" במשמעות של כלי או שיטה.",
+      "proposal": { "old": "ברשימת הטכנולוגיות הגרועות", "new": "ברשימת הכלים הגרועים" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-19", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 36, "quote": "ואז חיתוך אל הליבה" },
+      "problem": "תרגום מילולי של כותרת אנגלית.",
+      "proposal": { "old": "ואז חיתוך אל הליבה", "new": "ואז התמקדות בליבה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-20", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 15, "quote": "עוסק במחיר של ההון הרשום" },
+      "problem": "הכוונה לתמחור ההון הרשום. \"מחיר של\" נשמע כעלות ההון.",
+      "proposal": { "old": "עוסק במחיר של ההון הרשום", "new": "עוסק בתמחור של ההון הרשום" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-21", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 1, "quote": "והחמישית נושאת את השנה אלפיים ושלוש עשרה" },
+      "problem": "\"נושאת את השנה\" מגושם.",
+      "proposal": { "old": "והחמישית נושאת את השנה אלפיים ושלוש עשרה", "new": "והחמישית היא משנת אלפיים ושלוש עשרה" },
+      "confidence": 0.6
+    },
+    {
+      "id": "language-22", "dimension": "language", "severity": "style",
+      "location": { "paragraph": 27, "quote": "פנמן עוד החזיק בכך" },
+      "problem": "\"עוד\" במקום \"עדיין\" דיבורי.",
+      "proposal": { "old": "פנמן עוד החזיק בכך", "new": "פנמן עדיין החזיק בכך" },
+      "confidence": 0.6
+    }
+  ],
+  "glossary_candidates": [
+    { "en": "Stephen Penman", "he": "סטיבן פנמן", "variants": [] },
+    { "en": "Doron Nissim", "he": "דורון ניסים", "variants": [] },
+    { "en": "Xiao-Jun Zhang", "he": "שיאו ג'ון ג'אנג", "variants": [] },
+    { "en": "Francesco Reggiani", "he": "פרנצ'סקו רג'יאני", "variants": [] },
+    { "en": "Kimberly-Clark", "he": "קימברלי קלארק", "variants": [] },
+    { "en": "residual earnings", "he": "רווח שיורי", "variants": [] }
+  ]
+}

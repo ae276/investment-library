@@ -10545,6 +10545,98 @@ people:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-20, capital-returns)"
+  # --- batch-21 (30.12.2026) ---
+  - en: "Stephen Penman"
+    he: "סטיבן פנמן"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-author_he של שני ספריו (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Doron Nissim"
+    he: "דורון ניסים"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "שותף למאמרים (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Theodore Sougiannis"
+    he: "תיאודור סוגיאניס"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "ההגייה לא אומתה (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Xiao-Jun Zhang"
+    he: "שיאו ג'ון ג'אנג"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "ההגייה לא אומתה (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Francesco Reggiani"
+    he: "פרנצ'סקו רג'יאני"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Scott Richardson"
+    he: "סקוט ריצ'רדסון"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Irem Tuna"
+    he: "אִירֶם טוּנָה"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "ההגייה לא אומתה (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Russell Lundholm"
+    he: "לונדהולם"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "בגוף שם משפחה בלבד (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Terry O'Keefe"
+    he: "או'קיף"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "בגוף שם משפחה בלבד; השם הפרטי לא אומת (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Alfred Rappaport"
+    he: "רפפורט"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "לבדוק מול creating-shareholder-value (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Wildman Medal"
+    he: "מדליית ויילדמן"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Kimberly-Clark"
+    he: "קימברלי קלארק"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Bocconi University"
+    he: "אוניברסיטת בוקוני"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
 terms:
   - en: hedge fund
     he: קרן גידור
@@ -16194,7 +16286,7 @@ terms:
   - en: "reverse-engineering an indicator"
     he: "הנדסה לאחור"
     variants: []
-    scope: ["technical-analysis-for-the-trading-professional"]
+    scope: ["financial-statement-analysis-security-valuation", "technical-analysis-for-the-trading-professional"]
     seen: [0]
     status: draft
     why: "Solving for the price that moves an indicator to a given level. (נוסף מ-batch-16, technical-analysis-for-the-trading-professional)"
@@ -16468,7 +16560,7 @@ terms:
   - en: "terminal value"
     he: "ערך המשך"
     variants: []
-    scope: ["counterpoint-global"]
+    scope: ["counterpoint-global", "financial-statement-analysis-security-valuation"]
     seen: [0]
     status: draft
     why: "as in expectations-investing (נוסף מ-batch-17, counterpoint-global)"
@@ -17266,3 +17358,46 @@ terms:
     seen: [0]
     status: draft
     why: "(נוסף מ-batch-20, capital-returns)"
+  # --- batch-21 (30.12.2026) ---
+  - en: "residual earnings (Penman)"
+    he: "רווח שיורי"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-accounting-for-value (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "abnormal earnings growth (Penman)"
+    he: "צמיחת רווח עודפת"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "net operating assets"
+    he: "נכסים תפעוליים נטו"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "כמו ב-accounting-for-value (נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "accrual accounting"
+    he: "חשבונאות צבירה"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "conservative accounting"
+    he: "חשבונאות שמרנית"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
+  - en: "Fed model"
+    he: "המודל של הפד"
+    variants: []
+    scope: ["financial-statement-analysis-security-valuation"]
+    seen: [0]
+    status: draft
+    why: "(נוסף מ-batch-21, financial-statement-analysis-security-valuation)"
