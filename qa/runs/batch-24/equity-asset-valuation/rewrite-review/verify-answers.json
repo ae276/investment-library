@@ -1,0 +1,9 @@
+{
+  "book": "equity-asset-valuation",
+  "round": "answers",
+  "result": "pass",
+  "scores": { "accuracy": 5, "fidelity": 5, "coverage": 5, "structure": 5, "language": 4, "audio": 4 },
+  "gates": { "accuracy": "pass", "fidelity": "pass", "audio": "pass", "risk": "pass" },
+  "new_problems": [],
+  "summary": "גוף הסיכום ופרק המקורות זהים לחלוטין למצב שלפני סבב התשובות. ב-front matter השתנו רק provenance, blurb, note, author, author_he ו-subtitle, כל אחד כלשון ההמלצה שאסף אישר (q1 עד q5). שמות המחברים וסדרם תואמים לעמוד השער בעותק, והשנה 2007 לעמוד הזכויות. ה-blurb תואם לגוף ואין בו ציווי או ייעוץ השקעות. אין ממצאי lint, והציטוטים בתוך המגבלות. לא נוסף מידע ממהדורות מאוחרות. מורידים ציון רק שני ממצאי minor שנדחו: language-09 ו-audio-09."
+}

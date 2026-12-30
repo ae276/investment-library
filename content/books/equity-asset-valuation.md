@@ -2,14 +2,14 @@
 id: 78
 title: Equity Asset Valuation
 title_he: הערכת שווי מניות
-author: Jerald Pinto et al. (CFA Institute)
-author_he: ג'רלד פינטו ואחרים (CFA Institute)
+author: "John D. Stowe, Thomas R. Robinson, Jerald E. Pinto, Dennis W. McLeavey"
+author_he: "ג'ון סטואו, תומס רובינסון, ג'רלד פינטו ודניס מקליבי"
+subtitle: "המהדורה הראשונה, 2007"
 year: 2007
 category: valuation-accounting
 status: recorded
-blurb: "סקירה מקצועית של Equity Asset Valuation מאת ג׳רלד פינטו ועמיתיו, עם התייחסות למהדורה הרביעית מ-2020. מהבנת העסק ואיכות הרווחים לבחירת מודל: דיבידנדים, תזרים חופשי לחברה ולבעלי המניות, מכפילים ורווח שיורי. דוגמאות עצמאיות מבהירות התאמה בין תזרים לשיעור היוון, גשר משווי פעילות לשווי למניה, צמיחה בת קיימא ורגישות להנחות. כולל חברות פרטיות, מגבלות השוואה ודיון ביקורתי באי הוודאות. עיבוד מקורי בעברית, לא הקראת הספר ולא ייעוץ אישי."
-note: חומר ה CFA-
-provenance: unverified
+blurb: "ספר הלימוד של מכון CFA על הערכת שווי מניות: דיבידנדים, תזרים חופשי, מכפילים ורווח שיורי. הוא מסביר מתי כל מודל מתאים ומתי הוא מכשיל, ומראה בדוגמאות כמה התוצאה תלויה בהנחות ובאיכות הדוחות."
+note: "ספר לימוד של מכון CFA: איזה מודל מתאים לאיזו חברה"
 audio:
   file: equity-asset-valuation.mp3
 cover: equity-asset-valuation.jpg
