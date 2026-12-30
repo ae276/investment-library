@@ -2,12 +2,15 @@
 id: 365
 title: Active Portfolio Management
 title_he: ניהול תיקים אקטיבי
-author: Grinold & Kahn
+author: "Richard C. Grinold & Ronald N. Kahn"
 author_he: ריצ'רד גרינולד ורונלד קאהן
+subtitle: "לפי רשימות לימוד, כנראה של המהדורה הראשונה"
 year: 1995
 category: derivatives-quant
 status: planned
-note: התנ"ך של ניהול כמותי
+blurb: "גרינולד וקאהן מתארים ניהול תיקים אקטיבי כתהליך: מדד ייחוס, תחזיות, סיכון, עלויות ומדידה. במרכז עומד החוק הבסיסי, שלפיו יחס המידע תלוי במיומנות ובמספר התחזיות הבלתי תלויות. הסיכום נכתב מרשימות לימוד ומפרסומים מאוחרים של קאהן; הספר עצמו לא נקרא."
+note: "החוק הבסיסי של הניהול האקטיבי"
+provenance: "unverified"
 qa_status: needs-decision
 qa_date: 2026-12-30
 ---

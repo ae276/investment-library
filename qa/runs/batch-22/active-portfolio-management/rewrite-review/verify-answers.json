@@ -1,0 +1,21 @@
+{
+  "book": "active-portfolio-management",
+  "round": "answers",
+  "result": "pass",
+  "scores": {
+    "accuracy": 5,
+    "fidelity": 5,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 5
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "גוף הסיכום לא השתנה בסבב התשובות. חמשת השינויים ב-front matter (author, subtitle, blurb, note, provenance) תואמים מילה במילה לתשובות q1 עד q5. ה-blurb נתמך בגוף, בלי לשון ציווי ובלי המלצת השקעה. שתי הערות הסגנון מסבב 1 הוחלו לפני הסבב הזה, ולכל אחת יש הכרעה. ה-lint נקי ויש שני ציטוטים. נאמנות עלתה מ-4 ל-5 כי ה-note שלא היה לו מקור הוחלף. דיוק ונאמנות נמדדו מול הערות המחקר ולא מול הספר, שלא נקרא."
+}
