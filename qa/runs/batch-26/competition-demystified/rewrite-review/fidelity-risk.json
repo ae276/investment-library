@@ -1,0 +1,159 @@
+{
+  "book": "competition-demystified",
+  "reviewer": "fidelity-risk",
+  "scores": { "fidelity": 3 },
+  "gates": { "fidelity": "pass", "risk": "pass" },
+  "summary": "התזה: חסמי כניסה הם השאלה הראשונה בניתוח תחרות, ובלעדיהם נותרת רק יעילות. הסיכום מציג אותה נכון, והגילוי על המקורות ישר ברובו. שני משפטים נשמעים כדברי הספר אך אין להם בסיס במקור (פסקאות 50 ו-58), ויש חישוב והערה של הכותב שיש להסיר (43 ו-45). אין ממצאי סיכון. נבדק מול דפי המקור דרך WebFetch, שמחזיר תשובות על הדף ולא את הדף עצמו. לא נפתחו מחדש: דוחות מורגן סטנלי, ריאיון מוטלי פול 2004, פתיחת המאמר ב-HBR, דף המו\"ל ותוכן העניינים; הטענות שנשענות עליהם נבדקו רק מול ההערות.",
+  "findings": [
+    {
+      "id": "fidelity-01",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 58, "quote": "אם אין לכך הסבר, קשה לסמוך על הרווח." },
+      "problem": "השאלה והמסקנה מוצגות כהמשך הדוגמה של הספר. אבוט אינו אומר אותן: הן ניסוח של כותב ההערות (סעיף 4.13). אחרי עשרים האחוזים אבוט אומר ממה נובעים היתרונות.",
+      "evidence": { "url": "https://www.gurufocus.com/news/1035909/competition-demystified-valuing-moats-and-company-valuations", "excerpt": "These advantages would be due to customer captivity and lower costs, based on proprietary technology or economies of scale." },
+      "proposal": { "old": "ועכשיו חוזרים לשאלה של תחילת הספר. איזה יתרון מאפשר לחברה להרוויח כל כך הרבה יותר ממתחרה חדש? אם אין לכך הסבר, קשה לסמוך על הרווח.", "new": "כאן חוזרים היתרונות מתחילת הספר. לפי אבוט, מקור העודף הוא היקשרות של לקוחות ועלויות נמוכות, בזכות טכנולוגיה ייחודית או גודל." },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-02",
+      "dimension": "fidelity",
+      "severity": "major",
+      "location": { "paragraph": 50, "quote": "תגובה חריפה עלולה לעלות ביוקר לשני הצדדים." },
+      "problem": "לא נמצא במקור. בשתי שאלות לדף של אבוט התשובה הייתה שתגובה חריפה עשויה דווקא להרתיע את הנכנסת ולחסוך לוותיקה עלויות. שורת ההערות (4.11) אינה תואמת את הדף. בנוסף, אבוט אומר זאת בדוגמת הום דיפו ולואו'ס ולא בתיאור משחק הכניסה.",
+      "evidence": { "url": "https://www.gurufocus.com/news/1032286/competition-demystified-lowes-home-depot-and-the-prisoners-dilemma", "excerpt": "truly fierce competitive stance ... would save it the costs of price-cutting" },
+      "proposal": { "old": "תגובה חלשה מדי עלולה להזמין עוד כניסות. תגובה חריפה עלולה לעלות ביוקר לשני הצדדים.", "new": "אבוט נוגע בכך בדוגמה של הום דיפו ולואו'ס. תגובה חלשה מדי עלולה להזמין עוד כניסות. עמידה תקיפה באמת עשויה להרתיע את הנכנסת, ולחסוך לוותיקה הורדות מחיר." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-03",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "את שאר התוצאות חישבנו לפי אותן הנחות." },
+      "problem": "חישוב של הכותב (מאתיים, מאה וחמישים, והפסד של חמישים). הוא מסומן בקול, אך לפי ההנחיה אין להשאיר חישוב משלנו. אצל לונאו שאר התוצאות מופיעות בתמונה שאינה נקראת. אבוט נותן את הכיוון בלי מספרים, וזה מספיק להבנת הדילמה.",
+      "evidence": { "url": "https://www.gurufocus.com/news/1032286/competition-demystified-lowes-home-depot-and-the-prisoners-dilemma", "excerpt": "If they both charge low prices, then they will each earn less." },
+      "proposal": { "old": "את שאר התוצאות חישבנו לפי אותן הנחות. אם שתיהן שומרות על המחיר הגבוה, כל אחת מרוויחה מאתיים דולרים. אם שתיהן מורידות, כל אחת מרוויחה מאה וחמישים. זו המלכודת. כל אחת מתפתה להוריד מחיר כדי להרוויח עוד עשרה דולרים, ובסוף שתיהן מפסידות חמישים.", "new": "את שאר התוצאות מתאר אבוט בלי מספרים. כששתי הרשתות שומרות על מחיר גבוה, הרווח של שתיהן גבוה. כששתיהן מוזילות, הרווח של כל אחת קטן. זו המלכודת: כל אחת מתפתה להוזיל לבדה, ואם שתיהן עושות זאת, שתיהן נפגעות." },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-04",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "כאן נחוצה הערה שלנו." },
+      "problem": "הערה משפטית של הכותב, בלי מקור. לפי ההנחיה יש למחוק או להחליף במה שהמקור אומר. שני מקורות כשרים נותנים את אותו סייג, ולכן הוא אינו אובד.",
+      "evidence": { "url": "https://www.gurufocus.com/news/1032286/competition-demystified-lowes-home-depot-and-the-prisoners-dilemma", "excerpt": "they both enjoy high profits (at least until the regulators arrive)" },
+      "proposal": { "old": "כאן נחוצה הערה שלנו. זהו ניתוח של תמריצים, ולא היתר לתאם מחירים. הסכם מחירים בין מתחרים אסור בחוק. גם כתב העת פבלישרס ויקלי העיר בסקירה שלו שהספר מזכיר את שאלת החוקיות רק בקצרה ובעקיפין.", "new": "ויש גם שאלה של חוק. אבוט מעיר שהרווח הגבוה של שתי החברות יחזיק לכל היותר עד שיתערבו הרגולטורים. כתב העת פבלישרס ויקלי התלונן שהספר כמעט אינו עוסק בחוקיות." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-05",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": null, "quote": "תוספות שלנו: הרווח של 200 ושל 150 דולרים" },
+      "problem": "בפרק המקורות. אם fidelity-03 ו-fidelity-04 מתקבלים, המשפט כבר אינו נכון ויש למחוק אותו. תלוי בהם.",
+      "evidence": { "url": "https://johanlunau.substack.com/p/competition-demystified", "excerpt": "four payoffs are in an image matrix (תשובת הכלי, לא לשון הדף)" },
+      "proposal": { "old": "תוספות שלנו: הרווח של 200 ושל 150 דולרים בדוגמת דילמת האסיר חושב לפי הנחות הדוגמה, וההערה שהסכם מחירים בין מתחרים אסור בחוק. חברות מוזכרות", "new": "חברות מוזכרות" },
+      "confidence": 0.95
+    },
+    {
+      "id": "fidelity-06",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 4, "quote": "בלשון הספר, כפי שציטט אותו הסוקר מיכאל פרסון" },
+      "problem": "אצל פרסון המשפט מופיע במירכאות, אך לפי קריאת הדף לא נאמר במפורש שהוא מן הספר. סביר שכן, אבל הסיכום קובע זאת כעובדה.",
+      "evidence": { "url": "http://www.investingbythebooks.com/s/2012-01-02_BR_MP.pdf", "excerpt": "Understanding the significance of barriers to entry and how they operate is the key to developing effective strategy." },
+      "proposal": { "old": "בלשון הספר, כפי שציטט אותו הסוקר מיכאל פרסון:", "new": "הסוקר מיכאל פרסון מביא בסקירה שלו, במירכאות, את המשפט הזה:" },
+      "confidence": 0.6
+    },
+    {
+      "id": "fidelity-07",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 2, "quote": "נוספו אליהם מאמר שעיבדו המחברים מתוך הספר" },
+      "problem": "המאזין יבין שהמאמר נקרא במלואו. פרק המקורות אומר שנקראו רק הפתיחה והתקציר, וזה צריך להישמע גם בקול.",
+      "evidence": { "url": "https://store.hbr.org/product/all-strategy-is-local/R0509E", "excerpt": "דף תקציר בלבד; בהערות, [HBR]: only the opening paragraph is open" },
+      "proposal": { "old": "נוספו אליהם מאמר שעיבדו המחברים מתוך הספר, וראיונות עם גרינוולד.", "new": "נוספו אליהם הפתיחה והתקציר של מאמר שעיבדו המחברים מתוך הספר, וראיונות עם גרינוולד." },
+      "confidence": 0.9
+    },
+    {
+      "id": "fidelity-08",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 64, "quote": "לקבל את הטענה שמותג ובידול אינם חשובים" },
+      "problem": "מקצין את עמדת המחברים. לפי פולק הם אומרים שמיתוג אינו יתרון תחרותי ושבידול אינו עובד, לא שהם חסרי חשיבות. ההרגל, שקרוב למותג, הוא אצלם אחד ממקורות ההיקשרות.",
+      "evidence": { "url": "https://alphaarchitect.com/book-review-competition-demystified-radically-simplified-approach-business-strategy/", "excerpt": "differentiation \"doesn't work\"" },
+      "proposal": { "old": "לקבל את הטענה שמותג ובידול אינם חשובים", "new": "לקבל את הטענה שמותג אינו יתרון תחרותי ושבידול אינו מגן" },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-09",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "אבל חלק גדול מן הרווח בא מן הסוכנים ומן השירות" },
+      "problem": "גרינוולד מביע השערה (I'm sure), והסיכום מציג אותה כעובדה.",
+      "evidence": { "url": "https://business.columbia.edu/press-release/cbs-press-releases/understanding-competitive-advantage", "excerpt": "I'm sure they make almost all their money from their dealership and support networks" },
+      "proposal": { "old": "אבל חלק גדול מן הרווח בא מן הסוכנים ומן השירות", "new": "אבל גרינוולד משער שכמעט כל הרווח בא מן הסוכנים ומן השירות" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-10",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 25, "quote": "והרוויחה הרבה יותר." },
+      "problem": "המקור מדבר על רווחיות, לא על סכום הרווח. בעברית נשמע שאוקספורד הרוויחה יותר כסף מאטנה.",
+      "evidence": { "url": "https://business.columbia.edu/press-release/cbs-press-releases/understanding-competitive-advantage", "excerpt": "they're much less profitable than a very focused company like Oxford" },
+      "proposal": { "old": "והרוויחה הרבה יותר.", "new": "ושיעור הרווחיות שלה היה גבוה בהרבה." },
+      "confidence": 0.8
+    },
+    {
+      "id": "fidelity-11",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 37, "quote": "חמישה עשר עד עשרים וחמישה אחוזים על ההון המושקע" },
+      "problem": "נשמט סייג שמשנה את משמעות הסף: לונאו מדבר על תשואה אחרי מס.",
+      "evidence": { "url": "https://johanlunau.substack.com/p/competition-demystified", "excerpt": "after tax returns on invested capital (NOPAT/IC)" },
+      "proposal": { "old": "חמישה עשר עד עשרים וחמישה אחוזים על ההון המושקע", "new": "חמישה עשר עד עשרים וחמישה אחוזים אחרי מס על ההון המושקע" },
+      "confidence": 0.85
+    },
+    {
+      "id": "fidelity-12",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 49, "quote": "בראש שתי החברות עמדו אז מנהלים שהעדיפו רווח על נתח שוק" },
+      "problem": "ההסבר חלקי. אבוט תולה את המפנה של קוקה קולה גם בחוב שנוצר בארגון מחדש ובהפרדת המבקבקים, ולא רק בהעדפה של המנהלים.",
+      "evidence": { "url": "https://www.gurufocus.com/news/1034379/competition-demystified-coke-pepsi-and-the-prisoners-dilemma", "excerpt": "could no longer afford to chase market share at the expense of the bottom line" },
+      "proposal": { "old": "רוברטו גויסואטה בקוקה קולה וויין קאלוויי בפפסי.", "new": "רוברטו גויסואטה בקוקה קולה וויין קאלוויי בפפסי. לפי אבוט, גם החובות של קוקה קולה אחרי ארגון מחדש דחפו אותה לשם." },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-13",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 10, "quote": "אין בזה זלזול בניהול. להפך," },
+      "problem": "פרשנות של הכותב בין שני משפטים שמיוחסים למחברים. אין לה מקור, והעובדה על הפרק האחרון עומדת בלעדיה.",
+      "evidence": { "url": "https://store.hbr.org/product/all-strategy-is-local/R0509E", "excerpt": "the only choice is to forget about strategy and run the business as efficiently as possible" },
+      "proposal": { "old": "אין בזה זלזול בניהול. להפך, הפרק האחרון", "new": "הפרק האחרון" },
+      "confidence": 0.75
+    },
+    {
+      "id": "fidelity-14",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 33, "quote": "אף שהחברה הוותיקה לא עשתה שום טעות" },
+      "problem": "תוספת של הכותב בתוך המחשה שמיוחסת ללונאו. לא נמצאה בתיאור הדף או בהערות.",
+      "evidence": { "url": "https://johanlunau.substack.com/p/competition-demystified", "excerpt": "the difference in fixed costs as a proportion of revenue drops to a mere 2%" },
+      "proposal": { "old": "היתרון כמעט נעלם, אף שהחברה הוותיקה לא עשתה שום טעות.", "new": "היתרון כמעט נעלם." },
+      "confidence": 0.7
+    },
+    {
+      "id": "fidelity-15",
+      "dimension": "fidelity",
+      "severity": "minor",
+      "location": { "paragraph": 66, "quote": "השימוש של מורגן סטנלי מראה שהגישות אינן חייבות להתנגש" },
+      "problem": "מסקנה של הכותב שמוצגת כממצא של מורגן סטנלי. לפי ההערות (סעיף 6), המדריך רק משלב בין הגישות. הדוח עצמו לא נפתח מחדש בסבב הזה.",
+      "evidence": { "url": "https://www.morganstanley.com/im/publication/insights/articles/article_measuringthemoat.pdf", "excerpt": "לפי ההערות, [MS2]: applies the five forces and puts special emphasis on new entrants and on rivalry" },
+      "proposal": { "old": "בעבודה המעשית, השימוש של מורגן סטנלי מראה שהגישות אינן חייבות להתנגש. המדריך שלהם לבדיקת חפירים", "new": "מובוסין וקלאהן, ממורגן סטנלי, משלבים בין הגישות. המדריך שלהם לבדיקת חפירים" },
+      "confidence": 0.65
+    }
+  ]
+}

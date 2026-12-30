@@ -1,0 +1,108 @@
+{
+  "book": "competition-demystified",
+  "reviewer": "coverage",
+  "scores": { "coverage": 4, "structure": 4 },
+  "summary": "אין עותק; הכיסוי נמדד מול הערות המחקר. מבנה הספר: תוכן העניינים אצל מוכר הספרים eCampus (https://drake.ecampus.com/competition-demystified-radically/bk/9781591840572), לא אצל המו\"ל; מספרי הפרקים הם שחזור של ההערות. רעיונות מרכזיים שמכוסים: חסמי כניסה מול חמשת הכוחות (פסקאות 3-5), אסטרטגיה מול טקטיקה (6-8), שוק בלי חסמים ויעילות (9-10, 60-62), בידול (11-12), שלושת היתרונות (13-22), גודל מקומי (23-30), דילמת הצמיחה (31-35), בדיקת היתרון וההחלטה (36-40), דילמת האסיר ומשחק הכניסה (41-52), שווי (54-59). חסר בעיקר מתוך מה שבהערות: מרווח הביטחון, והסבר לשתי שכבות הערך. ספירת מילים: לא נמסרה לי ולא נספרה מכנית (אין Bash); ב-decisions.json הערכה של כ-3,200. לפי ההנחיה לספר בלי עותק אורך קצר אינו ממצא, ולכן לא הוצעה חלוקה לפרקים. פתיחה וסיום קיימים.",
+  "findings": [
+    {
+      "id": "coverage-01",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 58, "quote": "איזה יתרון מאפשר לחברה להרוויח כל כך הרבה יותר ממתחרה חדש?" },
+      "problem": "מרווח הביטחון לפי המעמד התחרותי, הכלי שבו פרק השווי מגיע להחלטת ההשקעה, חסר כולו. הוא מופיע בהערות (שורה 221) בשני מקורות, ואומת שוב.",
+      "evidence": { "url": "https://www.gurufocus.com/news/1035909/competition-demystified-valuing-moats-and-company-valuations", "excerpt": "Without an advantage: gap between market price and asset value; with one: may be versus earnings power value (tool paraphrase)" },
+      "proposal": { "add_after_paragraph": 58, "new": "מכאן גם מרווח הביטחון, הפער שבין מחיר השוק לבין הערך. כשאין יתרון תחרותי, משווים את המחיר לשווי הנכסים. כשיש יתרון, אפשר להשוות אותו לשווי כוח הרווח." },
+      "confidence": 0.8
+    },
+    {
+      "id": "coverage-02",
+      "dimension": "coverage",
+      "severity": "minor",
+      "location": { "paragraph": 56, "quote": "החלופה בנויה בשכבות: נכסים, כוח רווח וצמיחה." },
+      "problem": "שלוש השכבות נקובות בשמן בלבד. לא נאמר איך מעריכים נכסים (עלות שחזור או פירוק) ומה פירוש 'כוח רווח', ופסקאות 57 ו-59 נשענות על שניהם. הבסיס: הערות, שורות 208-209.",
+      "evidence": { "url": "https://wiserdaily.wordpress.com/2017/08/08/book-review-competition-demystified/", "excerpt": "If industry not sustainable, liquidation value; if it is, replacement value. EPV: current cash flows with no growth (tool paraphrase)" },
+      "proposal": { "old": "החלופה בנויה בשכבות: נכסים, כוח רווח וצמיחה.", "new": "החלופה בנויה בשכבות: נכסים, כוח רווח וצמיחה. את הנכסים מעריכים לפי מה שמתחרה היה צריך להוציא כדי לשחזר את העסק, ואם הענף אינו בר קיימא, לפי מה שיתקבל בפירוק. שווי כוח הרווח הוא מה ששווה הרווח הנוכחי אם יימשך בלי צמיחה, מהוון בעלות ההון." },
+      "confidence": 0.8
+    },
+    {
+      "id": "coverage-03",
+      "dimension": "coverage",
+      "severity": "style",
+      "location": { "paragraph": 44, "quote": "גם תוכניות נאמנות עוזרות." },
+      "problem": "מדרכי המוצא מדילמת האסיר נשמט תגמול מנהלים על רווח, שקשור ישירות למפנה של קוקה קולה ופפסי (פסקה 49). הערות, שורה 186.",
+      "evidence": { "url": "https://johanlunau.substack.com/p/competition-demystified", "excerpt": "Limit output capacity; most-favoured-nation pricing; tie management incentives to profitability (tool paraphrase)" },
+      "proposal": { "old": "גם תוכניות נאמנות עוזרות.", "new": "גם תוכניות נאמנות עוזרות. לונאו מזכיר גם הגבלה של כושר הייצור, ותגמול למנהלים לפי הרווח ולא לפי המכירות." },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-01",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 43, "quote": "את שאר התוצאות חישבנו לפי אותן הנחות." },
+      "problem": "חישוב של הכותב (200 ו-150 דולרים), אסור בספר הזה גם כשהוא מסומן (rv-nocopy, סעיף 7). המקור אומר את הכיוון בלי מספרים. יש למחוק גם את המשפט המקביל ב'תוספות שלנו' בפרק המקורות. חופף לסוקר הנאמנות, והחומרה הקובעת שלו.",
+      "evidence": { "url": "https://www.gurufocus.com/news/1032286/competition-demystified-lowes-home-depot-and-the-prisoners-dilemma", "excerpt": "Both charge high prices: both enjoy high profits. Both charge low: each earns less (tool paraphrase)" },
+      "proposal": { "old": "את שאר התוצאות חישבנו לפי אותן הנחות. אם שתיהן שומרות על המחיר הגבוה, כל אחת מרוויחה מאתיים דולרים. אם שתיהן מורידות, כל אחת מרוויחה מאה וחמישים. זו המלכודת. כל אחת מתפתה להוריד מחיר כדי להרוויח עוד עשרה דולרים, ובסוף שתיהן מפסידות חמישים.", "new": "זו המלכודת. כששתיהן שומרות על המחיר הגבוה, שתיהן נהנות מרווח נאה. אבל כל אחת מתפתה להוריד מחיר כדי למשוך קונים, וכששתיהן מורידות, כל אחת מרוויחה פחות." },
+      "confidence": 0.9
+    },
+    {
+      "id": "structure-02",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 45, "quote": "כאן נחוצה הערה שלנו." },
+      "problem": "הערה של הכותב עצמו (אסור לתאם מחירים), אסורה בספר הזה לפי rv-nocopy, סעיף 7. להשאיר רק את מה שנאמר בסקירה, ולמחוק את המשפט המקביל בפרק המקורות. חופף לסוקר הנאמנות והסיכון.",
+      "evidence": { "url": "https://www2.publishersweekly.com/9781591840572", "excerpt": "הערות, שורות 187 ו-275: הסקירה מעירה שהספר אומר מעט מאוד על הסיכון המשפטי" },
+      "proposal": { "old": "כאן נחוצה הערה שלנו. זהו ניתוח של תמריצים, ולא היתר לתאם מחירים. הסכם מחירים בין מתחרים אסור בחוק. גם כתב העת פבלישרס ויקלי העיר בסקירה שלו שהספר מזכיר את שאלת החוקיות רק בקצרה ובעקיפין.", "new": "כתב העת פבלישרס ויקלי העיר בסקירה שלו שהספר מזכיר את שאלת החוקיות רק בקצרה ובעקיפין." },
+      "confidence": 0.85
+    },
+    {
+      "id": "structure-03",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 35, "quote": "סיסקו הייתה חזקה אצל חברות ואוניברסיטאות." },
+      "problem": "מקרה סיסקו עוסק במעבר לשוק אחר, לא בצמיחה של שוק, והוא קוטע את רצף דילמת הצמיחה (32-34). מקומו אחרי קורס והציטוט על יתרון ייחודי לשוק.",
+      "evidence": { "url": "https://alphaarchitect.com/book-review-competition-demystified-radically-simplified-approach-business-strategy/", "excerpt": "הערות, שורה 247: חזקה אצל תאגידים ואוניברסיטאות, ובנחיתות כשעברה לתקשורת" },
+      "proposal": { "description": "להעביר את שני משפטי סיסקו לסוף פסקה 30. פסקה 35 תתחיל: 'ואת אפל בדקו המחברים...' בתוספת פתיח 'על אפל ידוע לנו רק בקיצור'." },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-04",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 53, "quote": "מעבר לכותרות אין לנו עליהם מקור מתאים" },
+      "problem": "ההסתייגות על פרקי שיתוף הפעולה והמיזוגים כבר נאמרה בפסקה 2 ומופיעה שוב בפרק המקורות. בהקלטה פסקה שלמה על מה שאין היא חזרה.",
+      "evidence": { "url": "https://drake.ecampus.com/competition-demystified-radically/bk/9781591840572", "excerpt": "Cooperation Without Incarceration: Bigger Pies, Fairly Divided" },
+      "proposal": { "old": "אחרי המשחקים באים שני פרקים על שיתוף פעולה. הכותרת של הראשון מדברת על עוגות גדולות יותר, שמחולקות בהגינות. מעבר לכותרות אין לנו עליהם מקור מתאים, ולכן לא נתאר אותם. כך גם לגבי הפרק על מיזוגים, על מיזמים חדשים ועל הרחבת מותג.", "new": "את פרקי שיתוף הפעולה, ואת הפרק על מיזוגים, על מיזמים חדשים ועל הרחבת מותג, לא נתאר, מן הסיבה שנאמרה בפתיחה." },
+      "confidence": 0.6
+    },
+    {
+      "id": "structure-05",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 26, "quote": "ויש לה שוליים שניתן להתרחב אליהם." },
+      "problem": "'שוליים' בהאזנה, בסיכום פיננסי, נשמע כשולי רווח. הכוונה לאפשרות להתרחב בגבולות הגומחה (הערות, שורה 148).",
+      "evidence": { "url": "https://www.gurufocus.com/news/1031743", "excerpt": "room to grow at the borders (מתוך ההערות)" },
+      "proposal": { "old": "ויש לה שוליים שניתן להתרחב אליהם.", "new": "ואפשר להתרחב ממנה אל שווקים סמוכים." },
+      "confidence": 0.75
+    },
+    {
+      "id": "structure-06",
+      "dimension": "structure",
+      "severity": "minor",
+      "location": { "paragraph": 15, "quote": "יוצרת חפיר קבוע" },
+      "problem": "המונח 'חפיר' לא מוסבר בשימוש הראשון, וחוזר בפסקה 66.",
+      "evidence": { "url": "https://www.gurufocus.com/news/1029441", "excerpt": "הערות, שורה 121: אינם מקבלים את אלה כיתרונות מתמשכים" },
+      "proposal": { "old": "יוצרת חפיר קבוע", "new": "יוצרת חפיר קבוע, כלומר הגנה מתמשכת מפני מתחרים," },
+      "confidence": 0.7
+    },
+    {
+      "id": "structure-07",
+      "dimension": "structure",
+      "severity": "style",
+      "location": { "paragraph": 67, "quote": "מה מונע מאחרים לעשות אותו דבר." },
+      "problem": "הסיכום המסיים משמיט את יחסי הגומלין בין המתחרים, שתופסים חלק גדול מהגוף (פסקאות 41-52).",
+      "evidence": { "url": "https://www.gurufocus.com/news/1029059", "excerpt": "הערות, שורה 173: כשיש כמה חברות חזקות נכנסת תורת המשחקים" },
+      "proposal": { "old": "מה מונע מאחרים לעשות אותו דבר.", "new": "מה מונע מאחרים לעשות אותו דבר. ואם יש כמה חברות חזקות, איך כל אחת צפויה להגיב לצעדי האחרות." },
+      "confidence": 0.6
+    }
+  ]
+}

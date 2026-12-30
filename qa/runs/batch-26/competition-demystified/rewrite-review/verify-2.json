@@ -1,0 +1,21 @@
+{
+  "book": "competition-demystified",
+  "round": 2,
+  "result": "pass",
+  "scores": {
+    "accuracy": 4,
+    "fidelity": 4,
+    "coverage": 5,
+    "structure": 5,
+    "language": 5,
+    "audio": 4
+  },
+  "gates": {
+    "accuracy": "pass",
+    "fidelity": "pass",
+    "audio": "pass",
+    "risk": "pass"
+  },
+  "new_problems": [],
+  "summary": "שמונה ההחלפות של סבב 1 הוחלו מילה במילה ומתאימות להקשרן. החלת כל ההכרעות על before.md משחזרת את הקובץ במדויק, ולכן לא השתנה דבר אחר; ה-front matter זהה וה-lint נקי. לונאו, פולק, אבוט (פרקים 1 ו-3) והריאיון בקולומביה נבדקו שוב דרך WebFetch, שמחזיר תשובות על עותק שמור של הדף; דוחות מורגן סטנלי נבדקו מול ההערות בלבד. הציונים של coverage, structure ו-language עלו מ-4 ל-5 כי כל הממצאים בהם תוקנו. accuracy נשאר 4 בגלל השם השגוי ב-author_he (q1), fidelity נשאר 4 בגלל תיאור המקורות הישן ב-blurb (q3), ו-audio נשאר 4 בגלל ממצאי הגיית השמות שנדחו (audio-04, 05, 07, 10)."
+}
