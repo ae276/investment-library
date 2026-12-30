@@ -2,14 +2,14 @@
 id: 73
 title: Expectations Investing
 title_he: השקעה לפי ציפיות
-author: Mauboussin & Rappaport
+author: "Michael J. Mauboussin & Alfred Rappaport"
 author_he: מייקל מובוסין ואלפרד רפפורט
+subtitle: "המהדורה המעודכנת, 2021"
 year: 2021
 category: valuation-accounting
 status: recorded
-blurb: "מייקל מובוסין ואלפרד רפפורט על מה שהמחיר כבר דורש מהעסק. סקירת המהדורה המעודכנת מ-2021: ציפיות משתמעות, יתרון תחרותי, תרחישים ואופציות צמיחה, עם דוגמאות עצמאיות ודיון ביקורתי במגבלות החיזוי."
+blurb: "מייקל מובוסין ואלפרד רפפורט הופכים את הערכת השווי: מתחילים במחיר המניה ושואלים איזה עתיד עסקי הוא כבר מגלם. שלושה צעדים, מקריאת הציפיות ועד החלטה, מודגמים על דומינו'ס פיצה לפי נתוני 2020. בהמשך: יתרון תחרותי, אופציות ריאליות, מיזוגים ורכישה עצמית."
 note: מה המחיר כבר מגלם
-provenance: unverified
 audio:
   file: expectations-investing.mp3
 cover: expectations-investing.jpg
